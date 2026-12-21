@@ -1,0 +1,1368 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch01",
+ "lesson_id": "ch01-l03",
+ "title_en": "Surgery for Menière’s Disease",
+ "title_vi": "Phẫu thuật điều trị bệnh Menière",
+ "specialty": "ent",
+ "source": {
+  "pages": "8-10"
+ },
+ "created_at": "2026-12-21",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "8"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s14"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s24",
+    "s25"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "page_marker",
+   "page": "9"
+  },
+  {
+   "id": "b8",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s26"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44",
+    "s45",
+    "s46",
+    "s47",
+    "s48",
+    "s49",
+    "s50",
+    "s51"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s52",
+    "s53",
+    "s54",
+    "s55",
+    "s56",
+    "s57",
+    "s58",
+    "s59",
+    "s60",
+    "s61",
+    "s62",
+    "s63",
+    "s64",
+    "s65",
+    "s66"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "page_marker",
+   "page": "10"
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s67",
+    "s68"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Surgery for Menière’s Disease",
+   "vi": "Phẫu thuật điều trị bệnh Menière"
+  },
+  {
+   "id": "s2",
+   "en": "In 1874, Jean Martin Charcot put forward the idea that perhaps transection of the VIII nerve might arrest the symptoms of vertigo [62].",
+   "vi": "Năm 1874, Jean Martin Charcot đưa ra ý tưởng rằng có lẽ cắt ngang dây thần kinh VIII có thể chặn được triệu chứng chóng mặt [62]."
+  },
+  {
+   "id": "s3",
+   "en": "Robert Henry Parry reported the first successful intracranial section of the VIII nerve in 1904.",
+   "vi": "Robert Henry Parry báo cáo ca cắt dây VIII trong sọ thành công đầu tiên năm 1904."
+  },
+  {
+   "id": "s4",
+   "en": "For the first time, he used the middle fossa approach to the cerebellopontine angle and the internal auditory canal.",
+   "vi": "Lần đầu tiên, ông dùng đường hố sọ giữa để vào góc cầu tiểu não và ống tai trong."
+  },
+  {
+   "id": "s5",
+   "en": "The same year, William Milligan [63] and Richard Lake [64] opened the horizontal semicircular canal and vestibule through the mastoid.",
+   "vi": "Cùng năm đó, William Milligan [63] và Richard Lake [64] mở ống bán khuyên ngang và tiền đình qua xương chũm."
+  },
+  {
+   "id": "s6",
+   "en": "Walter Eduard Dandy was a great supporter of this surgery [65].",
+   "vi": "Walter Eduard Dandy là người ủng hộ mạnh mẽ phẫu thuật này [65]."
+  },
+  {
+   "id": "s7",
+   "en": "Believing that Menière’s disease was due to hypertension of the endolymphatic sac, George Portmann proposed, in 1926 [66], to surgically open the endolymphatic sac.",
+   "vi": "Tin rằng bệnh Menière do tăng áp lực túi nội dịch, George Portmann năm 1926 [66] đề xuất phẫu thuật mở túi nội dịch."
+  },
+  {
+   "id": "s8",
+   "en": "In 1947, Cawthorne favored horizontal canal labyrinthotomy [67].",
+   "vi": "Năm 1947, Cawthorne ưu tiên mở mê nhĩ qua ống bán khuyên ngang [67]."
+  },
+  {
+   "id": "s9",
+   "en": "Harald Schuknecht introduced oval window labyrinthotomy with instillation of streptomycin into the vestibule in 1957 [68].",
+   "vi": "Năm 1957, Harald Schuknecht đưa vào kỹ thuật mở mê nhĩ qua cửa sổ bầu dục với nhỏ streptomycin vào tiền đình [68]."
+  },
+  {
+   "id": "s10",
+   "en": "Most of these techniques used a transmastoid route more or less associated with a translabyrinthine (or total) labyrinthectomy.",
+   "vi": "Phần lớn các kỹ thuật này dùng đường qua xương chũm, ít nhiều kết hợp với cắt bỏ mê nhĩ xuyên mê nhĩ (hay toàn bộ)."
+  },
+  {
+   "id": "s11",
+   "en": "Sacculotomy was initiated by Izak Fick in 1964 [69].",
+   "vi": "Mở túi nhỏ (sacculotomy) được Izak Fick khởi xướng năm 1964 [69]."
+  },
+  {
+   "id": "s12",
+   "en": "His idea was extended by Thane Cody in 1967 [70] who designed a stainless steel tacit that was placed permanently through the footplate with unacceptable risk of profound sensorineural deafness.",
+   "vi": "Ý tưởng của ông được Thane Cody mở rộng năm 1967 [70]; Cody thiết kế một chiếc đinh nhỏ (tack) bằng thép không gỉ đặt vĩnh viễn xuyên qua đế xương bàn đạp, với nguy cơ điếc tiếp nhận nặng không thể chấp nhận được."
+  },
+  {
+   "id": "s13",
+   "en": "These various surgeries are often controversial and remain a subject of various discussions concerning their potential success.",
+   "vi": "Những phẫu thuật khác nhau này thường gây tranh cãi và vẫn là chủ đề của nhiều cuộc thảo luận về khả năng thành công của chúng."
+  },
+  {
+   "id": "s14",
+   "en": "The Revolution of the Microscope",
+   "vi": "Cuộc cách mạng của kính hiển vi"
+  },
+  {
+   "id": "s15",
+   "en": "The next stage in the modern history of surgical otology and neurotology is associated with the radical change in the management of acute disease brought about by the introduction of antibiotics and the reappraisal of surgical techniques made possible by the use of the Zeiss OPMI 1 operating microscope and the general use of the electrical drill in the 1950s.",
+   "vi": "Giai đoạn tiếp theo trong lịch sử hiện đại của phẫu thuật tai và thần kinh tai gắn liền với sự thay đổi căn bản trong xử trí bệnh cấp tính nhờ sự ra đời của kháng sinh, và với việc đánh giá lại các kỹ thuật phẫu thuật nhờ sử dụng kính hiển vi phẫu thuật Zeiss OPMI 1 cùng việc dùng phổ biến khoan điện trong thập niên 1950."
+  },
+  {
+   "id": "s16",
+   "en": "It had a revolutionary impact on surgery of the ear.",
+   "vi": "Điều này đã tác động mang tính cách mạng đến phẫu thuật tai."
+  },
+  {
+   "id": "s17",
+   "en": "In 1959, Shambaugh Jr., wrote: “No branch of medical science has been altered more profoundly, advanced more rapidly and benefited so greatly by sulfonamide and antibiotic therapy than has surgery of the ear.",
+   "vi": "Năm 1959, Shambaugh Jr. viết: “Không ngành khoa học y học nào bị thay đổi sâu sắc hơn, tiến bộ nhanh hơn và hưởng lợi lớn hơn từ liệu pháp sulfonamid và kháng sinh như phẫu thuật tai."
+  },
+  {
+   "id": "s18",
+   "en": "In the short span of two decades fatalities from otitis media and its intracranial complications have been reduced tenfold and the simple mastoid operation for acute suppuration has become a rarity, while reconstructive operations on the hearing mechanism have begun to write a brilliant chapter in the advancement of medical science” [71].",
+   "vi": "Chỉ trong khoảng hai thập kỷ ngắn ngủi, tử vong do viêm tai giữa và các biến chứng nội sọ của nó đã giảm mười lần và phẫu thuật xương chũm đơn giản cho viêm mủ cấp đã trở nên hiếm, trong khi các phẫu thuật tái tạo cơ chế nghe đã bắt đầu viết nên một chương rực rỡ trong sự tiến bộ của khoa học y học” [71]."
+  },
+  {
+   "id": "s19",
+   "en": "William House (Fig. 1.11) adds: “I can remember taking 4 or 5 hours to do a radical mastoid with the headlight and loops, the two hands on the drill, and the squirt and suck technique, which was the way that mastoid surgery was done.",
+   "vi": "William House (Hình 1.11) bổ sung: “Tôi còn nhớ phải mất 4 hay 5 giờ để làm một ca khoét chũm tiệt căn với đèn đeo trán và kính lúp, hai tay giữ khoan, và kỹ thuật “xịt và hút” – đó là cách phẫu thuật xương chũm được thực hiện."
+  },
+  {
+   "id": "s20",
+   "en": "But times were changing” [73].",
+   "vi": "Nhưng thời thế đang thay đổi” [73]."
+  },
+  {
+   "id": "s21",
+   "en": "In the 1960s, an air-driven hand piece replaced the conventional, belt-driven hand piece, giving more flexibility in the used speed, allowing each step of a mastoidectomy to be done with different sizes of drills.",
+   "vi": "Trong thập niên 1960, tay khoan chạy bằng khí nén thay thế tay khoan truyền động bằng dây đai thông thường, mang lại sự linh hoạt hơn về tốc độ sử dụng, cho phép từng bước của khoét chũm được thực hiện với các mũi khoan kích cỡ khác nhau."
+  },
+  {
+   "id": "s22",
+   "en": "These changes allowed the passage from “normal surgery” to “microsurgery” of the ear and led to the publication of new otology and neurotology surgical books and special trades catalogues of specific instruments.",
+   "vi": "Những thay đổi này cho phép chuyển từ “phẫu thuật thông thường” sang “vi phẫu” tai và dẫn đến việc xuất bản các sách phẫu thuật tai và thần kinh tai mới cũng như các catalogue thương mại chuyên biệt về dụng cụ."
+  },
+  {
+   "id": "s23",
+   "en": "It was the ideal time chosen by Shambaugh Jr. to publish the first edition of his <i>Surgery of the ear</i>, which became, through its first six editions, a classic text studied by generations of ear surgeons.",
+   "vi": "Đó là thời điểm lý tưởng được Shambaugh Jr. chọn để xuất bản ấn bản đầu tiên của cuốn <i>Surgery of the ear</i> (Phẫu thuật tai), cuốn sách qua sáu lần tái bản đầu tiên đã trở thành giáo trình kinh điển được nhiều thế hệ phẫu thuật viên tai học tập."
+  },
+  {
+   "id": "s24",
+   "en": "<b>Fig. 1.11</b> William House.",
+   "vi": "<b>Hình 1.11</b> William House."
+  },
+  {
+   "id": "s25",
+   "en": "(Reprinted with permission from Berliner KI [72])",
+   "vi": "(Reprinted with permission from Berliner KI [72])"
+  },
+  {
+   "id": "s26",
+   "en": "Tympanoplasties",
+   "vi": "Chỉnh hình tai giữa"
+  },
+  {
+   "id": "s27",
+   "en": "The mechanics of the fenestrated ear remained obscure until Gyorgy von Békésy and Arthur Juers began to study the problem.",
+   "vi": "Cơ học của tai đã mở cửa sổ vẫn còn chưa rõ cho đến khi Gyorgy von Békésy và Arthur Juers bắt đầu nghiên cứu vấn đề này."
+  },
+  {
+   "id": "s28",
+   "en": "Juers, in 1948, noted that the drum membrane of the fenestrated ear had to be intact “to protect the round window somewhat from sound pressure” [74].",
+   "vi": "Năm 1948, Juers nhận thấy màng nhĩ của tai đã mở cửa sổ phải còn nguyên vẹn “để phần nào bảo vệ cửa sổ tròn khỏi áp lực âm” [74]."
+  },
+  {
+   "id": "s29",
+   "en": "In 1950, Hallowell Davis and Theo Walsh defined the residue of unrestored conductive loss after successful fenestration as being “due to loss of the impedance-matching mechanism of the drum membrane, ossicular chain and the oval window” [75].",
+   "vi": "Năm 1950, Hallowell Davis và Theo Walsh xác định phần nghe kém dẫn truyền còn lại không phục hồi sau mở cửa sổ thành công là “do mất cơ chế phối hợp trở kháng của màng nhĩ, chuỗi xương con và cửa sổ bầu dục” [75]."
+  },
+  {
+   "id": "s30",
+   "en": "Thus, the two basic principles of tympanoplasty were defined, namely, “sound protection for the round window” and “sound-pressure transformation for the oval window.”",
+   "vi": "Như vậy, hai nguyên lý cơ bản của chỉnh hình tai giữa đã được xác định, đó là “che chắn âm cho cửa sổ tròn” và “biến đổi áp lực âm cho cửa sổ bầu dục”."
+  },
+  {
+   "id": "s31",
+   "en": "Following these concepts, Walter Moritz, in 1950 [76], first described the use of pedicled skin flaps to construct a closed middle ear cavity in cases of chronic suppuration in order to provide shielding of the round window.",
+   "vi": "Theo các khái niệm này, năm 1950 Walter Moritz [76] lần đầu mô tả việc dùng vạt da có cuống để tạo một hòm tai giữa kín trong các trường hợp chảy mủ mạn tính, nhằm che chắn cửa sổ tròn."
+  },
+  {
+   "id": "s32",
+   "en": "This idea was quickly taken up by Fritz Zöllner in 1951 [77] and Horst Wullstein in 1952 [78].",
+   "vi": "Ý tưởng này nhanh chóng được Fritz Zöllner (1951) [77] và Horst Wullstein (1952) [78] tiếp nhận."
+  },
+  {
+   "id": "s33",
+   "en": "The latter advocated the use of free skin grafts, either from the meatus or from postaural skin and described his famous five types of tympanoplasty.",
+   "vi": "Wullstein chủ trương dùng mảnh ghép da tự do, lấy từ ống tai hoặc da sau tai, và mô tả năm típ chỉnh hình tai giữa nổi tiếng của ông."
+  },
+  {
+   "id": "s34",
+   "en": "Wullstein introduced the term tympanoplasty in 1952 [79].",
+   "vi": "Wullstein đưa ra thuật ngữ chỉnh hình tai giữa (tympanoplasty) năm 1952 [79]."
+  },
+  {
+   "id": "s35",
+   "en": "The grafts were used to repair the tympanic membrane and close the tympanic cavity and were positioned as free “onlay” grafts over the membrane remnant or whatever elements of the ossicular chain remained after surgical excision of the disease (types 1–3).",
+   "vi": "Các mảnh ghép được dùng để sửa màng nhĩ và đóng kín hòm nhĩ, được đặt như mảnh ghép tự do “phủ ngoài” (onlay) lên phần màng nhĩ còn lại hoặc lên bất kỳ thành phần nào của chuỗi xương con còn lại sau khi cắt bỏ bệnh tích (típ 1–3)."
+  },
+  {
+   "id": "s36",
+   "en": "If only a mobile footplate remained, this was left exteriorized and the skin graft was positioned so as to create a round window baffle (type 4).",
+   "vi": "Nếu chỉ còn đế xương bàn đạp di động, đế được để lộ ra ngoài và mảnh ghép da được đặt sao cho tạo một vách chắn cho cửa sổ tròn (típ 4)."
+  },
+  {
+   "id": "s37",
+   "en": "If the stapes was fixed by tympanosclerosis or otosclerosis, a fenestration was performed (type 5).",
+   "vi": "Nếu xương bàn đạp bị cố định do xơ nhĩ hoặc xốp xơ tai, tiến hành mở cửa sổ (típ 5)."
+  },
+  {
+   "id": "s38",
+   "en": "At the beginning, Wullstein started using free retroauricular skin grafts of three quarters thickness, while Zöllner preferred the retroauricular pedicular type.",
+   "vi": "Lúc đầu, Wullstein dùng mảnh ghép da tự do sau tai dày ba phần tư, còn Zöllner ưa dùng loại có cuống sau tai."
+  },
+  {
+   "id": "s39",
+   "en": "In 1953, Wullstein changed to full-thickness and Zöllner, in 1954, abandoned the pedicle on realizing that it was of no value in the nutrition of the transplant.",
+   "vi": "Năm 1953, Wullstein chuyển sang da toàn bộ chiều dày, và năm 1954 Zöllner bỏ cuống khi nhận ra nó không có giá trị nuôi dưỡng mảnh ghép."
+  },
+  {
+   "id": "s40",
+   "en": "At the same time, Max Edward Pohlman already suggested the use of an artificial tympanic membrane called the “Korogel insert.”",
+   "vi": "Cùng thời gian đó, Max Edward Pohlman đã đề xuất dùng màng nhĩ nhân tạo gọi là “Korogel insert”."
+  },
+  {
+   "id": "s41",
+   "en": "It consisted of a tube closed at one end and made of a flexible plastic material in different sizes and shapes to fit the individual ear [80].",
+   "vi": "Nó gồm một ống bịt kín một đầu, làm bằng chất dẻo mềm, có nhiều kích cỡ và hình dạng để vừa với từng tai [80]."
+  },
+  {
+   "id": "s42",
+   "en": "Following the technique introduced by Siegfried Unterberger in 1954 [81], Zöllner also used fascia lata from 1956, and Simson Hall recommended autologous cheek mucosa in 1958.",
+   "vi": "Theo kỹ thuật do Siegfried Unterberger đưa ra năm 1954 [81], Zöllner cũng dùng cân đùi (fascia lata) từ năm 1956, và Simson Hall khuyến cáo dùng niêm mạc má tự thân năm 1958."
+  },
+  {
+   "id": "s43",
+   "en": "After the first attempt by Urban Örtegren in 1958 [82], Hans Heermann made the use of temporalis fascia very popular [83] as did Lloyd Stoors [84], both in 1961.",
+   "vi": "Sau thử nghiệm đầu tiên của Urban Örtegren năm 1958 [82], Hans Heermann đã làm cho việc dùng cân cơ thái dương trở nên rất phổ biến [83], cũng như Lloyd Stoors [84], cả hai vào năm 1961."
+  },
+  {
+   "id": "s44",
+   "en": "Claros Domenech [85], and Ettore Bocca [86] introduced autologous periosteum in 1959.",
+   "vi": "Claros Domenech [85] và Ettore Bocca [86] đưa màng xương tự thân vào năm 1959."
+  },
+  {
+   "id": "s45",
+   "en": "John Shea [87], and Harold Tabb [88] independently described, in 1960, the use of vein graft, Shea using the “underlay” technique for the first time.",
+   "vi": "Năm 1960, John Shea [87] và Harold Tabb [88] độc lập mô tả việc dùng mảnh ghép tĩnh mạch, trong đó Shea lần đầu dùng kỹ thuật “đặt dưới” (underlay)."
+  },
+  {
+   "id": "s46",
+   "en": "Jordan Ringenberg, described the use of ear lobe fat in 1962 [89], Jansen used cartilage [90] and perichondrium [91] in 1963, and Victor Goodhill promoted tragal perichondrium in 1964 [92].",
+   "vi": "Jordan Ringenberg mô tả việc dùng mỡ dái tai năm 1962 [89], Jansen dùng sụn [90] và màng sụn [91] năm 1963, và Victor Goodhill phổ biến màng sụn bình tai năm 1964 [92]."
+  },
+  {
+   "id": "s47",
+   "en": "The best take rates reported were between 70% and 90%, and the most widely used grafting substance was temporalis fascia.",
+   "vi": "Tỷ lệ mảnh ghép sống tốt nhất được báo cáo nằm trong khoảng 70% đến 90%, và vật liệu ghép được dùng rộng rãi nhất là cân cơ thái dương."
+  },
+  {
+   "id": "s48",
+   "en": "Homograft (allogenous) material started with amniotic membrane [93] in 1954, skin [94] in 1958, cornea [95] in 1958, dura mater [96] in 1961, peritoneum [97] in 1961, perichondrium [98] in 1962, pericardium [99] and vein [100] in 1963, aortic valve [101] in 1965, and temporalis fascia in 1970 [102].",
+   "vi": "Vật liệu ghép đồng loại (allogenous) bắt đầu với màng ối [93] năm 1954, da [94] năm 1958, giác mạc [95] năm 1958, màng cứng [96] năm 1961, phúc mạc [97] năm 1961, màng sụn [98] năm 1962, màng ngoài tim [99] và tĩnh mạch [100] năm 1963, van động mạch chủ [101] năm 1965, và cân cơ thái dương năm 1970 [102]."
+  },
+  {
+   "id": "s49",
+   "en": "The majority of these materials were only used by a few surgeons and for a short period of time.",
+   "vi": "Phần lớn các vật liệu này chỉ được một số ít phẫu thuật viên sử dụng và trong thời gian ngắn."
+  },
+  {
+   "id": "s50",
+   "en": "The first homograft tympanic membrane was inserted by Ned Chalat in 1964 [103] and the “en bloc” homograft tympanic membrane with ossicles was reported by Christian Betow in the same year [104].",
+   "vi": "Màng nhĩ ghép đồng loại đầu tiên được Ned Chalat đặt năm 1964 [103] và màng nhĩ ghép đồng loại “nguyên khối” kèm xương con được Christian Betow báo cáo cùng năm đó [104]."
+  },
+  {
+   "id": "s51",
+   "en": "The technique was then popularized by Jean Marquet [105].",
+   "vi": "Kỹ thuật này sau đó được Jean Marquet phổ biến [105]."
+  },
+  {
+   "id": "s52",
+   "en": "Alongside the reconstruction of the tympanic membrane in tympanoplasties was also the reconstruction of the ossicular chain, often named “collumellisation.”",
+   "vi": "Song song với việc tái tạo màng nhĩ trong chỉnh hình tai giữa là việc tái tạo chuỗi xương con, thường được gọi là “trụ hóa” (collumellisation)."
+  },
+  {
+   "id": "s53",
+   "en": "Many different materials have been proposed up to the present day.",
+   "vi": "Nhiều vật liệu khác nhau đã được đề xuất cho đến ngày nay."
+  },
+  {
+   "id": "s54",
+   "en": "Michel Portmann had already used homograft ossicles in 1959, and he too promoted homograft drum and ossicle complexes.",
+   "vi": "Michel Portmann đã dùng xương con đồng loại từ năm 1959, và ông cũng phổ biến phức hợp màng nhĩ – xương con đồng loại."
+  },
+  {
+   "id": "s55",
+   "en": "Heinz Utech used cartilage for ossicular reconstruction in 1960 [106].",
+   "vi": "Heinz Utech dùng sụn để tái tạo xương con năm 1960 [106]."
+  },
+  {
+   "id": "s56",
+   "en": "Carlo Zini made homograft ossicles from teeth [107].",
+   "vi": "Carlo Zini chế tạo xương con đồng loại từ răng [107]."
+  },
+  {
+   "id": "s57",
+   "en": "Homograft ossicles results in the large series were comparable to the use of other more readily obtainable tissues.",
+   "vi": "Kết quả của xương con đồng loại trong các loạt ca lớn tương đương với việc dùng các mô khác dễ có hơn."
+  },
+  {
+   "id": "s58",
+   "en": "Overall, though, the technique has not gained wide acceptance, despite the availability of material through tissue banks created by Michel Portmann and Guy Lacher, Dietrich Plester, Gilbert Sedee, Ugo Fisch (Fig. 1.12), Rodney Perkins, and Mansfield Smith.",
+   "vi": "Tuy nhiên nhìn chung, kỹ thuật này không được chấp nhận rộng rãi, mặc dù có sẵn vật liệu nhờ các ngân hàng mô do Michel Portmann và Guy Lacher, Dietrich Plester, Gilbert Sedee, Ugo Fisch (Hình 1.12), Rodney Perkins và Mansfield Smith thành lập."
+  },
+  {
+   "id": "s59",
+   "en": "Attention then turned toward the use of heterograft nasal cartilage and other implant materials at the end of the 1950s [109], such as polyethylene, stainless steel wire, Teflon, proplast, and ceramic, as means of reconstructing the ossicular chain.",
+   "vi": "Sau đó, vào cuối thập niên 1950, sự chú ý chuyển sang việc dùng sụn mũi dị loại và các vật liệu cấy ghép khác [109], như polyethylen, dây thép không gỉ, Teflon, proplast và gốm, làm phương tiện tái tạo chuỗi xương con."
+  },
+  {
+   "id": "s60",
+   "en": "It led to much creativity and ingenuity to build up a continuity between the ossicles.",
+   "vi": "Điều này đã dẫn đến nhiều sáng tạo và khéo léo nhằm tạo lại sự liên tục giữa các xương con."
+  },
+  {
+   "id": "s61",
+   "en": "The concepts of total ossicular replacement prosthesis (TORP) to produce a columella from the tympanic membrane to the oval window and partial ossicular replacement prosthesis (PORP) from the stapes head to the tympanic membrane were introduced in the early 1970s.",
+   "vi": "Các khái niệm trụ dẫn thay thế toàn bộ xương con (TORP – total ossicular replacement prosthesis) tạo một trụ từ màng nhĩ đến cửa sổ bầu dục và trụ dẫn thay thế một phần xương con (PORP – partial ossicular replacement prosthesis) từ chỏm xương bàn đạp đến màng nhĩ được đưa vào đầu thập niên 1970."
+  },
+  {
+   "id": "s62",
+   "en": "David Austin, in 1971 [110], presented his classification of the anatomical defects found in the ossicular chain in 1151 consecutive ears with chronic suppurative otitis media and proposed a number of ingenious ways of sculpturing autologous or allogeneic malleus head or incus to restore ossicular continuity.",
+   "vi": "Năm 1971, David Austin [110] trình bày bảng phân loại các khiếm khuyết giải phẫu gặp ở chuỗi xương con trên 1151 tai liên tiếp bị viêm tai giữa mạn tính mủ, và đề xuất một số cách khéo léo để gọt chỏm xương búa hoặc xương đe tự thân hay đồng loại nhằm khôi phục sự liên tục của chuỗi xương con."
+  },
+  {
+   "id": "s63",
+   "en": "In conjunction with all these tympano-plastic techniques was the introduction and use of non-absorbable plastic sheeting, such as polyethylene, Teflon, and Silastic to prevent adhesions and help maintain an aerated middle ear.",
+   "vi": "Đi cùng với tất cả các kỹ thuật chỉnh hình tai giữa này là việc đưa vào và sử dụng các tấm chất dẻo không tiêu, như polyethylen, Teflon và Silastic, để ngăn dính và giúp duy trì một tai giữa được thông khí."
+  },
+  {
+   "id": "s64",
+   "en": "Absorbable substances such as Gelfoam and Gelfilm were advocated originally by Wullstein in 1960 [111].",
+   "vi": "Các chất tự tiêu như Gelfoam và Gelfilm ban đầu được Wullstein chủ trương năm 1960 [111]."
+  },
+  {
+   "id": "s65",
+   "en": "Regularly new types, and with new material, of PORP and TORP were developed.",
+   "vi": "Thường xuyên có các loại PORP và TORP mới, với vật liệu mới, được phát triển."
+  },
+  {
+   "id": "s66",
+   "en": "Until now, none of them has definitively become the standard.",
+   "vi": "Cho đến nay, chưa loại nào trở thành tiêu chuẩn một cách dứt khoát."
+  },
+  {
+   "id": "s67",
+   "en": "<b>Fig. 1.12</b> Ugo Fisch.",
+   "vi": "<b>Hình 1.12</b> Ugo Fisch."
+  },
+  {
+   "id": "s68",
+   "en": "(Reprinted with permission from Mudry A and Huber A [108])",
+   "vi": "(Reprinted with permission from Mudry A and Huber A [108])"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "vertigo",
+   "term": "vertigo",
+   "pos": "noun",
+   "ipa": "/ˈvɜːrtɪɡoʊ/",
+   "meaning_vi": "chóng mặt",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "vertigo",
+     "vi_surface": "chóng mặt"
+    }
+   ]
+  },
+  {
+   "id": "internal-auditory-canal",
+   "term": "internal auditory canal",
+   "pos": "noun phrase",
+   "ipa": "/ɪnˈtɜːrnəl ˈɔːdɪtɔːri kəˈnæl/",
+   "meaning_vi": "ống tai trong",
+   "category": "anatomy",
+   "level": 2,
+   "abbreviation": "IAC",
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "internal auditory canal",
+     "vi_surface": "ống tai trong"
+    }
+   ]
+  },
+  {
+   "id": "cerebellopontine-angle",
+   "term": "cerebellopontine angle",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛrəˌbɛloʊˈpɑːntaɪn ˈæŋɡəl/",
+   "meaning_vi": "góc cầu tiểu não",
+   "category": "anatomy",
+   "level": 2,
+   "abbreviation": "CPA",
+   "morphology": [
+    {
+     "part": "cerebell-",
+     "type": "root",
+     "meaning_vi": "tiểu não"
+    },
+    {
+     "part": "pont-",
+     "type": "root",
+     "meaning_vi": "cầu não"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "cerebellopontine angle",
+     "vi_surface": "góc cầu tiểu não"
+    }
+   ]
+  },
+  {
+   "id": "mastoid",
+   "term": "mastoid",
+   "pos": "noun",
+   "ipa": "/ˈmæstɔɪd/",
+   "meaning_vi": "xương chũm",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần xương thái dương sau tai, chứa các tế bào khí.",
+   "morphology": [
+    {
+     "part": "mast-",
+     "type": "root",
+     "meaning_vi": "vú"
+    },
+    {
+     "part": "-oid",
+     "type": "suffix",
+     "meaning_vi": "giống như"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "mastoid",
+     "vi_surface": "xương chũm"
+    },
+    {
+     "sentence_id": "s18",
+     "surface": "mastoid",
+     "vi_surface": "xương chũm"
+    },
+    {
+     "sentence_id": "s19",
+     "surface": "mastoid",
+     "vi_surface": "xương chũm"
+    }
+   ]
+  },
+  {
+   "id": "vestibule",
+   "term": "vestibule",
+   "pos": "noun",
+   "ipa": "/ˈvɛstɪbjuːl/",
+   "meaning_vi": "tiền đình",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "vestibule",
+     "vi_surface": "tiền đình"
+    },
+    {
+     "sentence_id": "s9",
+     "surface": "vestibule",
+     "vi_surface": "tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "semicircular-canal",
+   "term": "semicircular canal",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛmiˈsɜːrkjələr kəˈnæl/",
+   "meaning_vi": "ống bán khuyên",
+   "category": "anatomy",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "semi-",
+     "type": "prefix",
+     "meaning_vi": "nửa"
+    },
+    {
+     "part": "circul-",
+     "type": "root",
+     "meaning_vi": "vòng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "semicircular canal",
+     "vi_surface": "ống bán khuyên"
+    }
+   ]
+  },
+  {
+   "id": "endolymphatic-sac",
+   "term": "endolymphatic sac",
+   "pos": "noun phrase",
+   "ipa": "/ˌɛndoʊlɪmˈfætɪk sæk/",
+   "meaning_vi": "túi nội dịch",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "endo-",
+     "type": "prefix",
+     "meaning_vi": "trong"
+    },
+    {
+     "part": "lymph",
+     "type": "root",
+     "meaning_vi": "dịch"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "endolymphatic sac",
+     "vi_surface": "túi nội dịch"
+    }
+   ]
+  },
+  {
+   "id": "labyrinthectomy",
+   "term": "labyrinthectomy",
+   "pos": "noun",
+   "ipa": "/ˌlæbərɪnˈθɛktəmi/",
+   "meaning_vi": "cắt bỏ mê nhĩ",
+   "category": "procedure",
+   "level": 3,
+   "morphology": [
+    {
+     "part": "labyrinth",
+     "type": "root",
+     "meaning_vi": "mê nhĩ"
+    },
+    {
+     "part": "-ectomy",
+     "type": "suffix",
+     "meaning_vi": "cắt bỏ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s10",
+     "surface": "labyrinthectomy",
+     "vi_surface": "cắt bỏ mê nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "footplate",
+   "term": "footplate",
+   "pos": "noun",
+   "ipa": "/ˈfʊtˌpleɪt/",
+   "meaning_vi": "đế xương bàn đạp",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "footplate",
+     "vi_surface": "đế xương bàn đạp"
+    },
+    {
+     "sentence_id": "s36",
+     "surface": "footplate",
+     "vi_surface": "đế xương bàn đạp"
+    }
+   ]
+  },
+  {
+   "id": "deafness",
+   "term": "deafness",
+   "pos": "noun",
+   "ipa": "/ˈdɛfnəs/",
+   "meaning_vi": "điếc",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "deafness",
+     "vi_surface": "điếc"
+    }
+   ]
+  },
+  {
+   "id": "microscope",
+   "term": "microscope",
+   "pos": "noun",
+   "ipa": "/ˈmaɪkrəskoʊp/",
+   "meaning_vi": "kính hiển vi",
+   "category": "instrument",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "micro-",
+     "type": "prefix",
+     "meaning_vi": "nhỏ"
+    },
+    {
+     "part": "-scope",
+     "type": "suffix",
+     "meaning_vi": "dụng cụ quan sát"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s14",
+     "surface": "Microscope",
+     "vi_surface": "kính hiển vi"
+    }
+   ]
+  },
+  {
+   "id": "otology",
+   "term": "otology",
+   "pos": "noun",
+   "ipa": "/oʊˈtɑːlədʒi/",
+   "meaning_vi": "tai học",
+   "category": "academic",
+   "level": 1,
+   "definition_vi": "Chuyên ngành nghiên cứu và điều trị bệnh tai.",
+   "morphology": [
+    {
+     "part": "ot(o)-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-logy",
+     "type": "suffix",
+     "meaning_vi": "môn học"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s15",
+     "surface": "otology",
+     "vi_surface": "phẫu thuật tai"
+    },
+    {
+     "sentence_id": "s22",
+     "surface": "otology",
+     "vi_surface": "phẫu thuật tai"
+    }
+   ]
+  },
+  {
+   "id": "neurotology",
+   "term": "neurotology",
+   "pos": "noun",
+   "ipa": "/ˌnʊroʊˈtɑːlədʒi/",
+   "meaning_vi": "thần kinh tai",
+   "category": "academic",
+   "level": 2,
+   "definition_vi": "Chuyên ngành về bệnh tai trong, dây VIII và nền sọ bên.",
+   "morphology": [
+    {
+     "part": "neur(o)-",
+     "type": "root",
+     "meaning_vi": "thần kinh"
+    },
+    {
+     "part": "ot(o)-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-logy",
+     "type": "suffix",
+     "meaning_vi": "môn học"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s15",
+     "surface": "neurotology",
+     "vi_surface": "thần kinh tai"
+    },
+    {
+     "sentence_id": "s22",
+     "surface": "neurotology",
+     "vi_surface": "thần kinh tai"
+    }
+   ]
+  },
+  {
+   "id": "operating-microscope",
+   "term": "operating microscope",
+   "pos": "noun phrase",
+   "ipa": "/ˈɑːpəreɪtɪŋ ˈmaɪkrəskoʊp/",
+   "meaning_vi": "kính hiển vi phẫu thuật",
+   "category": "instrument",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "micro-",
+     "type": "prefix",
+     "meaning_vi": "nhỏ"
+    },
+    {
+     "part": "-scope",
+     "type": "suffix",
+     "meaning_vi": "dụng cụ quan sát"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s15",
+     "surface": "operating microscope",
+     "vi_surface": "kính hiển vi phẫu thuật"
+    }
+   ]
+  },
+  {
+   "id": "mastoidectomy",
+   "term": "mastoidectomy",
+   "pos": "noun",
+   "ipa": "/ˌmæstɔɪˈdɛktəmi/",
+   "meaning_vi": "khoét chũm",
+   "category": "procedure",
+   "level": 2,
+   "definition_vi": "Phẫu thuật khoan mở các tế bào khí xương chũm.",
+   "morphology": [
+    {
+     "part": "mastoid",
+     "type": "root",
+     "meaning_vi": "xương chũm"
+    },
+    {
+     "part": "-ectomy",
+     "type": "suffix",
+     "meaning_vi": "cắt bỏ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s21",
+     "surface": "mastoidectomy",
+     "vi_surface": "khoét chũm"
+    }
+   ]
+  },
+  {
+   "id": "tympanoplasty",
+   "term": "tympanoplasty",
+   "pos": "noun",
+   "ipa": "/ˈtɪmpənoʊˌplæsti/",
+   "meaning_vi": "chỉnh hình tai giữa",
+   "category": "procedure",
+   "level": 2,
+   "definition_vi": "Phẫu thuật tái tạo màng nhĩ và hệ truyền âm tai giữa.",
+   "morphology": [
+    {
+     "part": "tympan(o)-",
+     "type": "root",
+     "meaning_vi": "màng nhĩ, hòm nhĩ"
+    },
+    {
+     "part": "-plasty",
+     "type": "suffix",
+     "meaning_vi": "tạo hình"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s26",
+     "surface": "Tympanoplasties",
+     "vi_surface": "Chỉnh hình tai giữa"
+    },
+    {
+     "sentence_id": "s30",
+     "surface": "tympanoplasty",
+     "vi_surface": "chỉnh hình tai giữa"
+    },
+    {
+     "sentence_id": "s33",
+     "surface": "tympanoplasty",
+     "vi_surface": "chỉnh hình tai giữa"
+    }
+   ]
+  },
+  {
+   "id": "ossicular-chain",
+   "term": "ossicular chain",
+   "pos": "noun phrase",
+   "ipa": "/ɑˈsɪkjələr tʃeɪn/",
+   "meaning_vi": "chuỗi xương con",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s29",
+     "surface": "ossicular chain",
+     "vi_surface": "chuỗi xương con"
+    },
+    {
+     "sentence_id": "s35",
+     "surface": "ossicular chain",
+     "vi_surface": "chuỗi xương con"
+    },
+    {
+     "sentence_id": "s52",
+     "surface": "ossicular chain",
+     "vi_surface": "chuỗi xương con"
+    }
+   ]
+  },
+  {
+   "id": "fenestration",
+   "term": "fenestration",
+   "pos": "noun",
+   "ipa": "/ˌfɛnəˈstreɪʃən/",
+   "meaning_vi": "mở cửa sổ",
+   "category": "procedure",
+   "level": 3,
+   "definition_vi": "Tạo cửa sổ mới trên ống bán khuyên ngang để điều trị xốp xơ tai (nay không còn dùng).",
+   "morphology": [
+    {
+     "part": "fenestr-",
+     "type": "root",
+     "meaning_vi": "cửa sổ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s29",
+     "surface": "fenestration",
+     "vi_surface": "mở cửa sổ"
+    },
+    {
+     "sentence_id": "s37",
+     "surface": "fenestration",
+     "vi_surface": "mở cửa sổ"
+    }
+   ]
+  },
+  {
+   "id": "suppuration",
+   "term": "suppuration",
+   "pos": "noun",
+   "ipa": "/ˌsʌpjəˈreɪʃən/",
+   "meaning_vi": "mưng mủ",
+   "category": "sign",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "sub-",
+     "type": "prefix",
+     "meaning_vi": "dưới"
+    },
+    {
+     "part": "pur",
+     "type": "root",
+     "meaning_vi": "mủ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s18",
+     "surface": "suppuration"
+    },
+    {
+     "sentence_id": "s31",
+     "surface": "suppuration",
+     "vi_surface": "chảy mủ"
+    }
+   ]
+  },
+  {
+   "id": "graft",
+   "term": "graft",
+   "pos": "noun",
+   "ipa": "/ɡræft/",
+   "meaning_vi": "mảnh ghép",
+   "category": "procedure",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s33",
+     "surface": "grafts",
+     "vi_surface": "mảnh ghép"
+    },
+    {
+     "sentence_id": "s35",
+     "surface": "grafts",
+     "vi_surface": "mảnh ghép"
+    },
+    {
+     "sentence_id": "s36",
+     "surface": "graft",
+     "vi_surface": "mảnh ghép"
+    }
+   ]
+  },
+  {
+   "id": "tympanic-membrane",
+   "term": "tympanic membrane",
+   "pos": "noun phrase",
+   "ipa": "/tɪmˈpænɪk ˈmɛmbreɪn/",
+   "meaning_vi": "màng nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "TM",
+   "morphology": [
+    {
+     "part": "tympan(o)-",
+     "type": "root",
+     "meaning_vi": "trống, màng nhĩ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s35",
+     "surface": "tympanic membrane",
+     "vi_surface": "màng nhĩ"
+    },
+    {
+     "sentence_id": "s40",
+     "surface": "tympanic membrane",
+     "vi_surface": "màng nhĩ"
+    },
+    {
+     "sentence_id": "s50",
+     "surface": "tympanic membrane",
+     "vi_surface": "Màng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "tympanic-cavity",
+   "term": "tympanic cavity",
+   "pos": "noun phrase",
+   "ipa": "/tɪmˈpænɪk ˈkævəti/",
+   "meaning_vi": "hòm nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s35",
+     "surface": "tympanic cavity",
+     "vi_surface": "hòm nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "stapes",
+   "term": "stapes",
+   "pos": "noun",
+   "ipa": "/ˈsteɪpiːz/",
+   "meaning_vi": "xương bàn đạp",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s37",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    },
+    {
+     "sentence_id": "s61",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    }
+   ]
+  },
+  {
+   "id": "otosclerosis",
+   "term": "otosclerosis",
+   "pos": "noun",
+   "ipa": "/ˌoʊtoʊskləˈroʊsɪs/",
+   "meaning_vi": "xốp xơ tai",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Bệnh loạn sản xương bao tai, thường gây cố định xương bàn đạp.",
+   "morphology": [
+    {
+     "part": "ot(o)-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "scler-",
+     "type": "root",
+     "meaning_vi": "cứng"
+    },
+    {
+     "part": "-osis",
+     "type": "suffix",
+     "meaning_vi": "tình trạng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s37",
+     "surface": "otosclerosis",
+     "vi_surface": "xốp xơ tai"
+    }
+   ]
+  },
+  {
+   "id": "autologous",
+   "term": "autologous",
+   "pos": "adjective",
+   "ipa": "/ɔːˈtɑːləɡəs/",
+   "meaning_vi": "tự thân",
+   "category": "academic",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "auto-",
+     "type": "prefix",
+     "meaning_vi": "tự thân"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s42",
+     "surface": "autologous",
+     "vi_surface": "tự thân"
+    },
+    {
+     "sentence_id": "s44",
+     "surface": "autologous",
+     "vi_surface": "tự thân"
+    },
+    {
+     "sentence_id": "s62",
+     "surface": "autologous",
+     "vi_surface": "tự thân"
+    }
+   ]
+  },
+  {
+   "id": "temporalis-fascia",
+   "term": "temporalis fascia",
+   "pos": "noun phrase",
+   "ipa": "/ˌtɛmpəˈreɪlɪs ˈfæʃə/",
+   "meaning_vi": "cân cơ thái dương",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s43",
+     "surface": "temporalis fascia",
+     "vi_surface": "cân cơ thái dương"
+    },
+    {
+     "sentence_id": "s47",
+     "surface": "temporalis fascia",
+     "vi_surface": "cân cơ thái dương"
+    },
+    {
+     "sentence_id": "s48",
+     "surface": "temporalis fascia",
+     "vi_surface": "cân cơ thái dương"
+    }
+   ]
+  },
+  {
+   "id": "perichondrium",
+   "term": "perichondrium",
+   "pos": "noun",
+   "ipa": "/ˌpɛrɪˈkɑːndriəm/",
+   "meaning_vi": "màng sụn",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "peri-",
+     "type": "prefix",
+     "meaning_vi": "quanh"
+    },
+    {
+     "part": "chondr-",
+     "type": "root",
+     "meaning_vi": "sụn"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s46",
+     "surface": "perichondrium",
+     "vi_surface": "màng sụn"
+    },
+    {
+     "sentence_id": "s48",
+     "surface": "perichondrium",
+     "vi_surface": "màng sụn"
+    }
+   ]
+  },
+  {
+   "id": "homograft",
+   "term": "homograft",
+   "pos": "noun",
+   "ipa": "/ˈhoʊmoʊˌɡræft/",
+   "meaning_vi": "ghép đồng loại",
+   "category": "procedure",
+   "level": 3,
+   "morphology": [
+    {
+     "part": "homo-",
+     "type": "prefix",
+     "meaning_vi": "cùng loại"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s48",
+     "surface": "Homograft",
+     "vi_surface": "ghép đồng loại"
+    },
+    {
+     "sentence_id": "s50",
+     "surface": "homograft",
+     "vi_surface": "ghép đồng loại"
+    },
+    {
+     "sentence_id": "s54",
+     "surface": "homograft"
+    }
+   ]
+  },
+  {
+   "id": "ossicle",
+   "term": "ossicle",
+   "pos": "noun",
+   "ipa": "/ˈɑːsɪkəl/",
+   "meaning_vi": "xương con",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Ba xương nhỏ của tai giữa: búa, đe, bàn đạp.",
+   "morphology": [
+    {
+     "part": "oss-",
+     "type": "root",
+     "meaning_vi": "xương"
+    },
+    {
+     "part": "-icle",
+     "type": "suffix",
+     "meaning_vi": "nhỏ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s50",
+     "surface": "ossicles",
+     "vi_surface": "xương con"
+    },
+    {
+     "sentence_id": "s54",
+     "surface": "ossicles",
+     "vi_surface": "xương con"
+    },
+    {
+     "sentence_id": "s56",
+     "surface": "ossicles",
+     "vi_surface": "xương con"
+    }
+   ]
+  },
+  {
+   "id": "prosthesis",
+   "term": "prosthesis",
+   "pos": "noun",
+   "ipa": "/prɑːsˈθiːsɪs/",
+   "meaning_vi": "trụ dẫn",
+   "category": "instrument",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s61",
+     "surface": "prosthesis",
+     "vi_surface": "trụ dẫn"
+    }
+   ]
+  },
+  {
+   "id": "malleus",
+   "term": "malleus",
+   "pos": "noun",
+   "ipa": "/ˈmæliəs/",
+   "meaning_vi": "xương búa",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s62",
+     "surface": "malleus",
+     "vi_surface": "xương búa"
+    }
+   ]
+  },
+  {
+   "id": "incus",
+   "term": "incus",
+   "pos": "noun",
+   "ipa": "/ˈɪŋkəs/",
+   "meaning_vi": "xương đe",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s62",
+     "surface": "incus",
+     "vi_surface": "xương đe"
+    }
+   ]
+  }
+ ]
+}

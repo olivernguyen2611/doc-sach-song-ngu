@@ -1,0 +1,143 @@
+# Từ vựng chủ (master) cho Surgery of the Ear 7e – dùng chung mọi bài.
+# term | pos | ipa | nghĩa VI (dạng đầu = meaning_vi; các dạng sau "/" chỉ để dò vi_surface) | category | level | viết tắt | cấu tạo (phần:loại:nghĩa; ...) | định nghĩa ngắn
+# loại: p=prefix r=root s=suffix. Đổi nghĩa ở đây rồi xuất lại = cập nhật mọi bài.
+
+## Ch.1 – phẫu thuật tai
+otology | noun | /oʊˈtɑːlədʒi/ | tai học/phẫu thuật tai | academic | 1 | | ot(o)-:r:tai; -logy:s:môn học | Chuyên ngành nghiên cứu và điều trị bệnh tai.
+neurotology | noun | /ˌnʊroʊˈtɑːlədʒi/ | thần kinh tai | academic | 2 | | neur(o)-:r:thần kinh; ot(o)-:r:tai; -logy:s:môn học | Chuyên ngành về bệnh tai trong, dây VIII và nền sọ bên.
+otologist | noun | /oʊˈtɑːlədʒɪst/ | bác sĩ tai học/phẫu thuật viên tai/nhà tai học | academic | 1 | | ot(o)-:r:tai; -logist:s:người chuyên về |
+mastoidectomy | noun | /ˌmæstɔɪˈdɛktəmi/ | khoét chũm | procedure | 2 | | mastoid:r:xương chũm; -ectomy:s:cắt bỏ | Phẫu thuật khoan mở các tế bào khí xương chũm.
+radical mastoidectomy | noun phrase | /ˈrædɪkəl ˌmæstɔɪˈdɛktəmi/ | khoét chũm tiệt căn | procedure | 2 | | | Khoét chũm lấy bỏ thành sau ống tai, hợp nhất hòm nhĩ, thượng nhĩ và sào bào thành một hốc.
+mastoid | noun | /ˈmæstɔɪd/ | xương chũm/chũm | anatomy | 1 | | mast-:r:vú; -oid:s:giống như | Phần xương thái dương sau tai, chứa các tế bào khí.
+mastoid antrum | noun phrase | /ˈmæstɔɪd ˈæntrəm/ | sào bào chũm/sào bào | anatomy | 2 | | | Tế bào khí lớn nhất của xương chũm, thông với thượng nhĩ.
+mastoiditis | noun | /ˌmæstɔɪˈdaɪtɪs/ | viêm xương chũm | disease | 1 | | mastoid:r:xương chũm; -itis:s:viêm |
+attic | noun | /ˈætɪk/ | thượng nhĩ | anatomy | 2 | | | Phần trên của hòm nhĩ, chứa chỏm xương búa và thân xương đe.
+cholesteatoma | noun | /koʊˌlɛstiəˈtoʊmə/ | cholesteatoma | disease | 2 | | chole-:r:mật; steat-:r:mỡ; -oma:s:khối u | Khối biểu mô sừng hóa phát triển trong tai giữa, phá hủy xương.
+suppuration | noun | /ˌsʌpjəˈreɪʃən/ | mưng mủ/chảy mủ | sign | 2 | | sub-:p:dưới; pur:r:mủ |
+otorrhea | noun | /ˌoʊtəˈriːə/ | chảy mủ tai/chảy dịch tai | symptom | 1 | | ot(o)-:r:tai; -rrhea:s:chảy |
+meatoplasty | noun | /miˈætəˌplæsti/ | tạo hình cửa tai | procedure | 3 | | meat(us):r:ống, lỗ; -plasty:s:tạo hình |
+postauricular incision | noun phrase | /ˌpoʊstɔːˈrɪkjələr ɪnˈsɪʒən/ | đường rạch sau tai | procedure | 2 | | post-:p:sau; auricul-:r:vành tai |
+endaural | adjective | /ɛnˈdɔːrəl/ | trong tai/đường trong tai | procedure | 3 | | end(o)-:p:trong; aur-:r:tai |
+fistula | noun | /ˈfɪstʃələ/ | lỗ rò/đường rò | sign | 1 | | |
+ossicle | noun | /ˈɑːsɪkəl/ | xương con | anatomy | 1 | | oss-:r:xương; -icle:s:nhỏ | Ba xương nhỏ của tai giữa: búa, đe, bàn đạp.
+ossicular chain | noun phrase | /ɑˈsɪkjələr tʃeɪn/ | chuỗi xương con | anatomy | 1 | | |
+malleus | noun | /ˈmæliəs/ | xương búa | anatomy | 1 | | |
+incus | noun | /ˈɪŋkəs/ | xương đe | anatomy | 1 | | |
+stapes | noun | /ˈsteɪpiːz/ | xương bàn đạp | anatomy | 1 | | |
+footplate | noun | /ˈfʊtˌpleɪt/ | đế xương bàn đạp/đế | anatomy | 2 | | |
+tympanic membrane | noun phrase | /tɪmˈpænɪk ˈmɛmbreɪn/ | màng nhĩ | anatomy | 1 | TM | tympan(o)-:r:trống, màng nhĩ |
+perforation | noun | /ˌpɜːrfəˈreɪʃən/ | lỗ thủng/thủng | sign | 1 | | per-:p:xuyên qua; for-:r:khoan |
+myringoplasty | noun | /mɪˈrɪŋɡəˌplæsti/ | vá màng nhĩ | procedure | 2 | | myring(o)-:r:màng nhĩ; -plasty:s:tạo hình |
+tympanoplasty | noun | /ˈtɪmpənoʊˌplæsti/ | chỉnh hình tai giữa | procedure | 2 | | tympan(o)-:r:màng nhĩ, hòm nhĩ; -plasty:s:tạo hình | Phẫu thuật tái tạo màng nhĩ và hệ truyền âm tai giữa.
+graft | noun | /ɡræft/ | mảnh ghép/ghép | procedure | 1 | | |
+temporalis fascia | noun phrase | /ˌtɛmpəˈreɪlɪs ˈfæʃə/ | cân cơ thái dương | anatomy | 2 | | |
+perichondrium | noun | /ˌpɛrɪˈkɑːndriəm/ | màng sụn | anatomy | 2 | | peri-:p:quanh; chondr-:r:sụn |
+homograft | noun | /ˈhoʊmoʊˌɡræft/ | ghép đồng loại/mảnh ghép đồng loại | procedure | 3 | | homo-:p:cùng loại |
+autologous | adjective | /ɔːˈtɑːləɡəs/ | tự thân | academic | 2 | | auto-:p:tự thân |
+prosthesis | noun | /prɑːsˈθiːsɪs/ | trụ dẫn/bộ phận giả | instrument | 2 | | |
+stapes mobilization | noun phrase | /ˈsteɪpiːz ˌmoʊbələˈzeɪʃən/ | di động hóa xương bàn đạp | procedure | 2 | | |
+stapedectomy | noun | /ˌsteɪpəˈdɛktəmi/ | cắt bỏ xương bàn đạp | procedure | 2 | | staped-:r:xương bàn đạp; -ectomy:s:cắt bỏ |
+stapedotomy | noun | /ˌsteɪpəˈdɑːtəmi/ | mở lỗ đế xương bàn đạp | procedure | 3 | | staped-:r:xương bàn đạp; -tomy:s:rạch, mở |
+ankylosis | noun | /ˌæŋkəˈloʊsɪs/ | cứng khớp/dính khớp | sign | 2 | | ankyl-:r:cong, dính; -osis:s:tình trạng |
+otosclerosis | noun | /ˌoʊtoʊskləˈroʊsɪs/ | xốp xơ tai | disease | 2 | | ot(o)-:r:tai; scler-:r:cứng; -osis:s:tình trạng | Bệnh loạn sản xương bao tai, thường gây cố định xương bàn đạp.
+conductive hearing loss | noun phrase | /kənˈdʌktɪv ˈhɪrɪŋ lɔːs/ | nghe kém dẫn truyền | symptom | 1 | | |
+deafness | noun | /ˈdɛfnəs/ | điếc | symptom | 1 | | |
+fenestration | noun | /ˌfɛnəˈstreɪʃən/ | mở cửa sổ | procedure | 3 | | fenestr-:r:cửa sổ | Tạo cửa sổ mới trên ống bán khuyên ngang để điều trị xốp xơ tai (nay không còn dùng).
+semicircular canal | noun phrase | /ˌsɛmiˈsɜːrkjələr kəˈnæl/ | ống bán khuyên | anatomy | 1 | | semi-:p:nửa; circul-:r:vòng |
+labyrinth | noun | /ˈlæbərɪnθ/ | mê nhĩ | anatomy | 1 | | | Tai trong, gồm ốc tai và hệ tiền đình.
+labyrinthectomy | noun | /ˌlæbərɪnˈθɛktəmi/ | cắt bỏ mê nhĩ | procedure | 3 | | labyrinth:r:mê nhĩ; -ectomy:s:cắt bỏ |
+vertigo | noun | /ˈvɜːrtɪɡoʊ/ | chóng mặt | symptom | 1 | | |
+endolymphatic sac | noun phrase | /ˌɛndoʊlɪmˈfætɪk sæk/ | túi nội dịch | anatomy | 2 | | endo-:p:trong; lymph:r:dịch |
+brain abscess | noun phrase | /breɪn ˈæbsɛs/ | áp xe não | disease | 1 | | |
+abscess | noun | /ˈæbsɛs/ | áp xe/ổ áp xe | disease | 1 | | |
+sinus thrombosis | noun phrase | /ˈsaɪnəs θrɑːmˈboʊsɪs/ | huyết khối xoang | disease | 2 | | thromb-:r:cục máu đông; -osis:s:tình trạng |
+meningitis | noun | /ˌmɛnɪnˈdʒaɪtɪs/ | viêm màng não | disease | 1 | | mening-:r:màng não; -itis:s:viêm |
+middle cranial fossa | noun phrase | /ˈmɪdəl ˈkreɪniəl ˈfɑːsə/ | hố sọ giữa | anatomy | 2 | MCF | |
+vestibular schwannoma | noun phrase | /vɛˈstɪbjələr ʃwɑːˈnoʊmə/ | u bao sợi thần kinh tiền đình | disease | 2 | | schwann:r:tế bào Schwann; -oma:s:khối u |
+acoustic neuroma | noun phrase | /əˈkuːstɪk nʊˈroʊmə/ | u dây thần kinh thính giác | disease | 2 | | neur-:r:thần kinh; -oma:s:khối u |
+cerebellopontine angle | noun phrase | /ˌsɛrəˌbɛloʊˈpɑːntaɪn ˈæŋɡəl/ | góc cầu tiểu não | anatomy | 2 | CPA | cerebell-:r:tiểu não; pont-:r:cầu não |
+internal auditory canal | noun phrase | /ɪnˈtɜːrnəl ˈɔːdɪtɔːri kəˈnæl/ | ống tai trong | anatomy | 2 | IAC | |
+internal auditory meatus | noun phrase | /ɪnˈtɜːrnəl ˈɔːdɪtɔːri miˈeɪtəs/ | ống tai trong | anatomy | 2 | | |
+translabyrinthine approach | noun phrase | /ˌtrænzlæbəˈrɪnθaɪn əˈproʊtʃ/ | đường xuyên mê nhĩ | procedure | 3 | | trans-:p:xuyên qua |
+suboccipital | adjective | /ˌsʌbɑːkˈsɪpɪtəl/ | dưới chẩm | anatomy | 2 | | sub-:p:dưới; occipit-:r:chẩm |
+facial nerve | noun phrase | /ˈfeɪʃəl nɜːrv/ | dây thần kinh mặt | anatomy | 1 | CN VII | |
+cochlear implant | noun phrase | /ˈkoʊkliər ˈɪmplænt/ | ốc tai điện tử/cấy ốc tai điện tử | instrument | 1 | CI | |
+cochlea | noun | /ˈkoʊkliə/ | ốc tai | anatomy | 1 | | | Phần tai trong hình xoắn ốc, chứa cơ quan thính giác.
+electrode | noun | /ɪˈlɛktroʊd/ | điện cực | instrument | 1 | | |
+operating microscope | noun phrase | /ˈɑːpəreɪtɪŋ ˈmaɪkrəskoʊp/ | kính hiển vi phẫu thuật | instrument | 1 | | micro-:p:nhỏ; -scope:s:dụng cụ quan sát |
+microscope | noun | /ˈmaɪkrəskoʊp/ | kính hiển vi | instrument | 1 | | micro-:p:nhỏ; -scope:s:dụng cụ quan sát |
+endoscope | noun | /ˈɛndəˌskoʊp/ | ống nội soi/nội soi | instrument | 1 | | endo-:p:trong; -scope:s:dụng cụ quan sát |
+computed tomography | noun phrase | /kəmˈpjuːtɪd təˈmɑːɡrəfi/ | chụp cắt lớp vi tính | investigation | 1 | CT | tomo-:r:lát cắt; -graphy:s:ghi hình |
+morbidity | noun | /mɔːrˈbɪdəti/ | biến chứng/bệnh suất | academic | 2 | | |
+mortality | noun | /mɔːrˈtæləti/ | tử vong/tỷ lệ tử vong | academic | 1 | | |
+indication | noun | /ˌɪndɪˈkeɪʃən/ | chỉ định | academic | 1 | | |
+postoperative | adjective | /poʊstˈɑːpərətɪv/ | hậu phẫu/sau mổ | academic | 1 | | post-:p:sau |
+chronic otitis media | noun phrase | /ˈkrɑːnɪk oʊˈtaɪtɪs ˈmiːdiə/ | viêm tai giữa mạn tính | disease | 1 | COM | ot-:r:tai; -itis:s:viêm |
+
+## Ch.2 – phôi thai học
+embryology | noun | /ˌɛmbriˈɑːlədʒi/ | phôi thai học | academic | 1 | | embryo:r:phôi; -logy:s:môn học |
+gestation | noun | /dʒɛˈsteɪʃən/ | thai kỳ/tuần thai/thai | physiology | 1 | | |
+auricle | noun | /ˈɔːrɪkəl/ | vành tai | anatomy | 1 | | auri-:r:tai; -cle:s:nhỏ |
+branchial arch | noun phrase | /ˈbræŋkiəl ɑːrtʃ/ | cung mang | anatomy | 2 | | branchi-:r:mang (cá) | Các cung trung mô ở vùng cổ phôi, tạo nên nhiều cấu trúc đầu cổ.
+branchial cleft | noun phrase | /ˈbræŋkiəl klɛft/ | khe mang | anatomy | 2 | | |
+pharyngeal pouch | noun phrase | /fəˈrɪndʒiəl paʊtʃ/ | túi hầu | anatomy | 2 | | |
+hillocks of His | noun phrase | /ˈhɪləks əv hɪs/ | gò His | anatomy | 3 | | | Sáu gò mô quanh khe mang thứ nhất, hợp lại tạo thành vành tai.
+tragus | noun | /ˈtreɪɡəs/ | bình tai | anatomy | 1 | | |
+helix | noun | /ˈhiːlɪks/ | luân | anatomy | 1 | | |
+antihelix | noun | /ˌæntiˈhiːlɪks/ | đối luân | anatomy | 2 | | anti-:p:đối diện |
+concha | noun | /ˈkɑːŋkə/ | xoăn tai | anatomy | 2 | | |
+microtia | noun | /maɪˈkroʊʃiə/ | tật tai nhỏ | disease | 2 | | micr(o)-:p:nhỏ; ot-:r:tai |
+anotia | noun | /eɪˈnoʊʃiə/ | không có vành tai | disease | 3 | | a(n)-:p:không; ot-:r:tai |
+atresia | noun | /əˈtriːʒə/ | teo tịt | disease | 2 | | a-:p:không; tres-:r:lỗ |
+stenosis | noun | /stəˈnoʊsɪs/ | hẹp | sign | 1 | | sten-:r:hẹp; -osis:s:tình trạng |
+external auditory canal | noun phrase | /ɪkˈstɜːrnəl ˈɔːdɪtɔːri kəˈnæl/ | ống tai ngoài | anatomy | 1 | EAC | |
+ectoderm | noun | /ˈɛktəˌdɜːrm/ | ngoại bì | anatomy | 2 | | ecto-:p:ngoài; derm:r:lớp, da |
+endoderm | noun | /ˈɛndəˌdɜːrm/ | nội bì | anatomy | 2 | | endo-:p:trong; derm:r:lớp, da |
+mesenchyme | noun | /ˈmɛzənˌkaɪm/ | trung mô | anatomy | 2 | | mes(o)-:p:giữa |
+neural crest | noun phrase | /ˈnʊrəl krɛst/ | mào thần kinh | anatomy | 2 | | |
+tympanic ring | noun phrase | /tɪmˈpænɪk rɪŋ/ | vòng nhĩ | anatomy | 2 | | |
+ossification | noun | /ˌɑːsɪfɪˈkeɪʃən/ | cốt hóa | physiology | 2 | | oss-:r:xương; -fication:s:sự tạo thành |
+tympanic cavity | noun phrase | /tɪmˈpænɪk ˈkævəti/ | hòm nhĩ | anatomy | 1 | | |
+tubotympanic recess | noun phrase | /ˌtuːboʊtɪmˈpænɪk ˈriːsɛs/ | ngách vòi – nhĩ | anatomy | 3 | | tubo-:r:vòi nhĩ; tympan-:r:hòm nhĩ |
+epitympanum | noun | /ˌɛpɪˈtɪmpənəm/ | thượng nhĩ | anatomy | 2 | | epi-:p:trên; tympan-:r:hòm nhĩ |
+pneumatization | noun | /ˌnuːmətəˈzeɪʃən/ | thông bào hóa/thông bào | physiology | 3 | | pneumat-:r:khí |
+congenital | adjective | /kənˈdʒɛnɪtəl/ | bẩm sinh | academic | 1 | | con-:p:cùng; genit-:r:sinh ra |
+malformation | noun | /ˌmælfɔːrˈmeɪʃən/ | dị dạng | disease | 1 | | mal-:p:xấu, sai |
+anomaly | noun | /əˈnɑːməli/ | dị tật/bất thường | disease | 1 | | |
+tensor tympani muscle | noun phrase | /ˈtɛnsər ˈtɪmpəni ˈmʌsəl/ | cơ căng màng nhĩ | anatomy | 2 | | |
+stapedius muscle | noun phrase | /stəˈpiːdiəs ˈmʌsəl/ | cơ bàn đạp | anatomy | 2 | | |
+trigeminal nerve | noun phrase | /traɪˈdʒɛmɪnəl nɜːrv/ | dây thần kinh sinh ba | anatomy | 1 | CN V | tri-:p:ba; gemin-:r:sinh đôi |
+annular ligament | noun phrase | /ˈænjələr ˈlɪɡəmənt/ | dây chằng vòng | anatomy | 2 | | annul-:r:vòng |
+otic capsule | noun phrase | /ˈoʊtɪk ˈkæpsəl/ | bao tai | anatomy | 2 | | ot-:r:tai |
+otic placode | noun phrase | /ˈoʊtɪk ˈplækoʊd/ | tấm tai | anatomy | 3 | | |
+otocyst | noun | /ˈoʊtəˌsɪst/ | túi tai | anatomy | 3 | | ot(o)-:r:tai; cyst:r:túi |
+utricle | noun | /ˈjuːtrɪkəl/ | soan nang | anatomy | 2 | | |
+saccule | noun | /ˈsækjuːl/ | cầu nang | anatomy | 2 | | sacc-:r:túi; -ule:s:nhỏ |
+vestibule | noun | /ˈvɛstɪbjuːl/ | tiền đình | anatomy | 1 | | |
+membranous labyrinth | noun phrase | /ˈmɛmbrənəs ˈlæbərɪnθ/ | mê nhĩ màng | anatomy | 2 | | |
+osseous labyrinth | noun phrase | /ˈɑːsiəs ˈlæbərɪnθ/ | mê nhĩ xương | anatomy | 2 | | oss-:r:xương |
+endolymphatic duct | noun phrase | /ˌɛndoʊlɪmˈfætɪk dʌkt/ | ống nội dịch | anatomy | 2 | | |
+aplasia | noun | /əˈpleɪʒə/ | bất sản | disease | 2 | | a-:p:không; -plasia:s:sự tạo thành |
+dysplasia | noun | /dɪsˈpleɪʒə/ | loạn sản | disease | 2 | | dys-:p:bất thường; -plasia:s:sự tạo thành |
+incomplete partition | noun phrase | /ˌɪnkəmˈpliːt pɑːrˈtɪʃən/ | phân vách không hoàn toàn | disease | 3 | IP | |
+common cavity | noun phrase | /ˈkɑːmən ˈkævəti/ | hốc chung | disease | 3 | | |
+Mondini deformity | noun phrase | /mɑːnˈdiːni dɪˈfɔːrməti/ | dị dạng Mondini | disease | 3 | | |
+Michel's deformity | noun phrase | /mɪˈʃɛlz dɪˈfɔːrməti/ | dị dạng Michel | disease | 3 | | |
+fallopian canal | noun phrase | /fəˈloʊpiən kəˈnæl/ | ống Fallope | anatomy | 2 | | | Ống xương trong xương thái dương mà dây thần kinh mặt đi qua.
+geniculate ganglion | noun phrase | /dʒəˈnɪkjələt ˈɡæŋɡliən/ | hạch gối | anatomy | 2 | | genicul-:r:gối |
+greater superficial petrosal nerve | noun phrase | /ˈɡreɪtər ˌsuːpərˈfɪʃəl pəˈtroʊsəl nɜːrv/ | dây thần kinh đá nông lớn | anatomy | 3 | GSPN | petr-:r:đá |
+chorda tympani | noun phrase | /ˈkɔːrdə ˈtɪmpəni/ | dây thừng nhĩ | anatomy | 2 | | |
+dehiscence | noun | /dɪˈhɪsəns/ | hở (vỏ xương)/khuyết hở | sign | 2 | | |
+stylomastoid foramen | noun phrase | /ˌstaɪloʊˈmæstɔɪd fəˈreɪmən/ | lỗ trâm chũm | anatomy | 2 | | |
+vestibulocochlear nerve | noun phrase | /vɛˌstɪbjəloʊˈkoʊkliər nɜːrv/ | dây thần kinh tiền đình – ốc tai | anatomy | 2 | CN VIII | |
+glossopharyngeal nerve | noun phrase | /ˌɡlɑːsoʊfəˈrɪndʒiəl nɜːrv/ | dây thần kinh thiệt hầu | anatomy | 2 | CN IX | gloss(o)-:r:lưỡi; pharyng-:r:hầu |
+Jacobson's nerve | noun phrase | /ˈdʒeɪkəbsənz nɜːrv/ | dây thần kinh Jacobson | anatomy | 3 | | |
+innervation | noun | /ˌɪnərˈveɪʃən/ | chi phối thần kinh/chi phối | physiology | 2 | | in-:p:vào trong; nerv-:r:thần kinh |
+stapedial artery | noun phrase | /stəˈpiːdiəl ˈɑːrtəri/ | động mạch bàn đạp | anatomy | 3 | | |
+internal carotid artery | noun phrase | /ɪnˈtɜːrnəl kəˈrɑːtɪd ˈɑːrtəri/ | động mạch cảnh trong | anatomy | 1 | ICA | |
+middle meningeal artery | noun phrase | /ˈmɪdəl məˈnɪndʒiəl ˈɑːrtəri/ | động mạch màng não giữa | anatomy | 2 | MMA | |
+foramen spinosum | noun phrase | /fəˈreɪmən spaɪˈnoʊsəm/ | lỗ gai | anatomy | 2 | | |
+aberrant | adjective | /æˈbɛrənt/ | lạc chỗ/lệch lạc/bất thường | academic | 2 | | ab-:p:rời xa; err-:r:đi lạc |
+pulsatile tinnitus | noun phrase | /ˈpʌlsətaɪl ˈtɪnɪtəs/ | ù tai theo nhịp mạch | symptom | 2 | | |
+rudimentary | adjective | /ˌruːdɪˈmɛntəri/ | thô sơ | academic | 2 | | |
+ventral | adjective | /ˈvɛntrəl/ | bụng/phía bụng | anatomy | 2 | | ventr-:r:bụng |

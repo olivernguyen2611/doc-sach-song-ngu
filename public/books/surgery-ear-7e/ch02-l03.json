@@ -1,0 +1,2097 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch02",
+ "lesson_id": "ch02-l03",
+ "title_en": "Development of the Facial Nerve",
+ "title_vi": "Sự phát triển của dây thần kinh mặt",
+ "specialty": "ent",
+ "source": {
+  "pages": "20-23"
+ },
+ "created_at": "2026-12-21",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "20"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s4",
+    "s5",
+    "s6"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s21"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "page_marker",
+   "page": "21"
+  },
+  {
+   "id": "b10",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s33"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s34",
+    "s35",
+    "s36",
+    "s37"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s38",
+    "s39",
+    "s40"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "figure",
+   "image": "images/ch02-l03-fig1.webp",
+   "alt_vi": "Hình 2.4 Sự phát triển phôi thai của động mạch cảnh trong. (a) Động mạch chủ lưng và bụng (DA và VA) được nối với nhau b",
+   "caption_sentence_ids": [
+    "s41",
+    "s42",
+    "s43",
+    "s44",
+    "s45",
+    "s46",
+    "s47",
+    "s48",
+    "s49",
+    "s50",
+    "s51",
+    "s52",
+    "s53"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "page_marker",
+   "page": "22"
+  },
+  {
+   "id": "b15",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s54",
+    "s55",
+    "s56",
+    "s57",
+    "s58",
+    "s59",
+    "s60",
+    "s61",
+    "s62"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s63"
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "figure",
+   "image": "images/ch02-l03-fig2.webp",
+   "alt_vi": "Hình 2.5 Minh họa nguồn cấp máu cho tai giữa. Tai giữa được cấp máu bởi (1) động mạch nhĩ trước (ATA), tách từ động mạch",
+   "caption_sentence_ids": [
+    "s64",
+    "s65",
+    "s66"
+   ]
+  },
+  {
+   "id": "b18",
+   "type": "page_marker",
+   "page": "23"
+  },
+  {
+   "id": "b19",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s67",
+    "s68"
+   ]
+  },
+  {
+   "id": "b20",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s69",
+    "s70",
+    "s71",
+    "s72",
+    "s73"
+   ]
+  },
+  {
+   "id": "b21",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s74"
+   ]
+  },
+  {
+   "id": "b22",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s75",
+    "s76",
+    "s77"
+   ]
+  },
+  {
+   "id": "b23",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s78"
+   ]
+  },
+  {
+   "id": "b24",
+   "type": "references",
+   "items": [
+    {
+     "sentence_ids": [
+      "s79"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s80"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s81"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s82"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s83"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s84"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s85"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s86"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s87"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s88"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s89"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s90"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s91"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s92"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s93"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s94"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s95"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s96"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s97"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s98"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s99"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s100"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s101"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s102"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s103"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s104"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s105"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s106"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s107"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s108"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s109"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s110"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s111"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s112"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s113"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s114"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s115"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s116"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s117"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s118"
+     ]
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Development of the Facial Nerve",
+   "vi": "Sự phát triển của dây thần kinh mặt"
+  },
+  {
+   "id": "s2",
+   "en": "The facial nerve is developmentally derived from the second branchial arch and provides motor innervation to the muscles of facial expression, stylohyoid, posterior belly of the digastric, and stapedius, as well as sensory innervation to the anterior two-thirds of the tongue for taste sensation via special visceral afferent fibers of the chorda tympani nerve.",
+   "vi": "Về phát triển, dây thần kinh mặt có nguồn gốc từ cung mang thứ hai; nó chi phối vận động cho các cơ biểu cảm mặt, cơ trâm móng, bụng sau cơ hai bụng và cơ bàn đạp, cũng như chi phối cảm giác vị giác cho hai phần ba trước lưỡi qua các sợi hướng tâm tạng đặc biệt của dây thừng nhĩ."
+  },
+  {
+   "id": "s3",
+   "en": "The course of the facial nerve is complex, and understanding the development of the intratemporal portion can be beneficial for the neurotologic surgeon to identify anatomic variations.",
+   "vi": "Đường đi của dây thần kinh mặt rất phức tạp, và hiểu biết về sự phát triển của đoạn trong xương thái dương có thể giúp phẫu thuật viên thần kinh tai nhận diện các biến thể giải phẫu."
+  },
+  {
+   "id": "s4",
+   "en": "Facial nerve development starts as the facioacoustic primordium during the third week of gestation and divides into cranial nerves VII and VIII by 5 weeks. During the fourth week, the chorda tympani nerve enters the mandibular arch and terminates near the mandibular nerve to become the lingual nerve and supply taste sensation to the anterior twothirds of the tongue.",
+   "vi": "Sự phát triển của dây thần kinh mặt bắt đầu dưới dạng mầm mặt – thính trong tuần thai thứ ba và phân chia thành các dây thần kinh sọ VII và VIII vào tuần thứ 5. Trong tuần thứ tư, dây thừng nhĩ đi vào cung hàm dưới và tận cùng gần dây thần kinh hàm dưới để trở thành dây thần kinh lưỡi và mang cảm giác vị giác cho hai phần ba trước lưỡi."
+  },
+  {
+   "id": "s5",
+   "en": "In the sixth week, the greater superficial petrosal nerve develops from the ventral surface of the geniculate ganglion.",
+   "vi": "Trong tuần thứ sáu, dây thần kinh đá nông lớn phát triển từ mặt bụng của hạch gối."
+  },
+  {
+   "id": "s6",
+   "en": "The nerve to stapedius subsequently develops during the seventh week [26].",
+   "vi": "Dây thần kinh cơ bàn đạp sau đó phát triển trong tuần thứ bảy [26]."
+  },
+  {
+   "id": "s7",
+   "en": "The fallopian canal is a bony canal through which the facial nerve traverses within the temporal bone.",
+   "vi": "Ống Fallope (fallopian canal) là một ống xương mà dây thần kinh mặt đi qua trong xương thái dương."
+  },
+  {
+   "id": "s8",
+   "en": "It begins proximally at the meatal foramen in the internal auditory canal and ends distally at the stylomastoid foramen.",
+   "vi": "Ống bắt đầu ở đầu gần tại lỗ ống tai trong (meatal foramen) và kết thúc ở đầu xa tại lỗ trâm chũm."
+  },
+  {
+   "id": "s9",
+   "en": "It is composed of three distinct segments: (1) labyrinthine, (2) tympanic, and (3) mastoid.",
+   "vi": "Ống gồm ba đoạn riêng biệt: (1) đoạn mê nhĩ, (2) đoạn nhĩ và (3) đoạn chũm."
+  },
+  {
+   "id": "s10",
+   "en": "Between each segment is a genu, with the first developing from the nerve being pushed forward by the developing otic capsule.",
+   "vi": "Giữa mỗi đoạn là một khuỷu (genu); khuỷu thứ nhất phát triển do dây thần kinh bị bao tai đang phát triển đẩy ra trước."
+  },
+  {
+   "id": "s11",
+   "en": "During the tenth week, the facial nerve forms a second genu in the middle ear.",
+   "vi": "Trong tuần thứ mười, dây thần kinh mặt tạo khuỷu thứ hai trong tai giữa."
+  },
+  {
+   "id": "s12",
+   "en": "The distal portion of the nerve continues inferiorly from the second genu, and the distal or mastoid segment is more anteriorly positioned than seen in adults.",
+   "vi": "Phần xa của dây thần kinh tiếp tục đi xuống dưới từ khuỷu thứ hai, và đoạn xa hay đoạn chũm nằm ra trước nhiều hơn so với ở người lớn."
+  },
+  {
+   "id": "s13",
+   "en": "The fallopian canal first develops as a sulcus within the cartilaginous otic capsule and passes posteriorly from the geniculate ganglion, lying superior to the developing stapes, and turns inferiorly near the developing round window.",
+   "vi": "Ống Fallope đầu tiên phát triển dưới dạng một rãnh trong bao tai bằng sụn và đi ra sau từ hạch gối, nằm trên xương bàn đạp đang phát triển, rồi quặt xuống dưới gần cửa sổ tròn đang phát triển."
+  },
+  {
+   "id": "s14",
+   "en": "Ossification begins by the sixteenth week and is partially complete by the twenty-sixth week gestation.",
+   "vi": "Quá trình cốt hóa bắt đầu vào tuần thứ mười sáu và hoàn tất một phần vào tuần thai thứ hai mươi sáu."
+  },
+  {
+   "id": "s15",
+   "en": "During this time, the nerve is pulled posteriorly by the developing tympanic ring.",
+   "vi": "Trong thời gian này, dây thần kinh bị vòng nhĩ đang phát triển kéo ra sau."
+  },
+  {
+   "id": "s16",
+   "en": "Aberrant development may result in abnormal positioning or variations of the facial nerve and fallopian canal.",
+   "vi": "Phát triển lệch lạc có thể dẫn đến vị trí bất thường hoặc biến thể của dây thần kinh mặt và ống Fallope."
+  },
+  {
+   "id": "s17",
+   "en": "Congenital malformations of the outer and middle ear are commonly associated with anterior and lateral displacement of the nerve, and in as many as 50% of atretic ears, the facial nerve can be abnormal [27].",
+   "vi": "Dị tật bẩm sinh tai ngoài và tai giữa thường đi kèm dây thần kinh di lệch ra trước và ra ngoài, và có tới 50% tai teo tịt có dây thần kinh mặt bất thường [27]."
+  },
+  {
+   "id": "s18",
+   "en": "Given the close association of the facial nerve and otic capsule during development, anterior displacement of the nerve can result in the inability of the developing stapes to meet the otic capsule, leading to a rudimentary stapes formation [28].",
+   "vi": "Do dây thần kinh mặt và bao tai liên quan chặt chẽ trong quá trình phát triển, dây thần kinh di lệch ra trước có thể khiến xương bàn đạp đang phát triển không tiếp xúc được với bao tai, dẫn đến hình thành xương bàn đạp thô sơ [28]."
+  },
+  {
+   "id": "s19",
+   "en": "Similarly, although the embryologic mechanism is unknown, the facial nerve may also bifurcate around the stapes [29].",
+   "vi": "Tương tự, dù chưa rõ cơ chế phôi thai, dây thần kinh mặt cũng có thể chia đôi quanh xương bàn đạp [29]."
+  },
+  {
+   "id": "s20",
+   "en": "In perhaps the most clinically relevant variant, the tympanic segment of the nerve can be dehiscent in up to 55% of cases [30], which may be due to failure of fusion of two ossification centers within the middle ear.",
+   "vi": "Ở biến thể có lẽ quan trọng nhất về lâm sàng, đoạn nhĩ của dây thần kinh có thể bị hở xương ở tới 55% trường hợp [30], có thể do hai trung tâm cốt hóa trong tai giữa không hợp nhất."
+  },
+  {
+   "id": "s21",
+   "en": "Development of Sensory Nerves of the Ear",
+   "vi": "Sự phát triển của các dây thần kinh cảm giác của tai"
+  },
+  {
+   "id": "s22",
+   "en": "Sensory innervation to the eustachian tube, middle ear, and medial aspect of the tympanic membrane is supplied by Jacobson’s nerve, which is a branch of the glossopharyngeal nerve.",
+   "vi": "Chi phối cảm giác cho vòi nhĩ, tai giữa và mặt trong màng nhĩ do dây thần kinh Jacobson đảm nhận, là một nhánh của dây thần kinh thiệt hầu."
+  },
+  {
+   "id": "s23",
+   "en": "During development, this is formed from a ventral offshoot of the geniculate ganglion that reaches the glossopharyngeal ganglion during the seventh to eighth weeks.",
+   "vi": "Trong quá trình phát triển, dây này được hình thành từ một nhánh bụng của hạch gối, nhánh này đến hạch thiệt hầu trong tuần thứ bảy đến thứ tám."
+  },
+  {
+   "id": "s24",
+   "en": "Clinically, this forms the tympanic plexus along the cochlear promontory, which can be the site of origin for glomus tympanicum tumors arising from paraganglion cells.",
+   "vi": "Về lâm sàng, dây này tạo nên đám rối nhĩ dọc theo ụ nhô ốc tai, có thể là nơi khởi phát của u cuộn nhĩ (glomus tympanicum) phát sinh từ các tế bào cận hạch."
+  },
+  {
+   "id": "s25",
+   "en": "By 13 weeks, communicating branches fuse from the dorsomedial aspect of the facial nerve to the superior ganglia of the vagus and glossopharyngeal nerves, forming Arnold’s nerve (auricular branch of vagus), which traverses the tympanomastoid fissure to supply sensation to the posterior aspect of the external auditory canal.",
+   "vi": "Đến tuần thứ 13, các nhánh nối hợp nhất từ mặt lưng – trong của dây thần kinh mặt với hạch trên của dây thần kinh lang thang và thiệt hầu, tạo thành dây thần kinh Arnold (nhánh tai của dây X), đi qua khe nhĩ – chũm để chi phối cảm giác cho mặt sau ống tai ngoài."
+  },
+  {
+   "id": "s26",
+   "en": "The nervus intermedius, a sensory branch of the facial nerve, travels between the main trunk and vestibulocochlear nerve and joins the motor root at the geniculate ganglion, additionally supplying sensation to the posterior aspect of the external auditory canal.",
+   "vi": "Dây thần kinh trung gian (nervus intermedius), một nhánh cảm giác của dây thần kinh mặt, đi giữa thân chính và dây thần kinh tiền đình – ốc tai và nhập vào rễ vận động tại hạch gối, cũng chi phối cảm giác cho mặt sau ống tai ngoài."
+  },
+  {
+   "id": "s27",
+   "en": "Decreased sensation in this region, referred to as the Hitselberger’s sign, has been associated with pathology of the cerebellopontine angle, including vestibular schwannomas [31].",
+   "vi": "Giảm cảm giác ở vùng này, được gọi là dấu hiệu Hitselberger, có liên quan với bệnh lý góc cầu tiểu não, kể cả u bao sợi thần kinh tiền đình [31]."
+  },
+  {
+   "id": "s28",
+   "en": "Lateral to the external auditory meatus, the concha is also supplied by the nervus intermedius and Arnold’s nerve.",
+   "vi": "Ở phía ngoài lỗ ống tai ngoài, xoăn tai cũng được dây thần kinh trung gian và dây thần kinh Arnold chi phối."
+  },
+  {
+   "id": "s29",
+   "en": "The anterior aspect of the external auditory canal, tragus, and superior helix are supplied by the auriculotemporal nerve, which is a sensory branch of the mandibular division of the trigeminal nerve.",
+   "vi": "Mặt trước ống tai ngoài, bình tai và luân trên được chi phối bởi dây thần kinh tai – thái dương, là một nhánh cảm giác của nhánh hàm dưới dây thần kinh sinh ba."
+  },
+  {
+   "id": "s30",
+   "en": "Neural development of the auriculotemporal nerve is intimately associated with the middle meningeal artery, as two roots of the mandibular nerve course around the artery.",
+   "vi": "Sự phát triển thần kinh của dây tai – thái dương liên quan mật thiết với động mạch màng não giữa, vì hai rễ của dây thần kinh hàm dưới đi vòng quanh động mạch này."
+  },
+  {
+   "id": "s31",
+   "en": "These roots subsequently join deep to the lateral pterygoid muscle and then travel between the neck of the mandible and sphenomandibular ligament, where the nerve divides to form auricular and temporal components.",
+   "vi": "Các rễ này sau đó hợp lại ở sâu dưới cơ chân bướm ngoài rồi đi giữa cổ xương hàm dưới và dây chằng bướm – hàm dưới, nơi dây thần kinh chia ra để tạo thành các nhánh tai và thái dương."
+  },
+  {
+   "id": "s32",
+   "en": "Nerve trunks of the cervical plexus form during the fourth week of gestation, and the second and third cervical nerves form the great auricular nerve to supply sensation to the lobule, antihelix, and helix.",
+   "vi": "Các thân thần kinh của đám rối cổ hình thành trong tuần thai thứ tư, và các dây thần kinh cổ thứ hai và thứ ba tạo nên dây thần kinh tai lớn, chi phối cảm giác cho dái tai, đối luân và luân."
+  },
+  {
+   "id": "s33",
+   "en": "Development of Arterial Supply to the Temporal Bone and Ear",
+   "vi": "Sự phát triển của nguồn cấp máu cho xương thái dương và tai"
+  },
+  {
+   "id": "s34",
+   "en": "The embryologic development of the vascular system begins at approximately 3 weeks as the primitive heart becomes recognizable.",
+   "vi": "Sự phát triển phôi thai của hệ mạch máu bắt đầu vào khoảng tuần thứ 3 khi tim nguyên thủy trở nên nhận biết được."
+  },
+  {
+   "id": "s35",
+   "en": "Six aortic arches subsequently develop during the third and fourth week.",
+   "vi": "Sáu cung động mạch chủ sau đó phát triển trong tuần thứ ba và thứ tư."
+  },
+  {
+   "id": "s36",
+   "en": "The first arch (mandibular artery) generally involutes around 4 weeks, and the second arch (hyostapedial artery) later in development.",
+   "vi": "Cung thứ nhất (động mạch hàm dưới) thường thoái triển vào khoảng tuần thứ 4, và cung thứ hai (động mạch móng – bàn đạp) thoái triển muộn hơn."
+  },
+  {
+   "id": "s37",
+   "en": "The third arch becomes the internal carotid artery, the fourth arch becomes the aortic arch on the left and brachiocephalic artery on the right, the fifth arch completely involutes, and the sixth arch becomes the pulmonary arteries.",
+   "vi": "Cung thứ ba trở thành động mạch cảnh trong, cung thứ tư trở thành cung động mạch chủ ở bên trái và động mạch thân cánh tay đầu ở bên phải, cung thứ năm thoái triển hoàn toàn, và cung thứ sáu trở thành các động mạch phổi."
+  },
+  {
+   "id": "s38",
+   "en": "Development of the internal carotid artery is illustrated in Fig. 2.4.",
+   "vi": "Sự phát triển của động mạch cảnh trong được minh họa ở Hình 2.4."
+  },
+  {
+   "id": "s39",
+   "en": "The role of the mandibular artery is unclear [33], but some suggest that it is a precursor to the Vidian artery in the adult [34].",
+   "vi": "Vai trò của động mạch hàm dưới chưa rõ [33], nhưng một số tác giả cho rằng nó là tiền thân của động mạch Vidian ở người lớn [34]."
+  },
+  {
+   "id": "s40",
+   "en": "The hyoid artery elongates rapidly between the seventh and nineteenth weeks and gives rise to the stapedial artery after passing through the developing stapes, and it is important for the ultimate development of dural, facial, and orbital arteries.",
+   "vi": "Động mạch móng dài ra nhanh chóng trong khoảng tuần thứ bảy đến tuần thứ mười chín và tạo ra động mạch bàn đạp sau khi đi qua xương bàn đạp đang phát triển; nó quan trọng cho sự phát triển sau cùng của các động mạch màng cứng, mặt và ổ mắt."
+  },
+  {
+   "id": "s41",
+   "en": "<b>Fig. 2.4</b> Embryologic development of the internal carotid artery.",
+   "vi": "<b>Hình 2.4</b> Sự phát triển phôi thai của động mạch cảnh trong."
+  },
+  {
+   "id": "s42",
+   "en": "(<b>a</b>) The dorsal and ventral aorta (DA and VA) are linked by three aortic arches (I–III AA).",
+   "vi": "(<b>a</b>) Động mạch chủ lưng và bụng (DA và VA) được nối với nhau bởi ba cung động mạch chủ (I–III AA)."
+  },
+  {
+   "id": "s43",
+   "en": "(<b>b</b>) The hypoglossal artery (HypA) and proatlantal artery (PA) ultimately contribute to the formation of external carotid artery (ECA) branches.",
+   "vi": "(<b>b</b>) Động mạch hạ thiệt (HypA) và động mạch trước đốt đội (PA) cuối cùng góp phần tạo nên các nhánh của động mạch cảnh ngoài (ECA)."
+  },
+  {
+   "id": "s44",
+   "en": "The VA regresses while the DA forms embryonic arteries, (<b>c</b>) which later develop into 7 segments of the internal carotid artery.",
+   "vi": "VA thoái triển trong khi DA tạo nên các động mạch phôi thai, (<b>c</b>) về sau phát triển thành 7 đoạn của động mạch cảnh trong."
+  },
+  {
+   "id": "s45",
+   "en": "The <i>cervical segment</i> (1) derives from III AA.",
+   "vi": "<i>Đoạn cổ</i> (1) bắt nguồn từ III AA."
+  },
+  {
+   "id": "s46",
+   "en": "The <i>ascend-ing intrapetrous segment</i> (2) derives from the DA, II AA, and III AA.",
+   "vi": "<i>Đoạn lên trong xương đá</i> (2) bắt nguồn từ DA, II AA và III AA."
+  },
+  {
+   "id": "s47",
+   "en": "The <i>horizontal petrous segment</i> (3) is divided by the hyoid artery (HA), which is the dorsal remnant of II AA.",
+   "vi": "<i>Đoạn ngang xương đá</i> (3) bị phân chia bởi động mạch móng (HA), là phần lưng còn lại của II AA."
+  },
+  {
+   "id": "s48",
+   "en": "The <i>intracavernous ascending segment</i> (4), which is divided by the mandibular artery (MA, remnant of I AA), derives from the dorsal remnant of I AA and primitive maxillary artery (PMA), connecting the left and right dorsal aorta (DAl and DAr).",
+   "vi": "<i>Đoạn lên trong xoang hang</i> (4), bị phân chia bởi động mạch hàm dưới (MA, phần còn lại của I AA), bắt nguồn từ phần lưng còn lại của I AA và động mạch hàm trên nguyên thủy (PMA), nối động mạch chủ lưng trái và phải (DAl và DAr)."
+  },
+  {
+   "id": "s49",
+   "en": "The trigeminal artery (TA) is a branch of this segment and serves as a primitive connection between the cavernous internal carotid artery and basilar artery (BA).",
+   "vi": "Động mạch sinh ba (TA) là một nhánh của đoạn này và là đường nối nguyên thủy giữa động mạch cảnh trong đoạn xoang hang và động mạch thân nền (BA)."
+  },
+  {
+   "id": "s50",
+   "en": "The <i>horizontal intracavernous segment</i> (5) traverses from the PMA to the primitive dorsal ophthalmic artery (PDOA).",
+   "vi": "<i>Đoạn ngang trong xoang hang</i> (5) đi từ PMA đến động mạch mắt lưng nguyên thủy (PDOA)."
+  },
+  {
+   "id": "s51",
+   "en": "The <i>clinoid segment</i> (6) traverses between the PDOA and primitive ventral ophthalmic artery (PVOA).",
+   "vi": "<i>Đoạn mỏm yên</i> (6) đi giữa PDOA và động mạch mắt bụng nguyên thủy (PVOA)."
+  },
+  {
+   "id": "s52",
+   "en": "Lastly, the <i>terminal segment</i> (7) traverses between the PVOA and primitive internal carotid artery bifurcation into the anterior cerebral artery (ACA) and posterior communicating artery (PComA).",
+   "vi": "Cuối cùng, <i>đoạn tận</i> (7) đi giữa PVOA và chỗ chia đôi nguyên thủy của động mạch cảnh trong thành động mạch não trước (ACA) và động mạch thông sau (PComA)."
+  },
+  {
+   "id": "s53",
+   "en": "(Adapted from Bonasia S and Robert T [32])",
+   "vi": "(Phỏng theo Bonasia S và Robert T [32])"
+  },
+  {
+   "id": "s54",
+   "en": "The stapedial artery branches to form the supraorbital and maxillomandibular arteries.",
+   "vi": "Động mạch bàn đạp phân nhánh tạo thành động mạch trên ổ mắt và động mạch hàm trên – hàm dưới."
+  },
+  {
+   "id": "s55",
+   "en": "The supraorbital artery follows the ophthalmic root of the trigeminal nerve to allow for development of orbital branches and the middle meningeal artery.",
+   "vi": "Động mạch trên ổ mắt đi theo rễ mắt của dây thần kinh sinh ba để tạo nên các nhánh ổ mắt và động mạch màng não giữa."
+  },
+  {
+   "id": "s56",
+   "en": "The maxillomandibular artery exits the cranial cavity through the foramen spinosum.",
+   "vi": "Động mạch hàm trên – hàm dưới ra khỏi hộp sọ qua lỗ gai."
+  },
+  {
+   "id": "s57",
+   "en": "Around the eighth week, the maxillomandibular and supraorbital arteries are annexed by the ventral pharyngeal and ophthalmic artery, respectively.",
+   "vi": "Vào khoảng tuần thứ tám, động mạch hàm trên – hàm dưới và động mạch trên ổ mắt lần lượt bị động mạch hầu bụng và động mạch mắt sáp nhập."
+  },
+  {
+   "id": "s58",
+   "en": "This results in the adult configuration of the middle meningeal artery arising from the internal maxillary artery with backflow and regression of the stapedial artery proximal to the stapes, which becomes the superior tympanic branch of the middle meningeal artery.",
+   "vi": "Điều này tạo nên cấu hình người lớn, trong đó động mạch màng não giữa xuất phát từ động mạch hàm trong, với dòng chảy ngược và thoái triển của đoạn động mạch bàn đạp ở gần xương bàn đạp, đoạn này trở thành nhánh nhĩ trên của động mạch màng não giữa."
+  },
+  {
+   "id": "s59",
+   "en": "When the proximal portion of the maxillomandibular artery regresses instead of the proximal stapedial artery, this results in an absent or reduced size of the foramen spinosum.",
+   "vi": "Khi đoạn gần của động mạch hàm trên – hàm dưới thoái triển thay vì đoạn gần của động mạch bàn đạp, kết quả là lỗ gai không có hoặc nhỏ đi."
+  },
+  {
+   "id": "s60",
+   "en": "In this scenario of a persistent stapedial artery, the middle meningeal artery arises from the stapedial artery instead of the internal maxillary artery.",
+   "vi": "Trong tình huống tồn tại động mạch bàn đạp này, động mạch màng não giữa xuất phát từ động mạch bàn đạp thay vì từ động mạch hàm trong."
+  },
+  {
+   "id": "s61",
+   "en": "Persistent stapedial arteries can present with conductive hearing loss, pulsatile tinnitus, or can be incidentally found during middle ear surgery.",
+   "vi": "Động mạch bàn đạp tồn tại có thể biểu hiện bằng nghe kém dẫn truyền, ù tai theo nhịp mạch, hoặc được phát hiện tình cờ khi phẫu thuật tai giữa."
+  },
+  {
+   "id": "s62",
+   "en": "There is some concern regarding cauterization of the vessel due to the risk of hearing loss, facial palsy, and hemiplegia [35], but some have reported successful ablation without sequelae [36, 37].",
+   "vi": "Có một số lo ngại về việc đốt mạch máu này do nguy cơ nghe kém, liệt mặt và liệt nửa người [35], nhưng một số tác giả đã báo cáo hủy mạch thành công không để lại di chứng [36, 37]."
+  },
+  {
+   "id": "s63",
+   "en": "The adult vasculature of the middle ear is ultimately supplied by the carotico-tympanic artery (branch of the petrous internal carotid artery and remnant of the embryologic hyostapedial artery), the superior tympanic artery (branch of the middle meningeal artery), inferior tympanic artery (branch of the ascending pharyngeal artery), anterior tympanic artery (branch from either the internal maxillary, superficial temporal, or external carotid artery), and stylomastoid artery (branch of the external carotid or occipital artery) (Fig. 2.5).",
+   "vi": "Hệ mạch máu tai giữa ở người lớn cuối cùng được cấp bởi động mạch cảnh – nhĩ (nhánh của động mạch cảnh trong đoạn xương đá và là phần còn lại của động mạch móng – bàn đạp phôi thai), động mạch nhĩ trên (nhánh của động mạch màng não giữa), động mạch nhĩ dưới (nhánh của động mạch hầu lên), động mạch nhĩ trước (nhánh của động mạch hàm trong, động mạch thái dương nông hoặc động mạch cảnh ngoài) và động mạch trâm chũm (nhánh của động mạch cảnh ngoài hoặc động mạch chẩm) (Hình 2.5)."
+  },
+  {
+   "id": "s64",
+   "en": "<b>Fig. 2.5</b> Illustration of arterial supply to the middle ear.",
+   "vi": "<b>Hình 2.5</b> Minh họa nguồn cấp máu cho tai giữa."
+  },
+  {
+   "id": "s65",
+   "en": "The middle ear is supplied by the (1) anterior tympanic artery (ATA), which branches from the internal maxillary artery (IMA) after it bifurcates from the superficial temporal artery (STA); (2) superior tympanic artery (SupTA) that branches from the petrous branch (PB) of the middle meningeal artery (MMA) and courses with the greater superficial petrosal nerve (GSPN); (3) stylomastoid artery (SMA), which either branches from the posterior auricular artery (PAA) or occipital artery (OccA) and enters the fallopian canal with the facial nerve (CN VII); (4) inferior tympanic artery (ITA), which is a branch of the anterior division of the ascending pharyngeal artery (APhA) and enters the tympanic cavity through Jacobson’s canal to form anterior (<b>a</b>), middle (<b>b</b>), and posterior branches; and (5) carotico-tympanic artery (CTA), which originates from the petrous internal carotid artery (ICA).",
+   "vi": "Tai giữa được cấp máu bởi (1) động mạch nhĩ trước (ATA), tách từ động mạch hàm trong (IMA) sau khi động mạch này chia đôi với động mạch thái dương nông (STA); (2) động mạch nhĩ trên (SupTA), tách từ nhánh đá (PB) của động mạch màng não giữa (MMA) và đi cùng dây thần kinh đá nông lớn (GSPN); (3) động mạch trâm chũm (SMA), tách từ động mạch tai sau (PAA) hoặc động mạch chẩm (OccA) và đi vào ống Fallope cùng dây thần kinh mặt (CN VII); (4) động mạch nhĩ dưới (ITA), là một nhánh của nhánh trước động mạch hầu lên (APhA) và đi vào hòm nhĩ qua ống Jacobson để tạo nên các nhánh trước (<b>a</b>), giữa (<b>b</b>) và sau; và (5) động mạch cảnh – nhĩ (CTA), xuất phát từ động mạch cảnh trong đoạn xương đá (ICA)."
+  },
+  {
+   "id": "s66",
+   "en": "(Adapted from Bonasia S and Robert T [32])",
+   "vi": "(Phỏng theo Bonasia S và Robert T [32])"
+  },
+  {
+   "id": "s67",
+   "en": "<b>Fig. 2.6</b> (<b>a</b>) Coronal and (<b>b</b>) Axial computed tomography images of a left ear with an aberrant carotid artery (yellow arrow) abutting the malleus and the tympanic membrane.",
+   "vi": "<b>Hình 2.6</b> Hình ảnh chụp cắt lớp vi tính (<b>a</b>) mặt phẳng đứng ngang và (<b>b</b>) mặt phẳng ngang của tai trái có động mạch cảnh lạc chỗ (mũi tên vàng) tựa vào xương búa và màng nhĩ."
+  },
+  {
+   "id": "s68",
+   "en": "(Courtesy of Alex D. Sweeney, MD)",
+   "vi": "(Courtesy of Alex D. Sweeney, MD)"
+  },
+  {
+   "id": "s69",
+   "en": "An aberrant carotid artery results from agenesis of the cervical internal carotid artery (third aortic arch).",
+   "vi": "Động mạch cảnh lạc chỗ là hậu quả của sự bất sản đoạn cổ động mạch cảnh trong (cung động mạch chủ thứ ba)."
+  },
+  {
+   "id": "s70",
+   "en": "This can result in a hypertrophic inferior tympanic artery that branches from the ascending pharyngeal artery and travels through an enlarged inferior tympanic (Jacobson’s) canal into the middle ear space.",
+   "vi": "Điều này có thể dẫn đến phì đại động mạch nhĩ dưới, tách từ động mạch hầu lên và đi qua ống nhĩ dưới (ống Jacobson) giãn rộng vào khoang tai giữa."
+  },
+  {
+   "id": "s71",
+   "en": "This forms an anastomosis with the caroticotympanic artery to supply the distal internal carotid artery flow [38].",
+   "vi": "Động mạch này tạo một vòng nối với động mạch cảnh – nhĩ để cấp dòng máu cho đoạn xa của động mạch cảnh trong [38]."
+  },
+  {
+   "id": "s72",
+   "en": "An aberrant carotid can often be asymptomatic but can also present with hearing loss or pulsatile tinnitus [39].",
+   "vi": "Động mạch cảnh lạc chỗ thường không có triệu chứng nhưng cũng có thể biểu hiện bằng nghe kém hoặc ù tai theo nhịp mạch [39]."
+  },
+  {
+   "id": "s73",
+   "en": "Diagnosis is made with computed tomography, which will show enhancement within the hypotympanum, an absent bone plate between the internal carotid artery and middle ear, and/or absence of the carotid canal (Fig. 2.6) [40].",
+   "vi": "Chẩn đoán bằng chụp cắt lớp vi tính, cho thấy hình ảnh ngấm thuốc trong hạ nhĩ, không có mảnh xương giữa động mạch cảnh trong và tai giữa, và/hoặc không có ống động mạch cảnh (Hình 2.6) [40]."
+  },
+  {
+   "id": "s74",
+   "en": "Conclusions",
+   "vi": "Kết luận"
+  },
+  {
+   "id": "s75",
+   "en": "An understanding of temporal bone embryology provides critically important context for pathophysiology of the ear.",
+   "vi": "Hiểu biết về phôi thai học xương thái dương cung cấp bối cảnh cực kỳ quan trọng cho sinh lý bệnh của tai."
+  },
+  {
+   "id": "s76",
+   "en": "Structural deformities are not uncommon, and in some cases can lie insidiously until discovered later in life.",
+   "vi": "Các biến dạng cấu trúc không hiếm gặp, và trong một số trường hợp có thể âm thầm tồn tại cho đến khi được phát hiện muộn trong đời."
+  },
+  {
+   "id": "s77",
+   "en": "In such cases, as well as cases seen in the pediatric population, the difference between a good and bad outcome could potentially be rooted in the application of embryologic knowledge to clinical practice.",
+   "vi": "Trong những trường hợp như vậy, cũng như ở người bệnh nhi, sự khác biệt giữa kết quả tốt và xấu có thể bắt nguồn từ việc áp dụng kiến thức phôi thai học vào thực hành lâm sàng."
+  },
+  {
+   "id": "s78",
+   "en": "References",
+   "vi": "Tài liệu tham khảo"
+  },
+  {
+   "id": "s79",
+   "en": "Sulik KK, Cotanche DA. Embryology of the ear. In: Toriello HV, Reardon W, Gorlin RJ, editors. Hereditary hearing loss and its syndromes. Oxford University Press; 2004.",
+   "vi": "Sulik KK, Cotanche DA. Embryology of the ear. In: Toriello HV, Reardon W, Gorlin RJ, editors. Hereditary hearing loss and its syndromes. Oxford University Press; 2004.",
+   "no_translate": true
+  },
+  {
+   "id": "s80",
+   "en": "Levine H. Cutaneous carcinoma of the head and neck: management of massive and previously uncontrolled lesions. Laryngoscope. 1983;93(1):87–105.",
+   "vi": "Levine H. Cutaneous carcinoma of the head and neck: management of massive and previously uncontrolled lesions. Laryngoscope. 1983;93(1):87–105.",
+   "no_translate": true
+  },
+  {
+   "id": "s81",
+   "en": "Purkait R. Progression of growth in the external ear from birth to maturity: a 2-year follow-up study in India. Aesth Plast Surg. 2013;37(3):605–16. https://doi.org/10.1007/ s00266-013-0097-1.",
+   "vi": "Purkait R. Progression of growth in the external ear from birth to maturity: a 2-year follow-up study in India. Aesth Plast Surg. 2013;37(3):605–16. https://doi.org/10.1007/ s00266-013-0097-1.",
+   "no_translate": true
+  },
+  {
+   "id": "s82",
+   "en": "da Silva Freitas R, Sanchez ME, Manzotti MS, Baras F, Ono MC, de Oliveira e Cruz GA. Comparing cephaloauricular and scaphaconchal angles in prominent ear patients and control subjects. Aesth Plast Surg. 2008;32(4):620–3. https://doi.org/10.1007/ s00266-008-9160-8.",
+   "vi": "da Silva Freitas R, Sanchez ME, Manzotti MS, Baras F, Ono MC, de Oliveira e Cruz GA. Comparing cephaloauricular and scaphaconchal angles in prominent ear patients and control subjects. Aesth Plast Surg. 2008;32(4):620–3. https://doi.org/10.1007/ s00266-008-9160-8.",
+   "no_translate": true
+  },
+  {
+   "id": "s83",
+   "en": "Emery PJ, Salama NY. Congenital pre-auricular sinus. A study of 31 cases seen over a ten year period. Int J Pediatr Otorhinolaryngol. 1981;3(3):205–12. https://doi. org/10.1016/0165-5876(81)90004-5.",
+   "vi": "Emery PJ, Salama NY. Congenital pre-auricular sinus. A study of 31 cases seen over a ten year period. Int J Pediatr Otorhinolaryngol. 1981;3(3):205–12. https://doi. org/10.1016/0165-5876(81)90004-5.",
+   "no_translate": true
+  },
+  {
+   "id": "s84",
+   "en": "Aimi K. Role of the tympanic ring in the pathogenesis of congenital cholesteatoma. Laryngoscope. 1983;93(9):1140–6. https://doi. org/10.1288/00005537-198309000-00005.",
+   "vi": "Aimi K. Role of the tympanic ring in the pathogenesis of congenital cholesteatoma. Laryngoscope. 1983;93(9):1140–6. https://doi. org/10.1288/00005537-198309000-00005.",
+   "no_translate": true
+  },
+  {
+   "id": "s85",
+   "en": "Ikui A, Sando I, Sudo M, Fujita S. Postnatal change in angle between the tympanic annulus and surrounding structures. Computer-aided three-dimensional reconstruction study. Ann Otol Rhinol Laryngol. 1997;106(1):33–6. https://doi. org/10.1177/000348949710600106.",
+   "vi": "Ikui A, Sando I, Sudo M, Fujita S. Postnatal change in angle between the tympanic annulus and surrounding structures. Computer-aided three-dimensional reconstruction study. Ann Otol Rhinol Laryngol. 1997;106(1):33–6. https://doi. org/10.1177/000348949710600106.",
+   "no_translate": true
+  },
+  {
+   "id": "s86",
+   "en": "Peck JE. Development of hearing. Part II. Embryology. J Am Acad Audiol. 1994;5(6):359–65.",
+   "vi": "Peck JE. Development of hearing. Part II. Embryology. J Am Acad Audiol. 1994;5(6):359–65.",
+   "no_translate": true
+  },
+  {
+   "id": "s87",
+   "en": "Rubensohn G. Mastoid pneumatization in children at various ages. Acta Otolaryngol. 1965;60:11–4. https://doi. org/10.3109/00016486509126983.",
+   "vi": "Rubensohn G. Mastoid pneumatization in children at various ages. Acta Otolaryngol. 1965;60:11–4. https://doi. org/10.3109/00016486509126983.",
+   "no_translate": true
+  },
+  {
+   "id": "s88",
+   "en": "Burford CM, Mason MJ. Early development of the malleus and incus in humans. J Anat. 2016;229(6):857–70. https://doi. org/10.1111/joa.12520.",
+   "vi": "Burford CM, Mason MJ. Early development of the malleus and incus in humans. J Anat. 2016;229(6):857–70. https://doi. org/10.1111/joa.12520.",
+   "no_translate": true
+  },
+  {
+   "id": "s89",
+   "en": "Nolan J, Rivera AL. Middle ear anatomy. In: Kountakis SE, editor. Encyclopedia of otolaryngology, head and neck surgery. Springer Nature; 2013.",
+   "vi": "Nolan J, Rivera AL. Middle ear anatomy. In: Kountakis SE, editor. Encyclopedia of otolaryngology, head and neck surgery. Springer Nature; 2013.",
+   "no_translate": true
+  },
+  {
+   "id": "s90",
+   "en": "Jahrsdoerfer R. Congenital malformations of the ear. Analysis of 94 operations. Ann Otol Rhinol Laryngol. 1980;89(4 Pt 1):348–52. https://doi.org/10.1177/000348948008900410.",
+   "vi": "Jahrsdoerfer R. Congenital malformations of the ear. Analysis of 94 operations. Ann Otol Rhinol Laryngol. 1980;89(4 Pt 1):348–52. https://doi.org/10.1177/000348948008900410.",
+   "no_translate": true
+  },
+  {
+   "id": "s91",
+   "en": "Vincent R, Wegner I, Derks LS, Grolman W. Congenital ossicular chain malformations with mobile stapes in children: results in 17 cases. Laryngoscope. 2016;126(3):682–8. https://doi.org/10.1002/ lary.25351.",
+   "vi": "Vincent R, Wegner I, Derks LS, Grolman W. Congenital ossicular chain malformations with mobile stapes in children: results in 17 cases. Laryngoscope. 2016;126(3):682–8. https://doi.org/10.1002/ lary.25351.",
+   "no_translate": true
+  },
+  {
+   "id": "s92",
+   "en": "Lindsay JR, Sanders SH, Nager GT. Histopathologic observations in so-called congenital fixation of the stapedial footplate. Laryngoscope. 1960;70:1587–602. https://doi. org/10.1288/00005537-196012000-00001.",
+   "vi": "Lindsay JR, Sanders SH, Nager GT. Histopathologic observations in so-called congenital fixation of the stapedial footplate. Laryngoscope. 1960;70:1587–602. https://doi. org/10.1288/00005537-196012000-00001.",
+   "no_translate": true
+  },
+  {
+   "id": "s93",
+   "en": "Nassiri AM, Benson JC, Doerfer KW, et al. Absent pyramidal eminence and stapedial tendon associated with congenital stapes footplate fixation: intraoperative and radiographic findings. Am J Otolaryngol. 2021;42(6):103144. https://doi.org/10.1016/j. amjoto.2021.103144.",
+   "vi": "Nassiri AM, Benson JC, Doerfer KW, et al. Absent pyramidal eminence and stapedial tendon associated with congenital stapes footplate fixation: intraoperative and radiographic findings. Am J Otolaryngol. 2021;42(6):103144. https://doi.org/10.1016/j. amjoto.2021.103144.",
+   "no_translate": true
+  },
+  {
+   "id": "s94",
+   "en": "House JW, Sheehy JL, Antunez JC. Stapedectomy in children. Laryngoscope. 1980;90(11 Pt 1):1804–9. https://doi. org/10.1288/00005537-198011000-00007.",
+   "vi": "House JW, Sheehy JL, Antunez JC. Stapedectomy in children. Laryngoscope. 1980;90(11 Pt 1):1804–9. https://doi. org/10.1288/00005537-198011000-00007.",
+   "no_translate": true
+  },
+  {
+   "id": "s95",
+   "en": "De la Cruz A, Angeli S, Slattery WH. Stapedectomy in children. Otolaryngol Head Neck Surg. 1999;120(4):487–92. https://doi. org/10.1053/hn.1999.v120.a89626.",
+   "vi": "De la Cruz A, Angeli S, Slattery WH. Stapedectomy in children. Otolaryngol Head Neck Surg. 1999;120(4):487–92. https://doi. org/10.1053/hn.1999.v120.a89626.",
+   "no_translate": true
+  },
+  {
+   "id": "s96",
+   "en": "Kempfle JS, Remenschneider AK. Management of congenital conductive hearing loss. Oper Tech Otolaryngol Head Neck Surg. 2024:26–36.",
+   "vi": "Kempfle JS, Remenschneider AK. Management of congenital conductive hearing loss. Oper Tech Otolaryngol Head Neck Surg. 2024:26–36.",
+   "no_translate": true
+  },
+  {
+   "id": "s97",
+   "en": "Carlson ML, Van Abel KM, Pelosi S, et al. Outcomes comparing primary pediatric stapedectomy for congenital stapes footplate fixation and juvenile otosclerosis. Otol Neurotol. 2013;34(5):816–20. https://doi.org/10.1097/MAO.0b013e318280db7b.",
+   "vi": "Carlson ML, Van Abel KM, Pelosi S, et al. Outcomes comparing primary pediatric stapedectomy for congenital stapes footplate fixation and juvenile otosclerosis. Otol Neurotol. 2013;34(5):816–20. https://doi.org/10.1097/MAO.0b013e318280db7b.",
+   "no_translate": true
+  },
+  {
+   "id": "s98",
+   "en": "Dhanasingh A. Embryology of inner ear malformation types and its radiological relevance. In: Li Y, editor. Cochlear implantation for common cavity deformity. Springer Nature; 2022.",
+   "vi": "Dhanasingh A. Embryology of inner ear malformation types and its radiological relevance. In: Li Y, editor. Cochlear implantation for common cavity deformity. Springer Nature; 2022.",
+   "no_translate": true
+  },
+  {
+   "id": "s99",
+   "en": "Spector GJ, Lee D, Carr C, et al. Later stages of development of the periotic duct and its adjacent area in the human fetus. Laryngoscope. 1980;90(5 Pt 2):1–31. https://doi. org/10.1288/00005537-198005001-00001.",
+   "vi": "Spector GJ, Lee D, Carr C, et al. Later stages of development of the periotic duct and its adjacent area in the human fetus. Laryngoscope. 1980;90(5 Pt 2):1–31. https://doi. org/10.1288/00005537-198005001-00001.",
+   "no_translate": true
+  },
+  {
+   "id": "s100",
+   "en": "Lovin BD, Appelbaum EN, Makoshi L, Whitehead WE, Sweeney AD. Spontaneous congenital perilabyrinthine cerebrospinal fluid fistulas. Ann Otol Rhinol Laryngol. 2021;130(12):1360–8. https:// doi.org/10.1177/00034894211007242.",
+   "vi": "Lovin BD, Appelbaum EN, Makoshi L, Whitehead WE, Sweeney AD. Spontaneous congenital perilabyrinthine cerebrospinal fluid fistulas. Ann Otol Rhinol Laryngol. 2021;130(12):1360–8. https:// doi.org/10.1177/00034894211007242.",
+   "no_translate": true
+  },
+  {
+   "id": "s101",
+   "en": "Scheibe A. A case of deaf-mutism, with auditory atrophy an anomalies of development in the membranous labyrinth of both ears. Arch Otolaryngol. 1892:12–22.",
+   "vi": "Scheibe A. A case of deaf-mutism, with auditory atrophy an anomalies of development in the membranous labyrinth of both ears. Arch Otolaryngol. 1892:12–22.",
+   "no_translate": true
+  },
+  {
+   "id": "s102",
+   "en": "Sennaro lu L, Bajin MD. Classification and current management of inner ear malformations. Balkan Med J. 2017;34(5):397–411. https://doi.org/10.4274/balkanmedj.2017.0367. ğ",
+   "vi": "Sennaro lu L, Bajin MD. Classification and current management of inner ear malformations. Balkan Med J. 2017;34(5):397–411. https://doi.org/10.4274/balkanmedj.2017.0367. ğ",
+   "no_translate": true
+  },
+  {
+   "id": "s103",
+   "en": "Sanlaville D, Verloes A. CHARGE syndrome: an update. Eur J Hum Genet. 2007;15(4):389–99. https://doi.org/10.1038/ sj.ejhg.5201778.",
+   "vi": "Sanlaville D, Verloes A. CHARGE syndrome: an update. Eur J Hum Genet. 2007;15(4):389–99. https://doi.org/10.1038/ sj.ejhg.5201778.",
+   "no_translate": true
+  },
+  {
+   "id": "s104",
+   "en": "Sataloff RT. Embryology of the facial nerve and its clinical applications. Laryngoscope. 1990;100(9):969–84. https://doi. org/10.1288/00005537-199009000-00011.",
+   "vi": "Sataloff RT. Embryology of the facial nerve and its clinical applications. Laryngoscope. 1990;100(9):969–84. https://doi. org/10.1288/00005537-199009000-00011.",
+   "no_translate": true
+  },
+  {
+   "id": "s105",
+   "en": "Cressman WR, Pensak ML. Surgical aspects of congenital aural atresia. Otolaryngol Clin N Am. 1994;27(3):621–33.",
+   "vi": "Cressman WR, Pensak ML. Surgical aspects of congenital aural atresia. Otolaryngol Clin N Am. 1994;27(3):621–33.",
+   "no_translate": true
+  },
+  {
+   "id": "s106",
+   "en": "Lambert PR. Congenital absence of the oval window. Laryngoscope. 1990;100(1):37–40. https://doi. org/10.1288/00005537-199001000-00009.",
+   "vi": "Lambert PR. Congenital absence of the oval window. Laryngoscope. 1990;100(1):37–40. https://doi. org/10.1288/00005537-199001000-00009.",
+   "no_translate": true
+  },
+  {
+   "id": "s107",
+   "en": "Nager GT. Pathology of the ear and temporal bone. Philadelphia: Lippincott Williams & Wilkins; 1993. p. 147–74.",
+   "vi": "Nager GT. Pathology of the ear and temporal bone. Philadelphia: Lippincott Williams & Wilkins; 1993. p. 147–74.",
+   "no_translate": true
+  },
+  {
+   "id": "s108",
+   "en": "Baxter A. Dehiscence of the fallopian canal. An anatomical study. J Laryngol Otol. 1971;85(6):587–94. https://doi.org/10.1017/ s0022215100073849.",
+   "vi": "Baxter A. Dehiscence of the fallopian canal. An anatomical study. J Laryngol Otol. 1971;85(6):587–94. https://doi.org/10.1017/ s0022215100073849.",
+   "no_translate": true
+  },
+  {
+   "id": "s109",
+   "en": "Hitselberger WE, House WF. Acoustic neuroma diagnosis. External auditory canal hypesthesia as an early sign. Arch Otolaryngol. 1966;83(3):218–21. https://doi.org/10.1001/archo tol.1966.00760020220007.",
+   "vi": "Hitselberger WE, House WF. Acoustic neuroma diagnosis. External auditory canal hypesthesia as an early sign. Arch Otolaryngol. 1966;83(3):218–21. https://doi.org/10.1001/archo tol.1966.00760020220007.",
+   "no_translate": true
+  },
+  {
+   "id": "s110",
+   "en": "Bonasia S, Robert T. Arterial supply of the middle ear. In: Robert T, Bonasia S, Bojanowski MW, editors. Anatomy of cranial arteries, embryology and variants. Springer Nature; 2023.",
+   "vi": "Bonasia S, Robert T. Arterial supply of the middle ear. In: Robert T, Bonasia S, Bojanowski MW, editors. Anatomy of cranial arteries, embryology and variants. Springer Nature; 2023.",
+   "no_translate": true
+  },
+  {
+   "id": "s111",
+   "en": "Padget DH. The development of cranial arteries in the human embryo. Contrib Embryol. 1948:205–62.",
+   "vi": "Padget DH. The development of cranial arteries in the human embryo. Contrib Embryol. 1948:205–62.",
+   "no_translate": true
+  },
+  {
+   "id": "s112",
+   "en": "Lasjaunias P, Bereinstein A, Ter Brugge KG. Surgical neuroangiography. Berlin: Springer; 2001.",
+   "vi": "Lasjaunias P, Bereinstein A, Ter Brugge KG. Surgical neuroangiography. Berlin: Springer; 2001.",
+   "no_translate": true
+  },
+  {
+   "id": "s113",
+   "en": "Hogg ID, Stephens CB, Arnold GE. Theoretical anomalies of the stapedial artery. Ann Otol Rhinol Laryngol. 1972;81(6):860–70. https://doi.org/10.1177/000348947208100619.",
+   "vi": "Hogg ID, Stephens CB, Arnold GE. Theoretical anomalies of the stapedial artery. Ann Otol Rhinol Laryngol. 1972;81(6):860–70. https://doi.org/10.1177/000348947208100619.",
+   "no_translate": true
+  },
+  {
+   "id": "s114",
+   "en": "Govaerts PJ, Marquet TF, Cremers WR, Offeciers FE. Persistent stapedial artery: does it prevent successful surgery? Ann Otol Rhinol Laryngol. 1993;102(9):724–8. https://doi. org/10.1177/000348949310200914.",
+   "vi": "Govaerts PJ, Marquet TF, Cremers WR, Offeciers FE. Persistent stapedial artery: does it prevent successful surgery? Ann Otol Rhinol Laryngol. 1993;102(9):724–8. https://doi. org/10.1177/000348949310200914.",
+   "no_translate": true
+  },
+  {
+   "id": "s115",
+   "en": "Hitier M, Zhang M, Labrousse M, Barbier C, Patron V, Moreau S. Persistent stapedial arteries in humans: from phylogeny to surgical consequences. Surg Radiol Anat. 2013;35(10):883–91. https:// doi.org/10.1007/s00276-013-1127-z.",
+   "vi": "Hitier M, Zhang M, Labrousse M, Barbier C, Patron V, Moreau S. Persistent stapedial arteries in humans: from phylogeny to surgical consequences. Surg Radiol Anat. 2013;35(10):883–91. https:// doi.org/10.1007/s00276-013-1127-z.",
+   "no_translate": true
+  },
+  {
+   "id": "s116",
+   "en": "Lasjaunias P, Santoyo-Vazquez A. Segmental agenesis of the internal carotid artery: angiographic aspects with embryological discussion. Anat Clin. 1984;6(2):133–41. https://doi.org/10.1007/ BF01773165.",
+   "vi": "Lasjaunias P, Santoyo-Vazquez A. Segmental agenesis of the internal carotid artery: angiographic aspects with embryological discussion. Anat Clin. 1984;6(2):133–41. https://doi.org/10.1007/ BF01773165.",
+   "no_translate": true
+  },
+  {
+   "id": "s117",
+   "en": "Windfuhr JP. Aberrant internal carotid artery in the middle ear. Ann Otol Rhinol Laryngol Suppl. 2004;192:1–16. https://doi.org/10.11 77/00034894041130s301.",
+   "vi": "Windfuhr JP. Aberrant internal carotid artery in the middle ear. Ann Otol Rhinol Laryngol Suppl. 2004;192:1–16. https://doi.org/10.11 77/00034894041130s301.",
+   "no_translate": true
+  },
+  {
+   "id": "s118",
+   "en": "McElveen JT, Lo WW, el Gabri TH, Nigri P. Aberrant internal carotid artery: classic findings on computed tomography. Otolaryngol Head Neck Surg. 1986;94(5):616–21. https://doi. org/10.1177/019459988609400515.",
+   "vi": "McElveen JT, Lo WW, el Gabri TH, Nigri P. Aberrant internal carotid artery: classic findings on computed tomography. Otolaryngol Head Neck Surg. 1986;94(5):616–21. https://doi. org/10.1177/019459988609400515.",
+   "no_translate": true
+  }
+ ],
+ "vocab": [
+  {
+   "id": "facial-nerve",
+   "term": "facial nerve",
+   "pos": "noun phrase",
+   "ipa": "/ˈfeɪʃəl nɜːrv/",
+   "meaning_vi": "dây thần kinh mặt",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "CN VII",
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "Facial Nerve",
+     "vi_surface": "dây thần kinh mặt"
+    },
+    {
+     "sentence_id": "s2",
+     "surface": "facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    },
+    {
+     "sentence_id": "s3",
+     "surface": "facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    }
+   ]
+  },
+  {
+   "id": "chorda-tympani",
+   "term": "chorda tympani",
+   "pos": "noun phrase",
+   "ipa": "/ˈkɔːrdə ˈtɪmpəni/",
+   "meaning_vi": "dây thừng nhĩ",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "chorda tympani",
+     "vi_surface": "dây thừng nhĩ"
+    },
+    {
+     "sentence_id": "s4",
+     "surface": "chorda tympani",
+     "vi_surface": "dây thừng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "innervation",
+   "term": "innervation",
+   "pos": "noun",
+   "ipa": "/ˌɪnərˈveɪʃən/",
+   "meaning_vi": "chi phối thần kinh",
+   "category": "physiology",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "in-",
+     "type": "prefix",
+     "meaning_vi": "vào trong"
+    },
+    {
+     "part": "nerv-",
+     "type": "root",
+     "meaning_vi": "thần kinh"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "innervation",
+     "vi_surface": "chi phối"
+    },
+    {
+     "sentence_id": "s22",
+     "surface": "innervation",
+     "vi_surface": "Chi phối"
+    }
+   ]
+  },
+  {
+   "id": "branchial-arch",
+   "term": "branchial arch",
+   "pos": "noun phrase",
+   "ipa": "/ˈbræŋkiəl ɑːrtʃ/",
+   "meaning_vi": "cung mang",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Các cung trung mô ở vùng cổ phôi, tạo nên nhiều cấu trúc đầu cổ.",
+   "morphology": [
+    {
+     "part": "branchi-",
+     "type": "root",
+     "meaning_vi": "mang (cá)"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "branchial arch",
+     "vi_surface": "cung mang"
+    }
+   ]
+  },
+  {
+   "id": "gestation",
+   "term": "gestation",
+   "pos": "noun",
+   "ipa": "/dʒɛˈsteɪʃən/",
+   "meaning_vi": "thai kỳ",
+   "category": "physiology",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "gestation",
+     "vi_surface": "tuần thai"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "gestation",
+     "vi_surface": "tuần thai"
+    },
+    {
+     "sentence_id": "s32",
+     "surface": "gestation",
+     "vi_surface": "tuần thai"
+    }
+   ]
+  },
+  {
+   "id": "ventral",
+   "term": "ventral",
+   "pos": "adjective",
+   "ipa": "/ˈvɛntrəl/",
+   "meaning_vi": "bụng",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "ventr-",
+     "type": "root",
+     "meaning_vi": "bụng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "ventral",
+     "vi_surface": "bụng"
+    },
+    {
+     "sentence_id": "s23",
+     "surface": "ventral",
+     "vi_surface": "bụng"
+    },
+    {
+     "sentence_id": "s42",
+     "surface": "ventral",
+     "vi_surface": "bụng"
+    }
+   ]
+  },
+  {
+   "id": "geniculate-ganglion",
+   "term": "geniculate ganglion",
+   "pos": "noun phrase",
+   "ipa": "/dʒəˈnɪkjələt ˈɡæŋɡliən/",
+   "meaning_vi": "hạch gối",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "genicul-",
+     "type": "root",
+     "meaning_vi": "gối"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "geniculate ganglion",
+     "vi_surface": "hạch gối"
+    },
+    {
+     "sentence_id": "s13",
+     "surface": "geniculate ganglion",
+     "vi_surface": "hạch gối"
+    },
+    {
+     "sentence_id": "s23",
+     "surface": "geniculate ganglion",
+     "vi_surface": "hạch gối"
+    }
+   ]
+  },
+  {
+   "id": "greater-superficial-petrosal-nerve",
+   "term": "greater superficial petrosal nerve",
+   "pos": "noun phrase",
+   "ipa": "/ˈɡreɪtər ˌsuːpərˈfɪʃəl pəˈtroʊsəl nɜːrv/",
+   "meaning_vi": "dây thần kinh đá nông lớn",
+   "category": "anatomy",
+   "level": 3,
+   "abbreviation": "GSPN",
+   "morphology": [
+    {
+     "part": "petr-",
+     "type": "root",
+     "meaning_vi": "đá"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "greater superficial petrosal nerve",
+     "vi_surface": "dây thần kinh đá nông lớn"
+    },
+    {
+     "sentence_id": "s65",
+     "surface": "greater superficial petrosal nerve",
+     "vi_surface": "dây thần kinh đá nông lớn"
+    }
+   ]
+  },
+  {
+   "id": "fallopian-canal",
+   "term": "fallopian canal",
+   "pos": "noun phrase",
+   "ipa": "/fəˈloʊpiən kəˈnæl/",
+   "meaning_vi": "ống Fallope",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Ống xương trong xương thái dương mà dây thần kinh mặt đi qua.",
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "fallopian canal",
+     "vi_surface": "Ống Fallope"
+    },
+    {
+     "sentence_id": "s13",
+     "surface": "fallopian canal",
+     "vi_surface": "Ống Fallope"
+    },
+    {
+     "sentence_id": "s16",
+     "surface": "fallopian canal",
+     "vi_surface": "ống Fallope"
+    }
+   ]
+  },
+  {
+   "id": "internal-auditory-canal",
+   "term": "internal auditory canal",
+   "pos": "noun phrase",
+   "ipa": "/ɪnˈtɜːrnəl ˈɔːdɪtɔːri kəˈnæl/",
+   "meaning_vi": "ống tai trong",
+   "category": "anatomy",
+   "level": 2,
+   "abbreviation": "IAC",
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "internal auditory canal",
+     "vi_surface": "ống tai trong"
+    }
+   ]
+  },
+  {
+   "id": "stylomastoid-foramen",
+   "term": "stylomastoid foramen",
+   "pos": "noun phrase",
+   "ipa": "/ˌstaɪloʊˈmæstɔɪd fəˈreɪmən/",
+   "meaning_vi": "lỗ trâm chũm",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "stylomastoid foramen",
+     "vi_surface": "lỗ trâm chũm"
+    }
+   ]
+  },
+  {
+   "id": "mastoid",
+   "term": "mastoid",
+   "pos": "noun",
+   "ipa": "/ˈmæstɔɪd/",
+   "meaning_vi": "xương chũm",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần xương thái dương sau tai, chứa các tế bào khí.",
+   "morphology": [
+    {
+     "part": "mast-",
+     "type": "root",
+     "meaning_vi": "vú"
+    },
+    {
+     "part": "-oid",
+     "type": "suffix",
+     "meaning_vi": "giống như"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "mastoid",
+     "vi_surface": "chũm"
+    },
+    {
+     "sentence_id": "s12",
+     "surface": "mastoid",
+     "vi_surface": "chũm"
+    }
+   ]
+  },
+  {
+   "id": "otic-capsule",
+   "term": "otic capsule",
+   "pos": "noun phrase",
+   "ipa": "/ˈoʊtɪk ˈkæpsəl/",
+   "meaning_vi": "bao tai",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "ot-",
+     "type": "root",
+     "meaning_vi": "tai"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s10",
+     "surface": "otic capsule",
+     "vi_surface": "bao tai"
+    },
+    {
+     "sentence_id": "s13",
+     "surface": "otic capsule",
+     "vi_surface": "bao tai"
+    },
+    {
+     "sentence_id": "s18",
+     "surface": "otic capsule",
+     "vi_surface": "bao tai"
+    }
+   ]
+  },
+  {
+   "id": "stapes",
+   "term": "stapes",
+   "pos": "noun",
+   "ipa": "/ˈsteɪpiːz/",
+   "meaning_vi": "xương bàn đạp",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    },
+    {
+     "sentence_id": "s18",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    },
+    {
+     "sentence_id": "s19",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    }
+   ]
+  },
+  {
+   "id": "ossification",
+   "term": "ossification",
+   "pos": "noun",
+   "ipa": "/ˌɑːsɪfɪˈkeɪʃən/",
+   "meaning_vi": "cốt hóa",
+   "category": "physiology",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "oss-",
+     "type": "root",
+     "meaning_vi": "xương"
+    },
+    {
+     "part": "-fication",
+     "type": "suffix",
+     "meaning_vi": "sự tạo thành"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s14",
+     "surface": "Ossification",
+     "vi_surface": "cốt hóa"
+    },
+    {
+     "sentence_id": "s20",
+     "surface": "ossification",
+     "vi_surface": "cốt hóa"
+    }
+   ]
+  },
+  {
+   "id": "tympanic-ring",
+   "term": "tympanic ring",
+   "pos": "noun phrase",
+   "ipa": "/tɪmˈpænɪk rɪŋ/",
+   "meaning_vi": "vòng nhĩ",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s15",
+     "surface": "tympanic ring",
+     "vi_surface": "vòng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "aberrant",
+   "term": "aberrant",
+   "pos": "adjective",
+   "ipa": "/æˈbɛrənt/",
+   "meaning_vi": "lạc chỗ",
+   "category": "academic",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "ab-",
+     "type": "prefix",
+     "meaning_vi": "rời xa"
+    },
+    {
+     "part": "err-",
+     "type": "root",
+     "meaning_vi": "đi lạc"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s16",
+     "surface": "Aberrant",
+     "vi_surface": "lệch lạc"
+    },
+    {
+     "sentence_id": "s67",
+     "surface": "aberrant",
+     "vi_surface": "lạc chỗ"
+    },
+    {
+     "sentence_id": "s69",
+     "surface": "aberrant",
+     "vi_surface": "lạc chỗ"
+    }
+   ]
+  },
+  {
+   "id": "malformation",
+   "term": "malformation",
+   "pos": "noun",
+   "ipa": "/ˌmælfɔːrˈmeɪʃən/",
+   "meaning_vi": "dị dạng",
+   "category": "disease",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "mal-",
+     "type": "prefix",
+     "meaning_vi": "xấu, sai"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s17",
+     "surface": "malformations"
+    }
+   ]
+  },
+  {
+   "id": "congenital",
+   "term": "congenital",
+   "pos": "adjective",
+   "ipa": "/kənˈdʒɛnɪtəl/",
+   "meaning_vi": "bẩm sinh",
+   "category": "academic",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "con-",
+     "type": "prefix",
+     "meaning_vi": "cùng"
+    },
+    {
+     "part": "genit-",
+     "type": "root",
+     "meaning_vi": "sinh ra"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s17",
+     "surface": "Congenital",
+     "vi_surface": "bẩm sinh"
+    }
+   ]
+  },
+  {
+   "id": "rudimentary",
+   "term": "rudimentary",
+   "pos": "adjective",
+   "ipa": "/ˌruːdɪˈmɛntəri/",
+   "meaning_vi": "thô sơ",
+   "category": "academic",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s18",
+     "surface": "rudimentary",
+     "vi_surface": "thô sơ"
+    }
+   ]
+  },
+  {
+   "id": "tympanic-membrane",
+   "term": "tympanic membrane",
+   "pos": "noun phrase",
+   "ipa": "/tɪmˈpænɪk ˈmɛmbreɪn/",
+   "meaning_vi": "màng nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "TM",
+   "morphology": [
+    {
+     "part": "tympan(o)-",
+     "type": "root",
+     "meaning_vi": "trống, màng nhĩ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s22",
+     "surface": "tympanic membrane",
+     "vi_surface": "màng nhĩ"
+    },
+    {
+     "sentence_id": "s67",
+     "surface": "tympanic membrane",
+     "vi_surface": "màng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "glossopharyngeal-nerve",
+   "term": "glossopharyngeal nerve",
+   "pos": "noun phrase",
+   "ipa": "/ˌɡlɑːsoʊfəˈrɪndʒiəl nɜːrv/",
+   "meaning_vi": "dây thần kinh thiệt hầu",
+   "category": "anatomy",
+   "level": 2,
+   "abbreviation": "CN IX",
+   "morphology": [
+    {
+     "part": "gloss(o)-",
+     "type": "root",
+     "meaning_vi": "lưỡi"
+    },
+    {
+     "part": "pharyng-",
+     "type": "root",
+     "meaning_vi": "hầu"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s22",
+     "surface": "glossopharyngeal nerve",
+     "vi_surface": "dây thần kinh thiệt hầu"
+    },
+    {
+     "sentence_id": "s25",
+     "surface": "glossopharyngeal nerves"
+    }
+   ]
+  },
+  {
+   "id": "external-auditory-canal",
+   "term": "external auditory canal",
+   "pos": "noun phrase",
+   "ipa": "/ɪkˈstɜːrnəl ˈɔːdɪtɔːri kəˈnæl/",
+   "meaning_vi": "ống tai ngoài",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "EAC",
+   "occurrences": [
+    {
+     "sentence_id": "s25",
+     "surface": "external auditory canal",
+     "vi_surface": "ống tai ngoài"
+    },
+    {
+     "sentence_id": "s26",
+     "surface": "external auditory canal",
+     "vi_surface": "ống tai ngoài"
+    },
+    {
+     "sentence_id": "s29",
+     "surface": "external auditory canal",
+     "vi_surface": "ống tai ngoài"
+    }
+   ]
+  },
+  {
+   "id": "vestibulocochlear-nerve",
+   "term": "vestibulocochlear nerve",
+   "pos": "noun phrase",
+   "ipa": "/vɛˌstɪbjəloʊˈkoʊkliər nɜːrv/",
+   "meaning_vi": "dây thần kinh tiền đình – ốc tai",
+   "category": "anatomy",
+   "level": 2,
+   "abbreviation": "CN VIII",
+   "occurrences": [
+    {
+     "sentence_id": "s26",
+     "surface": "vestibulocochlear nerve",
+     "vi_surface": "dây thần kinh tiền đình – ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "cerebellopontine-angle",
+   "term": "cerebellopontine angle",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛrəˌbɛloʊˈpɑːntaɪn ˈæŋɡəl/",
+   "meaning_vi": "góc cầu tiểu não",
+   "category": "anatomy",
+   "level": 2,
+   "abbreviation": "CPA",
+   "morphology": [
+    {
+     "part": "cerebell-",
+     "type": "root",
+     "meaning_vi": "tiểu não"
+    },
+    {
+     "part": "pont-",
+     "type": "root",
+     "meaning_vi": "cầu não"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "cerebellopontine angle",
+     "vi_surface": "góc cầu tiểu não"
+    }
+   ]
+  },
+  {
+   "id": "vestibular-schwannoma",
+   "term": "vestibular schwannoma",
+   "pos": "noun phrase",
+   "ipa": "/vɛˈstɪbjələr ʃwɑːˈnoʊmə/",
+   "meaning_vi": "u bao sợi thần kinh tiền đình",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "schwann",
+     "type": "root",
+     "meaning_vi": "tế bào Schwann"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "vestibular schwannomas",
+     "vi_surface": "u bao sợi thần kinh tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "trigeminal-nerve",
+   "term": "trigeminal nerve",
+   "pos": "noun phrase",
+   "ipa": "/traɪˈdʒɛmɪnəl nɜːrv/",
+   "meaning_vi": "dây thần kinh sinh ba",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "CN V",
+   "morphology": [
+    {
+     "part": "tri-",
+     "type": "prefix",
+     "meaning_vi": "ba"
+    },
+    {
+     "part": "gemin-",
+     "type": "root",
+     "meaning_vi": "sinh đôi"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s29",
+     "surface": "trigeminal nerve",
+     "vi_surface": "dây thần kinh sinh ba"
+    },
+    {
+     "sentence_id": "s55",
+     "surface": "trigeminal nerve",
+     "vi_surface": "dây thần kinh sinh ba"
+    }
+   ]
+  },
+  {
+   "id": "helix",
+   "term": "helix",
+   "pos": "noun",
+   "ipa": "/ˈhiːlɪks/",
+   "meaning_vi": "luân",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s29",
+     "surface": "helix",
+     "vi_surface": "luân"
+    },
+    {
+     "sentence_id": "s32",
+     "surface": "helix",
+     "vi_surface": "luân"
+    }
+   ]
+  },
+  {
+   "id": "tragus",
+   "term": "tragus",
+   "pos": "noun",
+   "ipa": "/ˈtreɪɡəs/",
+   "meaning_vi": "bình tai",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s29",
+     "surface": "tragus",
+     "vi_surface": "bình tai"
+    }
+   ]
+  },
+  {
+   "id": "middle-meningeal-artery",
+   "term": "middle meningeal artery",
+   "pos": "noun phrase",
+   "ipa": "/ˈmɪdəl məˈnɪndʒiəl ˈɑːrtəri/",
+   "meaning_vi": "động mạch màng não giữa",
+   "category": "anatomy",
+   "level": 2,
+   "abbreviation": "MMA",
+   "occurrences": [
+    {
+     "sentence_id": "s30",
+     "surface": "middle meningeal artery",
+     "vi_surface": "động mạch màng não giữa"
+    },
+    {
+     "sentence_id": "s55",
+     "surface": "middle meningeal artery",
+     "vi_surface": "động mạch màng não giữa"
+    },
+    {
+     "sentence_id": "s58",
+     "surface": "middle meningeal artery",
+     "vi_surface": "động mạch màng não giữa"
+    }
+   ]
+  },
+  {
+   "id": "antihelix",
+   "term": "antihelix",
+   "pos": "noun",
+   "ipa": "/ˌæntiˈhiːlɪks/",
+   "meaning_vi": "đối luân",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "anti-",
+     "type": "prefix",
+     "meaning_vi": "đối diện"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s32",
+     "surface": "antihelix",
+     "vi_surface": "đối luân"
+    }
+   ]
+  },
+  {
+   "id": "internal-carotid-artery",
+   "term": "internal carotid artery",
+   "pos": "noun phrase",
+   "ipa": "/ɪnˈtɜːrnəl kəˈrɑːtɪd ˈɑːrtəri/",
+   "meaning_vi": "động mạch cảnh trong",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "ICA",
+   "occurrences": [
+    {
+     "sentence_id": "s37",
+     "surface": "internal carotid artery",
+     "vi_surface": "động mạch cảnh trong"
+    },
+    {
+     "sentence_id": "s38",
+     "surface": "internal carotid artery",
+     "vi_surface": "động mạch cảnh trong"
+    },
+    {
+     "sentence_id": "s41",
+     "surface": "internal carotid artery",
+     "vi_surface": "động mạch cảnh trong"
+    }
+   ]
+  },
+  {
+   "id": "stapedial-artery",
+   "term": "stapedial artery",
+   "pos": "noun phrase",
+   "ipa": "/stəˈpiːdiəl ˈɑːrtəri/",
+   "meaning_vi": "động mạch bàn đạp",
+   "category": "anatomy",
+   "level": 3,
+   "occurrences": [
+    {
+     "sentence_id": "s40",
+     "surface": "stapedial artery",
+     "vi_surface": "động mạch bàn đạp"
+    },
+    {
+     "sentence_id": "s54",
+     "surface": "stapedial artery",
+     "vi_surface": "Động mạch bàn đạp"
+    },
+    {
+     "sentence_id": "s58",
+     "surface": "stapedial artery",
+     "vi_surface": "động mạch bàn đạp"
+    }
+   ]
+  },
+  {
+   "id": "foramen-spinosum",
+   "term": "foramen spinosum",
+   "pos": "noun phrase",
+   "ipa": "/fəˈreɪmən spaɪˈnoʊsəm/",
+   "meaning_vi": "lỗ gai",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s56",
+     "surface": "foramen spinosum",
+     "vi_surface": "lỗ gai"
+    },
+    {
+     "sentence_id": "s59",
+     "surface": "foramen spinosum",
+     "vi_surface": "lỗ gai"
+    }
+   ]
+  },
+  {
+   "id": "pulsatile-tinnitus",
+   "term": "pulsatile tinnitus",
+   "pos": "noun phrase",
+   "ipa": "/ˈpʌlsətaɪl ˈtɪnɪtəs/",
+   "meaning_vi": "ù tai theo nhịp mạch",
+   "category": "symptom",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s61",
+     "surface": "pulsatile tinnitus",
+     "vi_surface": "ù tai theo nhịp mạch"
+    },
+    {
+     "sentence_id": "s72",
+     "surface": "pulsatile tinnitus",
+     "vi_surface": "ù tai theo nhịp mạch"
+    }
+   ]
+  },
+  {
+   "id": "conductive-hearing-loss",
+   "term": "conductive hearing loss",
+   "pos": "noun phrase",
+   "ipa": "/kənˈdʌktɪv ˈhɪrɪŋ lɔːs/",
+   "meaning_vi": "nghe kém dẫn truyền",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s61",
+     "surface": "conductive hearing loss",
+     "vi_surface": "nghe kém dẫn truyền"
+    }
+   ]
+  },
+  {
+   "id": "tympanic-cavity",
+   "term": "tympanic cavity",
+   "pos": "noun phrase",
+   "ipa": "/tɪmˈpænɪk ˈkævəti/",
+   "meaning_vi": "hòm nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s65",
+     "surface": "tympanic cavity",
+     "vi_surface": "hòm nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "computed-tomography",
+   "term": "computed tomography",
+   "pos": "noun phrase",
+   "ipa": "/kəmˈpjuːtɪd təˈmɑːɡrəfi/",
+   "meaning_vi": "chụp cắt lớp vi tính",
+   "category": "investigation",
+   "level": 1,
+   "abbreviation": "CT",
+   "morphology": [
+    {
+     "part": "tomo-",
+     "type": "root",
+     "meaning_vi": "lát cắt"
+    },
+    {
+     "part": "-graphy",
+     "type": "suffix",
+     "meaning_vi": "ghi hình"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s67",
+     "surface": "computed tomography",
+     "vi_surface": "chụp cắt lớp vi tính"
+    },
+    {
+     "sentence_id": "s73",
+     "surface": "computed tomography",
+     "vi_surface": "chụp cắt lớp vi tính"
+    }
+   ]
+  },
+  {
+   "id": "malleus",
+   "term": "malleus",
+   "pos": "noun",
+   "ipa": "/ˈmæliəs/",
+   "meaning_vi": "xương búa",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s67",
+     "surface": "malleus",
+     "vi_surface": "xương búa"
+    }
+   ]
+  },
+  {
+   "id": "embryology",
+   "term": "embryology",
+   "pos": "noun",
+   "ipa": "/ˌɛmbriˈɑːlədʒi/",
+   "meaning_vi": "phôi thai học",
+   "category": "academic",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "embryo",
+     "type": "root",
+     "meaning_vi": "phôi"
+    },
+    {
+     "part": "-logy",
+     "type": "suffix",
+     "meaning_vi": "môn học"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s75",
+     "surface": "embryology",
+     "vi_surface": "phôi thai học"
+    }
+   ]
+  }
+ ]
+}

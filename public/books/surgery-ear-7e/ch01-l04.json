@@ -1,0 +1,1187 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch01",
+ "lesson_id": "ch01-l04",
+ "title_en": "Stapedectomy and Stapedotomy",
+ "title_vi": "Cắt bỏ xương bàn đạp và mở lỗ đế xương bàn đạp",
+ "specialty": "ent",
+ "source": {
+  "pages": "10-10"
+ },
+ "created_at": "2026-12-21",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "10"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s17"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44",
+    "s45",
+    "s46",
+    "s47",
+    "s48",
+    "s49",
+    "s50",
+    "s51",
+    "s52",
+    "s53",
+    "s54",
+    "s55",
+    "s56",
+    "s57",
+    "s58",
+    "s59",
+    "s60",
+    "s61",
+    "s62"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Stapedectomy and Stapedotomy",
+   "vi": "Cắt bỏ xương bàn đạp và mở lỗ đế xương bàn đạp"
+  },
+  {
+   "id": "s2",
+   "en": "In 1947, Terence Cawthorne [67], and, in 1949 [112], Gino Cornelli reintroduced stapedectomy; the former covered the oval window with a tympanomeatal flap, which produced little hearing improvement, whilst the latter achieved better hearing results, simply by opening the oval window after removal of the stapes, in 41 cases. Samuel Rosen by chance rediscovered stapes mobilization in 1952 when he was palpating the stapes to assess its degree of fixation prior to proceeding to a fenestration operation under local anaesthesia [113].",
+   "vi": "Năm 1947 Terence Cawthorne [67] và năm 1949 [112] Gino Cornelli đã đưa trở lại phẫu thuật cắt bỏ xương bàn đạp; người thứ nhất che phủ cửa sổ bầu dục bằng một vạt màng nhĩ – ống tai, cho cải thiện sức nghe ít, trong khi người thứ hai đạt kết quả nghe tốt hơn, chỉ đơn giản bằng cách để mở cửa sổ bầu dục sau khi lấy bỏ xương bàn đạp, trên 41 ca. Năm 1952, Samuel Rosen tình cờ phát hiện lại kỹ thuật di động hóa xương bàn đạp khi ông đang sờ xương bàn đạp để đánh giá mức độ cố định trước khi tiến hành phẫu thuật mở cửa sổ dưới gây tê tại chỗ [113]."
+  },
+  {
+   "id": "s3",
+   "en": "He was surprised by the sudden restoration of the patient’s hearing.",
+   "vi": "Ông ngạc nhiên vì sức nghe của người bệnh phục hồi đột ngột."
+  },
+  {
+   "id": "s4",
+   "en": "There was less postoperative vertigo, a normal ear canal and drum, and an initial hearing improvement in about 70% of cases [114].",
+   "vi": "Chóng mặt sau mổ ít hơn, ống tai và màng nhĩ bình thường, và sức nghe cải thiện ban đầu ở khoảng 70% số ca [114]."
+  },
+  {
+   "id": "s5",
+   "en": "In most of these, though, the hearing gain gradually reduced, and a lasting improvement was only achieved in about 25% of patients.",
+   "vi": "Tuy nhiên, ở phần lớn các ca này, mức tăng sức nghe giảm dần, và cải thiện lâu dài chỉ đạt được ở khoảng 25% người bệnh."
+  },
+  {
+   "id": "s6",
+   "en": "Stapes mobilization rapidly enjoyed worldwide popularity and was an important advance in the surgical treatment of otosclerosis.",
+   "vi": "Kỹ thuật di động hóa xương bàn đạp nhanh chóng trở nên phổ biến trên toàn thế giới và là một tiến bộ quan trọng trong điều trị phẫu thuật xốp xơ tai."
+  },
+  {
+   "id": "s7",
+   "en": "Various modifications to the operation were made, including the anterior crurotomy mobilization described by Milos Basel [115] and Edmund Prince Fowler [116] in 1956.",
+   "vi": "Nhiều biến đổi của phẫu thuật này đã được thực hiện, bao gồm di động hóa kèm cắt trụ trước do Milos Basel [115] và Edmund Prince Fowler [116] mô tả năm 1956."
+  },
+  {
+   "id": "s8",
+   "en": "Two years later, the scene changed again with the reintroduction of stapedectomy by Shea [117].",
+   "vi": "Hai năm sau, bối cảnh lại thay đổi với việc Shea đưa trở lại phẫu thuật cắt bỏ xương bàn đạp [117]."
+  },
+  {
+   "id": "s9",
+   "en": "He removed the whole stapes, covered the open oval window initially with “a thin slice of connective tissue” and replaced the stapes with a nylon replica.",
+   "vi": "Ông lấy bỏ toàn bộ xương bàn đạp, ban đầu che phủ cửa sổ bầu dục đã mở bằng “một lát mô liên kết mỏng” và thay xương bàn đạp bằng một bản sao bằng nylon."
+  },
+  {
+   "id": "s10",
+   "en": "He later used a short length (4.5 mm) of fine polythene tubing, placed between the incus and vein, which replaced connective tissue.",
+   "vi": "Về sau ông dùng một đoạn ngắn (4,5 mm) ống polyethylen mảnh, đặt giữa xương đe và mảnh ghép tĩnh mạch – mảnh ghép tĩnh mạch thay cho mô liên kết."
+  },
+  {
+   "id": "s11",
+   "en": "Shea thus established the two important principles: the oval window should be sealed and the ossicular continuity restored.",
+   "vi": "Như vậy, Shea đã xác lập hai nguyên tắc quan trọng: cửa sổ bầu dục phải được bịt kín và sự liên tục của chuỗi xương con phải được khôi phục."
+  },
+  {
+   "id": "s12",
+   "en": "Many modifications followed.",
+   "vi": "Nhiều biến đổi tiếp theo ra đời."
+  },
+  {
+   "id": "s13",
+   "en": "They were the fat wire prosthesis by Harold Schuknecht [118], the Gelfoam wire prosthesis by Howard House of Los Angeles [119], the operation of anterior crurotomy with removal of the footplate, and replacement of the posterior crus to rest on a vein graft (interposition) described by Michel Portmann [120], the stainless steel by Manford McGee [121], and the Teflon wire by Frederick Guilford [122].",
+   "vi": "Đó là trụ dẫn mỡ – dây kim loại của Harold Schuknecht [118], trụ dẫn Gelfoam – dây kim loại của Howard House ở Los Angeles [119], phẫu thuật cắt trụ trước kèm lấy bỏ đế và đặt lại trụ sau tựa lên mảnh ghép tĩnh mạch (kỹ thuật chêm – interposition) do Michel Portmann mô tả [120], trụ dẫn thép không gỉ của Manford McGee [121] và trụ dẫn Teflon – dây kim loại của Frederick Guilford [122]."
+  },
+  {
+   "id": "s14",
+   "en": "Shea in 1962 introduced the idea of making a limited opening in the stapes footplate (stapedotomy) through which he placed a Teflon piston [123].",
+   "vi": "Năm 1962, Shea đưa ra ý tưởng tạo một lỗ mở giới hạn trên đế xương bàn đạp (mở lỗ đế xương bàn đạp – stapedotomy), qua đó ông đặt một piston Teflon [123]."
+  },
+  {
+   "id": "s15",
+   "en": "Stapes surgery experience grew throughout the world, and large series were published.",
+   "vi": "Kinh nghiệm phẫu thuật xương bàn đạp tăng lên trên khắp thế giới, và nhiều loạt ca lớn được công bố."
+  },
+  {
+   "id": "s16",
+   "en": "Progressively, various types of pistons were developed by different schools of otological surgery [124].",
+   "vi": "Dần dần, nhiều loại piston được các trường phái phẫu thuật tai khác nhau phát triển [124]."
+  },
+  {
+   "id": "s17",
+   "en": "Vestibular Schwannoma Surgery",
+   "vi": "Phẫu thuật u bao sợi thần kinh tiền đình"
+  },
+  {
+   "id": "s18",
+   "en": "The internal auditory meatus is, in a sense, the meeting point between the territories of the neurosurgeon and the otologist.",
+   "vi": "Theo một nghĩa nào đó, ống tai trong là điểm gặp nhau giữa lãnh thổ của phẫu thuật viên thần kinh và nhà tai học."
+  },
+  {
+   "id": "s19",
+   "en": "Even if brain abscesses of otological origin opened this area to the otologist, it is the surgery of vestibular schwannoma which definitively associated these two specialties to become neurotology.",
+   "vi": "Dù áp xe não nguồn gốc từ tai đã mở vùng này cho nhà tai học, chính phẫu thuật u bao sợi thần kinh tiền đình (vestibular schwannoma) mới gắn kết dứt khoát hai chuyên khoa này để trở thành thần kinh tai (neurotology)."
+  },
+  {
+   "id": "s20",
+   "en": "In 1900, Carl Sternberg [125] suggested that, on the basis of postmortem appearances, a tumor of the VIII nerve in the internal auditory canal might be favorable for operative removal.",
+   "vi": "Năm 1900, Carl Sternberg [125] gợi ý rằng, dựa trên hình ảnh sau tử vong, một khối u của dây thần kinh VIII trong ống tai trong có thể thuận lợi cho việc phẫu thuật cắt bỏ."
+  },
+  {
+   "id": "s21",
+   "en": "During those early years of the century, though the surgery of cerebral tumors was in considerable disrepute, due largely to the publication of von Bergmann’s discouraging views on the subject, the first operations upon undoubted acoustic tumors in any considerable number began to be undertaken [126], and in 1903, Victor Horsley appears to have had a series of six cases, at least one of which made an unusually perfect recovery [127].",
+   "vi": "Trong những năm đầu thế kỷ này, dù phẫu thuật u não còn bị mất uy tín đáng kể – phần lớn do việc công bố những quan điểm bi quan của von Bergmann về chủ đề này – những phẫu thuật đầu tiên trên các khối u dây thần kinh thính giác chắc chắn, với số lượng đáng kể, đã bắt đầu được tiến hành [126], và năm 1903, Victor Horsley dường như đã có một loạt sáu ca, trong đó ít nhất một ca hồi phục hoàn hảo một cách bất thường [127]."
+  },
+  {
+   "id": "s22",
+   "en": "Already in 1894, Ballance successfully removed a tumour from the posterior fossa, but Harvey Cushing later doubted that the tumour was an acoustic neuroma and thought that it was more likely to have been a meningioma.",
+   "vi": "Ngay từ năm 1894, Ballance đã cắt bỏ thành công một khối u ở hố sọ sau, nhưng Harvey Cushing về sau nghi ngờ đó là u dây thần kinh thính giác và cho rằng nhiều khả năng đó là u màng não."
+  },
+  {
+   "id": "s23",
+   "en": "He therefore attributed the first removal of an acoustic neuroma in 1895 to Thomas Annandale [128].",
+   "vi": "Vì vậy, ông ghi công ca cắt bỏ u dây thần kinh thính giác đầu tiên năm 1895 cho Thomas Annandale [128]."
+  },
+  {
+   "id": "s24",
+   "en": "The mortality and morbidity of the early cases was high, due to late presentation, poor anaesthesia and haemorrhage, usually related to the anterior inferior cerebellar artery, which resulted from the commonly used technique of finger enucleation.",
+   "vi": "Tỷ lệ tử vong và bệnh tật của các ca đầu tiên rất cao do người bệnh đến muộn, gây mê kém và chảy máu, thường liên quan đến động mạch tiểu não trước dưới, hậu quả của kỹ thuật bóc u bằng ngón tay vốn được dùng phổ biến."
+  },
+  {
+   "id": "s25",
+   "en": "Fedor Krause, in 1903, reported on 83.8% operative mortality using the unilateral suboccipital approach [129].",
+   "vi": "Năm 1903, Fedor Krause báo cáo tỷ lệ tử vong phẫu thuật 83,8% khi dùng đường dưới chẩm một bên [129]."
+  },
+  {
+   "id": "s26",
+   "en": "This was reduced dramatically in Cushing’s first report in 1917 to 30% in his first 30 operations and later to 4% in his 1932 report.",
+   "vi": "Tỷ lệ này giảm mạnh trong báo cáo đầu tiên của Cushing năm 1917, còn 30% trong 30 ca mổ đầu tiên của ông và sau đó còn 4% trong báo cáo năm 1932."
+  },
+  {
+   "id": "s27",
+   "en": "Cushing used a bilateral suboccopital approach to the posterior fossa, which allowed not only a wide decompression but also the opportunity to explore both sides because it was not always possible to determine the exact location of the lesion preoperatively.",
+   "vi": "Cushing dùng đường dưới chẩm hai bên vào hố sọ sau, cho phép không chỉ giải áp rộng mà còn có cơ hội thám sát cả hai bên, vì không phải lúc nào cũng xác định được vị trí chính xác của tổn thương trước mổ."
+  },
+  {
+   "id": "s28",
+   "en": "Radiology enabled Salomon Eberhard Henschen to describe widening of the opening of the internal auditory canal as a diagnostic sign [130].",
+   "vi": "X quang giúp Salomon Eberhard Henschen mô tả dấu hiệu chẩn đoán là lỗ ống tai trong bị rộng ra [130]."
+  },
+  {
+   "id": "s29",
+   "en": "In 1911, Cushing invented silver clips to arrest haemorrhage.",
+   "vi": "Năm 1911, Cushing phát minh kẹp bạc để cầm máu."
+  },
+  {
+   "id": "s30",
+   "en": "Walter Dandy introduced ventriculography in 1918 [131] and pneumoencephalography a year later [132].",
+   "vi": "Walter Dandy đưa vào kỹ thuật chụp não thất năm 1918 [131] và chụp não bơm hơi một năm sau đó [132]."
+  },
+  {
+   "id": "s31",
+   "en": "These diagnostic procedures enabled accurate preoperative localization of intracranial masses and allowed to choose the best route possible for the extraction of the tumour.",
+   "vi": "Các thủ thuật chẩn đoán này cho phép định vị chính xác trước mổ các khối choán chỗ nội sọ và cho phép chọn đường vào tốt nhất có thể để lấy u."
+  },
+  {
+   "id": "s32",
+   "en": "Dandy favoured total removal of acoustic tumours via a unilateral suboccipital approach and performed his first such case in 1917.",
+   "vi": "Dandy ủng hộ cắt bỏ toàn bộ u dây thần kinh thính giác qua đường dưới chẩm một bên và thực hiện ca đầu tiên như vậy năm 1917."
+  },
+  {
+   "id": "s33",
+   "en": "Only a year after Krause’s paper on the suboccipital approach, Panse in 1904 proposed that an approach through the labyrinth might allow removal of an acoustic neuroma as large as a hen’s egg [133].",
+   "vi": "Chỉ một năm sau bài báo của Krause về đường dưới chẩm, năm 1904 Panse đề xuất rằng một đường vào qua mê nhĩ có thể cho phép cắt bỏ u dây thần kinh thính giác lớn bằng quả trứng gà [133]."
+  },
+  {
+   "id": "s34",
+   "en": "He defined the anatomical limits of that exposure as the lateral sinus, the jugular bulb, the carotid artery, and the temporal lobe.",
+   "vi": "Ông xác định giới hạn giải phẫu của phẫu trường này là xoang bên, hành tĩnh mạch cảnh, động mạch cảnh và thùy thái dương."
+  },
+  {
+   "id": "s35",
+   "en": "The facial nerve he thought should be sacrificed but he did concede that with certain tumours it might be possible to reroute the nerve by mobilizing it from the geniculate ganglion to the stylomastoid foramen.",
+   "vi": "Ông cho rằng dây thần kinh mặt nên bị hy sinh, nhưng thừa nhận rằng với một số khối u có thể chuyển hướng dây thần kinh bằng cách giải phóng nó từ hạch gối đến lỗ trâm chũm."
+  },
+  {
+   "id": "s36",
+   "en": "Franciscus Hubertus Quix is usually credited with the first removal of an acoustic neuroma by the translabyrinthine approach in 1912 [134].",
+   "vi": "Franciscus Hubertus Quix thường được ghi công là người đầu tiên cắt bỏ u dây thần kinh thính giác qua đường xuyên mê nhĩ năm 1912 [134]."
+  },
+  {
+   "id": "s37",
+   "en": "He predicted that the translabyrinthine approach could bring a small acoustic neuroma within the province of the otologist.",
+   "vi": "Ông tiên đoán rằng đường xuyên mê nhĩ có thể đưa u dây thần kinh thính giác nhỏ vào phạm vi của nhà tai học."
+  },
+  {
+   "id": "s38",
+   "en": "This hope was quickly dampened by Cushing who warned that “while the otologist doubtless will be the first to recognize and diagnose these cases […] there is no possible route more dangerous or difficult than this one […] proposed by Panse”; Ballance merely dismissed the technique as “objectionable for obvious reasons.”",
+   "vi": "Hy vọng này nhanh chóng bị Cushing dập tắt khi ông cảnh báo rằng “dù nhà tai học chắc chắn sẽ là người đầu tiên nhận biết và chẩn đoán những trường hợp này […] không có đường vào nào nguy hiểm hay khó khăn hơn đường này […] do Panse đề xuất”; Ballance chỉ đơn giản bác bỏ kỹ thuật này là “đáng phản đối vì những lý do hiển nhiên”."
+  },
+  {
+   "id": "s39",
+   "en": "One of the principal causes of mortality in the suboccipital approach was the disturbance of the anterior inferior cerebellar artery.",
+   "vi": "Một trong những nguyên nhân chính gây tử vong của đường dưới chẩm là tổn thương động mạch tiểu não trước dưới."
+  },
+  {
+   "id": "s40",
+   "en": "Sterling Bunnell performed the first successful intratemporal suture of the facial nerve in 1927 [135] and the first successful grafting within the temporal bone in 1930 [136].",
+   "vi": "Sterling Bunnell thực hiện ca khâu nối dây thần kinh mặt trong xương thái dương thành công đầu tiên năm 1927 [135] và ca ghép thần kinh trong xương thái dương thành công đầu tiên năm 1930 [136]."
+  },
+  {
+   "id": "s41",
+   "en": "Most neurosurgeons were nevertheless reluctant to advise surgery unless the tumour was so large as to be causing pressure on the brainstem or raised intracranial pressure.",
+   "vi": "Tuy vậy, phần lớn phẫu thuật viên thần kinh ngần ngại chỉ định mổ trừ khi khối u lớn đến mức chèn ép thân não hoặc gây tăng áp lực nội sọ."
+  },
+  {
+   "id": "s42",
+   "en": "It was in this climate in 1956 that William House was persuaded to operate on acoustic neuromas.",
+   "vi": "Chính trong bối cảnh đó, năm 1956 William House được thuyết phục mổ u dây thần kinh thính giác."
+  },
+  {
+   "id": "s43",
+   "en": "He had sent a young fireman, in whom he had diagnosed an acoustic neuroma, to a neurosurgeon.",
+   "vi": "Ông đã gửi một lính cứu hỏa trẻ, người ông chẩn đoán có u dây thần kinh thính giác, đến một phẫu thuật viên thần kinh."
+  },
+  {
+   "id": "s44",
+   "en": "The young man died 3 days postoperatively.",
+   "vi": "Chàng trai trẻ tử vong 3 ngày sau mổ."
+  },
+  {
+   "id": "s45",
+   "en": "The following year, two further cases were referred for neurosurgery and although both survived they suffered facial palsies.",
+   "vi": "Năm sau đó, hai ca khác được chuyển đi mổ thần kinh và dù cả hai đều sống sót, họ bị liệt mặt."
+  },
+  {
+   "id": "s46",
+   "en": "After preliminary study, William House and John Doyle, the neurosurgeon, performed the first middle cranial fossa approach to the internal auditory meatus using an operating microscope in 1960 [137].",
+   "vi": "Sau nghiên cứu sơ bộ, năm 1960 William House cùng phẫu thuật viên thần kinh John Doyle thực hiện ca mổ đầu tiên qua đường hố sọ giữa vào ống tai trong có dùng kính hiển vi phẫu thuật [137]."
+  },
+  {
+   "id": "s47",
+   "en": "The first few tumours were only partially removed.",
+   "vi": "Vài khối u đầu tiên chỉ được cắt bỏ một phần."
+  },
+  {
+   "id": "s48",
+   "en": "William House worked on the trans-labyrinthine approach using temporal bones and, following a controversy with Doyle, performed the first operation alone.",
+   "vi": "William House nghiên cứu đường xuyên mê nhĩ trên xương thái dương và, sau một cuộc tranh cãi với Doyle, đã một mình thực hiện ca mổ đầu tiên."
+  },
+  {
+   "id": "s49",
+   "en": "In July 1963, William Hitselberger replaced Doyle, and the first otologist/neurosurgeon team was formed.",
+   "vi": "Tháng 7 năm 1963, William Hitselberger thay thế Doyle, và êkíp nhà tai học/phẫu thuật viên thần kinh đầu tiên được thành lập."
+  },
+  {
+   "id": "s50",
+   "en": "This was the model which over 25 years spread around the world.",
+   "vi": "Đây là mô hình đã lan rộng khắp thế giới trong hơn 25 năm."
+  },
+  {
+   "id": "s51",
+   "en": "William House published his first 47consecutive translabyrinthine cases in 1964 [138].",
+   "vi": "William House công bố 47 ca xuyên mê nhĩ liên tiếp đầu tiên của mình năm 1964 [138]."
+  },
+  {
+   "id": "s52",
+   "en": "There were no fatalities, and the majority of patients had preservation of their facial nerve function.",
+   "vi": "Không có tử vong, và đa số người bệnh được bảo tồn chức năng dây thần kinh mặt."
+  },
+  {
+   "id": "s53",
+   "en": "The success of these cases was largely due to a policy of early diagnosis, and surgery depended also on advances in diagnostic techniques in the fields of audiology and radiology, as well as on the microsurgical skills of the otologist and neurosurgeon.",
+   "vi": "Thành công của các ca này phần lớn nhờ chính sách chẩn đoán sớm, và phẫu thuật cũng phụ thuộc vào những tiến bộ trong kỹ thuật chẩn đoán thuộc lĩnh vực thính học và chẩn đoán hình ảnh, cũng như vào kỹ năng vi phẫu của nhà tai học và phẫu thuật viên thần kinh."
+  },
+  {
+   "id": "s54",
+   "en": "In 1964, the technique of meatocisternography was introduced [139], using contrast medium and polytomography to define the contents of the internal auditory meatus.",
+   "vi": "Năm 1964, kỹ thuật chụp ống tai – bể não (meatocisternography) được đưa vào [139], dùng thuốc cản quang và chụp cắt lớp đa hướng để xác định thành phần bên trong ống tai trong."
+  },
+  {
+   "id": "s55",
+   "en": "Robert Rand and Theodore Kurze, in 1965, were among the first neurosurgeons to apply microsurgical techniques to acoustic neuroma removal via the suboccipital transmeatal route [140].",
+   "vi": "Năm 1965, Robert Rand và Theodore Kurze là những phẫu thuật viên thần kinh đầu tiên áp dụng kỹ thuật vi phẫu để cắt bỏ u dây thần kinh thính giác qua đường dưới chẩm xuyên ống tai [140]."
+  },
+  {
+   "id": "s56",
+   "en": "This route has in the last part of the twentieth century regained popularity with otologists as in suitable cases it is possible to remove the tumour and preserve hearing such as Mansfield Smith, Ray Miller, and Dale Cox, in 1973 [141].",
+   "vi": "Trong giai đoạn cuối thế kỷ XX, đường vào này lại được các nhà tai học ưa chuộng vì ở những trường hợp phù hợp có thể cắt bỏ u và bảo tồn sức nghe, như Mansfield Smith, Ray Miller và Dale Cox năm 1973 [141]."
+  },
+  {
+   "id": "s57",
+   "en": "Derald Brackmann wrote: “The goal of acoustic tumor surgery is to accomplish a total tumor removal without increasing the neurological deficit.",
+   "vi": "Derald Brackmann viết: “Mục tiêu của phẫu thuật u dây thần kinh thính giác là cắt bỏ toàn bộ khối u mà không làm tăng khiếm khuyết thần kinh."
+  },
+  {
+   "id": "s58",
+   "en": "The ultimate extension of this concept is the preservation of hearing.",
+   "vi": "Sự mở rộng tối thượng của khái niệm này là bảo tồn sức nghe."
+  },
+  {
+   "id": "s59",
+   "en": "The middle cranial fossa and suboccipital approaches offer the possibility of accomplishing this ideal” [142].",
+   "vi": "Đường hố sọ giữa và đường dưới chẩm mang lại khả năng đạt được lý tưởng này” [142]."
+  },
+  {
+   "id": "s60",
+   "en": "Neurotology was born, and Los Angeles became its mecca.",
+   "vi": "Thần kinh tai học ra đời, và Los Angeles trở thành thánh địa của nó."
+  },
+  {
+   "id": "s61",
+   "en": "William House has trained otologists from all over the world and has not only changed the outlook for those patients suffering from cerebellopontine angle tumours [143] but also opened the whole field of microsurgical skull base surgery which has been in turn developed and popularized by Fisch who described most of the usual approaches [144] and others.",
+   "vi": "William House đã đào tạo các nhà tai học từ khắp nơi trên thế giới và không chỉ thay đổi tiên lượng cho những người bệnh mắc u góc cầu tiểu não [143] mà còn mở ra toàn bộ lĩnh vực vi phẫu nền sọ, lĩnh vực sau đó được phát triển và phổ biến bởi Fisch – người đã mô tả phần lớn các đường vào thông dụng [144] – và những người khác."
+  },
+  {
+   "id": "s62",
+   "en": "This development was accelerated with the invention of computer tomography followed by magnetic resonance imaging in the 1970s and 1980s.",
+   "vi": "Sự phát triển này được thúc đẩy nhanh hơn nhờ sự ra đời của chụp cắt lớp vi tính rồi đến chụp cộng hưởng từ trong thập niên 1970 và 1980."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "stapedectomy",
+   "term": "stapedectomy",
+   "pos": "noun",
+   "ipa": "/ˌsteɪpəˈdɛktəmi/",
+   "meaning_vi": "cắt bỏ xương bàn đạp",
+   "category": "procedure",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "staped-",
+     "type": "root",
+     "meaning_vi": "xương bàn đạp"
+    },
+    {
+     "part": "-ectomy",
+     "type": "suffix",
+     "meaning_vi": "cắt bỏ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "Stapedectomy",
+     "vi_surface": "Cắt bỏ xương bàn đạp"
+    },
+    {
+     "sentence_id": "s2",
+     "surface": "stapedectomy",
+     "vi_surface": "cắt bỏ xương bàn đạp"
+    },
+    {
+     "sentence_id": "s8",
+     "surface": "stapedectomy",
+     "vi_surface": "cắt bỏ xương bàn đạp"
+    }
+   ]
+  },
+  {
+   "id": "stapedotomy",
+   "term": "stapedotomy",
+   "pos": "noun",
+   "ipa": "/ˌsteɪpəˈdɑːtəmi/",
+   "meaning_vi": "mở lỗ đế xương bàn đạp",
+   "category": "procedure",
+   "level": 3,
+   "morphology": [
+    {
+     "part": "staped-",
+     "type": "root",
+     "meaning_vi": "xương bàn đạp"
+    },
+    {
+     "part": "-tomy",
+     "type": "suffix",
+     "meaning_vi": "rạch, mở"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "Stapedotomy",
+     "vi_surface": "mở lỗ đế xương bàn đạp"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "stapedotomy",
+     "vi_surface": "mở lỗ đế xương bàn đạp"
+    }
+   ]
+  },
+  {
+   "id": "stapes",
+   "term": "stapes",
+   "pos": "noun",
+   "ipa": "/ˈsteɪpiːz/",
+   "meaning_vi": "xương bàn đạp",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    },
+    {
+     "sentence_id": "s9",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    }
+   ]
+  },
+  {
+   "id": "stapes-mobilization",
+   "term": "stapes mobilization",
+   "pos": "noun phrase",
+   "ipa": "/ˈsteɪpiːz ˌmoʊbələˈzeɪʃən/",
+   "meaning_vi": "di động hóa xương bàn đạp",
+   "category": "procedure",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "stapes mobilization",
+     "vi_surface": "di động hóa xương bàn đạp"
+    },
+    {
+     "sentence_id": "s6",
+     "surface": "Stapes mobilization",
+     "vi_surface": "di động hóa xương bàn đạp"
+    }
+   ]
+  },
+  {
+   "id": "fenestration",
+   "term": "fenestration",
+   "pos": "noun",
+   "ipa": "/ˌfɛnəˈstreɪʃən/",
+   "meaning_vi": "mở cửa sổ",
+   "category": "procedure",
+   "level": 3,
+   "definition_vi": "Tạo cửa sổ mới trên ống bán khuyên ngang để điều trị xốp xơ tai (nay không còn dùng).",
+   "morphology": [
+    {
+     "part": "fenestr-",
+     "type": "root",
+     "meaning_vi": "cửa sổ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "fenestration",
+     "vi_surface": "mở cửa sổ"
+    }
+   ]
+  },
+  {
+   "id": "postoperative",
+   "term": "postoperative",
+   "pos": "adjective",
+   "ipa": "/poʊstˈɑːpərətɪv/",
+   "meaning_vi": "hậu phẫu",
+   "category": "academic",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "post-",
+     "type": "prefix",
+     "meaning_vi": "sau"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "postoperative",
+     "vi_surface": "sau mổ"
+    }
+   ]
+  },
+  {
+   "id": "vertigo",
+   "term": "vertigo",
+   "pos": "noun",
+   "ipa": "/ˈvɜːrtɪɡoʊ/",
+   "meaning_vi": "chóng mặt",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "vertigo",
+     "vi_surface": "Chóng mặt"
+    }
+   ]
+  },
+  {
+   "id": "otosclerosis",
+   "term": "otosclerosis",
+   "pos": "noun",
+   "ipa": "/ˌoʊtoʊskləˈroʊsɪs/",
+   "meaning_vi": "xốp xơ tai",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Bệnh loạn sản xương bao tai, thường gây cố định xương bàn đạp.",
+   "morphology": [
+    {
+     "part": "ot(o)-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "scler-",
+     "type": "root",
+     "meaning_vi": "cứng"
+    },
+    {
+     "part": "-osis",
+     "type": "suffix",
+     "meaning_vi": "tình trạng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "otosclerosis",
+     "vi_surface": "xốp xơ tai"
+    }
+   ]
+  },
+  {
+   "id": "incus",
+   "term": "incus",
+   "pos": "noun",
+   "ipa": "/ˈɪŋkəs/",
+   "meaning_vi": "xương đe",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s10",
+     "surface": "incus",
+     "vi_surface": "xương đe"
+    }
+   ]
+  },
+  {
+   "id": "footplate",
+   "term": "footplate",
+   "pos": "noun",
+   "ipa": "/ˈfʊtˌpleɪt/",
+   "meaning_vi": "đế xương bàn đạp",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "footplate",
+     "vi_surface": "đế"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "footplate",
+     "vi_surface": "đế xương bàn đạp"
+    }
+   ]
+  },
+  {
+   "id": "graft",
+   "term": "graft",
+   "pos": "noun",
+   "ipa": "/ɡræft/",
+   "meaning_vi": "mảnh ghép",
+   "category": "procedure",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "graft",
+     "vi_surface": "mảnh ghép"
+    }
+   ]
+  },
+  {
+   "id": "prosthesis",
+   "term": "prosthesis",
+   "pos": "noun",
+   "ipa": "/prɑːsˈθiːsɪs/",
+   "meaning_vi": "trụ dẫn",
+   "category": "instrument",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "prosthesis",
+     "vi_surface": "trụ dẫn"
+    }
+   ]
+  },
+  {
+   "id": "vestibular-schwannoma",
+   "term": "vestibular schwannoma",
+   "pos": "noun phrase",
+   "ipa": "/vɛˈstɪbjələr ʃwɑːˈnoʊmə/",
+   "meaning_vi": "u bao sợi thần kinh tiền đình",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "schwann",
+     "type": "root",
+     "meaning_vi": "tế bào Schwann"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s17",
+     "surface": "Vestibular Schwannoma",
+     "vi_surface": "u bao sợi thần kinh tiền đình"
+    },
+    {
+     "sentence_id": "s19",
+     "surface": "vestibular schwannoma",
+     "vi_surface": "u bao sợi thần kinh tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "otologist",
+   "term": "otologist",
+   "pos": "noun",
+   "ipa": "/oʊˈtɑːlədʒɪst/",
+   "meaning_vi": "bác sĩ tai học",
+   "category": "academic",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "ot(o)-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-logist",
+     "type": "suffix",
+     "meaning_vi": "người chuyên về"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s18",
+     "surface": "otologist",
+     "vi_surface": "nhà tai học"
+    },
+    {
+     "sentence_id": "s19",
+     "surface": "otologist",
+     "vi_surface": "nhà tai học"
+    },
+    {
+     "sentence_id": "s37",
+     "surface": "otologist",
+     "vi_surface": "nhà tai học"
+    }
+   ]
+  },
+  {
+   "id": "internal-auditory-meatus",
+   "term": "internal auditory meatus",
+   "pos": "noun phrase",
+   "ipa": "/ɪnˈtɜːrnəl ˈɔːdɪtɔːri miˈeɪtəs/",
+   "meaning_vi": "ống tai trong",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s18",
+     "surface": "internal auditory meatus",
+     "vi_surface": "ống tai trong"
+    },
+    {
+     "sentence_id": "s46",
+     "surface": "internal auditory meatus",
+     "vi_surface": "ống tai trong"
+    },
+    {
+     "sentence_id": "s54",
+     "surface": "internal auditory meatus",
+     "vi_surface": "ống tai trong"
+    }
+   ]
+  },
+  {
+   "id": "neurotology",
+   "term": "neurotology",
+   "pos": "noun",
+   "ipa": "/ˌnʊroʊˈtɑːlədʒi/",
+   "meaning_vi": "thần kinh tai",
+   "category": "academic",
+   "level": 2,
+   "definition_vi": "Chuyên ngành về bệnh tai trong, dây VIII và nền sọ bên.",
+   "morphology": [
+    {
+     "part": "neur(o)-",
+     "type": "root",
+     "meaning_vi": "thần kinh"
+    },
+    {
+     "part": "ot(o)-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-logy",
+     "type": "suffix",
+     "meaning_vi": "môn học"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s19",
+     "surface": "neurotology",
+     "vi_surface": "thần kinh tai"
+    },
+    {
+     "sentence_id": "s60",
+     "surface": "Neurotology",
+     "vi_surface": "Thần kinh tai"
+    }
+   ]
+  },
+  {
+   "id": "brain-abscess",
+   "term": "brain abscess",
+   "pos": "noun phrase",
+   "ipa": "/breɪn ˈæbsɛs/",
+   "meaning_vi": "áp xe não",
+   "category": "disease",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s19",
+     "surface": "brain abscesses",
+     "vi_surface": "áp xe não"
+    }
+   ]
+  },
+  {
+   "id": "internal-auditory-canal",
+   "term": "internal auditory canal",
+   "pos": "noun phrase",
+   "ipa": "/ɪnˈtɜːrnəl ˈɔːdɪtɔːri kəˈnæl/",
+   "meaning_vi": "ống tai trong",
+   "category": "anatomy",
+   "level": 2,
+   "abbreviation": "IAC",
+   "occurrences": [
+    {
+     "sentence_id": "s20",
+     "surface": "internal auditory canal",
+     "vi_surface": "ống tai trong"
+    },
+    {
+     "sentence_id": "s28",
+     "surface": "internal auditory canal",
+     "vi_surface": "ống tai trong"
+    }
+   ]
+  },
+  {
+   "id": "acoustic-neuroma",
+   "term": "acoustic neuroma",
+   "pos": "noun phrase",
+   "ipa": "/əˈkuːstɪk nʊˈroʊmə/",
+   "meaning_vi": "u dây thần kinh thính giác",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "neur-",
+     "type": "root",
+     "meaning_vi": "thần kinh"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s22",
+     "surface": "acoustic neuroma",
+     "vi_surface": "u dây thần kinh thính giác"
+    },
+    {
+     "sentence_id": "s23",
+     "surface": "acoustic neuroma",
+     "vi_surface": "u dây thần kinh thính giác"
+    },
+    {
+     "sentence_id": "s33",
+     "surface": "acoustic neuroma",
+     "vi_surface": "u dây thần kinh thính giác"
+    }
+   ]
+  },
+  {
+   "id": "mortality",
+   "term": "mortality",
+   "pos": "noun",
+   "ipa": "/mɔːrˈtæləti/",
+   "meaning_vi": "tử vong",
+   "category": "academic",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s24",
+     "surface": "mortality",
+     "vi_surface": "tử vong"
+    },
+    {
+     "sentence_id": "s25",
+     "surface": "mortality",
+     "vi_surface": "tử vong"
+    },
+    {
+     "sentence_id": "s39",
+     "surface": "mortality",
+     "vi_surface": "tử vong"
+    }
+   ]
+  },
+  {
+   "id": "morbidity",
+   "term": "morbidity",
+   "pos": "noun",
+   "ipa": "/mɔːrˈbɪdəti/",
+   "meaning_vi": "biến chứng",
+   "category": "academic",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s24",
+     "surface": "morbidity"
+    }
+   ]
+  },
+  {
+   "id": "suboccipital",
+   "term": "suboccipital",
+   "pos": "adjective",
+   "ipa": "/ˌsʌbɑːkˈsɪpɪtəl/",
+   "meaning_vi": "dưới chẩm",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "sub-",
+     "type": "prefix",
+     "meaning_vi": "dưới"
+    },
+    {
+     "part": "occipit-",
+     "type": "root",
+     "meaning_vi": "chẩm"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s25",
+     "surface": "suboccipital",
+     "vi_surface": "dưới chẩm"
+    },
+    {
+     "sentence_id": "s32",
+     "surface": "suboccipital",
+     "vi_surface": "dưới chẩm"
+    },
+    {
+     "sentence_id": "s33",
+     "surface": "suboccipital",
+     "vi_surface": "dưới chẩm"
+    }
+   ]
+  },
+  {
+   "id": "labyrinth",
+   "term": "labyrinth",
+   "pos": "noun",
+   "ipa": "/ˈlæbərɪnθ/",
+   "meaning_vi": "mê nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Tai trong, gồm ốc tai và hệ tiền đình.",
+   "occurrences": [
+    {
+     "sentence_id": "s33",
+     "surface": "labyrinth",
+     "vi_surface": "mê nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "facial-nerve",
+   "term": "facial nerve",
+   "pos": "noun phrase",
+   "ipa": "/ˈfeɪʃəl nɜːrv/",
+   "meaning_vi": "dây thần kinh mặt",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "CN VII",
+   "occurrences": [
+    {
+     "sentence_id": "s35",
+     "surface": "facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    },
+    {
+     "sentence_id": "s40",
+     "surface": "facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    },
+    {
+     "sentence_id": "s52",
+     "surface": "facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    }
+   ]
+  },
+  {
+   "id": "stylomastoid-foramen",
+   "term": "stylomastoid foramen",
+   "pos": "noun phrase",
+   "ipa": "/ˌstaɪloʊˈmæstɔɪd fəˈreɪmən/",
+   "meaning_vi": "lỗ trâm chũm",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s35",
+     "surface": "stylomastoid foramen",
+     "vi_surface": "lỗ trâm chũm"
+    }
+   ]
+  },
+  {
+   "id": "geniculate-ganglion",
+   "term": "geniculate ganglion",
+   "pos": "noun phrase",
+   "ipa": "/dʒəˈnɪkjələt ˈɡæŋɡliən/",
+   "meaning_vi": "hạch gối",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "genicul-",
+     "type": "root",
+     "meaning_vi": "gối"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s35",
+     "surface": "geniculate ganglion",
+     "vi_surface": "hạch gối"
+    }
+   ]
+  },
+  {
+   "id": "translabyrinthine-approach",
+   "term": "translabyrinthine approach",
+   "pos": "noun phrase",
+   "ipa": "/ˌtrænzlæbəˈrɪnθaɪn əˈproʊtʃ/",
+   "meaning_vi": "đường xuyên mê nhĩ",
+   "category": "procedure",
+   "level": 3,
+   "morphology": [
+    {
+     "part": "trans-",
+     "type": "prefix",
+     "meaning_vi": "xuyên qua"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s36",
+     "surface": "translabyrinthine approach",
+     "vi_surface": "đường xuyên mê nhĩ"
+    },
+    {
+     "sentence_id": "s37",
+     "surface": "translabyrinthine approach",
+     "vi_surface": "đường xuyên mê nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "middle-cranial-fossa",
+   "term": "middle cranial fossa",
+   "pos": "noun phrase",
+   "ipa": "/ˈmɪdəl ˈkreɪniəl ˈfɑːsə/",
+   "meaning_vi": "hố sọ giữa",
+   "category": "anatomy",
+   "level": 2,
+   "abbreviation": "MCF",
+   "occurrences": [
+    {
+     "sentence_id": "s46",
+     "surface": "middle cranial fossa",
+     "vi_surface": "hố sọ giữa"
+    },
+    {
+     "sentence_id": "s59",
+     "surface": "middle cranial fossa",
+     "vi_surface": "hố sọ giữa"
+    }
+   ]
+  },
+  {
+   "id": "operating-microscope",
+   "term": "operating microscope",
+   "pos": "noun phrase",
+   "ipa": "/ˈɑːpəreɪtɪŋ ˈmaɪkrəskoʊp/",
+   "meaning_vi": "kính hiển vi phẫu thuật",
+   "category": "instrument",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "micro-",
+     "type": "prefix",
+     "meaning_vi": "nhỏ"
+    },
+    {
+     "part": "-scope",
+     "type": "suffix",
+     "meaning_vi": "dụng cụ quan sát"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s46",
+     "surface": "operating microscope",
+     "vi_surface": "kính hiển vi phẫu thuật"
+    }
+   ]
+  },
+  {
+   "id": "cerebellopontine-angle",
+   "term": "cerebellopontine angle",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛrəˌbɛloʊˈpɑːntaɪn ˈæŋɡəl/",
+   "meaning_vi": "góc cầu tiểu não",
+   "category": "anatomy",
+   "level": 2,
+   "abbreviation": "CPA",
+   "morphology": [
+    {
+     "part": "cerebell-",
+     "type": "root",
+     "meaning_vi": "tiểu não"
+    },
+    {
+     "part": "pont-",
+     "type": "root",
+     "meaning_vi": "cầu não"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s61",
+     "surface": "cerebellopontine angle",
+     "vi_surface": "góc cầu tiểu não"
+    }
+   ]
+  }
+ ]
+}

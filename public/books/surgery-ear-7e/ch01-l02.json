@@ -1,0 +1,1437 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch01",
+ "lesson_id": "ch01-l02",
+ "title_en": "Myringoplasty",
+ "title_vi": "Vá màng nhĩ",
+ "specialty": "ent",
+ "source": {
+  "pages": "5-7"
+ },
+ "created_at": "2026-12-21",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "5"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "page_marker",
+   "page": "6"
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s17",
+    "s18"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s19"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "page_marker",
+   "page": "7"
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s31",
+    "s32",
+    "s33"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s34"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s35",
+    "s36",
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44",
+    "s45",
+    "s46"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s47"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s48",
+    "s49",
+    "s50",
+    "s51",
+    "s52",
+    "s53",
+    "s54",
+    "s55",
+    "s56",
+    "s57",
+    "s58",
+    "s59",
+    "s60",
+    "s61",
+    "s62",
+    "s63",
+    "s64",
+    "s65",
+    "s66",
+    "s67",
+    "s68",
+    "s69",
+    "s70",
+    "s71",
+    "s72"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Myringoplasty",
+   "vi": "Vá màng nhĩ"
+  },
+  {
+   "id": "s2",
+   "en": "Promotion of healing of a perforation in the tympanic membrane by cautery destruction of the edges of the perforation was first mentioned in 1848 by Wilde [26].",
+   "vi": "Việc thúc đẩy liền lỗ thủng màng nhĩ bằng cách đốt phá hủy bờ lỗ thủng được Wilde đề cập lần đầu năm 1848 [26]."
+  },
+  {
+   "id": "s3",
+   "en": "Tröltsch proposed to use zinc powder in 1862 [27].",
+   "vi": "Tröltsch đề xuất dùng bột kẽm năm 1862 [27]."
+  },
+  {
+   "id": "s4",
+   "en": "It was Daniel Benett St John Roosa (Fig. 1.8) who promoted the technique with silver nitrate in 1873 [29].",
+   "vi": "Chính Daniel Benett St John Roosa (Hình 1.8) đã phổ biến kỹ thuật dùng bạc nitrat năm 1873 [29]."
+  },
+  {
+   "id": "s5",
+   "en": "Trichloracetic acid was introduced by Okuneff in 1895 [30].",
+   "vi": "Acid trichloracetic được Okuneff đưa vào năm 1895 [30]."
+  },
+  {
+   "id": "s6",
+   "en": "This cautery technique continued to be episodically used during the twentieth century.",
+   "vi": "Kỹ thuật đốt này tiếp tục được dùng rải rác trong thế kỷ XX."
+  },
+  {
+   "id": "s7",
+   "en": "At the same time various artificial tympanic membranes, like a “paper patch,” were proposed, notably by Joseph Toynbee (Fig. 1.9) [32].",
+   "vi": "Cùng thời gian đó, nhiều loại màng nhĩ nhân tạo, như “miếng dán giấy” (paper patch), đã được đề xuất, đáng chú ý là bởi Joseph Toynbee (Hình 1.9) [32]."
+  },
+  {
+   "id": "s8",
+   "en": "The surgical repair of perforation of the tympanic membrane was first described in 1878 as a “myringoplasty” by Emil Berthold, who used a thick skin graft from the forearm after having previously made “free the margin around the perforation” [33].",
+   "vi": "Phẫu thuật sửa lỗ thủng màng nhĩ được Emil Berthold mô tả lần đầu năm 1878 với tên “vá màng nhĩ” (myringoplasty); ông dùng mảnh ghép da dày lấy từ cẳng tay sau khi đã làm “bong bờ quanh lỗ thủng” [33]."
+  },
+  {
+   "id": "s9",
+   "en": "At approximately the same time, Edward Talbot Ely, better known for his interest in the surgery of prominent auricles [34], described an operation where “the edges of the perforation were freshened by scarping, and a piece of skin laid over it” [35].",
+   "vi": "Gần như cùng thời gian, Edward Talbot Ely, vốn nổi tiếng hơn với mối quan tâm đến phẫu thuật tai vểnh [34], đã mô tả một phẫu thuật trong đó “bờ lỗ thủng được làm mới bằng cách cạo, và một mảnh da được đặt phủ lên” [35]."
+  },
+  {
+   "id": "s10",
+   "en": "A controversy originated about the priority of this operation.",
+   "vi": "Một cuộc tranh cãi đã nổ ra về quyền ưu tiên của phẫu thuật này."
+  },
+  {
+   "id": "s11",
+   "en": "Berthold practiced this technique at least for 10 years [36], but this operation remained confidential and was finally condemned in 1902 [37].",
+   "vi": "Berthold thực hành kỹ thuật này ít nhất 10 năm [36], nhưng phẫu thuật này vẫn ít người biết đến và cuối cùng bị lên án năm 1902 [37]."
+  },
+  {
+   "id": "s12",
+   "en": "Myringoplasty means surgery confined to the tympanic membrane itself.",
+   "vi": "Vá màng nhĩ có nghĩa là phẫu thuật chỉ giới hạn ở bản thân màng nhĩ."
+  },
+  {
+   "id": "s13",
+   "en": "There is no manipulation of the ossicles, and the drum head is not lifted from its position in the ear canal.",
+   "vi": "Không có thao tác trên xương con, và màng nhĩ không bị nâng khỏi vị trí của nó trong ống tai."
+  },
+  {
+   "id": "s14",
+   "en": "At the same time, in cases of chronic ear discharge, Kessel proposed to cut out the remnants of the tympanic membrane and to take out the malleus and incus to improve the power of regeneration of the tympanic membrane.",
+   "vi": "Cùng thời gian đó, trong các trường hợp chảy mủ tai mạn tính, Kessel đề xuất cắt bỏ phần còn lại của màng nhĩ và lấy bỏ xương búa và xương đe để tăng khả năng tái tạo của màng nhĩ."
+  },
+  {
+   "id": "s15",
+   "en": "He remarked that in one patient, the healing process of the tympanic membrane, which was cut out four times, covered the stapes, and the hearing was improved.",
+   "vi": "Ông nhận xét rằng ở một người bệnh, quá trình lành của màng nhĩ – vốn đã bị cắt bỏ bốn lần – đã phủ lên xương bàn đạp và sức nghe được cải thiện."
+  },
+  {
+   "id": "s16",
+   "en": "In the contralateral ear, Kessel kept the anterior part of the tympanic membrane, which he used to cover a part of the middle ear [21].",
+   "vi": "Ở tai bên đối diện, Kessel giữ lại phần trước của màng nhĩ, dùng nó để che phủ một phần tai giữa [21]."
+  },
+  {
+   "id": "s17",
+   "en": "<b>Fig. 1.9</b> Joseph Toynbee.",
+   "vi": "<b>Hình 1.9</b> Joseph Toynbee."
+  },
+  {
+   "id": "s18",
+   "en": "(Reprinted with permission from Mudry A [31])",
+   "vi": "(Reprinted with permission from Mudry A [31])"
+  },
+  {
+   "id": "s19",
+   "en": "Mobilization and Extraction of the Stapes",
+   "vi": "Di động hóa và lấy bỏ xương bàn đạp"
+  },
+  {
+   "id": "s20",
+   "en": "Confronted with the anchylosis of the stapes, Kessel demonstrated in pigeons, in 1876, that opening of the oval window did not necessarily result in destructive damage to the inner ear as was generally feared.",
+   "vi": "Đứng trước tình trạng cứng khớp xương bàn đạp, năm 1876 Kessel đã chứng minh trên chim bồ câu rằng việc mở cửa sổ bầu dục không nhất thiết gây tổn thương phá hủy tai trong như người ta vẫn lo ngại."
+  },
+  {
+   "id": "s21",
+   "en": "He proposed to extract the stapes (later named stapedectomy) to improve hearing in these cases [38].",
+   "vi": "Ông đề xuất lấy bỏ xương bàn đạp (về sau gọi là cắt bỏ xương bàn đạp – stapedectomy) để cải thiện sức nghe trong những trường hợp này [38]."
+  },
+  {
+   "id": "s22",
+   "en": "Because the results were not good, Kessel went a step further, in 1878, in mobilizing the stapes by applying pressure to its head in various directions [39].",
+   "vi": "Do kết quả không tốt, năm 1878 Kessel tiến thêm một bước, di động hóa xương bàn đạp bằng cách ấn lên chỏm xương theo nhiều hướng khác nhau [39]."
+  },
+  {
+   "id": "s23",
+   "en": "At the end of the nineteenth century, many otologists were practising stapes mobilization.",
+   "vi": "Vào cuối thế kỷ XIX, nhiều nhà tai học thực hành di động hóa xương bàn đạp."
+  },
+  {
+   "id": "s24",
+   "en": "In 1888, Emile Boucheron reported 60 mobilizations, with the best results in those cases with early ankylosis [40].",
+   "vi": "Năm 1888, Emile Boucheron báo cáo 60 ca di động hóa, kết quả tốt nhất ở những trường hợp cứng khớp sớm [40]."
+  },
+  {
+   "id": "s25",
+   "en": "Camille Miot reported, in 1890, 200 stapes mobilizations [41], with results considered as good.",
+   "vi": "Năm 1890, Camille Miot báo cáo 200 ca di động hóa xương bàn đạp [41], với kết quả được đánh giá là tốt."
+  },
+  {
+   "id": "s26",
+   "en": "There were no deaths or labyrinthine complications in his series.",
+   "vi": "Trong loạt ca của ông không có tử vong hay biến chứng mê nhĩ."
+  },
+  {
+   "id": "s27",
+   "en": "Clarence Blake described a case in 1892 [42] where he had removed the stapes, which resulted in an improvement in the patient’s hearing and in 1893 Frederick Lafayette Jack reported a series of cases of extraction of the stapes with specifically designed instruments [43].",
+   "vi": "Clarence Blake mô tả năm 1892 [42] một ca ông đã lấy bỏ xương bàn đạp, giúp cải thiện sức nghe của người bệnh, và năm 1893 Frederick Lafayette Jack báo cáo một loạt ca lấy bỏ xương bàn đạp bằng các dụng cụ được thiết kế riêng [43]."
+  },
+  {
+   "id": "s28",
+   "en": "Kessel’s mobilization was practised by many other surgeons and most of the results, which were not all reported, were disappointing and sometimes disastrous, not only to hearing but also to life.",
+   "vi": "Kỹ thuật di động hóa của Kessel được nhiều phẫu thuật viên khác thực hiện và phần lớn kết quả – không phải tất cả đều được báo cáo – là đáng thất vọng, đôi khi thảm khốc, không chỉ với sức nghe mà cả với tính mạng."
+  },
+  {
+   "id": "s29",
+   "en": "This prompted Adam Politzer (Fig. 1.10), Emile Jules Moure, and Vincenze Cozzolino to condemn surgery for anchylosis of the stapes in 1894 [45].",
+   "vi": "Điều này khiến Adam Politzer (Hình 1.10), Emile Jules Moure và Vincenze Cozzolino lên án phẫu thuật điều trị cứng khớp xương bàn đạp vào năm 1894 [45]."
+  },
+  {
+   "id": "s30",
+   "en": "The situation was made worse in 1900 when Friedrich Siebenmann [46] and Ricardo Botey [47] rejected all forms of surgery for deafness [48].",
+   "vi": "Tình hình còn tệ hơn vào năm 1900 khi Friedrich Siebenmann [46] và Ricardo Botey [47] bác bỏ mọi hình thức phẫu thuật điều trị điếc [48]."
+  },
+  {
+   "id": "s31",
+   "en": "<b>Fig. 1.10</b> Adam Politzer portrait on a first day cover letter in 1985.",
+   "vi": "<b>Hình 1.10</b> Chân dung Adam Politzer trên phong bì ngày phát hành đầu tiên năm 1985."
+  },
+  {
+   "id": "s32",
+   "en": "(Reprinted with permission from Mudry A and Young JR.",
+   "vi": "(Reprinted with permission from Mudry A and Young JR."
+  },
+  {
+   "id": "s33",
+   "en": "[44])",
+   "vi": "[44])"
+  },
+  {
+   "id": "s34",
+   "en": "Drainage of Otologic Brain Abscesses",
+   "vi": "Dẫn lưu áp xe não do tai"
+  },
+  {
+   "id": "s35",
+   "en": "At the same time that advances in surgery of the temporal bone were being made, attention was being successfully directed to the management of the intracranial complications of mastoid infection, which were predominant causes of mortality and morbidity of mastoiditis.",
+   "vi": "Cùng thời gian với những tiến bộ trong phẫu thuật xương thái dương, sự chú ý cũng được hướng một cách thành công vào việc xử trí các biến chứng nội sọ của nhiễm trùng xương chũm, vốn là nguyên nhân chủ yếu gây tử vong và bệnh tật của viêm xương chũm."
+  },
+  {
+   "id": "s36",
+   "en": "Meningitis and subdural abscess were lethal but brain abscess, extradural abscess and lateral sinus thrombosis were conditions that were becoming amenable to surgery.",
+   "vi": "Viêm màng não và áp xe dưới màng cứng gây tử vong, nhưng áp xe não, áp xe ngoài màng cứng và huyết khối xoang bên là những tình trạng bắt đầu có thể điều trị bằng phẫu thuật."
+  },
+  {
+   "id": "s37",
+   "en": "Ernst von Bergmann proposed an extradural subtemporal approach through the middle fossa to approach brain abscess and Macewen a mastoidal route at the end of the nineteenth century.",
+   "vi": "Vào cuối thế kỷ XIX, Ernst von Bergmann đề xuất đường vào dưới thái dương ngoài màng cứng qua hố sọ giữa để tiếp cận áp xe não, còn Macewen đề xuất đường qua xương chũm."
+  },
+  {
+   "id": "s38",
+   "en": "William Arbuthnot Lane [49] and Charles Ballance [50] established a treatment of sinus thrombosis in ligating the internal jugular vein at the turn of the 1890s.",
+   "vi": "Vào khoảng chuyển giao thập niên 1890, William Arbuthnot Lane [49] và Charles Ballance [50] đã thiết lập phương pháp điều trị huyết khối xoang bằng thắt tĩnh mạch cảnh trong."
+  },
+  {
+   "id": "s39",
+   "en": "During the early part of the twentieth century, there was some controversy as to whether intracranial pus should be drained via a mastoidectomy or separately via a craniotomy.",
+   "vi": "Trong những năm đầu thế kỷ XX, có tranh luận về việc nên dẫn lưu mủ nội sọ qua khoét chũm hay riêng rẽ qua mở sọ."
+  },
+  {
+   "id": "s40",
+   "en": "In general, these abscesses were drained via the mastoid, the technique being to follow the discharging tract intracranially and to open the abscess cavity with a trocar and cannula.",
+   "vi": "Nhìn chung, các ổ áp xe này được dẫn lưu qua xương chũm, kỹ thuật là đi theo đường rò chảy mủ vào nội sọ và mở ổ áp xe bằng trô-ca và ống bọc."
+  },
+  {
+   "id": "s41",
+   "en": "It was the first step of extension of surgical otology in its surrounding structures.",
+   "vi": "Đó là bước đầu tiên mở rộng phẫu thuật tai sang các cấu trúc lân cận."
+  },
+  {
+   "id": "s42",
+   "en": "Körner was particularly interested in this topic and described the various ways of drainage of these abscesses [51].",
+   "vi": "Körner đặc biệt quan tâm đến chủ đề này và đã mô tả các cách dẫn lưu khác nhau cho những ổ áp xe này [51]."
+  },
+  {
+   "id": "s43",
+   "en": "“Suppuration in the temporal bone,” wrote Ballance in 1919, “does not differ from suppuration in other bones, and it is only natural that progress in its treatment should have been in part the work of those in practice as general surgeons and in part the work of such aural surgeons who, though devoting themselves to special practice, are inspired with the spirit of surgery” [52].",
+   "vi": "Năm 1919, Ballance viết: “Mưng mủ trong xương thái dương không khác gì mưng mủ ở các xương khác, và việc tiến bộ trong điều trị nó một phần là công sức của những người hành nghề ngoại khoa tổng quát và một phần là công sức của những phẫu thuật viên tai – dù dành trọn mình cho thực hành chuyên khoa – vẫn được truyền cảm hứng từ tinh thần ngoại khoa, là điều hoàn toàn tự nhiên” [52]."
+  },
+  {
+   "id": "s44",
+   "en": "This is the first step where the otologist meets and shares competence with the neurosurgeon.",
+   "vi": "Đây là bước đầu tiên nơi nhà tai học gặp gỡ và chia sẻ chuyên môn với phẫu thuật viên thần kinh."
+  },
+  {
+   "id": "s45",
+   "en": "Despite the benefits of the first antibacterial therapy, otitis media remained the most frequent cause of brain abscess in the 1940s.",
+   "vi": "Mặc dù có lợi ích từ liệu pháp kháng khuẩn đầu tiên, viêm tai giữa vẫn là nguyên nhân thường gặp nhất của áp xe não trong thập niên 1940."
+  },
+  {
+   "id": "s46",
+   "en": "Thereafter, with the production of new antibiotics, the incidence decreased abruptly.",
+   "vi": "Sau đó, với việc sản xuất các kháng sinh mới, tỷ lệ mắc giảm đột ngột."
+  },
+  {
+   "id": "s47",
+   "en": "Fenestration of the Semicircular Canal",
+   "vi": "Mở cửa sổ ống bán khuyên"
+  },
+  {
+   "id": "s48",
+   "en": "In the first part of the twentieth century, stapes surgery and more generally surgery for deafness continued to remain condemned by the majority of otologists.",
+   "vi": "Trong nửa đầu thế kỷ XX, phẫu thuật xương bàn đạp và nói chung là phẫu thuật điều trị điếc vẫn tiếp tục bị đa số các nhà tai học lên án."
+  },
+  {
+   "id": "s49",
+   "en": "Nevertheless, a number of chance observations were made which encouraged further attempts to relieve deafness in otosclerosis without touching the stapes.",
+   "vi": "Tuy nhiên, một số quan sát tình cờ đã khích lệ những nỗ lực tiếp theo nhằm cải thiện điếc trong xốp xơ tai mà không động đến xương bàn đạp."
+  },
+  {
+   "id": "s50",
+   "en": "Karl Adolf Passow, in 1897, made a window in the promontory and covered it with the tympanic membrane [53].",
+   "vi": "Năm 1897, Karl Adolf Passow tạo một cửa sổ trên ụ nhô và che phủ bằng màng nhĩ [53]."
+  },
+  {
+   "id": "s51",
+   "en": "His patient noted a slight improvement in hearing.",
+   "vi": "Người bệnh của ông ghi nhận sức nghe cải thiện nhẹ."
+  },
+  {
+   "id": "s52",
+   "en": "Ballance related an earlier case in which he had discovered a fistula into the lateral semicircular canal during the course of mastoid surgery.",
+   "vi": "Ballance kể lại một ca trước đó, trong đó ông phát hiện một lỗ rò vào ống bán khuyên ngoài trong lúc phẫu thuật xương chũm."
+  },
+  {
+   "id": "s53",
+   "en": "He covered it with a skin graft and was gratified that not only was the patient free of vertigo but also that there had been an improvement in hearing.",
+   "vi": "Ông che phủ lỗ rò bằng mảnh ghép da và hài lòng vì không chỉ người bệnh hết chóng mặt mà sức nghe cũng được cải thiện."
+  },
+  {
+   "id": "s54",
+   "en": "He attempted to repeat the process in other cases but never had the same outcome.",
+   "vi": "Ông đã cố lặp lại quy trình này ở các ca khác nhưng không bao giờ đạt được kết quả tương tự."
+  },
+  {
+   "id": "s55",
+   "en": "George Jenkins believed that otosclerosis was caused by hypersecretion of labyrinthine fluids and thus attempted to decompress the labyrinth by making a window into the lateral semicircular canal and covering it with a skin graft.",
+   "vi": "George Jenkins cho rằng xốp xơ tai do tăng tiết dịch mê nhĩ và vì vậy đã cố giải áp mê nhĩ bằng cách tạo một cửa sổ vào ống bán khuyên ngoài và che phủ nó bằng mảnh ghép da."
+  },
+  {
+   "id": "s56",
+   "en": "He reported, in 1913 [54], a slight improvement in hearing in two patients.",
+   "vi": "Năm 1913, ông báo cáo [54] sức nghe cải thiện nhẹ ở hai người bệnh."
+  },
+  {
+   "id": "s57",
+   "en": "In discussing Jenkins’ case, Robert Barany spoke of a similar operation which he had performed on the posterior semicircular canal in 1910.",
+   "vi": "Khi bàn về ca của Jenkins, Robert Barany nói đến một phẫu thuật tương tự ông đã thực hiện trên ống bán khuyên sau năm 1910."
+  },
+  {
+   "id": "s58",
+   "en": "In 1917, Gunnar Holmgren proposed to perform a fenestration of the superior semicircular canal through a middle fossa approach [55].",
+   "vi": "Năm 1917, Gunnar Holmgren đề xuất mở cửa sổ ống bán khuyên trên qua đường hố sọ giữa [55]."
+  },
+  {
+   "id": "s59",
+   "en": "In 1923, Holmgren [56], and, in 1924, Barany [57] published their results of a long series of operations to decompress the labyrinth by making fistulae in different semicircular canals.",
+   "vi": "Năm 1923 Holmgren [56] và năm 1924 Barany [57] công bố kết quả của một loạt dài các phẫu thuật giải áp mê nhĩ bằng cách tạo lỗ rò ở các ống bán khuyên khác nhau."
+  },
+  {
+   "id": "s60",
+   "en": "The initial hearing gain usually disappeared within a few months.",
+   "vi": "Mức tăng sức nghe ban đầu thường mất đi trong vòng vài tháng."
+  },
+  {
+   "id": "s61",
+   "en": "Holmgren, influenced by Carl Olof Nylen, started to use the first binocular microscope in 1922 essentially to observe the surgical field and not for operating [58].",
+   "vi": "Chịu ảnh hưởng của Carl Olof Nylen, Holmgren bắt đầu dùng kính hiển vi hai mắt đầu tiên vào năm 1922, chủ yếu để quan sát phẫu trường chứ không phải để phẫu thuật [58]."
+  },
+  {
+   "id": "s62",
+   "en": "He recognized that osseous closure of the labyrinthine window was the great stumbling block to permanent hearing improvement in cases of otosclerosis.",
+   "vi": "Ông nhận ra rằng việc cửa sổ mê nhĩ bị đóng lại bằng xương là trở ngại lớn đối với việc cải thiện sức nghe lâu dài trong xốp xơ tai."
+  },
+  {
+   "id": "s63",
+   "en": "Maurice Sourdille visited Holmgren in 1924 and was greatly impressed with his work.",
+   "vi": "Maurice Sourdille đến thăm Holmgren năm 1924 và rất ấn tượng với công trình của ông."
+  },
+  {
+   "id": "s64",
+   "en": "After 5 years of preparation, he presented his first cases of “tympanolabyrinthopexy” [59].",
+   "vi": "Sau 5 năm chuẩn bị, Sourdille trình bày những ca “cố định nhĩ – mê nhĩ” (tympanolabyrinthopexy) đầu tiên [59]."
+  },
+  {
+   "id": "s65",
+   "en": "His technique of covering a fistula in the horizontal semicircular canal with a meatal flap attached to the tympanic membrane was initially performed in three stages, later reduced to two, in order to avoid infection and labyrinthitis.",
+   "vi": "Kỹ thuật của ông – che phủ lỗ rò ở ống bán khuyên ngang bằng một vạt da ống tai dính với màng nhĩ – ban đầu được thực hiện qua ba thì, sau rút xuống hai thì, nhằm tránh nhiễm trùng và viêm mê nhĩ."
+  },
+  {
+   "id": "s66",
+   "en": "Julius Lempert was inspired by the technique which he followed closely but performed the operation endaurally, with an ophthalmic binocular loupe and in one stage.",
+   "vi": "Julius Lempert lấy cảm hứng từ kỹ thuật này và làm theo sát, nhưng thực hiện phẫu thuật qua đường trong tai, với kính lúp hai mắt nhãn khoa và trong một thì."
+  },
+  {
+   "id": "s67",
+   "en": "He called this the “fenestration operation” and published his first successful results in 1938 [60].",
+   "vi": "Ông gọi đó là “phẫu thuật mở cửa sổ” (fenestration operation) và công bố những kết quả thành công đầu tiên năm 1938 [60]."
+  },
+  {
+   "id": "s68",
+   "en": "Lempert found that the incus was not needed, as Sourdille had insisted, “to carry sound across the mobile incus from the tympanic membrane to the horizontal canal window” and by removing it he was able to create a larger fenestra, which he called the “fenestra nov-ovalis” as it resembled in size the oval window which it replaced.",
+   "vi": "Lempert nhận thấy xương đe là không cần thiết, trái với quan điểm Sourdille vẫn khẳng định là “để truyền âm qua xương đe di động từ màng nhĩ đến cửa sổ ống bán khuyên ngang”, và bằng cách lấy bỏ nó, ông có thể tạo một cửa sổ lớn hơn, gọi là “cửa sổ bầu dục mới” (fenestra nov-ovalis) vì nó có kích thước tương tự cửa sổ bầu dục mà nó thay thế."
+  },
+  {
+   "id": "s69",
+   "en": "In 1938, Shambaugh Jr. became Lempert’s pupil.",
+   "vi": "Năm 1938, Shambaugh Jr. trở thành học trò của Lempert."
+  },
+  {
+   "id": "s70",
+   "en": "He chose from the outset to use the binocular-operating microscope and self-retaining retractor allowing continuous irrigation and suction in order to endochondralize the fenestra and to remove all bone dust particles [61].",
+   "vi": "Ngay từ đầu, ông đã chọn dùng kính hiển vi phẫu thuật hai mắt và banh tự giữ, cho phép bơm rửa và hút liên tục để “nội sụn hóa” cửa sổ và loại bỏ mọi hạt bụi xương [61]."
+  },
+  {
+   "id": "s71",
+   "en": "These two factors greatly reduced the tendency toward osteogenic closure of the fenestra.",
+   "vi": "Hai yếu tố này làm giảm đáng kể khuynh hướng đóng cửa sổ do tạo xương."
+  },
+  {
+   "id": "s72",
+   "en": "This operation became outdated at the end of the 1950s.",
+   "vi": "Phẫu thuật này trở nên lỗi thời vào cuối thập niên 1950."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "myringoplasty",
+   "term": "myringoplasty",
+   "pos": "noun",
+   "ipa": "/mɪˈrɪŋɡəˌplæsti/",
+   "meaning_vi": "vá màng nhĩ",
+   "category": "procedure",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "myring(o)-",
+     "type": "root",
+     "meaning_vi": "màng nhĩ"
+    },
+    {
+     "part": "-plasty",
+     "type": "suffix",
+     "meaning_vi": "tạo hình"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "Myringoplasty",
+     "vi_surface": "Vá màng nhĩ"
+    },
+    {
+     "sentence_id": "s8",
+     "surface": "myringoplasty",
+     "vi_surface": "vá màng nhĩ"
+    },
+    {
+     "sentence_id": "s12",
+     "surface": "Myringoplasty",
+     "vi_surface": "Vá màng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "tympanic-membrane",
+   "term": "tympanic membrane",
+   "pos": "noun phrase",
+   "ipa": "/tɪmˈpænɪk ˈmɛmbreɪn/",
+   "meaning_vi": "màng nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "TM",
+   "morphology": [
+    {
+     "part": "tympan(o)-",
+     "type": "root",
+     "meaning_vi": "trống, màng nhĩ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "tympanic membrane",
+     "vi_surface": "màng nhĩ"
+    },
+    {
+     "sentence_id": "s7",
+     "surface": "tympanic membranes",
+     "vi_surface": "màng nhĩ"
+    },
+    {
+     "sentence_id": "s8",
+     "surface": "tympanic membrane",
+     "vi_surface": "màng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "perforation",
+   "term": "perforation",
+   "pos": "noun",
+   "ipa": "/ˌpɜːrfəˈreɪʃən/",
+   "meaning_vi": "lỗ thủng",
+   "category": "sign",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "per-",
+     "type": "prefix",
+     "meaning_vi": "xuyên qua"
+    },
+    {
+     "part": "for-",
+     "type": "root",
+     "meaning_vi": "khoan"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "perforation",
+     "vi_surface": "lỗ thủng"
+    },
+    {
+     "sentence_id": "s8",
+     "surface": "perforation",
+     "vi_surface": "lỗ thủng"
+    },
+    {
+     "sentence_id": "s9",
+     "surface": "perforation",
+     "vi_surface": "lỗ thủng"
+    }
+   ]
+  },
+  {
+   "id": "graft",
+   "term": "graft",
+   "pos": "noun",
+   "ipa": "/ɡræft/",
+   "meaning_vi": "mảnh ghép",
+   "category": "procedure",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "graft",
+     "vi_surface": "mảnh ghép"
+    },
+    {
+     "sentence_id": "s53",
+     "surface": "graft",
+     "vi_surface": "mảnh ghép"
+    },
+    {
+     "sentence_id": "s55",
+     "surface": "graft",
+     "vi_surface": "mảnh ghép"
+    }
+   ]
+  },
+  {
+   "id": "auricle",
+   "term": "auricle",
+   "pos": "noun",
+   "ipa": "/ˈɔːrɪkəl/",
+   "meaning_vi": "vành tai",
+   "category": "anatomy",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "auri-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-cle",
+     "type": "suffix",
+     "meaning_vi": "nhỏ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "auricles"
+    }
+   ]
+  },
+  {
+   "id": "ossicle",
+   "term": "ossicle",
+   "pos": "noun",
+   "ipa": "/ˈɑːsɪkəl/",
+   "meaning_vi": "xương con",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Ba xương nhỏ của tai giữa: búa, đe, bàn đạp.",
+   "morphology": [
+    {
+     "part": "oss-",
+     "type": "root",
+     "meaning_vi": "xương"
+    },
+    {
+     "part": "-icle",
+     "type": "suffix",
+     "meaning_vi": "nhỏ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "ossicles",
+     "vi_surface": "xương con"
+    }
+   ]
+  },
+  {
+   "id": "incus",
+   "term": "incus",
+   "pos": "noun",
+   "ipa": "/ˈɪŋkəs/",
+   "meaning_vi": "xương đe",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s14",
+     "surface": "incus",
+     "vi_surface": "xương đe"
+    },
+    {
+     "sentence_id": "s68",
+     "surface": "incus",
+     "vi_surface": "xương đe"
+    }
+   ]
+  },
+  {
+   "id": "malleus",
+   "term": "malleus",
+   "pos": "noun",
+   "ipa": "/ˈmæliəs/",
+   "meaning_vi": "xương búa",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s14",
+     "surface": "malleus",
+     "vi_surface": "xương búa"
+    }
+   ]
+  },
+  {
+   "id": "stapes",
+   "term": "stapes",
+   "pos": "noun",
+   "ipa": "/ˈsteɪpiːz/",
+   "meaning_vi": "xương bàn đạp",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s15",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    },
+    {
+     "sentence_id": "s19",
+     "surface": "Stapes",
+     "vi_surface": "xương bàn đạp"
+    },
+    {
+     "sentence_id": "s20",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    }
+   ]
+  },
+  {
+   "id": "stapedectomy",
+   "term": "stapedectomy",
+   "pos": "noun",
+   "ipa": "/ˌsteɪpəˈdɛktəmi/",
+   "meaning_vi": "cắt bỏ xương bàn đạp",
+   "category": "procedure",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "staped-",
+     "type": "root",
+     "meaning_vi": "xương bàn đạp"
+    },
+    {
+     "part": "-ectomy",
+     "type": "suffix",
+     "meaning_vi": "cắt bỏ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s21",
+     "surface": "stapedectomy",
+     "vi_surface": "cắt bỏ xương bàn đạp"
+    }
+   ]
+  },
+  {
+   "id": "otologist",
+   "term": "otologist",
+   "pos": "noun",
+   "ipa": "/oʊˈtɑːlədʒɪst/",
+   "meaning_vi": "bác sĩ tai học",
+   "category": "academic",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "ot(o)-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-logist",
+     "type": "suffix",
+     "meaning_vi": "người chuyên về"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s23",
+     "surface": "otologists",
+     "vi_surface": "nhà tai học"
+    },
+    {
+     "sentence_id": "s44",
+     "surface": "otologist",
+     "vi_surface": "nhà tai học"
+    },
+    {
+     "sentence_id": "s48",
+     "surface": "otologists",
+     "vi_surface": "nhà tai học"
+    }
+   ]
+  },
+  {
+   "id": "stapes-mobilization",
+   "term": "stapes mobilization",
+   "pos": "noun phrase",
+   "ipa": "/ˈsteɪpiːz ˌmoʊbələˈzeɪʃən/",
+   "meaning_vi": "di động hóa xương bàn đạp",
+   "category": "procedure",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s23",
+     "surface": "stapes mobilization",
+     "vi_surface": "di động hóa xương bàn đạp"
+    },
+    {
+     "sentence_id": "s25",
+     "surface": "stapes mobilizations",
+     "vi_surface": "di động hóa xương bàn đạp"
+    }
+   ]
+  },
+  {
+   "id": "ankylosis",
+   "term": "ankylosis",
+   "pos": "noun",
+   "ipa": "/ˌæŋkəˈloʊsɪs/",
+   "meaning_vi": "cứng khớp",
+   "category": "sign",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "ankyl-",
+     "type": "root",
+     "meaning_vi": "cong, dính"
+    },
+    {
+     "part": "-osis",
+     "type": "suffix",
+     "meaning_vi": "tình trạng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s24",
+     "surface": "ankylosis",
+     "vi_surface": "cứng khớp"
+    }
+   ]
+  },
+  {
+   "id": "deafness",
+   "term": "deafness",
+   "pos": "noun",
+   "ipa": "/ˈdɛfnəs/",
+   "meaning_vi": "điếc",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s30",
+     "surface": "deafness",
+     "vi_surface": "điếc"
+    },
+    {
+     "sentence_id": "s48",
+     "surface": "deafness",
+     "vi_surface": "điếc"
+    },
+    {
+     "sentence_id": "s49",
+     "surface": "deafness",
+     "vi_surface": "điếc"
+    }
+   ]
+  },
+  {
+   "id": "brain-abscess",
+   "term": "brain abscess",
+   "pos": "noun phrase",
+   "ipa": "/breɪn ˈæbsɛs/",
+   "meaning_vi": "áp xe não",
+   "category": "disease",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s34",
+     "surface": "Brain Abscesses",
+     "vi_surface": "áp xe não"
+    },
+    {
+     "sentence_id": "s36",
+     "surface": "brain abscess",
+     "vi_surface": "áp xe não"
+    },
+    {
+     "sentence_id": "s37",
+     "surface": "brain abscess",
+     "vi_surface": "áp xe não"
+    }
+   ]
+  },
+  {
+   "id": "mastoid",
+   "term": "mastoid",
+   "pos": "noun",
+   "ipa": "/ˈmæstɔɪd/",
+   "meaning_vi": "xương chũm",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần xương thái dương sau tai, chứa các tế bào khí.",
+   "morphology": [
+    {
+     "part": "mast-",
+     "type": "root",
+     "meaning_vi": "vú"
+    },
+    {
+     "part": "-oid",
+     "type": "suffix",
+     "meaning_vi": "giống như"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s35",
+     "surface": "mastoid",
+     "vi_surface": "xương chũm"
+    },
+    {
+     "sentence_id": "s40",
+     "surface": "mastoid",
+     "vi_surface": "xương chũm"
+    },
+    {
+     "sentence_id": "s52",
+     "surface": "mastoid",
+     "vi_surface": "xương chũm"
+    }
+   ]
+  },
+  {
+   "id": "mastoiditis",
+   "term": "mastoiditis",
+   "pos": "noun",
+   "ipa": "/ˌmæstɔɪˈdaɪtɪs/",
+   "meaning_vi": "viêm xương chũm",
+   "category": "disease",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "mastoid",
+     "type": "root",
+     "meaning_vi": "xương chũm"
+    },
+    {
+     "part": "-itis",
+     "type": "suffix",
+     "meaning_vi": "viêm"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s35",
+     "surface": "mastoiditis",
+     "vi_surface": "viêm xương chũm"
+    }
+   ]
+  },
+  {
+   "id": "mortality",
+   "term": "mortality",
+   "pos": "noun",
+   "ipa": "/mɔːrˈtæləti/",
+   "meaning_vi": "tử vong",
+   "category": "academic",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s35",
+     "surface": "mortality",
+     "vi_surface": "tử vong"
+    }
+   ]
+  },
+  {
+   "id": "morbidity",
+   "term": "morbidity",
+   "pos": "noun",
+   "ipa": "/mɔːrˈbɪdəti/",
+   "meaning_vi": "biến chứng",
+   "category": "academic",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s35",
+     "surface": "morbidity",
+     "vi_surface": "biến chứng"
+    }
+   ]
+  },
+  {
+   "id": "abscess",
+   "term": "abscess",
+   "pos": "noun",
+   "ipa": "/ˈæbsɛs/",
+   "meaning_vi": "áp xe",
+   "category": "disease",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s36",
+     "surface": "abscess",
+     "vi_surface": "áp xe"
+    },
+    {
+     "sentence_id": "s40",
+     "surface": "abscesses",
+     "vi_surface": "áp xe"
+    },
+    {
+     "sentence_id": "s42",
+     "surface": "abscesses",
+     "vi_surface": "áp xe"
+    }
+   ]
+  },
+  {
+   "id": "sinus-thrombosis",
+   "term": "sinus thrombosis",
+   "pos": "noun phrase",
+   "ipa": "/ˈsaɪnəs θrɑːmˈboʊsɪs/",
+   "meaning_vi": "huyết khối xoang",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "thromb-",
+     "type": "root",
+     "meaning_vi": "cục máu đông"
+    },
+    {
+     "part": "-osis",
+     "type": "suffix",
+     "meaning_vi": "tình trạng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s36",
+     "surface": "sinus thrombosis",
+     "vi_surface": "huyết khối xoang"
+    },
+    {
+     "sentence_id": "s38",
+     "surface": "sinus thrombosis",
+     "vi_surface": "huyết khối xoang"
+    }
+   ]
+  },
+  {
+   "id": "meningitis",
+   "term": "meningitis",
+   "pos": "noun",
+   "ipa": "/ˌmɛnɪnˈdʒaɪtɪs/",
+   "meaning_vi": "viêm màng não",
+   "category": "disease",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "mening-",
+     "type": "root",
+     "meaning_vi": "màng não"
+    },
+    {
+     "part": "-itis",
+     "type": "suffix",
+     "meaning_vi": "viêm"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s36",
+     "surface": "Meningitis",
+     "vi_surface": "Viêm màng não"
+    }
+   ]
+  },
+  {
+   "id": "mastoidectomy",
+   "term": "mastoidectomy",
+   "pos": "noun",
+   "ipa": "/ˌmæstɔɪˈdɛktəmi/",
+   "meaning_vi": "khoét chũm",
+   "category": "procedure",
+   "level": 2,
+   "definition_vi": "Phẫu thuật khoan mở các tế bào khí xương chũm.",
+   "morphology": [
+    {
+     "part": "mastoid",
+     "type": "root",
+     "meaning_vi": "xương chũm"
+    },
+    {
+     "part": "-ectomy",
+     "type": "suffix",
+     "meaning_vi": "cắt bỏ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s39",
+     "surface": "mastoidectomy",
+     "vi_surface": "khoét chũm"
+    }
+   ]
+  },
+  {
+   "id": "otology",
+   "term": "otology",
+   "pos": "noun",
+   "ipa": "/oʊˈtɑːlədʒi/",
+   "meaning_vi": "tai học",
+   "category": "academic",
+   "level": 1,
+   "definition_vi": "Chuyên ngành nghiên cứu và điều trị bệnh tai.",
+   "morphology": [
+    {
+     "part": "ot(o)-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-logy",
+     "type": "suffix",
+     "meaning_vi": "môn học"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s41",
+     "surface": "otology",
+     "vi_surface": "phẫu thuật tai"
+    }
+   ]
+  },
+  {
+   "id": "suppuration",
+   "term": "suppuration",
+   "pos": "noun",
+   "ipa": "/ˌsʌpjəˈreɪʃən/",
+   "meaning_vi": "mưng mủ",
+   "category": "sign",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "sub-",
+     "type": "prefix",
+     "meaning_vi": "dưới"
+    },
+    {
+     "part": "pur",
+     "type": "root",
+     "meaning_vi": "mủ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s43",
+     "surface": "Suppuration",
+     "vi_surface": "Mưng mủ"
+    }
+   ]
+  },
+  {
+   "id": "semicircular-canal",
+   "term": "semicircular canal",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛmiˈsɜːrkjələr kəˈnæl/",
+   "meaning_vi": "ống bán khuyên",
+   "category": "anatomy",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "semi-",
+     "type": "prefix",
+     "meaning_vi": "nửa"
+    },
+    {
+     "part": "circul-",
+     "type": "root",
+     "meaning_vi": "vòng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s47",
+     "surface": "Semicircular Canal",
+     "vi_surface": "ống bán khuyên"
+    },
+    {
+     "sentence_id": "s52",
+     "surface": "semicircular canal",
+     "vi_surface": "ống bán khuyên"
+    },
+    {
+     "sentence_id": "s55",
+     "surface": "semicircular canal",
+     "vi_surface": "ống bán khuyên"
+    }
+   ]
+  },
+  {
+   "id": "fenestration",
+   "term": "fenestration",
+   "pos": "noun",
+   "ipa": "/ˌfɛnəˈstreɪʃən/",
+   "meaning_vi": "mở cửa sổ",
+   "category": "procedure",
+   "level": 3,
+   "definition_vi": "Tạo cửa sổ mới trên ống bán khuyên ngang để điều trị xốp xơ tai (nay không còn dùng).",
+   "morphology": [
+    {
+     "part": "fenestr-",
+     "type": "root",
+     "meaning_vi": "cửa sổ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s47",
+     "surface": "Fenestration",
+     "vi_surface": "Mở cửa sổ"
+    },
+    {
+     "sentence_id": "s58",
+     "surface": "fenestration",
+     "vi_surface": "mở cửa sổ"
+    },
+    {
+     "sentence_id": "s67",
+     "surface": "fenestration",
+     "vi_surface": "mở cửa sổ"
+    }
+   ]
+  },
+  {
+   "id": "otosclerosis",
+   "term": "otosclerosis",
+   "pos": "noun",
+   "ipa": "/ˌoʊtoʊskləˈroʊsɪs/",
+   "meaning_vi": "xốp xơ tai",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Bệnh loạn sản xương bao tai, thường gây cố định xương bàn đạp.",
+   "morphology": [
+    {
+     "part": "ot(o)-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "scler-",
+     "type": "root",
+     "meaning_vi": "cứng"
+    },
+    {
+     "part": "-osis",
+     "type": "suffix",
+     "meaning_vi": "tình trạng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s49",
+     "surface": "otosclerosis",
+     "vi_surface": "xốp xơ tai"
+    },
+    {
+     "sentence_id": "s55",
+     "surface": "otosclerosis",
+     "vi_surface": "xốp xơ tai"
+    },
+    {
+     "sentence_id": "s62",
+     "surface": "otosclerosis",
+     "vi_surface": "xốp xơ tai"
+    }
+   ]
+  },
+  {
+   "id": "fistula",
+   "term": "fistula",
+   "pos": "noun",
+   "ipa": "/ˈfɪstʃələ/",
+   "meaning_vi": "lỗ rò",
+   "category": "sign",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s52",
+     "surface": "fistula",
+     "vi_surface": "lỗ rò"
+    },
+    {
+     "sentence_id": "s59",
+     "surface": "fistulae",
+     "vi_surface": "lỗ rò"
+    },
+    {
+     "sentence_id": "s65",
+     "surface": "fistula",
+     "vi_surface": "lỗ rò"
+    }
+   ]
+  },
+  {
+   "id": "vertigo",
+   "term": "vertigo",
+   "pos": "noun",
+   "ipa": "/ˈvɜːrtɪɡoʊ/",
+   "meaning_vi": "chóng mặt",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s53",
+     "surface": "vertigo",
+     "vi_surface": "chóng mặt"
+    }
+   ]
+  },
+  {
+   "id": "labyrinth",
+   "term": "labyrinth",
+   "pos": "noun",
+   "ipa": "/ˈlæbərɪnθ/",
+   "meaning_vi": "mê nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Tai trong, gồm ốc tai và hệ tiền đình.",
+   "occurrences": [
+    {
+     "sentence_id": "s55",
+     "surface": "labyrinth",
+     "vi_surface": "mê nhĩ"
+    },
+    {
+     "sentence_id": "s59",
+     "surface": "labyrinth",
+     "vi_surface": "mê nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "microscope",
+   "term": "microscope",
+   "pos": "noun",
+   "ipa": "/ˈmaɪkrəskoʊp/",
+   "meaning_vi": "kính hiển vi",
+   "category": "instrument",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "micro-",
+     "type": "prefix",
+     "meaning_vi": "nhỏ"
+    },
+    {
+     "part": "-scope",
+     "type": "suffix",
+     "meaning_vi": "dụng cụ quan sát"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s61",
+     "surface": "microscope",
+     "vi_surface": "kính hiển vi"
+    },
+    {
+     "sentence_id": "s70",
+     "surface": "microscope",
+     "vi_surface": "kính hiển vi"
+    }
+   ]
+  }
+ ]
+}

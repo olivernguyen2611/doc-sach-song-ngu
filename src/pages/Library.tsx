@@ -72,6 +72,12 @@ export function BookPage() {
       <Link to="/" className="text-sm text-stone-500">‹ Thư viện</Link>
       <h1 className="mt-1 text-2xl font-bold">{b.title_vi}</h1>
       <div className="text-stone-500">{b.title_en}</div>
+      {b.credit_vi && (
+        <details className="mt-2 text-xs text-stone-500">
+          <summary className="cursor-pointer">Nguồn &amp; giấy phép</summary>
+          <p className="mt-1 break-words">{b.credit_vi}</p>
+        </details>
+      )}
       <div className="mt-4 space-y-5">
         {b.chapters.map((c) => (
           <section key={c.id}>

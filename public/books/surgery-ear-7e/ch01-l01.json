@@ -1,0 +1,1181 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch01",
+ "lesson_id": "ch01-l01",
+ "title_en": "The History of Modern Otologic and Neurotologic Surgery",
+ "title_vi": "Lịch sử phẫu thuật tai và thần kinh tai hiện đại",
+ "specialty": "ent",
+ "source": {
+  "pages": "3-5"
+ },
+ "created_at": "2026-12-21",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "3"
+  },
+  {
+   "id": "b2",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s11",
+    "s12"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s13"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s14"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44",
+    "s45",
+    "s46",
+    "s47",
+    "s48",
+    "s49",
+    "s50",
+    "s51",
+    "s52"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "page_marker",
+   "page": "4"
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s53",
+    "s54"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s55",
+    "s56"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s57",
+    "s58"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "page_marker",
+   "page": "5"
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s59",
+    "s60"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s61",
+    "s62"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s63",
+    "s64"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "The introduction of anesthesia with ether and chloroform in the 1840s and the setting up of asepsis (sterilization), antisepsis (disinfection), and arterial clamps in the 1860s opened up a completely new surgical era with the possibility to operate for more than only a few minutes with fewer surgical complications.",
+   "vi": "Việc đưa vào sử dụng gây mê bằng ether và chloroform trong thập niên 1840, cùng với việc thiết lập vô khuẩn (tiệt khuẩn), sát khuẩn (khử khuẩn) và kẹp động mạch trong thập niên 1860 đã mở ra một kỷ nguyên phẫu thuật hoàn toàn mới, cho phép mổ lâu hơn vài phút với ít biến chứng phẫu thuật hơn."
+  },
+  {
+   "id": "s2",
+   "en": "In parallel, medication for pain relief became synthetized, thus rendering postoperative care more successful and affordable for the patients [1].",
+   "vi": "Song song đó, các thuốc giảm đau được tổng hợp, giúp chăm sóc hậu phẫu hiệu quả hơn và người bệnh có thể chi trả được [1]."
+  },
+  {
+   "id": "s3",
+   "en": "It was the beginning of safer and more effective surgery, allowing operative otology to definitively engage in its modern development from the 1870s and finally enlarge its field of expertise in the surrounding structures since the 1960s.",
+   "vi": "Đó là khởi đầu của một nền phẫu thuật an toàn và hiệu quả hơn, cho phép phẫu thuật tai (operative otology) dứt khoát bước vào giai đoạn phát triển hiện đại từ thập niên 1870 và cuối cùng mở rộng lĩnh vực chuyên môn sang các cấu trúc lân cận từ thập niên 1960."
+  },
+  {
+   "id": "s4",
+   "en": "Friedrich Bezold (Fig. 1.1), who inspired George Shambaugh Jr. (Fig. 1.2), the father of this book, wrote in 1906: “Our therapeutic actions are mostly of surgical nature as in most of the well-developed specialties.",
+   "vi": "Friedrich Bezold (Hình 1.1), người truyền cảm hứng cho George Shambaugh Jr. (Hình 1.2) – cha đẻ của cuốn sách này – đã viết năm 1906: “Hoạt động điều trị của chúng ta phần lớn mang tính ngoại khoa, như ở hầu hết các chuyên khoa phát triển."
+  },
+  {
+   "id": "s5",
+   "en": "But the danger of an incompetent operator who does not know the variations is much greater here than in any other region […]",
+   "vi": "Nhưng mối nguy từ một phẫu thuật viên kém năng lực, không biết các biến thể, ở đây lớn hơn nhiều so với bất kỳ vùng nào khác […]"
+  },
+  {
+   "id": "s6",
+   "en": "It requires, therefore, years of practice to gain an accurate judgment and use the many points gained by the examination, which is equally true of the many delicate operations that have to be performed in this way” [4].",
+   "vi": "Vì vậy, cần nhiều năm thực hành mới có được nhận định chính xác và tận dụng được nhiều điểm thu được qua thăm khám, điều này cũng đúng với nhiều phẫu thuật tinh tế phải thực hiện theo cách này” [4]."
+  },
+  {
+   "id": "s7",
+   "en": "The roots of ear surgery can be found in antiquity [5].",
+   "vi": "Cội nguồn của phẫu thuật tai có thể tìm thấy từ thời cổ đại [5]."
+  },
+  {
+   "id": "s8",
+   "en": "Its progressive evolution is related to different factors, notably the development of instruments improving the quality of vision in the ear, the growth of knowledge regarding ear anatomy and pathology, the invention of various small surgical instruments, and the ingenuity of man [6].",
+   "vi": "Sự tiến triển dần dần của nó gắn với nhiều yếu tố, đáng chú ý là sự phát triển của các dụng cụ cải thiện chất lượng quan sát trong tai, sự gia tăng hiểu biết về giải phẫu và bệnh học tai, việc phát minh nhiều dụng cụ phẫu thuật nhỏ, và sự khéo léo của con người [6]."
+  },
+  {
+   "id": "s9",
+   "en": "It is impossible to describe the modern history of surgical otology and neurotology in a few pages.",
+   "vi": "Không thể mô tả lịch sử hiện đại của phẫu thuật tai và thần kinh tai chỉ trong vài trang."
+  },
+  {
+   "id": "s10",
+   "en": "Only the great steps, exemplified by the main actual operations, will be presented [7].",
+   "vi": "Chỉ những bước tiến lớn, được minh họa bằng các phẫu thuật chính hiện nay, sẽ được trình bày [7]."
+  },
+  {
+   "id": "s11",
+   "en": "<b>Fig. 1.1</b> Friedrich Bezold [2].",
+   "vi": "<b>Hình 1.1</b> Friedrich Bezold [2]."
+  },
+  {
+   "id": "s12",
+   "en": "(Courtesy of Albert Mudry MD, PhD)",
+   "vi": "(Courtesy of Albert Mudry MD, PhD)"
+  },
+  {
+   "id": "s13",
+   "en": "<b>Fig. 1.2</b> George Shambaugh Jr. (Reprinted with permission from Rubin W. George Shambaugh [3])",
+   "vi": "<b>Hình 1.2</b> George Shambaugh Jr. (Reprinted with permission from Rubin W. George Shambaugh [3])"
+  },
+  {
+   "id": "s14",
+   "en": "Mastoidectomy",
+   "vi": "Khoét chũm"
+  },
+  {
+   "id": "s15",
+   "en": "In the 1850s, surgery of the ear was limited to the auricle (trauma and tumors), artificial tympanic membrane perforation and the first attempts to develop a tympanostomy tube, and extraction of foreign bodies and polyps.",
+   "vi": "Trong thập niên 1850, phẫu thuật tai chỉ giới hạn ở vành tai (chấn thương và khối u), chọc thủng màng nhĩ nhân tạo và những nỗ lực đầu tiên chế tạo ống thông khí màng nhĩ, cùng với lấy dị vật và polyp."
+  },
+  {
+   "id": "s16",
+   "en": "The number of instruments was thus limited.",
+   "vi": "Vì vậy, số lượng dụng cụ còn hạn chế."
+  },
+  {
+   "id": "s17",
+   "en": "Nevertheless, some surgeons started to surgically open the mastoid area in cases of inflammation of the mastoid area and the internal part of the ear.",
+   "vi": "Tuy nhiên, một số phẫu thuật viên đã bắt đầu mở vùng chũm bằng phẫu thuật trong các trường hợp viêm vùng chũm và phần trong của tai."
+  },
+  {
+   "id": "s18",
+   "en": "William Wilde described his postauricular incision known as “Wilde’s incision” [8].",
+   "vi": "William Wilde mô tả đường rạch sau tai, được biết đến với tên “đường rạch Wilde” [8]."
+  },
+  {
+   "id": "s19",
+   "en": "Another was Anton von Tröltsch who wrote: we “should again draw attention to a discredited and forgotten operation, the opening of the mastoid, and help to give it the place it deserves in surgery” [9].",
+   "vi": "Một người khác là Anton von Tröltsch, người đã viết: chúng ta “cần một lần nữa lưu tâm đến một phẫu thuật bị mất uy tín và bị lãng quên, đó là mở xương chũm, và giúp nó có được vị trí xứng đáng trong ngoại khoa” [9]."
+  },
+  {
+   "id": "s20",
+   "en": "In 1873, Hermann Schwartze (Fig. 1.3) published an extensive description of his experience in the treatment of mastoid disease [11].",
+   "vi": "Năm 1873, Hermann Schwartze (Hình 1.3) công bố một mô tả chi tiết về kinh nghiệm điều trị bệnh lý xương chũm của ông [11]."
+  },
+  {
+   "id": "s21",
+   "en": "He laid down clear indications for surgery: mastoid infection which had failed to settle by conventional anti-inflammatory means within a week; postaural, external ear canal or cervical abscess formation; postaural fistulae and chronic middle ear suppuration with cholesteatoma.",
+   "vi": "Ông đặt ra các chỉ định phẫu thuật rõ ràng: nhiễm trùng xương chũm không thuyên giảm sau một tuần điều trị chống viêm thông thường; hình thành áp xe sau tai, ở ống tai ngoài hoặc vùng cổ; rò sau tai và viêm tai giữa mạn tính chảy mủ có cholesteatoma."
+  },
+  {
+   "id": "s22",
+   "en": "His principle was to open the diseased mastoid antrum using, at first, a trephine.",
+   "vi": "Nguyên tắc của ông là mở sào bào chũm bị bệnh, lúc đầu bằng khoan trephine."
+  },
+  {
+   "id": "s23",
+   "en": "This was later replaced by the hammer and chisel (the gouge was introduced in about 1890).",
+   "vi": "Về sau dụng cụ này được thay bằng búa và đục (đục máng được đưa vào khoảng năm 1890)."
+  },
+  {
+   "id": "s24",
+   "en": "His earlier mastoidectomies were “funnelled antrostomies,” the idea being to always have a direct vision of the surgical field.",
+   "vi": "Các ca khoét chũm đầu tiên của ông là “mở sào bào hình phễu” (funnelled antrostomy), với ý tưởng luôn quan sát trực tiếp phẫu trường."
+  },
+  {
+   "id": "s25",
+   "en": "Later, a full cortical mastoidectomy was introduced but it soon became apparent that, although the operation was good for acute mastoiditis, the original claims for the treatment of chronic middle ear disease and cholesteatoma were not substantiated.",
+   "vi": "Sau đó, khoét chũm vỏ xương toàn bộ được áp dụng, nhưng sớm nhận thấy rằng, dù phẫu thuật này tốt cho viêm xương chũm cấp, những tuyên bố ban đầu về điều trị bệnh tai giữa mạn tính và cholesteatoma đã không được chứng minh."
+  },
+  {
+   "id": "s26",
+   "en": "Thus, there grew a need for a more radical operation with notably the removal of one or more ossicles in order to bring about the cessation of the purulent otorrhoea.",
+   "vi": "Do đó, nảy sinh nhu cầu về một phẫu thuật triệt để hơn, đáng chú ý là lấy bỏ một hoặc nhiều xương con nhằm chấm dứt tình trạng chảy mủ tai."
+  },
+  {
+   "id": "s27",
+   "en": "This led to the production of some specific small instruments.",
+   "vi": "Điều này dẫn đến việc chế tạo một số dụng cụ nhỏ chuyên biệt."
+  },
+  {
+   "id": "s28",
+   "en": "In 1889, Ernst Küster (Fig. 1.4) [13] recommended the removal of the posterior meatal wall and Ernst von Bergmann [14], the removal of the outer attic wall.",
+   "vi": "Năm 1889, Ernst Küster (Hình 1.4) [13] khuyến cáo lấy bỏ thành sau ống tai và Ernst von Bergmann [14] khuyến cáo lấy bỏ tường thượng nhĩ ngoài."
+  },
+  {
+   "id": "s29",
+   "en": "Küster wrote: “The rational treatment must be based on the surgical principle that a diseased bony cavity should be opened up extensively, all diseased tissue removed, and the source of suppuration brought clearly to the light.",
+   "vi": "Küster viết: “Điều trị hợp lý phải dựa trên nguyên tắc ngoại khoa là một hốc xương bị bệnh cần được mở rộng, lấy bỏ toàn bộ mô bệnh và đưa nguồn gốc của ổ mủ ra ánh sáng."
+  },
+  {
+   "id": "s30",
+   "en": "The pus must nowhere be hindered in its outflow.”",
+   "vi": "Mủ không được bị cản trở dòng chảy ở bất kỳ đâu.”"
+  },
+  {
+   "id": "s31",
+   "en": "These principles were further advanced by Ludwig Stacke (Fig. 1.5) and Emmanuel Zaufal (Fig. 1.6), who sought to combine the tympanic cavity, attic, and antrum into one cavity which facilitated inspection and dressing.",
+   "vi": "Những nguyên tắc này được Ludwig Stacke (Hình 1.5) và Emmanuel Zaufal (Hình 1.6) phát triển thêm; hai ông tìm cách hợp nhất hòm nhĩ, thượng nhĩ và sào bào thành một hốc duy nhất, giúp thuận lợi cho việc quan sát và thay băng."
+  },
+  {
+   "id": "s32",
+   "en": "There was no fundamental difference between their operations except that Stacke [17] worked backwards from the attic to the antrum and Zaufal [18] forwards from the antrum to the attic.",
+   "vi": "Không có khác biệt cơ bản nào giữa các phẫu thuật của hai ông, ngoại trừ việc Stacke [17] đi ngược từ thượng nhĩ ra sào bào còn Zaufal [18] đi xuôi từ sào bào vào thượng nhĩ."
+  },
+  {
+   "id": "s33",
+   "en": "Otto Körner suggested a modification of the radical operation that consisted of removing the upper posterior wall of the auditory canal and the outer wall of the antrum, leaving some of the outer attic wall in order to preserve the malleus and incus.",
+   "vi": "Otto Körner đề xuất một biến đổi của phẫu thuật tiệt căn, gồm lấy bỏ thành trên – sau của ống tai và thành ngoài của sào bào, để lại một phần tường thượng nhĩ ngoài nhằm bảo tồn xương búa và xương đe."
+  },
+  {
+   "id": "s34",
+   "en": "Schwartze, in 1893, also extended his own simple mastoidectomy to include removal of the posterior and superior meatal walls and middle ear contents.",
+   "vi": "Năm 1893, Schwartze cũng mở rộng phẫu thuật khoét chũm đơn giản của mình để bao gồm cả lấy bỏ thành sau và thành trên ống tai cùng các thành phần trong tai giữa."
+  },
+  {
+   "id": "s35",
+   "en": "The set of instruments largely expended to complete such an operation, and the operation room was specifically arranged.",
+   "vi": "Bộ dụng cụ được mở rộng đáng kể để hoàn thành một phẫu thuật như vậy, và phòng mổ được bố trí chuyên biệt."
+  },
+  {
+   "id": "s36",
+   "en": "One of the problems with the earlier cases of radical mastoidectomy was that after healing, the cavity became inaccessible from the ear canal.",
+   "vi": "Một trong những vấn đề của các ca khoét chũm tiệt căn đầu tiên là sau khi lành, hốc mổ không còn tiếp cận được từ ống tai."
+  },
+  {
+   "id": "s37",
+   "en": "To overcome this, the meatoplasty was devised by Stacke, Schwartze, Rudolf Panse (Fig. 1.7), and others.",
+   "vi": "Để khắc phục, phẫu thuật tạo hình cửa tai (meatoplasty) đã được nghĩ ra bởi Stacke, Schwartze, Rudolf Panse (Hình 1.7) và những người khác."
+  },
+  {
+   "id": "s38",
+   "en": "The enlarged meatus gave good access to the cavity and enabled closure of the postaural wound by primary suture.",
+   "vi": "Cửa tai được mở rộng cho phép tiếp cận tốt hốc mổ và cho phép đóng kỳ đầu vết mổ sau tai."
+  },
+  {
+   "id": "s39",
+   "en": "Before meatoplasty, it was quite common for a deliberate postaural fistula to be created to facilitate dressing of the mastoid cavity.",
+   "vi": "Trước khi có tạo hình cửa tai, việc chủ động tạo một lỗ rò sau tai để thuận tiện thay băng hốc chũm là khá phổ biến."
+  },
+  {
+   "id": "s40",
+   "en": "There followed a period of a few years during which time many ears were automatically subjected to the radical operation and patients suffered from often unnecessary hearing loss.",
+   "vi": "Tiếp theo là một giai đoạn vài năm, trong đó nhiều tai bị đưa vào phẫu thuật tiệt căn một cách máy móc và người bệnh phải chịu nghe kém, thường là không cần thiết."
+  },
+  {
+   "id": "s41",
+   "en": "The same men who first advocated the radical procedure were themselves the first to attempt to save the ossicles and hence the hearing.",
+   "vi": "Chính những người đầu tiên chủ trương phẫu thuật tiệt căn lại là những người đầu tiên tìm cách bảo tồn các xương con và nhờ đó bảo tồn sức nghe."
+  },
+  {
+   "id": "s42",
+   "en": "They thus initiated the phase of conservatism aimed at the preservation of the middle ear function in those cases with only atticoantral disease and otherwise healthy middle ears.",
+   "vi": "Như vậy, họ đã khởi đầu giai đoạn bảo tồn, nhằm giữ chức năng tai giữa ở những trường hợp chỉ có bệnh lý thượng nhĩ – sào bào và tai giữa còn lại lành."
+  },
+  {
+   "id": "s43",
+   "en": "The incisions of these early mastoid operations were mostly postauricular.",
+   "vi": "Đường rạch của các phẫu thuật chũm thời kỳ đầu phần lớn là đường sau tai."
+  },
+  {
+   "id": "s44",
+   "en": "Fritz Thies claimed that the endaural approach to radical mastoidectomy was his invention [20] but the earliest record of an endaural incision is credited to Johannes Kessel in 1885 [21].",
+   "vi": "Fritz Thies cho rằng đường vào trong tai (endaural) để khoét chũm tiệt căn là phát minh của ông [20], nhưng ghi nhận sớm nhất về đường rạch trong tai được ghi công cho Johannes Kessel năm 1885 [21]."
+  },
+  {
+   "id": "s45",
+   "en": "In 1910, Gustav Bondy [22] described his endomeatal atticoantrostomy, the “Bondy’s operation”, which became largely used in the first part of the twentieth century.",
+   "vi": "Năm 1910, Gustav Bondy [22] mô tả phẫu thuật mở thượng nhĩ – sào bào qua ống tai, tức “phẫu thuật Bondy”, được áp dụng rộng rãi trong nửa đầu thế kỷ XX."
+  },
+  {
+   "id": "s46",
+   "en": "It resembles that of the classical radical mastoidectomy, but it differs, in that the ossicles and intact pars tensa of the tympanic membrane are left in place.",
+   "vi": "Phẫu thuật này giống khoét chũm tiệt căn kinh điển, nhưng khác ở chỗ các xương con và phần căng còn nguyên vẹn của màng nhĩ được giữ lại tại chỗ."
+  },
+  {
+   "id": "s47",
+   "en": "At the beginning of the twentieth century, the great lines of the various types of mastoid surgery were described and the first foot-drills were introduced, notably by William Macewen to prepare his transmastoidal route to the brain [23].",
+   "vi": "Vào đầu thế kỷ XX, những đường nét lớn của các loại phẫu thuật xương chũm đã được mô tả và những chiếc khoan đạp chân đầu tiên được đưa vào sử dụng, đáng chú ý là bởi William Macewen để chuẩn bị đường vào não qua xương chũm của ông [23]."
+  },
+  {
+   "id": "s48",
+   "en": "They were in relation with the encountered pathology, notably acute mastoiditis, cholesteatoma, and chronic otitis media.",
+   "vi": "Các phẫu thuật này gắn với bệnh lý gặp phải, đáng chú ý là viêm xương chũm cấp, cholesteatoma và viêm tai giữa mạn tính."
+  },
+  {
+   "id": "s49",
+   "en": "It is at this moment that the first books dealing exclusively with mastoid and ear surgery are published.",
+   "vi": "Chính vào thời điểm này, những cuốn sách đầu tiên chuyên về phẫu thuật xương chũm và phẫu thuật tai được xuất bản."
+  },
+  {
+   "id": "s50",
+   "en": "Frederick Whiting explains why: “The great interest in the importance of the modern mastoid operation appear to furnish adequate reason for the elaboration of the subject by monograph, since, owing to lack of space, the most voluminous of recent textbooks does not attempt the minutiae of detail which are indispensable to the beginner in his lack of experience; such special departments of a specialty are, in fact, beyond the capacity of any work not encyclopedic in its character” [24].",
+   "vi": "Frederick Whiting giải thích lý do: “Mối quan tâm lớn đến tầm quan trọng của phẫu thuật xương chũm hiện đại dường như là lý do đầy đủ để trình bày chi tiết chủ đề này trong một chuyên khảo, bởi vì do thiếu chỗ, ngay cả cuốn giáo trình đồ sộ nhất gần đây cũng không đi vào những chi tiết tỉ mỉ vốn không thể thiếu đối với người mới học còn thiếu kinh nghiệm; những lĩnh vực chuyên sâu như vậy của một chuyên khoa thực tế vượt quá khả năng của bất kỳ tác phẩm nào không mang tính bách khoa” [24]."
+  },
+  {
+   "id": "s51",
+   "en": "By the 1930s, the essential indications for mastoid surgery were established.",
+   "vi": "Đến thập niên 1930, các chỉ định cơ bản của phẫu thuật xương chũm đã được xác lập."
+  },
+  {
+   "id": "s52",
+   "en": "In the 1950s, canal wallup techniques were notably introduced by Claus Jansen to preserve anatomy and function as much as possible [25].",
+   "vi": "Trong thập niên 1950, các kỹ thuật bảo tồn tường ống tai (canal wall-up) được Claus Jansen đưa vào, nhằm bảo tồn giải phẫu và chức năng tối đa có thể [25]."
+  },
+  {
+   "id": "s53",
+   "en": "<b>Fig. 1.3</b> Hermann Schwartze [10].",
+   "vi": "<b>Hình 1.3</b> Hermann Schwartze [10]."
+  },
+  {
+   "id": "s54",
+   "en": "(Courtesy of Albert Mudry MD, PhD)",
+   "vi": "(Courtesy of Albert Mudry MD, PhD)"
+  },
+  {
+   "id": "s55",
+   "en": "<b>Fig. 1.4</b> Ernst Küster [12].",
+   "vi": "<b>Hình 1.4</b> Ernst Küster [12]."
+  },
+  {
+   "id": "s56",
+   "en": "(Courtesy of Albert Mudry MD, PhD)",
+   "vi": "(Courtesy of Albert Mudry MD, PhD)"
+  },
+  {
+   "id": "s57",
+   "en": "<b>Fig. 1.5</b> Ludwig Stacke [15].",
+   "vi": "<b>Hình 1.5</b> Ludwig Stacke [15]."
+  },
+  {
+   "id": "s58",
+   "en": "(Courtesy of Albert Mudry MD, PhD)",
+   "vi": "(Courtesy of Albert Mudry MD, PhD)"
+  },
+  {
+   "id": "s59",
+   "en": "<b>Fig. 1.6</b> Emmanuel Zaufal [16].",
+   "vi": "<b>Hình 1.6</b> Emmanuel Zaufal [16]."
+  },
+  {
+   "id": "s60",
+   "en": "(Courtesy of Albert Mudry MD, PhD)",
+   "vi": "(Courtesy of Albert Mudry MD, PhD)"
+  },
+  {
+   "id": "s61",
+   "en": "<b>Fig. 1.7</b> Rudolf Panse.",
+   "vi": "<b>Hình 1.7</b> Rudolf Panse."
+  },
+  {
+   "id": "s62",
+   "en": "(Reprinted with permission from Zange J [19])",
+   "vi": "(Reprinted with permission from Zange J [19])"
+  },
+  {
+   "id": "s63",
+   "en": "<b>Fig. 1.8</b> Daniel Benett St John Roosa.",
+   "vi": "<b>Hình 1.8</b> Daniel Benett St John Roosa."
+  },
+  {
+   "id": "s64",
+   "en": "(Reprinted with permission from Jackler RK et al. [28])",
+   "vi": "(Reprinted with permission from Jackler RK et al. [28])"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "postoperative",
+   "term": "postoperative",
+   "pos": "adjective",
+   "ipa": "/poʊstˈɑːpərətɪv/",
+   "meaning_vi": "hậu phẫu",
+   "category": "academic",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "post-",
+     "type": "prefix",
+     "meaning_vi": "sau"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "postoperative",
+     "vi_surface": "hậu phẫu"
+    }
+   ]
+  },
+  {
+   "id": "otology",
+   "term": "otology",
+   "pos": "noun",
+   "ipa": "/oʊˈtɑːlədʒi/",
+   "meaning_vi": "tai học",
+   "category": "academic",
+   "level": 1,
+   "definition_vi": "Chuyên ngành nghiên cứu và điều trị bệnh tai.",
+   "morphology": [
+    {
+     "part": "ot(o)-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-logy",
+     "type": "suffix",
+     "meaning_vi": "môn học"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "otology",
+     "vi_surface": "phẫu thuật tai"
+    },
+    {
+     "sentence_id": "s9",
+     "surface": "otology",
+     "vi_surface": "phẫu thuật tai"
+    }
+   ]
+  },
+  {
+   "id": "neurotology",
+   "term": "neurotology",
+   "pos": "noun",
+   "ipa": "/ˌnʊroʊˈtɑːlədʒi/",
+   "meaning_vi": "thần kinh tai",
+   "category": "academic",
+   "level": 2,
+   "definition_vi": "Chuyên ngành về bệnh tai trong, dây VIII và nền sọ bên.",
+   "morphology": [
+    {
+     "part": "neur(o)-",
+     "type": "root",
+     "meaning_vi": "thần kinh"
+    },
+    {
+     "part": "ot(o)-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-logy",
+     "type": "suffix",
+     "meaning_vi": "môn học"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "neurotology",
+     "vi_surface": "thần kinh tai"
+    }
+   ]
+  },
+  {
+   "id": "mastoidectomy",
+   "term": "mastoidectomy",
+   "pos": "noun",
+   "ipa": "/ˌmæstɔɪˈdɛktəmi/",
+   "meaning_vi": "khoét chũm",
+   "category": "procedure",
+   "level": 2,
+   "definition_vi": "Phẫu thuật khoan mở các tế bào khí xương chũm.",
+   "morphology": [
+    {
+     "part": "mastoid",
+     "type": "root",
+     "meaning_vi": "xương chũm"
+    },
+    {
+     "part": "-ectomy",
+     "type": "suffix",
+     "meaning_vi": "cắt bỏ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s14",
+     "surface": "Mastoidectomy",
+     "vi_surface": "Khoét chũm"
+    },
+    {
+     "sentence_id": "s24",
+     "surface": "mastoidectomies",
+     "vi_surface": "khoét chũm"
+    },
+    {
+     "sentence_id": "s25",
+     "surface": "mastoidectomy",
+     "vi_surface": "khoét chũm"
+    }
+   ]
+  },
+  {
+   "id": "tympanic-membrane",
+   "term": "tympanic membrane",
+   "pos": "noun phrase",
+   "ipa": "/tɪmˈpænɪk ˈmɛmbreɪn/",
+   "meaning_vi": "màng nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "TM",
+   "morphology": [
+    {
+     "part": "tympan(o)-",
+     "type": "root",
+     "meaning_vi": "trống, màng nhĩ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s15",
+     "surface": "tympanic membrane",
+     "vi_surface": "màng nhĩ"
+    },
+    {
+     "sentence_id": "s46",
+     "surface": "tympanic membrane",
+     "vi_surface": "màng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "perforation",
+   "term": "perforation",
+   "pos": "noun",
+   "ipa": "/ˌpɜːrfəˈreɪʃən/",
+   "meaning_vi": "lỗ thủng",
+   "category": "sign",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "per-",
+     "type": "prefix",
+     "meaning_vi": "xuyên qua"
+    },
+    {
+     "part": "for-",
+     "type": "root",
+     "meaning_vi": "khoan"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s15",
+     "surface": "perforation",
+     "vi_surface": "thủng"
+    }
+   ]
+  },
+  {
+   "id": "auricle",
+   "term": "auricle",
+   "pos": "noun",
+   "ipa": "/ˈɔːrɪkəl/",
+   "meaning_vi": "vành tai",
+   "category": "anatomy",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "auri-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-cle",
+     "type": "suffix",
+     "meaning_vi": "nhỏ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s15",
+     "surface": "auricle",
+     "vi_surface": "vành tai"
+    }
+   ]
+  },
+  {
+   "id": "mastoid",
+   "term": "mastoid",
+   "pos": "noun",
+   "ipa": "/ˈmæstɔɪd/",
+   "meaning_vi": "xương chũm",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần xương thái dương sau tai, chứa các tế bào khí.",
+   "morphology": [
+    {
+     "part": "mast-",
+     "type": "root",
+     "meaning_vi": "vú"
+    },
+    {
+     "part": "-oid",
+     "type": "suffix",
+     "meaning_vi": "giống như"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s17",
+     "surface": "mastoid",
+     "vi_surface": "chũm"
+    },
+    {
+     "sentence_id": "s19",
+     "surface": "mastoid",
+     "vi_surface": "xương chũm"
+    },
+    {
+     "sentence_id": "s20",
+     "surface": "mastoid",
+     "vi_surface": "xương chũm"
+    }
+   ]
+  },
+  {
+   "id": "postauricular-incision",
+   "term": "postauricular incision",
+   "pos": "noun phrase",
+   "ipa": "/ˌpoʊstɔːˈrɪkjələr ɪnˈsɪʒən/",
+   "meaning_vi": "đường rạch sau tai",
+   "category": "procedure",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "post-",
+     "type": "prefix",
+     "meaning_vi": "sau"
+    },
+    {
+     "part": "auricul-",
+     "type": "root",
+     "meaning_vi": "vành tai"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s18",
+     "surface": "postauricular incision",
+     "vi_surface": "đường rạch sau tai"
+    }
+   ]
+  },
+  {
+   "id": "cholesteatoma",
+   "term": "cholesteatoma",
+   "pos": "noun",
+   "ipa": "/koʊˌlɛstiəˈtoʊmə/",
+   "meaning_vi": "cholesteatoma",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Khối biểu mô sừng hóa phát triển trong tai giữa, phá hủy xương.",
+   "morphology": [
+    {
+     "part": "chole-",
+     "type": "root",
+     "meaning_vi": "mật"
+    },
+    {
+     "part": "steat-",
+     "type": "root",
+     "meaning_vi": "mỡ"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s21",
+     "surface": "cholesteatoma",
+     "vi_surface": "cholesteatoma"
+    },
+    {
+     "sentence_id": "s25",
+     "surface": "cholesteatoma",
+     "vi_surface": "cholesteatoma"
+    },
+    {
+     "sentence_id": "s48",
+     "surface": "cholesteatoma",
+     "vi_surface": "cholesteatoma"
+    }
+   ]
+  },
+  {
+   "id": "indication",
+   "term": "indication",
+   "pos": "noun",
+   "ipa": "/ˌɪndɪˈkeɪʃən/",
+   "meaning_vi": "chỉ định",
+   "category": "academic",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s21",
+     "surface": "indications",
+     "vi_surface": "chỉ định"
+    },
+    {
+     "sentence_id": "s51",
+     "surface": "indications",
+     "vi_surface": "chỉ định"
+    }
+   ]
+  },
+  {
+   "id": "suppuration",
+   "term": "suppuration",
+   "pos": "noun",
+   "ipa": "/ˌsʌpjəˈreɪʃən/",
+   "meaning_vi": "mưng mủ",
+   "category": "sign",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "sub-",
+     "type": "prefix",
+     "meaning_vi": "dưới"
+    },
+    {
+     "part": "pur",
+     "type": "root",
+     "meaning_vi": "mủ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s21",
+     "surface": "suppuration",
+     "vi_surface": "chảy mủ"
+    },
+    {
+     "sentence_id": "s29",
+     "surface": "suppuration"
+    }
+   ]
+  },
+  {
+   "id": "abscess",
+   "term": "abscess",
+   "pos": "noun",
+   "ipa": "/ˈæbsɛs/",
+   "meaning_vi": "áp xe",
+   "category": "disease",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s21",
+     "surface": "abscess",
+     "vi_surface": "áp xe"
+    }
+   ]
+  },
+  {
+   "id": "mastoid-antrum",
+   "term": "mastoid antrum",
+   "pos": "noun phrase",
+   "ipa": "/ˈmæstɔɪd ˈæntrəm/",
+   "meaning_vi": "sào bào chũm",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Tế bào khí lớn nhất của xương chũm, thông với thượng nhĩ.",
+   "occurrences": [
+    {
+     "sentence_id": "s22",
+     "surface": "mastoid antrum",
+     "vi_surface": "sào bào chũm"
+    }
+   ]
+  },
+  {
+   "id": "mastoiditis",
+   "term": "mastoiditis",
+   "pos": "noun",
+   "ipa": "/ˌmæstɔɪˈdaɪtɪs/",
+   "meaning_vi": "viêm xương chũm",
+   "category": "disease",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "mastoid",
+     "type": "root",
+     "meaning_vi": "xương chũm"
+    },
+    {
+     "part": "-itis",
+     "type": "suffix",
+     "meaning_vi": "viêm"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s25",
+     "surface": "mastoiditis",
+     "vi_surface": "viêm xương chũm"
+    },
+    {
+     "sentence_id": "s48",
+     "surface": "mastoiditis",
+     "vi_surface": "viêm xương chũm"
+    }
+   ]
+  },
+  {
+   "id": "ossicle",
+   "term": "ossicle",
+   "pos": "noun",
+   "ipa": "/ˈɑːsɪkəl/",
+   "meaning_vi": "xương con",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Ba xương nhỏ của tai giữa: búa, đe, bàn đạp.",
+   "morphology": [
+    {
+     "part": "oss-",
+     "type": "root",
+     "meaning_vi": "xương"
+    },
+    {
+     "part": "-icle",
+     "type": "suffix",
+     "meaning_vi": "nhỏ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s26",
+     "surface": "ossicles",
+     "vi_surface": "xương con"
+    },
+    {
+     "sentence_id": "s41",
+     "surface": "ossicles",
+     "vi_surface": "xương con"
+    },
+    {
+     "sentence_id": "s46",
+     "surface": "ossicles",
+     "vi_surface": "xương con"
+    }
+   ]
+  },
+  {
+   "id": "attic",
+   "term": "attic",
+   "pos": "noun",
+   "ipa": "/ˈætɪk/",
+   "meaning_vi": "thượng nhĩ",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Phần trên của hòm nhĩ, chứa chỏm xương búa và thân xương đe.",
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "attic",
+     "vi_surface": "thượng nhĩ"
+    },
+    {
+     "sentence_id": "s31",
+     "surface": "attic",
+     "vi_surface": "thượng nhĩ"
+    },
+    {
+     "sentence_id": "s32",
+     "surface": "attic",
+     "vi_surface": "thượng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "tympanic-cavity",
+   "term": "tympanic cavity",
+   "pos": "noun phrase",
+   "ipa": "/tɪmˈpænɪk ˈkævəti/",
+   "meaning_vi": "hòm nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s31",
+     "surface": "tympanic cavity",
+     "vi_surface": "hòm nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "malleus",
+   "term": "malleus",
+   "pos": "noun",
+   "ipa": "/ˈmæliəs/",
+   "meaning_vi": "xương búa",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s33",
+     "surface": "malleus",
+     "vi_surface": "xương búa"
+    }
+   ]
+  },
+  {
+   "id": "incus",
+   "term": "incus",
+   "pos": "noun",
+   "ipa": "/ˈɪŋkəs/",
+   "meaning_vi": "xương đe",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s33",
+     "surface": "incus",
+     "vi_surface": "xương đe"
+    }
+   ]
+  },
+  {
+   "id": "radical-mastoidectomy",
+   "term": "radical mastoidectomy",
+   "pos": "noun phrase",
+   "ipa": "/ˈrædɪkəl ˌmæstɔɪˈdɛktəmi/",
+   "meaning_vi": "khoét chũm tiệt căn",
+   "category": "procedure",
+   "level": 2,
+   "definition_vi": "Khoét chũm lấy bỏ thành sau ống tai, hợp nhất hòm nhĩ, thượng nhĩ và sào bào thành một hốc.",
+   "occurrences": [
+    {
+     "sentence_id": "s36",
+     "surface": "radical mastoidectomy",
+     "vi_surface": "khoét chũm tiệt căn"
+    },
+    {
+     "sentence_id": "s44",
+     "surface": "radical mastoidectomy",
+     "vi_surface": "khoét chũm tiệt căn"
+    },
+    {
+     "sentence_id": "s46",
+     "surface": "radical mastoidectomy",
+     "vi_surface": "khoét chũm tiệt căn"
+    }
+   ]
+  },
+  {
+   "id": "meatoplasty",
+   "term": "meatoplasty",
+   "pos": "noun",
+   "ipa": "/miˈætəˌplæsti/",
+   "meaning_vi": "tạo hình cửa tai",
+   "category": "procedure",
+   "level": 3,
+   "morphology": [
+    {
+     "part": "meat(us)",
+     "type": "root",
+     "meaning_vi": "ống, lỗ"
+    },
+    {
+     "part": "-plasty",
+     "type": "suffix",
+     "meaning_vi": "tạo hình"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s37",
+     "surface": "meatoplasty",
+     "vi_surface": "tạo hình cửa tai"
+    },
+    {
+     "sentence_id": "s39",
+     "surface": "meatoplasty",
+     "vi_surface": "tạo hình cửa tai"
+    }
+   ]
+  },
+  {
+   "id": "fistula",
+   "term": "fistula",
+   "pos": "noun",
+   "ipa": "/ˈfɪstʃələ/",
+   "meaning_vi": "lỗ rò",
+   "category": "sign",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s21",
+     "surface": "fistulae"
+    },
+    {
+     "sentence_id": "s39",
+     "surface": "fistula",
+     "vi_surface": "lỗ rò"
+    }
+   ]
+  },
+  {
+   "id": "endaural",
+   "term": "endaural",
+   "pos": "adjective",
+   "ipa": "/ɛnˈdɔːrəl/",
+   "meaning_vi": "trong tai",
+   "category": "procedure",
+   "level": 3,
+   "morphology": [
+    {
+     "part": "end(o)-",
+     "type": "prefix",
+     "meaning_vi": "trong"
+    },
+    {
+     "part": "aur-",
+     "type": "root",
+     "meaning_vi": "tai"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s44",
+     "surface": "endaural",
+     "vi_surface": "trong tai"
+    }
+   ]
+  },
+  {
+   "id": "chronic-otitis-media",
+   "term": "chronic otitis media",
+   "pos": "noun phrase",
+   "ipa": "/ˈkrɑːnɪk oʊˈtaɪtɪs ˈmiːdiə/",
+   "meaning_vi": "viêm tai giữa mạn tính",
+   "category": "disease",
+   "level": 1,
+   "abbreviation": "COM",
+   "morphology": [
+    {
+     "part": "ot-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-itis",
+     "type": "suffix",
+     "meaning_vi": "viêm"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s48",
+     "surface": "chronic otitis media",
+     "vi_surface": "viêm tai giữa mạn tính"
+    }
+   ]
+  }
+ ]
+}

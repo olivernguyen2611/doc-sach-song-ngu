@@ -1,0 +1,2573 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch01",
+ "lesson_id": "ch01-l05",
+ "title_en": "Auditory Implants",
+ "title_vi": "Cấy ghép thính giác",
+ "specialty": "ent",
+ "source": {
+  "pages": "11-12"
+ },
+ "created_at": "2026-12-21",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "11"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "page_marker",
+   "page": "12"
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s19",
+    "s20",
+    "s21",
+    "s22"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s23"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s24",
+    "s25",
+    "s26",
+    "s27"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s39"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s40",
+    "s41"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s42"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "references",
+   "items": [
+    {
+     "sentence_ids": [
+      "s43"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s44"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s45"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s46"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s47"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s48"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s49"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s50"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s51"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s52"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s53"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s54"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s55"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s56"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s57"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s58"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s59"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s60"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s61"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s62"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s63"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s64"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s65"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s66"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s67"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s68"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s69"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s70"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s71"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s72"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s73"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s74"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s75"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s76"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s77"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s78"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s79"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s80"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s81"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s82"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s83"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s84"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s85"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s86"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s87"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s88"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s89"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s90"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s91"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s92"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s93"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s94"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s95"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s96"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s97"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s98"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s99"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s100"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s101"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s102"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s103"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s104"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s105"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s106"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s107"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s108"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s109"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s110"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s111"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s112"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s113"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s114"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s115"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s116"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s117"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s118"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s119"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s120"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s121"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s122"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s123"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s124"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s125"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s126"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s127"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s128"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s129"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s130"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s131"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s132"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s133"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s134"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s135"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s136"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s137"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s138"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s139"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s140"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s141"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s142"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s143"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s144"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s145"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s146"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s147"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s148"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s149"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s150"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s151"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s152"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s153"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s154"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s155"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s156"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s157"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s158"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s159"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s160"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s161"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s162"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s163"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s164"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s165"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s166"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s167"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s168"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s169"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s170"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s171"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s172"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s173"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s174"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s175"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s176"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s177"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s178"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s179"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s180"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s181"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s182"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s183"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s184"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s185"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s186"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s187"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s188"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s189"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s190"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s191"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s192"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s193"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s194"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s195"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s196"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s197"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s198"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s199"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s200"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s201"
+     ]
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Auditory Implants",
+   "vi": "Cấy ghép thính giác"
+  },
+  {
+   "id": "s2",
+   "en": "The first auditory implant was performed by André Djourno and Charles Eyriès in 1957.",
+   "vi": "Ca cấy ghép thính giác đầu tiên được André Djourno và Charles Eyriès thực hiện năm 1957."
+  },
+  {
+   "id": "s3",
+   "en": "They inserted a single copper wire near a small segment of the eighth cranial nerve of a 50-year-old man who was totally deaf [145].",
+   "vi": "Họ đặt một sợi dây đồng đơn gần một đoạn nhỏ của dây thần kinh sọ số VIII của một người đàn ông 50 tuổi bị điếc hoàn toàn [145]."
+  },
+  {
+   "id": "s4",
+   "en": "It enabled him to perceive speech rhythm.",
+   "vi": "Thiết bị giúp ông cảm nhận được nhịp điệu lời nói."
+  },
+  {
+   "id": "s5",
+   "en": "This report stimulated others and in particular two groups in California: William House and the Doyle brothers, and Blair Simmons and Robert White.",
+   "vi": "Báo cáo này đã khích lệ những người khác, đặc biệt là hai nhóm ở California: William House và anh em nhà Doyle, và Blair Simmons cùng Robert White."
+  },
+  {
+   "id": "s6",
+   "en": "In 1961, William House with John Doyle implanted two subjects with a single gold electrode placed in the scala tympani.",
+   "vi": "Năm 1961, William House cùng John Doyle cấy cho hai đối tượng một điện cực vàng đơn đặt trong thang nhĩ."
+  },
+  {
+   "id": "s7",
+   "en": "One of these was later replaced with a multiple electrode system.",
+   "vi": "Một trong hai sau đó được thay bằng hệ thống đa điện cực."
+  },
+  {
+   "id": "s8",
+   "en": "Simmons implanted a six-electrode device in 1964 and found that the patient was able to hear a wide range of sounds [146].",
+   "vi": "Năm 1964, Simmons cấy một thiết bị sáu điện cực và nhận thấy người bệnh có thể nghe được nhiều loại âm thanh [146]."
+  },
+  {
+   "id": "s9",
+   "en": "The patient suffered an unforeseen complication of loss of vision due to retinitis pigmentosa, which greatly affected his progress as he was unable to lipread.",
+   "vi": "Người bệnh gặp một biến chứng không lường trước là mất thị lực do viêm võng mạc sắc tố, điều này ảnh hưởng nhiều đến tiến triển của ông vì ông không thể đọc môi."
+  },
+  {
+   "id": "s10",
+   "en": "Caution was advised by the leading otologists of the day and further clinical work was effectively stopped for several years.",
+   "vi": "Các nhà tai học hàng đầu thời đó khuyên thận trọng và các nghiên cứu lâm sàng tiếp theo thực tế bị ngừng trong vài năm."
+  },
+  {
+   "id": "s11",
+   "en": "In 1969, William House again implanted a further patient, this time with a six-electrode system developed by his new collaborator Jack Urban [147].",
+   "vi": "Năm 1969, William House lại cấy cho một người bệnh khác, lần này với hệ thống sáu điện cực do cộng sự mới của ông là Jack Urban phát triển [147]."
+  },
+  {
+   "id": "s12",
+   "en": "Success with this case led to further implants and the technique became established as a means of alleviating total deafness.",
+   "vi": "Thành công của ca này dẫn đến các ca cấy tiếp theo và kỹ thuật này được xác lập như một phương tiện cải thiện điếc hoàn toàn."
+  },
+  {
+   "id": "s13",
+   "en": "Other groups in San Francisco (Robert Schindler, Michael Merzenich and Robert Michelson) [148], France (Claude Henri Chouard) [149], Germany (Paul Banfai) [150], and Austria (Kurt Burian) [151] began clinical work in the 1970s.",
+   "vi": "Các nhóm khác ở San Francisco (Robert Schindler, Michael Merzenich và Robert Michelson) [148], Pháp (Claude Henri Chouard) [149], Đức (Paul Banfai) [150] và Áo (Kurt Burian) [151] bắt đầu nghiên cứu lâm sàng trong thập niên 1970."
+  },
+  {
+   "id": "s14",
+   "en": "In Australia, Graeme Milbourne Clark used a prototype 10-electrode system in 1978 which was initially complex [152].",
+   "vi": "Ở Úc, năm 1978 Graeme Milbourne Clark dùng một hệ thống mẫu thử 10 điện cực, ban đầu khá phức tạp [152]."
+  },
+  {
+   "id": "s15",
+   "en": "It was the first commercialized implant.",
+   "vi": "Đó là thiết bị cấy được thương mại hóa đầu tiên."
+  },
+  {
+   "id": "s16",
+   "en": "Ellis Doueck and his group, in London, pioneered the extracochlear implant in 1977 [153].",
+   "vi": "Ellis Doueck và nhóm của ông ở London đi tiên phong với điện cực cấy ngoài ốc tai năm 1977 [153]."
+  },
+  {
+   "id": "s17",
+   "en": "Cochlear implants are now produced commercially and are nationally approved for clinic use.",
+   "vi": "Ốc tai điện tử hiện được sản xuất thương mại và được các quốc gia phê duyệt cho sử dụng lâm sàng."
+  },
+  {
+   "id": "s18",
+   "en": "William House was the first to use a cochlear implant in a prelingually deaf child in 1980.",
+   "vi": "William House là người đầu tiên cấy ốc tai điện tử cho một trẻ điếc trước khi biết nói năm 1980."
+  },
+  {
+   "id": "s19",
+   "en": "The idea to implant a vibrator percutaneously into the mastoid bone to stimulate it directly, began in Göteborg with Per-Ingvar Brånemark and Anders Tjellström in the 1960s.",
+   "vi": "Ý tưởng cấy một bộ rung qua da vào xương chũm để kích thích trực tiếp xương bắt đầu ở Göteborg với Per-Ingvar Brånemark và Anders Tjellström trong thập niên 1960."
+  },
+  {
+   "id": "s20",
+   "en": "In 1977, they implanted the first Baha™ (bone anchored hearing aid) [154].",
+   "vi": "Năm 1977, họ cấy chiếc Baha™ (máy trợ thính neo vào xương – bone anchored hearing aid) đầu tiên [154]."
+  },
+  {
+   "id": "s21",
+   "en": "In 1981 and in the same spirit, Jack Hough, of Oklahoma City, developed a fully implantable bone conduction device, without much success [155].",
+   "vi": "Năm 1981, cũng với tinh thần đó, Jack Hough ở Oklahoma City phát triển một thiết bị dẫn truyền xương cấy hoàn toàn, nhưng không mấy thành công [155]."
+  },
+  {
+   "id": "s22",
+   "en": "In the 1990s, the Baha™ became a worldwide-used implant.",
+   "vi": "Trong thập niên 1990, Baha™ trở thành thiết bị cấy ghép được dùng trên toàn thế giới."
+  },
+  {
+   "id": "s23",
+   "en": "Lasers, Endoscopes, and Computers",
+   "vi": "Laser, nội soi và máy tính"
+  },
+  {
+   "id": "s24",
+   "en": "In 1980, Rodney Perkins [156] and Joseph Di Bartholomeo [157] were the first to use a laser argon in ear surgery to perform the fenestration of the footplate during stapedotomy.",
+   "vi": "Năm 1980, Rodney Perkins [156] và Joseph Di Bartholomeo [157] là những người đầu tiên dùng laser argon trong phẫu thuật tai để mở lỗ đế xương bàn đạp trong phẫu thuật stapedotomy."
+  },
+  {
+   "id": "s25",
+   "en": "In 1989, Herbert Silverstein tested the KTP laser [158] and George Lesinski the CO [159].",
+   "vi": "Năm 1989, Herbert Silverstein thử nghiệm laser KTP [158] và George Lesinski thử nghiệm laser CO₂ [159]."
+  },
+  {
+   "id": "s26",
+   "en": "A few years later, Rudolf Häusler tested the erbium:YAG [160].",
+   "vi": "Vài năm sau, Rudolf Häusler thử nghiệm laser erbium:YAG [160]."
+  },
+  {
+   "id": "s27",
+   "en": "Progressively, largely accepted for stapedotomy, use of some of these lasers was then disputably enlarged to myringotomy, coagulation of the membranous labyrinth for benign positional vertigo, and stabilizing prostheses by making holes into the incus or malleus.",
+   "vi": "Dần dần được chấp nhận rộng rãi cho mở lỗ đế xương bàn đạp, việc sử dụng một số loại laser này sau đó được mở rộng – còn gây tranh cãi – sang trích màng nhĩ, đông mê nhĩ màng trong chóng mặt tư thế lành tính, và cố định trụ dẫn bằng cách khoan lỗ vào xương đe hoặc xương búa."
+  },
+  {
+   "id": "s28",
+   "en": "The first comprehensive description of endoscopy in the cerebellopontine angle was provided by Eugène Doyen in 1917 [161].",
+   "vi": "Mô tả toàn diện đầu tiên về nội soi góc cầu tiểu não được Eugène Doyen đưa ra năm 1917 [161]."
+  },
+  {
+   "id": "s29",
+   "en": "He described an endoscopic technique for selective fifth nerve section in trigeminal neuralgia.",
+   "vi": "Ông mô tả một kỹ thuật nội soi cắt chọn lọc dây thần kinh V trong đau dây thần kinh sinh ba."
+  },
+  {
+   "id": "s30",
+   "en": "Another description of this technique was given by Werner Prott in 1974 [162], advocating a transmastoid retrolabyrinthine approach.",
+   "vi": "Một mô tả khác về kỹ thuật này được Werner Prott đưa ra năm 1974 [162], chủ trương đường qua xương chũm sau mê nhĩ."
+  },
+  {
+   "id": "s31",
+   "en": "Transtympanic middle ear endoscopy was initially reported by Yasuya Nomura in 1982 [163].",
+   "vi": "Nội soi tai giữa qua màng nhĩ được Yasuya Nomura báo cáo lần đầu năm 1982 [163]."
+  },
+  {
+   "id": "s32",
+   "en": "In 1993, Kevin McKennan described second-look endoscopic inspection of mastoid cavities through a small postauricular incision [164].",
+   "vi": "Năm 1993, Kevin McKennan mô tả việc kiểm tra lần hai (second-look) hốc chũm bằng nội soi qua một đường rạch nhỏ sau tai [164]."
+  },
+  {
+   "id": "s33",
+   "en": "At the same time, Jean-Marc Thomassin reported operative ear endoscopy for mastoid cavities and designed an instrument set to be used in these settings [165].",
+   "vi": "Cùng thời gian đó, Jean-Marc Thomassin báo cáo nội soi phẫu thuật tai cho hốc chũm và thiết kế một bộ dụng cụ dùng trong các tình huống này [165]."
+  },
+  {
+   "id": "s34",
+   "en": "The main discussions concerned the possible indications and limits of such a surgical otological technique.",
+   "vi": "Các thảo luận chính xoay quanh chỉ định có thể và giới hạn của kỹ thuật phẫu thuật tai như vậy."
+  },
+  {
+   "id": "s35",
+   "en": "The next step was to use the endoscope in neurotology [166].",
+   "vi": "Bước tiếp theo là dùng nội soi trong thần kinh tai [166]."
+  },
+  {
+   "id": "s36",
+   "en": "This development of endoscopic ear surgery results from the limitations of the microscope line-of-sight visualization, so that the structures behind or to the side of obstructions cannot be seen.",
+   "vi": "Sự phát triển của phẫu thuật tai nội soi bắt nguồn từ hạn chế của kính hiển vi chỉ quan sát theo đường thẳng, nên không thể thấy các cấu trúc nằm phía sau hoặc bên cạnh vật cản."
+  },
+  {
+   "id": "s37",
+   "en": "It was the first step in the transformation of the traditional “funnel technique” of methodological and progressive identification of key anatomical landmarks <i>en route</i> to the surgical target to the “tunnel technique.”",
+   "vi": "Đó là bước đầu tiên chuyển đổi từ “kỹ thuật phễu” truyền thống – xác định có phương pháp và tuần tự các mốc giải phẫu then chốt <i>trên đường</i> đến đích phẫu thuật – sang “kỹ thuật đường hầm”."
+  },
+  {
+   "id": "s38",
+   "en": "The next step is to use image-guided systems of surgical navigation whereupon it is possible to virtually see the vital anatomic landmarks via interactive imaging rather than by direct surgical exposure.",
+   "vi": "Bước tiếp theo là dùng các hệ thống định vị phẫu thuật có hướng dẫn hình ảnh, nhờ đó có thể nhìn thấy “ảo” các mốc giải phẫu quan trọng qua hình ảnh tương tác thay vì phải bộc lộ trực tiếp bằng phẫu thuật."
+  },
+  {
+   "id": "s39",
+   "en": "Conclusion",
+   "vi": "Kết luận"
+  },
+  {
+   "id": "s40",
+   "en": "I hope that this short history of modern surgical otology and neurotology will encourage readers to explore the treasures of our past, in a spirit of fun and with pleasure.",
+   "vi": "Tôi hy vọng rằng bản lược sử ngắn về phẫu thuật tai và thần kinh tai hiện đại này sẽ khích lệ người đọc khám phá những báu vật của quá khứ chúng ta, với tinh thần vui vẻ và niềm hứng thú."
+  },
+  {
+   "id": "s41",
+   "en": "It will undoubtedly bring forward new ideas and projects for the continuing development and improvement of this marvelous specialty.",
+   "vi": "Chắc chắn nó sẽ mang lại những ý tưởng và dự án mới cho sự phát triển và hoàn thiện không ngừng của chuyên khoa tuyệt vời này."
+  },
+  {
+   "id": "s42",
+   "en": "References",
+   "vi": "Tài liệu tham khảo"
+  },
+  {
+   "id": "s43",
+   "en": "Mudry A. Some thoughts about the history of otorhinolaryngology, head and neck surgery (OHNS). Hist Otorhinolaryngol. 2016;1:59–79.",
+   "vi": "Mudry A. Some thoughts about the history of otorhinolaryngology, head and neck surgery (OHNS). Hist Otorhinolaryngol. 2016;1:59–79.",
+   "no_translate": true
+  },
+  {
+   "id": "s44",
+   "en": "Bezold F. Galarie hervorragender Arzte und Naturforscher. Munchen: Lehmann; 1903.",
+   "vi": "Bezold F. Galarie hervorragender Arzte und Naturforscher. Munchen: Lehmann; 1903.",
+   "no_translate": true
+  },
+  {
+   "id": "s45",
+   "en": "George Shambaugh RW. 90 and on the way to 100-what a role model! Otolaryngol Head Neck Surg. 1994;110(3)",
+   "vi": "George Shambaugh RW. 90 and on the way to 100-what a role model! Otolaryngol Head Neck Surg. 1994;110(3)",
+   "no_translate": true
+  },
+  {
+   "id": "s46",
+   "en": "Bezold F. Lehrbuch der Ohrenheilkunde. Wiesbaden: Bergmann; 1906. p. 6.",
+   "vi": "Bezold F. Lehrbuch der Ohrenheilkunde. Wiesbaden: Bergmann; 1906. p. 6.",
+   "no_translate": true
+  },
+  {
+   "id": "s47",
+   "en": "Mudry A. The history of otology<i>. A tribute to Adam Politzer</i>. Asuncion: Wayenborgh; 2015.",
+   "vi": "Mudry A. The history of otology<i>. A tribute to Adam Politzer</i>. Asuncion: Wayenborgh; 2015.",
+   "no_translate": true
+  },
+  {
+   "id": "s48",
+   "en": "Fisch U, Mörgeli C, Mudry A. Mikroskop und Ohr<i>. Der Weg zur Mikrochirurgie</i>. Zürich: Medizinhistorisches Museum; 2012.",
+   "vi": "Fisch U, Mörgeli C, Mudry A. Mikroskop und Ohr<i>. Der Weg zur Mikrochirurgie</i>. Zürich: Medizinhistorisches Museum; 2012.",
+   "no_translate": true
+  },
+  {
+   "id": "s49",
+   "en": "Weir N, Mudry A. Otorhinolaryngology: an illustrated history. 2nd ed. Ashford: Headley; 2013.",
+   "vi": "Weir N, Mudry A. Otorhinolaryngology: an illustrated history. 2nd ed. Ashford: Headley; 2013.",
+   "no_translate": true
+  },
+  {
+   "id": "s50",
+   "en": "Wilde W. Practical observations on aural surgery. London: Churchill; 1853. p. 237–8.",
+   "vi": "Wilde W. Practical observations on aural surgery. London: Churchill; 1853. p. 237–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s51",
+   "en": "Tröltsch A. Ein Fall von Anbohrung des Warzenfortsatzes bei Otitis interna mit Bemerkungen ueber diese Operation. Virchow Arch Path Anat. 1861;21:295–314.",
+   "vi": "Tröltsch A. Ein Fall von Anbohrung des Warzenfortsatzes bei Otitis interna mit Bemerkungen ueber diese Operation. Virchow Arch Path Anat. 1861;21:295–314.",
+   "no_translate": true
+  },
+  {
+   "id": "s52",
+   "en": "Schwartze H. Galarie hervorragender Arzte und Naturforscher. Munchen: Lehmann; 1910.",
+   "vi": "Schwartze H. Galarie hervorragender Arzte und Naturforscher. Munchen: Lehmann; 1910.",
+   "no_translate": true
+  },
+  {
+   "id": "s53",
+   "en": "Schwartze H, Eysell A. Ueber die künstliche Eröffnung des Warzenfortsatzes. Arch Ohrenheil. 1873;7:157–87.",
+   "vi": "Schwartze H, Eysell A. Ueber die künstliche Eröffnung des Warzenfortsatzes. Arch Ohrenheil. 1873;7:157–87.",
+   "no_translate": true
+  },
+  {
+   "id": "s54",
+   "en": "Küster E. Galarie hervorragender Arzte und Naturforscher. Munchen: Lehmann; 1909.",
+   "vi": "Küster E. Galarie hervorragender Arzte und Naturforscher. Munchen: Lehmann; 1909.",
+   "no_translate": true
+  },
+  {
+   "id": "s55",
+   "en": "Küster E. Ueber die Grunsätze der Behandlung von Eiterungen in starrwandigen Höhlen, mit besonderer Berücksichtigung des Empyems der Pleura. Leipzig/Berlin: Thieme; 1889.",
+   "vi": "Küster E. Ueber die Grunsätze der Behandlung von Eiterungen in starrwandigen Höhlen, mit besonderer Berücksichtigung des Empyems der Pleura. Leipzig/Berlin: Thieme; 1889.",
+   "no_translate": true
+  },
+  {
+   "id": "s56",
+   "en": "Bergmann E. Surgical treatment of diseases of the brain, 1890, Reprint. New York: Gryphon; 1994. p. 866–7.",
+   "vi": "Bergmann E. Surgical treatment of diseases of the brain, 1890, Reprint. New York: Gryphon; 1994. p. 866–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s57",
+   "en": "Stacke L. Album of von Troltsch 25th Jubilee, collected in 1886.",
+   "vi": "Stacke L. Album of von Troltsch 25th Jubilee, collected in 1886.",
+   "no_translate": true
+  },
+  {
+   "id": "s58",
+   "en": "Zaufal E. Album of von Troltsch 25th Jubilee, collected in 1886.",
+   "vi": "Zaufal E. Album of von Troltsch 25th Jubilee, collected in 1886.",
+   "no_translate": true
+  },
+  {
+   "id": "s59",
+   "en": "Stacke L. Indicationen, betreffend die Excision von Hammer und Amboss. Arch Ohrenheil. 1890;31:201–15.",
+   "vi": "Stacke L. Indicationen, betreffend die Excision von Hammer und Amboss. Arch Ohrenheil. 1890;31:201–15.",
+   "no_translate": true
+  },
+  {
+   "id": "s60",
+   "en": "Zaufal E. Technik der Trepanation des Proc. Mastoid Nach Küster’schen Grundsätzen. Arch Ohrenheil. 1890;30:291–4.",
+   "vi": "Zaufal E. Technik der Trepanation des Proc. Mastoid Nach Küster’schen Grundsätzen. Arch Ohrenheil. 1890;30:291–4.",
+   "no_translate": true
+  },
+  {
+   "id": "s61",
+   "en": "Zange J. Rudolf Panse zum Gedachtnis. Archiv fur Ohren-, Nasenun Kehlkopfheilkunde. 1943;152:102–4.",
+   "vi": "Zange J. Rudolf Panse zum Gedachtnis. Archiv fur Ohren-, Nasenun Kehlkopfheilkunde. 1943;152:102–4.",
+   "no_translate": true
+  },
+  {
+   "id": "s62",
+   "en": "Thies F. Diskussion. Verh Dtsch Otol Ges. 1908;52–54.",
+   "vi": "Thies F. Diskussion. Verh Dtsch Otol Ges. 1908;52–54.",
+   "no_translate": true
+  },
+  {
+   "id": "s63",
+   "en": "Kessel J. Ueber die Otorrhoe und ihre Behandlung. XXII Wissenschaftliche Rundschau. Arch Ohrenheil. 1885;22:286.",
+   "vi": "Kessel J. Ueber die Otorrhoe und ihre Behandlung. XXII Wissenschaftliche Rundschau. Arch Ohrenheil. 1885;22:286.",
+   "no_translate": true
+  },
+  {
+   "id": "s64",
+   "en": "Bondy G. Totalaufmeislung mir Erhaltung von Trommelfell und Gehörknöchelchen. Monatsschr Ohrenheilk. 1910;44:15–23.",
+   "vi": "Bondy G. Totalaufmeislung mir Erhaltung von Trommelfell und Gehörknöchelchen. Monatsschr Ohrenheilk. 1910;44:15–23.",
+   "no_translate": true
+  },
+  {
+   "id": "s65",
+   "en": "Macewen W. Pyogenic infective diseases of the brain and spinal cord. Glasgow: Maclehose; 1893. p. 304.",
+   "vi": "Macewen W. Pyogenic infective diseases of the brain and spinal cord. Glasgow: Maclehose; 1893. p. 304.",
+   "no_translate": true
+  },
+  {
+   "id": "s66",
+   "en": "Whiting F. The modern mastoid operation. Philadelphia: Blakiston; 1905. p. ix.",
+   "vi": "Whiting F. The modern mastoid operation. Philadelphia: Blakiston; 1905. p. ix.",
+   "no_translate": true
+  },
+  {
+   "id": "s67",
+   "en": "Jansen C. Die Erhaltung des äusseren Gehörganges bei der Radikaloperation und eine neue Art der Tympanoplastik. Zentralbl HNO. 1962;74:36.",
+   "vi": "Jansen C. Die Erhaltung des äusseren Gehörganges bei der Radikaloperation und eine neue Art der Tympanoplastik. Zentralbl HNO. 1962;74:36.",
+   "no_translate": true
+  },
+  {
+   "id": "s68",
+   "en": "Wilde W. Contribution to aural surgery part III. Inflammatory affections of the membrana tympani and middle ear. <i>Dublin Quart</i>. J Med Sci. 1848;5(1):82–111.",
+   "vi": "Wilde W. Contribution to aural surgery part III. Inflammatory affections of the membrana tympani and middle ear. <i>Dublin Quart</i>. J Med Sci. 1848;5(1):82–111.",
+   "no_translate": true
+  },
+  {
+   "id": "s69",
+   "en": "Tröltsch A. Die Krankheiten des Ohres, ihre Erkenntniss und Behandlung. Würzburg: Stahel; 1862. p. 195.",
+   "vi": "Tröltsch A. Die Krankheiten des Ohres, ihre Erkenntniss und Behandlung. Würzburg: Stahel; 1862. p. 195.",
+   "no_translate": true
+  },
+  {
+   "id": "s70",
+   "en": "Jackler RK, Alyono JC, Mudry AC. The American Otological Society at its sesquicentennial: insights into the society’s formative years. Otol Neurotol. 2018;39(4S Suppl 1):S1–9.",
+   "vi": "Jackler RK, Alyono JC, Mudry AC. The American Otological Society at its sesquicentennial: insights into the society’s formative years. Otol Neurotol. 2018;39(4S Suppl 1):S1–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s71",
+   "en": "Roosa St John DB. A practical treatise on the diseases of the ear. New York: Wood; 1873, p.377.",
+   "vi": "Roosa St John DB. A practical treatise on the diseases of the ear. New York: Wood; 1873, p.377.",
+   "no_translate": true
+  },
+  {
+   "id": "s72",
+   "en": "Okuneff WN. Ueber die Anwendung des Acidum trichloraceticum bei chronischen eitrigen Entzundungen des Mittelohres. Monatsschr Ohrenheil. 1895;29:1–14.",
+   "vi": "Okuneff WN. Ueber die Anwendung des Acidum trichloraceticum bei chronischen eitrigen Entzundungen des Mittelohres. Monatsschr Ohrenheil. 1895;29:1–14.",
+   "no_translate": true
+  },
+  {
+   "id": "s73",
+   "en": "Mudry A. The making of a career: Joseph Toynbee’s first steps in otology. J Laryngol Otol. 2012;126(1):2–7.",
+   "vi": "Mudry A. The making of a career: Joseph Toynbee’s first steps in otology. J Laryngol Otol. 2012;126(1):2–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s74",
+   "en": "Toynbee J. On the use of an artificial membrana tympani, in cases of deafness, dependent upon perforation or destruction of the natural organ. London: Churchill; 1853.",
+   "vi": "Toynbee J. On the use of an artificial membrana tympani, in cases of deafness, dependent upon perforation or destruction of the natural organ. London: Churchill; 1853.",
+   "no_translate": true
+  },
+  {
+   "id": "s75",
+   "en": "Berthold E. Ueber Myringoplastik. Wien Med Blaetter. 1878;26:627–30.",
+   "vi": "Berthold E. Ueber Myringoplastik. Wien Med Blaetter. 1878;26:627–30.",
+   "no_translate": true
+  },
+  {
+   "id": "s76",
+   "en": "Ely ET. An operation for prominence of the auricles. Arch Otol. 1881;10:97–9.",
+   "vi": "Ely ET. An operation for prominence of the auricles. Arch Otol. 1881;10:97–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s77",
+   "en": "Ely E. Skin-grafting in chronic suppuration of the middle ear. Arch Otol. 1880;9:343–5.",
+   "vi": "Ely E. Skin-grafting in chronic suppuration of the middle ear. Arch Otol. 1880;9:343–5.",
+   "no_translate": true
+  },
+  {
+   "id": "s78",
+   "en": "Berthold E. Die ersten zehn Jahre der Myringoplastik nebst Angaben verbesserter Methoden zur Heilung von alte. Berlin: Hirschwald; 1889.",
+   "vi": "Berthold E. Die ersten zehn Jahre der Myringoplastik nebst Angaben verbesserter Methoden zur Heilung von alte. Berlin: Hirschwald; 1889.",
+   "no_translate": true
+  },
+  {
+   "id": "s79",
+   "en": "Gomperz B. De l’amélioration des troubles de l’audition, suites d’otites suppurées. Ann Mal Oreille Larynx. 1902;28:297–326.",
+   "vi": "Gomperz B. De l’amélioration des troubles de l’audition, suites d’otites suppurées. Ann Mal Oreille Larynx. 1902;28:297–326.",
+   "no_translate": true
+  },
+  {
+   "id": "s80",
+   "en": "Kessel J. Über die Durchschneidung des Steigbügelmuskels beim Menschen und über die Extraction des Steigbügels resp. der Columella bei Thieren. Arch Ohrenheil. 1876;11:199–217.",
+   "vi": "Kessel J. Über die Durchschneidung des Steigbügelmuskels beim Menschen und über die Extraction des Steigbügels resp. der Columella bei Thieren. Arch Ohrenheil. 1876;11:199–217.",
+   "no_translate": true
+  },
+  {
+   "id": "s81",
+   "en": "Kessel J. Ueber das Mobilisiren des Steigbügels durch Ausschneiden des Trommelfelles, Hammers und Ambosses bei Undurchgängigkeit der Tuba. Arch Ohrenheil. 1878;13:69–88.",
+   "vi": "Kessel J. Ueber das Mobilisiren des Steigbügels durch Ausschneiden des Trommelfelles, Hammers und Ambosses bei Undurchgängigkeit der Tuba. Arch Ohrenheil. 1878;13:69–88.",
+   "no_translate": true
+  },
+  {
+   "id": "s82",
+   "en": "Boucheron E. La mobilisation de l’étrier et son procédé opératoire. Union Med Paris. 1888;46:412–3.",
+   "vi": "Boucheron E. La mobilisation de l’étrier et son procédé opératoire. Union Med Paris. 1888;46:412–3.",
+   "no_translate": true
+  },
+  {
+   "id": "s83",
+   "en": "Miot C. De la mobilisation de l’etrier. Rev Laryngol Otol Rhinol. 1890;10:113–30.",
+   "vi": "Miot C. De la mobilisation de l’etrier. Rev Laryngol Otol Rhinol. 1890;10:113–30.",
+   "no_translate": true
+  },
+  {
+   "id": "s84",
+   "en": "Blake CJ. Operation for removal of the stapes. Box M & S J. 1892;127:469.",
+   "vi": "Blake CJ. Operation for removal of the stapes. Box M & S J. 1892;127:469.",
+   "no_translate": true
+  },
+  {
+   "id": "s85",
+   "en": "Jack FL. Removal of the stapes in chronic catarrhal and in chronic suppurative otitis media. In: Burnett C, editor. System of diseases of the ear, nose, and throat. Vol. I. Philadelphia: Lippincott; 1893. p. 465–80.",
+   "vi": "Jack FL. Removal of the stapes in chronic catarrhal and in chronic suppurative otitis media. In: Burnett C, editor. System of diseases of the ear, nose, and throat. Vol. I. Philadelphia: Lippincott; 1893. p. 465–80.",
+   "no_translate": true
+  },
+  {
+   "id": "s86",
+   "en": "Mudry A, Young JR. Otitis media with effusion: Politzer’s 100 year legacy. Int J Pediatr Otorhinolaryngol. 2020;136:110160.",
+   "vi": "Mudry A, Young JR. Otitis media with effusion: Politzer’s 100 year legacy. Int J Pediatr Otorhinolaryngol. 2020;136:110160.",
+   "no_translate": true
+  },
+  {
+   "id": "s87",
+   "en": "Gradenigo G. Compte rendu XIe congrès de médecine international tenu à Rome du 29 mars au 5 avril 1894. Ann Mal Oreille Larynx. 1894;20:498–519.",
+   "vi": "Gradenigo G. Compte rendu XIe congrès de médecine international tenu à Rome du 29 mars au 5 avril 1894. Ann Mal Oreille Larynx. 1894;20:498–519.",
+   "no_translate": true
+  },
+  {
+   "id": "s88",
+   "en": "Siebemann F. Traitement chirurgical de la sclérose otique. Ann Mal Oreille Larynx. 1900;26(2):467–74.",
+   "vi": "Siebemann F. Traitement chirurgical de la sclérose otique. Ann Mal Oreille Larynx. 1900;26(2):467–74.",
+   "no_translate": true
+  },
+  {
+   "id": "s89",
+   "en": "Le BR. traitement chirurgical de la sclérose otique. Ann Mal Oreille Larynx. 1900;26(2):129–40.",
+   "vi": "Le BR. traitement chirurgical de la sclérose otique. Ann Mal Oreille Larynx. 1900;26(2):129–40.",
+   "no_translate": true
+  },
+  {
+   "id": "s90",
+   "en": "Anonymous. XIIIe congrès international de médecine Paris, 2-9 août 1900. Ann Mal Oreille Larynx. 1900;26(2):401–34.",
+   "vi": "Anonymous. XIIIe congrès international de médecine Paris, 2-9 août 1900. Ann Mal Oreille Larynx. 1900;26(2):401–34.",
+   "no_translate": true
+  },
+  {
+   "id": "s91",
+   "en": "Lane WA. Five cases of the middle ear complicated by suppuration in its vicinity. BMJ. 1889;1(1479):997–8.",
+   "vi": "Lane WA. Five cases of the middle ear complicated by suppuration in its vicinity. BMJ. 1889;1(1479):997–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s92",
+   "en": "Ballance C. On the removal of pyaemic thrombi of the lateral sinus. Lancet. 1890;135(3481):1057–61.",
+   "vi": "Ballance C. On the removal of pyaemic thrombi of the lateral sinus. Lancet. 1890;135(3481):1057–61.",
+   "no_translate": true
+  },
+  {
+   "id": "s93",
+   "en": "Körner O. Lehrbuch der Ohrenheilkunde. Wiesbaden: Bergmann; 1906. p. 195–217.",
+   "vi": "Körner O. Lehrbuch der Ohrenheilkunde. Wiesbaden: Bergmann; 1906. p. 195–217.",
+   "no_translate": true
+  },
+  {
+   "id": "s94",
+   "en": "Ballance C. Essays on the surgery of the temporal bone, vol. 2. London: Macmillan; 1919.",
+   "vi": "Ballance C. Essays on the surgery of the temporal bone, vol. 2. London: Macmillan; 1919.",
+   "no_translate": true
+  },
+  {
+   "id": "s95",
+   "en": "Passow KA. Diskussion. <i>Verhandl Dtsch Otol Ges.</i> 1897;143–144.",
+   "vi": "Passow KA. Diskussion. <i>Verhandl Dtsch Otol Ges.</i> 1897;143–144.",
+   "no_translate": true
+  },
+  {
+   "id": "s96",
+   "en": "Jenkins GJ. Otosclerosis: certain clinical features and experimental operative procedures. In: Transactions of the XVIIth International Congress of Medicine, London, vol. 16; 1913. p. 609.",
+   "vi": "Jenkins GJ. Otosclerosis: certain clinical features and experimental operative procedures. In: Transactions of the XVIIth International Congress of Medicine, London, vol. 16; 1913. p. 609.",
+   "no_translate": true
+  },
+  {
+   "id": "s97",
+   "en": "Holmgren G. Till otosclerosens kirurgiska behandling. Nordisk Tidskrift Oto-Lar. 1917;2:217–25.",
+   "vi": "Holmgren G. Till otosclerosens kirurgiska behandling. Nordisk Tidskrift Oto-Lar. 1917;2:217–25.",
+   "no_translate": true
+  },
+  {
+   "id": "s98",
+   "en": "Holmgren G. Some experiences in surgery for otosclerosis. Acta Otolaryngol. 1923;5:460–6.",
+   "vi": "Holmgren G. Some experiences in surgery for otosclerosis. Acta Otolaryngol. 1923;5:460–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s99",
+   "en": "Barany R. Die Indikationen zur Labyrinthoperation. Acta Otolaryngol. 1924;6:260.",
+   "vi": "Barany R. Die Indikationen zur Labyrinthoperation. Acta Otolaryngol. 1924;6:260.",
+   "no_translate": true
+  },
+  {
+   "id": "s100",
+   "en": "Holmgren G. Operations on the temporal bone, carried out with the help of the lens and the microscope. Acta Otolaryngol. 1922;4:386–93.",
+   "vi": "Holmgren G. Operations on the temporal bone, carried out with the help of the lens and the microscope. Acta Otolaryngol. 1922;4:386–93.",
+   "no_translate": true
+  },
+  {
+   "id": "s101",
+   "en": "Sourdille M. Résultats primitifs et secondaires de quatorze cas de surdité opérés pour otospongiose. Rev Laryngol. 1930;51:595.",
+   "vi": "Sourdille M. Résultats primitifs et secondaires de quatorze cas de surdité opérés pour otospongiose. Rev Laryngol. 1930;51:595.",
+   "no_translate": true
+  },
+  {
+   "id": "s102",
+   "en": "Lempert J. Improvement of hearing in cases of otosclerosis: new one-stage surgical technique. Arch Otolaryngol. 1938;28:42–97.",
+   "vi": "Lempert J. Improvement of hearing in cases of otosclerosis: new one-stage surgical technique. Arch Otolaryngol. 1938;28:42–97.",
+   "no_translate": true
+  },
+  {
+   "id": "s103",
+   "en": "Shambaugh G Jr. Fenestration operation for otosclerosis. Acta Otolaryngol. 1949;Suppl 129:1–100.",
+   "vi": "Shambaugh G Jr. Fenestration operation for otosclerosis. Acta Otolaryngol. 1949;Suppl 129:1–100.",
+   "no_translate": true
+  },
+  {
+   "id": "s104",
+   "en": "Charcot JM. Vertigo ab aure laesa (maladie de Ménière). Gaz Hôp (Paris). 1874;47:73–4.",
+   "vi": "Charcot JM. Vertigo ab aure laesa (maladie de Ménière). Gaz Hôp (Paris). 1874;47:73–4.",
+   "no_translate": true
+  },
+  {
+   "id": "s105",
+   "en": "Milligan W. Ménière’s disease, a clinical and experimental inquiry. J Laryngol Rhinol Otol. 1904;19:440.",
+   "vi": "Milligan W. Ménière’s disease, a clinical and experimental inquiry. J Laryngol Rhinol Otol. 1904;19:440.",
+   "no_translate": true
+  },
+  {
+   "id": "s106",
+   "en": "Lake R. Removal of the semicircular canals in a case of unilateral aural vertigo. Lancet. 1904;1:1567–8.",
+   "vi": "Lake R. Removal of the semicircular canals in a case of unilateral aural vertigo. Lancet. 1904;1:1567–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s107",
+   "en": "Dandy WE. The surgical treatment of Ménière’s disease. Surg Gynec Obst. 1941;72:421–5.",
+   "vi": "Dandy WE. The surgical treatment of Ménière’s disease. Surg Gynec Obst. 1941;72:421–5.",
+   "no_translate": true
+  },
+  {
+   "id": "s108",
+   "en": "Portmann G. Le traitement chirurgical des vertiges par l’ouverture du sac endolymphatique. Presse Méd. 1926;104:1635–7.",
+   "vi": "Portmann G. Le traitement chirurgical des vertiges par l’ouverture du sac endolymphatique. Presse Méd. 1926;104:1635–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s109",
+   "en": "Cawthorne T. Ménière’s disease. Ann Otol Rhinol Laryngol. 1947;56:18–38.",
+   "vi": "Cawthorne T. Ménière’s disease. Ann Otol Rhinol Laryngol. 1947;56:18–38.",
+   "no_translate": true
+  },
+  {
+   "id": "s110",
+   "en": "Schuknecht H. Ablation therapy in the management of Ménière’s disease. Acta Otolaryngol Suppl. 1957;132:1–42.",
+   "vi": "Schuknecht H. Ablation therapy in the management of Ménière’s disease. Acta Otolaryngol Suppl. 1957;132:1–42.",
+   "no_translate": true
+  },
+  {
+   "id": "s111",
+   "en": "Fick IA. Decompression of the labyrinth. Arch Otolaryngol. 1964;79:447–58.",
+   "vi": "Fick IA. Decompression of the labyrinth. Arch Otolaryngol. 1964;79:447–58.",
+   "no_translate": true
+  },
+  {
+   "id": "s112",
+   "en": "Cody DT, Simonton KM, Hallberg OE. Automatic repetitive decompression of the saccule in endolymphatic hydrops (tack operation). Preliminary report. Laryngoscope. 1967;77(8):1480–501.",
+   "vi": "Cody DT, Simonton KM, Hallberg OE. Automatic repetitive decompression of the saccule in endolymphatic hydrops (tack operation). Preliminary report. Laryngoscope. 1967;77(8):1480–501.",
+   "no_translate": true
+  },
+  {
+   "id": "s113",
+   "en": "Shambaugh GE. Surgery of the ear. Philadelphia: Saunders; 1959. p. V.",
+   "vi": "Shambaugh GE. Surgery of the ear. Philadelphia: Saunders; 1959. p. V.",
+   "no_translate": true
+  },
+  {
+   "id": "s114",
+   "en": "Berliner KI. In Memoriam: William F. House, D.D.S., M.D., the “Father of Neurotology” 1923–2012. Otol Neurotol. 2013;34(3):386–7.",
+   "vi": "Berliner KI. In Memoriam: William F. House, D.D.S., M.D., the “Father of Neurotology” 1923–2012. Otol Neurotol. 2013;34(3):386–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s115",
+   "en": "House WF. Forty years of ear after ear, year after year. Otolaryngol Head Neck Surg. 1996;114:717–9.",
+   "vi": "House WF. Forty years of ear after ear, year after year. Otolaryngol Head Neck Surg. 1996;114:717–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s116",
+   "en": "Juers AL. Observations on bone conduction in fenestration cases. Ann Otol Rhinol Laryngol. 1948;57:28–40.",
+   "vi": "Juers AL. Observations on bone conduction in fenestration cases. Ann Otol Rhinol Laryngol. 1948;57:28–40.",
+   "no_translate": true
+  },
+  {
+   "id": "s117",
+   "en": "Davis H, Walsch TE. The limits of improvement of hearing following the fenestration operation. Laryngoscope. 1950;60:273–95.",
+   "vi": "Davis H, Walsch TE. The limits of improvement of hearing following the fenestration operation. Laryngoscope. 1950;60:273–95.",
+   "no_translate": true
+  },
+  {
+   "id": "s118",
+   "en": "Moritz W. Hörverbessernde Operationen bei chronischentzündlichesn Prozessen beider Mittelohren. Z Laryngol Rhinol Otol. 1950;29:578–83.",
+   "vi": "Moritz W. Hörverbessernde Operationen bei chronischentzündlichesn Prozessen beider Mittelohren. Z Laryngol Rhinol Otol. 1950;29:578–83.",
+   "no_translate": true
+  },
+  {
+   "id": "s119",
+   "en": "Zöllner F. Die Radikal-Operation mit besonderem Bezug auf die Hörfunktion. Z Laryngol Rhinol Otol. 1951;30:104–11.",
+   "vi": "Zöllner F. Die Radikal-Operation mit besonderem Bezug auf die Hörfunktion. Z Laryngol Rhinol Otol. 1951;30:104–11.",
+   "no_translate": true
+  },
+  {
+   "id": "s120",
+   "en": "Wullstein H. Operationen am Mittelohr mit Hilfe des freien Splatlappentransplantates. Arch Ohr Nas Kehlkopfheilk. 1952;161:422–35.",
+   "vi": "Wullstein H. Operationen am Mittelohr mit Hilfe des freien Splatlappentransplantates. Arch Ohr Nas Kehlkopfheilk. 1952;161:422–35.",
+   "no_translate": true
+  },
+  {
+   "id": "s121",
+   "en": "Wullstein HL. Die Eingriffe zur Gehörverbesserung. In: Uffenorde W, editor. Anzeige und Ausführung der Eingriffe an Ohr, Nase und Hals. 2nd ed. Stuttgart: Thieme; 1952. p. 227–58.",
+   "vi": "Wullstein HL. Die Eingriffe zur Gehörverbesserung. In: Uffenorde W, editor. Anzeige und Ausführung der Eingriffe an Ohr, Nase und Hals. 2nd ed. Stuttgart: Thieme; 1952. p. 227–58.",
+   "no_translate": true
+  },
+  {
+   "id": "s122",
+   "en": "Pohlman ME. The artificial ear drum. Ann Otol Rhinol Laryngol. 1951;60:117–21.",
+   "vi": "Pohlman ME. The artificial ear drum. Ann Otol Rhinol Laryngol. 1951;60:117–21.",
+   "no_translate": true
+  },
+  {
+   "id": "s123",
+   "en": "Unterberger S. Zur Paukenplastik. Monatsschr Ohrenheilk Laryngol. 1955;89(1):41–2.",
+   "vi": "Unterberger S. Zur Paukenplastik. Monatsschr Ohrenheilk Laryngol. 1955;89(1):41–2.",
+   "no_translate": true
+  },
+  {
+   "id": "s124",
+   "en": "Örtegren U. Trumhinneplastik. Forhandl Sven Otolaryngol Foren. 1958;59:16–8. (Swedish)",
+   "vi": "Örtegren U. Trumhinneplastik. Forhandl Sven Otolaryngol Foren. 1958;59:16–8. (Swedish)",
+   "no_translate": true
+  },
+  {
+   "id": "s125",
+   "en": "Heermann H. Trommelfellplastik mit Fasciengewebe vom Musculus temporalis nach Begradigung der vorderen Gehörganswand. HNO. 1961;9:136–7.",
+   "vi": "Heermann H. Trommelfellplastik mit Fasciengewebe vom Musculus temporalis nach Begradigung der vorderen Gehörganswand. HNO. 1961;9:136–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s126",
+   "en": "Storrs LA. Myringoplasty with the use of fascia grafts. Arch Otolaryngol. 1961;74:45–9.",
+   "vi": "Storrs LA. Myringoplasty with the use of fascia grafts. Arch Otolaryngol. 1961;74:45–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s127",
+   "en": "Claros-Domenech A. Cent tympanoplasties pratiquées à l’aide d’une greffe libre de membrane périostique. Rev Laryngol (Bordeaux). 1959;80:917–21.",
+   "vi": "Claros-Domenech A. Cent tympanoplasties pratiquées à l’aide d’une greffe libre de membrane périostique. Rev Laryngol (Bordeaux). 1959;80:917–21.",
+   "no_translate": true
+  },
+  {
+   "id": "s128",
+   "en": "Bocca E, Cis C, Zernotti E. L’impiego di lembr liberi di periostio nella timpanoplastica. Arch Ital Otol. 1959;70(Suppl 40):205–11.",
+   "vi": "Bocca E, Cis C, Zernotti E. L’impiego di lembr liberi di periostio nella timpanoplastica. Arch Ital Otol. 1959;70(Suppl 40):205–11.",
+   "no_translate": true
+  },
+  {
+   "id": "s129",
+   "en": "Shea J. Vein graft closure of eardrum perforation. Arch Otolaryngol. 1960;72:445–7.",
+   "vi": "Shea J. Vein graft closure of eardrum perforation. Arch Otolaryngol. 1960;72:445–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s130",
+   "en": "Tabb GH. Closure ofperforations of the tympanic membrane by vein grafts. Laryngoscope. 1960;70:271–86.",
+   "vi": "Tabb GH. Closure ofperforations of the tympanic membrane by vein grafts. Laryngoscope. 1960;70:271–86.",
+   "no_translate": true
+  },
+  {
+   "id": "s131",
+   "en": "Ringenberg JC. Fat graft tympanoplasty. Laryngoscope. 1962;72:188–92.",
+   "vi": "Ringenberg JC. Fat graft tympanoplasty. Laryngoscope. 1962;72:188–92.",
+   "no_translate": true
+  },
+  {
+   "id": "s132",
+   "en": "Jansen C. Cartilage tympanoplasty. Laryngoscope. 1963;73:1288–302.",
+   "vi": "Jansen C. Cartilage tympanoplasty. Laryngoscope. 1963;73:1288–302.",
+   "no_translate": true
+  },
+  {
+   "id": "s133",
+   "en": "Jansen C. On the use of perichondrium in tympanoplasty. Arch Ohr Nas Kehlkopfheilk. 1963;182:610–4.",
+   "vi": "Jansen C. On the use of perichondrium in tympanoplasty. Arch Ohr Nas Kehlkopfheilk. 1963;182:610–4.",
+   "no_translate": true
+  },
+  {
+   "id": "s134",
+   "en": "Goodhill V, Brockman SJ. Tympanoplasty with perichondral graft. Arch Otolaryngol. 1964;79:131–7.",
+   "vi": "Goodhill V, Brockman SJ. Tympanoplasty with perichondral graft. Arch Otolaryngol. 1964;79:131–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s135",
+   "en": "Schrimpf WJ. Repair of tympanic membrane perforations with human amniotic membrane; report of fifty-three cases. Ann Otol Rhinol Laryngol. 1954;63:101–15.",
+   "vi": "Schrimpf WJ. Repair of tympanic membrane perforations with human amniotic membrane; report of fifty-three cases. Ann Otol Rhinol Laryngol. 1954;63:101–15.",
+   "no_translate": true
+  },
+  {
+   "id": "s136",
+   "en": "Burian K. Vergleichende klinische Untersuchungen an autoplastischen und konservierte homoioplastischen Hauttransplantaten bei je 75 Fällen von Tympanoplastik. Arch Ohr Nas Kehlkopfheilk. 1958;171:116–9.",
+   "vi": "Burian K. Vergleichende klinische Untersuchungen an autoplastischen und konservierte homoioplastischen Hauttransplantaten bei je 75 Fällen von Tympanoplastik. Arch Ohr Nas Kehlkopfheilk. 1958;171:116–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s137",
+   "en": "Holewinski J. A trial of covering the tympanic membrane with a corneal graft. Otolaryngol Pol. 1958;12:349–50. (Polish)",
+   "vi": "Holewinski J. A trial of covering the tympanic membrane with a corneal graft. Otolaryngol Pol. 1958;12:349–50. (Polish)",
+   "no_translate": true
+  },
+  {
+   "id": "s138",
+   "en": "Proebrazhensky YB. The employment of preserved dura mater graft in tympanoplasty. Vestn Otorinolaring. 1961;23:60–6. (Russian)",
+   "vi": "Proebrazhensky YB. The employment of preserved dura mater graft in tympanoplasty. Vestn Otorinolaring. 1961;23:60–6. (Russian)",
+   "no_translate": true
+  },
+  {
+   "id": "s139",
+   "en": "Birch DA. Preliminary communication: myringoplasty performed with a peritoneum homograft. J Laryngol Otol. 1961;75:922–3.",
+   "vi": "Birch DA. Preliminary communication: myringoplasty performed with a peritoneum homograft. J Laryngol Otol. 1961;75:922–3.",
+   "no_translate": true
+  },
+  {
+   "id": "s140",
+   "en": "Jansen C. Die Erhaltung des äusseren Gehörgangs bei der Radikaloperation une eine neue Art der Tympanoplastik. Zentralblatt HNO. 1962;74:36.",
+   "vi": "Jansen C. Die Erhaltung des äusseren Gehörgangs bei der Radikaloperation une eine neue Art der Tympanoplastik. Zentralblatt HNO. 1962;74:36.",
+   "no_translate": true
+  },
+  {
+   "id": "s141",
+   "en": "Trombetta A. Perforation of tympanic membrane and tympanoplasty. Arch Otolaryngol. 1963;77:81–4.",
+   "vi": "Trombetta A. Perforation of tympanic membrane and tympanoplasty. Arch Otolaryngol. 1963;77:81–4.",
+   "no_translate": true
+  },
+  {
+   "id": "s142",
+   "en": "Nickel AL. The use of homologous vein grafts in otolaryngology. Laryngoscope. 1963;73:919–25.",
+   "vi": "Nickel AL. The use of homologous vein grafts in otolaryngology. Laryngoscope. 1963;73:919–25.",
+   "no_translate": true
+  },
+  {
+   "id": "s143",
+   "en": "Cornish CB. Use of freeze-dried aortic valve homografts in aural surgery. Lancet. 1965;1(7392):943.",
+   "vi": "Cornish CB. Use of freeze-dried aortic valve homografts in aural surgery. Lancet. 1965;1(7392):943.",
+   "no_translate": true
+  },
+  {
+   "id": "s144",
+   "en": "Hildmann H, Steinbach E. Experimentelle Untersuchungen zur Verträglichkeit von Fascientransplantaten. Arch Ohr Nas Kehlkopfheilk. 1970;196:133–6.",
+   "vi": "Hildmann H, Steinbach E. Experimentelle Untersuchungen zur Verträglichkeit von Fascientransplantaten. Arch Ohr Nas Kehlkopfheilk. 1970;196:133–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s145",
+   "en": "Chalat NJ. Tympanic membrane transplant. Harper Hosp Bull. 1964;22(janv–febr):27–34.",
+   "vi": "Chalat NJ. Tympanic membrane transplant. Harper Hosp Bull. 1964;22(janv–febr):27–34.",
+   "no_translate": true
+  },
+  {
+   "id": "s146",
+   "en": "Betow K. 20 years of experience with homografts in ear surgery. J Laryngol Otol Suppl. 1982;5:1–28.",
+   "vi": "Betow K. 20 years of experience with homografts in ear surgery. J Laryngol Otol Suppl. 1982;5:1–28.",
+   "no_translate": true
+  },
+  {
+   "id": "s147",
+   "en": "Marquet J. Reconstructive micro-surgery of the ear drum by means of a tympanic membrane homograft. Acta Otolaryngol. 1966;62:459–64.",
+   "vi": "Marquet J. Reconstructive micro-surgery of the ear drum by means of a tympanic membrane homograft. Acta Otolaryngol. 1966;62:459–64.",
+   "no_translate": true
+  },
+  {
+   "id": "s148",
+   "en": "Utech H. Bessere Endhörergebnisse bei der Tympanoplastik durch Veränderungen der Operationstechnik. Z Laryngol Rhinol Otol. 1960;39:367–71.",
+   "vi": "Utech H. Bessere Endhörergebnisse bei der Tympanoplastik durch Veränderungen der Operationstechnik. Z Laryngol Rhinol Otol. 1960;39:367–71.",
+   "no_translate": true
+  },
+  {
+   "id": "s149",
+   "en": "Zini C. Homotransplantation de dent en tympanoplastie. Rev Laryngol (Bordeaux). 1970;91:258–61.",
+   "vi": "Zini C. Homotransplantation de dent en tympanoplastie. Rev Laryngol (Bordeaux). 1970;91:258–61.",
+   "no_translate": true
+  },
+  {
+   "id": "s150",
+   "en": "Mudry A, Huber A. In Memoriam: Ugo Fisch March 3, 1931 to December 12, 2019. Otol Neurotol. 2020;41(5):574–6.",
+   "vi": "Mudry A, Huber A. In Memoriam: Ugo Fisch March 3, 1931 to December 12, 2019. Otol Neurotol. 2020;41(5):574–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s151",
+   "en": "Harrison W, Shambaugh G Jr, Kaplan J, Derlacki EL. Prosthetics in the middle ear. Arch Otolaryngol. 1959;69:661–6.",
+   "vi": "Harrison W, Shambaugh G Jr, Kaplan J, Derlacki EL. Prosthetics in the middle ear. Arch Otolaryngol. 1959;69:661–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s152",
+   "en": "Austin DF. Ossicular reconstruction. Arch Otolaryngol. 1971;94:525–35.",
+   "vi": "Austin DF. Ossicular reconstruction. Arch Otolaryngol. 1971;94:525–35.",
+   "no_translate": true
+  },
+  {
+   "id": "s153",
+   "en": "Wullstein H. Tympanoplasty. The problem of the free graft and the mucous membrane graft. Arch Otolaryngol. 1960;71:363–8. 112. Cornelli G. Tecnica e risultati della apertura del vestibulo labirintico attraverso la finestra ovale nella terapia della otosclerosi. Revista L’Ospedale Maggiore. 1949;2:55–62.",
+   "vi": "Wullstein H. Tympanoplasty. The problem of the free graft and the mucous membrane graft. Arch Otolaryngol. 1960;71:363–8. 112. Cornelli G. Tecnica e risultati della apertura del vestibulo labirintico attraverso la finestra ovale nella terapia della otosclerosi. Revista L’Ospedale Maggiore. 1949;2:55–62.",
+   "no_translate": true
+  },
+  {
+   "id": "s154",
+   "en": "Rosen S. Palpation of stapes for fixation. Arch Otolaryngol. 1952;56:610–5.",
+   "vi": "Rosen S. Palpation of stapes for fixation. Arch Otolaryngol. 1952;56:610–5.",
+   "no_translate": true
+  },
+  {
+   "id": "s155",
+   "en": "Rosen S. The development of stapes surgery after five years. Arch Otolaryngol. 1958;67:129–41.",
+   "vi": "Rosen S. The development of stapes surgery after five years. Arch Otolaryngol. 1958;67:129–41.",
+   "no_translate": true
+  },
+  {
+   "id": "s156",
+   "en": "Bazek M, Fowler EP Jr. Anatomical factors in stapes mobilization operations. Arch Otolaryngol. 1956;63:589.",
+   "vi": "Bazek M, Fowler EP Jr. Anatomical factors in stapes mobilization operations. Arch Otolaryngol. 1956;63:589.",
+   "no_translate": true
+  },
+  {
+   "id": "s157",
+   "en": "Fowler E. Anterior crurotomy. Acta Otolaryngol. 1956;46:319–88. 117. Shea J. Fenestration of the oval window. Ann Otol Rhinol Laryngol. 1958;67:932–51.",
+   "vi": "Fowler E. Anterior crurotomy. Acta Otolaryngol. 1956;46:319–88. 117. Shea J. Fenestration of the oval window. Ann Otol Rhinol Laryngol. 1958;67:932–51.",
+   "no_translate": true
+  },
+  {
+   "id": "s158",
+   "en": "Schuknecht HF, Oleksiuk S. The metal prosthesis for stapes anky-losis. Arch Otolaryngol. 1960;71:287–95.",
+   "vi": "Schuknecht HF, Oleksiuk S. The metal prosthesis for stapes anky-losis. Arch Otolaryngol. 1960;71:287–95.",
+   "no_translate": true
+  },
+  {
+   "id": "s159",
+   "en": "House HP. Footplate surgery in otosclerosis. J Laryngol Otol. 1962;76:73–86.",
+   "vi": "House HP. Footplate surgery in otosclerosis. J Laryngol Otol. 1962;76:73–86.",
+   "no_translate": true
+  },
+  {
+   "id": "s160",
+   "en": "Portmann M. Interposition: surgical procedure for stapes anky-losis. In: Schuknecht H, editor. Otosclerosis. International. Symposium, Detroit 1960. Boston: Little Brown; 1962. p. 429–45. 121. McGee TM. Techniques and experiences with stapedectomy and metal implant. In: Schuknecht H, editor. Otosclerosis. International. Symposium, Detroit 1960. Boston: Little Brown; 1962. p. 489–95.",
+   "vi": "Portmann M. Interposition: surgical procedure for stapes anky-losis. In: Schuknecht H, editor. Otosclerosis. International. Symposium, Detroit 1960. Boston: Little Brown; 1962. p. 429–45. 121. McGee TM. Techniques and experiences with stapedectomy and metal implant. In: Schuknecht H, editor. Otosclerosis. International. Symposium, Detroit 1960. Boston: Little Brown; 1962. p. 489–95.",
+   "no_translate": true
+  },
+  {
+   "id": "s161",
+   "en": "Guilford FR. Experiences in the surgery of otosclerosis. In: Schuknecht H, editor. Otosclerosis. International. Symposium, Detroit 1960. Boston: Little Brown; 1962. p. 523–41.",
+   "vi": "Guilford FR. Experiences in the surgery of otosclerosis. In: Schuknecht H, editor. Otosclerosis. International. Symposium, Detroit 1960. Boston: Little Brown; 1962. p. 523–41.",
+   "no_translate": true
+  },
+  {
+   "id": "s162",
+   "en": "Shea J, Sanabria F, Smyth G. Teflon piston operation for otoscle-rosis. Arch Otolaryngol. 1962;76:516–21.",
+   "vi": "Shea J, Sanabria F, Smyth G. Teflon piston operation for otoscle-rosis. Arch Otolaryngol. 1962;76:516–21.",
+   "no_translate": true
+  },
+  {
+   "id": "s163",
+   "en": "Fritsch M, Naumann IC. Phylogeny of stapes prosthesis. Otol Neurotol. 2008;29:407–15.",
+   "vi": "Fritsch M, Naumann IC. Phylogeny of stapes prosthesis. Otol Neurotol. 2008;29:407–15.",
+   "no_translate": true
+  },
+  {
+   "id": "s164",
+   "en": "Sternberg C. Beitrag zur Kenntnis der sogenannten Geschwülste des Nervus acusticus. Zeitschr Heilk. 1900;21:163–86.",
+   "vi": "Sternberg C. Beitrag zur Kenntnis der sogenannten Geschwülste des Nervus acusticus. Zeitschr Heilk. 1900;21:163–86.",
+   "no_translate": true
+  },
+  {
+   "id": "s165",
+   "en": "Cushing H. Tumors of the nervus acusticus and the syndrome of the cerebellopontine angle. Philadelphia/London: Saunders; 1917. p. 10–3.",
+   "vi": "Cushing H. Tumors of the nervus acusticus and the syndrome of the cerebellopontine angle. Philadelphia/London: Saunders; 1917. p. 10–3.",
+   "no_translate": true
+  },
+  {
+   "id": "s166",
+   "en": "Stewart T, Holmes G. Symptomatology of cerebellar tumors; a study of forty cases. Brain. 1904;27:522–91.",
+   "vi": "Stewart T, Holmes G. Symptomatology of cerebellar tumors; a study of forty cases. Brain. 1904;27:522–91.",
+   "no_translate": true
+  },
+  {
+   "id": "s167",
+   "en": "Gibson G. Remarks on the results of surgical measures in a series of cerebral cases. Edinburgh Med J. 1896;41:689–92.",
+   "vi": "Gibson G. Remarks on the results of surgical measures in a series of cerebral cases. Edinburgh Med J. 1896;41:689–92.",
+   "no_translate": true
+  },
+  {
+   "id": "s168",
+   "en": "Krause F. Zur Freilegung der hinteren Felsenbeinfläche und des Kleinhirns. Beitr Klin Chir. 1903;37:728–64.",
+   "vi": "Krause F. Zur Freilegung der hinteren Felsenbeinfläche und des Kleinhirns. Beitr Klin Chir. 1903;37:728–64.",
+   "no_translate": true
+  },
+  {
+   "id": "s169",
+   "en": "Henschen F. Die Akustikustumoren eine neue Gruppe radiog-raphisch darstellbarer Hirntumoren. Fortschr Geb Rontgenstr Nuklearmed. 1912;18:207–15.",
+   "vi": "Henschen F. Die Akustikustumoren eine neue Gruppe radiog-raphisch darstellbarer Hirntumoren. Fortschr Geb Rontgenstr Nuklearmed. 1912;18:207–15.",
+   "no_translate": true
+  },
+  {
+   "id": "s170",
+   "en": "Dandy WE. Ventriculography following the injection of air into the cerebral ventricles. Ann Surg. 1918;68:5–11.",
+   "vi": "Dandy WE. Ventriculography following the injection of air into the cerebral ventricles. Ann Surg. 1918;68:5–11.",
+   "no_translate": true
+  },
+  {
+   "id": "s171",
+   "en": "Dandy WE. Roentgenography of the brain after the injection of air into the spinal canal. Ann Surg. 1919;70:397–403.",
+   "vi": "Dandy WE. Roentgenography of the brain after the injection of air into the spinal canal. Ann Surg. 1919;70:397–403.",
+   "no_translate": true
+  },
+  {
+   "id": "s172",
+   "en": "Panse R. Ein Glioms des Akusticus. Arch Ohrenheil. 1904;61:251–5.",
+   "vi": "Panse R. Ein Glioms des Akusticus. Arch Ohrenheil. 1904;61:251–5.",
+   "no_translate": true
+  },
+  {
+   "id": "s173",
+   "en": "Quix FH. Ein Fall von translabyrintharisch operiertem tumor acusticus. Verhandl Deutsch Otol Gesell. 1912;21:245–55. 135. Bunnell S. Suture of the facial nerve within temporal bone, with a report of the first successful case. Surg Gynecol Obstet. 1927;45:7–12.",
+   "vi": "Quix FH. Ein Fall von translabyrintharisch operiertem tumor acusticus. Verhandl Deutsch Otol Gesell. 1912;21:245–55. 135. Bunnell S. Suture of the facial nerve within temporal bone, with a report of the first successful case. Surg Gynecol Obstet. 1927;45:7–12.",
+   "no_translate": true
+  },
+  {
+   "id": "s174",
+   "en": "Bunnell S. Surgical repair of the facial nerve. Arch Otolaryngol. 1937;25:235–59.",
+   "vi": "Bunnell S. Surgical repair of the facial nerve. Arch Otolaryngol. 1937;25:235–59.",
+   "no_translate": true
+  },
+  {
+   "id": "s175",
+   "en": "House WF. Surgical exposure of the internal auditory canal and its contents through the middle cranial fossa. Laryngoscope. 1961;71:1363–85.",
+   "vi": "House WF. Surgical exposure of the internal auditory canal and its contents through the middle cranial fossa. Laryngoscope. 1961;71:1363–85.",
+   "no_translate": true
+  },
+  {
+   "id": "s176",
+   "en": "House WF. Report of cases. Arch Otolaryngol. 1964;80:617–67. 139. Scanlan RL. Positive contrast medium (lophendylate) in diagnosis of acoustic neuroma. Arch Otolaryngol. 1964;80:698–706. 140. Rand RW, Kurze TL. Micro-neurosurgical resection of acoustic tumors by a transmeatal posterior fossa approach. Bull Los Angel Neurol Soc. 1965;30:17–20.",
+   "vi": "House WF. Report of cases. Arch Otolaryngol. 1964;80:617–67. 139. Scanlan RL. Positive contrast medium (lophendylate) in diagnosis of acoustic neuroma. Arch Otolaryngol. 1964;80:698–706. 140. Rand RW, Kurze TL. Micro-neurosurgical resection of acoustic tumors by a transmeatal posterior fossa approach. Bull Los Angel Neurol Soc. 1965;30:17–20.",
+   "no_translate": true
+  },
+  {
+   "id": "s177",
+   "en": "Smith MFW, Miller RN, Cox DJ. Suboccipital microsurgical removal of acoustic neurinomas of all sizes. Ann Otol Rhinol Laryngol. 1973;82:407–14.",
+   "vi": "Smith MFW, Miller RN, Cox DJ. Suboccipital microsurgical removal of acoustic neurinomas of all sizes. Ann Otol Rhinol Laryngol. 1973;82:407–14.",
+   "no_translate": true
+  },
+  {
+   "id": "s178",
+   "en": "Brackmann DE. Middle cranial fossa approach. In: House WF, Luetje CM, editors. Acoustic tumors. Volume II: management. Baltimore: University Park Press; 1968. p. 15.",
+   "vi": "Brackmann DE. Middle cranial fossa approach. In: House WF, Luetje CM, editors. Acoustic tumors. Volume II: management. Baltimore: University Park Press; 1968. p. 15.",
+   "no_translate": true
+  },
+  {
+   "id": "s179",
+   "en": "House WF, Luetje CM. Acoustic tumors. 2 vols. Baltimore: University Park; 1979.",
+   "vi": "House WF, Luetje CM. Acoustic tumors. 2 vols. Baltimore: University Park; 1979.",
+   "no_translate": true
+  },
+  {
+   "id": "s180",
+   "en": "Fisch U, Mattox D. Microsurgery of the skull base. Suttgart/New York: Thieme; 1988.",
+   "vi": "Fisch U, Mattox D. Microsurgery of the skull base. Suttgart/New York: Thieme; 1988.",
+   "no_translate": true
+  },
+  {
+   "id": "s181",
+   "en": "Djourno A, Eyries C, Vallancien B. De l’excitation électrique du nerf cochléaire chez l’homme, par induction à distance, à l’aide d’un micro-bobinage inclus à demeure. C R Soc Biol (Paris). 1957;151:423–5.",
+   "vi": "Djourno A, Eyries C, Vallancien B. De l’excitation électrique du nerf cochléaire chez l’homme, par induction à distance, à l’aide d’un micro-bobinage inclus à demeure. C R Soc Biol (Paris). 1957;151:423–5.",
+   "no_translate": true
+  },
+  {
+   "id": "s182",
+   "en": "Simmons FB. Electrical stimulation of the auditory nerve in man. Arch Otolaryngol. 1966;84:2–54.",
+   "vi": "Simmons FB. Electrical stimulation of the auditory nerve in man. Arch Otolaryngol. 1966;84:2–54.",
+   "no_translate": true
+  },
+  {
+   "id": "s183",
+   "en": "House W. Cochlear implants. Ann Otol Rhinol Laryngol. 1976;85(Suppl 27):1–93.",
+   "vi": "House W. Cochlear implants. Ann Otol Rhinol Laryngol. 1976;85(Suppl 27):1–93.",
+   "no_translate": true
+  },
+  {
+   "id": "s184",
+   "en": "Michelson RP. The results of electrical stimulation of the cochlea in human sensory deafness. Ann Otol Rhinol Laryngol. 1971;80:914–9.",
+   "vi": "Michelson RP. The results of electrical stimulation of the cochlea in human sensory deafness. Ann Otol Rhinol Laryngol. 1971;80:914–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s185",
+   "en": "Chouard CH, Mac Leod P. Implantation of multiple electrodes for rehabilitation of total deafness: preliminary report. Laryngoscope. 1976;86:1743–51.",
+   "vi": "Chouard CH, Mac Leod P. Implantation of multiple electrodes for rehabilitation of total deafness: preliminary report. Laryngoscope. 1976;86:1743–51.",
+   "no_translate": true
+  },
+  {
+   "id": "s186",
+   "en": "Banfai P, Hortmann G, Wustrow F. Erste Beobachtung nach einer Cochlear-Implant-Operation. HNO. 1978;26(11):377–80.",
+   "vi": "Banfai P, Hortmann G, Wustrow F. Erste Beobachtung nach einer Cochlear-Implant-Operation. HNO. 1978;26(11):377–80.",
+   "no_translate": true
+  },
+  {
+   "id": "s187",
+   "en": "Burian K. Klinische Erfahrungen mit der Elektrostimuation des Hörorgans. Arch Otorhinolaryngol. 1979;223(1):139–66.",
+   "vi": "Burian K. Klinische Erfahrungen mit der Elektrostimuation des Hörorgans. Arch Otorhinolaryngol. 1979;223(1):139–66.",
+   "no_translate": true
+  },
+  {
+   "id": "s188",
+   "en": "Clark GE, Pyman BC, Bailey QR. The surgery for mulit-electrode cochlear implantations. J Laryngol Otol. 1979;93:215–23.",
+   "vi": "Clark GE, Pyman BC, Bailey QR. The surgery for mulit-electrode cochlear implantations. J Laryngol Otol. 1979;93:215–23.",
+   "no_translate": true
+  },
+  {
+   "id": "s189",
+   "en": "Doueck E. A new approach to the cochlear implant. Proc R Soc Med. 1977;70(6):379–83.",
+   "vi": "Doueck E. A new approach to the cochlear implant. Proc R Soc Med. 1977;70(6):379–83.",
+   "no_translate": true
+  },
+  {
+   "id": "s190",
+   "en": "Tjellström A, Lindström J, Hallen O, Albrektsson T, Branemark PI. Osseointegrated titanium implant in the temporal bone. Am J Otol. 1981;2:304–10.",
+   "vi": "Tjellström A, Lindström J, Hallen O, Albrektsson T, Branemark PI. Osseointegrated titanium implant in the temporal bone. Am J Otol. 1981;2:304–10.",
+   "no_translate": true
+  },
+  {
+   "id": "s191",
+   "en": "Hough J, Himelick T, Johnson B. Implantable conduction hear-ing device: Audiant bone conductor. Ann Otol Rhinol Laryngol. 1986;95:498–504.",
+   "vi": "Hough J, Himelick T, Johnson B. Implantable conduction hear-ing device: Audiant bone conductor. Ann Otol Rhinol Laryngol. 1986;95:498–504.",
+   "no_translate": true
+  },
+  {
+   "id": "s192",
+   "en": "Perkins R. Laser stapedotomy for otosclerosis. Laryngoscope. 1980;90:228–41.",
+   "vi": "Perkins R. Laser stapedotomy for otosclerosis. Laryngoscope. 1980;90:228–41.",
+   "no_translate": true
+  },
+  {
+   "id": "s193",
+   "en": "Di Bartholomeo JR, Ellis M. The argon laser in otology. Laryngoscope. 1980;90:1786–96.",
+   "vi": "Di Bartholomeo JR, Ellis M. The argon laser in otology. Laryngoscope. 1980;90:1786–96.",
+   "no_translate": true
+  },
+  {
+   "id": "s194",
+   "en": "Silverstein H, Rosenberg S, Jones R. Small fenestra stapedoto-mies with and without KTP laser: a comparison. Laryngoscope. 1989;99:485–8.",
+   "vi": "Silverstein H, Rosenberg S, Jones R. Small fenestra stapedoto-mies with and without KTP laser: a comparison. Laryngoscope. 1989;99:485–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s195",
+   "en": "Lesinski EG, Stein JA. CO 2 laser stapedotomy. Laryngoscope. 1989;99(6 Pt 2 Suppl 46):20–4.",
+   "vi": "Lesinski EG, Stein JA. CO 2 laser stapedotomy. Laryngoscope. 1989;99(6 Pt 2 Suppl 46):20–4.",
+   "no_translate": true
+  },
+  {
+   "id": "s196",
+   "en": "Häusler R, Schär PJ, Pratisto H, Weber HP, Frenz M. Advantages and dangers of erbium laser application in stapedotomy. Acta Otolaryngol. 1999;119:207–13.",
+   "vi": "Häusler R, Schär PJ, Pratisto H, Weber HP, Frenz M. Advantages and dangers of erbium laser application in stapedotomy. Acta Otolaryngol. 1999;119:207–13.",
+   "no_translate": true
+  },
+  {
+   "id": "s197",
+   "en": "Doyen E. Surgical therapeutics and operative techniques, vol. I. London: Baillière, Tindall & Cox; 1917. p. 599–602. 162. Prott W. Möglichkeiten einer Endoskopie des Kleinhirnbrückenwinkels transpyramidalemretrolabyrinthärem Zugangweg – Cisternoskopie. HNO. 1974;22:337–41. auf",
+   "vi": "Doyen E. Surgical therapeutics and operative techniques, vol. I. London: Baillière, Tindall & Cox; 1917. p. 599–602. 162. Prott W. Möglichkeiten einer Endoskopie des Kleinhirnbrückenwinkels transpyramidalemretrolabyrinthärem Zugangweg – Cisternoskopie. HNO. 1974;22:337–41. auf",
+   "no_translate": true
+  },
+  {
+   "id": "s198",
+   "en": "Nomura Y. Effective photography in otolaryngology, head and neck surgery: endoscopic photography of the middle ear. Otolaryngol Head Neck Surg. 1982;90:395–8.",
+   "vi": "Nomura Y. Effective photography in otolaryngology, head and neck surgery: endoscopic photography of the middle ear. Otolaryngol Head Neck Surg. 1982;90:395–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s199",
+   "en": "McKennan KX. Endoscopic “second-look” mastoidoscopy to rule out residual epitympanic / mastoid cholesteatoma. Laryngoscope. 1993;103:810–4.",
+   "vi": "McKennan KX. Endoscopic “second-look” mastoidoscopy to rule out residual epitympanic / mastoid cholesteatoma. Laryngoscope. 1993;103:810–4.",
+   "no_translate": true
+  },
+  {
+   "id": "s200",
+   "en": "Thomassin JM, Korchia D, Doris JMD. Endoscopic-guided otosur-gery in the prevention of residual cholesteatoma. Laryngoscope. 1993;103:936–43.",
+   "vi": "Thomassin JM, Korchia D, Doris JMD. Endoscopic-guided otosur-gery in the prevention of residual cholesteatoma. Laryngoscope. 1993;103:936–43.",
+   "no_translate": true
+  },
+  {
+   "id": "s201",
+   "en": "Rosenberg SI, Silverstein H, Willcox TO. Endoscopy in otology and neurotology. Am J Otol. 1994;15:168–72.",
+   "vi": "Rosenberg SI, Silverstein H, Willcox TO. Endoscopy in otology and neurotology. Am J Otol. 1994;15:168–72.",
+   "no_translate": true
+  }
+ ],
+ "vocab": [
+  {
+   "id": "electrode",
+   "term": "electrode",
+   "pos": "noun",
+   "ipa": "/ɪˈlɛktroʊd/",
+   "meaning_vi": "điện cực",
+   "category": "instrument",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "electrode",
+     "vi_surface": "điện cực"
+    },
+    {
+     "sentence_id": "s7",
+     "surface": "electrode",
+     "vi_surface": "điện cực"
+    }
+   ]
+  },
+  {
+   "id": "otologist",
+   "term": "otologist",
+   "pos": "noun",
+   "ipa": "/oʊˈtɑːlədʒɪst/",
+   "meaning_vi": "bác sĩ tai học",
+   "category": "academic",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "ot(o)-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-logist",
+     "type": "suffix",
+     "meaning_vi": "người chuyên về"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s10",
+     "surface": "otologists",
+     "vi_surface": "nhà tai học"
+    }
+   ]
+  },
+  {
+   "id": "deafness",
+   "term": "deafness",
+   "pos": "noun",
+   "ipa": "/ˈdɛfnəs/",
+   "meaning_vi": "điếc",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "deafness",
+     "vi_surface": "điếc"
+    }
+   ]
+  },
+  {
+   "id": "cochlear-implant",
+   "term": "cochlear implant",
+   "pos": "noun phrase",
+   "ipa": "/ˈkoʊkliər ˈɪmplænt/",
+   "meaning_vi": "ốc tai điện tử",
+   "category": "instrument",
+   "level": 1,
+   "abbreviation": "CI",
+   "occurrences": [
+    {
+     "sentence_id": "s17",
+     "surface": "Cochlear implants",
+     "vi_surface": "Ốc tai điện tử"
+    },
+    {
+     "sentence_id": "s18",
+     "surface": "cochlear implant",
+     "vi_surface": "ốc tai điện tử"
+    }
+   ]
+  },
+  {
+   "id": "mastoid",
+   "term": "mastoid",
+   "pos": "noun",
+   "ipa": "/ˈmæstɔɪd/",
+   "meaning_vi": "xương chũm",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần xương thái dương sau tai, chứa các tế bào khí.",
+   "morphology": [
+    {
+     "part": "mast-",
+     "type": "root",
+     "meaning_vi": "vú"
+    },
+    {
+     "part": "-oid",
+     "type": "suffix",
+     "meaning_vi": "giống như"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s19",
+     "surface": "mastoid",
+     "vi_surface": "xương chũm"
+    },
+    {
+     "sentence_id": "s32",
+     "surface": "mastoid",
+     "vi_surface": "chũm"
+    },
+    {
+     "sentence_id": "s33",
+     "surface": "mastoid",
+     "vi_surface": "chũm"
+    }
+   ]
+  },
+  {
+   "id": "endoscope",
+   "term": "endoscope",
+   "pos": "noun",
+   "ipa": "/ˈɛndəˌskoʊp/",
+   "meaning_vi": "ống nội soi",
+   "category": "instrument",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "endo-",
+     "type": "prefix",
+     "meaning_vi": "trong"
+    },
+    {
+     "part": "-scope",
+     "type": "suffix",
+     "meaning_vi": "dụng cụ quan sát"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s23",
+     "surface": "Endoscopes",
+     "vi_surface": "nội soi"
+    },
+    {
+     "sentence_id": "s35",
+     "surface": "endoscope",
+     "vi_surface": "nội soi"
+    }
+   ]
+  },
+  {
+   "id": "stapedotomy",
+   "term": "stapedotomy",
+   "pos": "noun",
+   "ipa": "/ˌsteɪpəˈdɑːtəmi/",
+   "meaning_vi": "mở lỗ đế xương bàn đạp",
+   "category": "procedure",
+   "level": 3,
+   "morphology": [
+    {
+     "part": "staped-",
+     "type": "root",
+     "meaning_vi": "xương bàn đạp"
+    },
+    {
+     "part": "-tomy",
+     "type": "suffix",
+     "meaning_vi": "rạch, mở"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s24",
+     "surface": "stapedotomy",
+     "vi_surface": "mở lỗ đế xương bàn đạp"
+    },
+    {
+     "sentence_id": "s27",
+     "surface": "stapedotomy",
+     "vi_surface": "mở lỗ đế xương bàn đạp"
+    }
+   ]
+  },
+  {
+   "id": "footplate",
+   "term": "footplate",
+   "pos": "noun",
+   "ipa": "/ˈfʊtˌpleɪt/",
+   "meaning_vi": "đế xương bàn đạp",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s24",
+     "surface": "footplate",
+     "vi_surface": "đế xương bàn đạp"
+    }
+   ]
+  },
+  {
+   "id": "fenestration",
+   "term": "fenestration",
+   "pos": "noun",
+   "ipa": "/ˌfɛnəˈstreɪʃən/",
+   "meaning_vi": "mở cửa sổ",
+   "category": "procedure",
+   "level": 3,
+   "definition_vi": "Tạo cửa sổ mới trên ống bán khuyên ngang để điều trị xốp xơ tai (nay không còn dùng).",
+   "morphology": [
+    {
+     "part": "fenestr-",
+     "type": "root",
+     "meaning_vi": "cửa sổ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s24",
+     "surface": "fenestration"
+    }
+   ]
+  },
+  {
+   "id": "malleus",
+   "term": "malleus",
+   "pos": "noun",
+   "ipa": "/ˈmæliəs/",
+   "meaning_vi": "xương búa",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "malleus",
+     "vi_surface": "xương búa"
+    }
+   ]
+  },
+  {
+   "id": "vertigo",
+   "term": "vertigo",
+   "pos": "noun",
+   "ipa": "/ˈvɜːrtɪɡoʊ/",
+   "meaning_vi": "chóng mặt",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "vertigo",
+     "vi_surface": "chóng mặt"
+    }
+   ]
+  },
+  {
+   "id": "incus",
+   "term": "incus",
+   "pos": "noun",
+   "ipa": "/ˈɪŋkəs/",
+   "meaning_vi": "xương đe",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "incus",
+     "vi_surface": "xương đe"
+    }
+   ]
+  },
+  {
+   "id": "membranous-labyrinth",
+   "term": "membranous labyrinth",
+   "pos": "noun phrase",
+   "ipa": "/ˈmɛmbrənəs ˈlæbərɪnθ/",
+   "meaning_vi": "mê nhĩ màng",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "membranous labyrinth",
+     "vi_surface": "mê nhĩ màng"
+    }
+   ]
+  },
+  {
+   "id": "prosthesis",
+   "term": "prosthesis",
+   "pos": "noun",
+   "ipa": "/prɑːsˈθiːsɪs/",
+   "meaning_vi": "trụ dẫn",
+   "category": "instrument",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "prostheses",
+     "vi_surface": "trụ dẫn"
+    }
+   ]
+  },
+  {
+   "id": "cerebellopontine-angle",
+   "term": "cerebellopontine angle",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛrəˌbɛloʊˈpɑːntaɪn ˈæŋɡəl/",
+   "meaning_vi": "góc cầu tiểu não",
+   "category": "anatomy",
+   "level": 2,
+   "abbreviation": "CPA",
+   "morphology": [
+    {
+     "part": "cerebell-",
+     "type": "root",
+     "meaning_vi": "tiểu não"
+    },
+    {
+     "part": "pont-",
+     "type": "root",
+     "meaning_vi": "cầu não"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "cerebellopontine angle",
+     "vi_surface": "góc cầu tiểu não"
+    }
+   ]
+  },
+  {
+   "id": "postauricular-incision",
+   "term": "postauricular incision",
+   "pos": "noun phrase",
+   "ipa": "/ˌpoʊstɔːˈrɪkjələr ɪnˈsɪʒən/",
+   "meaning_vi": "đường rạch sau tai",
+   "category": "procedure",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "post-",
+     "type": "prefix",
+     "meaning_vi": "sau"
+    },
+    {
+     "part": "auricul-",
+     "type": "root",
+     "meaning_vi": "vành tai"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s32",
+     "surface": "postauricular incision"
+    }
+   ]
+  },
+  {
+   "id": "indication",
+   "term": "indication",
+   "pos": "noun",
+   "ipa": "/ˌɪndɪˈkeɪʃən/",
+   "meaning_vi": "chỉ định",
+   "category": "academic",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s34",
+     "surface": "indications",
+     "vi_surface": "chỉ định"
+    }
+   ]
+  },
+  {
+   "id": "neurotology",
+   "term": "neurotology",
+   "pos": "noun",
+   "ipa": "/ˌnʊroʊˈtɑːlədʒi/",
+   "meaning_vi": "thần kinh tai",
+   "category": "academic",
+   "level": 2,
+   "definition_vi": "Chuyên ngành về bệnh tai trong, dây VIII và nền sọ bên.",
+   "morphology": [
+    {
+     "part": "neur(o)-",
+     "type": "root",
+     "meaning_vi": "thần kinh"
+    },
+    {
+     "part": "ot(o)-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-logy",
+     "type": "suffix",
+     "meaning_vi": "môn học"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s35",
+     "surface": "neurotology",
+     "vi_surface": "thần kinh tai"
+    },
+    {
+     "sentence_id": "s40",
+     "surface": "neurotology",
+     "vi_surface": "thần kinh tai"
+    }
+   ]
+  },
+  {
+   "id": "microscope",
+   "term": "microscope",
+   "pos": "noun",
+   "ipa": "/ˈmaɪkrəskoʊp/",
+   "meaning_vi": "kính hiển vi",
+   "category": "instrument",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "micro-",
+     "type": "prefix",
+     "meaning_vi": "nhỏ"
+    },
+    {
+     "part": "-scope",
+     "type": "suffix",
+     "meaning_vi": "dụng cụ quan sát"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s36",
+     "surface": "microscope",
+     "vi_surface": "kính hiển vi"
+    }
+   ]
+  },
+  {
+   "id": "otology",
+   "term": "otology",
+   "pos": "noun",
+   "ipa": "/oʊˈtɑːlədʒi/",
+   "meaning_vi": "tai học",
+   "category": "academic",
+   "level": 1,
+   "definition_vi": "Chuyên ngành nghiên cứu và điều trị bệnh tai.",
+   "morphology": [
+    {
+     "part": "ot(o)-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-logy",
+     "type": "suffix",
+     "meaning_vi": "môn học"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s40",
+     "surface": "otology",
+     "vi_surface": "phẫu thuật tai"
+    }
+   ]
+  }
+ ]
+}

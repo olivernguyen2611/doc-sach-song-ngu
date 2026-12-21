@@ -70,7 +70,11 @@ export interface Lesson {
 
 export interface IndexLesson { id: string; title_en: string; title_vi: string; file: string; vocab_count?: number }
 export interface IndexChapter { id: string; title_en: string; title_vi: string; lessons: IndexLesson[] }
-export interface IndexBook { id: string; title_en: string; title_vi: string; chapters: IndexChapter[] }
+export interface IndexBook {
+  id: string; title_en: string; title_vi: string; chapters: IndexChapter[]
+  /** Ghi công / giấy phép (tuỳ chọn, hiện ở trang mục lục sách). */
+  credit_vi?: string
+}
 export interface BooksIndex { schema_version: 1; books: IndexBook[] }
 
 export interface GlossaryTerm {

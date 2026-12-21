@@ -2,25 +2,82 @@
   "schema_version": 1,
   "books": [
     {
-      "id": "demo-ent",
-      "title_en": "Demo ENT (sample)",
-      "title_vi": "Sách mẫu TMH",
+      "id": "surgery-ear-7e",
+      "title_en": "Haynes-Glasscock-Shambaugh Surgery of the Ear, 7th ed. (2026)",
+      "title_vi": "Phẫu thuật tai Haynes-Glasscock-Shambaugh, ấn bản thứ bảy (2026)",
       "chapters": [
         {
           "id": "ch01",
-          "title_en": "Otitis Media with Effusion",
-          "title_vi": "Viêm tai giữa ứ dịch",
+          "title_en": "The History of Modern Otologic and Neurotologic Surgery",
+          "title_vi": "Lịch sử phẫu thuật tai và thần kinh tai hiện đại",
           "lessons": [
             {
               "id": "ch01-l01",
-              "title_en": "Otitis Media with Effusion",
-              "title_vi": "Viêm tai giữa ứ dịch",
-              "file": "demo-ent/ch01-l01.json",
-              "vocab_count": 8
+              "title_en": "The History of Modern Otologic and Neurotologic Surgery",
+              "title_vi": "Lịch sử phẫu thuật tai và thần kinh tai hiện đại",
+              "file": "surgery-ear-7e/ch01-l01.json",
+              "vocab_count": 25
+            },
+            {
+              "id": "ch01-l02",
+              "title_en": "Myringoplasty",
+              "title_vi": "Vá màng nhĩ",
+              "file": "surgery-ear-7e/ch01-l02.json",
+              "vocab_count": 32
+            },
+            {
+              "id": "ch01-l03",
+              "title_en": "Surgery for Menière’s Disease",
+              "title_vi": "Phẫu thuật điều trị bệnh Menière",
+              "file": "surgery-ear-7e/ch01-l03.json",
+              "vocab_count": 32
+            },
+            {
+              "id": "ch01-l04",
+              "title_en": "Stapedectomy and Stapedotomy",
+              "title_vi": "Cắt bỏ xương bàn đạp và mở lỗ đế xương bàn đạp",
+              "file": "surgery-ear-7e/ch01-l04.json",
+              "vocab_count": 30
+            },
+            {
+              "id": "ch01-l05",
+              "title_en": "Auditory Implants",
+              "title_vi": "Cấy ghép thính giác",
+              "file": "surgery-ear-7e/ch01-l05.json",
+              "vocab_count": 20
+            }
+          ]
+        },
+        {
+          "id": "ch02",
+          "title_en": "Embryology and Developmental Anatomy of the Ear",
+          "title_vi": "Phôi thai học và giải phẫu phát triển của tai",
+          "lessons": [
+            {
+              "id": "ch02-l01",
+              "title_en": "Development of the External, Middle, and Inner Ear",
+              "title_vi": "Sự phát triển của tai ngoài, tai giữa và tai trong",
+              "file": "surgery-ear-7e/ch02-l01.json",
+              "vocab_count": 40
+            },
+            {
+              "id": "ch02-l02",
+              "title_en": "Inner Ear",
+              "title_vi": "Tai trong",
+              "file": "surgery-ear-7e/ch02-l02.json",
+              "vocab_count": 33
+            },
+            {
+              "id": "ch02-l03",
+              "title_en": "Development of the Facial Nerve",
+              "title_vi": "Sự phát triển của dây thần kinh mặt",
+              "file": "surgery-ear-7e/ch02-l03.json",
+              "vocab_count": 40
             }
           ]
         }
-      ]
+      ],
+      "credit_vi": "Bản dịch tiếng Việt (đã thay đổi so với bản gốc) của: Alex D. Sweeney, George B. Wanna, Matthew L. Carlson, Elizabeth L. Perkins (Chủ biên). Haynes-Glasscock-Shambaugh Surgery of the Ear, 7th Edition. Springer Nature Switzerland AG, 2026. https://doi.org/10.1007/978-3-032-18264-7. Tác phẩm gốc cấp phép CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/); bản dịch là tác phẩm phái sinh, chia sẻ theo CC BY 4.0. Bản dịch không do tác giả hay nhà xuất bản thực hiện hoặc thẩm định. Hình của bên thứ ba (Courtesy of…, Reprinted with permission…) không thuộc CC BY 4.0 nên không kèm theo ở đây, chỉ giữ chú thích."
     }
   ]
 }
