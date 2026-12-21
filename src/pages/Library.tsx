@@ -1,0 +1,99 @@
+import { useLiveQuery } from 'dexie-react-hooks'
+import { useEffect, useState } from 'react'
+import { Link, useParams } from 'react-router'
+import { db } from '../lib/db'
+import { loadLibrary, type LibraryBook } from '../lib/library'
+
+export function useLibrary() {
+  const [books, setBooks] = useState<LibraryBook[]>()
+  const metaVersion = useLiveQuery(() => db.meta.get('imported'))
+  useEffect(() => { void loadLibrary().then(setBooks) }, [metaVersion])
+  return books
+}
+
+export function LibraryPage() {
+  const books = useLibrary()
+  const last = useLiveQuery(() => db.progress.orderBy('readAt').last())
+  const due = useLiveQuery(() => db.cards.where('due').belowOrEqual(new Date()).count())
+  if (!books) return <div className="p-4 text-stone-500">Đang tải…</div>
+  const lastLesson = last && books.flatMap((b) => b.chapters.flatMap((c) => c.lessons.map((l) => ({ b, l }))))
+    .find(({ b, l }) => `${b.id}/${l.id}` === last.key)
+  return (
+    <div className="mx-auto max-w-3xl p-4">
+      <h1 className="text-2xl font-bold">Thư viện</h1>
+      <div className="mt-3 grid gap-2 sm:grid-cols-2">
+        {lastLesson && (
+          <Link to={`/sach/${lastLesson.b.id}/${lastLesson.l.id}`} className="card">
+            <div className="text-xs text-stone-500">Đọc tiếp</div>
+            <div className="font-semibold">{lastLesson.l.title_vi}</div>
+            <div className="text-xs text-stone-500">{lastLesson.b.title_vi}</div>
+          </Link>
+        )}
+        {!!due && (
+          <Link to="/on-tap" className="card border-teal-500">
+            <div className="text-xs text-stone-500">Ôn tập</div>
+            <div className="font-semibold">{due} thẻ đến hạn</div>
+          </Link>
+        )}
+      </div>
+      {books.length === 0 && (
+        <p className="mt-6 text-stone-600">Chưa có sách. Vào <Link className="underline" to="/cai-dat">Cài đặt</Link> để nhập sách từ file zip.</p>
+      )}
+      <ul className="mt-4 space-y-2">
+        {books.map((b) => {
+          const n = b.chapters.reduce((s, c) => s + c.lessons.length, 0)
+          return (
+            <li key={b.id}>
+              <Link to={`/sach/${b.id}`} className="card block">
+                <div className="font-semibold">{b.title_vi}</div>
+                <div className="text-sm text-stone-500">{b.title_en}</div>
+                <div className="mt-1 text-xs text-stone-500">
+                  {b.chapters.length} chương · {n} bài{b.origin === 'imported' && ' · đã nhập trên máy này'}
+                </div>
+              </Link>
+            </li>
+          )
+        })}
+      </ul>
+    </div>
+  )
+}
+
+export function BookPage() {
+  const { bookId = '' } = useParams()
+  const books = useLibrary()
+  const progress = useLiveQuery(() => db.progress.where('key').startsWith(`${bookId}/`).primaryKeys(), [bookId])
+  if (!books) return <div className="p-4 text-stone-500">Đang tải…</div>
+  const b = books.find((x) => x.id === bookId)
+  if (!b) return <div className="p-4">Không thấy sách “{bookId}”. <Link className="underline" to="/">Về thư viện</Link></div>
+  const read = new Set(progress ?? [])
+  return (
+    <div className="mx-auto max-w-3xl p-4">
+      <Link to="/" className="text-sm text-stone-500">‹ Thư viện</Link>
+      <h1 className="mt-1 text-2xl font-bold">{b.title_vi}</h1>
+      <div className="text-stone-500">{b.title_en}</div>
+      <div className="mt-4 space-y-5">
+        {b.chapters.map((c) => (
+          <section key={c.id}>
+            <h2 className="font-semibold text-teal-800 dark:text-teal-300">{c.id.replace('ch', 'Chương ').replace(/ 0(\d)/, ' $1')} · {c.title_vi}</h2>
+            <div className="text-sm text-stone-500">{c.title_en}</div>
+            <ul className="mt-2 divide-y divide-stone-200 rounded-xl border border-stone-200 dark:divide-stone-800 dark:border-stone-800">
+              {c.lessons.map((l) => (
+                <li key={l.id}>
+                  <Link to={`/sach/${b.id}/${l.id}`} className="flex min-h-11 items-center gap-3 px-3 py-2 hover:bg-stone-100 dark:hover:bg-stone-900">
+                    <span className={`h-2 w-2 shrink-0 rounded-full ${read.has(`${b.id}/${l.id}`) ? 'bg-teal-500' : 'bg-stone-300 dark:bg-stone-700'}`} />
+                    <span className="min-w-0 flex-1">
+                      <span className="block">{l.title_vi}</span>
+                      <span className="block text-xs text-stone-500">{l.title_en}</span>
+                    </span>
+                    {l.vocab_count ? <span className="chip text-xs">{l.vocab_count} từ</span> : null}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
+      </div>
+    </div>
+  )
+}

@@ -1,0 +1,396 @@
+{
+  "schema_version": 1,
+  "book_id": "demo-ent",
+  "chapter_id": "ch01",
+  "lesson_id": "ch01-l01",
+  "title_en": "Otitis Media with Effusion",
+  "title_vi": "Viêm tai giữa ứ dịch",
+  "specialty": "ent",
+  "source": {
+    "pages": "75-76"
+  },
+  "created_at": "2026-12-21",
+  "blocks": [
+    {
+      "id": "b1",
+      "type": "page_marker",
+      "page": "75"
+    },
+    {
+      "id": "b2",
+      "type": "heading",
+      "level": 1,
+      "sentence_ids": [
+        "s1"
+      ]
+    },
+    {
+      "id": "b3",
+      "type": "paragraph",
+      "sentence_ids": [
+        "s2"
+      ]
+    },
+    {
+      "id": "b4",
+      "type": "heading",
+      "level": 2,
+      "sentence_ids": [
+        "s4"
+      ]
+    },
+    {
+      "id": "b5",
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "sentence_ids": [
+            "s5"
+          ]
+        },
+        {
+          "sentence_ids": [
+            "s6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b6",
+      "type": "table",
+      "caption_sentence_ids": [
+        "s7"
+      ],
+      "rows": [
+        {
+          "header": true,
+          "cells": [
+            {
+              "sentence_ids": [
+                "s8"
+              ]
+            },
+            {
+              "sentence_ids": [
+                "s9"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": [
+            {
+              "sentence_ids": [
+                "s10"
+              ]
+            },
+            {
+              "sentence_ids": [
+                "s11"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b7",
+      "type": "page_marker",
+      "page": "76"
+    },
+    {
+      "id": "b8",
+      "type": "figure",
+      "image": "images/ch01-l01-fig1.webp",
+      "alt_vi": "Màng nhĩ đục, có mức dịch phía sau",
+      "caption_sentence_ids": [
+        "s12"
+      ]
+    },
+    {
+      "id": "b9",
+      "type": "box",
+      "style": "key_point",
+      "title_sentence_ids": [
+        "s13"
+      ],
+      "children": [
+        {
+          "id": "b10",
+          "type": "paragraph",
+          "sentence_ids": [
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "en": "1.1 Otitis Media with Effusion",
+      "vi": "1.1 Viêm tai giữa ứ dịch"
+    },
+    {
+      "id": "s2",
+      "en": "<b>Otitis media with effusion</b> (OME) is the most common cause of conductive hearing loss in children.<sup>1</sup>",
+      "vi": "<b>Viêm tai giữa ứ dịch</b> (OME) là nguyên nhân thường gặp nhất gây nghe kém dẫn truyền ở trẻ em.<sup>1</sup>"
+    },
+    {
+      "id": "s3",
+      "en": "Tympanostomy tubes are <i>indicated</i> when the effusion persists for 3 months or longer.",
+      "vi": "Đặt ống thông khí màng nhĩ được <i>chỉ định</i> khi tình trạng ứ dịch kéo dài từ 3 tháng trở lên."
+    },
+    {
+      "id": "s4",
+      "en": "1.1.1 Indications for Tympanostomy Tubes",
+      "vi": "1.1.1 Chỉ định đặt ống thông khí màng nhĩ"
+    },
+    {
+      "id": "s5",
+      "en": "Bilateral effusion lasting 3 months or longer",
+      "vi": "Ứ dịch hai bên kéo dài từ 3 tháng trở lên"
+    },
+    {
+      "id": "s6",
+      "en": "Structural changes of the tympanic membrane",
+      "vi": "Biến đổi cấu trúc màng nhĩ"
+    },
+    {
+      "id": "s7",
+      "en": "Table 1.1 Tympanometry types",
+      "vi": "Bảng 1.1 Các dạng nhĩ lượng đồ"
+    },
+    {
+      "id": "s8",
+      "en": "Type",
+      "vi": "Dạng"
+    },
+    {
+      "id": "s9",
+      "en": "Interpretation",
+      "vi": "Ý nghĩa"
+    },
+    {
+      "id": "s10",
+      "en": "B",
+      "vi": "B",
+      "no_translate": true
+    },
+    {
+      "id": "s11",
+      "en": "Flat curve, suggests middle ear effusion",
+      "vi": "Đường cong dẹt, gợi ý ứ dịch tai giữa"
+    },
+    {
+      "id": "s12",
+      "en": "Figure 1.1 Otoscopic view of OME.",
+      "vi": "Hình 1.1 Hình ảnh soi tai trong OME."
+    },
+    {
+      "id": "s13",
+      "en": "Key Point",
+      "vi": "Điểm chính"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "otitis-media-with-effusion",
+      "term": "otitis media with effusion",
+      "pos": "noun phrase",
+      "ipa": "/oʊˈtaɪtɪs ˈmiːdiə wɪð ɪˈfjuːʒən/",
+      "meaning_vi": "viêm tai giữa ứ dịch",
+      "definition_vi": "Có dịch trong tai giữa nhưng không có dấu hiệu viêm cấp.",
+      "abbreviation": "OME",
+      "morphology": [
+        {
+          "part": "ot-",
+          "type": "root",
+          "meaning_vi": "tai"
+        },
+        {
+          "part": "-itis",
+          "type": "suffix",
+          "meaning_vi": "viêm"
+        }
+      ],
+      "category": "disease",
+      "level": 2,
+      "occurrences": [
+        {
+          "sentence_id": "s2",
+          "surface": "Otitis media with effusion",
+          "vi_surface": "Viêm tai giữa ứ dịch"
+        }
+      ]
+    },
+    {
+      "id": "conductive-hearing-loss",
+      "term": "conductive hearing loss",
+      "pos": "noun phrase",
+      "ipa": "/kənˈdʌktɪv ˈhɪrɪŋ lɔːs/",
+      "meaning_vi": "nghe kém dẫn truyền",
+      "definition_vi": "Nghe kém do âm bị cản trở khi truyền qua tai ngoài hoặc tai giữa.",
+      "category": "symptom",
+      "level": 1,
+      "occurrences": [
+        {
+          "sentence_id": "s2",
+          "surface": "conductive hearing loss",
+          "vi_surface": "nghe kém dẫn truyền"
+        }
+      ]
+    },
+    {
+      "id": "tympanostomy-tube",
+      "term": "tympanostomy tube",
+      "pos": "noun phrase",
+      "ipa": "/ˌtɪmpəˈnɑːstəmi tuːb/",
+      "meaning_vi": "ống thông khí màng nhĩ",
+      "definition_vi": "Ống nhỏ đặt qua màng nhĩ để thông khí và dẫn lưu tai giữa.",
+      "morphology": [
+        {
+          "part": "tympan(o)-",
+          "type": "root",
+          "meaning_vi": "màng nhĩ"
+        },
+        {
+          "part": "-stomy",
+          "type": "suffix",
+          "meaning_vi": "mở thông, tạo lỗ"
+        }
+      ],
+      "category": "procedure",
+      "level": 2,
+      "occurrences": [
+        {
+          "sentence_id": "s3",
+          "surface": "Tympanostomy tubes",
+          "vi_surface": "ống thông khí màng nhĩ"
+        },
+        {
+          "sentence_id": "s4",
+          "surface": "Tympanostomy Tubes",
+          "vi_surface": "ống thông khí màng nhĩ"
+        }
+      ]
+    },
+    {
+      "id": "effusion",
+      "term": "effusion",
+      "pos": "noun",
+      "ipa": "/ɪˈfjuːʒən/",
+      "meaning_vi": "tràn dịch, ứ dịch",
+      "morphology": [
+        {
+          "part": "ef-",
+          "type": "prefix",
+          "meaning_vi": "ra ngoài"
+        },
+        {
+          "part": "fus",
+          "type": "root",
+          "meaning_vi": "đổ, chảy"
+        }
+      ],
+      "category": "sign",
+      "level": 1,
+      "occurrences": [
+        {
+          "sentence_id": "s3",
+          "surface": "effusion",
+          "vi_surface": "ứ dịch"
+        }
+      ]
+    },
+    {
+      "id": "indicated",
+      "term": "indicated",
+      "pos": "adjective",
+      "ipa": "/ˈɪndɪkeɪtɪd/",
+      "meaning_vi": "được chỉ định",
+      "category": "academic",
+      "level": 1,
+      "occurrences": [
+        {
+          "sentence_id": "s3",
+          "surface": "indicated",
+          "vi_surface": "chỉ định"
+        }
+      ]
+    },
+    {
+      "id": "bilateral",
+      "term": "bilateral",
+      "pos": "adjective",
+      "ipa": "/baɪˈlætərəl/",
+      "meaning_vi": "hai bên",
+      "morphology": [
+        {
+          "part": "bi-",
+          "type": "prefix",
+          "meaning_vi": "hai"
+        },
+        {
+          "part": "later",
+          "type": "root",
+          "meaning_vi": "bên"
+        }
+      ],
+      "category": "academic",
+      "level": 1,
+      "occurrences": [
+        {
+          "sentence_id": "s5",
+          "surface": "Bilateral",
+          "vi_surface": "hai bên"
+        }
+      ]
+    },
+    {
+      "id": "tympanic-membrane",
+      "term": "tympanic membrane",
+      "pos": "noun phrase",
+      "ipa": "/tɪmˈpænɪk ˈmembreɪn/",
+      "meaning_vi": "màng nhĩ",
+      "category": "anatomy",
+      "level": 1,
+      "occurrences": [
+        {
+          "sentence_id": "s6",
+          "surface": "tympanic membrane",
+          "vi_surface": "màng nhĩ"
+        }
+      ]
+    },
+    {
+      "id": "tympanometry",
+      "term": "tympanometry",
+      "pos": "noun",
+      "ipa": "/ˌtɪmpəˈnɑːmətri/",
+      "meaning_vi": "đo nhĩ lượng, nhĩ lượng đồ",
+      "morphology": [
+        {
+          "part": "tympan(o)-",
+          "type": "root",
+          "meaning_vi": "màng nhĩ"
+        },
+        {
+          "part": "-metry",
+          "type": "suffix",
+          "meaning_vi": "phép đo"
+        }
+      ],
+      "category": "investigation",
+      "level": 2,
+      "occurrences": [
+        {
+          "sentence_id": "s7",
+          "surface": "Tympanometry",
+          "vi_surface": "nhĩ lượng đồ"
+        }
+      ]
+    }
+  ]
+}

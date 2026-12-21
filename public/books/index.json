@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "books": [
+    {
+      "id": "demo-ent",
+      "title_en": "Demo ENT (sample)",
+      "title_vi": "Sách mẫu TMH",
+      "chapters": [
+        {
+          "id": "ch01",
+          "title_en": "Otitis Media with Effusion",
+          "title_vi": "Viêm tai giữa ứ dịch",
+          "lessons": [
+            {
+              "id": "ch01-l01",
+              "title_en": "Otitis Media with Effusion",
+              "title_vi": "Viêm tai giữa ứ dịch",
+              "file": "demo-ent/ch01-l01.json",
+              "vocab_count": 8
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

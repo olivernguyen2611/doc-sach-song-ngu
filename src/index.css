@@ -1,0 +1,31 @@
+@import 'tailwindcss';
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    @apply bg-white text-stone-900 antialiased dark:bg-stone-950 dark:text-stone-100;
+    font-family: 'Noto Serif', Georgia, 'Times New Roman', serif;
+  }
+  button, input, select, nav, .chip, .chip-btn, .btn, .btn-primary, h1, h2 {
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  }
+}
+
+@layer components {
+  .reader { line-height: 1.65; }
+  .vi-line { @apply mt-0.5 text-[0.95em] text-teal-900/80 dark:text-teal-100/75; font-style: normal; }
+  .heading .vi-line { @apply font-semibold; }
+  .vi-inline { @apply text-[0.92em] text-teal-800 dark:text-teal-300; }
+  .term-en { @apply cursor-pointer rounded-sm decoration-amber-500 decoration-2 underline-offset-[3px] underline; }
+  .term-vi { @apply cursor-pointer decoration-amber-500/60 decoration-dotted underline-offset-[3px] underline; }
+  .term-active { @apply bg-amber-200 dark:bg-amber-700/60; }
+  .card { @apply rounded-xl border border-stone-200 bg-white p-3 shadow-sm dark:border-stone-800 dark:bg-stone-900; }
+  .chip { @apply rounded-full bg-stone-100 px-2 py-0.5 text-stone-600 dark:bg-stone-800 dark:text-stone-300; }
+  .chip-btn { @apply min-h-8 rounded-full border border-stone-300 px-3 text-sm dark:border-stone-700; }
+  .chip-on { @apply border-teal-600 bg-teal-600 text-white; }
+  .btn { @apply min-h-11 rounded-lg border border-stone-300 px-3 py-2 dark:border-stone-700 disabled:opacity-60; }
+  .btn-primary { @apply min-h-11 rounded-lg bg-teal-700 px-4 py-2 font-medium text-white; }
+  .btn-icon { @apply flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-xl hover:bg-stone-100 dark:hover:bg-stone-800; }
+  .input { @apply min-h-11 rounded-lg border border-stone-300 bg-white px-3 dark:border-stone-700 dark:bg-stone-900; }
+}

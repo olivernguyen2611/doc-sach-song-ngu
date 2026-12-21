@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "terms": {
+    "bilateral": {
+      "term": "bilateral",
+      "pos": "adjective",
+      "ipa": "/baɪˈlætərəl/",
+      "meaning_vi": "hai bên",
+      "category": "academic",
+      "level": 1,
+      "lessons": [
+        "demo-ent/ch01-l01"
+      ]
+    },
+    "conductive-hearing-loss": {
+      "term": "conductive hearing loss",
+      "pos": "noun phrase",
+      "ipa": "/kənˈdʌktɪv ˈhɪrɪŋ lɔːs/",
+      "meaning_vi": "nghe kém dẫn truyền",
+      "category": "symptom",
+      "level": 1,
+      "lessons": [
+        "demo-ent/ch01-l01"
+      ]
+    },
+    "effusion": {
+      "term": "effusion",
+      "pos": "noun",
+      "ipa": "/ɪˈfjuːʒən/",
+      "meaning_vi": "tràn dịch, ứ dịch",
+      "category": "sign",
+      "level": 1,
+      "lessons": [
+        "demo-ent/ch01-l01"
+      ]
+    },
+    "indicated": {
+      "term": "indicated",
+      "pos": "adjective",
+      "ipa": "/ˈɪndɪkeɪtɪd/",
+      "meaning_vi": "được chỉ định",
+      "category": "academic",
+      "level": 1,
+      "lessons": [
+        "demo-ent/ch01-l01"
+      ]
+    },
+    "otitis-media-with-effusion": {
+      "term": "otitis media with effusion",
+      "pos": "noun phrase",
+      "ipa": "/oʊˈtaɪtɪs ˈmiːdiə wɪð ɪˈfjuːʒən/",
+      "meaning_vi": "viêm tai giữa ứ dịch",
+      "abbreviation": "OME",
+      "category": "disease",
+      "level": 2,
+      "lessons": [
+        "demo-ent/ch01-l01"
+      ]
+    },
+    "tympanic-membrane": {
+      "term": "tympanic membrane",
+      "pos": "noun phrase",
+      "ipa": "/tɪmˈpænɪk ˈmembreɪn/",
+      "meaning_vi": "màng nhĩ",
+      "category": "anatomy",
+      "level": 1,
+      "lessons": [
+        "demo-ent/ch01-l01"
+      ]
+    },
+    "tympanometry": {
+      "term": "tympanometry",
+      "pos": "noun",
+      "ipa": "/ˌtɪmpəˈnɑːmətri/",
+      "meaning_vi": "đo nhĩ lượng, nhĩ lượng đồ",
+      "category": "investigation",
+      "level": 2,
+      "lessons": [
+        "demo-ent/ch01-l01"
+      ]
+    },
+    "tympanostomy-tube": {
+      "term": "tympanostomy tube",
+      "pos": "noun phrase",
+      "ipa": "/ˌtɪmpəˈnɑːstəmi tuːb/",
+      "meaning_vi": "ống thông khí màng nhĩ",
+      "category": "procedure",
+      "level": 2,
+      "lessons": [
+        "demo-ent/ch01-l01"
+      ]
+    }
+  }
+}
