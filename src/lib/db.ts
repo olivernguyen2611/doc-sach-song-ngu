@@ -26,6 +26,10 @@ export interface ReviewCard extends Card {
   lessons: string[]
 }
 
+/** Trạng thái một từ khi đọc. Từ chưa có bản ghi là "mới". Khoá = từ viết thường (dạng gốc hoặc dạng gặp trong bài). */
+export type WordState = 'learning' | 'known'
+export interface WordMark { key: string; state: WordState; updatedAt: Date }
+
 /** Vị trí đọc gần nhất mỗi bài. */
 export interface ReadProgress { key: string; blockId: string; readAt: Date }
 
@@ -34,6 +38,7 @@ class AppDB extends Dexie {
   meta!: Table<StoredMeta, string>
   cards!: Table<ReviewCard, string>
   progress!: Table<ReadProgress, string>
+  words!: Table<WordMark, string>
 
   constructor() {
     super('doc-sach-song-ngu')
@@ -43,6 +48,8 @@ class AppDB extends Dexie {
       cards: 'vocabId, due',
       progress: 'key, readAt',
     })
+    // v2: thêm bảng trạng thái từ (mới / đang học / đã biết). Chỉ thêm bảng, dữ liệu cũ giữ nguyên.
+    this.version(2).stores({ words: 'key, state' })
   }
 }
 

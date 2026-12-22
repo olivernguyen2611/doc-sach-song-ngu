@@ -6,9 +6,11 @@ import { addCustomCard, removeCard } from '../lib/review'
 import type { Sentence } from '../lib/types'
 import { RichText } from './RichText'
 import { speak } from './VocabSheet'
+import { setWordState, statusOf, type WordStates, type WordStatus } from '../lib/words'
 
 interface Props {
   word: string
+  states?: WordStates
   sentence: Sentence
   lessonKey: string
   where?: string
@@ -20,7 +22,7 @@ interface Props {
 
 /** (Đặt key theo từ + câu để mở từ khác thì trạng thái làm mới.)
  * Bảng tra một từ bất kỳ khi đọc: nghĩa từ điển + bản dịch cả câu + thêm vào ôn tập. */
-export function WordSheet({ word, sentence, lessonKey, where, revealed, onToggleReveal, onClose }: Props) {
+export function WordSheet({ word, states, sentence, lessonKey, where, revealed, onToggleReveal, onClose }: Props) {
   const [entries, setEntries] = useState<DictEntry[] | null>(null)
   const [pick, setPick] = useState(0)
   useEffect(() => {
@@ -49,7 +51,11 @@ export function WordSheet({ word, sentence, lessonKey, where, revealed, onToggle
   const senses = entries?.flatMap((e) => e.senses.map((s) => ({ ...s, word: e.word }))) ?? []
   const chosen = senses[pick]
 
+  const status: WordStatus = states ? statusOf(states, word) : 'new'
+  const keys = [...new Set([word, head])]
+
   function add() {
+    void setWordState(keys, 'learning')
     void addCustomCard(cardId, {
       term: head,
       ipa: entries?.map((e) => e.ipa).filter(Boolean).join(' ') ?? '',
@@ -99,6 +105,18 @@ export function WordSheet({ word, sentence, lessonKey, where, revealed, onToggle
           <div className="text-xs font-semibold tracking-wide text-stone-500 uppercase">Câu chứa từ</div>
           <div className="mt-1"><RichText html={sentence.en} terms={[{ surface: word, id: '_w' }]} active="_w" /></div>
           <div className="vi-line mt-1"><RichText html={sentence.vi} variant="vi" /></div>
+        </div>
+
+        <div className="mt-4">
+          <div className="text-xs font-semibold tracking-wide text-stone-500 uppercase">Mức độ</div>
+          <div className="mt-1 grid grid-cols-3 gap-1 rounded-xl bg-stone-100 p-1 dark:bg-stone-800" role="radiogroup" aria-label="Mức độ thuộc từ">
+            {([['new', 'Mới', 'w-new'], ['learning', 'Đang học', 'w-learning'], ['known', 'Đã biết', '']] as const).map(([st, label, cls]) => (
+              <button key={st} role="radio" aria-checked={status === st} onClick={() => void setWordState(keys, st)}
+                className={`min-h-11 rounded-lg text-sm ${status === st ? `bg-white font-semibold shadow-sm ring-1 ring-teal-600 dark:bg-stone-900 ${cls}` : ''}`}>
+                {label}
+              </button>
+            ))}
+          </div>
         </div>
 
         <div className="mt-4 flex flex-wrap gap-2">

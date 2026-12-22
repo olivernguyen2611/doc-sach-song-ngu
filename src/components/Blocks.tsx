@@ -17,6 +17,7 @@ export interface ReaderCtx {
   toggleReveal: (sid: string) => void
   onWord: (sid: string, word: string, offset: number) => void
   activeWord: { sid: string; offset: number } | null
+  wordClass?: (word: string) => string
 }
 
 export const Ctx = createContext<ReaderCtx | null>(null)
@@ -38,7 +39,8 @@ function Sents({ ids, as: Tag = 'div', className = '' }: { ids?: string[]; as?: 
           >
             <RichText html={s.en} terms={c.termsEn.get(s.id)} onTerm={c.onTerm} active={c.activeTerm}
               onWord={s.no_translate ? undefined : (w) => c.onWord(s.id, w.word, w.offset)}
-              activeWord={c.activeWord?.sid === s.id ? c.activeWord.offset : null} />
+              activeWord={c.activeWord?.sid === s.id ? c.activeWord.offset : null}
+              wordClass={s.no_translate ? undefined : c.wordClass} />
           </span>
           {c.mode === 'en' && c.revealed.has(s.id) && (
             <span className="vi-inline">
