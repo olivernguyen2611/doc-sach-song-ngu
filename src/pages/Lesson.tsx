@@ -3,6 +3,7 @@ import { Link, useParams } from 'react-router'
 import { BlockList, Ctx, type ReaderCtx, type TermRef } from '../components/Blocks'
 import { ModeSwitch } from '../components/ModeSwitch'
 import { VocabSheet, type Context } from '../components/VocabSheet'
+import { WordSheet } from '../components/WordSheet'
 import { db } from '../lib/db'
 import { loadLesson, loadLibrary, type LibraryBook } from '../lib/library'
 import { addCards } from '../lib/review'
@@ -16,6 +17,7 @@ export function LessonPage() {
   const [lesson, setLesson] = useState<L>()
   const [err, setErr] = useState<string>()
   const [active, setActive] = useState<string | null>(null)
+  const [word, setWord] = useState<{ sid: string; word: string; offset: number } | null>(null)
   const [revealed, setRevealed] = useState<Set<string>>(new Set())
   const [added, setAdded] = useState(false)
   const key = `${bookId}/${lessonId}`
@@ -65,10 +67,12 @@ export function LessonPage() {
     }
     return {
       bookId, mode: settings.mode, sentences: new Map(lesson.sentences.map((s) => [s.id, s])),
-      termsEn, termsVi, activeTerm: active, onTerm: setActive, revealed,
+      termsEn, termsVi, activeTerm: active, onTerm: (id) => { setWord(null); setActive(id) }, revealed,
+      onWord: (sid, w, offset) => { setActive(null); setWord({ sid, word: w, offset }) },
+      activeWord: word ? { sid: word.sid, offset: word.offset } : null,
       toggleReveal: (sid) => setRevealed((r) => { const n = new Set(r); if (n.has(sid)) n.delete(sid); else n.add(sid); return n }),
     }
-  }, [lesson, settings.mode, settings.showVocab, active, revealed, bookId])
+  }, [lesson, settings.mode, settings.showVocab, active, revealed, bookId, word])
 
   if (err) return <div className="p-4 text-red-600">{err}</div>
   if (!lesson || !ctx) return <div className="p-4 text-stone-500">Đang tải…</div>
@@ -102,7 +106,7 @@ export function LessonPage() {
           onClick={() => { void addCards(lesson.vocab.map((v) => v.id), key); setAdded(true) }}>
           {added ? `✓ Đã thêm ${lesson.vocab.length} từ vào ôn tập` : `+ Thêm cả ${lesson.vocab.length} từ của bài vào ôn tập`}
         </button>
-        {settings.mode === 'en' && <p className="mt-2 text-xs text-stone-500">Chạm vào một câu để xem bản dịch, chạm vào từ tô màu để xem nghĩa.</p>}
+        {settings.mode !== 'vi' && <p className="mt-2 text-xs text-stone-500">Chạm vào từ tiếng Anh bất kỳ để xem nghĩa và bản dịch câu; từ gạch chân là thuật ngữ của bài.</p>}
       </header>
 
       <article className="reader mt-2" style={{ fontSize: settings.fontSize }}>
@@ -116,6 +120,12 @@ export function LessonPage() {
         {next ? <Link className="btn" to={`/sach/${bookId}/${next.id}`}>{next.title_vi} ›</Link> : <span />}
       </nav>
 
+      {word && ctx.sentences.get(word.sid) && (
+        <WordSheet key={`${word.sid}:${word.offset}`} word={word.word} sentence={ctx.sentences.get(word.sid)!} lessonKey={key} where={lesson.title_vi}
+          revealed={revealed.has(word.sid)}
+          onToggleReveal={settings.mode === 'en' ? () => ctx.toggleReveal(word.sid) : undefined}
+          onClose={() => setWord(null)} />
+      )}
       {vocab && <VocabSheet v={vocab} contexts={contexts} lessonKey={key} onClose={() => setActive(null)} />}
     </div>
   )

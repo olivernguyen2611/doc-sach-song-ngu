@@ -91,7 +91,11 @@ export function SettingsPage() {
       </section>
 
       {msg && <div className="rounded-lg bg-stone-100 p-3 text-sm dark:bg-stone-800">{msg}</div>}
-      <p className="text-xs text-stone-400">Đọc sách song ngữ · bản dịch phục vụ học tập cá nhân.</p>
+      <p className="text-xs text-stone-400">
+        Đọc sách song ngữ · bản dịch phục vụ học tập cá nhân. Từ điển tra từ: rút gọn từ{' '}
+        <a className="underline" href="https://github.com/skypediacode/english-vietnamese-dictionary">English–Vietnamese Dictionary (Skypedia)</a>
+        {' '}dựa trên MinhQND Dictionary, giấy phép CC BY-SA 4.0, có bổ sung từ y khoa.
+      </p>
     </div>
   )
 }

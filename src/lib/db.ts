@@ -8,8 +8,18 @@ export interface StoredFile { path: string; bookId: string; blob: Blob }
 /** Mục lục + thuật ngữ của phần sách đã nhập (1 bản ghi duy nhất, key = "imported"). */
 export interface StoredMeta { key: string; index: BooksIndex; glossary: Glossary }
 
-/** Thẻ ôn tập: 1 thuật ngữ = 1 thẻ (gộp mọi ngữ cảnh theo vocab.id). */
+/** Từ người học tự thêm khi đọc (không có trong danh sách thuật ngữ của bài). */
+export interface CustomWord {
+  term: string
+  ipa: string
+  pos: string
+  meaning_vi: string
+  context?: { en: string; vi: string; surface: string; where?: string }
+}
+
+/** Thẻ ôn tập: 1 thuật ngữ = 1 thẻ (gộp mọi ngữ cảnh theo vocab.id). Từ tự thêm có id "w:<từ gốc>". */
 export interface ReviewCard extends Card {
+  custom?: CustomWord
   vocabId: string
   addedAt: Date
   /** Bài đã thêm thẻ, dạng "<book_id>/<lesson_id>", để tìm lại ngữ cảnh. */

@@ -18,6 +18,12 @@ export async function addCards(vocabIds: string[], lessonKey: string) {
   })
 }
 
+export async function addCustomCard(id: string, word: import('./db').CustomWord, lessonKey: string) {
+  const old = await db.cards.get(id)
+  if (old) await db.cards.update(id, { custom: word })
+  else await db.cards.put({ ...createEmptyCard(new Date()), vocabId: id, addedAt: new Date(), lessons: [lessonKey], custom: word })
+}
+
 export async function removeCard(vocabId: string) {
   await db.cards.delete(vocabId)
 }

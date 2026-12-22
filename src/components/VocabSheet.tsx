@@ -7,7 +7,7 @@ import { RichText } from './RichText'
 export interface VocabInfo {
   id: string; term: string; pos: string; ipa: string; ipa_uncertain?: boolean
   meaning_vi: string; definition_vi?: string; abbreviation?: string
-  morphology?: Morpheme[]; category: Category; level: 1 | 2 | 3
+  morphology?: Morpheme[]; category?: Category; level?: 1 | 2 | 3
 }
 export interface Context { en: string; vi: string; surface: string; vi_surface?: string; where?: string }
 
@@ -41,8 +41,8 @@ export function VocabDetail({ v, contexts }: { v: VocabInfo; contexts: Context[]
       <div className="mt-3 text-lg font-semibold text-teal-800 dark:text-teal-300">{v.meaning_vi}</div>
       {v.definition_vi && <p className="mt-1 text-stone-700 dark:text-stone-300">{v.definition_vi}</p>}
       <div className="mt-2 flex flex-wrap gap-1.5 text-xs">
-        <span className="chip">{CATEGORY_VI[v.category] ?? v.category}</span>
-        <span className="chip">{LEVEL[v.level]}</span>
+        {v.category ? <span className="chip">{CATEGORY_VI[v.category] ?? v.category}</span> : <span className="chip">Từ tự thêm</span>}
+        {v.level ? <span className="chip">{LEVEL[v.level]}</span> : null}
       </div>
       {v.morphology?.length ? (
         <div className="mt-3">

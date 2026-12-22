@@ -13,6 +13,8 @@ export function VocabPage() {
   const [q, setQ] = useState('')
   const [cat, setCat] = useState<Category | ''>('')
   const [onlyReview, setOnlyReview] = useState(false)
+  const [mine, setMine] = useState(false)
+  const customs = useLiveQuery(() => db.cards.filter((c) => !!c.custom).toArray())
   const [open, setOpen] = useState<{ v: VocabInfo; contexts: Context[]; key?: string }>()
   const meta = useLiveQuery(() => db.meta.get('imported'))
   const inReview = useLiveQuery(async () => new Set(await db.cards.toCollection().primaryKeys()))
@@ -47,8 +49,24 @@ export function VocabPage() {
           <button key={c} className={`chip-btn ${cat === c ? 'chip-on' : ''}`} onClick={() => setCat(c)}>{CATEGORY_VI[c]}</button>
         ))}
         <button className={`chip-btn ${onlyReview ? 'chip-on' : ''}`} onClick={() => setOnlyReview(!onlyReview)}>Đang ôn</button>
+        <button className={`chip-btn ${mine ? 'chip-on' : ''}`} onClick={() => setMine(!mine)}>Từ tự thêm ({customs?.length ?? 0})</button>
       </div>
-      <ul className="mt-3 divide-y divide-stone-200 dark:divide-stone-800">
+      {mine && (
+        <ul className="mt-3 divide-y divide-stone-200 dark:divide-stone-800">
+          {customs?.length === 0 && <li className="py-2 text-sm text-stone-500">Chưa có. Khi đọc, chạm vào từ tiếng Anh bất kỳ rồi bấm “Thêm vào ôn tập”.</li>}
+          {customs?.filter((c) => !q || fold(c.custom!.term).includes(fold(q)) || fold(c.custom!.meaning_vi).includes(fold(q))).map((c) => (
+            <li key={c.vocabId}>
+              <button className="flex min-h-11 w-full items-baseline gap-2 py-2 text-left"
+                onClick={() => setOpen({ v: { id: c.vocabId, term: c.custom!.term, pos: c.custom!.pos, ipa: c.custom!.ipa, meaning_vi: c.custom!.meaning_vi },
+                  contexts: c.custom!.context ? [c.custom!.context] : [], key: c.lessons[0] })}>
+                <span className="font-medium">{c.custom!.term}</span>
+                <span className="min-w-0 flex-1 truncate text-right text-stone-600 dark:text-stone-400">{c.custom!.meaning_vi}</span>
+              </button>
+            </li>
+          ))}
+        </ul>
+      )}
+      <ul className={`mt-3 divide-y divide-stone-200 dark:divide-stone-800 ${mine ? 'hidden' : ''}`}>
         {list.map(([id, t]) => (
           <li key={id}>
             <button onClick={() => void show(id)} className="flex min-h-11 w-full items-baseline gap-2 py-2 text-left">

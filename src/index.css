@@ -29,3 +29,8 @@
   .btn-icon { @apply flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-xl hover:bg-stone-100 dark:hover:bg-stone-800; }
   .input { @apply min-h-11 rounded-lg border border-stone-300 bg-white px-3 dark:border-stone-700 dark:bg-stone-900; }
 }
+
+@layer components {
+  .word { @apply cursor-pointer rounded-sm; -webkit-tap-highlight-color: transparent; }
+  @media (hover: hover) { .word:hover { @apply bg-stone-200/70 dark:bg-stone-700/60; } }
+}
