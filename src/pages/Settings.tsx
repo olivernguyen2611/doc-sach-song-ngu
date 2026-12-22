@@ -1,16 +1,9 @@
 import { useState } from 'react'
 import { importZip, removeImportedBook } from '../lib/library'
-import { exportProgress, importProgress } from '../lib/review'
+import { downloadBackup } from '../lib/backupReminder'
+import { importProgress } from '../lib/review'
 import { setSettings, useSettings, type Theme } from '../lib/settings'
 import { useLibrary } from './Library'
-
-function download(name: string, text: string) {
-  const a = document.createElement('a')
-  a.href = URL.createObjectURL(new Blob([text], { type: 'application/json' }))
-  a.download = name
-  a.click()
-  setTimeout(() => URL.revokeObjectURL(a.href), 1000)
-}
 
 export function SettingsPage() {
   const s = useSettings()
@@ -30,7 +23,7 @@ export function SettingsPage() {
 
   async function onRestore(f?: File) {
     if (!f) return
-    try { setMsg(`Đã khôi phục ${await importProgress(await f.text())} thẻ ôn tập.`) } catch (e) { setMsg(`Lỗi: ${(e as Error).message}`) }
+    try { setMsg(`Đã xử lý ${await importProgress(await f.text())} thẻ ôn tập. Đã giữ tiến độ mới nhất.`) } catch (e) { setMsg(`Lỗi: ${(e as Error).message}`) }
   }
 
   return (
@@ -81,9 +74,9 @@ export function SettingsPage() {
 
       <section className="space-y-2">
         <h2 className="font-semibold">Sao lưu tiến độ học</h2>
-        <p className="text-sm text-stone-600 dark:text-stone-400">Dùng để chuyển thẻ ôn tập và vị trí đọc sang máy khác.</p>
+        <p className="text-sm text-stone-600 dark:text-stone-400">Dùng để chuyển thẻ ôn tập và vị trí đọc sang máy khác. Khi khôi phục, ứng dụng giữ lần ôn và vị trí đọc mới nhất.</p>
         <div className="flex flex-wrap gap-2">
-          <button className="btn" onClick={async () => download(`tien-do-hoc-${new Date().toISOString().slice(0, 10)}.json`, await exportProgress())}>Tải file sao lưu</button>
+          <button className="btn" onClick={() => void downloadBackup().catch(() => setMsg('Không thể tải file sao lưu.'))}>Tải file sao lưu</button>
           <label className="btn cursor-pointer">Khôi phục từ file
             <input type="file" accept=".json,application/json" className="hidden" onChange={(e) => { void onRestore(e.target.files?.[0]); e.target.value = '' }} />
           </label>

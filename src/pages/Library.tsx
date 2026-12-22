@@ -1,6 +1,7 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router'
+import { downloadBackup, reminderTime, remindLater } from '../lib/backupReminder'
 import { db } from '../lib/db'
 import { loadLibrary, type LibraryBook } from '../lib/library'
 
@@ -9,6 +10,43 @@ export function useLibrary() {
   const metaVersion = useLiveQuery(() => db.meta.get('imported'))
   useEffect(() => { void loadLibrary().then(setBooks) }, [metaVersion])
   return books
+}
+
+function BackupReminder() {
+  const firstCard = useLiveQuery(async () => {
+    let oldest = Infinity
+    await db.cards.each(card => { oldest = Math.min(oldest, card.addedAt.getTime()) })
+    return oldest
+  })
+  const [now, setNow] = useState(Date.now)
+  const [error, setError] = useState(false)
+  const due = firstCard === undefined || firstCard === Infinity ? Infinity : reminderTime(firstCard)
+  useEffect(() => {
+    const refresh = () => setNow(Date.now())
+    const timer = Number.isFinite(due) && due > now
+      ? window.setTimeout(refresh, Math.min(due - now, 2_147_483_647))
+      : undefined
+    window.addEventListener('storage', refresh)
+    window.addEventListener('focus', refresh)
+    return () => {
+      window.clearTimeout(timer)
+      window.removeEventListener('storage', refresh)
+      window.removeEventListener('focus', refresh)
+    }
+  }, [due, now])
+  if (now < due) return null
+  return (
+    <aside className="card mt-3">
+      <h2 className="font-semibold">Sao lưu tiến độ học</h2>
+      <p className="mt-1 text-sm">Tải một bản sao để giữ thẻ ôn tập và vị trí đọc nếu bạn đổi máy hoặc xóa dữ liệu trình duyệt.</p>
+      {error && <p role="alert">Không thể tải file sao lưu. Vui lòng thử lại.</p>}
+      <div className="mt-3 flex flex-wrap gap-2">
+        <button className="btn-primary" onClick={() => void downloadBackup()
+          .then(() => setNow(Date.now())).catch(() => setError(true))}>Tải file sao lưu</button>
+        <button className="btn" onClick={() => { remindLater(); setNow(Date.now()) }}>Để sau</button>
+      </div>
+    </aside>
+  )
 }
 
 export function LibraryPage() {
@@ -21,6 +59,7 @@ export function LibraryPage() {
   return (
     <div className="mx-auto max-w-3xl p-4">
       <h1 className="text-2xl font-bold">Thư viện</h1>
+      <BackupReminder />
       <div className="mt-3 grid gap-2 sm:grid-cols-2">
         {lastLesson && (
           <Link to={`/sach/${lastLesson.b.id}/${lastLesson.l.id}`} className="card">
