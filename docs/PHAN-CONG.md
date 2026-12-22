@@ -49,11 +49,12 @@ Hiện chỉ có 2 test, đều cho `richtext.ts`.
 - Trang Thư viện hiện lời nhắc khi có thẻ ôn và đã quá 7 ngày chưa xuất file. Nút "Để sau" ẩn lời nhắc 3 ngày. Lưu mốc thời gian trong `localStorage`.
 - **Xong khi:** có test cho trường hợp thẻ trên máy mới hơn, thẻ trong file mới hơn và file hỏng. File sao lưu cũ (`version: 1`) vẫn đọc được.
 
-### G4. Thẻ điền khuyết
+### G4. Thẻ điền khuyết (chủ dự án đã chọn làm)
 Thêm kiểu ôn thứ ba bên cạnh Anh→Việt và Việt→Anh.
 - Mặt trước là câu tiếng Anh trong sách bị che thuật ngữ, kèm câu tiếng Việt làm gợi ý. Người học tự nhớ, hoặc gõ đáp án (không phân biệt hoa thường).
 - Mỗi lần ôn chọn một câu khác nếu thuật ngữ có nhiều câu. Vẫn giữ **một thẻ cho mỗi thuật ngữ**, không thêm bảng hay cột trong Dexie.
 - Phần che chữ viết thành hàm riêng trong `src/lib/cloze.ts`, dùng lại `parseRich` và `findRanges`. Che mọi lần thuật ngữ xuất hiện trong câu và không làm hỏng thẻ `<b> <i> <u> <sup> <sub>`.
+- Câu tiếng Việt có thể chứa sẵn thuật ngữ tiếng Anh trong ngoặc. Che cả chỗ đó để không lộ đáp án.
 - Từ không có câu ngữ cảnh thì quay về kiểu Anh→Việt.
 - **Xong khi:** `cloze.ts` có test, và lựa chọn kiểu ôn được nhớ khi mở lại app.
 - Bắt đầu sau khi C1 của Claude đã merge, vì C1 có thể thay đổi cách thêm từ vào ôn tập. Nếu C1 chưa xong thì làm G5 trước.
@@ -76,10 +77,12 @@ Thêm kiểu ôn thứ ba bên cạnh Anh→Việt và Việt→Anh.
 | Mã | Việc | Tình trạng |
 |---|---|---|
 | C1 | Chạm từ tiếng Anh bất kỳ để xem nghĩa và bản dịch cả câu, thêm được vào ôn tập | Đang làm |
-| C2 | Tô khác màu từ mới, đang học, đã biết | Đề xuất, chờ chủ dự án chọn |
-| C3 | Nghe cả bài, tô câu đang đọc | Đề xuất, chờ chủ dự án chọn |
+| C2 | Tô khác màu từ mới, đang học, đã biết; trạng thái nằm trong file sao lưu | Đã chọn, làm sau C1 |
+| C3 | Nghe cả bài, tô câu đang đọc, chỉnh tốc độ | Đã chọn, làm sau C2 |
 | C4 | Đưa *Surgery of the Ear* từ chương 3 trở đi vào app | Chờ chủ dự án duyệt cách hiển thị chương 1–2 |
 | C5 | Tô câu, viết ghi chú; mở bài tới đúng câu từ kết quả tìm kiếm | Đề xuất, làm sau C1–C3 |
+
+C2 cần thêm trạng thái từ vào `exportProgress` và `importProgress` trong `review.ts`, là file G3 cũng sửa. Claude được sửa hai hàm này trong C2, sau khi G3 đã merge.
 
 ## 5. Quy tắc chung
 
