@@ -2,10 +2,10 @@ import { useSyncExternalStore } from 'react'
 
 export type ReadMode = 'bi' | 'en' | 'vi'
 export type Theme = 'auto' | 'light' | 'dark'
-export interface Settings { mode: ReadMode; fontSize: number; theme: Theme; showVocab: boolean }
+export interface Settings { mode: ReadMode; fontSize: number; theme: Theme; showVocab: boolean; wordColors: boolean }
 
 const KEY = 'dssn-settings'
-const DEFAULTS: Settings = { mode: 'bi', fontSize: 17, theme: 'auto', showVocab: true }
+const DEFAULTS: Settings = { mode: 'bi', fontSize: 17, theme: 'auto', showVocab: true, wordColors: true }
 
 let current: Settings = { ...DEFAULTS, ...safeParse(localStorage.getItem(KEY)) }
 const listeners = new Set<() => void>()

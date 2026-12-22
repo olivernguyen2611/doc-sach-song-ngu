@@ -9,7 +9,7 @@ const WRAP: Record<Mark, (c: ReactNode, k: string) => ReactNode> = {
   sub: (c, k) => <sub key={k}>{c}</sub>,
 }
 
-const WORD_RE = /[A-Za-z][A-Za-z'’]*(?:-[A-Za-z]+)*/g
+import { WORD_RE } from '../lib/words'
 
 export interface WordTap { word: string; offset: number }
 
@@ -23,9 +23,11 @@ interface Props {
   onWord?: (w: WordTap) => void
   /** Vị trí (offset trong chữ đã bỏ thẻ) của từ đang mở, để tô sáng. */
   activeWord?: number | null
+  /** Lớp CSS thêm cho từng từ (tô màu trạng thái từ). */
+  wordClass?: (word: string) => string
 }
 
-export function RichText({ html, terms = [], onTerm, active, variant = 'en', onWord, activeWord }: Props) {
+export function RichText({ html, terms = [], onTerm, active, variant = 'en', onWord, activeWord, wordClass }: Props) {
   const segs = applyRanges(parseRich(html), findRanges(plainText(html), terms))
   const starts = segs.reduce<number[]>((acc, _s, i) => [...acc, i ? acc[i - 1] + segs[i - 1].text.length : 0], [])
   return (
@@ -40,7 +42,7 @@ export function RichText({ html, terms = [], onTerm, active, variant = 'en', onW
             if (m.index > last) parts.push(s.text.slice(last, m.index))
             const off = start + m.index
             parts.push(
-              <span key={m.index} className={`word ${activeWord === off ? 'term-active' : ''}`}
+              <span key={m.index} className={`word ${activeWord === off ? 'term-active' : wordClass?.(m[0]) ?? ''}`}
                 onClick={(e) => { e.stopPropagation(); onWord({ word: m[0], offset: off }) }}>
                 {m[0]}
               </span>,

@@ -9,6 +9,8 @@ import { loadLesson, loadLibrary, type LibraryBook } from '../lib/library'
 import { addCards } from '../lib/review'
 import { useSettings } from '../lib/settings'
 import type { Lesson as L } from '../lib/types'
+import { plainText } from '../lib/richtext'
+import { isCountable, markRestKnown, statusOf, useWordStates, wordKey, wordsIn } from '../lib/words'
 
 export function LessonPage() {
   const { bookId = '', lessonId = '' } = useParams()
@@ -20,6 +22,9 @@ export function LessonPage() {
   const [word, setWord] = useState<{ sid: string; word: string; offset: number } | null>(null)
   const [revealed, setRevealed] = useState<Set<string>>(new Set())
   const [added, setAdded] = useState(false)
+  const [confirmKnown, setConfirmKnown] = useState(false)
+  const [knownMsg, setKnownMsg] = useState<string>()
+  const states = useWordStates()
   const key = `${bookId}/${lessonId}`
   const restored = useRef(false)
 
@@ -70,9 +75,30 @@ export function LessonPage() {
       termsEn, termsVi, activeTerm: active, onTerm: (id) => { setWord(null); setActive(id) }, revealed,
       onWord: (sid, w, offset) => { setActive(null); setWord({ sid, word: w, offset }) },
       activeWord: word ? { sid: word.sid, offset: word.offset } : null,
+      wordClass: settings.wordColors && states
+        ? (w) => {
+            if (!isCountable(w)) return ''
+            const st = statusOf(states, w)
+            return st === 'new' ? 'w-new' : st === 'learning' ? 'w-learning' : ''
+          }
+        : undefined,
       toggleReveal: (sid) => setRevealed((r) => { const n = new Set(r); if (n.has(sid)) n.delete(sid); else n.add(sid); return n }),
     }
-  }, [lesson, settings.mode, settings.showVocab, active, revealed, bookId, word])
+  }, [lesson, settings.mode, settings.showVocab, settings.wordColors, states, active, revealed, bookId, word])
+
+  // Mọi từ tiếng Anh trong bài (trừ phần không dịch như tài liệu tham khảo), mỗi khoá một lần.
+  const lessonWords = useMemo(() => {
+    if (!lesson) return []
+    const seen = new Map<string, string>()
+    for (const s of lesson.sentences) if (!s.no_translate)
+      for (const w of wordsIn(plainText(s.en))) if (isCountable(w) && !seen.has(wordKey(w))) seen.set(wordKey(w), w)
+    return [...seen.values()]
+  }, [lesson])
+  const counts = useMemo(() => {
+    const c = { new: 0, learning: 0, known: 0 }
+    if (states) for (const w of lessonWords) c[statusOf(states, w)]++
+    return c
+  }, [lessonWords, states])
 
   if (err) return <div className="p-4 text-red-600">{err}</div>
   if (!lesson || !ctx) return <div className="p-4 text-stone-500">Đang tải…</div>
@@ -106,7 +132,12 @@ export function LessonPage() {
           onClick={() => { void addCards(lesson.vocab.map((v) => v.id), key); setAdded(true) }}>
           {added ? `✓ Đã thêm ${lesson.vocab.length} từ vào ôn tập` : `+ Thêm cả ${lesson.vocab.length} từ của bài vào ôn tập`}
         </button>
-        {settings.mode !== 'vi' && <p className="mt-2 text-xs text-stone-500">Chạm vào từ tiếng Anh bất kỳ để xem nghĩa và bản dịch câu; từ gạch chân là thuật ngữ của bài.</p>}
+        {settings.mode !== 'vi' && (
+          <p className="mt-2 text-xs text-stone-500">
+            Chạm vào từ tiếng Anh bất kỳ để xem nghĩa và bản dịch câu; từ gạch chân là thuật ngữ của bài.
+            {settings.wordColors && <> Nền <span className="w-new rounded-sm px-1">xanh</span> là từ mới, <span className="w-learning rounded-sm px-1">vàng</span> là từ đang học, không tô là từ đã biết.</>}
+          </p>
+        )}
       </header>
 
       <article className="reader mt-2" style={{ fontSize: settings.fontSize }}>
@@ -115,13 +146,33 @@ export function LessonPage() {
         </Ctx.Provider>
       </article>
 
+      {states && lessonWords.length > 0 && (
+        <section className="mt-10 rounded-xl border border-stone-200 p-3 text-sm dark:border-stone-800">
+          <div>
+            Từ trong bài: <span className="w-new rounded-sm px-1">{counts.new} mới</span> · <span className="w-learning rounded-sm px-1">{counts.learning} đang học</span> · {counts.known} đã biết
+          </div>
+          {knownMsg && <div className="mt-1 text-teal-700 dark:text-teal-400">{knownMsg}</div>}
+          {counts.new > 0 && (
+            <div className="mt-2 flex flex-wrap gap-2">
+              {!confirmKnown
+                ? <button className="btn" onClick={() => { setConfirmKnown(true); setKnownMsg(undefined) }}>✓ Đọc xong: đánh dấu {counts.new} từ mới còn lại là đã biết</button>
+                : <>
+                    <button className="btn-primary" onClick={() => { void markRestKnown(lessonWords, states).then((n) => setKnownMsg(`Đã đánh dấu ${n} từ là đã biết.`)); setConfirmKnown(false) }}>Đồng ý đánh dấu {counts.new} từ</button>
+                    <button className="btn" onClick={() => setConfirmKnown(false)}>Thôi</button>
+                  </>}
+            </div>
+          )}
+          {counts.new > 0 && <p className="mt-2 text-xs text-stone-500">Từ đang học giữ nguyên. Lỡ tay thì chạm vào từ rồi chọn lại “Mới”.</p>}
+        </section>
+      )}
+
       <nav className="mt-10 flex justify-between gap-2 text-sm">
         {prev ? <Link className="btn" to={`/sach/${bookId}/${prev.id}`}>‹ {prev.title_vi}</Link> : <span />}
         {next ? <Link className="btn" to={`/sach/${bookId}/${next.id}`}>{next.title_vi} ›</Link> : <span />}
       </nav>
 
       {word && ctx.sentences.get(word.sid) && (
-        <WordSheet key={`${word.sid}:${word.offset}`} word={word.word} sentence={ctx.sentences.get(word.sid)!} lessonKey={key} where={lesson.title_vi}
+        <WordSheet key={`${word.sid}:${word.offset}`} word={word.word} states={states} sentence={ctx.sentences.get(word.sid)!} lessonKey={key} where={lesson.title_vi}
           revealed={revealed.has(word.sid)}
           onToggleReveal={settings.mode === 'en' ? () => ctx.toggleReveal(word.sid) : undefined}
           onClose={() => setWord(null)} />

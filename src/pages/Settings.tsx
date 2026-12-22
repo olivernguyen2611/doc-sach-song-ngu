@@ -53,6 +53,10 @@ export function SettingsPage() {
           <span>Tô màu thuật ngữ khi đọc</span>
           <input type="checkbox" className="h-5 w-5" checked={s.showVocab} onChange={(e) => setSettings({ showVocab: e.target.checked })} />
         </label>
+        <label className="flex items-center justify-between gap-3">
+          <span>Tô màu từ mới (xanh) và từ đang học (vàng)</span>
+          <input type="checkbox" className="h-5 w-5" checked={s.wordColors} onChange={(e) => setSettings({ wordColors: e.target.checked })} />
+        </label>
       </section>
 
       <section className="space-y-2">
