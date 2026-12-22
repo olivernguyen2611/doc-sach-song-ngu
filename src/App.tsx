@@ -5,6 +5,7 @@ import { db } from './lib/db'
 import { LessonPage } from './pages/Lesson'
 import { BookPage, LibraryPage } from './pages/Library'
 import { ReviewPage } from './pages/Review'
+import { SearchPage } from './pages/Search'
 import { SettingsPage } from './pages/Settings'
 import { VocabPage } from './pages/Vocab'
 
@@ -45,6 +46,7 @@ export default function App() {
           <Route index element={<LibraryPage />} />
           <Route path="sach/:bookId" element={<BookPage />} />
           <Route path="sach/:bookId/:lessonId" element={<LessonPage />} />
+          <Route path="tim-kiem" element={<SearchPage />} />
           <Route path="tu-vung" element={<VocabPage />} />
           <Route path="on-tap" element={<ReviewPage />} />
           <Route path="cai-dat" element={<SettingsPage />} />

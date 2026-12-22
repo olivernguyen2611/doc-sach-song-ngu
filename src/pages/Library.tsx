@@ -59,6 +59,12 @@ export function LibraryPage() {
   return (
     <div className="mx-auto max-w-3xl p-4">
       <h1 className="text-2xl font-bold">Thư viện</h1>
+      <Link to="/tim-kiem" className="input mt-3 flex min-h-11 items-center gap-2 text-stone-600 dark:text-stone-300">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+          <circle cx="10" cy="10" r="7" /><path d="m15 15 6 6" />
+        </svg>
+        Tìm trong toàn bộ sách
+      </Link>
       <BackupReminder />
       <div className="mt-3 grid gap-2 sm:grid-cols-2">
         {lastLesson && (
