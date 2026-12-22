@@ -1,9 +1,11 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { BlockList, Ctx, type ReaderCtx, type TermRef } from '../components/Blocks'
 import { ModeSwitch } from '../components/ModeSwitch'
 import { VocabSheet, type Context } from '../components/VocabSheet'
 import { WordSheet } from '../components/WordSheet'
+import { Player } from '../components/Player'
+import { ttsSupported } from '../lib/tts'
 import { db } from '../lib/db'
 import { loadLesson, loadLibrary, type LibraryBook } from '../lib/library'
 import { addCards } from '../lib/review'
@@ -25,6 +27,15 @@ export function LessonPage() {
   const [confirmKnown, setConfirmKnown] = useState(false)
   const [knownMsg, setKnownMsg] = useState<string>()
   const states = useWordStates()
+  const [listen, setListen] = useState(false)
+  const [speaking, setSpeaking] = useState<string | null>(null)
+  const onSentence = useCallback((sid: string | null) => {
+    setSpeaking(sid)
+    if (!sid) return
+    const el = document.querySelector(`[data-sid="${sid}"]`)
+    const r = el?.getBoundingClientRect()
+    if (el && r && (r.top < 70 || r.bottom > window.innerHeight - 140)) el.scrollIntoView({ block: 'center', behavior: 'smooth' })
+  }, [])
   const key = `${bookId}/${lessonId}`
   const restored = useRef(false)
 
@@ -82,9 +93,10 @@ export function LessonPage() {
             return st === 'new' ? 'w-new' : st === 'learning' ? 'w-learning' : ''
           }
         : undefined,
+      speaking,
       toggleReveal: (sid) => setRevealed((r) => { const n = new Set(r); if (n.has(sid)) n.delete(sid); else n.add(sid); return n }),
     }
-  }, [lesson, settings.mode, settings.showVocab, settings.wordColors, states, active, revealed, bookId, word])
+  }, [lesson, settings.mode, settings.showVocab, settings.wordColors, states, speaking, active, revealed, bookId, word])
 
   // Mọi từ tiếng Anh trong bài (trừ phần không dịch như tài liệu tham khảo), mỗi khoá một lần.
   const lessonWords = useMemo(() => {
@@ -94,6 +106,12 @@ export function LessonPage() {
       for (const w of wordsIn(plainText(s.en))) if (isCountable(w) && !seen.has(wordKey(w))) seen.set(wordKey(w), w)
     return [...seen.values()]
   }, [lesson])
+  // Câu được đọc to: bỏ phần không dịch (tài liệu tham khảo).
+  const speakable = useMemo(() => lesson?.sentences.filter((s) => !s.no_translate) ?? [], [lesson])
+  const startAt = useCallback(() => {
+    const first = [...document.querySelectorAll<HTMLElement>('[data-sid]')].find((x) => x.getBoundingClientRect().bottom > 80)
+    return Math.max(0, speakable.findIndex((s) => s.id === first?.dataset.sid))
+  }, [speakable])
   const counts = useMemo(() => {
     const c = { new: 0, learning: 0, known: 0 }
     if (states) for (const w of lessonWords) c[statusOf(states, w)]++
@@ -117,7 +135,7 @@ export function LessonPage() {
   const next = flat[i + 1]
 
   return (
-    <div className="mx-auto max-w-3xl px-4 pb-28">
+    <div className={`mx-auto max-w-3xl px-4 ${listen ? "pb-44" : "pb-28"}`}>
       <div className="sticky top-0 z-20 -mx-4 flex items-center gap-2 border-b border-stone-200 bg-white/90 px-4 py-2 backdrop-blur dark:border-stone-800 dark:bg-stone-950/90">
         <Link to={`/sach/${bookId}`} className="btn-icon" aria-label="Về mục lục">‹</Link>
         <div className="min-w-0 flex-1 truncate text-sm font-medium">{lesson.title_vi}</div>
@@ -128,10 +146,13 @@ export function LessonPage() {
         <div className="text-xs text-stone-500">{book?.title_vi} · {lesson.chapter_id.toUpperCase()}{lesson.source?.pages && ` · tr. ${lesson.source.pages}`}</div>
         <h1 className="mt-1 text-2xl font-bold">{settings.mode === 'en' ? lesson.title_en : lesson.title_vi}</h1>
         {settings.mode === 'bi' && <div className="vi-line text-stone-500">{lesson.title_en}</div>}
-        <button className="btn mt-3 text-sm" disabled={added}
+        <div className="mt-3 flex flex-wrap gap-2">
+        {ttsSupported() && !listen && <button className="btn text-sm" onClick={() => setListen(true)}>🔊 Nghe cả bài</button>}
+        <button className="btn text-sm" disabled={added}
           onClick={() => { void addCards(lesson.vocab.map((v) => v.id), key); setAdded(true) }}>
           {added ? `✓ Đã thêm ${lesson.vocab.length} từ vào ôn tập` : `+ Thêm cả ${lesson.vocab.length} từ của bài vào ôn tập`}
         </button>
+        </div>
         {settings.mode !== 'vi' && (
           <p className="mt-2 text-xs text-stone-500">
             Chạm vào từ tiếng Anh bất kỳ để xem nghĩa và bản dịch câu; từ gạch chân là thuật ngữ của bài.
@@ -171,6 +192,7 @@ export function LessonPage() {
         {next ? <Link className="btn" to={`/sach/${bookId}/${next.id}`}>{next.title_vi} ›</Link> : <span />}
       </nav>
 
+      {listen && <Player sentences={speakable} startAt={startAt} onSentence={onSentence} onClose={() => setListen(false)} />}
       {word && ctx.sentences.get(word.sid) && (
         <WordSheet key={`${word.sid}:${word.offset}`} word={word.word} states={states} sentence={ctx.sentences.get(word.sid)!} lessonKey={key} where={lesson.title_vi}
           revealed={revealed.has(word.sid)}

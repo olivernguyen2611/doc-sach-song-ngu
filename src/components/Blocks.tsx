@@ -18,6 +18,8 @@ export interface ReaderCtx {
   onWord: (sid: string, word: string, offset: number) => void
   activeWord: { sid: string; offset: number } | null
   wordClass?: (word: string) => string
+  /** Câu đang được đọc to (nghe cả bài). */
+  speaking?: string | null
 }
 
 export const Ctx = createContext<ReaderCtx | null>(null)
@@ -31,7 +33,7 @@ function Sents({ ids, as: Tag = 'div', className = '' }: { ids?: string[]; as?: 
   const en = (
     <Tag className={className}>
       {list.map((s, i) => (
-        <span key={s.id} data-sid={s.id}>
+        <span key={s.id} data-sid={s.id} className={c.speaking === s.id ? 'speaking' : undefined}>
           {i > 0 && ' '}
           <span
             className={c.mode === 'en' && !s.no_translate ? 'cursor-pointer' : ''}
@@ -56,7 +58,7 @@ function Sents({ ids, as: Tag = 'div', className = '' }: { ids?: string[]; as?: 
   const vi = (
     <Tag className={`${className} ${c.mode === 'bi' ? 'vi-line' : ''}`}>
       {list.map((s, i) => (
-        <span key={s.id}>
+        <span key={s.id} data-sid={c.mode === 'vi' ? s.id : undefined} className={c.speaking === s.id ? 'speaking' : undefined}>
           {i > 0 && ' '}
           <RichText html={s.vi} variant="vi" terms={c.termsVi.get(s.id)} onTerm={c.onTerm} active={c.activeTerm} />
         </span>
