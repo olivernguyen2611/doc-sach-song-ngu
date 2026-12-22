@@ -1,4 +1,4 @@
-import type { CustomWord, ReadProgress, ReviewCard } from './db'
+import type { CustomWord, ReadProgress, ReviewCard, WordMark } from './db'
 
 function check(valid: unknown): asserts valid {
   if (!valid) throw new Error('File sao lưu không đúng định dạng hoặc có dữ liệu bị hỏng.')
@@ -64,6 +64,13 @@ function parsePosition(position: unknown): ReadProgress {
   return { key: position.key, blockId: position.blockId, readAt: date(position.readAt) }
 }
 
+function parseWordMark(mark: unknown): WordMark {
+  record(mark)
+  identifier(mark.key)
+  check(mark.state === 'learning' || mark.state === 'known')
+  return { key: mark.key, state: mark.state, updatedAt: date(mark.updatedAt) }
+}
+
 export function parseBackup(text: string) {
   let data: unknown
   try { data = JSON.parse(text) } catch { throw new Error('Không đọc được JSON trong file sao lưu.') }
@@ -75,7 +82,12 @@ export function parseBackup(text: string) {
   check(Array.isArray(positions))
   const cards = data.cards.map(parseCard)
   const progress = positions.map(parsePosition)
+  // Trạng thái từ (C2) có từ bản sao lưu sau 22/12/2026; file cũ không có mục này.
+  const marks = data.words === undefined ? [] : data.words
+  check(Array.isArray(marks))
+  const words = marks.map(parseWordMark)
+  check(new Set(words.map(w => w.key)).size === words.length)
   check(new Set(cards.map(c => c.vocabId)).size === cards.length)
   check(new Set(progress.map(p => p.key)).size === progress.length)
-  return { cards, progress }
+  return { cards, progress, words }
 }
