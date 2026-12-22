@@ -1,3 +1,4 @@
+import { parseBackup } from './backup'
 import { createEmptyCard, fsrs, generatorParameters, Rating, type Grade } from 'ts-fsrs'
 import { db, type ReviewCard } from './db'
 
@@ -63,15 +64,24 @@ export async function exportProgress(): Promise<string> {
 }
 
 export async function importProgress(text: string): Promise<number> {
-  const d = JSON.parse(text) as { app?: string; cards?: ReviewCard[]; progress?: { key: string; blockId: string; readAt: string }[] }
-  if (d.app !== 'doc-sach-song-ngu' || !Array.isArray(d.cards)) throw new Error('File sao lưu không đúng định dạng.')
-  const cards = d.cards.map((c) => ({
-    ...c,
-    due: new Date(c.due),
-    addedAt: new Date(c.addedAt),
-    last_review: c.last_review ? new Date(c.last_review) : undefined,
-  }))
-  await db.cards.bulkPut(cards)
-  if (d.progress) await db.progress.bulkPut(d.progress.map((p) => ({ ...p, readAt: new Date(p.readAt) })))
-  return cards.length
+  const { cards, progress } = parseBackup(text)
+  return db.transaction('rw', db.cards, db.progress, async () => {
+    const stored = await db.cards.bulkGet(cards.map(c => c.vocabId))
+    const merged = cards.map((card, i) => {
+      const local = stored[i]
+      if (!local) return card
+      const newer = (card.last_review?.getTime() ?? -Infinity) > (local.last_review?.getTime() ?? -Infinity)
+      return {
+        ...(newer ? card : local),
+        lessons: [...new Set([...local.lessons, ...card.lessons])],
+      }
+    })
+    const positions = await db.progress.bulkGet(progress.map(p => p.key))
+    await db.cards.bulkPut(merged)
+    await db.progress.bulkPut(progress.filter((p, i) => {
+      const local = positions[i]
+      return !local || p.readAt > local.readAt
+    }))
+    return cards.length
+  })
 }
