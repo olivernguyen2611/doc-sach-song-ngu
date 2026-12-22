@@ -1,0 +1,6 @@
+Dữ liệu từ điển trong thư mục này rút gọn từ "English–Vietnamese Dictionary" của Skypedia
+(https://github.com/skypediacode/english-vietnamese-dictionary), dựa trên MinhQND Dictionary
+(https://github.com/minhqnd/dictionary; nguồn Wiktionary, vntk/dictionary, Hồ Ngọc Đức).
+Giấy phép: CC BY-SA 4.0 – https://creativecommons.org/licenses/by-sa/4.0/
+Bổ sung: các từ trong tools/tu-dien/bo-sung.txt (từ y khoa, tự soạn, cùng giấy phép).
+Thay đổi: chỉ giữ từ đơn, tối đa 4 nghĩa/từ, bỏ câu ví dụ, chia tệp theo 2 chữ cái đầu.

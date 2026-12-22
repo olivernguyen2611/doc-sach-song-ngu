@@ -27,11 +27,17 @@ export function ReviewPage() {
 
   const due = useLiveQuery(() => db.cards.where('due').belowOrEqual(now).sortBy('due'), [now])
   const total = useLiveQuery(() => db.cards.count())
-  const card: ReviewCard | undefined = due?.find((c) => g?.terms[c.vocabId]) ?? due?.[0]
+  const card: ReviewCard | undefined = due?.find((c) => c.custom || g?.terms[c.vocabId]) ?? due?.[0]
 
   useEffect(() => {
     setFlipped(false); setInfo(undefined)
     if (!card || !g) return
+    if (card.custom) {
+      const c = card.custom
+      setInfo({ v: { id: card.vocabId, term: c.term, pos: c.pos, ipa: c.ipa, meaning_vi: c.meaning_vi || '(chưa có nghĩa – xem câu)' },
+        contexts: c.context ? [c.context] : [] })
+      return
+    }
     const t = g.terms[card.vocabId]
     if (!t) return
     const base: VocabInfo = { id: card.vocabId, ...t }
@@ -58,7 +64,7 @@ export function ReviewPage() {
     </div>
   )
 
-  const t = g.terms[card.vocabId]
+  const t = card.custom ? { term: card.custom.term, meaning_vi: card.custom.meaning_vi || '(xem câu)' } : g.terms[card.vocabId]
   const ctx = info?.contexts[0]
   const iv = previewIntervals(card)
   const toggleReverse = () => { localStorage.setItem('dssn-reverse', reverse ? '0' : '1'); setReverse(!reverse) }

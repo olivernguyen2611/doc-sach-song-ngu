@@ -1,0 +1,143 @@
+# Bổ sung từ điển (từ y khoa và từ thông dụng mà từ điển gốc thiếu). Tự soạn, cùng giấy phép CC BY-SA 4.0.
+# từ | IPA | từ loại | nghĩa (nhiều nghĩa cách nhau bằng ;)
+which | /wɪtʃ/ | pron | cái nào, người nào; mà, cái mà (đại từ quan hệ)
+these | /ðiːz/ | pron | những cái này, những người này
+should | /ʃʊd/ | v | nên, phải; (giả định) nếu
+single | /ˈsɪŋɡəl/ | adj | đơn, một, duy nhất
+why | /waɪ/ | adv | tại sao, vì sao
+agenesis | /eɪˈdʒɛnəsɪs/ | n | bất sản, không phát triển (cơ quan)
+allogenous | /əˈlɑːdʒənəs/ | adj | đồng loại (ghép từ người khác)
+anatomic | /ˌænəˈtɑːmɪk/ | adj | (thuộc) giải phẫu
+anotia | /eɪˈnoʊʃiə/ | n | không có vành tai
+antibacterial | /ˌæntibækˈtɪriəl/ | adj | kháng khuẩn
+antihelix | /ˌæntiˈhiːlɪks/ | n | đối luân (vành tai)
+antrostomy | /ænˈtrɑːstəmi/ | n | mở sào bào
+atretic | /əˈtrɛtɪk/ | adj | teo tịt
+atticoantral | /ˌætɪkoʊˈæntrəl/ | adj | thượng nhĩ – sào bào
+atticoantrostomy | /ˌætɪkoʊænˈtrɑːstəmi/ | n | mở thượng nhĩ – sào bào
+auriculotemporal | /ɔːˌrɪkjəloʊˈtɛmpərəl/ | adj | tai – thái dương (dây thần kinh)
+backflow | /ˈbækfloʊ/ | n | dòng chảy ngược
+brachiocephalic | /ˌbreɪkioʊsəˈfælɪk/ | adj | cánh tay – đầu (thân động mạch)
+brainstem | /ˈbreɪnstɛm/ | n | thân não
+canalize | /ˈkænəlaɪz/ | v | tạo lòng, tạo ống (trong phôi thai)
+cerebellar | /ˌsɛrəˈbɛlər/ | adj | (thuộc) tiểu não
+cerebellopontine | /ˌsɛrəˌbɛloʊˈpɑːntaɪn/ | adj | cầu – tiểu não (góc cầu tiểu não)
+cholesteatoma | /koʊˌlɛstiəˈtoʊmə/ | n | cholesteatoma (khối biểu mô sừng hóa trong tai giữa)
+chorda | /ˈkɔːrdə/ | n | thừng (chorda tympani: dây thừng nhĩ)
+cleft | /klɛft/ | n | khe, kẽ hở; khe mang (phôi thai)
+cochlear | /ˈkoʊkliər/ | adj | (thuộc) ốc tai
+cochleosaccular | /ˌkoʊklioʊˈsækjələr/ | adj | ốc tai – cầu nang
+craniotomy | /ˌkreɪniˈɑːtəmi/ | n | mở sọ
+crurotomy | /krʊˈrɑːtəmi/ | n | cắt trụ xương bàn đạp
+cryptotia | /krɪpˈtoʊʃiə/ | n | tai ẩn (dị tật vành tai)
+dorsomedial | /ˌdɔːrsoʊˈmiːdiəl/ | adj | lưng – trong
+endaural | /ɛnˈdɔːrəl/ | adj | trong tai (đường rạch trong tai)
+endaurally | /ɛnˈdɔːrəli/ | adv | qua đường trong tai
+endochondralize | /ˌɛndoʊˈkɑːndrəlaɪz/ | v | cốt hóa trong sụn
+endomeatal | /ˌɛndoʊmiˈeɪtəl/ | adj | trong ống tai
+epitympanum | /ˌɛpɪˈtɪmpənəm/ | n | thượng nhĩ
+eustachian | /juːˈsteɪʃən/ | adj | (thuộc) Eustache (eustachian tube: vòi nhĩ)
+extracochlear | /ˌɛkstrəˈkoʊkliər/ | adj | ngoài ốc tai
+facioacoustic | /ˌfeɪʃioʊəˈkuːstɪk/ | adj | mặt – thính giác (mầm dây VII–VIII)
+footplate | /ˈfʊtˌpleɪt/ | n | đế xương bàn đạp
+fossula | /ˈfɑːsjələ/ | n | hố nhỏ, hõm nhỏ
+hyostapedial | /ˌhaɪoʊstəˈpiːdiəl/ | adj | móng – bàn đạp (động mạch)
+hypersecretion | /ˌhaɪpərsɪˈkriːʃən/ | n | tăng tiết
+hypotympanum | /ˌhaɪpoʊˈtɪmpənəm/ | n | hạ nhĩ
+intermedius | /ˌɪntərˈmiːdiəs/ | adj | trung gian (nervus intermedius: dây thần kinh trung gian)
+interscalar | /ˌɪntərˈskeɪlər/ | adj | giữa các thang (ốc tai)
+intracavernous | /ˌɪntrəˈkævərnəs/ | adj | trong xoang hang
+intrapetrous | /ˌɪntrəˈpɛtrəs/ | adj | trong xương đá
+intratemporal | /ˌɪntrəˈtɛmpərəl/ | adj | trong xương thái dương
+labyrinthectomy | /ˌlæbərɪnˈθɛktəmi/ | n | cắt bỏ mê nhĩ
+labyrinthitis | /ˌlæbərɪnˈθaɪtɪs/ | n | viêm mê nhĩ
+labyrinthotomy | /ˌlæbərɪnˈθɑːtəmi/ | n | mở mê nhĩ
+lata | /ˈleɪtə/ | adj | rộng (fascia lata: cân đùi rộng)
+lateralize | /ˈlætərəlaɪz/ | v | lệch về một bên, xác định bên
+lipread | /ˈlɪpriːd/ | v | đọc môi
+mastoidal | /mæˈstɔɪdəl/ | adj | (thuộc) xương chũm
+maxillomandibular | /mækˌsɪloʊmænˈdɪbjələr/ | adj | hàm trên – hàm dưới
+meatal | /miˈeɪtəl/ | adj | (thuộc) ống tai, lỗ ống
+meatocisternography | /miˌeɪtoʊˌsɪstərˈnɑːɡrəfi/ | n | chụp ống tai trong – bể não
+meatoplasty | /miˈætəˌplæsti/ | n | tạo hình cửa tai
+mesenchyme | /ˈmɛzənˌkaɪm/ | n | trung mô
+microsurgical | /ˌmaɪkroʊˈsɜːrdʒɪkəl/ | adj | vi phẫu
+microtia | /maɪˈkroʊʃiə/ | n | tật tai nhỏ
+misarticulation | /ˌmɪsɑːrˌtɪkjəˈleɪʃən/ | n | phát âm sai, lệch khớp (bộ phận giả)
+modiolar | /moʊˈdaɪələr/ | adj | (thuộc) trụ ốc
+modiolus | /moʊˈdaɪələs/ | n | trụ ốc
+mucosa | /mjuːˈkoʊsə/ | n | niêm mạc
+mucosal | /mjuːˈkoʊsəl/ | adj | (thuộc) niêm mạc
+myringoplasty | /mɪˈrɪŋɡəˌplæsti/ | n | vá màng nhĩ
+myringotomy | /ˌmɪrɪŋˈɡɑːtəmi/ | n | rạch màng nhĩ
+neonate | /ˈniːoʊneɪt/ | n | trẻ sơ sinh
+nervus | /ˈnɜːrvəs/ | n | dây thần kinh (tiếng La-tinh)
+neuroma | /nʊˈroʊmə/ | n | u thần kinh
+neurotologic | /ˌnʊroʊtəˈlɑːdʒɪk/ | adj | (thuộc) thần kinh tai
+neurotology | /ˌnʊroʊˈtɑːlədʒi/ | n | thần kinh tai (chuyên ngành)
+ossiculoplasty | /ɑˈsɪkjəloʊˌplæsti/ | n | tạo hình xương con
+osteogenic | /ˌɑːstioʊˈdʒɛnɪk/ | adj | sinh xương
+otologic | /ˌoʊtəˈlɑːdʒɪk/ | adj | (thuộc) tai học
+otorrhoea | /ˌoʊtəˈriːə/ | n | chảy mủ tai, chảy dịch tai
+otoscopy | /oʊˈtɑːskəpi/ | n | soi tai
+outpouching | /ˈaʊtˌpaʊtʃɪŋ/ | n | túi lồi ra, chỗ phình ra
+pathophysiology | /ˌpæθoʊˌfɪziˈɑːlədʒi/ | n | sinh lý bệnh
+perilymphatic | /ˌpɛrɪlɪmˈfætɪk/ | adj | (thuộc) ngoại dịch
+pigmentosa | /ˌpɪɡmənˈtoʊsə/ | adj | sắc tố (retinitis pigmentosa: viêm võng mạc sắc tố)
+placode | /ˈplækoʊd/ | n | tấm (dày ngoại bì phôi), tấm tai
+pneumatization | /ˌnuːmətəˈzeɪʃən/ | n | thông bào hóa (xương chũm)
+pneumoencephalography | /ˌnuːmoʊɛnˌsɛfəˈlɑːɡrəfi/ | n | chụp não bơm khí
+polytomography | /ˌpɑːlitəˈmɑːɡrəfi/ | n | chụp cắt lớp đa hướng (X-quang cổ điển)
+postaural | /poʊstˈɔːrəl/ | adj | sau tai
+postauricular | /ˌpoʊstɔːˈrɪkjələr/ | adj | sau tai
+postmortem | /poʊstˈmɔːrtəm/ | adj | sau tử vong, tử thiết
+postoperative | /poʊstˈɑːpərətɪv/ | adj | hậu phẫu, sau mổ
+postoperatively | /poʊstˈɑːpərətɪvli/ | adv | sau mổ
+preauricular | /ˌpriːɔːˈrɪkjələr/ | adj | trước tai
+prelingually | /priˈlɪŋɡwəli/ | adv | trước khi biết nói (điếc tiền ngôn ngữ)
+preoperative | /priˈɑːpərətɪv/ | adj | trước mổ
+preoperatively | /priˈɑːpərətɪvli/ | adv | trước mổ
+proatlantal | /ˌproʊætˈlæntəl/ | adj | trước đốt đội (động mạch phôi thai)
+pterygoid | /ˈtɛrɪɡɔɪd/ | adj | chân bướm
+reintroduction | /ˌriːɪntrəˈdʌkʃən/ | n | sự đưa trở lại, tái áp dụng
+reroute | /riːˈruːt/ | v | chuyển hướng, đổi đường đi
+retroauricular | /ˌrɛtroʊɔːˈrɪkjələr/ | adj | sau tai
+retrolabyrinthine | /ˌrɛtroʊˌlæbəˈrɪnθaɪn/ | adj | sau mê nhĩ
+sacculotomy | /ˌsækjəˈlɑːtəmi/ | n | mở cầu nang
+schwannoma | /ˌʃwɑːˈnoʊmə/ | n | u bao sợi thần kinh (u tế bào Schwann)
+sphenomandibular | /ˌsfiːnoʊmænˈdɪbjələr/ | adj | bướm – hàm dưới (dây chằng)
+spinosum | /spaɪˈnoʊsəm/ | adj | gai (foramen spinosum: lỗ gai)
+stapedius | /stəˈpiːdiəs/ | n | cơ bàn đạp
+stapedotomy | /ˌsteɪpəˈdɑːtəmi/ | n | mở lỗ đế xương bàn đạp
+stylohyoid | /ˌstaɪloʊˈhaɪɔɪd/ | adj | trâm – móng
+stylomastoid | /ˌstaɪloʊˈmæstɔɪd/ | adj | trâm – chũm (lỗ trâm chũm)
+subdural | /sʌbˈdʊrəl/ | adj | dưới màng cứng
+subtemporal | /sʌbˈtɛmpərəl/ | adj | dưới thái dương
+sulfonamide | /sʌlˈfɑːnəmaɪd/ | n | sulfonamid (nhóm kháng sinh)
+tensa | /ˈtɛnsə/ | adj | căng (pars tensa: phần căng màng nhĩ)
+tragal | /ˈtreɪɡəl/ | adj | (thuộc) bình tai
+translabyrinthine | /ˌtrænzlæbəˈrɪnθaɪn/ | adj | xuyên mê nhĩ
+transmastoid | /trænzˈmæstɔɪd/ | adj | xuyên xương chũm
+transmastoidal | /ˌtrænzmæˈstɔɪdəl/ | adj | xuyên xương chũm
+transmeatal | /ˌtrænzmiˈeɪtəl/ | adj | qua ống tai
+transtympanic | /ˌtrænztɪmˈpænɪk/ | adj | qua màng nhĩ
+trichloracetic | /ˌtraɪklɔːrəˈsiːtɪk/ | adj | tricloacetic (acid)
+tubotympanic | /ˌtuːboʊtɪmˈpænɪk/ | adj | vòi – nhĩ
+tympani | /ˈtɪmpəni/ | n | (La-tinh) của màng nhĩ / hòm nhĩ
+tympanicum | /tɪmˈpænɪkəm/ | adj | (La-tinh) nhĩ
+tympanolabyrinthopexy | /ˌtɪmpənoʊˌlæbəˈrɪnθəˌpɛksi/ | n | cố định nhĩ – mê nhĩ (phẫu thuật cũ)
+tympanomastoid | /ˌtɪmpənoʊˈmæstɔɪd/ | adj | nhĩ – chũm
+tympanomeatal | /ˌtɪmpənoʊmiˈeɪtəl/ | adj | nhĩ – ống tai (vạt da)
+tympanomeningeal | /ˌtɪmpənoʊməˈnɪndʒiəl/ | adj | nhĩ – màng não
+tympanoplasty | /ˈtɪmpənoʊˌplæsti/ | n | chỉnh hình tai giữa
+tympanosclerosis | /ˌtɪmpənoʊskləˈroʊsɪs/ | n | xơ nhĩ
+tympanostomy | /ˌtɪmpəˈnɑːstəmi/ | n | đặt ống thông khí màng nhĩ
+tympanotomy | /ˌtɪmpəˈnɑːtəmi/ | n | mở hòm nhĩ
+underlay | /ˌʌndərˈleɪ/ | n | (ghép) đặt dưới
+vacuolization | /ˌvækjuələˈzeɪʃən/ | n | sự tạo không bào
+vascularis | /ˌvæskjəˈlɛrɪs/ | adj | mạch (stria vascularis: vân mạch)
+vasculature | /ˈvæskjələtʃər/ | n | hệ mạch máu
+ventriculography | /vɛnˌtrɪkjəˈlɑːɡrəfi/ | n | chụp não thất
+vestibuli | /vɛˈstɪbjəlaɪ/ | n | (La-tinh) của tiền đình
+vestibulocochlear | /vɛˌstɪbjəloʊˈkoʊkliər/ | adj | tiền đình – ốc tai
+worldwide | /ˈwɜːrldˌwaɪd/ | adj | khắp thế giới, toàn cầu

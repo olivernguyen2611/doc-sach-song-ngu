@@ -30,13 +30,19 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
-        globIgnores: ['books/**'],
+        globIgnores: ['books/**', 'dict/**'],
         runtimeCaching: [
           {
             // Bài JSON + mục lục: lấy bản mới khi có mạng, offline thì dùng bản đã lưu.
             urlPattern: ({ url }) => url.pathname.includes('/books/') && url.pathname.endsWith('.json'),
             handler: 'NetworkFirst',
             options: { cacheName: 'books-json', networkTimeoutSeconds: 4 },
+          },
+          {
+            // Từ điển: tải theo nhu cầu, lưu lại để tra offline.
+            urlPattern: ({ url }) => url.pathname.includes('/dict/'),
+            handler: 'StaleWhileRevalidate',
+            options: { cacheName: 'dict', expiration: { maxEntries: 600 } },
           },
           {
             urlPattern: ({ url }) => url.pathname.includes('/books/') && /\.(webp|png|jpe?g|svg)$/.test(url.pathname),
