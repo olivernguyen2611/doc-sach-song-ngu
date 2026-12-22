@@ -7,6 +7,7 @@ PWA đọc sách y khoa song ngữ Anh–Việt + ôn từ vựng. React + TypeS
 - Hình trong JSON là hình **đã dịch nhãn** (người dùng chốt), trừ hình có bản quyền riêng (giữ hình gốc + credit).
 - Repo **công khai**: chỉ commit sách được phép phân phối (CC BY...) vào `public/books/`. Sách bản quyền người dùng nhập bằng zip trong app (lưu IndexedDB trên máy).
 - Mọi giao diện bằng tiếng Việt. Vùng chạm ≥ 44 px, chạy tốt trên iPhone/iPad.
+- Làm chung với ChatGPT: đọc `docs/PHAN-CONG.md` trước khi sửa code. Claude làm việc mã C, chỉ sửa file phần Claude, mở pull request thay vì đẩy thẳng `main`.
 - Commit nhỏ, message tiếng Việt. CI phải xanh: `python3 tools/validate_lesson.py public/books`, `npm test`, `npm run build`.
 
 ## Cấu trúc
