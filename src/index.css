@@ -32,6 +32,8 @@
 
 @layer components {
   .word { @apply cursor-pointer rounded-sm; -webkit-tap-highlight-color: transparent; }
+  .speaking { @apply rounded-sm bg-teal-100 ring-2 ring-teal-200 dark:bg-teal-800/70 dark:ring-teal-800/70; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .speaking .w-new, .speaking .w-learning { @apply bg-transparent; }
   .w-new { @apply bg-sky-100 dark:bg-sky-900/50; }
   .w-learning { @apply bg-amber-100 dark:bg-amber-800/50; }
   @media (hover: hover) { .word:hover { @apply bg-stone-200/70 dark:bg-stone-700/60; } }
