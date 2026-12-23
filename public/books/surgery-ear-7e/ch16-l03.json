@@ -1,0 +1,800 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch16",
+ "lesson_id": "ch16-l03",
+ "title_en": "Hearing Aid Candidacy",
+ "title_vi": "Chỉ định máy trợ thính",
+ "specialty": "ent",
+ "source": {
+  "pages": "239-240"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "239"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s4",
+    "s5",
+    "s6"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s7"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s8",
+    "s9",
+    "s10"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "sentence_ids": [
+      "s11",
+      "s12"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s13",
+      "s14",
+      "s15"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s16"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s17"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s18"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "sentence_ids": [
+      "s19",
+      "s20"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s21",
+      "s22",
+      "s23"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s24",
+      "s25",
+      "s26"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "page_marker",
+   "page": "240"
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s27",
+    "s28"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s29"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s30"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "sentence_ids": [
+      "s31",
+      "s32",
+      "s33",
+      "s34"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s35",
+      "s36",
+      "s37",
+      "s38"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s39"
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s40"
+   ]
+  },
+  {
+   "id": "b18",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s41",
+    "s42",
+    "s43"
+   ]
+  },
+  {
+   "id": "b19",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s44"
+   ]
+  },
+  {
+   "id": "b20",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s45",
+    "s46",
+    "s47"
+   ]
+  },
+  {
+   "id": "b21",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s48",
+    "s49"
+   ]
+  },
+  {
+   "id": "b22",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s50"
+   ]
+  },
+  {
+   "id": "b23",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s51",
+    "s52"
+   ]
+  },
+  {
+   "id": "b24",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s53",
+    "s54",
+    "s55",
+    "s56",
+    "s57"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Hearing Aid Candidacy",
+   "vi": "Chỉ định máy trợ thính"
+  },
+  {
+   "id": "s2",
+   "en": "Patients rely on otolaryngologists and audiologists to interpret audiograms in an easily comprehensible manner and to provide them with guidance on the best amplification for their specific hearing needs.",
+   "vi": "Bệnh nhân trông cậy vào bác sĩ tai mũi họng và chuyên viên thính học để đọc thính lực đồ một cách dễ hiểu và hướng dẫn họ chọn phương án khuếch đại tốt nhất cho nhu cầu nghe riêng của mình."
+  },
+  {
+   "id": "s3",
+   "en": "It is imperative to be well-versed in the indications for hearing aids and assistive listening devices to guide patients toward better hearing.",
+   "vi": "Nắm vững các chỉ định của máy trợ thính và thiết bị hỗ trợ nghe là điều bắt buộc để hướng dẫn bệnh nhân nghe tốt hơn."
+  },
+  {
+   "id": "s4",
+   "en": "Multiple factors must be considered when determining hearing aid candidacy and appropriate recommendations.",
+   "vi": "Phải cân nhắc nhiều yếu tố khi xác định chỉ định máy trợ thính và đưa ra khuyến cáo phù hợp."
+  },
+  {
+   "id": "s5",
+   "en": "Hearing aids can help individuals with all three types of hearing loss (conductive, sensorineural, and mixed) and over a wide range of severity; however, not all individuals with hearing loss are ideal hearing aid candidates.",
+   "vi": "Máy trợ thính có thể giúp người bị cả ba loại nghe kém (dẫn truyền, tiếp nhận và hỗn hợp) và ở nhiều mức độ nặng khác nhau; tuy nhiên không phải ai nghe kém cũng là đối tượng lý tưởng để đeo máy."
+  },
+  {
+   "id": "s6",
+   "en": "The following considerations help to determine hearing aid candidacy.",
+   "vi": "Những cân nhắc sau giúp xác định chỉ định máy trợ thính."
+  },
+  {
+   "id": "s7",
+   "en": "Type of Hearing Loss",
+   "vi": "Loại nghe kém"
+  },
+  {
+   "id": "s8",
+   "en": "As described below, there are 3 different types of hearing loss: sensorineural, conductive, and mixed [23].",
+   "vi": "Như trình bày dưới đây, có 3 loại nghe kém: tiếp nhận, dẫn truyền và hỗn hợp [ 23 ]."
+  },
+  {
+   "id": "s9",
+   "en": "Hearing aids are typically an option for each of these categories of hearing loss, but some patients may benefit more from medical treatments or surgical options, including implantable devices [24].",
+   "vi": "Máy trợ thính thường là một lựa chọn cho từng loại nghe kém nói trên, nhưng một số bệnh nhân có thể hưởng lợi nhiều hơn từ điều trị nội khoa hoặc phẫu thuật, kể cả các thiết bị cấy ghép [ 24 ]."
+  },
+  {
+   "id": "s10",
+   "en": "Other chapters in this book discuss those options.",
+   "vi": "Các chương khác trong sách bàn về những lựa chọn đó."
+  },
+  {
+   "id": "s11",
+   "en": "<i>Sensorineural hearing loss</i> is the most common type of hearing loss, and hearing aids are typically the recommended treatment option.",
+   "vi": "<i>Nghe kém tiếp nhận</i> là loại nghe kém thường gặp nhất, và máy trợ thính thường là lựa chọn điều trị được khuyến cáo."
+  },
+  {
+   "id": "s12",
+   "en": "However, patients with sound distortion or poor speech recognition may not receive optimal benefit from hearing aids.",
+   "vi": "Tuy nhiên, bệnh nhân có méo âm hoặc khả năng nhận biết lời kém có thể không hưởng lợi tối ưu từ máy trợ thính."
+  },
+  {
+   "id": "s13",
+   "en": "<i>Conductive hearing loss</i> can often be appropriately managed with hearing aids.",
+   "vi": "<i>Nghe kém dẫn truyền</i> thường có thể xử trí tốt bằng máy trợ thính."
+  },
+  {
+   "id": "s14",
+   "en": "However, factors such as physical structures, surgical options, and the severity of the conductive component might make other devices, such as a bone-anchored implant, a more suitable choice.",
+   "vi": "Tuy nhiên, các yếu tố như cấu trúc giải phẫu, khả năng phẫu thuật và mức độ nặng của thành phần dẫn truyền có thể khiến các thiết bị khác, như máy cấy đường xương, trở thành lựa chọn phù hợp hơn."
+  },
+  {
+   "id": "s15",
+   "en": "It is also important to note that extra acoustic power is required to overcome air-bone gaps, making moderate-to-large conductive hearing losses less ideal for hearing aid use due to limitations in power output and a heightened risk of feedback and distortion [24, 25].",
+   "vi": "Cũng cần lưu ý rằng phải có thêm công suất âm để bù khoảng cách khí – xương, khiến nghe kém dẫn truyền mức vừa đến lớn ít lý tưởng cho máy trợ thính do hạn chế về công suất ra và nguy cơ hú, méo tiếng cao hơn [ 24 , 25 ]."
+  },
+  {
+   "id": "s16",
+   "en": "<i>Mixed hearing loss</i> is a combination of sensorineural and conductive hearing loss, and this type of loss is often challenging for traditional hearing aid fitting.",
+   "vi": "<i>Nghe kém hỗn hợp</i> là sự kết hợp giữa nghe kém tiếp nhận và dẫn truyền, và loại này thường khó lắp máy trợ thính truyền thống."
+  },
+  {
+   "id": "s17",
+   "en": "Degree of Hearing Loss",
+   "vi": "Mức độ nghe kém"
+  },
+  {
+   "id": "s18",
+   "en": "The degree of hearing loss (HL) is categorized from mild to profound and provides a general idea of how much difficulty a patient is experiencing with communication.",
+   "vi": "Mức độ nghe kém (hearing loss – HL) được phân từ nhẹ đến sâu và cho biết khái quát bệnh nhân đang gặp khó khăn giao tiếp đến mức nào."
+  },
+  {
+   "id": "s19",
+   "en": "<i>Mild hearing loss (26–40 dB HL)</i> may cause difficulty hearing soft speech and understanding speech in background noise.",
+   "vi": "<i>Nghe kém nhẹ (26–40 dB HL)</i> có thể gây khó nghe lời nói nhỏ và khó hiểu lời trong tiếng ồn nền."
+  },
+  {
+   "id": "s20",
+   "en": "Compensation can often be manageable without amplification, making mild hearing loss challenging to determine hearing aid candidacy.",
+   "vi": "Bệnh nhân thường tự bù trừ được mà không cần khuếch đại, nên nghe kém nhẹ là mức khó quyết định chỉ định máy trợ thính."
+  },
+  {
+   "id": "s21",
+   "en": "<i>Moderate (41–55 dB HL)</i> to <i>moderately severe (55–70 dB HL</i>) <i>hearing loss</i> typically results in difficulty understanding soft and moderate speech.",
+   "vi": "<i>Nghe kém vừa (41–55 dB HL)</i> đến <i>vừa nặng (55–70 dB HL)</i> thường dẫn tới khó hiểu lời nói nhỏ và vừa."
+  },
+  {
+   "id": "s22",
+   "en": "This more appreciable communication deficit often increases the patients’ perceived necessity of hearing aids and allows for more noticeable benefits.",
+   "vi": "Thiếu hụt giao tiếp rõ rệt hơn này thường làm bệnh nhân thấy cần máy trợ thính hơn và cho lợi ích dễ nhận thấy hơn."
+  },
+  {
+   "id": "s23",
+   "en": "Patients with this degree of loss are typically ideal candidates for hearing aids.",
+   "vi": "Bệnh nhân ở mức này thường là đối tượng lý tưởng để đeo máy trợ thính."
+  },
+  {
+   "id": "s24",
+   "en": "<i>Severe (71–90 dB HL)</i> to <i>profound (91+ dB HL) hearing loss</i> usually <i>results</i> in an inability to hear soft and moderate speech and difficulty understanding loud speech.",
+   "vi": "<i>Nghe kém nặng (71–90 dB HL)</i> đến <i>sâu (từ 91 dB HL)</i> thường dẫn tới không nghe được lời nói nhỏ và vừa, đồng thời khó hiểu cả lời nói lớn."
+  },
+  {
+   "id": "s25",
+   "en": "Most of these patients are ideal candidates for hearing aids; however, for some, a significant limitation to success with amplification is poor speech intelligibility.",
+   "vi": "Phần lớn những bệnh nhân này là đối tượng lý tưởng để đeo máy trợ thính; tuy nhiên, ở một số người, hạn chế lớn đối với thành công của việc khuếch đại là khả năng nghe rõ lời kém."
+  },
+  {
+   "id": "s26",
+   "en": "Patients who do not perceive enough clarity/benefit from well-fit hearing aids should be considered for cochlear implantation [26].",
+   "vi": "Bệnh nhân không cảm thấy đủ rõ ràng/lợi ích từ máy trợ thính đã được lắp tốt thì nên được cân nhắc cấy ốc tai điện tử [ 26 ]."
+  },
+  {
+   "id": "s27",
+   "en": "All hearing aids have recommended fitting ranges to ensure the hearing aid output is appropriate for the degree of loss.",
+   "vi": "Mọi máy trợ thính đều có dải chỉnh máy khuyến cáo nhằm bảo đảm công suất ra phù hợp với mức nghe kém."
+  },
+  {
+   "id": "s28",
+   "en": "Fitting ranges help decide which hearing aids are ideal for the patient, but not whether the patient is ideal for hearing aids.",
+   "vi": "Dải chỉnh máy giúp quyết định máy nào lý tưởng cho bệnh nhân, chứ không quyết định bệnh nhân có phù hợp để đeo máy trợ thính hay không."
+  },
+  {
+   "id": "s29",
+   "en": "Audiometric Challenges",
+   "vi": "Những thách thức trên thính lực đồ"
+  },
+  {
+   "id": "s30",
+   "en": "Reverse slope and steeply sloping high-frequency audiogram configurations are arguably two of the most challenging threshold configurations to fit successfully.",
+   "vi": "Thính lực đồ dạng dốc ngược và dạng dốc đứng ở tần số cao có thể coi là hai cấu hình ngưỡng nghe khó lắp máy thành công nhất."
+  },
+  {
+   "id": "s31",
+   "en": "<i>Reverse-slope (low-frequency) hearing loss</i> is characterized by hearing impairment up to 2000 Hz, coupled with normal high-frequency hearing thresholds.",
+   "vi": "<i>Nghe kém dốc ngược (nghe kém tần số thấp)</i> đặc trưng bởi giảm sức nghe tới 2000 Hz kèm ngưỡng nghe tần số cao bình thường."
+  },
+  {
+   "id": "s32",
+   "en": "This loss is difficult to fit for several reasons.",
+   "vi": "Loại này khó lắp máy vì nhiều lý do."
+  },
+  {
+   "id": "s33",
+   "en": "The ear canal must be sealed well to amplify the low frequencies effectively, but in turn, it can lead to an occlusion effect, which is generally bothersome to patients [27].",
+   "vi": "Ống tai phải được bịt kín tốt mới khuếch đại hiệu quả được các tần số thấp, nhưng điều đó lại gây hiệu ứng bịt tai, vốn thường khiến bệnh nhân khó chịu [ 27 ]."
+  },
+  {
+   "id": "s34",
+   "en": "Amplifying low frequencies with hearing aids can also lead to poor sound quality by introducing more background noise and masking crucial mid-and high-frequency speech sounds, thereby reducing speech clarity [27].",
+   "vi": "Khuếch đại tần số thấp bằng máy trợ thính cũng có thể làm chất lượng âm kém đi do đưa thêm tiếng ồn nền vào và che lấp các âm lời nói tần số trung và cao vốn rất quan trọng, do đó làm giảm độ rõ lời [ 27 ]."
+  },
+  {
+   "id": "s35",
+   "en": "<i>Steeply sloping high-frequency hearing loss</i> is difficult to fit due to frequency range limitations of the hearing aid technology and venting needs.",
+   "vi": "<i>Nghe kém tần số cao dốc đứng</i> khó lắp máy do giới hạn dải tần của công nghệ máy trợ thính và do yêu cầu thông khí."
+  },
+  {
+   "id": "s36",
+   "en": "Many current hearing aids have increased bandwidths to 8–12 kHz; however, the amount of usable gain and whether it is truly beneficial at these high frequencies is debatable [28–30].",
+   "vi": "Nhiều máy trợ thính hiện nay đã mở rộng dải thông tới 8–12 kHz; tuy nhiên, mức độ lợi hữu dụng và việc nó có thực sự có lợi ở các tần số cao này hay không vẫn còn tranh luận [ 28 – 30 ]."
+  },
+  {
+   "id": "s37",
+   "en": "Hearing aids with non-occluding fittings, even with a broad frequency bandwidth, cannot provide useful amplification for frequencies above 4.4–6 kHz [31].",
+   "vi": "Máy trợ thính đeo kiểu không bịt kín, dù có dải tần rộng, vẫn không thể khuếch đại hữu ích ở các tần số trên 4,4–6 kHz [ 31 ]."
+  },
+  {
+   "id": "s38",
+   "en": "It may be necessary to occlude the ear to better meet the high-frequency gain requirements; however, this can increase the occlusion effect and decrease the natural sound quality of the hearing aids [32].",
+   "vi": "Có thể cần bịt kín tai để đáp ứng tốt hơn yêu cầu độ lợi ở tần số cao; tuy nhiên điều này lại làm tăng hiệu ứng bịt tai và giảm chất lượng âm tự nhiên của máy [ 32 ]."
+  },
+  {
+   "id": "s39",
+   "en": "Current digital hearing aids have improved features, including detailed gain adjustments, own-voice algorithm adjustments, front-end processing, and frequency lowering, to help these difficult-to-fit patients maximize their benefits.",
+   "vi": "Máy trợ thính kỹ thuật số hiện nay có nhiều tính năng cải tiến, gồm điều chỉnh độ lợi chi tiết, thuật toán điều chỉnh giọng nói của chính người đeo, xử lý đầu vào và hạ tần, giúp những bệnh nhân khó lắp máy này đạt lợi ích tối đa."
+  },
+  {
+   "id": "s40",
+   "en": "Other Candidacy Considerations",
+   "vi": "Các cân nhắc khác về chỉ định"
+  },
+  {
+   "id": "s41",
+   "en": "Although important, the type, degree, and configuration of hearing loss do not act as sole determining factors in hearing aid candidacy.",
+   "vi": "Tuy quan trọng, loại, mức độ và cấu hình nghe kém không phải là yếu tố quyết định duy nhất đối với chỉ định máy trợ thính."
+  },
+  {
+   "id": "s42",
+   "en": "Conducting an individualized, needs-based assessment is integral to the identification of suitable hearing aid candidates [12, 33].",
+   "vi": "Việc đánh giá theo nhu cầu riêng của từng người là then chốt để xác định đối tượng phù hợp đeo máy trợ thính [ 12 , 33 ]."
+  },
+  {
+   "id": "s43",
+   "en": "While the specifics of assessment will vary from practice to practice, it remains essential to complete a detailed evaluation of each patient’s individual hearing needs and lifestyle to determine candidacy and provide tailored hearing aid selection recommendations.",
+   "vi": "Chi tiết đánh giá có thể khác nhau giữa các cơ sở, nhưng vẫn cần đánh giá kỹ nhu cầu nghe và lối sống của từng bệnh nhân để xác định chỉ định và đưa ra khuyến cáo lựa chọn máy phù hợp riêng."
+  },
+  {
+   "id": "s44",
+   "en": "Patient Perception/Motivation",
+   "vi": "Nhận thức/động lực của bệnh nhân"
+  },
+  {
+   "id": "s45",
+   "en": "The patient’s perception of their hearing deficit and their level of motivation are significant in determining hearing aid candidacy, especially for borderline candidates.",
+   "vi": "Nhận thức của bệnh nhân về tình trạng nghe kém của mình và mức độ động lực của họ có ý nghĩa quan trọng khi xác định chỉ định máy trợ thính, nhất là với các trường hợp ranh giới."
+  },
+  {
+   "id": "s46",
+   "en": "Patients who struggle with communication will likely be more motivated to wear amplification consistently.",
+   "vi": "Bệnh nhân gặp khó khăn trong giao tiếp nhiều khả năng sẽ có động lực đeo máy đều đặn hơn."
+  },
+  {
+   "id": "s47",
+   "en": "Conversely, patients who report no hearing difficulties or who hold a negative stigma towards hearing aids are less likely to perceive significant benefits from amplification and may have poor usage compliance [34].",
+   "vi": "Ngược lại, bệnh nhân khai không khó khăn gì khi nghe, hoặc có định kiến tiêu cực với máy trợ thính, ít khi cảm nhận được lợi ích đáng kể và có thể tuân thủ đeo máy kém [ 34 ]."
+  },
+  {
+   "id": "s48",
+   "en": "Patients who note a deficit in their ability to communicate with others have a gauge to measure the improvements in their everyday lives post-fitting with amplification.",
+   "vi": "Bệnh nhân nhận thấy mình giảm khả năng giao tiếp với người khác sẽ có mốc để đo lường cải thiện trong đời sống hằng ngày sau khi được lắp máy."
+  },
+  {
+   "id": "s49",
+   "en": "Patients who complain of difficulty hearing in background noise, decreased speech clarity, or the need for frequent repetition likely warrant a trial of amplification, even if their thresholds are borderline abnormal [35].",
+   "vi": "Bệnh nhân than phiền khó nghe trong tiếng ồn nền, giảm độ rõ lời hoặc phải yêu cầu người khác nhắc lại nhiều lần thì nên được đeo thử máy, ngay cả khi ngưỡng nghe chỉ bất thường ranh giới [ 35 ]."
+  },
+  {
+   "id": "s50",
+   "en": "Lifestyle",
+   "vi": "Lối sống"
+  },
+  {
+   "id": "s51",
+   "en": "A significant component of the needs-based assessment for hearing aid selection and fitting revolves around understanding the patient’s lifestyle.",
+   "vi": "Một phần quan trọng của việc đánh giá theo nhu cầu để chọn và lắp máy trợ thính là hiểu được lối sống của bệnh nhân."
+  },
+  {
+   "id": "s52",
+   "en": "To provide optimal benefits, assessing the environments the patient frequently interacts with is vital, ensuring the hearing aid features align with the patient’s specific needs and expectations.",
+   "vi": "Để máy phát huy lợi ích tối ưu, cần đánh giá các môi trường mà bệnh nhân thường xuyên tiếp xúc, bảo đảm các tính năng của máy phù hợp với nhu cầu và kỳ vọng riêng của họ."
+  },
+  {
+   "id": "s53",
+   "en": "Lifestyle factors such as activity level, overall health, and the requirement for additional support also play pivotal roles in determining a suitable hearing aid recommendation.",
+   "vi": "Các yếu tố lối sống như mức hoạt động, sức khỏe chung và nhu cầu hỗ trợ thêm cũng giữ vai trò then chốt trong việc đưa ra khuyến cáo máy trợ thính phù hợp."
+  },
+  {
+   "id": "s54",
+   "en": "Some patients might not perceive themselves as active, social, or healthy enough to justify the acquisition of traditional hearing aids.",
+   "vi": "Một số bệnh nhân có thể không thấy mình đủ năng động, đủ giao tiếp xã hội hay đủ khỏe để biện minh cho việc mua máy trợ thính truyền thống."
+  },
+  {
+   "id": "s55",
+   "en": "While hearing aids are usually the best option, other assistive listening devices can also significantly benefit patients with hearing difficulty.",
+   "vi": "Tuy máy trợ thính thường là lựa chọn tốt nhất, các thiết bị hỗ trợ nghe khác cũng có thể mang lại lợi ích đáng kể cho người khó nghe."
+  },
+  {
+   "id": "s56",
+   "en": "Some patients may also need additional physical support from family members or caregivers to be successful hearing aid users.",
+   "vi": "Một số bệnh nhân còn cần người nhà hoặc người chăm sóc hỗ trợ thêm về thao tác mới dùng máy thành công."
+  },
+  {
+   "id": "s57",
+   "en": "Maintenance, insertion/ removal of the devices, or changing batteries can prove difficult for some patients, especially if they are frail, have reduced hand motor skills, or have visual difficulties.",
+   "vi": "Việc bảo dưỡng, đeo vào/tháo ra hoặc thay pin có thể khó với một số bệnh nhân, nhất là người già yếu, giảm vận động tinh bàn tay hoặc kém thị lực."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "hearing-aid",
+   "term": "hearing aid",
+   "pos": "noun phrase",
+   "ipa": "/ˈhɪərɪŋ eɪd/",
+   "meaning_vi": "máy trợ thính",
+   "category": "instrument",
+   "level": 1,
+   "definition_vi": "Thiết bị khuếch đại âm đeo ở tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "Hearing Aid",
+     "vi_surface": "máy trợ thính"
+    },
+    {
+     "sentence_id": "s3",
+     "surface": "hearing aids",
+     "vi_surface": "máy trợ thính"
+    },
+    {
+     "sentence_id": "s4",
+     "surface": "hearing aid",
+     "vi_surface": "máy trợ thính"
+    }
+   ]
+  },
+  {
+   "id": "audiogram",
+   "term": "audiogram",
+   "pos": "noun",
+   "ipa": "/ˈɔːdioʊɡræm/",
+   "meaning_vi": "thính lực đồ",
+   "category": "investigation",
+   "level": 1,
+   "definition_vi": "Biểu đồ ngưỡng nghe theo tần số.",
+   "morphology": [
+    {
+     "part": "audio-",
+     "type": "root",
+     "meaning_vi": "nghe"
+    },
+    {
+     "part": "-gram",
+     "type": "suffix",
+     "meaning_vi": "bản ghi"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "audiograms",
+     "vi_surface": "thính lực đồ"
+    },
+    {
+     "sentence_id": "s30",
+     "surface": "audiogram",
+     "vi_surface": "Thính lực đồ"
+    }
+   ]
+  },
+  {
+   "id": "assistive-listening-device",
+   "term": "assistive listening device",
+   "pos": "noun phrase",
+   "ipa": "/əˈsɪstɪv ˈlɪsənɪŋ dɪˈvaɪs/",
+   "meaning_vi": "thiết bị hỗ trợ nghe",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Thiết bị đưa âm từ nguồn thẳng vào tai/máy, giảm tiếng ồn.",
+   "abbreviation": "ALD",
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "assistive listening devices",
+     "vi_surface": "thiết bị hỗ trợ nghe"
+    },
+    {
+     "sentence_id": "s55",
+     "surface": "assistive listening devices",
+     "vi_surface": "thiết bị hỗ trợ nghe"
+    }
+   ]
+  },
+  {
+   "id": "indication",
+   "term": "indication",
+   "pos": "noun",
+   "ipa": "/ˌɪndɪˈkeɪʃən/",
+   "meaning_vi": "chỉ định",
+   "category": "academic",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "indications",
+     "vi_surface": "chỉ định"
+    }
+   ]
+  },
+  {
+   "id": "sensorineural-hearing-loss",
+   "term": "sensorineural hearing loss",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛnsəriˈnjʊərəl ˈhɪərɪŋ lɒs/",
+   "meaning_vi": "nghe kém tiếp nhận",
+   "category": "disease",
+   "level": 1,
+   "definition_vi": "Nghe kém do tổn thương ốc tai hoặc dây thần kinh thính giác.",
+   "abbreviation": "SNHL",
+   "occurrences": [
+    {
+     "sentence_id": "s11",
+     "surface": "Sensorineural hearing loss",
+     "vi_surface": "Nghe kém tiếp nhận"
+    }
+   ]
+  },
+  {
+   "id": "conductive-hearing-loss",
+   "term": "conductive hearing loss",
+   "pos": "noun phrase",
+   "ipa": "/kənˈdʌktɪv ˈhɪrɪŋ lɔːs/",
+   "meaning_vi": "nghe kém dẫn truyền",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "Conductive hearing loss",
+     "vi_surface": "Nghe kém dẫn truyền"
+    },
+    {
+     "sentence_id": "s15",
+     "surface": "conductive hearing losses",
+     "vi_surface": "nghe kém dẫn truyền"
+    },
+    {
+     "sentence_id": "s16",
+     "surface": "conductive hearing loss"
+    }
+   ]
+  },
+  {
+   "id": "air-bone-gap",
+   "term": "air-bone gap",
+   "pos": "noun phrase",
+   "ipa": "/ɛər boʊn ɡæp/",
+   "meaning_vi": "khoảng trống khí – xương",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Chênh lệch ngưỡng đường khí và đường xương, biểu hiện nghe kém dẫn truyền.",
+   "occurrences": [
+    {
+     "sentence_id": "s15",
+     "surface": "air-bone gaps"
+    }
+   ]
+  },
+  {
+   "id": "feedback",
+   "term": "feedback",
+   "pos": "noun",
+   "ipa": "/ˈfiːdbæk/",
+   "meaning_vi": "hú",
+   "category": "symptom",
+   "level": 2,
+   "definition_vi": "Tiếng rít do âm từ loa quay lại micro.",
+   "occurrences": [
+    {
+     "sentence_id": "s15",
+     "surface": "feedback",
+     "vi_surface": "hú"
+    }
+   ]
+  },
+  {
+   "id": "compensation",
+   "term": "compensation",
+   "pos": "noun",
+   "ipa": "/ˌkɒmpɛnˈseɪʃən/",
+   "meaning_vi": "bù trừ",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Quá trình não thích nghi sau tổn thương tiền đình.",
+   "occurrences": [
+    {
+     "sentence_id": "s20",
+     "surface": "Compensation",
+     "vi_surface": "bù trừ"
+    }
+   ]
+  },
+  {
+   "id": "occlusion-effect",
+   "term": "occlusion effect",
+   "pos": "noun phrase",
+   "ipa": "/əˈkluːʒən ɪˈfɛkt/",
+   "meaning_vi": "hiệu ứng bịt tai",
+   "category": "symptom",
+   "level": 2,
+   "definition_vi": "Nghe tiếng nói của mình to, ù khi ống tai bị bịt kín.",
+   "morphology": [
+    {
+     "part": "occlu-",
+     "type": "root",
+     "meaning_vi": "bít"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s33",
+     "surface": "occlusion effect",
+     "vi_surface": "hiệu ứng bịt tai"
+    },
+    {
+     "sentence_id": "s38",
+     "surface": "occlusion effect",
+     "vi_surface": "hiệu ứng bịt tai"
+    }
+   ]
+  },
+  {
+   "id": "masking",
+   "term": "masking",
+   "pos": "noun",
+   "ipa": "/ˈmæskɪŋ/",
+   "meaning_vi": "che lấp",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Âm này làm khó nghe âm khác.",
+   "occurrences": [
+    {
+     "sentence_id": "s34",
+     "surface": "masking",
+     "vi_surface": "che lấp"
+    }
+   ]
+  },
+  {
+   "id": "compliance",
+   "term": "compliance",
+   "pos": "noun",
+   "ipa": "/kəmˈplaɪəns/",
+   "meaning_vi": "độ thông thuận",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Mức dễ dịch chuyển của hệ màng nhĩ – xương con khi có áp lực.",
+   "occurrences": [
+    {
+     "sentence_id": "s47",
+     "surface": "compliance"
+    }
+   ]
+  }
+ ]
+}

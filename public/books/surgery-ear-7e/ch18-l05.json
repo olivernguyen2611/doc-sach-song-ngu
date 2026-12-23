@@ -1,0 +1,714 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch18",
+ "lesson_id": "ch18-l05",
+ "title_en": "Osseointegrated Implants in Young Children",
+ "title_vi": "Thiết bị cấy tích hợp xương ở trẻ nhỏ",
+ "specialty": "ent",
+ "source": {
+  "pages": "265-267"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "265"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s12"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "page_marker",
+   "page": "266"
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s27",
+    "s28",
+    "s29",
+    "s30"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "page_marker",
+   "page": "267"
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s36",
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44",
+    "s45",
+    "s46",
+    "s47",
+    "s48",
+    "s49",
+    "s50"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Osseointegrated Implants in Young Children",
+   "vi": "Thiết bị cấy tích hợp xương ở trẻ nhỏ"
+  },
+  {
+   "id": "s2",
+   "en": "BCIs are generally not recommended for children under the age of 5 because their temporal bones are thin and may not be well developed enough to support successful osseointegration.",
+   "vi": "BCI nói chung không được khuyến cáo cho trẻ dưới 5 tuổi vì xương thái dương của trẻ còn mỏng và có thể chưa phát triển đủ để bảo đảm tích hợp xương thành công."
+  },
+  {
+   "id": "s3",
+   "en": "For children under 5 years who may benefit from bone conduction hearing, a headband with mounted BCD (e.g., Baha Softband) is recommended.",
+   "vi": "Với trẻ dưới 5 tuổi có thể hưởng lợi từ nghe đường xương, khuyến cáo dùng băng đô có gắn BCD (ví dụ Baha Softband)."
+  },
+  {
+   "id": "s4",
+   "en": "This device functions by securing a standard BCD to the head using a soft headband and has been shown to allow for bone-conduction hearing nearly equivalent to the osseointegrated device [33].",
+   "vi": "Thiết bị này cố định một BCD chuẩn vào đầu bằng băng đô mềm và đã được chứng minh cho khả năng nghe đường xương gần tương đương thiết bị tích hợp xương [ 33 ]."
+  },
+  {
+   "id": "s5",
+   "en": "However, some groups have reported a high rate of success with a traditional osseointegrated implant in this younger population [34, 35].",
+   "vi": "Tuy nhiên, một số nhóm nghiên cứu báo cáo tỷ lệ thành công cao khi dùng thiết bị tích hợp xương truyền thống ở lứa tuổi nhỏ này [ 34 , 35 ]."
+  },
+  {
+   "id": "s6",
+   "en": "To maximize the chance of successful osseointegration, the surgery is typically performed as a twostage procedure for this population, especially in patients with temporal bone that is under 2.5 mm in thickness.",
+   "vi": "Để tăng tối đa khả năng tích hợp xương thành công, phẫu thuật ở nhóm này thường được chia hai thì, nhất là ở bệnh nhân có xương thái dương dày dưới 2,5 mm."
+  },
+  {
+   "id": "s7",
+   "en": "In the first stage, the implant is placed into the bone, with or without the abutment, over which the skin is closed directly [34, 35].",
+   "vi": "Ở thì một, thiết bị được đặt vào xương, có hoặc không kèm trụ neo, rồi khâu đóng da trực tiếp lên trên [ 34 , 35 ]."
+  },
+  {
+   "id": "s8",
+   "en": "The second stage can take place up to 6 months later if the temporal bone is particularly thin; at this point, the skin flap is re-elevated, the abutment is attached to the implant, and the rest of the surgery is completed similarly to the single-stage procedure.",
+   "vi": "Thì hai có thể tiến hành sau đó tới 6 tháng nếu xương thái dương đặc biệt mỏng; khi đó vạt da được bóc lại, trụ neo được gắn vào thiết bị, và phần còn lại của phẫu thuật được hoàn tất tương tự thủ thuật một thì."
+  },
+  {
+   "id": "s9",
+   "en": "During the second stage, it is recommended that a scalpel be used, rather than the dermatome, when the skin is tented upward by the protruding implant screw.",
+   "vi": "Trong thì hai, nên dùng dao mổ thay cho dao lấy da khi da bị vít thiết bị nhô lên đội căng."
+  },
+  {
+   "id": "s10",
+   "en": "Alternatively, the flap can be infiltrated with local anesthetic to cause the site to balloon prior to using the dermatome [34].",
+   "vi": "Cách khác là tiêm thấm thuốc tê tại chỗ vào vạt để vùng đó phồng lên trước khi dùng dao lấy da [ 34 ]."
+  },
+  {
+   "id": "s11",
+   "en": "Using the two-stage approach in children under 5 years has been shown to yield comparable hearing outcomes to those achieved in older children who undergo the traditional one-stage approach [35].",
+   "vi": "Cách tiếp cận hai thì ở trẻ dưới 5 tuổi đã được chứng minh cho kết quả nghe tương đương với trẻ lớn hơn được mổ một thì theo cách truyền thống [ 35 ]."
+  },
+  {
+   "id": "s12",
+   "en": "Complications of Osseointegration",
+   "vi": "Biến chứng của tích hợp xương"
+  },
+  {
+   "id": "s13",
+   "en": "Skin and soft tissue reactions at the percutaneous implant site are the most common complications associated with osseointegrated implants.",
+   "vi": "Phản ứng da và mô mềm tại vị trí thiết bị xuyên da là biến chứng hay gặp nhất của thiết bị cấy tích hợp xương."
+  },
+  {
+   "id": "s14",
+   "en": "Studies have reported a wide range of complication rates [24, 36–38].",
+   "vi": "Các nghiên cứu báo cáo tỷ lệ biến chứng rất khác nhau [ 24 , 36 – 38 ]."
+  },
+  {
+   "id": "s15",
+   "en": "A meta-analysis of 20 studies (2310 total implants) reported skin reactions from Holgers Grade 2 to 4 occurred in anywhere from 2.4% to 38.1% of patients.",
+   "vi": "Một phân tích gộp 20 nghiên cứu (tổng cộng 2310 thiết bị) ghi nhận phản ứng da độ Holgers 2 đến 4 xảy ra ở 2,4% đến 38,1% bệnh nhân."
+  },
+  {
+   "id": "s16",
+   "en": "Observations from these studies indicate that soft tissue reactions around percutaneous implants are best prevented by thinning skin around the abutment, removing underlying soft tissue, and suturing dermis to underlying bone to minimize skin mobility.",
+   "vi": "Quan sát từ các nghiên cứu này cho thấy cách phòng ngừa phản ứng mô mềm quanh thiết bị xuyên da tốt nhất là làm mỏng da quanh trụ neo, lấy bỏ mô mềm bên dưới và khâu lớp bì xuống xương để giảm thiểu độ di động của da."
+  },
+  {
+   "id": "s17",
+   "en": "Patient compliance with routine cleaning of the abutment site and close monitoring of adjacent skin is also essential for avoiding soft tissue reactions [39].",
+   "vi": "Việc người bệnh tuân thủ vệ sinh thường quy vị trí trụ neo và theo dõi sát vùng da lân cận cũng là điều thiết yếu để tránh phản ứng mô mềm [ 39 ]."
+  },
+  {
+   "id": "s18",
+   "en": "Other complications are relatively rare.",
+   "vi": "Các biến chứng khác tương đối hiếm."
+  },
+  {
+   "id": "s19",
+   "en": "The second most common complication associated with insertion of an osseointegrated implant is osseointegration failure.",
+   "vi": "Biến chứng hay gặp thứ hai khi đặt thiết bị tích hợp xương là thất bại tích hợp xương."
+  },
+  {
+   "id": "s20",
+   "en": "Risk factors include a thin temporal bone, young age, syndromic status, and prior radiation.",
+   "vi": "Các yếu tố nguy cơ gồm xương thái dương mỏng, tuổi nhỏ, có hội chứng bẩm sinh và tiền sử xạ trị."
+  },
+  {
+   "id": "s21",
+   "en": "A two-stage procedure is often recommended in patients with a high risk of osseointegration failure.",
+   "vi": "Thường khuyến cáo mổ hai thì ở bệnh nhân có nguy cơ thất bại tích hợp xương cao."
+  },
+  {
+   "id": "s22",
+   "en": "Some data supports use of hyperbaric oxygen therapy to reduce the risk of implant failure or osteoradionecrosis in irradiated patients [17, 40].",
+   "vi": "Một số dữ liệu ủng hộ dùng liệu pháp oxy cao áp để giảm nguy cơ thất bại thiết bị hoặc hoại tử xương do tia xạ ở bệnh nhân đã chiếu xạ [ 17 , 40 ]."
+  },
+  {
+   "id": "s23",
+   "en": "Osseointegration failure rates have been found to range anywhere from 0% to 18% [24, 38, 39].",
+   "vi": "Tỷ lệ thất bại tích hợp xương được ghi nhận dao động từ 0% đến 18% [ 24 , 38 , 39 ]."
+  },
+  {
+   "id": "s24",
+   "en": "One meta-analysis found revision surgery rates ranged from 1.7% to 34.5% in adult and mixed populations and 0.0% to 44.4% in pediatric populations, while the overall rate of implant loss ranged from 1.6% to 17.4% in adult and mixed populations and from 0.0% to 25% in pediatric populations [39].",
+   "vi": "Một phân tích gộp cho thấy tỷ lệ mổ lại dao động từ 1,7% đến 34,5% ở người lớn và quần thể hỗn hợp, từ 0,0% đến 44,4% ở trẻ em, trong khi tỷ lệ mất thiết bị chung dao động từ 1,6% đến 17,4% ở người lớn và quần thể hỗn hợp, từ 0,0% đến 25% ở trẻ em [ 39 ]."
+  },
+  {
+   "id": "s25",
+   "en": "Additional complications cited for implant removal include poor cochlear function, unexplained pain, and uncooperative patients exhibiting poor compliance [38].",
+   "vi": "Các lý do khác phải tháo thiết bị gồm chức năng ốc tai kém, đau không rõ nguyên nhân và bệnh nhân không hợp tác, tuân thủ kém [ 38 ]."
+  },
+  {
+   "id": "s26",
+   "en": "Another rarely described complication is intracerebral abscess [39].",
+   "vi": "Một biến chứng khác hiếm được mô tả là áp xe trong não [ 39 ]."
+  },
+  {
+   "id": "s27",
+   "en": "Newer minimally invasive and soft tissue preservation techniques have been developed to decrease the complications associated with percutaneous osseointegrated implants (Fig. 18.3). These include using a small linear incision (without skin thinning) and using a single skin punch to access the skull (using a longer abutment).",
+   "vi": "Những kỹ thuật mới xâm lấn tối thiểu và bảo tồn mô mềm đã được phát triển nhằm giảm biến chứng của thiết bị tích hợp xương xuyên da (Hình 18.3 ), gồm dùng một đường rạch thẳng ngắn (không làm mỏng da) và dùng một lỗ bấm da duy nhất để tiếp cận xương sọ (với trụ neo dài hơn)."
+  },
+  {
+   "id": "s28",
+   "en": "Studies comparing these new techniques to traditional cutaneous techniques have found comparable or even lower rates of skin complications [41–44].",
+   "vi": "Các nghiên cứu so sánh những kỹ thuật mới này với kỹ thuật xử lý da truyền thống cho thấy tỷ lệ biến chứng da tương đương hoặc thậm chí thấp hơn [ 41 – 44 ]."
+  },
+  {
+   "id": "s29",
+   "en": "These techniques are becoming increasingly popular because they are associated with significantly reduced operative time, decreased healing time, and increased cost-effectiveness [30, 41, 42, 45, 46].",
+   "vi": "Những kỹ thuật này ngày càng phổ biến vì rút ngắn đáng kể thời gian mổ, giảm thời gian liền thương và tăng hiệu quả chi phí [ 30 , 41 , 42 , 45 , 46 ]."
+  },
+  {
+   "id": "s30",
+   "en": "Despite the relatively low complications rate associated with osseointegrated implants, the costs of these complications should be taken into account when considering treatment options for patients with hearing loss [47].",
+   "vi": "Dù tỷ lệ biến chứng của thiết bị tích hợp xương tương đối thấp, vẫn cần tính đến chi phí của các biến chứng này khi cân nhắc phương án điều trị cho bệnh nhân nghe kém [ 47 ]."
+  },
+  {
+   "id": "s31",
+   "en": "One disadvantage of any metallic implant is interference with subsequent radiologic studies.",
+   "vi": "Một nhược điểm của mọi thiết bị cấy bằng kim loại là gây nhiễu cho các thăm dò hình ảnh sau này."
+  },
+  {
+   "id": "s32",
+   "en": "Although the Baha abutment causes some scatter artifact on CT, the implant is typically located out of the plane of axial and coronal slices through key temporal bone structures.",
+   "vi": "Tuy trụ neo Baha gây một ít nhiễu ảnh tán xạ trên CT, thiết bị thường nằm ngoài mặt phẳng của các lát cắt ngang và đứng ngang qua những cấu trúc quan trọng của xương thái dương."
+  },
+  {
+   "id": "s33",
+   "en": "Fortunately, pure titanium produces relatively little degradation of images on MRI, and the presence of a Baha Connect implant without its external processor is not a contraindication for MRI [48].",
+   "vi": "May mắn là titan nguyên chất gây suy giảm chất lượng ảnh MRI tương đối ít, và việc mang thiết bị cấy Baha Connect mà không có bộ xử lý bên ngoài không phải là chống chỉ định chụp MRI [ 48 ]."
+  },
+  {
+   "id": "s34",
+   "en": "However, transcutaneous devices that contain an implanted magnet can be problematic for patients needing an MRI, and manufacturer guidelines should be consulted when this situation is encountered.",
+   "vi": "Tuy nhiên, các thiết bị qua da có chứa nam châm cấy trong có thể gây khó khăn cho bệnh nhân cần chụp MRI, và nên tham khảo hướng dẫn của nhà sản xuất khi gặp tình huống này."
+  },
+  {
+   "id": "s35",
+   "en": "Consideration should also be given when using such a device in a patient who may need future MRIs, particularly in the setting of cholesteatoma [49].",
+   "vi": "Cũng cần cân nhắc khi dùng loại thiết bị này ở bệnh nhân có thể phải chụp MRI trong tương lai, nhất là trong bệnh cảnh cholesteatoma [ 49 ]."
+  },
+  {
+   "id": "s36",
+   "en": "<b>Fig. 18.3</b> Minimally invasive operative technique for placement of Baha Connect.",
+   "vi": "<b>Hình 18.3</b> Kỹ thuật mổ xâm lấn tối thiểu để đặt Baha Connect."
+  },
+  {
+   "id": "s37",
+   "en": "(<b>a</b>) Implant site is chosen 50–55 mm posterior to the ear canal aligned to the top of the pinna.",
+   "vi": "( <b>a</b> ) Vị trí cấy được chọn cách ống tai 50–55 mm về phía sau, ngang mức đỉnh vành tai."
+  },
+  {
+   "id": "s38",
+   "en": "(<b>b</b>) A 20–30 mm incision is planned 10 mm anterior to the abutment site.",
+   "vi": "( <b>b</b> ) Dự kiến một đường rạch 20–30 mm, cách vị trí trụ neo 10 mm về phía trước."
+  },
+  {
+   "id": "s39",
+   "en": "(<b>c</b>) Soft tissue thickness is measured with a needle.",
+   "vi": "( <b>c</b> ) Đo độ dày mô mềm bằng kim."
+  },
+  {
+   "id": "s40",
+   "en": "(<b>d</b>) Appropriate abutment size is chosen.",
+   "vi": "( <b>d</b> ) Chọn cỡ trụ neo phù hợp."
+  },
+  {
+   "id": "s41",
+   "en": "(<b>e</b>) Incision to periosteum is made.",
+   "vi": "( <b>e</b> ) Rạch tới màng xương."
+  },
+  {
+   "id": "s42",
+   "en": "(<b>f</b>) Implant placement 10 mm posterior to incision is identified with a cross-shaped incision made in the periosteum and elevated off bone.",
+   "vi": "( <b>f</b> ) Xác định vị trí đặt thiết bị cách đường rạch 10 mm về phía sau bằng một đường rạch hình chữ thập trên màng xương rồi bóc màng xương khỏi xương."
+  },
+  {
+   "id": "s43",
+   "en": "(<b>g</b>) A 3–4 mm hole is drilled into the bone.",
+   "vi": "( <b>g</b> ) Khoan một lỗ 3–4 mm vào xương."
+  },
+  {
+   "id": "s44",
+   "en": "(<b>h</b>) Countersink creates recessed surface for implant placement.",
+   "vi": "( <b>h</b> ) Mũi khoan loe tạo mặt lõm để đặt thiết bị."
+  },
+  {
+   "id": "s45",
+   "en": "(<b>i</b>) Titanium implant with abutment is drilled into the bone.",
+   "vi": "( <b>i</b> ) Vặn thiết bị cấy titan kèm trụ neo vào xương."
+  },
+  {
+   "id": "s46",
+   "en": "(<b>j</b>) Hole punch is made to create an opening for the abutment 10 mm posterior to the incision (sutured).",
+   "vi": "( <b>j</b> ) Bấm một lỗ để đưa trụ neo ra, cách đường rạch (đã khâu) 10 mm về phía sau."
+  },
+  {
+   "id": "s47",
+   "en": "(<b>k</b>) Flap is slipped around the abutment down to the bone.",
+   "vi": "( <b>k</b> ) Luồn vạt da quanh trụ neo và áp xuống xương."
+  },
+  {
+   "id": "s48",
+   "en": "(<b>l</b>) Healing cap is placed.",
+   "vi": "( <b>l</b> ) Đặt nắp liền thương."
+  },
+  {
+   "id": "s49",
+   "en": "(©Cochlear™ North America.",
+   "vi": "(©Cochlear™ North America."
+  },
+  {
+   "id": "s50",
+   "en": "Do not reproduce)",
+   "vi": "Do not reproduce)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "osseointegration",
+   "term": "osseointegration",
+   "pos": "noun",
+   "ipa": "/ˌɒsioʊˌɪntɪˈɡreɪʃən/",
+   "meaning_vi": "tích hợp xương",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Xương gắn chặt trực tiếp với bề mặt titan.",
+   "morphology": [
+    {
+     "part": "osseo-",
+     "type": "root",
+     "meaning_vi": "xương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "osseointegration",
+     "vi_surface": "tích hợp xương"
+    },
+    {
+     "sentence_id": "s6",
+     "surface": "osseointegration",
+     "vi_surface": "tích hợp xương"
+    },
+    {
+     "sentence_id": "s12",
+     "surface": "Osseointegration",
+     "vi_surface": "tích hợp xương"
+    }
+   ]
+  },
+  {
+   "id": "temporal-bone",
+   "term": "temporal bone",
+   "pos": "noun phrase",
+   "ipa": "/ˈtɛmpərəl boʊn/",
+   "meaning_vi": "xương thái dương",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Xương ở hai bên nền sọ, chứa tai giữa và tai trong.",
+   "morphology": [
+    {
+     "part": "tempor-",
+     "type": "root",
+     "meaning_vi": "thái dương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "temporal bones",
+     "vi_surface": "xương thái dương"
+    },
+    {
+     "sentence_id": "s6",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    },
+    {
+     "sentence_id": "s8",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    }
+   ]
+  },
+  {
+   "id": "bone-conduction",
+   "term": "bone conduction",
+   "pos": "noun phrase",
+   "ipa": "/boʊn kənˈdʌkʃən/",
+   "meaning_vi": "dẫn truyền xương",
+   "category": "physiology",
+   "level": 1,
+   "definition_vi": "Âm truyền qua xương sọ thẳng vào ốc tai.",
+   "abbreviation": "BC",
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "bone conduction"
+    }
+   ]
+  },
+  {
+   "id": "abutment",
+   "term": "abutment",
+   "pos": "noun",
+   "ipa": "/əˈbʌtmənt/",
+   "meaning_vi": "trụ neo",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Trụ titan xuyên da nối vít cấy với bộ xử lý âm.",
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "abutment",
+     "vi_surface": "trụ neo"
+    },
+    {
+     "sentence_id": "s8",
+     "surface": "abutment",
+     "vi_surface": "trụ neo"
+    },
+    {
+     "sentence_id": "s16",
+     "surface": "abutment",
+     "vi_surface": "trụ neo"
+    }
+   ]
+  },
+  {
+   "id": "percutaneous",
+   "term": "percutaneous",
+   "pos": "adjective",
+   "ipa": "/ˌpɜːrkjuːˈteɪniəs/",
+   "meaning_vi": "xuyên da",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Có trụ nối xuyên qua da.",
+   "morphology": [
+    {
+     "part": "per-",
+     "type": "prefix",
+     "meaning_vi": "xuyên"
+    },
+    {
+     "part": "cutane-",
+     "type": "root",
+     "meaning_vi": "da"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "percutaneous",
+     "vi_surface": "xuyên da"
+    },
+    {
+     "sentence_id": "s16",
+     "surface": "percutaneous",
+     "vi_surface": "xuyên da"
+    },
+    {
+     "sentence_id": "s27",
+     "surface": "percutaneous",
+     "vi_surface": "xuyên da"
+    }
+   ]
+  },
+  {
+   "id": "compliance",
+   "term": "compliance",
+   "pos": "noun",
+   "ipa": "/kəmˈplaɪəns/",
+   "meaning_vi": "độ thông thuận",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Mức dễ dịch chuyển của hệ màng nhĩ – xương con khi có áp lực.",
+   "occurrences": [
+    {
+     "sentence_id": "s17",
+     "surface": "compliance"
+    },
+    {
+     "sentence_id": "s25",
+     "surface": "compliance"
+    }
+   ]
+  },
+  {
+   "id": "syndromic",
+   "term": "syndromic",
+   "pos": "adjective",
+   "ipa": "/sɪnˈdroʊmɪk/",
+   "meaning_vi": "hội chứng",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Nghe kém kèm bất thường ở cơ quan khác.",
+   "occurrences": [
+    {
+     "sentence_id": "s20",
+     "surface": "syndromic",
+     "vi_surface": "hội chứng"
+    }
+   ]
+  },
+  {
+   "id": "hyperbaric-oxygen-therapy",
+   "term": "hyperbaric oxygen therapy",
+   "pos": "noun phrase",
+   "ipa": "/ˌhaɪpərˈbærɪk ˈɒksɪdʒən ˈθɛrəpi/",
+   "meaning_vi": "liệu pháp oxy cao áp",
+   "category": "procedure",
+   "level": 2,
+   "definition_vi": "Thở oxy trong buồng áp suất cao.",
+   "morphology": [
+    {
+     "part": "hyper-",
+     "type": "prefix",
+     "meaning_vi": "trên"
+    },
+    {
+     "part": "bar-",
+     "type": "root",
+     "meaning_vi": "áp suất"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s22",
+     "surface": "hyperbaric oxygen therapy",
+     "vi_surface": "liệu pháp oxy cao áp"
+    }
+   ]
+  },
+  {
+   "id": "osteoradionecrosis",
+   "term": "osteoradionecrosis",
+   "pos": "noun",
+   "ipa": "/ˌɒstioʊˌreɪdioʊnəˈkroʊsɪs/",
+   "meaning_vi": "hoại tử xương do tia xạ",
+   "category": "disease",
+   "level": 3,
+   "definition_vi": "Xương chết sau xạ trị.",
+   "morphology": [
+    {
+     "part": "osteo-",
+     "type": "root",
+     "meaning_vi": "xương"
+    },
+    {
+     "part": "radio-",
+     "type": "root",
+     "meaning_vi": "tia xạ"
+    },
+    {
+     "part": "necr-",
+     "type": "root",
+     "meaning_vi": "chết"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s22",
+     "surface": "osteoradionecrosis",
+     "vi_surface": "hoại tử xương do tia xạ"
+    }
+   ]
+  },
+  {
+   "id": "abscess",
+   "term": "abscess",
+   "pos": "noun",
+   "ipa": "/ˈæbsɛs/",
+   "meaning_vi": "áp xe",
+   "category": "disease",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s26",
+     "surface": "abscess",
+     "vi_surface": "áp xe"
+    }
+   ]
+  },
+  {
+   "id": "transcutaneous",
+   "term": "transcutaneous",
+   "pos": "adjective",
+   "ipa": "/ˌtrænskjuːˈteɪniəs/",
+   "meaning_vi": "qua da",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Truyền tín hiệu qua da nguyên vẹn, không có trụ.",
+   "morphology": [
+    {
+     "part": "trans-",
+     "type": "prefix",
+     "meaning_vi": "qua"
+    },
+    {
+     "part": "cutane-",
+     "type": "root",
+     "meaning_vi": "da"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s34",
+     "surface": "transcutaneous",
+     "vi_surface": "qua da"
+    }
+   ]
+  },
+  {
+   "id": "cholesteatoma",
+   "term": "cholesteatoma",
+   "pos": "noun",
+   "ipa": "/koʊˌlɛstiəˈtoʊmə/",
+   "meaning_vi": "cholesteatoma",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Khối biểu mô sừng hóa phát triển trong tai giữa, phá hủy xương.",
+   "morphology": [
+    {
+     "part": "chole-",
+     "type": "root",
+     "meaning_vi": "mật"
+    },
+    {
+     "part": "steat-",
+     "type": "root",
+     "meaning_vi": "mỡ"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s35",
+     "surface": "cholesteatoma",
+     "vi_surface": "cholesteatoma"
+    }
+   ]
+  }
+ ]
+}

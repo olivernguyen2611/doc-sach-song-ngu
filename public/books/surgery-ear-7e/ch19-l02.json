@@ -1,0 +1,1032 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch19",
+ "lesson_id": "ch19-l02",
+ "title_en": "Imaging Evaluation",
+ "title_vi": "Đánh giá hình ảnh",
+ "specialty": "ent",
+ "source": {
+  "pages": "272-274"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "272"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "page_marker",
+   "page": "273"
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "figure",
+   "image": "images/ch19-l02-fig1.webp",
+   "alt_vi": "Hình 19.2 Bất sản dây thần kinh ốc tai. Ảnh MRI T2 cắt ngang ( a ), kèm các ảnh cạnh dọc cho thấy không có dây thần kinh",
+   "caption_sentence_ids": [
+    "s28",
+    "s29"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "page_marker",
+   "page": "274"
+  },
+  {
+   "id": "b9",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s30"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s37",
+    "s38"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s44",
+    "s45"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s46",
+    "s47"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s48",
+    "s49",
+    "s50"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Imaging Evaluation",
+   "vi": "Đánh giá hình ảnh"
+  },
+  {
+   "id": "s2",
+   "en": "Imaging is obtained to evaluate for cochleovestibular anomalies, presence of a cochlear nerve, and retrocochlear pathology.",
+   "vi": "Chụp hình ảnh nhằm đánh giá dị dạng ốc tai – tiền đình, sự hiện diện của dây thần kinh ốc tai và bệnh lý sau ốc tai."
+  },
+  {
+   "id": "s3",
+   "en": "Anomalies (some of which may preclude CI) can occur in 35–40% of pediatric cochlear implant candidates and are bilateral in 65% of patients [21, 31].",
+   "vi": "Dị dạng (một số có thể là chống chỉ định cấy ốc tai điện tử) gặp ở 35–40% trẻ là ứng viên cấy ốc tai điện tử và ở hai bên trong 65% trường hợp [ 21 , 31 ]."
+  },
+  {
+   "id": "s4",
+   "en": "Imaging studies also enable the surgeon to identify anatomical variations that may complicate surgery, including facial nerve anomalies or luminal obstruction.",
+   "vi": "Thăm dò hình ảnh cũng giúp phẫu thuật viên nhận ra những biến thể giải phẫu có thể gây khó khăn cho phẫu thuật, như dị dạng dây thần kinh mặt hoặc tắc lòng ốc tai."
+  },
+  {
+   "id": "s5",
+   "en": "It is estimated that 15% of pediatric patients with cochleovestibular anomalies have anomalous facial nerve anatomy, which may impede a traditional facial recess approach [32, 33].",
+   "vi": "Ước tính 15% trẻ có dị dạng ốc tai – tiền đình có giải phẫu dây thần kinh mặt bất thường, có thể cản trở đường vào qua ngách mặt kinh điển [ 32 , 33 ]."
+  },
+  {
+   "id": "s6",
+   "en": "Vascular anatomy can also be assessed: in one study, an anteriorly positioned sigmoid sinus prevented adequate facial recess exposure in 1.6% of patients [34].",
+   "vi": "Giải phẫu mạch máu cũng cần được đánh giá: trong một nghiên cứu, xoang sigma nằm ra trước khiến không bộc lộ đủ ngách mặt ở 1,6% bệnh nhân [ 34 ]."
+  },
+  {
+   "id": "s7",
+   "en": "In addition, a high-riding jugular bulb or a diverticulum can make access to the round window difficult, while, an aberrant or dehiscent carotid artery may complicate drill-out procedures.",
+   "vi": "Ngoài ra, vịnh cảnh lên cao hoặc túi thừa có thể làm việc tiếp cận cửa sổ tròn khó khăn, trong khi động mạch cảnh lạc chỗ hoặc hở có thể gây khó cho các thủ thuật khoan mở."
+  },
+  {
+   "id": "s8",
+   "en": "Imaging also identifies patients with incomplete partition type III or enlarged vestibular or cochlear aqueducts, all of which may lead to an increased risk of a CSF gusher [35, 36].",
+   "vi": "Hình ảnh cũng giúp phát hiện bệnh nhân có vách ngăn không hoàn toàn type III hoặc cống tiền đình, cống ốc tai giãn rộng, tất cả đều làm tăng nguy cơ phụt dịch não tủy [ 35 , 36 ]."
+  },
+  {
+   "id": "s9",
+   "en": "While cochleovestibular anomalies will be discussed in another chapter, most pediatric patients with anomalies may successfully undergo CI, with the exception of those patients with complete cochlear and labyrinthine aplasia.",
+   "vi": "Tuy dị dạng ốc tai – tiền đình sẽ được bàn ở chương khác, phần lớn trẻ có dị dạng vẫn có thể cấy ốc tai điện tử thành công, trừ những trường hợp bất sản hoàn toàn ốc tai và mê nhĩ."
+  },
+  {
+   "id": "s10",
+   "en": "Even some patients with radiographically absent eighth nerves have obtained open set speech recognition following CI [21].",
+   "vi": "Ngay cả một số bệnh nhân không thấy dây thần kinh VIII trên phim vẫn đạt được khả năng nhận biết lời nói trong bộ từ mở sau cấy ốc tai điện tử [ 21 ]."
+  },
+  {
+   "id": "s11",
+   "en": "Preoperative imaging can also direct the surgeon to select the best side when a unilateral implant is planned or to confirm the feasibility of bilateral CI.",
+   "vi": "Hình ảnh trước mổ cũng giúp phẫu thuật viên chọn bên tốt nhất khi dự kiến cấy một bên, hoặc khẳng định khả năng cấy hai bên."
+  },
+  {
+   "id": "s12",
+   "en": "Such pathology includes cochlear luminal obstruction, which most commonly occurs from post-meningitis labyrinthitis ossificans but can also be seen after suppurative labyrinthitis secondary to cholesteatoma, otitis media, viral infections, septicemia, rubella, and mumps.",
+   "vi": "Các bệnh lý cần lưu ý gồm tắc lòng ốc tai, hay gặp nhất do cốt hóa mê nhĩ sau viêm màng não, nhưng cũng có thể gặp sau viêm mê nhĩ mủ do cholesteatoma, viêm tai giữa, nhiễm virus, nhiễm khuẩn huyết, rubella và quai bị."
+  },
+  {
+   "id": "s13",
+   "en": "Labyrinthitis ossificans is most commonly bilateral, but the severity can be asymmetric.",
+   "vi": "Cốt hóa mê nhĩ thường ở hai bên, nhưng mức độ có thể không đối xứng."
+  },
+  {
+   "id": "s14",
+   "en": "This pathology can be identified on imaging, and though variable, the cochlear obstruction typically begins in the basal turn and progresses toward the apex [31].",
+   "vi": "Bệnh lý này nhận ra được trên hình ảnh, và tuy thay đổi tùy trường hợp, tình trạng tắc ốc tai thường bắt đầu ở vòng đáy rồi tiến triển dần lên đỉnh [ 31 ]."
+  },
+  {
+   "id": "s15",
+   "en": "It is important to keep in mind that the onset is unpredictable, with ossification occurring anytime from weeks to years after the insult [37].",
+   "vi": "Cần nhớ rằng thời điểm khởi phát không dự đoán được, quá trình cốt hóa có thể xảy ra bất kỳ lúc nào từ vài tuần tới vài năm sau tổn thương ban đầu [ 37 ]."
+  },
+  {
+   "id": "s16",
+   "en": "Fibrosis occurs first, prior to mineralization, and both are visualized as a loss of normal T2-hyperintensity on magnetic resonance (MR) imaging.",
+   "vi": "Xơ hóa xuất hiện trước, rồi mới tới khoáng hóa, và cả hai đều biểu hiện trên cộng hưởng từ (MR) bằng mất tín hiệu tăng trên T2 bình thường."
+  },
+  {
+   "id": "s17",
+   "en": "Computed tomography (CT) imaging can provide additional value as it may help differentiate between fibrosis or mineralization [31].",
+   "vi": "Chụp cắt lớp vi tính (CT) có thêm giá trị vì có thể giúp phân biệt xơ hóa với khoáng hóa [ 31 ]."
+  },
+  {
+   "id": "s18",
+   "en": "Other causes of luminal obstruction include osseous dysplasias (e.g., Paget disease) or sequelae from temporal bone fracture [21].",
+   "vi": "Các nguyên nhân khác gây tắc lòng ốc tai gồm loạn sản xương (như bệnh Paget) hoặc di chứng vỡ xương thái dương [ 21 ]."
+  },
+  {
+   "id": "s19",
+   "en": "While MRI is more sensitive in identifying labyrinthitis ossificans and inner ear soft tissue anomalies as compared to CT, no benefit has been shown demonstrating a difference in imaging studies in predicting abnormal inner ear anatomy [38].",
+   "vi": "Tuy MRI nhạy hơn CT trong phát hiện cốt hóa mê nhĩ và dị dạng mô mềm tai trong, chưa có bằng chứng cho thấy loại thăm dò nào ưu thế hơn trong dự đoán giải phẫu tai trong bất thường [ 38 ]."
+  },
+  {
+   "id": "s20",
+   "en": "Lastly, MRI can determine the presence of a cochlear nerve.",
+   "vi": "Cuối cùng, MRI giúp xác định có dây thần kinh ốc tai hay không."
+  },
+  {
+   "id": "s21",
+   "en": "Considered to be one of the more common etiologies for pediatric SNHL, one study found that an absent or deficient cochlear nerve was present in 18% of patients with SNHL (Fig. 19.2) [39].",
+   "vi": "Được coi là một trong những nguyên nhân hay gặp hơn của nghe kém tiếp nhận ở trẻ em, một nghiên cứu ghi nhận không có hoặc thiểu sản dây thần kinh ốc tai ở 18% bệnh nhân nghe kém tiếp nhận (Hình 19.2 ) [ 39 ]."
+  },
+  {
+   "id": "s22",
+   "en": "However, there are reports of patients with absent cochlear nerves who benefited from CI, presumably due to cochlear nerve fibers traveling with vestibular nerve fibers [40–43].",
+   "vi": "Tuy nhiên, đã có báo cáo về những bệnh nhân không có dây thần kinh ốc tai mà vẫn hưởng lợi từ cấy ốc tai điện tử, có lẽ do các sợi thần kinh ốc tai đi cùng các sợi thần kinh tiền đình [ 40 – 43 ]."
+  },
+  {
+   "id": "s23",
+   "en": "Kutz and colleagues reported on seven patients with imaging suggestive of cochlear nerve absence, all of whom underwent CI [41].",
+   "vi": "Kutz và cộng sự báo cáo bảy bệnh nhân có hình ảnh gợi ý không có dây thần kinh ốc tai, tất cả đều được cấy ốc tai điện tử [ 41 ]."
+  },
+  {
+   "id": "s24",
+   "en": "Six children developed speech detection or pattern reception, while one developed closed-set speech recognition [41].",
+   "vi": "Sáu trẻ phát triển được khả năng phát hiện lời nói hoặc nhận ra khuôn mẫu âm, một trẻ đạt được nhận biết lời nói trong bộ từ đóng [ 41 ]."
+  },
+  {
+   "id": "s25",
+   "en": "With two patients demonstrating deficient cochlear nerves on imaging, both of which were implanted and both of which developed closedset word recognition, the authors concluded that patients with at least a deficient cochlear nerve may develop some speech recognition, but not to the level of those children with normal cochlear nerves [41].",
+   "vi": "Với hai bệnh nhân có hình ảnh thiểu sản dây thần kinh ốc tai, cả hai đều được cấy và đều đạt được nhận biết từ trong bộ đóng, các tác giả kết luận rằng bệnh nhân ít nhất còn thiểu sản dây thần kinh ốc tai vẫn có thể đạt được một mức nhận biết lời nói nào đó, nhưng không bằng trẻ có dây thần kinh ốc tai bình thường [ 41 ]."
+  },
+  {
+   "id": "s26",
+   "en": "In another study, Birman and colleagues identified 50 pediatric CI recipients, 27 of which had a developmental delay, who had either an absent or dysplastic/hypoplastic cochlear nerve, the latter of which was defined as when the cochlear nerve is smaller than the facial nerve in the midportion of the internal auditory canal [28].",
+   "vi": "Trong một nghiên cứu khác, Birman và cộng sự xác định 50 trẻ được cấy ốc tai điện tử, trong đó 27 trẻ chậm phát triển, có dây thần kinh ốc tai không có hoặc loạn sản/thiểu sản, loại sau được định nghĩa là khi dây thần kinh ốc tai nhỏ hơn dây thần kinh mặt ở đoạn giữa ống tai trong [ 28 ]."
+  },
+  {
+   "id": "s27",
+   "en": "Utilizing Categories of Auditory Performance (CAP), 89% of dysplastic cochlear nerves and 47% of aplastic nerves achieved CAP scores of 5–7, representing some verbal understanding [28].",
+   "vi": "Dùng thang Các mức Hoạt động Thính giác (CAP), 89% trường hợp dây thần kinh ốc tai loạn sản và 47% trường hợp bất sản đạt điểm CAP 5–7, tức là có hiểu được lời nói ở mức nào đó [ 28 ]."
+  },
+  {
+   "id": "s28",
+   "en": "<b>Fig. 19.2</b> Cochlear nerve aplasia.",
+   "vi": "<b>Hình 19.2</b> Bất sản dây thần kinh ốc tai."
+  },
+  {
+   "id": "s29",
+   "en": "Axial T2 MRI (<b>a</b>), with parasagittal images demonstrating absence of the cochlear nerve in the left ear (<b>b</b>), with presence of the cochlear nerve in the right ear (<b>c</b>) (arrow)",
+   "vi": "Ảnh MRI T2 cắt ngang ( <b>a</b> ), kèm các ảnh cạnh dọc cho thấy không có dây thần kinh ốc tai ở tai trái ( <b>b</b> ), trong khi tai phải có dây thần kinh ốc tai ( <b>c</b> ) (mũi tên)"
+  },
+  {
+   "id": "s30",
+   "en": "Candidacy Guidelines",
+   "vi": "Hướng dẫn tiêu chuẩn chỉ định"
+  },
+  {
+   "id": "s31",
+   "en": "With respect to bilateral SNHL, CI was first approved in children in 1990 as young as 24 months of age.",
+   "vi": "Với nghe kém tiếp nhận hai bên, cấy ốc tai điện tử lần đầu được chấp thuận ở trẻ từ 24 tháng tuổi vào năm 1990."
+  },
+  {
+   "id": "s32",
+   "en": "This approval was lowered to 9 months of age in 2020, when the FDA labeled the Nucleus Cochlear Implant System (Cochlear Americas, Sydney, Australia), and then 7 months of age in 2025, when the FDA approved the SYNCHRONY Cochlear Implant System (MED-EL, Innsbruck, Austria) of January 1, 2026, FDA-approved device labeling for pediatric CI is manufacturer-dependent.",
+   "vi": "Mốc này hạ xuống 9 tháng tuổi năm 2020 khi FDA cấp nhãn cho Hệ thống Nucleus Cochlear Implant (Cochlear Americas, Sydney, Úc), rồi xuống 7 tháng tuổi năm 2025 khi FDA chấp thuận Hệ thống SYNCHRONY Cochlear Implant (MED-EL, Innsbruck, Áo). Tính đến ngày 1 tháng 1 năm 2026, nhãn thiết bị được FDA chấp thuận cho cấy ốc tai điện tử ở trẻ em tùy thuộc từng nhà sản xuất."
+  },
+  {
+   "id": "s33",
+   "en": "For Advanced Bionics and the HiResolution Ultra 3D implant, children should have a profound bilateral hearing loss greater than 90 dB HL.",
+   "vi": "Với Advanced Bionics và thiết bị HiResolution Ultra 3D, trẻ phải nghe kém hai bên mức sâu trên 90 dB HL."
+  },
+  {
+   "id": "s34",
+   "en": "For Cochlear Americas and their Cochlear Nucleus Cochlear Implant System, children older than two years of age must demonstrate bilateral severe to profound SNHL, with profound bilateral loss for children 9-24 months of age.",
+   "vi": "Với Cochlear Americas và Hệ thống Cochlear Nucleus, trẻ trên hai tuổi phải nghe kém tiếp nhận hai bên mức nặng đến sâu, còn trẻ 9–24 tháng tuổi phải nghe kém hai bên mức sâu."
+  },
+  {
+   "id": "s35",
+   "en": "Cochlear Americas’ labeling for aided word recognition is limited to ≤30% words correct.",
+   "vi": "Nhãn của Cochlear Americas giới hạn khả năng nhận biết từ khi trợ thính ở mức ≤30% từ đúng."
+  },
+  {
+   "id": "s36",
+   "en": "As for candidates choosing the MED-EL (Innsbruck, Austria) SYNCHRONY cochlear implant system, their device insert defines pediatric candidacy in children aged 7 months and older with bilateral, severe to profound SNHL in the low frequencies, while children 12 months to 5 years and 11 months of age can have bilateral, mild to profound SNHL in the low frequencies.",
+   "vi": "Với ứng viên chọn hệ thống SYNCHRONY của MED-EL (Innsbruck, Áo), tờ hướng dẫn định nghĩa tiêu chuẩn ở trẻ từ 7 tháng tuổi trở lên với nghe kém tiếp nhận hai bên mức nặng đến sâu ở tần số thấp, còn trẻ từ 12 tháng đến 5 tuổi 11 tháng có thể nghe kém tiếp nhận hai bên mức nhẹ đến sâu ở tần số thấp."
+  },
+  {
+   "id": "s37",
+   "en": "However, despite recent changes to pediatric CI candidacy, many believe the criteria are still too strict.",
+   "vi": "Tuy nhiên, dù tiêu chuẩn chỉ định cấy ốc tai điện tử ở trẻ em gần đây đã thay đổi, nhiều người vẫn cho rằng tiêu chuẩn còn quá chặt."
+  },
+  {
+   "id": "s38",
+   "en": "Park et al. note that recently lowering the age requirement does not adhere to Joint Committee on Infant Hearing (JCIH) standards, additionally highlighting that the adult audiometric criteria for CI are not as restrictive as in children [44].",
+   "vi": "Park và cộng sự lưu ý rằng việc hạ mốc tuổi gần đây vẫn chưa phù hợp với chuẩn của Ủy ban Liên tịch về Thính giác Trẻ sơ sinh (JCIH), đồng thời nhấn mạnh tiêu chuẩn thính lực ở người lớn không khắt khe như ở trẻ em [ 44 ]."
+  },
+  {
+   "id": "s39",
+   "en": "In assessing a group of children with better audiometric and speech recognition performance than delineated by relatively recent FDA criteria, Carlson et al. conducted a retrospective review of pediatric patients who underwent CI surgery between 2 and 17 years of age and had better than 70 dB HL pure-tone average (PTA) in the ipsilateral ear.",
+   "vi": "Khi đánh giá một nhóm trẻ có thính lực và khả năng nhận biết lời nói tốt hơn mức quy định trong tiêu chuẩn tương đối mới của FDA, Carlson và cộng sự hồi cứu những bệnh nhi được mổ cấy ốc tai điện tử trong độ tuổi 2–17 và có trung bình đơn âm (pure-tone average – PTA) tai cùng bên tốt hơn 70 dB HL."
+  },
+  {
+   "id": "s40",
+   "en": "This study also included children under 24 months in age with 90 dB HL PTA, and in both groups, age-appropriate sentence and/or word recognition scores greater than 30% in the bestaided condition [45].",
+   "vi": "Nghiên cứu cũng gồm trẻ dưới 24 tháng tuổi có PTA 90 dB HL; ở cả hai nhóm, điểm nhận biết câu và/hoặc từ phù hợp lứa tuổi trong điều kiện trợ thính tốt nhất đều trên 30% [ 45 ]."
+  },
+  {
+   "id": "s41",
+   "en": "Identifying 51 patients, at a mean follow-up of 17.1 months, speech recognition scores improved an average of 62.8 percentage points in the implanted ear and 39.9 percentage points in the bimodal condition, both of which were statistically significant improvements [45].",
+   "vi": "Trên 51 bệnh nhân, sau thời gian theo dõi trung bình 17,1 tháng, điểm nhận biết lời nói cải thiện trung bình 62,8 điểm phần trăm ở tai được cấy và 39,9 điểm phần trăm ở điều kiện hai phương thức, cả hai đều có ý nghĩa thống kê [ 45 ]."
+  },
+  {
+   "id": "s42",
+   "en": "Furthermore, in patients who could not participate in speech perception testing before CI, language development questionnaires were used to demonstrate an average of a 26.5 percentage point improvement after CI, which also was statistically significant [45].",
+   "vi": "Hơn nữa, ở những bệnh nhân không thể làm được trắc nghiệm nhận thức lời nói trước khi cấy, bộ câu hỏi phát triển ngôn ngữ cho thấy cải thiện trung bình 26,5 điểm phần trăm sau cấy, cũng có ý nghĩa thống kê [ 45 ]."
+  },
+  {
+   "id": "s43",
+   "en": "Based on these findings, the authors concluded that pediatric CI criteria should be reassessed [45].",
+   "vi": "Dựa trên những kết quả này, các tác giả kết luận cần xem xét lại tiêu chuẩn cấy ốc tai điện tử ở trẻ em [ 45 ]."
+  },
+  {
+   "id": "s44",
+   "en": "In a different approach, Lovett and colleagues sought to determine the PTA associated with odds of 4:1 that patients with bilateral cochlear implants would have a better outcome than those patients with bilateral digital hearing aids.",
+   "vi": "Theo một hướng khác, Lovett và cộng sự tìm mức PTA tương ứng với tỷ lệ chênh 4:1 rằng bệnh nhân cấy ốc tai điện tử hai bên sẽ có kết quả tốt hơn bệnh nhân đeo máy trợ thính số hai bên."
+  },
+  {
+   "id": "s45",
+   "en": "They found that children with an unaided pure-tone average of 80 dB HL or poorer in both ears should be considered bilateral CI candidates [46].",
+   "vi": "Họ nhận thấy trẻ có trung bình đơn âm khi không trợ thính từ 80 dB HL trở lên ở cả hai tai nên được xem là ứng viên cấy ốc tai điện tử hai bên [ 46 ]."
+  },
+  {
+   "id": "s46",
+   "en": "Regardless of the device selected, one exception to the age criteria above is in children with deafness secondary to meningitis with imaging demonstrating cochlear ossification.",
+   "vi": "Dù chọn thiết bị nào, một ngoại lệ với tiêu chuẩn tuổi nêu trên là trẻ điếc sau viêm màng não mà hình ảnh cho thấy ốc tai đang cốt hóa."
+  },
+  {
+   "id": "s47",
+   "en": "In such cases, it is recommended to implant these children as soon as it is medically safe and logistically possible.",
+   "vi": "Trong những trường hợp này, khuyến cáo cấy ghép ngay khi tình trạng y khoa cho phép và điều kiện thực tế đáp ứng được."
+  },
+  {
+   "id": "s48",
+   "en": "Most recently, the FDA has approved both Med-El SYNCHRONY 2 and Cochlear Nucleus Implants for the treatment of unilateral hearing loss (UHL)/single-sided deafness (SSD) in patients 5 years and older.",
+   "vi": "Gần đây nhất, FDA đã chấp thuận cả Med-El SYNCHRONY 2 lẫn Cochlear Nucleus để điều trị nghe kém một bên (unilateral hearing loss – UHL)/điếc một bên (single-sided deafness – SSD) ở bệnh nhân từ 5 tuổi trở lên."
+  },
+  {
+   "id": "s49",
+   "en": "SSD is defined as profound SNHL in one ear with normal or mild SNHL in the contralateral ear.",
+   "vi": "Điếc một bên được định nghĩa là nghe kém tiếp nhận mức sâu ở một tai trong khi tai đối bên bình thường hoặc nghe kém tiếp nhận mức nhẹ."
+  },
+  {
+   "id": "s50",
+   "en": "Additionally, candidates must demonstrate aided speech perception test scores 5% on developmentally appropriate monosyllabic word lists in the ear to be implanted alone.",
+   "vi": "Ngoài ra, ứng viên phải có điểm trắc nghiệm nhận thức lời nói khi trợ thính ≤5% trên danh sách từ đơn âm tiết phù hợp lứa tuổi khi đo riêng tai dự kiến cấy."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "retrocochlear",
+   "term": "retrocochlear",
+   "pos": "adjective",
+   "ipa": "/ˌrɛtroʊˈkɒkliər/",
+   "meaning_vi": "sau ốc tai",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Thuộc dây VIII hoặc đường thính giác trung ương.",
+   "morphology": [
+    {
+     "part": "retro-",
+     "type": "prefix",
+     "meaning_vi": "sau"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "retrocochlear",
+     "vi_surface": "sau ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "cochlear-implant",
+   "term": "cochlear implant",
+   "pos": "noun phrase",
+   "ipa": "/ˈkoʊkliər ˈɪmplænt/",
+   "meaning_vi": "ốc tai điện tử",
+   "category": "instrument",
+   "level": 1,
+   "abbreviation": "CI",
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "cochlear implant",
+     "vi_surface": "ốc tai điện tử"
+    },
+    {
+     "sentence_id": "s32",
+     "surface": "Cochlear Implant",
+     "vi_surface": "ốc tai điện tử"
+    },
+    {
+     "sentence_id": "s44",
+     "surface": "cochlear implants",
+     "vi_surface": "ốc tai điện tử"
+    }
+   ]
+  },
+  {
+   "id": "facial-nerve",
+   "term": "facial nerve",
+   "pos": "noun phrase",
+   "ipa": "/ˈfeɪʃəl nɜːrv/",
+   "meaning_vi": "dây thần kinh mặt",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "CN VII",
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    },
+    {
+     "sentence_id": "s5",
+     "surface": "facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    },
+    {
+     "sentence_id": "s26",
+     "surface": "facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    }
+   ]
+  },
+  {
+   "id": "anomaly",
+   "term": "anomaly",
+   "pos": "noun",
+   "ipa": "/əˈnɑːməli/",
+   "meaning_vi": "dị tật",
+   "category": "disease",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "anomalies"
+    },
+    {
+     "sentence_id": "s5",
+     "surface": "anomalies",
+     "vi_surface": "bất thường"
+    },
+    {
+     "sentence_id": "s19",
+     "surface": "anomalies",
+     "vi_surface": "bất thường"
+    }
+   ]
+  },
+  {
+   "id": "facial-recess",
+   "term": "facial recess",
+   "pos": "noun phrase",
+   "ipa": "/ˈfeɪʃəl ˈriːsɛs/",
+   "meaning_vi": "ngách mặt",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Khoang giữa dây VII đoạn chũm và thừng nhĩ, đường vào hòm nhĩ từ chũm.",
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "facial recess",
+     "vi_surface": "ngách mặt"
+    },
+    {
+     "sentence_id": "s6",
+     "surface": "facial recess",
+     "vi_surface": "ngách mặt"
+    }
+   ]
+  },
+  {
+   "id": "sigmoid-sinus",
+   "term": "sigmoid sinus",
+   "pos": "noun phrase",
+   "ipa": "/ˈsɪɡmɔɪd ˈsaɪnəs/",
+   "meaning_vi": "xoang sigma",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Xoang tĩnh mạch hình chữ S sau xương chũm.",
+   "morphology": [
+    {
+     "part": "sigm-",
+     "type": "root",
+     "meaning_vi": "chữ S"
+    },
+    {
+     "part": "-oid",
+     "type": "suffix",
+     "meaning_vi": "giống"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "sigmoid sinus",
+     "vi_surface": "xoang sigma"
+    }
+   ]
+  },
+  {
+   "id": "jugular-bulb",
+   "term": "jugular bulb",
+   "pos": "noun phrase",
+   "ipa": "/ˈdʒʌɡjʊlər bʌlb/",
+   "meaning_vi": "hành tĩnh mạch cảnh",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Chỗ phình đầu tĩnh mạch cảnh trong, nằm dưới hòm nhĩ.",
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "jugular bulb"
+    }
+   ]
+  },
+  {
+   "id": "aberrant",
+   "term": "aberrant",
+   "pos": "adjective",
+   "ipa": "/æˈbɛrənt/",
+   "meaning_vi": "lạc chỗ",
+   "category": "academic",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "ab-",
+     "type": "prefix",
+     "meaning_vi": "rời xa"
+    },
+    {
+     "part": "err-",
+     "type": "root",
+     "meaning_vi": "đi lạc"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "aberrant",
+     "vi_surface": "lạc chỗ"
+    }
+   ]
+  },
+  {
+   "id": "cochlear-aqueduct",
+   "term": "cochlear aqueduct",
+   "pos": "noun phrase",
+   "ipa": "/ˈkɒkliər ˈækwɪdʌkt/",
+   "meaning_vi": "cống ốc tai",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Ống nối khoang ngoại dịch ốc tai với khoang dưới nhện.",
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "cochlear aqueducts",
+     "vi_surface": "cống ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "incomplete-partition",
+   "term": "incomplete partition",
+   "pos": "noun phrase",
+   "ipa": "/ˌɪnkəmˈpliːt pɑːrˈtɪʃən/",
+   "meaning_vi": "phân vách không hoàn toàn",
+   "category": "disease",
+   "level": 3,
+   "abbreviation": "IP",
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "incomplete partition"
+    }
+   ]
+  },
+  {
+   "id": "gusher",
+   "term": "gusher",
+   "pos": "noun",
+   "ipa": "/ˈɡʌʃər/",
+   "meaning_vi": "phụt dịch não tủy",
+   "category": "sign",
+   "level": 3,
+   "definition_vi": "Dịch não tủy trào mạnh khi mở tai trong dị dạng.",
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "gusher",
+     "vi_surface": "phụt dịch não tủy"
+    }
+   ]
+  },
+  {
+   "id": "aplasia",
+   "term": "aplasia",
+   "pos": "noun",
+   "ipa": "/əˈpleɪʒə/",
+   "meaning_vi": "bất sản",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "a-",
+     "type": "prefix",
+     "meaning_vi": "không"
+    },
+    {
+     "part": "-plasia",
+     "type": "suffix",
+     "meaning_vi": "sự tạo thành"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "aplasia",
+     "vi_surface": "bất sản"
+    },
+    {
+     "sentence_id": "s28",
+     "surface": "aplasia",
+     "vi_surface": "Bất sản"
+    }
+   ]
+  },
+  {
+   "id": "labyrinthitis-ossificans",
+   "term": "labyrinthitis ossificans",
+   "pos": "noun phrase",
+   "ipa": "/ˌlæbərɪnˈθaɪtɪs ɒˈsɪfɪkænz/",
+   "meaning_vi": "cốt hóa mê nhĩ",
+   "category": "disease",
+   "level": 3,
+   "definition_vi": "Xương mới lấp lòng ốc tai sau viêm, hay gặp sau viêm màng não.",
+   "morphology": [
+    {
+     "part": "-itis",
+     "type": "suffix",
+     "meaning_vi": "viêm"
+    },
+    {
+     "part": "ossi-",
+     "type": "root",
+     "meaning_vi": "xương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "labyrinthitis ossificans",
+     "vi_surface": "cốt hóa mê nhĩ"
+    },
+    {
+     "sentence_id": "s13",
+     "surface": "Labyrinthitis ossificans",
+     "vi_surface": "Cốt hóa mê nhĩ"
+    },
+    {
+     "sentence_id": "s19",
+     "surface": "labyrinthitis ossificans",
+     "vi_surface": "cốt hóa mê nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "cholesteatoma",
+   "term": "cholesteatoma",
+   "pos": "noun",
+   "ipa": "/koʊˌlɛstiəˈtoʊmə/",
+   "meaning_vi": "cholesteatoma",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Khối biểu mô sừng hóa phát triển trong tai giữa, phá hủy xương.",
+   "morphology": [
+    {
+     "part": "chole-",
+     "type": "root",
+     "meaning_vi": "mật"
+    },
+    {
+     "part": "steat-",
+     "type": "root",
+     "meaning_vi": "mỡ"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "cholesteatoma",
+     "vi_surface": "cholesteatoma"
+    }
+   ]
+  },
+  {
+   "id": "ossification",
+   "term": "ossification",
+   "pos": "noun",
+   "ipa": "/ˌɑːsɪfɪˈkeɪʃən/",
+   "meaning_vi": "cốt hóa",
+   "category": "physiology",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "oss-",
+     "type": "root",
+     "meaning_vi": "xương"
+    },
+    {
+     "part": "-fication",
+     "type": "suffix",
+     "meaning_vi": "sự tạo thành"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s15",
+     "surface": "ossification",
+     "vi_surface": "cốt hóa"
+    },
+    {
+     "sentence_id": "s46",
+     "surface": "ossification",
+     "vi_surface": "cốt hóa"
+    }
+   ]
+  },
+  {
+   "id": "computed-tomography",
+   "term": "computed tomography",
+   "pos": "noun phrase",
+   "ipa": "/kəmˈpjuːtɪd təˈmɑːɡrəfi/",
+   "meaning_vi": "chụp cắt lớp vi tính",
+   "category": "investigation",
+   "level": 1,
+   "abbreviation": "CT",
+   "morphology": [
+    {
+     "part": "tomo-",
+     "type": "root",
+     "meaning_vi": "lát cắt"
+    },
+    {
+     "part": "-graphy",
+     "type": "suffix",
+     "meaning_vi": "ghi hình"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s17",
+     "surface": "Computed tomography",
+     "vi_surface": "Chụp cắt lớp vi tính"
+    }
+   ]
+  },
+  {
+   "id": "temporal-bone",
+   "term": "temporal bone",
+   "pos": "noun phrase",
+   "ipa": "/ˈtɛmpərəl boʊn/",
+   "meaning_vi": "xương thái dương",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Xương ở hai bên nền sọ, chứa tai giữa và tai trong.",
+   "morphology": [
+    {
+     "part": "tempor-",
+     "type": "root",
+     "meaning_vi": "thái dương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s18",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    }
+   ]
+  },
+  {
+   "id": "dysplasia",
+   "term": "dysplasia",
+   "pos": "noun",
+   "ipa": "/dɪsˈpleɪʒə/",
+   "meaning_vi": "loạn sản",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "dys-",
+     "type": "prefix",
+     "meaning_vi": "bất thường"
+    },
+    {
+     "part": "-plasia",
+     "type": "suffix",
+     "meaning_vi": "sự tạo thành"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s18",
+     "surface": "dysplasias",
+     "vi_surface": "loạn sản"
+    }
+   ]
+  },
+  {
+   "id": "internal-auditory-canal",
+   "term": "internal auditory canal",
+   "pos": "noun phrase",
+   "ipa": "/ɪnˈtɜːrnəl ˈɔːdɪtɔːri kəˈnæl/",
+   "meaning_vi": "ống tai trong",
+   "category": "anatomy",
+   "level": 2,
+   "abbreviation": "IAC",
+   "occurrences": [
+    {
+     "sentence_id": "s26",
+     "surface": "internal auditory canal",
+     "vi_surface": "ống tai trong"
+    }
+   ]
+  },
+  {
+   "id": "cochlear-nucleus",
+   "term": "cochlear nucleus",
+   "pos": "noun phrase",
+   "ipa": "/ˈkɒkliər ˈnjuːkliəs/",
+   "meaning_vi": "nhân ốc tai",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Trạm đầu tiên của đường thính giác ở thân não.",
+   "occurrences": [
+    {
+     "sentence_id": "s34",
+     "surface": "Cochlear Nucleus"
+    },
+    {
+     "sentence_id": "s48",
+     "surface": "Cochlear Nucleus"
+    }
+   ]
+  },
+  {
+   "id": "pure-tone-average",
+   "term": "pure-tone average",
+   "pos": "noun phrase",
+   "ipa": "/pjʊər toʊn ˈævərɪdʒ/",
+   "meaning_vi": "ngưỡng nghe đơn âm trung bình",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Trung bình ngưỡng nghe ở các tần số lời nói.",
+   "abbreviation": "PTA",
+   "occurrences": [
+    {
+     "sentence_id": "s39",
+     "surface": "pure-tone average"
+    },
+    {
+     "sentence_id": "s45",
+     "surface": "pure-tone average"
+    }
+   ]
+  },
+  {
+   "id": "word-recognition-score",
+   "term": "word recognition score",
+   "pos": "noun phrase",
+   "ipa": "/wɜːrd ˌrɛkəɡˈnɪʃən skɔːr/",
+   "meaning_vi": "điểm nhận biết từ",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Tỉ lệ từ đơn âm tiết lặp lại đúng.",
+   "abbreviation": "WRS",
+   "occurrences": [
+    {
+     "sentence_id": "s40",
+     "surface": "word recognition scores"
+    }
+   ]
+  },
+  {
+   "id": "hearing-aid",
+   "term": "hearing aid",
+   "pos": "noun phrase",
+   "ipa": "/ˈhɪərɪŋ eɪd/",
+   "meaning_vi": "máy trợ thính",
+   "category": "instrument",
+   "level": 1,
+   "definition_vi": "Thiết bị khuếch đại âm đeo ở tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s44",
+     "surface": "hearing aids",
+     "vi_surface": "máy trợ thính"
+    }
+   ]
+  },
+  {
+   "id": "meningitis",
+   "term": "meningitis",
+   "pos": "noun",
+   "ipa": "/ˌmɛnɪnˈdʒaɪtɪs/",
+   "meaning_vi": "viêm màng não",
+   "category": "disease",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "mening-",
+     "type": "root",
+     "meaning_vi": "màng não"
+    },
+    {
+     "part": "-itis",
+     "type": "suffix",
+     "meaning_vi": "viêm"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s46",
+     "surface": "meningitis",
+     "vi_surface": "viêm màng não"
+    }
+   ]
+  },
+  {
+   "id": "deafness",
+   "term": "deafness",
+   "pos": "noun",
+   "ipa": "/ˈdɛfnəs/",
+   "meaning_vi": "điếc",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s46",
+     "surface": "deafness",
+     "vi_surface": "điếc"
+    }
+   ]
+  },
+  {
+   "id": "single-sided-deafness",
+   "term": "single-sided deafness",
+   "pos": "noun phrase",
+   "ipa": "/ˈsɪŋɡəl ˈsaɪdɪd ˈdɛfnəs/",
+   "meaning_vi": "điếc một bên",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Một tai điếc nặng, tai kia nghe bình thường.",
+   "abbreviation": "SSD",
+   "occurrences": [
+    {
+     "sentence_id": "s48",
+     "surface": "single-sided deafness",
+     "vi_surface": "điếc một bên"
+    }
+   ]
+  }
+ ]
+}

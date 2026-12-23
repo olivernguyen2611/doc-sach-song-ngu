@@ -1,0 +1,2388 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch19",
+ "lesson_id": "ch19-l09",
+ "title_en": "Results",
+ "title_vi": "Kết quả",
+ "specialty": "ent",
+ "source": {
+  "pages": "284-285"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "284"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s12",
+    "s13",
+    "s14",
+    "s15"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s16",
+    "s17",
+    "s18"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s19",
+    "s20"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s21"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s29",
+    "s30"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "page_marker",
+   "page": "285"
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s44"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s45",
+    "s46",
+    "s47",
+    "s48",
+    "s49",
+    "s50",
+    "s51",
+    "s52"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s53",
+    "s54",
+    "s55",
+    "s56"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s57"
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "references",
+   "items": [
+    {
+     "sentence_ids": [
+      "s58"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s59"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s60"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s61"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s62"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s63"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s64"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s65"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s66"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s67"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s68"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s69"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s70"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s71"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s72"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s73"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s74"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s75"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s76"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s77"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s78"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s79"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s80"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s81"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s82"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s83"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s84"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s85"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s86"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s87"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s88"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s89"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s90"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s91"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s92"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s93"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s94"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s95"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s96"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s97"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s98"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s99"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s100"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s101"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s102"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s103"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s104"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s105"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s106"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s107"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s108"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s109"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s110"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s111"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s112"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s113"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s114"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s115"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s116"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s117"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s118"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s119"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s120"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s121"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s122"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s123"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s124"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s125"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s126"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s127"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s128"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s129"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s130"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s131"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s132"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s133"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s134"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s135"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s136"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s137"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s138"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s139"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s140"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s141"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s142"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s143"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s144"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s145"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s146"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s147"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s148"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s149"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s150"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s151"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s152"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s153"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s154"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s155"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s156"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s157"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s158"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s159"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s160"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s161"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s162"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s163"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s164"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s165"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s166"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s167"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s168"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s169"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s170"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s171"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s172"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s173"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s174"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s175"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s176"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s177"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s178"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s179"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s180"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s181"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s182"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s183"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s184"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s185"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s186"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s187"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s188"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s189"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s190"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s191"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s192"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s193"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s194"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s195"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s196"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s197"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s198"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s199"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s200"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s201"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s202"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s203"
+     ]
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Results",
+   "vi": "Kết quả"
+  },
+  {
+   "id": "s2",
+   "en": "Within this chapter, audiometric outcomes for various pathologies have been described in each appropriate section.",
+   "vi": "Trong chương này, kết quả thính lực của từng bệnh lý đã được mô tả ở các phần tương ứng."
+  },
+  {
+   "id": "s3",
+   "en": "Nonetheless, this section will briefly describe pediatric cochlear implant recipients compared to their normal hearing peers.",
+   "vi": "Dù vậy, phần này sẽ trình bày ngắn gọn so sánh giữa trẻ cấy ốc tai điện tử với bạn cùng lứa nghe bình thường."
+  },
+  {
+   "id": "s4",
+   "en": "Waltzmann and colleagues evaluated 36 prelingually deafened children, implanted earlier than 5 years of age, all of whom developed significant open-set speech recognition [139].",
+   "vi": "Waltzmann và cộng sự đánh giá 36 trẻ điếc trước khi biết nói, được cấy trước 5 tuổi, tất cả đều phát triển được khả năng nhận biết lời nói trong bộ từ mở đáng kể [ 139 ]."
+  },
+  {
+   "id": "s5",
+   "en": "Robbins et al. assessed 23 pediatric patients who had received a cochlear implant and found that they developed language at the same rate as normal-hearing children [140].",
+   "vi": "Robbins và cộng sự đánh giá 23 bệnh nhi được cấy ốc tai điện tử và nhận thấy các em phát triển ngôn ngữ với tốc độ ngang trẻ nghe bình thường [ 140 ]."
+  },
+  {
+   "id": "s6",
+   "en": "Similarly, Geers and colleagues assessed 181 children implanted before 5 years of age and noted that more than half of the patients produced and understood English at the same level as their normal-hearing peers [141].",
+   "vi": "Tương tự, Geers và cộng sự đánh giá 181 trẻ được cấy trước 5 tuổi và ghi nhận hơn một nửa số bệnh nhân nói và hiểu tiếng Anh ngang mức bạn cùng lứa nghe bình thường [ 141 ]."
+  },
+  {
+   "id": "s7",
+   "en": "In a more recent study, Fitzpatrick and colleagues compared pediatric patients with hearing aids and cochlear implants [142].",
+   "vi": "Trong một nghiên cứu mới hơn, Fitzpatrick và cộng sự so sánh trẻ dùng máy trợ thính với trẻ cấy ốc tai điện tử [ 142 ]."
+  },
+  {
+   "id": "s8",
+   "en": "They found that the groups did not differ in open-set speech recognition abilities or speech production abilities.",
+   "vi": "Họ nhận thấy hai nhóm không khác nhau về khả năng nhận biết lời nói trong bộ từ mở hay khả năng phát âm."
+  },
+  {
+   "id": "s9",
+   "en": "However, children with moderately severe to severe hearing loss using hearing aids obtained better scores in receptive vocabulary, language, phonological memory, and reading comprehension than their cochlear implant peers.",
+   "vi": "Tuy nhiên, trẻ nghe kém mức khá nặng đến nặng dùng máy trợ thính đạt điểm tốt hơn về vốn từ tiếp nhận, ngôn ngữ, trí nhớ âm vị và đọc hiểu so với trẻ cấy ốc tai điện tử."
+  },
+  {
+   "id": "s10",
+   "en": "While briefly mentioned earlier when discussing delayed implantation, the younger the patient at CI, the better the performance.",
+   "vi": "Như đã nhắc tới khi bàn về cấy ghép muộn, bệnh nhân càng nhỏ tuổi khi cấy thì kết quả càng tốt."
+  },
+  {
+   "id": "s11",
+   "en": "Tobey and colleagues found that later ages of implantation are associated with higher probabilities of continued language delays, specifically in grammar and pragmatic domains [143].",
+   "vi": "Tobey và cộng sự nhận thấy tuổi cấy ghép càng muộn thì khả năng chậm ngôn ngữ kéo dài càng cao, nhất là ở lĩnh vực ngữ pháp và ngữ dụng [ 143 ]."
+  },
+  {
+   "id": "s12",
+   "en": "The mode of communication also has a significant impact on audiometric outcomes.",
+   "vi": "Phương thức giao tiếp cũng ảnh hưởng đáng kể tới kết quả thính lực."
+  },
+  {
+   "id": "s13",
+   "en": "Hodges and colleagues showed that cochlear implant patients using only oral communication had better outcomes than those children using total communication [144].",
+   "vi": "Hodges và cộng sự cho thấy bệnh nhân cấy ốc tai điện tử chỉ giao tiếp bằng lời có kết quả tốt hơn trẻ dùng giao tiếp tổng hợp [ 144 ]."
+  },
+  {
+   "id": "s14",
+   "en": "In support of this finding, Geers et al. found that children in oral communication environments received more benefit from their cochlear implants [141].",
+   "vi": "Ủng hộ phát hiện này, Geers và cộng sự nhận thấy trẻ ở môi trường giao tiếp bằng lời thu được nhiều lợi ích hơn từ ốc tai điện tử [ 141 ]."
+  },
+  {
+   "id": "s15",
+   "en": "Nonetheless, in the Robbins et al. cohort mentioned previously, they found no difference in outcomes between those patients who utilized oral or total communication [140].",
+   "vi": "Dù vậy, trong nhóm bệnh nhân của Robbins và cộng sự nêu trên, họ không thấy khác biệt về kết quả giữa nhóm giao tiếp bằng lời và nhóm giao tiếp tổng hợp [ 140 ]."
+  },
+  {
+   "id": "s16",
+   "en": "Beyond hearing and language acquisition, other studies have shown long-term differences between pediatric cochlear implant patients and their normal-hearing peers.",
+   "vi": "Ngoài khả năng nghe và tiếp thu ngôn ngữ, các nghiên cứu khác còn cho thấy những khác biệt lâu dài giữa trẻ cấy ốc tai điện tử và bạn cùng lứa nghe bình thường."
+  },
+  {
+   "id": "s17",
+   "en": "The Hannover cochlear implant program recently sent a questionnaire to all pediatric patients who had a cochlear implant placed between 1986 and 2000, with an average follow-up time of 17.8 years [145].",
+   "vi": "Chương trình cấy ốc tai điện tử Hannover gần đây đã gửi bộ câu hỏi tới mọi bệnh nhi được cấy ốc tai điện tử trong giai đoạn 1986–2000, với thời gian theo dõi trung bình 17,8 năm [ 145 ]."
+  },
+  {
+   "id": "s18",
+   "en": "While they found that age of implantation was significantly associated with auditory performance, education, vocational, and occupational levels in these patients were significantly poorer compared to the normal German population [145].",
+   "vi": "Tuy họ nhận thấy tuổi cấy ghép liên quan có ý nghĩa với khả năng nghe, trình độ học vấn, đào tạo nghề và nghề nghiệp của nhóm bệnh nhân này vẫn kém hơn rõ rệt so với dân số Đức nói chung [ 145 ]."
+  },
+  {
+   "id": "s19",
+   "en": "In summary, cochlear implants allow children to acquire speech and language skills that enable them to participate in society.",
+   "vi": "Tóm lại, ốc tai điện tử giúp trẻ tiếp thu được kỹ năng lời nói và ngôn ngữ để hòa nhập xã hội."
+  },
+  {
+   "id": "s20",
+   "en": "While the gap between their chronological and language age progressively increases in unimplanted children, it remains constant after surgery in children who undergo CI.",
+   "vi": "Trong khi khoảng cách giữa tuổi đời và tuổi ngôn ngữ ngày càng giãn rộng ở trẻ không được cấy, khoảng cách này giữ nguyên sau mổ ở trẻ được cấy ốc tai điện tử."
+  },
+  {
+   "id": "s21",
+   "en": "Hearing Preservation",
+   "vi": "Bảo tồn sức nghe"
+  },
+  {
+   "id": "s22",
+   "en": "The adult literature contains more data and outcomes on patients with serviceable low-frequency hearing receiving cochlear implants.",
+   "vi": "Y văn về người lớn có nhiều dữ liệu và kết quả hơn ở nhóm bệnh nhân còn sức nghe hữu dụng ở tần số thấp được cấy ốc tai điện tử."
+  },
+  {
+   "id": "s23",
+   "en": "And while there is a desire to expand the pediatric candidacy criteria, there are relatively few pediatric patients with the classic “ski slope” hearing loss pattern ideal for hearing preservation cochlear implant surgery.",
+   "vi": "Và tuy có mong muốn mở rộng tiêu chuẩn chỉ định ở trẻ em, số trẻ có kiểu nghe kém \"dốc trượt tuyết\" kinh điển, vốn lý tưởng cho phẫu thuật cấy ốc tai điện tử bảo tồn sức nghe, lại khá ít."
+  },
+  {
+   "id": "s24",
+   "en": "Thus, there remains a relative paucity of pediatric patients with low-frequency hearing that have been implanted.",
+   "vi": "Vì vậy số trẻ còn sức nghe ở tần số thấp được cấy ghép vẫn còn tương đối hiếm."
+  },
+  {
+   "id": "s25",
+   "en": "Brown et al. reviewed 31 pediatric patients 19 years and younger with a preoperative unaided audiogram that demonstrated a 90 dB HL or better threshold at 250, 500, or 1000 Hz [146].",
+   "vi": "Brown và cộng sự xem xét 31 bệnh nhi từ 19 tuổi trở xuống có thính lực đồ trước mổ khi không trợ thính đạt ngưỡng 90 dB HL hoặc tốt hơn ở 250, 500 hoặc 1000 Hz [ 146 ]."
+  },
+  {
+   "id": "s26",
+   "en": "The surgical protocol included a perioperative dose of 0.25 mg/kg intravenous dexamethasone, a cochleostomy approach, injection of sodium hyaluronate into the scala tympani, and a standard length electrode array.",
+   "vi": "Phác đồ phẫu thuật gồm một liều dexamethason tĩnh mạch 0,25 mg/kg quanh cuộc mổ, đường mở ốc tai, bơm natri hyaluronat vào thang nhĩ và dùng dải điện cực chiều dài chuẩn."
+  },
+  {
+   "id": "s27",
+   "en": "Complete hearing preservation, defined as a change in low-frequency PTA of less than 10 dB, was achieved in 45.2% of patients at a mean audiometric follow-up of 10.7 months (range, 1–30 months) [146].",
+   "vi": "Bảo tồn sức nghe hoàn toàn, định nghĩa là PTA tần số thấp thay đổi dưới 10 dB, đạt được ở 45,2% bệnh nhân với thời gian theo dõi thính lực trung bình 10,7 tháng (khoảng 1–30 tháng) [ 146 ]."
+  },
+  {
+   "id": "s28",
+   "en": "In this cohort, 9/18 (50%) of patients maintained functional hearing defined as having a 75 dB HL or better threshold at 250, 500, or 1000 Hz, following implantation [146].",
+   "vi": "Trong nhóm này, 9/18 (50%) bệnh nhân giữ được sức nghe chức năng, định nghĩa là ngưỡng 75 dB HL hoặc tốt hơn ở 250, 500 hoặc 1000 Hz sau cấy [ 146 ]."
+  },
+  {
+   "id": "s29",
+   "en": "Skarzynski and colleagues describe the case of a 16\u0000year-old boy who had preoperative pure-tone audiometry thresholds ranging from 10–30 dB HL up to 1500 Hz, with a profound hearing loss from 2000 to 8000 Hz, who was subsequently implanted with a 24 mm electrode through a round window approach to a depth of 18 mm [147]. This patient was given intravenous dexamethasone, 0.1 mg/kg/day, for 3–4 days, as well as dexamethasone solution placed into the middle ear prior to opening the round window [147].",
+   "vi": "Skarzynski và cộng sự mô tả trường hợp một thiếu niên 16 tuổi có ngưỡng đo đơn âm trước mổ từ 10–30 dB HL tới 1500 Hz, nghe kém mức sâu từ 2000 đến 8000 Hz, sau đó được cấy điện cực 24 mm qua đường cửa sổ tròn tới độ sâu 18 mm [ 147 ]. Bệnh nhân này được dùng dexamethason tĩnh mạch 0,1 mg/kg/ngày trong 3–4 ngày, đồng thời đặt dung dịch dexamethason vào tai giữa trước khi mở cửa sổ tròn [ 147 ]."
+  },
+  {
+   "id": "s30",
+   "en": "Utilizing the hearing classification system proposed by Skarzynski et al., they found that the patient had complete hearing preservation (82.5%) 5 years postoperatively, which progressed to partial hearing preservation (74.6%) at 7 years. Based on this, they have suggested that CI criteria for adolescents should be expanded [147].",
+   "vi": "Dùng hệ thống phân loại sức nghe do Skarzynski và cộng sự đề xuất, họ nhận thấy bệnh nhân bảo tồn sức nghe hoàn toàn (82,5%) ở thời điểm 5 năm sau mổ, chuyển thành bảo tồn sức nghe một phần (74,6%) ở năm thứ 7. Dựa trên kết quả này, họ đề xuất nên mở rộng tiêu chuẩn cấy ốc tai điện tử cho thiếu niên [ 147 ]."
+  },
+  {
+   "id": "s31",
+   "en": "Bruce and colleagues reviewed their experience in implanting 14 adolescent patients who were candidates for hearing preservation surgery between 10 and 18 years of age [148].",
+   "vi": "Bruce và cộng sự xem xét kinh nghiệm cấy ghép cho 14 bệnh nhân thiếu niên 10–18 tuổi đủ tiêu chuẩn phẫu thuật bảo tồn sức nghe [ 148 ]."
+  },
+  {
+   "id": "s32",
+   "en": "Criteria included recordable thresholds at 125, 250, and 500 Hz.",
+   "vi": "Tiêu chuẩn gồm còn đo được ngưỡng ở 125, 250 và 500 Hz."
+  },
+  {
+   "id": "s33",
+   "en": "These patients received implants ranging from 20 to 31.5 mm in length, 12/14 had arrays placed via a cochleostomy, and in all cases, insertion was stopped at first resistance [148].",
+   "vi": "Những bệnh nhân này được cấy điện cực dài từ 20 đến 31,5 mm, 12/14 trường hợp đặt dải điện cực qua đường mở ốc tai, và trong mọi trường hợp đều dừng đưa điện cực khi gặp lực cản đầu tiên [ 148 ]."
+  },
+  {
+   "id": "s34",
+   "en": "With a mean follow-up of 34 months, half of the patients lost less than 10 dB HL at 125, 250, and 500 Hz at less than 6 weeks postimplantation.",
+   "vi": "Với thời gian theo dõi trung bình 34 tháng, một nửa số bệnh nhân mất dưới 10 dB HL ở 125, 250 và 500 Hz trong vòng dưới 6 tuần sau cấy."
+  },
+  {
+   "id": "s35",
+   "en": "In addition, 7 of 10 patients with at least 2 years follow-up had less than a 10 dB decrease in thresholds.",
+   "vi": "Ngoài ra, 7 trong 10 bệnh nhân theo dõi được ít nhất 2 năm có ngưỡng giảm dưới 10 dB."
+  },
+  {
+   "id": "s36",
+   "en": "Based on this, the authors of this study concluded that residual hearing can be consistently preserved and maintained in adolescents [148].",
+   "vi": "Dựa trên kết quả này, các tác giả kết luận sức nghe còn lại có thể được bảo tồn và duy trì một cách ổn định ở thiếu niên [ 148 ]."
+  },
+  {
+   "id": "s37",
+   "en": "Assessing the role of the Nucleus Hybrid implant, Gantz and colleagues implanted 10 children between 12 and 16 months of age with a Nucleus Freedom implant in one ear and the Nucleus Hybrid S12 in the contralateral side [149].",
+   "vi": "Khi đánh giá vai trò của thiết bị Nucleus Hybrid, Gantz và cộng sự cấy cho 10 trẻ 12–16 tháng tuổi một thiết bị Nucleus Freedom ở một tai và Nucleus Hybrid S12 ở tai đối bên [ 149 ]."
+  },
+  {
+   "id": "s38",
+   "en": "Since the S12 is a 10-mm electrode array, the authors hypothesized that by using a shorter electrode, the apical end of the cochlea would not be damaged following insertion and be available for possible future therapies.",
+   "vi": "Vì S12 là dải điện cực 10 mm, các tác giả giả định rằng dùng điện cực ngắn hơn sẽ không làm tổn thương đầu đỉnh ốc tai sau khi đặt, giữ lại phần này cho các liệu pháp có thể có trong tương lai."
+  },
+  {
+   "id": "s39",
+   "en": "At the same time, the electrode would stimulate the basal end of the cochlea to allow for adequate speech perception [149].",
+   "vi": "Đồng thời, điện cực vẫn kích thích được đầu đáy ốc tai để bảo đảm khả năng nhận thức lời nói [ 149 ]."
+  },
+  {
+   "id": "s40",
+   "en": "Preliminary results showed these patients had similar results to age-matched children implanted with standard electrode arrays.",
+   "vi": "Kết quả sơ bộ cho thấy những bệnh nhân này có kết quả tương tự trẻ cùng tuổi được cấy dải điện cực chuẩn."
+  },
+  {
+   "id": "s41",
+   "en": "They concluded that shorter-length cochlear implants in one ear may provide a viable “option for bilateral CI in children.”",
+   "vi": "Họ kết luận rằng ốc tai điện tử có điện cực ngắn hơn ở một tai có thể là một \"lựa chọn khả thi cho cấy hai bên ở trẻ em\" [ 149 ]."
+  },
+  {
+   "id": "s42",
+   "en": "[149] Lastly, Carlson and colleagues reviewed their experience in 35 pediatric patients with 43 ears who underwent CI with a preoperative low-frequency PTA (250–500 Hz average) less than or equal to 75 dB HL in the implanted ear [150].",
+   "vi": "Cuối cùng, Carlson và cộng sự xem xét kinh nghiệm trên 35 bệnh nhi với 43 tai được cấy ốc tai điện tử có PTA tần số thấp trước mổ (trung bình 250–500 Hz) từ 75 dB HL trở xuống ở tai được cấy [ 150 ]."
+  },
+  {
+   "id": "s43",
+   "en": "In summary, while 65% maintained functional low-frequency hearing, they conclude that favorable rates of hearing preservation provide further evidence that pediatric cochlear implant candidacy should be expanded [150].",
+   "vi": "Tóm lại, với 65% giữ được sức nghe chức năng ở tần số thấp, họ kết luận rằng tỷ lệ bảo tồn sức nghe thuận lợi là thêm một bằng chứng cho thấy nên mở rộng tiêu chuẩn cấy ốc tai điện tử ở trẻ em [ 150 ]."
+  },
+  {
+   "id": "s44",
+   "en": "Conclusion",
+   "vi": "Kết luận"
+  },
+  {
+   "id": "s45",
+   "en": "Pediatric CI has been proven to be beneficial by significantly improving speech perception and language acquisition in children with severe to profound SNHL.",
+   "vi": "Cấy ốc tai điện tử ở trẻ em đã được chứng minh là có lợi, cải thiện rõ rệt khả năng nhận thức lời nói và tiếp thu ngôn ngữ ở trẻ nghe kém tiếp nhận mức nặng đến sâu."
+  },
+  {
+   "id": "s46",
+   "en": "It is understood that the younger patients are implanted, the shorter the auditory deprivation period, and thus, the better the outcomes.",
+   "vi": "Người ta hiểu rằng bệnh nhân được cấy càng sớm thì thời gian thiếu hụt thính giác càng ngắn, và do đó kết quả càng tốt."
+  },
+  {
+   "id": "s47",
+   "en": "While the FDA approves CI as early as 9 months of age, several studies have demonstrated the safety of the procedure in children younger than 9 months.",
+   "vi": "Tuy FDA chấp thuận cấy ốc tai điện tử từ 9 tháng tuổi, nhiều nghiên cứu đã chứng minh độ an toàn của thủ thuật ở trẻ dưới 9 tháng."
+  },
+  {
+   "id": "s48",
+   "en": "Therefore, it may warrant investigation in pushing the age qualification of CI to children of younger age.",
+   "vi": "Vì vậy có lẽ cần nghiên cứu thêm để hạ mốc tuổi chỉ định xuống thấp hơn."
+  },
+  {
+   "id": "s49",
+   "en": "In addition, several studies have demonstrated the benefits of bilateral CI.",
+   "vi": "Ngoài ra, nhiều nghiên cứu đã chứng minh lợi ích của cấy hai bên."
+  },
+  {
+   "id": "s50",
+   "en": "While no consensus exists as to the best time interval between surgeries, it is generally encouraged to sequentially implant patients within 2 years.",
+   "vi": "Tuy chưa có đồng thuận về khoảng cách tối ưu giữa hai cuộc mổ, nói chung nên cấy tuần tự trong vòng 2 năm."
+  },
+  {
+   "id": "s51",
+   "en": "Nonetheless, as some studies have demonstrated benefits to children with longer interdevice intervals, a sequential implant should be considered in any patient that may potentially benefit from a second implant.",
+   "vi": "Dù vậy, vì một số nghiên cứu cho thấy trẻ vẫn hưởng lợi ngay cả khi khoảng cách giữa hai thiết bị dài hơn, nên cân nhắc cấy tuần tự cho bất kỳ bệnh nhân nào có thể hưởng lợi từ thiết bị thứ hai."
+  },
+  {
+   "id": "s52",
+   "en": "And lastly, if medically and logistically possible, a simultaneous bilateral implant should be considered the default ideal approach for children.",
+   "vi": "Và cuối cùng, nếu điều kiện y khoa và thực tế cho phép, cấy hai bên đồng thời nên được coi là phương án lý tưởng mặc định cho trẻ em."
+  },
+  {
+   "id": "s53",
+   "en": "Cochlear implant candidacy criteria are being challenged as implanting patients with serviceable low-frequency hearing and SSD is actively being investigated.",
+   "vi": "Tiêu chuẩn chỉ định cấy ốc tai điện tử đang được đặt lại khi việc cấy ghép cho bệnh nhân còn sức nghe hữu dụng ở tần số thấp và cho bệnh nhân điếc một bên đang được nghiên cứu tích cực."
+  },
+  {
+   "id": "s54",
+   "en": "The approach and surgical techniques however remain relatively the same, with only slight variations in incision planning, scala tympani approaches, and receiver-stimulator fixation.",
+   "vi": "Tuy nhiên, đường mổ và kỹ thuật mổ vẫn tương đối giữ nguyên, chỉ thay đổi chút ít về cách lập kế hoạch đường rạch, đường vào thang nhĩ và cách cố định bộ thu – kích thích."
+  },
+  {
+   "id": "s55",
+   "en": "Currently, it is popular among surgeons to enter the scala tympani with a round window approach and to utilize a tight subperiosteal pocket to secure the receiver-stimulator.",
+   "vi": "Hiện nay, phẫu thuật viên thường ưa vào thang nhĩ theo đường cửa sổ tròn và dùng túi dưới màng xương vừa khít để cố định bộ thu – kích thích."
+  },
+  {
+   "id": "s56",
+   "en": "Complications remain minimal, demonstrating that it is a safe procedure that can generally be performed on an outpatient basis.",
+   "vi": "Biến chứng vẫn ở mức tối thiểu, cho thấy đây là một thủ thuật an toàn, nói chung có thể thực hiện theo chế độ ngoại trú."
+  },
+  {
+   "id": "s57",
+   "en": "References",
+   "vi": "Tài liệu tham khảo"
+  },
+  {
+   "id": "s58",
+   "en": "Sorkin DL, Buchman CA. Cochlear implant access in six developed countries. Otol Neurotol. 2016;37(2):e161–4.",
+   "vi": "Sorkin DL, Buchman CA. Cochlear implant access in six developed countries. Otol Neurotol. 2016;37(2):e161–4.",
+   "no_translate": true
+  },
+  {
+   "id": "s59",
+   "en": "Diener ML, et al. Outcomes from a hearing-targeted cytomegalovirus screening program. Pediatrics. 2017;139(2)",
+   "vi": "Diener ML, et al. Outcomes from a hearing-targeted cytomegalovirus screening program. Pediatrics. 2017;139(2)",
+   "no_translate": true
+  },
+  {
+   "id": "s60",
+   "en": "Biernath KR, et al. Bacterial meningitis among children with cochlear implants beyond 24 months after implantation. Pediatrics. 2006;117(2):284–9.",
+   "vi": "Biernath KR, et al. Bacterial meningitis among children with cochlear implants beyond 24 months after implantation. Pediatrics. 2006;117(2):284–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s61",
+   "en": "Parner ET, et al. Hearing loss diagnosis followed by meningitis in Danish children, 1995-2004. Otolaryngol Head Neck Surg. 2007;136(3):428–33.",
+   "vi": "Parner ET, et al. Hearing loss diagnosis followed by meningitis in Danish children, 1995-2004. Otolaryngol Head Neck Surg. 2007;136(3):428–33.",
+   "no_translate": true
+  },
+  {
+   "id": "s62",
+   "en": "Cohen NL, Hirsch BE. Current status of bacterial meningitis after cochlear implantation. Otol Neurotol. 2010;31(8):1325–8.",
+   "vi": "Cohen NL, Hirsch BE. Current status of bacterial meningitis after cochlear implantation. Otol Neurotol. 2010;31(8):1325–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s63",
+   "en": "Reefhuis J, et al. Risk of bacterial meningitis in children with cochlear implants. N Engl J Med. 2003;349(5):435–45.",
+   "vi": "Reefhuis J, et al. Risk of bacterial meningitis in children with cochlear implants. N Engl J Med. 2003;349(5):435–45.",
+   "no_translate": true
+  },
+  {
+   "id": "s64",
+   "en": "Pakdaman MN, et al. Cochlear implantation in children with anomalous cochleovestibular anatomy: a systematic review. Otolaryngol Head Neck Surg. 2012;146(2):180–90.",
+   "vi": "Pakdaman MN, et al. Cochlear implantation in children with anomalous cochleovestibular anatomy: a systematic review. Otolaryngol Head Neck Surg. 2012;146(2):180–90.",
+   "no_translate": true
+  },
+  {
+   "id": "s65",
+   "en": "Centers for Disease Control and Prevention (CDC). Available from: www.cdc.gov/vaccines/vpd/mening/hcp/dis-cochlear-gen. html.",
+   "vi": "Centers for Disease Control and Prevention (CDC). Available from: www.cdc.gov/vaccines/vpd/mening/hcp/dis-cochlear-gen. html.",
+   "no_translate": true
+  },
+  {
+   "id": "s66",
+   "en": "Kahue CN, et al. Vaccination recommendations and risk of meningitis following cochlear implantation. Curr Opin Otolaryngol Head Neck Surg. 2014;22(5):359–66.",
+   "vi": "Kahue CN, et al. Vaccination recommendations and risk of meningitis following cochlear implantation. Curr Opin Otolaryngol Head Neck Surg. 2014;22(5):359–66.",
+   "no_translate": true
+  },
+  {
+   "id": "s67",
+   "en": "Medicines and Healthcare products Regulatory Agency. Available from: https://www.gov.uk/drug-device-alerts/medical-device-alert-all-cochlear-implants-update-on-immunisationrecommendations.",
+   "vi": "Medicines and Healthcare products Regulatory Agency. Available from: https://www.gov.uk/drug-device-alerts/medical-device-alert-all-cochlear-implants-update-on-immunisationrecommendations.",
+   "no_translate": true
+  },
+  {
+   "id": "s68",
+   "en": "Riga M, et al. Etiological diagnosis of bilateral, sensorineural hearing impairment in a pediatric Greek population. Int J Pediatr Otorhinolaryngol. 2005;69(4):449–55.",
+   "vi": "Riga M, et al. Etiological diagnosis of bilateral, sensorineural hearing impairment in a pediatric Greek population. Int J Pediatr Otorhinolaryngol. 2005;69(4):449–55.",
+   "no_translate": true
+  },
+  {
+   "id": "s69",
+   "en": "Siem G, et al. Causes of hearing impairment in the Norwegian paediatric cochlear implant program. Int J Audiol. 2010;49(8):596–605.",
+   "vi": "Siem G, et al. Causes of hearing impairment in the Norwegian paediatric cochlear implant program. Int J Audiol. 2010;49(8):596–605.",
+   "no_translate": true
+  },
+  {
+   "id": "s70",
+   "en": "Kenneson A, Van Naarden Braun K, Boyle C. GJB2 (connexin 26) variants and nonsyndromic sensorineural hearing loss: a HuGE review. Genet Med. 2002;4(4):258–74.",
+   "vi": "Kenneson A, Van Naarden Braun K, Boyle C. GJB2 (connexin 26) variants and nonsyndromic sensorineural hearing loss: a HuGE review. Genet Med. 2002;4(4):258–74.",
+   "no_translate": true
+  },
+  {
+   "id": "s71",
+   "en": "Dahl HH, et al. Prevalence and nature of connexin 26 mutations in children with non-syndromic deafness. Med J Aust. 2001;175(4):191–4.",
+   "vi": "Dahl HH, et al. Prevalence and nature of connexin 26 mutations in children with non-syndromic deafness. Med J Aust. 2001;175(4):191–4.",
+   "no_translate": true
+  },
+  {
+   "id": "s72",
+   "en": "Snoeckx RL, et al. GJB2 (connexin 26) mutations are not a major cause of hearing loss in the Indonesian population. Am J Med Genet A. 2005;135(2):126–9.",
+   "vi": "Snoeckx RL, et al. GJB2 (connexin 26) mutations are not a major cause of hearing loss in the Indonesian population. Am J Med Genet A. 2005;135(2):126–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s73",
+   "en": "Rayess HM, et al. Predictive factors and outcomes of cochlear implantation in patients with connexin 26 mutation: a comparative study. Am J Otolaryngol. 2015;36(1):7–12.",
+   "vi": "Rayess HM, et al. Predictive factors and outcomes of cochlear implantation in patients with connexin 26 mutation: a comparative study. Am J Otolaryngol. 2015;36(1):7–12.",
+   "no_translate": true
+  },
+  {
+   "id": "s74",
+   "en": "Abdurehim Y, Lehmann A, Zeitouni AG. Predictive value of GJB2 mutation status for hearing outcomes of pediatric Cochlear implantation. Otolaryngol Head Neck Surg. 2017;157(1):16–24.",
+   "vi": "Abdurehim Y, Lehmann A, Zeitouni AG. Predictive value of GJB2 mutation status for hearing outcomes of pediatric Cochlear implantation. Otolaryngol Head Neck Surg. 2017;157(1):16–24.",
+   "no_translate": true
+  },
+  {
+   "id": "s75",
+   "en": "Lanson BG, et al. Cochlear implantation in children with CHARGE syndrome: therapeutic decisions and outcomes. Laryngoscope. 2007;117(7):1260–6.",
+   "vi": "Lanson BG, et al. Cochlear implantation in children with CHARGE syndrome: therapeutic decisions and outcomes. Laryngoscope. 2007;117(7):1260–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s76",
+   "en": "Loundon N, et al. Usher syndrome and cochlear implantation. Otol Neurotol. 2003;24(2):216–21.",
+   "vi": "Loundon N, et al. Usher syndrome and cochlear implantation. Otol Neurotol. 2003;24(2):216–21.",
+   "no_translate": true
+  },
+  {
+   "id": "s77",
+   "en": "Yanmei F, et al. Cochlear implantation in patients with Jervell and Lange-Nielsen syndrome, and a review of literature. Int J Pediatr Otorhinolaryngol. 2008;72(11):1723–9.",
+   "vi": "Yanmei F, et al. Cochlear implantation in patients with Jervell and Lange-Nielsen syndrome, and a review of literature. Int J Pediatr Otorhinolaryngol. 2008;72(11):1723–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s78",
+   "en": "Heman-Ackah SE, et al. Pediatric cochlear implantation: candidacy evaluation, medical and surgical considerations, and expanding criteria. Otolaryngol Clin N Am. 2012;45(1):41–67.",
+   "vi": "Heman-Ackah SE, et al. Pediatric cochlear implantation: candidacy evaluation, medical and surgical considerations, and expanding criteria. Otolaryngol Clin N Am. 2012;45(1):41–67.",
+   "no_translate": true
+  },
+  {
+   "id": "s79",
+   "en": "Meinzen-Derr J, et al. Children with cochlear implants and developmental disabilities: a language skills study with developmentally matched hearing peers. Res Dev Disabil. 2011;32(2):757–67.",
+   "vi": "Meinzen-Derr J, et al. Children with cochlear implants and developmental disabilities: a language skills study with developmentally matched hearing peers. Res Dev Disabil. 2011;32(2):757–67.",
+   "no_translate": true
+  },
+  {
+   "id": "s80",
+   "en": "Corrales CE, Oghalai JS. Cochlear implant considerations in children with additional disabilities. Curr Otorhinolaryngol Rep. 2013;1(2):61–8.",
+   "vi": "Corrales CE, Oghalai JS. Cochlear implant considerations in children with additional disabilities. Curr Otorhinolaryngol Rep. 2013;1(2):61–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s81",
+   "en": "Oghalai JS, et al. Cognitive outcomes and familial stress after cochlear implantation in deaf children with and without developmental delays. Otol Neurotol. 2012;33(6):947–56.",
+   "vi": "Oghalai JS, et al. Cognitive outcomes and familial stress after cochlear implantation in deaf children with and without developmental delays. Otol Neurotol. 2012;33(6):947–56.",
+   "no_translate": true
+  },
+  {
+   "id": "s82",
+   "en": "Wiley S, et al. Longitudinal functional performance among children with cochlear implants and disabilities: a prospective study using the Pediatric Evaluation of Disability Inventory. Int J Pediatr Otorhinolaryngol. 2012;76(5):693–7.",
+   "vi": "Wiley S, et al. Longitudinal functional performance among children with cochlear implants and disabilities: a prospective study using the Pediatric Evaluation of Disability Inventory. Int J Pediatr Otorhinolaryngol. 2012;76(5):693–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s83",
+   "en": "Boons T, et al. Predictors of spoken language development following pediatric cochlear implantation. Ear Hear. 2012;33(5):617–39.",
+   "vi": "Boons T, et al. Predictors of spoken language development following pediatric cochlear implantation. Ear Hear. 2012;33(5):617–39.",
+   "no_translate": true
+  },
+  {
+   "id": "s84",
+   "en": "Pierson SK, et al. Cognition in children with sensorineural hearing loss: etiologic considerations. Laryngoscope. 2007;117(9):1661–5.",
+   "vi": "Pierson SK, et al. Cognition in children with sensorineural hearing loss: etiologic considerations. Laryngoscope. 2007;117(9):1661–5.",
+   "no_translate": true
+  },
+  {
+   "id": "s85",
+   "en": "Birman CS, Elliott EJ, Gibson WP. Pediatric cochlear implants: additional disabilities prevalence, risk factors, and effect on language outcomes. Otol Neurotol. 2012;33(8):1347–52.",
+   "vi": "Birman CS, Elliott EJ, Gibson WP. Pediatric cochlear implants: additional disabilities prevalence, risk factors, and effect on language outcomes. Otol Neurotol. 2012;33(8):1347–52.",
+   "no_translate": true
+  },
+  {
+   "id": "s86",
+   "en": "Palmieri M, et al. Evaluating benefits of cochlear implantation in deaf children with additional disabilities. Ear Hear. 2012;33(6):721–30.",
+   "vi": "Palmieri M, et al. Evaluating benefits of cochlear implantation in deaf children with additional disabilities. Ear Hear. 2012;33(6):721–30.",
+   "no_translate": true
+  },
+  {
+   "id": "s87",
+   "en": "Gerard JM, et al. Evolution of communication abilities after cochlear implantation in prelingually deaf children. Int J Pediatr Otorhinolaryngol. 2010;74(6):642–8.",
+   "vi": "Gerard JM, et al. Evolution of communication abilities after cochlear implantation in prelingually deaf children. Int J Pediatr Otorhinolaryngol. 2010;74(6):642–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s88",
+   "en": "Young JY, Ryan ME, Young NM. Preoperative imaging of sensorineural hearing loss in pediatric candidates for cochlear implantation. Radiographics. 2014;34(5):E133–49.",
+   "vi": "Young JY, Ryan ME, Young NM. Preoperative imaging of sensorineural hearing loss in pediatric candidates for cochlear implantation. Radiographics. 2014;34(5):E133–49.",
+   "no_translate": true
+  },
+  {
+   "id": "s89",
+   "en": "Papsin BC. Cochlear implantation in children with anomalous cochleovestibular anatomy. Laryngoscope. 2005;115(1 Pt 2 Suppl 106):1–26.",
+   "vi": "Papsin BC. Cochlear implantation in children with anomalous cochleovestibular anatomy. Laryngoscope. 2005;115(1 Pt 2 Suppl 106):1–26.",
+   "no_translate": true
+  },
+  {
+   "id": "s90",
+   "en": "Sennaroglu L, Sarac S, Ergin T. Surgical results of cochlear implantation in malformed cochlea. Otol Neurotol. 2006;27(5):615–23.",
+   "vi": "Sennaroglu L, Sarac S, Ergin T. Surgical results of cochlear implantation in malformed cochlea. Otol Neurotol. 2006;27(5):615–23.",
+   "no_translate": true
+  },
+  {
+   "id": "s91",
+   "en": "Tomura N, et al. Normal variations of the temporal bone on highresolution CT: their incidence and clinical significance. Clin Radiol. 1995;50(3):144–8.",
+   "vi": "Tomura N, et al. Normal variations of the temporal bone on highresolution CT: their incidence and clinical significance. Clin Radiol. 1995;50(3):144–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s92",
+   "en": "Chadha NK, et al. Bilateral cochlear implantation in children with anomalous cochleovestibular anatomy. Arch Otolaryngol Head Neck Surg. 2009;135(9):903–9.",
+   "vi": "Chadha NK, et al. Bilateral cochlear implantation in children with anomalous cochleovestibular anatomy. Arch Otolaryngol Head Neck Surg. 2009;135(9):903–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s93",
+   "en": "Kim LS, et al. Cochlear implantation in children with inner ear malformations. Ann Otol Rhinol Laryngol. 2006;115(3):205–14.",
+   "vi": "Kim LS, et al. Cochlear implantation in children with inner ear malformations. Ann Otol Rhinol Laryngol. 2006;115(3):205–14.",
+   "no_translate": true
+  },
+  {
+   "id": "s94",
+   "en": "Sugiura S, Paparella MM. The pathology of labyrinthine ossification. Laryngoscope. 1967;77(11):1974–89.",
+   "vi": "Sugiura S, Paparella MM. The pathology of labyrinthine ossification. Laryngoscope. 1967;77(11):1974–89.",
+   "no_translate": true
+  },
+  {
+   "id": "s95",
+   "en": "Gleeson TG, et al. High resolution computed tomography and magnetic resonance imaging in the pre-operative assessment of cochlear implant patients. J Laryngol Otol. 2003;117(9):692–5.",
+   "vi": "Gleeson TG, et al. High resolution computed tomography and magnetic resonance imaging in the pre-operative assessment of cochlear implant patients. J Laryngol Otol. 2003;117(9):692–5.",
+   "no_translate": true
+  },
+  {
+   "id": "s96",
+   "en": "McClay JE, et al. Evaluation of pediatric sensorineural hearing loss with magnetic resonance imaging. Arch Otolaryngol Head Neck Surg. 2008;134(9):945–52.",
+   "vi": "McClay JE, et al. Evaluation of pediatric sensorineural hearing loss with magnetic resonance imaging. Arch Otolaryngol Head Neck Surg. 2008;134(9):945–52.",
+   "no_translate": true
+  },
+  {
+   "id": "s97",
+   "en": "Zanetti D, et al. Favorable outcome of cochlear implant in VIIIth nerve deficiency. Otol Neurotol. 2006;27(6):815–23.",
+   "vi": "Zanetti D, et al. Favorable outcome of cochlear implant in VIIIth nerve deficiency. Otol Neurotol. 2006;27(6):815–23.",
+   "no_translate": true
+  },
+  {
+   "id": "s98",
+   "en": "Kutz JW Jr, et al. Cochlear implantation in children with cochlear nerve absence or deficiency. Otol Neurotol. 2011;32(6):956–61.",
+   "vi": "Kutz JW Jr, et al. Cochlear implantation in children with cochlear nerve absence or deficiency. Otol Neurotol. 2011;32(6):956–61.",
+   "no_translate": true
+  },
+  {
+   "id": "s99",
+   "en": "Govaerts PJ, et al. Cochlear implants in aplasia and hypoplasia of the cochleovestibular nerve. Otol Neurotol. 2003;24(6):887–91.",
+   "vi": "Govaerts PJ, et al. Cochlear implants in aplasia and hypoplasia of the cochleovestibular nerve. Otol Neurotol. 2003;24(6):887–91.",
+   "no_translate": true
+  },
+  {
+   "id": "s100",
+   "en": "Ozdogmus O, et al. Connections between the facial, vestibular and cochlear nerve bundles within the internal auditory canal. J Anat. 2004;205(1):65–75.",
+   "vi": "Ozdogmus O, et al. Connections between the facial, vestibular and cochlear nerve bundles within the internal auditory canal. J Anat. 2004;205(1):65–75.",
+   "no_translate": true
+  },
+  {
+   "id": "s101",
+   "en": "Park LR, Gagnon EB, Brown KD. The limitations of FDA criteria: inconsistencies with clinical practice, findings, and adult criteria as a barrier to pediatric implantation. Semin Hear. 2021;42(4):373–80.",
+   "vi": "Park LR, Gagnon EB, Brown KD. The limitations of FDA criteria: inconsistencies with clinical practice, findings, and adult criteria as a barrier to pediatric implantation. Semin Hear. 2021;42(4):373–80.",
+   "no_translate": true
+  },
+  {
+   "id": "s102",
+   "en": "Carlson ML, et al. Evidence for the expansion of pediatric cochlear implant candidacy. Otol Neurotol. 2015;36(1):43–50.",
+   "vi": "Carlson ML, et al. Evidence for the expansion of pediatric cochlear implant candidacy. Otol Neurotol. 2015;36(1):43–50.",
+   "no_translate": true
+  },
+  {
+   "id": "s103",
+   "en": "Lovett RE, Vickers DA, Summerfield AQ. Bilateral cochlear implantation for hearing-impaired children: criterion of candidacy derived from an observational study. Ear Hear. 2015;36(1):14–23.",
+   "vi": "Lovett RE, Vickers DA, Summerfield AQ. Bilateral cochlear implantation for hearing-impaired children: criterion of candidacy derived from an observational study. Ear Hear. 2015;36(1):14–23.",
+   "no_translate": true
+  },
+  {
+   "id": "s104",
+   "en": "Colletti L. Long-term follow-up of infants (4-11 months) fitted with cochlear implants. Acta Otolaryngol. 2009;129(4):361–6.",
+   "vi": "Colletti L. Long-term follow-up of infants (4-11 months) fitted with cochlear implants. Acta Otolaryngol. 2009;129(4):361–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s105",
+   "en": "Colletti L, et al. Infants versus older children fitted with cochlear implants: performance over 10 years. Int J Pediatr Otorhinolaryngol. 2011;75(4):504–9.",
+   "vi": "Colletti L, et al. Infants versus older children fitted with cochlear implants: performance over 10 years. Int J Pediatr Otorhinolaryngol. 2011;75(4):504–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s106",
+   "en": "Leigh J, et al. Communication development in children who receive a cochlear implant by 12 months of age. Otol Neurotol. 2013;34(3):443–50.",
+   "vi": "Leigh J, et al. Communication development in children who receive a cochlear implant by 12 months of age. Otol Neurotol. 2013;34(3):443–50.",
+   "no_translate": true
+  },
+  {
+   "id": "s107",
+   "en": "Houston DM, Miyamoto RT. Effects of early auditory experience on word learning and speech perception in deaf children with cochlear implants: implications for sensitive periods of language development. Otol Neurotol. 2010;31(8):1248–53.",
+   "vi": "Houston DM, Miyamoto RT. Effects of early auditory experience on word learning and speech perception in deaf children with cochlear implants: implications for sensitive periods of language development. Otol Neurotol. 2010;31(8):1248–53.",
+   "no_translate": true
+  },
+  {
+   "id": "s108",
+   "en": "Keenan RL, et al. Bradycardia during anesthesia in infants. An epidemiologic study. Anesthesiology. 1994;80(5):976–82.",
+   "vi": "Keenan RL, et al. Bradycardia during anesthesia in infants. An epidemiologic study. Anesthesiology. 1994;80(5):976–82.",
+   "no_translate": true
+  },
+  {
+   "id": "s109",
+   "en": "Holman MA, et al. Cochlear implantation in children 12 months of age and younger. Otol Neurotol. 2013;34(2):251–8.",
+   "vi": "Holman MA, et al. Cochlear implantation in children 12 months of age and younger. Otol Neurotol. 2013;34(2):251–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s110",
+   "en": "Roland JT Jr, et al. Cochlear implantation in the very young child: long-term safety and efficacy. Laryngoscope. 2009;119(11):2205–10.",
+   "vi": "Roland JT Jr, et al. Cochlear implantation in the very young child: long-term safety and efficacy. Laryngoscope. 2009;119(11):2205–10.",
+   "no_translate": true
+  },
+  {
+   "id": "s111",
+   "en": "O'Connell BP, et al. Safety of cochlear implantation before 12 months of age: Medical University of South Carolina and Pediatric American College of Surgeons-National Surgical Quality improvement program outcomes. Laryngoscope. 2016;126(3):707–12.",
+   "vi": "O'Connell BP, et al. Safety of cochlear implantation before 12 months of age: Medical University of South Carolina and Pediatric American College of Surgeons-National Surgical Quality improvement program outcomes. Laryngoscope. 2016;126(3):707–12.",
+   "no_translate": true
+  },
+  {
+   "id": "s112",
+   "en": "Culbertson SR, et al. Younger age at cochlear implant activation results in improved auditory skill development for children with congenital deafness. J Speech Lang Hear Res. 2022;65(9):3539–47.",
+   "vi": "Culbertson SR, et al. Younger age at cochlear implant activation results in improved auditory skill development for children with congenital deafness. J Speech Lang Hear Res. 2022;65(9):3539–47.",
+   "no_translate": true
+  },
+  {
+   "id": "s113",
+   "en": "Dunn CC, et al. Longitudinal speech perception and language performance in pediatric cochlear implant users: the effect of age at implantation. Ear Hear. 2014;35(2):148–60.",
+   "vi": "Dunn CC, et al. Longitudinal speech perception and language performance in pediatric cochlear implant users: the effect of age at implantation. Ear Hear. 2014;35(2):148–60.",
+   "no_translate": true
+  },
+  {
+   "id": "s114",
+   "en": "Waltzman SB, Roland JT Jr, Cohen NL. Delayed implantation in congenitally deaf children and adults. Otol Neurotol. 2002;23(3):333–40.",
+   "vi": "Waltzman SB, Roland JT Jr, Cohen NL. Delayed implantation in congenitally deaf children and adults. Otol Neurotol. 2002;23(3):333–40.",
+   "no_translate": true
+  },
+  {
+   "id": "s115",
+   "en": "Kos MI, et al. What can be expected from a late cochlear implantation? Int J Pediatr Otorhinolaryngol. 2009;73(2):189–93.",
+   "vi": "Kos MI, et al. What can be expected from a late cochlear implantation? Int J Pediatr Otorhinolaryngol. 2009;73(2):189–93.",
+   "no_translate": true
+  },
+  {
+   "id": "s116",
+   "en": "Arisi E, et al. Cochlear implantation in adolescents with prelinguistic deafness. Otolaryngol Head Neck Surg. 2010;142(6):804–8.",
+   "vi": "Arisi E, et al. Cochlear implantation in adolescents with prelinguistic deafness. Otolaryngol Head Neck Surg. 2010;142(6):804–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s117",
+   "en": "Litovsky RY, et al. Bilateral cochlear implants in children: localization acuity measured with minimum audible angle. Ear Hear. 2006;27(1):43–59.",
+   "vi": "Litovsky RY, et al. Bilateral cochlear implants in children: localization acuity measured with minimum audible angle. Ear Hear. 2006;27(1):43–59.",
+   "no_translate": true
+  },
+  {
+   "id": "s118",
+   "en": "Gordon KA, Papsin BC. Benefits of short interimplant delays in children receiving bilateral cochlear implants. Otol Neurotol. 2009;30(3):319–31.",
+   "vi": "Gordon KA, Papsin BC. Benefits of short interimplant delays in children receiving bilateral cochlear implants. Otol Neurotol. 2009;30(3):319–31.",
+   "no_translate": true
+  },
+  {
+   "id": "s119",
+   "en": "Mok M, et al. Spatial unmasking and binaural advantage for children with normal hearing, a cochlear implant and a hearing aid, and bilateral implants. Audiol Neurootol. 2007;12(5):295–306.",
+   "vi": "Mok M, et al. Spatial unmasking and binaural advantage for children with normal hearing, a cochlear implant and a hearing aid, and bilateral implants. Audiol Neurootol. 2007;12(5):295–306.",
+   "no_translate": true
+  },
+  {
+   "id": "s120",
+   "en": "Scherf FW, et al. Functional outcome of sequential bilateral cochlear implantation in young children: 36 months postoperative results. Int J Pediatr Otorhinolaryngol. 2009;73(5):723–30.",
+   "vi": "Scherf FW, et al. Functional outcome of sequential bilateral cochlear implantation in young children: 36 months postoperative results. Int J Pediatr Otorhinolaryngol. 2009;73(5):723–30.",
+   "no_translate": true
+  },
+  {
+   "id": "s121",
+   "en": "Santa Maria PL, Oghalai JS. When is the best timing for the second implant in pediatric bilateral cochlear implantation? Laryngoscope. 2014;124(7):1511–2.",
+   "vi": "Santa Maria PL, Oghalai JS. When is the best timing for the second implant in pediatric bilateral cochlear implantation? Laryngoscope. 2014;124(7):1511–2.",
+   "no_translate": true
+  },
+  {
+   "id": "s122",
+   "en": "Zeitler DM, et al. Speech perception benefits of sequential bilateral cochlear implantation in children and adults: a retrospective analysis. Otol Neurotol. 2008;29(3):314–25.",
+   "vi": "Zeitler DM, et al. Speech perception benefits of sequential bilateral cochlear implantation in children and adults: a retrospective analysis. Otol Neurotol. 2008;29(3):314–25.",
+   "no_translate": true
+  },
+  {
+   "id": "s123",
+   "en": "Dunn CC, et al. Comparison of speech recognition and localization performance in bilateral and unilateral cochlear implant users matched on duration of deafness and age at implantation. Ear Hear. 2008;29(3):352–9.",
+   "vi": "Dunn CC, et al. Comparison of speech recognition and localization performance in bilateral and unilateral cochlear implant users matched on duration of deafness and age at implantation. Ear Hear. 2008;29(3):352–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s124",
+   "en": "Dunn CC, et al. Bilateral and unilateral cochlear implant users compared on speech perception in noise. Ear Hear. 2010;31(2):296–8.",
+   "vi": "Dunn CC, et al. Bilateral and unilateral cochlear implant users compared on speech perception in noise. Ear Hear. 2010;31(2):296–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s125",
+   "en": "Eapen RJ, et al. Hearing-in-noise benefits after bilateral simultaneous cochlear implantation continue to improve 4 years after implantation. Otol Neurotol. 2009;30(2):153–9.",
+   "vi": "Eapen RJ, et al. Hearing-in-noise benefits after bilateral simultaneous cochlear implantation continue to improve 4 years after implantation. Otol Neurotol. 2009;30(2):153–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s126",
+   "en": "Illg A, et al. Speech comprehension in children and adolescents after sequential bilateral cochlear implantation with long interimplant interval. Otol Neurotol. 2013;34(4):682–9.",
+   "vi": "Illg A, et al. Speech comprehension in children and adolescents after sequential bilateral cochlear implantation with long interimplant interval. Otol Neurotol. 2013;34(4):682–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s127",
+   "en": "Ramsden JD, et al. Bilateral simultaneous cochlear implantation in children: our first 50 cases. Laryngoscope. 2009;119(12):2444–8.",
+   "vi": "Ramsden JD, et al. Bilateral simultaneous cochlear implantation in children: our first 50 cases. Laryngoscope. 2009;119(12):2444–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s128",
+   "en": "Ramsden JD, et al. Parental and program's decision making in paediatric simultaneous bilateral cochlear implantation: who says no and why? Int J Pediatr Otorhinolaryngol. 2009;73(10):1325–8.",
+   "vi": "Ramsden JD, et al. Parental and program's decision making in paediatric simultaneous bilateral cochlear implantation: who says no and why? Int J Pediatr Otorhinolaryngol. 2009;73(10):1325–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s129",
+   "en": "Chadha NK, et al. Speech detection in noise and spatial unmasking in children with simultaneous versus sequential bilateral cochlear implants. Otol Neurotol. 2011;32(7):1057–64.",
+   "vi": "Chadha NK, et al. Speech detection in noise and spatial unmasking in children with simultaneous versus sequential bilateral cochlear implants. Otol Neurotol. 2011;32(7):1057–64.",
+   "no_translate": true
+  },
+  {
+   "id": "s130",
+   "en": "Kocdor P, et al. The effect of interdevice interval on speech perception performance among bilateral, pediatric cochlear implant recipients. Laryngoscope. 2016;126(10):2389–94.",
+   "vi": "Kocdor P, et al. The effect of interdevice interval on speech perception performance among bilateral, pediatric cochlear implant recipients. Laryngoscope. 2016;126(10):2389–94.",
+   "no_translate": true
+  },
+  {
+   "id": "s131",
+   "en": "Sparreboom M, Snik AF, Mylanus EA. Sequential bilateral cochlear implantation in children: development of the primary auditory abilities of bilateral stimulation. Audiol Neurootol. 2011;16(4):203–13.",
+   "vi": "Sparreboom M, Snik AF, Mylanus EA. Sequential bilateral cochlear implantation in children: development of the primary auditory abilities of bilateral stimulation. Audiol Neurootol. 2011;16(4):203–13.",
+   "no_translate": true
+  },
+  {
+   "id": "s132",
+   "en": "Wolfe J, et al. 1-year postactivation results for sequentially implanted bilateral cochlear implant users. Otol Neurotol. 2007;28(5):589–96.",
+   "vi": "Wolfe J, et al. 1-year postactivation results for sequentially implanted bilateral cochlear implant users. Otol Neurotol. 2007;28(5):589–96.",
+   "no_translate": true
+  },
+  {
+   "id": "s133",
+   "en": "Friedmann DR, et al. Sequential bilateral cochlear implantation in the adolescent population. Laryngoscope. 2015;125(8):1952–8.",
+   "vi": "Friedmann DR, et al. Sequential bilateral cochlear implantation in the adolescent population. Laryngoscope. 2015;125(8):1952–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s134",
+   "en": "Ramsden JD, et al. European bilateral pediatric cochlear implant forum consensus statement. Otol Neurotol. 2012;33(4):561–5.",
+   "vi": "Ramsden JD, et al. European bilateral pediatric cochlear implant forum consensus statement. Otol Neurotol. 2012;33(4):561–5.",
+   "no_translate": true
+  },
+  {
+   "id": "s135",
+   "en": "Schulze-Gattermann H, et al. Cost-benefit analysis of pediatric cochlear implantation: German experience. Otol Neurotol. 2002;23(5):674–81.",
+   "vi": "Schulze-Gattermann H, et al. Cost-benefit analysis of pediatric cochlear implantation: German experience. Otol Neurotol. 2002;23(5):674–81.",
+   "no_translate": true
+  },
+  {
+   "id": "s136",
+   "en": "Barton GR, et al. Hearing-impaired children in the United Kingdom, IV: cost-effectiveness of pediatric cochlear implantation. Ear Hear. 2006;27(5):575–88.",
+   "vi": "Barton GR, et al. Hearing-impaired children in the United Kingdom, IV: cost-effectiveness of pediatric cochlear implantation. Ear Hear. 2006;27(5):575–88.",
+   "no_translate": true
+  },
+  {
+   "id": "s137",
+   "en": "Emmett SD, et al. GDP matters: cost effectiveness of cochlear implantation and deaf education in Sub-Saharan Africa. Otol Neurotol. 2015;36(8):1357–65.",
+   "vi": "Emmett SD, et al. GDP matters: cost effectiveness of cochlear implantation and deaf education in Sub-Saharan Africa. Otol Neurotol. 2015;36(8):1357–65.",
+   "no_translate": true
+  },
+  {
+   "id": "s138",
+   "en": "Summerfield AQ, et al. Estimates of the cost-effectiveness of pediatric bilateral cochlear implantation. Ear Hear. 2010;31(5):611–24.",
+   "vi": "Summerfield AQ, et al. Estimates of the cost-effectiveness of pediatric bilateral cochlear implantation. Ear Hear. 2010;31(5):611–24.",
+   "no_translate": true
+  },
+  {
+   "id": "s139",
+   "en": "Bess FH, Tharpe AM. Unilateral hearing impairment in children. Pediatrics. 1984;74(2):206–16.",
+   "vi": "Bess FH, Tharpe AM. Unilateral hearing impairment in children. Pediatrics. 1984;74(2):206–16.",
+   "no_translate": true
+  },
+  {
+   "id": "s140",
+   "en": "Friedmann DR, et al. Single-sided deafness cochlear implantation: candidacy, evaluation, and outcomes in children and adults. Otol Neurotol. 2016;37(2):e154–60.",
+   "vi": "Friedmann DR, et al. Single-sided deafness cochlear implantation: candidacy, evaluation, and outcomes in children and adults. Otol Neurotol. 2016;37(2):e154–60.",
+   "no_translate": true
+  },
+  {
+   "id": "s141",
+   "en": "Lieu JE, Tye-Murray N, Fu Q. Longitudinal study of children with unilateral hearing loss. Laryngoscope. 2012;122(9):2088–95.",
+   "vi": "Lieu JE, Tye-Murray N, Fu Q. Longitudinal study of children with unilateral hearing loss. Laryngoscope. 2012;122(9):2088–95.",
+   "no_translate": true
+  },
+  {
+   "id": "s142",
+   "en": "Bess FH, Tharpe AM. Performance and management of children with unilateral sensorineural hearing loss. Scand Audiol Suppl. 1988;30:75–9.",
+   "vi": "Bess FH, Tharpe AM. Performance and management of children with unilateral sensorineural hearing loss. Scand Audiol Suppl. 1988;30:75–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s143",
+   "en": "Sangen A, et al. Single-sided deafness affects language and auditory development - a case-control study. Clin Otolaryngol. 2017;42:979.",
+   "vi": "Sangen A, et al. Single-sided deafness affects language and auditory development - a case-control study. Clin Otolaryngol. 2017;42:979.",
+   "no_translate": true
+  },
+  {
+   "id": "s144",
+   "en": "Tibbetts K, et al. Interregional brain interactions in children with unilateral hearing loss. Otolaryngol Head Neck Surg. 2011;144(4):602–11.",
+   "vi": "Tibbetts K, et al. Interregional brain interactions in children with unilateral hearing loss. Otolaryngol Head Neck Surg. 2011;144(4):602–11.",
+   "no_translate": true
+  },
+  {
+   "id": "s145",
+   "en": "Arndt S, et al. Cochlear implantation in children with single-sided deafness: does aetiology and duration of deafness matter? Audiol Neurootol. 2015;20(Suppl 1):21–30.",
+   "vi": "Arndt S, et al. Cochlear implantation in children with single-sided deafness: does aetiology and duration of deafness matter? Audiol Neurootol. 2015;20(Suppl 1):21–30.",
+   "no_translate": true
+  },
+  {
+   "id": "s146",
+   "en": "Rahne T, Plontke SK. Functional result after cochlear implantation in children and adults with single-sided deafness. Otol Neurotol. 2016;37(9):e332–40.",
+   "vi": "Rahne T, Plontke SK. Functional result after cochlear implantation in children and adults with single-sided deafness. Otol Neurotol. 2016;37(9):e332–40.",
+   "no_translate": true
+  },
+  {
+   "id": "s147",
+   "en": "Brown KD, Dillon MT, Park LR. Benefits of cochlear implantation in childhood unilateral hearing loss (CUHL trial). Laryngoscope. 2022;132(Suppl 6):S1–S18.",
+   "vi": "Brown KD, Dillon MT, Park LR. Benefits of cochlear implantation in childhood unilateral hearing loss (CUHL trial). Laryngoscope. 2022;132(Suppl 6):S1–S18.",
+   "no_translate": true
+  },
+  {
+   "id": "s148",
+   "en": "Benchetrit L, et al. Cochlear implantation in children with singlesided deafness: a systematic review and meta-analysis. JAMA Otolaryngol Head Neck Surg. 2021;147(1):58–69.",
+   "vi": "Benchetrit L, et al. Cochlear implantation in children with singlesided deafness: a systematic review and meta-analysis. JAMA Otolaryngol Head Neck Surg. 2021;147(1):58–69.",
+   "no_translate": true
+  },
+  {
+   "id": "s149",
+   "en": "Peterson A, et al. Outcomes of cochlear implantation in children with auditory neuropathy. J Am Acad Audiol. 2003;14(4):188–201.",
+   "vi": "Peterson A, et al. Outcomes of cochlear implantation in children with auditory neuropathy. J Am Acad Audiol. 2003;14(4):188–201.",
+   "no_translate": true
+  },
+  {
+   "id": "s150",
+   "en": "Breneman AI, Gifford RH, Dejong MD. Cochlear implantation in children with auditory neuropathy spectrum disorder: long-term outcomes. J Am Acad Audiol. 2012;23(1):5–17.",
+   "vi": "Breneman AI, Gifford RH, Dejong MD. Cochlear implantation in children with auditory neuropathy spectrum disorder: long-term outcomes. J Am Acad Audiol. 2012;23(1):5–17.",
+   "no_translate": true
+  },
+  {
+   "id": "s151",
+   "en": "Zheng D, Liu X. Cochlear implantation outcomes in patients with OTOF mutations. Front Neurosci. 2020;14:447.",
+   "vi": "Zheng D, Liu X. Cochlear implantation outcomes in patients with OTOF mutations. Front Neurosci. 2020;14:447.",
+   "no_translate": true
+  },
+  {
+   "id": "s152",
+   "en": "Pelosi S, et al. Cochlear implantation versus hearing amplification in patients with auditory neuropathy spectrum disorder. Otolaryngol Head Neck Surg. 2013;148(5):815–21.",
+   "vi": "Pelosi S, et al. Cochlear implantation versus hearing amplification in patients with auditory neuropathy spectrum disorder. Otolaryngol Head Neck Surg. 2013;148(5):815–21.",
+   "no_translate": true
+  },
+  {
+   "id": "s153",
+   "en": "de Carvalho GM, et al. Performance of cochlear implants in pediatric patients with auditory neuropathy spectrum disorder. J Int Adv Otol. 2016;12(1):8–15.",
+   "vi": "de Carvalho GM, et al. Performance of cochlear implants in pediatric patients with auditory neuropathy spectrum disorder. J Int Adv Otol. 2016;12(1):8–15.",
+   "no_translate": true
+  },
+  {
+   "id": "s154",
+   "en": "Alyono JC, Oghalai JS. Should pediatric tympanomastoidectomy and cochlear implantation routinely be performed as outpatient surgery? Laryngoscope. 2015;125(5):1041–2.",
+   "vi": "Alyono JC, Oghalai JS. Should pediatric tympanomastoidectomy and cochlear implantation routinely be performed as outpatient surgery? Laryngoscope. 2015;125(5):1041–2.",
+   "no_translate": true
+  },
+  {
+   "id": "s155",
+   "en": "Liu JH, Roland PS, Waller MA. Outpatient cochlear implantation in the pediatric population. Otolaryngol Head Neck Surg. 2000;122(1):19–22.",
+   "vi": "Liu JH, Roland PS, Waller MA. Outpatient cochlear implantation in the pediatric population. Otolaryngol Head Neck Surg. 2000;122(1):19–22.",
+   "no_translate": true
+  },
+  {
+   "id": "s156",
+   "en": "Stephens J, Cruise A, Shaida A. Cochlear implants as a paediatric day surgery service. Cochlear Implants Int. 2010;11(Suppl 1):221–4.",
+   "vi": "Stephens J, Cruise A, Shaida A. Cochlear implants as a paediatric day surgery service. Cochlear Implants Int. 2010;11(Suppl 1):221–4.",
+   "no_translate": true
+  },
+  {
+   "id": "s157",
+   "en": "Migirov L, et al. Factors affecting choice of device by cochlear implant candidates. Otol Neurotol. 2009;30(6):743–6.",
+   "vi": "Migirov L, et al. Factors affecting choice of device by cochlear implant candidates. Otol Neurotol. 2009;30(6):743–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s158",
+   "en": "Basavaraj S, et al. Short-term versus long-term antibiotic prophy-laxis in cochlear implant surgery. Otol Neurotol. 2004;25(5):720–2. 102. Anne S, Ishman SL, Schwartz S. A systematic review of periop-erative versus prophylactic antibiotics for cochlear implantation. Ann Otol Rhinol Laryngol. 2016;125(11):893–9.",
+   "vi": "Basavaraj S, et al. Short-term versus long-term antibiotic prophy-laxis in cochlear implant surgery. Otol Neurotol. 2004;25(5):720–2. 102. Anne S, Ishman SL, Schwartz S. A systematic review of periop-erative versus prophylactic antibiotics for cochlear implantation. Ann Otol Rhinol Laryngol. 2016;125(11):893–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s159",
+   "en": "Sweeney AD, et al. 228 cases of cochlear implant receiver-stimulator placement in a tight subperiosteal pocket without fixation. Otolaryngol Head Neck Surg. 2015;152(4):712–7.",
+   "vi": "Sweeney AD, et al. 228 cases of cochlear implant receiver-stimulator placement in a tight subperiosteal pocket without fixation. Otolaryngol Head Neck Surg. 2015;152(4):712–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s160",
+   "en": "Cohen MS, et al. Surgical outcomes with subperiosteal pocket technique for cochlear implantation in very young children. Int J Pediatr Otorhinolaryngol. 2014;78(9):1545–7.",
+   "vi": "Cohen MS, et al. Surgical outcomes with subperiosteal pocket technique for cochlear implantation in very young children. Int J Pediatr Otorhinolaryngol. 2014;78(9):1545–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s161",
+   "en": "Orhan KS, et al. Spontaneous bone bed formation in cochlear implantation using the subperiosteal pocket technique. Otol Neurotol. 2014;35(10):1752–4.",
+   "vi": "Orhan KS, et al. Spontaneous bone bed formation in cochlear implantation using the subperiosteal pocket technique. Otol Neurotol. 2014;35(10):1752–4.",
+   "no_translate": true
+  },
+  {
+   "id": "s162",
+   "en": "Balkany TJ, et al. The temporalis pocket technique for cochlear implantation: an anatomic and clinical study. Otol Neurotol. 2009;30(7):903–7.",
+   "vi": "Balkany TJ, et al. The temporalis pocket technique for cochlear implantation: an anatomic and clinical study. Otol Neurotol. 2009;30(7):903–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s163",
+   "en": "Guldiken Y, et al. Subperiosteal temporal pocket versus standard technique in cochlear implantation: a comparative clinical study. Otol Neurotol. 2011;32(6):987–91.",
+   "vi": "Guldiken Y, et al. Subperiosteal temporal pocket versus standard technique in cochlear implantation: a comparative clinical study. Otol Neurotol. 2011;32(6):987–91.",
+   "no_translate": true
+  },
+  {
+   "id": "s164",
+   "en": "Jethanamest D, et al. Cochlear implant fixation using a subperi-osteal tight pocket without either suture or bone-recess technique. Laryngoscope. 2014;124(7):1674–7.",
+   "vi": "Jethanamest D, et al. Cochlear implant fixation using a subperi-osteal tight pocket without either suture or bone-recess technique. Laryngoscope. 2014;124(7):1674–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s165",
+   "en": "Papsin BC, et al. Characterization of retentive capacity of the sub-pericranial pocket in cochlear implants with and without a pedestal. Laryngoscope. 2016;126(5):1175–9.",
+   "vi": "Papsin BC, et al. Characterization of retentive capacity of the sub-pericranial pocket in cochlear implants with and without a pedestal. Laryngoscope. 2016;126(5):1175–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s166",
+   "en": "Parkes WJ, et al. Preliminary experience using a cochlear implant with a novel linear pedestal design. Int J Pediatr Otorhinolaryngol. 2017;93:42–6.",
+   "vi": "Parkes WJ, et al. Preliminary experience using a cochlear implant with a novel linear pedestal design. Int J Pediatr Otorhinolaryngol. 2017;93:42–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s167",
+   "en": "Bielamowicz SA, et al. Surgical dimensions of the facial recess in adults and children. Arch Otolaryngol Head Neck Surg. 1988;114(5):534–7.",
+   "vi": "Bielamowicz SA, et al. Surgical dimensions of the facial recess in adults and children. Arch Otolaryngol Head Neck Surg. 1988;114(5):534–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s168",
+   "en": "McRackan TR, et al. Comparison of cochlear implant relevant anat-omy in children versus adults. Otol Neurotol. 2012;33(3):328–34. 113. Fishman AJ, et al. Fluoroscopically assisted cochlear implanta-tion. Otol Neurotol. 2003;24(6):882–6.",
+   "vi": "McRackan TR, et al. Comparison of cochlear implant relevant anat-omy in children versus adults. Otol Neurotol. 2012;33(3):328–34. 113. Fishman AJ, et al. Fluoroscopically assisted cochlear implanta-tion. Otol Neurotol. 2003;24(6):882–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s169",
+   "en": "Coelho DH, Waltzman SB, Roland JT Jr. Implanting common cavity malformations using intraoperative fluoroscopy. Otol Neurotol. 2008;29(7):914–9.",
+   "vi": "Coelho DH, Waltzman SB, Roland JT Jr. Implanting common cavity malformations using intraoperative fluoroscopy. Otol Neurotol. 2008;29(7):914–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s170",
+   "en": "Kronenberg J, et al. The suprameatal approach: an alterna-tive surgical approach to cochlear implantation. Otol Neurotol. 2004;25(1):41–4; discussion 44–5.",
+   "vi": "Kronenberg J, et al. The suprameatal approach: an alterna-tive surgical approach to cochlear implantation. Otol Neurotol. 2004;25(1):41–4; discussion 44–5.",
+   "no_translate": true
+  },
+  {
+   "id": "s171",
+   "en": "Postelmans JT, et al. The suprameatal approach: a safe alterna-tive surgical technique for cochlear implantation. Otol Neurotol. 2010;31(2):196–203.",
+   "vi": "Postelmans JT, et al. The suprameatal approach: a safe alterna-tive surgical technique for cochlear implantation. Otol Neurotol. 2010;31(2):196–203.",
+   "no_translate": true
+  },
+  {
+   "id": "s172",
+   "en": "Free RH, et al. The role of subtotal petrosectomy in cochlear implant surgery--a report of 32 cases and review on indications. Otol Neurotol. 2013;34(6):1033–40.",
+   "vi": "Free RH, et al. The role of subtotal petrosectomy in cochlear implant surgery--a report of 32 cases and review on indications. Otol Neurotol. 2013;34(6):1033–40.",
+   "no_translate": true
+  },
+  {
+   "id": "s173",
+   "en": "Hunter JB, O’Connell BP, Wanna GB. Systematic review and meta-analysis of surgical complications following cochlear implantation in canal wall down mastoid cavities. Otolaryngol Head Neck Surg. 2016;115(4):555–63.",
+   "vi": "Hunter JB, O’Connell BP, Wanna GB. Systematic review and meta-analysis of surgical complications following cochlear implantation in canal wall down mastoid cavities. Otolaryngol Head Neck Surg. 2016;115(4):555–63.",
+   "no_translate": true
+  },
+  {
+   "id": "s174",
+   "en": "Colletti V, et al. New approach for cochlear implantation: cochle-ostomy through the middle fossa. Otolaryngol Head Neck Surg. 2000;123(4):467–74.",
+   "vi": "Colletti V, et al. New approach for cochlear implantation: cochle-ostomy through the middle fossa. Otolaryngol Head Neck Surg. 2000;123(4):467–74.",
+   "no_translate": true
+  },
+  {
+   "id": "s175",
+   "en": "Baraff LJ, Lee SI, Schriger DL. Outcomes of bacterial men-ingitis in children: a meta-analysis. Pediatr Infect Dis J. 1993;12(5):389–94.",
+   "vi": "Baraff LJ, Lee SI, Schriger DL. Outcomes of bacterial men-ingitis in children: a meta-analysis. Pediatr Infect Dis J. 1993;12(5):389–94.",
+   "no_translate": true
+  },
+  {
+   "id": "s176",
+   "en": "Tsuji RK, et al. Neural response thresholds in the Nucleus Contour cochlear implant before and after stylet removal. Acta Otolaryngol. 2009;129(11):1330–6.",
+   "vi": "Tsuji RK, et al. Neural response thresholds in the Nucleus Contour cochlear implant before and after stylet removal. Acta Otolaryngol. 2009;129(11):1330–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s177",
+   "en": "Cohen NL, Waltzman SB. Partial insertion of the nucleus mul-tichannel cochlear implant: technique and results. Am J Otol. 1993;14(4):357–61.",
+   "vi": "Cohen NL, Waltzman SB. Partial insertion of the nucleus mul-tichannel cochlear implant: technique and results. Am J Otol. 1993;14(4):357–61.",
+   "no_translate": true
+  },
+  {
+   "id": "s178",
+   "en": "Liu CC, et al. The impact of postmeningitic labyrinthitis ossifi-cans on speech performance after pediatric cochlear implantation. Otol Neurotol. 2015;36(10):1633–7.",
+   "vi": "Liu CC, et al. The impact of postmeningitic labyrinthitis ossifi-cans on speech performance after pediatric cochlear implantation. Otol Neurotol. 2015;36(10):1633–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s179",
+   "en": "Balkany T, et al. Surgical technique for implantation of the totally ossified cochlea. Laryngoscope. 1998;108(7):988–92.",
+   "vi": "Balkany T, et al. Surgical technique for implantation of the totally ossified cochlea. Laryngoscope. 1998;108(7):988–92.",
+   "no_translate": true
+  },
+  {
+   "id": "s180",
+   "en": "Gantz BJ, McCabe BF, Tyler RS. Use of multichannel cochlear implants in obstructed and obliterated cochleas. Otolaryngol Head Neck Surg. 1988;98(1):72–81.",
+   "vi": "Gantz BJ, McCabe BF, Tyler RS. Use of multichannel cochlear implants in obstructed and obliterated cochleas. Otolaryngol Head Neck Surg. 1988;98(1):72–81.",
+   "no_translate": true
+  },
+  {
+   "id": "s181",
+   "en": "Bhatia K, et al. Surgical complications and their management in a series of 300 consecutive pediatric cochlear implantations. Otol Neurotol. 2004;25(5):730–9.",
+   "vi": "Bhatia K, et al. Surgical complications and their management in a series of 300 consecutive pediatric cochlear implantations. Otol Neurotol. 2004;25(5):730–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s182",
+   "en": "Loundon N, et al. Medical and surgical complications in pedi-atric cochlear implantation. Arch Otolaryngol Head Neck Surg. 2010;136(1):12–5.",
+   "vi": "Loundon N, et al. Medical and surgical complications in pedi-atric cochlear implantation. Arch Otolaryngol Head Neck Surg. 2010;136(1):12–5.",
+   "no_translate": true
+  },
+  {
+   "id": "s183",
+   "en": "Francis HW, et al. Surgical factors in pediatric cochlear implanta-tion and their early effects on electrode activation and functional outcomes. Otol Neurotol. 2008;29(4):502–8.",
+   "vi": "Francis HW, et al. Surgical factors in pediatric cochlear implanta-tion and their early effects on electrode activation and functional outcomes. Otol Neurotol. 2008;29(4):502–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s184",
+   "en": "McJunkin J, Jeyakumar A. Complications in pediatric cochlear implants. Am J Otolaryngol. 2010;31(2):110–3.",
+   "vi": "McJunkin J, Jeyakumar A. Complications in pediatric cochlear implants. Am J Otolaryngol. 2010;31(2):110–3.",
+   "no_translate": true
+  },
+  {
+   "id": "s185",
+   "en": "Hou JH, et al. Postoperative complications in patients with cochlear implants and impacts of nursing intervention. Acta Otolaryngol. 2010;130(6):687–95.",
+   "vi": "Hou JH, et al. Postoperative complications in patients with cochlear implants and impacts of nursing intervention. Acta Otolaryngol. 2010;130(6):687–95.",
+   "no_translate": true
+  },
+  {
+   "id": "s186",
+   "en": "Sivam SK, et al. Consideration for routine outpatient pediatric cochlear implantation: a retrospective chart review of immediate post-operative complications. Int J Pediatr Otorhinolaryngol. 2017;94:95–9.",
+   "vi": "Sivam SK, et al. Consideration for routine outpatient pediatric cochlear implantation: a retrospective chart review of immediate post-operative complications. Int J Pediatr Otorhinolaryngol. 2017;94:95–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s187",
+   "en": "Farinetti A, et al. Cochlear implant complications in 403 patients: comparative study of adults and children and review of the literature. Eur Ann Otorhinolaryngol Head Neck Dis. 2014;131(3):177–82.",
+   "vi": "Farinetti A, et al. Cochlear implant complications in 403 patients: comparative study of adults and children and review of the literature. Eur Ann Otorhinolaryngol Head Neck Dis. 2014;131(3):177–82.",
+   "no_translate": true
+  },
+  {
+   "id": "s188",
+   "en": "Javia L, et al. Infectious complications and ventilation tubes in pediatric cochlear implant recipients. Laryngoscope. 2016;126(7):1671–6.",
+   "vi": "Javia L, et al. Infectious complications and ventilation tubes in pediatric cochlear implant recipients. Laryngoscope. 2016;126(7):1671–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s189",
+   "en": "Googe BJ, Carron JD. Analyzing complications of minimally invasive pediatric cochlear implantation: a review of 248 implantations. Am J Otolaryngol. 2016;37(1):44–50.",
+   "vi": "Googe BJ, Carron JD. Analyzing complications of minimally invasive pediatric cochlear implantation: a review of 248 implantations. Am J Otolaryngol. 2016;37(1):44–50.",
+   "no_translate": true
+  },
+  {
+   "id": "s190",
+   "en": "Raveh E, et al. Acute mastoiditis in children with a cochlear implant. Int J Pediatr Otorhinolaryngol. 2016;81:80–3.",
+   "vi": "Raveh E, et al. Acute mastoiditis in children with a cochlear implant. Int J Pediatr Otorhinolaryngol. 2016;81:80–3.",
+   "no_translate": true
+  },
+  {
+   "id": "s191",
+   "en": "Rubin LG, et al. Cochlear implants in children: surgical site infec-tions and prevention and treatment of acute otitis media and meningitis. Pediatrics. 2010;126(2):381–91.",
+   "vi": "Rubin LG, et al. Cochlear implants in children: surgical site infec-tions and prevention and treatment of acute otitis media and meningitis. Pediatrics. 2010;126(2):381–91.",
+   "no_translate": true
+  },
+  {
+   "id": "s192",
+   "en": "Walgama ES, et al. Management of electrode exposure after cochlear implantation. Otol Neurotol. 2012;33(7):1197–200. 138. Young NM, et al. Magnetic resonance imaging of cochlear implant recipients. Otol Neurotol. 2016;37(6):665–71.",
+   "vi": "Walgama ES, et al. Management of electrode exposure after cochlear implantation. Otol Neurotol. 2012;33(7):1197–200. 138. Young NM, et al. Magnetic resonance imaging of cochlear implant recipients. Otol Neurotol. 2016;37(6):665–71.",
+   "no_translate": true
+  },
+  {
+   "id": "s193",
+   "en": "Waltzman SB, et al. Open-set speech perception in con-genitally deaf children using cochlear implants. Am J Otol. 1997;18(3):342–9.",
+   "vi": "Waltzman SB, et al. Open-set speech perception in con-genitally deaf children using cochlear implants. Am J Otol. 1997;18(3):342–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s194",
+   "en": "Robbins AM, Svirsky M, Kirk KI. Children with implants can speak, but can they communicate? Otolaryngol Head Neck Surg. 1997;117(3 Pt 1):155–60.",
+   "vi": "Robbins AM, Svirsky M, Kirk KI. Children with implants can speak, but can they communicate? Otolaryngol Head Neck Surg. 1997;117(3 Pt 1):155–60.",
+   "no_translate": true
+  },
+  {
+   "id": "s195",
+   "en": "Geers AE, et al. Effects of communication mode on skills of long-term cochlear implant users. Ann Otol Rhinol Laryngol Suppl. 2000;185:89–92.",
+   "vi": "Geers AE, et al. Effects of communication mode on skills of long-term cochlear implant users. Ann Otol Rhinol Laryngol Suppl. 2000;185:89–92.",
+   "no_translate": true
+  },
+  {
+   "id": "s196",
+   "en": "Fitzpatrick EM, et al. Comparison of outcomes in children with hearing aids and cochlear implants. Cochlear Implants Int. 2012;13(1):5–15.",
+   "vi": "Fitzpatrick EM, et al. Comparison of outcomes in children with hearing aids and cochlear implants. Cochlear Implants Int. 2012;13(1):5–15.",
+   "no_translate": true
+  },
+  {
+   "id": "s197",
+   "en": "Tobey EA, et al. Influence of implantation age on school-age language performance in pediatric cochlear implant users. Int J Audiol. 2013;52(4):219–29.",
+   "vi": "Tobey EA, et al. Influence of implantation age on school-age language performance in pediatric cochlear implant users. Int J Audiol. 2013;52(4):219–29.",
+   "no_translate": true
+  },
+  {
+   "id": "s198",
+   "en": "Hodges AV, et al. Speech perception results in children with cochlear implants: contributing factors. Otolaryngol Head Neck Surg. 1999;121(1):31–4.",
+   "vi": "Hodges AV, et al. Speech perception results in children with cochlear implants: contributing factors. Otolaryngol Head Neck Surg. 1999;121(1):31–4.",
+   "no_translate": true
+  },
+  {
+   "id": "s199",
+   "en": "Illg A, Haack M, Lesinski-Schiedat A, et al. Long-term outcomes, education, and occupational level in cochlear implant recipients who were implanted in childhood. Ear Hear. 2017;38(5):577–87. 146. Brown RF, et al. Residual hearing preservation after pediatric cochlear implantation. Otol Neurotol. 2010;31(8):1221–6.",
+   "vi": "Illg A, Haack M, Lesinski-Schiedat A, et al. Long-term outcomes, education, and occupational level in cochlear implant recipients who were implanted in childhood. Ear Hear. 2017;38(5):577–87. 146. Brown RF, et al. Residual hearing preservation after pediatric cochlear implantation. Otol Neurotol. 2010;31(8):1221–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s200",
+   "en": "Skarzynski H, et al. Expanding pediatric cochlear implant can-didacy: a case study of electro-natural stimulation (ENS) in partial deafness treatment. Int J Pediatr Otorhinolaryngol. 2015;79(11):1896–900.",
+   "vi": "Skarzynski H, et al. Expanding pediatric cochlear implant can-didacy: a case study of electro-natural stimulation (ENS) in partial deafness treatment. Int J Pediatr Otorhinolaryngol. 2015;79(11):1896–900.",
+   "no_translate": true
+  },
+  {
+   "id": "s201",
+   "en": "Bruce IA, et al. Hearing preservation cochlear implantation in adolescents. Otol Neurotol. 2014;35(9):1552–9.",
+   "vi": "Bruce IA, et al. Hearing preservation cochlear implantation in adolescents. Otol Neurotol. 2014;35(9):1552–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s202",
+   "en": "Gantz BJ, et al. Bilateral cochlear implants in infants: a new approach--Nucleus Hybrid S12 project. Otol Neurotol. 2010;31(8):1300–9.",
+   "vi": "Gantz BJ, et al. Bilateral cochlear implants in infants: a new approach--Nucleus Hybrid S12 project. Otol Neurotol. 2010;31(8):1300–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s203",
+   "en": "Carlson ML, Patel NS, Tombers NM, et al. Hearing pres-ervation in pediatric cochlear implantation. Otol Neurotol. 2017;38(6):e128–e133.",
+   "vi": "Carlson ML, Patel NS, Tombers NM, et al. Hearing pres-ervation in pediatric cochlear implantation. Otol Neurotol. 2017;38(6):e128–e133.",
+   "no_translate": true
+  }
+ ],
+ "vocab": [
+  {
+   "id": "cochlear-implant",
+   "term": "cochlear implant",
+   "pos": "noun phrase",
+   "ipa": "/ˈkoʊkliər ˈɪmplænt/",
+   "meaning_vi": "ốc tai điện tử",
+   "category": "instrument",
+   "level": 1,
+   "abbreviation": "CI",
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "cochlear implant",
+     "vi_surface": "ốc tai điện tử"
+    },
+    {
+     "sentence_id": "s5",
+     "surface": "cochlear implant",
+     "vi_surface": "ốc tai điện tử"
+    },
+    {
+     "sentence_id": "s7",
+     "surface": "cochlear implants",
+     "vi_surface": "ốc tai điện tử"
+    }
+   ]
+  },
+  {
+   "id": "hearing-aid",
+   "term": "hearing aid",
+   "pos": "noun phrase",
+   "ipa": "/ˈhɪərɪŋ eɪd/",
+   "meaning_vi": "máy trợ thính",
+   "category": "instrument",
+   "level": 1,
+   "definition_vi": "Thiết bị khuếch đại âm đeo ở tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "hearing aids",
+     "vi_surface": "máy trợ thính"
+    },
+    {
+     "sentence_id": "s9",
+     "surface": "hearing aids",
+     "vi_surface": "máy trợ thính"
+    }
+   ]
+  },
+  {
+   "id": "hearing-preservation",
+   "term": "hearing preservation",
+   "pos": "noun phrase",
+   "ipa": "/ˈhɪərɪŋ ˌprɛzərˈveɪʃən/",
+   "meaning_vi": "bảo tồn sức nghe",
+   "category": "procedure",
+   "level": 2,
+   "definition_vi": "Giữ lại sức nghe còn lại khi cấy ốc tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s21",
+     "surface": "Hearing Preservation",
+     "vi_surface": "Bảo tồn sức nghe"
+    },
+    {
+     "sentence_id": "s23",
+     "surface": "hearing preservation",
+     "vi_surface": "bảo tồn sức nghe"
+    },
+    {
+     "sentence_id": "s27",
+     "surface": "hearing preservation",
+     "vi_surface": "Bảo tồn sức nghe"
+    }
+   ]
+  },
+  {
+   "id": "audiogram",
+   "term": "audiogram",
+   "pos": "noun",
+   "ipa": "/ˈɔːdioʊɡræm/",
+   "meaning_vi": "thính lực đồ",
+   "category": "investigation",
+   "level": 1,
+   "definition_vi": "Biểu đồ ngưỡng nghe theo tần số.",
+   "morphology": [
+    {
+     "part": "audio-",
+     "type": "root",
+     "meaning_vi": "nghe"
+    },
+    {
+     "part": "-gram",
+     "type": "suffix",
+     "meaning_vi": "bản ghi"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s25",
+     "surface": "audiogram",
+     "vi_surface": "thính lực đồ"
+    }
+   ]
+  },
+  {
+   "id": "electrode-array",
+   "term": "electrode array",
+   "pos": "noun phrase",
+   "ipa": "/ɪˈlɛktroʊd əˈreɪ/",
+   "meaning_vi": "dải điện cực",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Dãy điện cực luồn vào ốc tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s26",
+     "surface": "electrode array",
+     "vi_surface": "dải điện cực"
+    },
+    {
+     "sentence_id": "s38",
+     "surface": "electrode array",
+     "vi_surface": "dải điện cực"
+    },
+    {
+     "sentence_id": "s40",
+     "surface": "electrode arrays",
+     "vi_surface": "dải điện cực"
+    }
+   ]
+  },
+  {
+   "id": "scala-tympani",
+   "term": "scala tympani",
+   "pos": "noun phrase",
+   "ipa": "/ˈskeɪlə ˈtɪmpənaɪ/",
+   "meaning_vi": "thang nhĩ",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Ngăn dưới của ốc tai, chứa ngoại dịch, kết thúc ở cửa sổ tròn.",
+   "occurrences": [
+    {
+     "sentence_id": "s26",
+     "surface": "scala tympani",
+     "vi_surface": "thang nhĩ"
+    },
+    {
+     "sentence_id": "s54",
+     "surface": "scala tympani",
+     "vi_surface": "thang nhĩ"
+    },
+    {
+     "sentence_id": "s55",
+     "surface": "scala tympani",
+     "vi_surface": "thang nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "dexamethasone",
+   "term": "dexamethasone",
+   "pos": "noun",
+   "ipa": "/ˌdɛksəˈmɛθəsoʊn/",
+   "meaning_vi": "dexamethasone",
+   "category": "drug",
+   "level": 2,
+   "definition_vi": "Corticosteroid tổng hợp dùng tiêm trong hòm nhĩ.",
+   "occurrences": [
+    {
+     "sentence_id": "s26",
+     "surface": "dexamethasone"
+    },
+    {
+     "sentence_id": "s29",
+     "surface": "dexamethasone"
+    }
+   ]
+  },
+  {
+   "id": "cochleostomy",
+   "term": "cochleostomy",
+   "pos": "noun",
+   "ipa": "/ˌkɒkliˈɒstəmi/",
+   "meaning_vi": "mở ốc tai",
+   "category": "procedure",
+   "level": 2,
+   "definition_vi": "Khoan lỗ vào thang nhĩ để luồn điện cực.",
+   "morphology": [
+    {
+     "part": "cochle-",
+     "type": "root",
+     "meaning_vi": "ốc tai"
+    },
+    {
+     "part": "-ostomy",
+     "type": "suffix",
+     "meaning_vi": "mở lỗ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s26",
+     "surface": "cochleostomy",
+     "vi_surface": "mở ốc tai"
+    },
+    {
+     "sentence_id": "s33",
+     "surface": "cochleostomy",
+     "vi_surface": "mở ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "electrode",
+   "term": "electrode",
+   "pos": "noun",
+   "ipa": "/ɪˈlɛktroʊd/",
+   "meaning_vi": "điện cực",
+   "category": "instrument",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s29",
+     "surface": "electrode",
+     "vi_surface": "điện cực"
+    },
+    {
+     "sentence_id": "s38",
+     "surface": "electrode",
+     "vi_surface": "điện cực"
+    },
+    {
+     "sentence_id": "s39",
+     "surface": "electrode",
+     "vi_surface": "điện cực"
+    }
+   ]
+  },
+  {
+   "id": "cochlea",
+   "term": "cochlea",
+   "pos": "noun",
+   "ipa": "/ˈkoʊkliə/",
+   "meaning_vi": "ốc tai",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần tai trong hình xoắn ốc, chứa cơ quan thính giác.",
+   "occurrences": [
+    {
+     "sentence_id": "s38",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    },
+    {
+     "sentence_id": "s39",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "receiver-stimulator",
+   "term": "receiver-stimulator",
+   "pos": "noun phrase",
+   "ipa": "/rɪˈsiːvər ˈstɪmjʊleɪtər/",
+   "meaning_vi": "bộ thu – kích thích",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Phần cấy dưới da nhận tín hiệu và phát xung điện tới điện cực.",
+   "occurrences": [
+    {
+     "sentence_id": "s54",
+     "surface": "receiver-stimulator",
+     "vi_surface": "bộ thu – kích thích"
+    },
+    {
+     "sentence_id": "s55",
+     "surface": "receiver-stimulator",
+     "vi_surface": "bộ thu – kích thích"
+    }
+   ]
+  },
+  {
+   "id": "subperiosteal-pocket",
+   "term": "subperiosteal pocket",
+   "pos": "noun phrase",
+   "ipa": "/ˌsʌbpɛriˈɒstiəl ˈpɒkɪt/",
+   "meaning_vi": "túi dưới màng xương",
+   "category": "procedure",
+   "level": 3,
+   "definition_vi": "Túi bóc dưới màng xương để giữ bộ thu – kích thích.",
+   "morphology": [
+    {
+     "part": "sub-",
+     "type": "prefix",
+     "meaning_vi": "dưới"
+    },
+    {
+     "part": "peri-",
+     "type": "prefix",
+     "meaning_vi": "quanh"
+    },
+    {
+     "part": "oste-",
+     "type": "root",
+     "meaning_vi": "xương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s55",
+     "surface": "subperiosteal pocket",
+     "vi_surface": "túi dưới màng xương"
+    }
+   ]
+  }
+ ]
+}

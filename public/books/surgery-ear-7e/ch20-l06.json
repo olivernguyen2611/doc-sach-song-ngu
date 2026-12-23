@@ -1,0 +1,1141 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch20",
+ "lesson_id": "ch20-l06",
+ "title_en": "Outcomes",
+ "title_vi": "Kết quả",
+ "specialty": "ent",
+ "source": {
+  "pages": "300-302"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "300"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s11",
+    "s12",
+    "s13"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s14",
+    "s15",
+    "s16",
+    "s17"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "page_marker",
+   "page": "301"
+  },
+  {
+   "id": "b8",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s18"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s19",
+    "s20",
+    "s21",
+    "s22"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s23"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s32"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s33",
+    "s34",
+    "s35",
+    "s36"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s37"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s43"
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s44",
+    "s45",
+    "s46",
+    "s47",
+    "s48",
+    "s49",
+    "s50"
+   ]
+  },
+  {
+   "id": "b18",
+   "type": "page_marker",
+   "page": "302"
+  },
+  {
+   "id": "b19",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s51"
+   ]
+  },
+  {
+   "id": "b20",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s52",
+    "s53",
+    "s54",
+    "s55",
+    "s56",
+    "s57"
+   ]
+  },
+  {
+   "id": "b21",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s58",
+    "s59",
+    "s60",
+    "s61",
+    "s62"
+   ]
+  },
+  {
+   "id": "b22",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s63",
+    "s64",
+    "s65"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Outcomes",
+   "vi": "Kết quả"
+  },
+  {
+   "id": "s2",
+   "en": "In the nearly four decades since FDA approval in the United States, CI outcomes continue to improve as the result of improved hardware, software/programming, and the expansion of implant criteria to include patients with better preoperative and residual hearing [118].",
+   "vi": "Trong gần bốn thập kỷ kể từ khi được FDA chấp thuận tại Hoa Kỳ, kết quả của cấy ốc tai điện tử tiếp tục cải thiện nhờ phần cứng, phần mềm/lập trình tốt hơn và nhờ tiêu chuẩn chỉ định mở rộng sang những bệnh nhân còn sức nghe trước mổ và sức nghe còn lại tốt hơn [ 118 ]."
+  },
+  {
+   "id": "s3",
+   "en": "The 1995 National Institutes of Health consensus statement set expectations for postoperative sentence scores of at least 80% [119].",
+   "vi": "Tuyên bố đồng thuận năm 1995 của Viện Y tế Quốc gia Hoa Kỳ đặt kỳ vọng điểm nhận biết câu sau mổ đạt ít nhất 80% [ 119 ]."
+  },
+  {
+   "id": "s4",
+   "en": "While speech recognition testing through open-set word and sentence lists remain the gold standard for measuring objective benefit from the device, increasingly quality of life questionnaires are emerging as essential, complementary tools to assess the patient condition both prior to and after CI surgery [120, 121].",
+   "vi": "Tuy đo nhận biết lời nói bằng danh sách từ và câu bộ mở vẫn là tiêu chuẩn vàng để đánh giá khách quan lợi ích của thiết bị, các bộ câu hỏi chất lượng sống ngày càng nổi lên như công cụ thiết yếu, bổ sung để đánh giá tình trạng người bệnh cả trước và sau mổ [ 120 , 121 ]."
+  },
+  {
+   "id": "s5",
+   "en": "A flurry of recent research has focused on analyzing and affecting the factors that determine hearing outcomes for the individual patient undergoing CI surgery.",
+   "vi": "Gần đây có hàng loạt nghiên cứu tập trung phân tích và tác động vào các yếu tố quyết định kết quả nghe của từng bệnh nhân được cấy ốc tai điện tử."
+  },
+  {
+   "id": "s6",
+   "en": "However, there remains a considerable degree of variability among postoperative speech performance, even among high-volume CI centers.",
+   "vi": "Tuy nhiên, vẫn còn khác biệt đáng kể về khả năng nghe hiểu lời nói sau mổ, ngay cả giữa các trung tâm có lượng ca lớn."
+  },
+  {
+   "id": "s7",
+   "en": "A recent, large multicenter report estimated mean word recognition score testing at 1 year between 42.1% and 51.2% [122].",
+   "vi": "Một báo cáo đa trung tâm lớn gần đây ước tính điểm nhận biết từ trung bình ở thời điểm 1 năm nằm trong khoảng 42,1% đến 51,2% [ 122 ]."
+  },
+  {
+   "id": "s8",
+   "en": "These differences may be the result of institutional practices, referral patterns, primary spoken language, timing of postoperative assessment, programming methodologies, and patient population, among other factors.",
+   "vi": "Những khác biệt này có thể do thực hành của từng cơ sở, cách thức chuyển tuyến, ngôn ngữ chính của người bệnh, thời điểm đánh giá sau mổ, phương pháp lập trình và đặc điểm quần thể bệnh nhân, cùng nhiều yếu tố khác."
+  },
+  {
+   "id": "s9",
+   "en": "In terms of predicting outcomes for the individual postlingually deafened adult patient, factors such as age at implantation, duration of deafness, sex, etiology of the hearing loss, and preoperative speech recognition scores are statistically significant but are associated with a low effect size [122, 123].",
+   "vi": "Về dự đoán kết quả cho từng bệnh nhân người lớn điếc sau khi biết nói, các yếu tố như tuổi khi cấy, thời gian điếc, giới tính, nguyên nhân nghe kém và điểm nhận biết lời nói trước mổ đều có ý nghĩa thống kê nhưng độ lớn tác động thấp [ 122 , 123 ]."
+  },
+  {
+   "id": "s10",
+   "en": "Other factors known to affect individual outcomes include spiral ganglion cell count [124], top-down processing, neural health [125, 126], electrode position and depth [44, 45, 49, 59, 127], utilization of residual low-frequency acoustic hearing [128, 129], aural rehabilitation [130, 131], and daily device usage “datalogging” [132, 133].",
+   "vi": "Những yếu tố khác được biết là ảnh hưởng tới kết quả cá nhân gồm số lượng tế bào hạch xoắn [ 124 ], xử lý từ trên xuống, sức khỏe thần kinh [ 125 , 126 ], vị trí và độ sâu của điện cực [ 44 , 45 , 49 , 59 , 127 ], việc tận dụng sức nghe âm học tần số thấp còn lại [ 128 , 129 ], phục hồi chức năng nghe [ 130 , 131 ] và dữ liệu ghi nhận thời gian dùng thiết bị hằng ngày [ 132 , 133 ]."
+  },
+  {
+   "id": "s11",
+   "en": "In certain situations, patients may benefit from cochlear implantation even when objective speech outcomes may be lower than average.",
+   "vi": "Trong một số tình huống, bệnh nhân vẫn có thể hưởng lợi từ cấy ốc tai điện tử ngay cả khi kết quả nghe hiểu lời nói khách quan thấp hơn mức trung bình."
+  },
+  {
+   "id": "s12",
+   "en": "As a result, careful preoperative counseling and a multidisciplinary approach to decision-making should be considered for patients with auditory neuropathy spectrum disorder (ANSD) [134, 135], traumatic brain injury [136, 137], neurofibromatosis type II [138, 139], as well as stable observed or treated sporadic vestibular schwannomas [140, 141].",
+   "vi": "Vì vậy, cần tư vấn kỹ trước mổ và tiếp cận đa chuyên khoa khi ra quyết định cho bệnh nhân rối loạn phổ bệnh thần kinh thính giác (ANSD) [ 134 , 135 ], chấn thương sọ não [ 136 , 137 ], u xơ thần kinh type II [ 138 , 139 ], cũng như u bao sợi thần kinh tiền đình rải rác đã ổn định sau theo dõi hoặc điều trị [ 140 , 141 ]."
+  },
+  {
+   "id": "s13",
+   "en": "Outcomes for patients receiving CI for postmeningitis hearing loss are dictated by time-to-intervention, intraoperative findings, and other neurological sequelae [142].",
+   "vi": "Kết quả ở bệnh nhân cấy ốc tai điện tử vì nghe kém sau viêm màng não phụ thuộc vào thời gian tới khi can thiệp, các phát hiện trong mổ và các di chứng thần kinh khác [ 142 ]."
+  },
+  {
+   "id": "s14",
+   "en": "Congenitally or prelingually deafened adults with bilateral auditory deprivation tend to have poor speech intelligibility after CI with variable detection of speech sounds or environmental cues and will likely require continued lipreading and/or sign language postimplantation [143, 144].",
+   "vi": "Người lớn điếc bẩm sinh hoặc điếc trước khi biết nói, bị thiếu hụt thính giác cả hai bên, thường có độ rõ lời nói kém sau cấy với khả năng phát hiện âm lời nói hoặc tín hiệu môi trường thay đổi, và nhiều khả năng vẫn phải tiếp tục đọc hình miệng và/hoặc dùng ngôn ngữ ký hiệu sau cấy [ 143 , 144 ]."
+  },
+  {
+   "id": "s15",
+   "en": "However, modest improvements in health-related quality of life metrics after CI suggest that even improvement in sound perception may be a meaningful result for these patients [145, 146].",
+   "vi": "Tuy nhiên, mức cải thiện khiêm tốn về các chỉ số chất lượng sống liên quan tới sức khỏe sau cấy cho thấy ngay cả việc cải thiện khả năng cảm nhận âm thanh cũng có thể là kết quả có ý nghĩa với nhóm bệnh nhân này [ 145 , 146 ]."
+  },
+  {
+   "id": "s16",
+   "en": "As a result, careful counseling is required to assess motivations and define expectations for this group of patients.",
+   "vi": "Vì vậy, cần tư vấn kỹ để đánh giá động cơ và xác định kỳ vọng cho nhóm này."
+  },
+  {
+   "id": "s17",
+   "en": "In contrast, adults with a single long-deafened ear in the presence of aided contralateral hearing tend to have similar outcomes regardless of the ear that is implanted, supporting the notion that central auditory processing persists despite monaural auditory deprivation.",
+   "vi": "Ngược lại, người lớn có một tai điếc lâu ngày trong khi tai đối bên vẫn nghe được nhờ trợ thính thường có kết quả tương tự nhau bất kể cấy tai nào, ủng hộ quan điểm rằng xử lý thính giác trung ương vẫn được duy trì dù một tai bị thiếu hụt thính giác."
+  },
+  {
+   "id": "s18",
+   "en": "Special Considerations",
+   "vi": "Những vấn đề đặc biệt"
+  },
+  {
+   "id": "s19",
+   "en": "Several scenarios deserve special mention with regard to clinical decision-making and CIs.",
+   "vi": "Một số tình huống đáng được nhắc riêng khi bàn về quyết định lâm sàng và ốc tai điện tử."
+  },
+  {
+   "id": "s20",
+   "en": "We are currently in a period of rapid expansion for CI indications, which implies a much broader and diverse population of potential CI candidates.",
+   "vi": "Chúng ta đang ở giai đoạn mở rộng nhanh chóng các chỉ định, đồng nghĩa với một quần thể ứng viên rộng và đa dạng hơn nhiều."
+  },
+  {
+   "id": "s21",
+   "en": "As clinician and public awareness improves, patients that were not previously considered to be candidates may be referred for CI evaluation.",
+   "vi": "Khi nhận thức của thầy thuốc và cộng đồng được nâng lên, những bệnh nhân trước đây không được xem là ứng viên nay có thể được gửi tới đánh giá."
+  },
+  {
+   "id": "s22",
+   "en": "CI surgeons and audiologists must evaluate their own outcomes to provide the best recommendations for patients that may still benefit more from regular amplification, have different or unrealistic expectations, or be at risk of becoming a nonuser.",
+   "vi": "Phẫu thuật viên và chuyên viên thính học phải tự đánh giá kết quả của chính mình để đưa ra khuyến cáo tốt nhất cho những bệnh nhân có thể vẫn hưởng lợi nhiều hơn từ khuếch đại thông thường, có kỳ vọng khác biệt hoặc không thực tế, hoặc có nguy cơ trở thành người không dùng thiết bị."
+  },
+  {
+   "id": "s23",
+   "en": "Bilateral Implantation",
+   "vi": "Cấy ghép hai bên"
+  },
+  {
+   "id": "s24",
+   "en": "For patients who are CI candidates for both ears, it is wellestablished that bilateral CI placement provides additional benefits as compared to a single, unilateral device.",
+   "vi": "Với bệnh nhân đủ tiêu chuẩn cấy cả hai tai, đã được khẳng định rõ rằng cấy hai bên mang lại lợi ích tăng thêm so với một thiết bị đơn lẻ."
+  },
+  {
+   "id": "s25",
+   "en": "While a unilateral CI generally provides good speech recognition in quiet environments, restoration of useful binaural hearing through bilateral implantation is advantageous for hearing comprehension in noise, sound localization, and overcoming the head shadow effect [147, 148].",
+   "vi": "Tuy một thiết bị đơn bên nói chung cho khả năng nhận biết lời nói tốt trong môi trường yên tĩnh, việc phục hồi khả năng nghe hai tai hữu ích nhờ cấy hai bên lại có lợi cho nghe hiểu trong tiếng ồn, định vị âm thanh và khắc phục hiệu ứng bóng đầu [ 147 , 148 ]."
+  },
+  {
+   "id": "s26",
+   "en": "In practice, we generally advise adults to first undergo implantation in the poorer-hearing ear.",
+   "vi": "Trên thực tế, chúng tôi thường khuyên người lớn cấy trước ở tai nghe kém hơn."
+  },
+  {
+   "id": "s27",
+   "en": "With adequate follow-up and device usage, it is not uncommon to see patients exceed the speech recognition performance of their contralateral, previously better-hearing ear.",
+   "vi": "Với việc theo dõi đầy đủ và sử dụng thiết bị đều đặn, không hiếm khi thấy bệnh nhân đạt khả năng nhận biết lời nói vượt cả tai đối bên vốn nghe tốt hơn trước đó."
+  },
+  {
+   "id": "s28",
+   "en": "For bimodal patients (utilizing one CI with a hearing aid on the non-implanted side), the clinical decision-making with regard to second-side implantation is not always straightforward.",
+   "vi": "Với bệnh nhân dùng hai phương thức (một ốc tai điện tử cùng máy trợ thính ở bên chưa cấy), việc quyết định cấy bên thứ hai không phải lúc nào cũng đơn giản."
+  },
+  {
+   "id": "s29",
+   "en": "Standard audiometric setups with a single loudspeaker are not sensitive enough to distinguish performance between bimodal and the bilateral CI conditions.",
+   "vi": "Thiết lập đo thính lực chuẩn với một loa đơn không đủ nhạy để phân biệt hiệu quả giữa điều kiện hai phương thức và điều kiện hai ốc tai điện tử."
+  },
+  {
+   "id": "s30",
+   "en": "Interestingly, the patient’s response to the question “Do you think you need a second CI?” provides a high sensitivity for identifying patients that would benefit from a second CI and a moderately high specificity in determining patients that would perform better in their existing bimodal configuration [149].",
+   "vi": "Điều thú vị là câu trả lời của bệnh nhân cho câu hỏi \"Bạn có nghĩ mình cần ốc tai điện tử thứ hai không?\" có độ nhạy cao trong việc xác định những người sẽ hưởng lợi từ thiết bị thứ hai, và độ đặc hiệu khá cao trong việc xác định những người sẽ làm tốt hơn với cấu hình hai phương thức hiện có [ 149 ]."
+  },
+  {
+   "id": "s31",
+   "en": "As a result, we tend to offer a second CI to adults once they express a desire to undergo bilateral implantation.",
+   "vi": "Vì vậy, chúng tôi thường đề xuất cấy thiết bị thứ hai cho người lớn khi họ bày tỏ mong muốn được cấy hai bên."
+  },
+  {
+   "id": "s32",
+   "en": "Single-Sided Deafness (SSD) and Asymmetric Hearing Loss (AHL)",
+   "vi": "Điếc một bên (SSD) và nghe kém không đối xứng (AHL)"
+  },
+  {
+   "id": "s33",
+   "en": "Traditionally, evaluation of CI candidacy was based on the best-aided or bilateral condition rather than consideration of each individual ear.",
+   "vi": "Theo truyền thống, việc đánh giá chỉ định cấy ốc tai điện tử dựa trên điều kiện trợ thính tốt nhất hoặc điều kiện nghe hai tai chứ không xét từng tai riêng lẻ."
+  },
+  {
+   "id": "s34",
+   "en": "As a result, patients with SSD or AHL were not considered candidates for CI given that their bilateral performance was above FDA labeling thresholds.",
+   "vi": "Do đó, bệnh nhân điếc một bên hoặc nghe kém không đối xứng không được xem là ứng viên vì hiệu quả nghe hai tai của họ vượt ngưỡng ghi trên nhãn FDA."
+  },
+  {
+   "id": "s35",
+   "en": "While the recent FDA approvals for SSD and AHL have focused on speech performance for the ear to be implanted, they remain relatively conservative in their criteria (5% CNC word score for the ear to be implanted).",
+   "vi": "Tuy các chấp thuận gần đây của FDA cho điếc một bên và nghe kém không đối xứng đã tập trung vào khả năng nghe lời của tai dự kiến cấy, tiêu chuẩn vẫn còn tương đối dè dặt (điểm từ CNC ≤5% ở tai dự kiến cấy)."
+  },
+  {
+   "id": "s36",
+   "en": "Recent studies examining outcomes for patients with bimodal rehabilitation of AHL suggest that CI candidacy should be based solely on the ear to be implanted, rather than the bilateral condition or the status of the better-hearing ear [17, 150, 151].",
+   "vi": "Các nghiên cứu gần đây về kết quả phục hồi chức năng hai phương thức ở bệnh nhân nghe kém không đối xứng gợi ý rằng chỉ định nên dựa hoàn toàn vào tai dự kiến cấy, chứ không dựa vào điều kiện nghe hai tai hay tình trạng của tai nghe tốt hơn [ 17 , 150 , 151 ]."
+  },
+  {
+   "id": "s37",
+   "en": "Electroacoustic Stimulation (EAS)",
+   "vi": "Kích thích điện – âm (EAS)"
+  },
+  {
+   "id": "s38",
+   "en": "Early investigations regarding hearing preservation CI surgery and EAS were focused on the utilization of shorter electrode arrays in an effort to avoid acoustic trauma at the lower frequencies.",
+   "vi": "Những nghiên cứu ban đầu về phẫu thuật bảo tồn sức nghe và kích thích điện – âm tập trung vào việc dùng dải điện cực ngắn hơn nhằm tránh sang chấn âm học ở các tần số thấp."
+  },
+  {
+   "id": "s39",
+   "en": "We now know that a combination of soft surgical technique with newer, full-length electrode designs allows hearing preservation in a majority of cases [152].",
+   "vi": "Nay chúng ta biết rằng kết hợp kỹ thuật mổ mềm với các thiết kế điện cực dài đầy đủ đời mới cho phép bảo tồn sức nghe ở phần lớn trường hợp [ 152 ]."
+  },
+  {
+   "id": "s40",
+   "en": "Patients utilizing combined EAS demonstrate improved speech perception in noise of approximately 10–15% on speech testing or 2–3 dB improvement in the signal-to-noise ratio (SNR) [31].",
+   "vi": "Bệnh nhân dùng kích thích điện – âm phối hợp có khả năng nhận thức lời nói trong tiếng ồn tốt hơn khoảng 10–15% trên các trắc nghiệm lời nói, hoặc cải thiện 2–3 dB về tỷ số tín hiệu/ồn (SNR) [ 31 ]."
+  },
+  {
+   "id": "s41",
+   "en": "The presence of low-frequency acoustic cues allows improved sound localization and music appreciation as compared to the electric-only stimulation of traditional CIs [153].",
+   "vi": "Việc còn các tín hiệu âm học tần số thấp giúp định vị âm thanh và thưởng thức âm nhạc tốt hơn so với kích thích thuần điện của ốc tai điện tử truyền thống [ 153 ]."
+  },
+  {
+   "id": "s42",
+   "en": "EAS continues to be underutilized in the adult CI population [154].",
+   "vi": "Kích thích điện – âm vẫn còn được sử dụng chưa đúng mức ở người lớn [ 154 ]."
+  },
+  {
+   "id": "s43",
+   "en": "Tinnitus",
+   "vi": "Ù tai"
+  },
+  {
+   "id": "s44",
+   "en": "The modulation and/or suppression of tinnitus is a wellknown sequelae of CI surgery.",
+   "vi": "Việc ù tai được điều biến và/hoặc bị ức chế là một hệ quả đã được biết rõ của phẫu thuật cấy ốc tai điện tử."
+  },
+  {
+   "id": "s45",
+   "en": "In fact, some of the earliest studies regarding CI for patients with SSD were focused on methods to improve incapacitating, unilateral tinnitus [155].",
+   "vi": "Thực tế, một số nghiên cứu sớm nhất về cấy ốc tai điện tử cho bệnh nhân điếc một bên tập trung vào cách cải thiện tình trạng ù tai một bên gây mất khả năng lao động [ 155 ]."
+  },
+  {
+   "id": "s46",
+   "en": "Recent meta-analyses suggest that approximately 88% of patients with SSD experience some improvement or resolution of their tinnitus symptoms after CI [156, 157].",
+   "vi": "Các phân tích gộp gần đây gợi ý khoảng 88% bệnh nhân điếc một bên có cải thiện hoặc hết triệu chứng ù tai sau cấy [ 156 , 157 ]."
+  },
+  {
+   "id": "s47",
+   "en": "While not an approved indication for these devices, CI surgery may actually be one of the more successful treatment options for incapacitating unilateral tinnitus for patients with SSD.",
+   "vi": "Tuy không phải là chỉ định được chấp thuận, cấy ốc tai điện tử thực sự có thể là một trong những lựa chọn điều trị thành công hơn cả cho ù tai một bên gây mất khả năng lao động ở bệnh nhân điếc một bên."
+  },
+  {
+   "id": "s48",
+   "en": "In contrast, effects on tinnitus remain much more variable for patients with bilateral SNHL after CI.",
+   "vi": "Ngược lại, tác động lên ù tai lại thay đổi nhiều hơn ở bệnh nhân nghe kém tiếp nhận hai bên sau cấy."
+  },
+  {
+   "id": "s49",
+   "en": "For this group, tinnitus questionnaire scores generally tend to improve after CI surgery, but a non-trivial group of patients experience either worsening or new-onset tinnitus symptoms.",
+   "vi": "Ở nhóm này, điểm bộ câu hỏi ù tai nhìn chung có xu hướng cải thiện sau mổ, nhưng một tỷ lệ không nhỏ bệnh nhân lại nặng thêm hoặc mới xuất hiện ù tai."
+  },
+  {
+   "id": "s50",
+   "en": "[158, 159] As a result, CI candidates with bilateral SNHL and bothersome tinnitus should be counseled thoroughly regarding the wide range of possible effects on tinnitus before undergoing surgery.",
+   "vi": "[ 158 , 159 ] Vì vậy, ứng viên nghe kém tiếp nhận hai bên kèm ù tai khó chịu cần được tư vấn thật kỹ về phạm vi rất rộng các tác động có thể có lên ù tai trước khi mổ."
+  },
+  {
+   "id": "s51",
+   "en": "Labyrinthitis Ossificans",
+   "vi": "Cốt hóa mê nhĩ"
+  },
+  {
+   "id": "s52",
+   "en": "Labyrinthitis may occur as the result of infection, inflammation, temporal bone trauma, hemorrhage, or tumor.",
+   "vi": "Viêm mê nhĩ có thể xảy ra do nhiễm khuẩn, viêm, chấn thương xương thái dương, chảy máu hoặc u."
+  },
+  {
+   "id": "s53",
+   "en": "Pathologic ossification of the membranous labyrinth or endosteum as a sequela of labyrinthitis is referred to as labyrinthitis ossificans.",
+   "vi": "Tình trạng cốt hóa bệnh lý của mê nhĩ màng hoặc lớp nội cốt mạc như một di chứng của viêm mê nhĩ được gọi là cốt hóa mê nhĩ."
+  },
+  {
+   "id": "s54",
+   "en": "Clinicians should monitor patients with temporal bone trauma, especially those with otic-capsule involving fractures, for progressive sensorineural hearing loss and radiographic signs of ossification.",
+   "vi": "Thầy thuốc cần theo dõi bệnh nhân chấn thương xương thái dương, nhất là những trường hợp đường vỡ qua bao mê nhĩ, để phát hiện nghe kém tiếp nhận tiến triển và dấu hiệu cốt hóa trên hình ảnh."
+  },
+  {
+   "id": "s55",
+   "en": "With a properly timed intervention, outcomes for CI among temporal bone trauma patients are excellent [160].",
+   "vi": "Với can thiệp đúng thời điểm, kết quả cấy ốc tai điện tử ở bệnh nhân chấn thương xương thái dương là rất tốt [ 160 ]."
+  },
+  {
+   "id": "s56",
+   "en": "A separate scenario involves patients with profound hearing loss after bacterial meningitis, as up to a third of this group subsequently develop labyrinthitis ossificans [161].",
+   "vi": "Một tình huống khác là bệnh nhân nghe kém mức sâu sau viêm màng não do vi khuẩn, vì tới một phần ba nhóm này sau đó xuất hiện cốt hóa mê nhĩ [ 161 ]."
+  },
+  {
+   "id": "s57",
+   "en": "Early intervention and counseling is essential for patients at risk of developing labyrinthitis ossificans, as progressive ossification may preclude successful CI device placement in these scenarios.",
+   "vi": "Can thiệp và tư vấn sớm là thiết yếu với bệnh nhân có nguy cơ cốt hóa mê nhĩ, vì cốt hóa tiến triển có thể khiến không đặt được thiết bị."
+  },
+  {
+   "id": "s58",
+   "en": "Imaging is particularly useful in cases of temporal bone fracture or post-meningitis SNHL to evaluate the inner ear for labyrinthitis ossificans and guide the timing of potential intervention.",
+   "vi": "Hình ảnh đặc biệt hữu ích trong các trường hợp vỡ xương thái dương hoặc nghe kém tiếp nhận sau viêm màng não, để đánh giá tai trong tìm cốt hóa mê nhĩ và định hướng thời điểm can thiệp."
+  },
+  {
+   "id": "s59",
+   "en": "In the acute phase of labyrinthitis, contrast enhancement of the labyrinth on MRI is common (Fig. 20.12).",
+   "vi": "Trong giai đoạn cấp của viêm mê nhĩ, mê nhĩ bắt thuốc cản từ trên MRI là thường gặp (Hình 20.12 )."
+  },
+  {
+   "id": "s60",
+   "en": "In the months after initial insult, T2-weighted sequences may be useful for detecting the presence of intracochlear fibrosis and assessing the patency of the membranous labyrinth.",
+   "vi": "Trong những tháng sau tổn thương ban đầu, chuỗi xung T2 có thể hữu ích để phát hiện xơ hóa trong ốc tai và đánh giá độ thông thoáng của mê nhĩ màng."
+  },
+  {
+   "id": "s61",
+   "en": "CT has a role in the diagnosis of temporal bone fractures and the assessing the degree of intracochlear ossification (Fig. 20.13).",
+   "vi": "CT có vai trò chẩn đoán vỡ xương thái dương và đánh giá mức độ cốt hóa trong ốc tai (Hình 20.13 )."
+  },
+  {
+   "id": "s62",
+   "en": "In general, we advise early implantation for patients meeting CI candidacy who are at risk of developing labyrinthitis ossificans.",
+   "vi": "Nhìn chung, chúng tôi khuyến cáo cấy sớm cho bệnh nhân đủ tiêu chuẩn mà có nguy cơ xuất hiện cốt hóa mê nhĩ."
+  },
+  {
+   "id": "s63",
+   "en": "Intraoperative management of labyrinthitis ossificans is dependent on the degree of fibrous tissue or bony obstruction.",
+   "vi": "Việc xử trí cốt hóa mê nhĩ trong mổ phụ thuộc vào mức độ tắc nghẽn do mô xơ hoặc xương."
+  },
+  {
+   "id": "s64",
+   "en": "For cases of isolated basal turn ossification, the surgeon should utilize a standard cochleostomy to drill out and remove the new bony tissue until encountering the patent scala tympani, if present.",
+   "vi": "Với trường hợp chỉ cốt hóa vòng đáy, phẫu thuật viên nên dùng lỗ mở ốc tai chuẩn để khoan bỏ phần xương mới cho tới khi gặp thang nhĩ còn thông, nếu có."
+  },
+  {
+   "id": "s65",
+   "en": "For cases of more extensive ossification, the surgeon may opt for partial electrode insertion, middle turn cochleostomy [162], split-array electrodes [163], scala vestibuli insertion [164], or complete cochlear drill-out [165].",
+   "vi": "Với trường hợp cốt hóa lan rộng hơn, phẫu thuật viên có thể chọn đưa điện cực vào một phần, mở ốc tai ở vòng giữa [ 162 ], dùng điện cực hai dải [ 163 ], đưa vào thang tiền đình [ 164 ], hoặc khoan mở toàn bộ ốc tai [ 165 ]."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "postoperative",
+   "term": "postoperative",
+   "pos": "adjective",
+   "ipa": "/poʊstˈɑːpərətɪv/",
+   "meaning_vi": "hậu phẫu",
+   "category": "academic",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "post-",
+     "type": "prefix",
+     "meaning_vi": "sau"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "postoperative",
+     "vi_surface": "sau mổ"
+    },
+    {
+     "sentence_id": "s6",
+     "surface": "postoperative",
+     "vi_surface": "sau mổ"
+    },
+    {
+     "sentence_id": "s8",
+     "surface": "postoperative",
+     "vi_surface": "sau mổ"
+    }
+   ]
+  },
+  {
+   "id": "word-recognition-score",
+   "term": "word recognition score",
+   "pos": "noun phrase",
+   "ipa": "/wɜːrd ˌrɛkəɡˈnɪʃən skɔːr/",
+   "meaning_vi": "điểm nhận biết từ",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Tỉ lệ từ đơn âm tiết lặp lại đúng.",
+   "abbreviation": "WRS",
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "word recognition score",
+     "vi_surface": "điểm nhận biết từ"
+    }
+   ]
+  },
+  {
+   "id": "deafness",
+   "term": "deafness",
+   "pos": "noun",
+   "ipa": "/ˈdɛfnəs/",
+   "meaning_vi": "điếc",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "deafness",
+     "vi_surface": "điếc"
+    }
+   ]
+  },
+  {
+   "id": "electrode",
+   "term": "electrode",
+   "pos": "noun",
+   "ipa": "/ɪˈlɛktroʊd/",
+   "meaning_vi": "điện cực",
+   "category": "instrument",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s10",
+     "surface": "electrode",
+     "vi_surface": "điện cực"
+    },
+    {
+     "sentence_id": "s39",
+     "surface": "electrode",
+     "vi_surface": "điện cực"
+    },
+    {
+     "sentence_id": "s65",
+     "surface": "electrode",
+     "vi_surface": "điện cực"
+    }
+   ]
+  },
+  {
+   "id": "vestibular-schwannoma",
+   "term": "vestibular schwannoma",
+   "pos": "noun phrase",
+   "ipa": "/vɛˈstɪbjələr ʃwɑːˈnoʊmə/",
+   "meaning_vi": "u bao sợi thần kinh tiền đình",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "schwann",
+     "type": "root",
+     "meaning_vi": "tế bào Schwann"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "vestibular schwannomas",
+     "vi_surface": "u bao sợi thần kinh tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "auditory-neuropathy-spectrum-disorder",
+   "term": "auditory neuropathy spectrum disorder",
+   "pos": "noun phrase",
+   "ipa": "/ˈɔːdɪtɔːri njʊəˈrɒpəθi ˈspɛktrəm dɪsˈɔːrdər/",
+   "meaning_vi": "rối loạn phổ bệnh thần kinh thính giác",
+   "category": "disease",
+   "level": 3,
+   "definition_vi": "Tế bào lông ngoài còn hoạt động nhưng dẫn truyền thần kinh bất thường.",
+   "abbreviation": "ANSD",
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "auditory neuropathy spectrum disorder",
+     "vi_surface": "rối loạn phổ bệnh thần kinh thính giác"
+    }
+   ]
+  },
+  {
+   "id": "indication",
+   "term": "indication",
+   "pos": "noun",
+   "ipa": "/ˌɪndɪˈkeɪʃən/",
+   "meaning_vi": "chỉ định",
+   "category": "academic",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s20",
+     "surface": "indications",
+     "vi_surface": "chỉ định"
+    },
+    {
+     "sentence_id": "s47",
+     "surface": "indication",
+     "vi_surface": "chỉ định"
+    }
+   ]
+  },
+  {
+   "id": "sound-localization",
+   "term": "sound localization",
+   "pos": "noun phrase",
+   "ipa": "/saʊnd ˌloʊkəlaɪˈzeɪʃən/",
+   "meaning_vi": "định vị âm",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Khả năng xác định hướng nguồn âm.",
+   "occurrences": [
+    {
+     "sentence_id": "s25",
+     "surface": "sound localization",
+     "vi_surface": "định vị âm"
+    },
+    {
+     "sentence_id": "s41",
+     "surface": "sound localization",
+     "vi_surface": "định vị âm"
+    }
+   ]
+  },
+  {
+   "id": "hearing-aid",
+   "term": "hearing aid",
+   "pos": "noun phrase",
+   "ipa": "/ˈhɪərɪŋ eɪd/",
+   "meaning_vi": "máy trợ thính",
+   "category": "instrument",
+   "level": 1,
+   "definition_vi": "Thiết bị khuếch đại âm đeo ở tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "hearing aid",
+     "vi_surface": "máy trợ thính"
+    }
+   ]
+  },
+  {
+   "id": "asymmetric-hearing-loss",
+   "term": "asymmetric hearing loss",
+   "pos": "noun phrase",
+   "ipa": "/ˌeɪsɪˈmɛtrɪk ˈhɪərɪŋ lɒs/",
+   "meaning_vi": "nghe kém không đối xứng",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Hai tai nghe kém mức độ khác nhau rõ.",
+   "abbreviation": "AHL",
+   "occurrences": [
+    {
+     "sentence_id": "s32",
+     "surface": "Asymmetric Hearing Loss",
+     "vi_surface": "nghe kém không đối xứng"
+    }
+   ]
+  },
+  {
+   "id": "single-sided-deafness",
+   "term": "single-sided deafness",
+   "pos": "noun phrase",
+   "ipa": "/ˈsɪŋɡəl ˈsaɪdɪd ˈdɛfnəs/",
+   "meaning_vi": "điếc một bên",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Một tai điếc nặng, tai kia nghe bình thường.",
+   "abbreviation": "SSD",
+   "occurrences": [
+    {
+     "sentence_id": "s32",
+     "surface": "Single-Sided Deafness",
+     "vi_surface": "Điếc một bên"
+    }
+   ]
+  },
+  {
+   "id": "hearing-preservation",
+   "term": "hearing preservation",
+   "pos": "noun phrase",
+   "ipa": "/ˈhɪərɪŋ ˌprɛzərˈveɪʃən/",
+   "meaning_vi": "bảo tồn sức nghe",
+   "category": "procedure",
+   "level": 2,
+   "definition_vi": "Giữ lại sức nghe còn lại khi cấy ốc tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s38",
+     "surface": "hearing preservation",
+     "vi_surface": "bảo tồn sức nghe"
+    },
+    {
+     "sentence_id": "s39",
+     "surface": "hearing preservation",
+     "vi_surface": "bảo tồn sức nghe"
+    }
+   ]
+  },
+  {
+   "id": "electrode-array",
+   "term": "electrode array",
+   "pos": "noun phrase",
+   "ipa": "/ɪˈlɛktroʊd əˈreɪ/",
+   "meaning_vi": "dải điện cực",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Dãy điện cực luồn vào ốc tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s38",
+     "surface": "electrode arrays",
+     "vi_surface": "dải điện cực"
+    }
+   ]
+  },
+  {
+   "id": "tinnitus",
+   "term": "tinnitus",
+   "pos": "noun",
+   "ipa": "/ˈtɪnɪtəs/",
+   "meaning_vi": "ù tai",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Nghe tiếng kêu trong tai khi không có nguồn âm bên ngoài.",
+   "occurrences": [
+    {
+     "sentence_id": "s43",
+     "surface": "Tinnitus",
+     "vi_surface": "Ù tai"
+    },
+    {
+     "sentence_id": "s44",
+     "surface": "tinnitus",
+     "vi_surface": "ù tai"
+    },
+    {
+     "sentence_id": "s45",
+     "surface": "tinnitus",
+     "vi_surface": "ù tai"
+    }
+   ]
+  },
+  {
+   "id": "labyrinthitis-ossificans",
+   "term": "labyrinthitis ossificans",
+   "pos": "noun phrase",
+   "ipa": "/ˌlæbərɪnˈθaɪtɪs ɒˈsɪfɪkænz/",
+   "meaning_vi": "cốt hóa mê nhĩ",
+   "category": "disease",
+   "level": 3,
+   "definition_vi": "Xương mới lấp lòng ốc tai sau viêm, hay gặp sau viêm màng não.",
+   "morphology": [
+    {
+     "part": "-itis",
+     "type": "suffix",
+     "meaning_vi": "viêm"
+    },
+    {
+     "part": "ossi-",
+     "type": "root",
+     "meaning_vi": "xương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s51",
+     "surface": "Labyrinthitis Ossificans",
+     "vi_surface": "Cốt hóa mê nhĩ"
+    },
+    {
+     "sentence_id": "s53",
+     "surface": "labyrinthitis ossificans",
+     "vi_surface": "cốt hóa mê nhĩ"
+    },
+    {
+     "sentence_id": "s56",
+     "surface": "labyrinthitis ossificans",
+     "vi_surface": "cốt hóa mê nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "temporal-bone",
+   "term": "temporal bone",
+   "pos": "noun phrase",
+   "ipa": "/ˈtɛmpərəl boʊn/",
+   "meaning_vi": "xương thái dương",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Xương ở hai bên nền sọ, chứa tai giữa và tai trong.",
+   "morphology": [
+    {
+     "part": "tempor-",
+     "type": "root",
+     "meaning_vi": "thái dương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s52",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    },
+    {
+     "sentence_id": "s54",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    },
+    {
+     "sentence_id": "s55",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    }
+   ]
+  },
+  {
+   "id": "ossification",
+   "term": "ossification",
+   "pos": "noun",
+   "ipa": "/ˌɑːsɪfɪˈkeɪʃən/",
+   "meaning_vi": "cốt hóa",
+   "category": "physiology",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "oss-",
+     "type": "root",
+     "meaning_vi": "xương"
+    },
+    {
+     "part": "-fication",
+     "type": "suffix",
+     "meaning_vi": "sự tạo thành"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s53",
+     "surface": "ossification",
+     "vi_surface": "cốt hóa"
+    },
+    {
+     "sentence_id": "s54",
+     "surface": "ossification",
+     "vi_surface": "cốt hóa"
+    },
+    {
+     "sentence_id": "s57",
+     "surface": "ossification",
+     "vi_surface": "cốt hóa"
+    }
+   ]
+  },
+  {
+   "id": "membranous-labyrinth",
+   "term": "membranous labyrinth",
+   "pos": "noun phrase",
+   "ipa": "/ˈmɛmbrənəs ˈlæbərɪnθ/",
+   "meaning_vi": "mê nhĩ màng",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s53",
+     "surface": "membranous labyrinth",
+     "vi_surface": "mê nhĩ màng"
+    },
+    {
+     "sentence_id": "s60",
+     "surface": "membranous labyrinth",
+     "vi_surface": "mê nhĩ màng"
+    }
+   ]
+  },
+  {
+   "id": "sensorineural-hearing-loss",
+   "term": "sensorineural hearing loss",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛnsəriˈnjʊərəl ˈhɪərɪŋ lɒs/",
+   "meaning_vi": "nghe kém tiếp nhận",
+   "category": "disease",
+   "level": 1,
+   "definition_vi": "Nghe kém do tổn thương ốc tai hoặc dây thần kinh thính giác.",
+   "abbreviation": "SNHL",
+   "occurrences": [
+    {
+     "sentence_id": "s54",
+     "surface": "sensorineural hearing loss",
+     "vi_surface": "nghe kém tiếp nhận"
+    }
+   ]
+  },
+  {
+   "id": "meningitis",
+   "term": "meningitis",
+   "pos": "noun",
+   "ipa": "/ˌmɛnɪnˈdʒaɪtɪs/",
+   "meaning_vi": "viêm màng não",
+   "category": "disease",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "mening-",
+     "type": "root",
+     "meaning_vi": "màng não"
+    },
+    {
+     "part": "-itis",
+     "type": "suffix",
+     "meaning_vi": "viêm"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s56",
+     "surface": "meningitis",
+     "vi_surface": "viêm màng não"
+    }
+   ]
+  },
+  {
+   "id": "labyrinth",
+   "term": "labyrinth",
+   "pos": "noun",
+   "ipa": "/ˈlæbərɪnθ/",
+   "meaning_vi": "mê nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Tai trong, gồm ốc tai và hệ tiền đình.",
+   "occurrences": [
+    {
+     "sentence_id": "s59",
+     "surface": "labyrinth",
+     "vi_surface": "mê nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "enhancement",
+   "term": "enhancement",
+   "pos": "noun",
+   "ipa": "/ɪnˈhænsmənt/",
+   "meaning_vi": "ngấm thuốc",
+   "category": "sign",
+   "level": 2,
+   "definition_vi": "Tăng tín hiệu sau tiêm thuốc cản quang.",
+   "occurrences": [
+    {
+     "sentence_id": "s59",
+     "surface": "enhancement"
+    }
+   ]
+  },
+  {
+   "id": "t2-weighted",
+   "term": "T2-weighted",
+   "pos": "adjective",
+   "ipa": "/tiː tuː ˈweɪtɪd/",
+   "meaning_vi": "ảnh T2",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Chuỗi xung MRI trong đó dịch có tín hiệu cao.",
+   "occurrences": [
+    {
+     "sentence_id": "s60",
+     "surface": "T2-weighted"
+    }
+   ]
+  },
+  {
+   "id": "cochleostomy",
+   "term": "cochleostomy",
+   "pos": "noun",
+   "ipa": "/ˌkɒkliˈɒstəmi/",
+   "meaning_vi": "mở ốc tai",
+   "category": "procedure",
+   "level": 2,
+   "definition_vi": "Khoan lỗ vào thang nhĩ để luồn điện cực.",
+   "morphology": [
+    {
+     "part": "cochle-",
+     "type": "root",
+     "meaning_vi": "ốc tai"
+    },
+    {
+     "part": "-ostomy",
+     "type": "suffix",
+     "meaning_vi": "mở lỗ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s64",
+     "surface": "cochleostomy",
+     "vi_surface": "mở ốc tai"
+    },
+    {
+     "sentence_id": "s65",
+     "surface": "cochleostomy",
+     "vi_surface": "mở ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "scala-tympani",
+   "term": "scala tympani",
+   "pos": "noun phrase",
+   "ipa": "/ˈskeɪlə ˈtɪmpənaɪ/",
+   "meaning_vi": "thang nhĩ",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Ngăn dưới của ốc tai, chứa ngoại dịch, kết thúc ở cửa sổ tròn.",
+   "occurrences": [
+    {
+     "sentence_id": "s64",
+     "surface": "scala tympani",
+     "vi_surface": "thang nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "scala-vestibuli",
+   "term": "scala vestibuli",
+   "pos": "noun phrase",
+   "ipa": "/ˈskeɪlə vɛˈstɪbjʊlaɪ/",
+   "meaning_vi": "thang tiền đình",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Ngăn trên của ốc tai, chứa ngoại dịch, nối cửa sổ bầu dục.",
+   "occurrences": [
+    {
+     "sentence_id": "s65",
+     "surface": "scala vestibuli",
+     "vi_surface": "thang tiền đình"
+    }
+   ]
+  }
+ ]
+}

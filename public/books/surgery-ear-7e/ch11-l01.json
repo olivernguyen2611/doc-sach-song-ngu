@@ -880,6 +880,28 @@
    ]
   },
   {
+   "id": "asymmetric-hearing-loss",
+   "term": "asymmetric hearing loss",
+   "pos": "noun phrase",
+   "ipa": "/ˌeɪsɪˈmɛtrɪk ˈhɪərɪŋ lɒs/",
+   "meaning_vi": "nghe kém không đối xứng",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Hai tai nghe kém mức độ khác nhau rõ.",
+   "abbreviation": "AHL",
+   "occurrences": [
+    {
+     "sentence_id": "s19",
+     "surface": "asymmetric hearing loss"
+    },
+    {
+     "sentence_id": "s20",
+     "surface": "asymmetric hearing loss",
+     "vi_surface": "nghe kém không đối xứng"
+    }
+   ]
+  },
+  {
    "id": "vestibular-schwannoma",
    "term": "vestibular schwannoma",
    "pos": "noun phrase",

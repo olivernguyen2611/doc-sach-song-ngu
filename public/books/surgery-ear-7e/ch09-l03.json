@@ -666,6 +666,28 @@
    ]
   },
   {
+   "id": "hearing-preservation",
+   "term": "hearing preservation",
+   "pos": "noun phrase",
+   "ipa": "/ˈhɪərɪŋ ˌprɛzərˈveɪʃən/",
+   "meaning_vi": "bảo tồn sức nghe",
+   "category": "procedure",
+   "level": 2,
+   "definition_vi": "Giữ lại sức nghe còn lại khi cấy ốc tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s38",
+     "surface": "hearing preservation",
+     "vi_surface": "bảo tồn sức nghe"
+    },
+    {
+     "sentence_id": "s40",
+     "surface": "hearing preservation",
+     "vi_surface": "bảo tồn sức nghe"
+    }
+   ]
+  },
+  {
    "id": "postoperative",
    "term": "postoperative",
    "pos": "adjective",
@@ -723,6 +745,35 @@
      "sentence_id": "s43",
      "surface": "electrode",
      "vi_surface": "điện cực"
+    }
+   ]
+  },
+  {
+   "id": "cochleostomy",
+   "term": "cochleostomy",
+   "pos": "noun",
+   "ipa": "/ˌkɒkliˈɒstəmi/",
+   "meaning_vi": "mở ốc tai",
+   "category": "procedure",
+   "level": 2,
+   "definition_vi": "Khoan lỗ vào thang nhĩ để luồn điện cực.",
+   "morphology": [
+    {
+     "part": "cochle-",
+     "type": "root",
+     "meaning_vi": "ốc tai"
+    },
+    {
+     "part": "-ostomy",
+     "type": "suffix",
+     "meaning_vi": "mở lỗ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s44",
+     "surface": "cochleostomy",
+     "vi_surface": "mở ốc tai"
     }
    ]
   },

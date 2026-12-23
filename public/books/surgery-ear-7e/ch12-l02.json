@@ -526,6 +526,30 @@
    ]
   },
   {
+   "id": "air-bone-gap",
+   "term": "air-bone gap",
+   "pos": "noun phrase",
+   "ipa": "/ɛər boʊn ɡæp/",
+   "meaning_vi": "khoảng trống khí – xương",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Chênh lệch ngưỡng đường khí và đường xương, biểu hiện nghe kém dẫn truyền.",
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "air-bone gap"
+    },
+    {
+     "sentence_id": "s3",
+     "surface": "air-bone gap"
+    },
+    {
+     "sentence_id": "s4",
+     "surface": "air-bone gap"
+    }
+   ]
+  },
+  {
    "id": "conductive-hearing-loss",
    "term": "conductive hearing loss",
    "pos": "noun phrase",
@@ -639,6 +663,40 @@
      "sentence_id": "s23",
      "surface": "Ménière’s disease",
      "vi_surface": "bệnh Ménière"
+    }
+   ]
+  },
+  {
+   "id": "presbycusis",
+   "term": "presbycusis",
+   "pos": "noun",
+   "ipa": "/ˌprɛzbɪˈkjuːsɪs/",
+   "meaning_vi": "lão thính",
+   "category": "disease",
+   "level": 1,
+   "definition_vi": "Nghe kém tiếp nhận do tuổi già.",
+   "morphology": [
+    {
+     "part": "presby-",
+     "type": "root",
+     "meaning_vi": "già"
+    },
+    {
+     "part": "acus-",
+     "type": "root",
+     "meaning_vi": "nghe"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "presbycusis",
+     "vi_surface": "lão thính"
+    },
+    {
+     "sentence_id": "s20",
+     "surface": "Presbycusis",
+     "vi_surface": "Lão thính"
     }
    ]
   },
@@ -841,6 +899,23 @@
      "sentence_id": "s50",
      "surface": "pseudohypacusis",
      "vi_surface": "giả nghe kém"
+    }
+   ]
+  },
+  {
+   "id": "bone-conduction",
+   "term": "bone conduction",
+   "pos": "noun phrase",
+   "ipa": "/boʊn kənˈdʌkʃən/",
+   "meaning_vi": "dẫn truyền xương",
+   "category": "physiology",
+   "level": 1,
+   "definition_vi": "Âm truyền qua xương sọ thẳng vào ốc tai.",
+   "abbreviation": "BC",
+   "occurrences": [
+    {
+     "sentence_id": "s52",
+     "surface": "bone conduction"
     }
    ]
   },

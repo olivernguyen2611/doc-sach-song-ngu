@@ -1,0 +1,1401 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch20",
+ "lesson_id": "ch20-l01",
+ "title_en": "Introduction",
+ "title_vi": "Mở đầu",
+ "specialty": "ent",
+ "source": {
+  "pages": "290-292"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "290"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s7",
+    "s8"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s14"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s15",
+    "s16",
+    "s17",
+    "s18"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s19",
+    "s20",
+    "s21"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "page_marker",
+   "page": "291"
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s22",
+    "s23"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s24"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s25"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s31",
+    "s32"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s33",
+    "s34"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s35",
+    "s36"
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "page_marker",
+   "page": "292"
+  },
+  {
+   "id": "b18",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s37"
+   ]
+  },
+  {
+   "id": "b19",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s38",
+    "s39",
+    "s40",
+    "s41"
+   ]
+  },
+  {
+   "id": "b20",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s42",
+    "s43",
+    "s44",
+    "s45"
+   ]
+  },
+  {
+   "id": "b21",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s46",
+    "s47",
+    "s48",
+    "s49",
+    "s50",
+    "s51"
+   ]
+  },
+  {
+   "id": "b22",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s52"
+   ]
+  },
+  {
+   "id": "b23",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s53",
+    "s54",
+    "s55",
+    "s56",
+    "s57"
+   ]
+  },
+  {
+   "id": "b24",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s58",
+    "s59",
+    "s60"
+   ]
+  },
+  {
+   "id": "b25",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s61",
+    "s62",
+    "s63",
+    "s64",
+    "s65",
+    "s66"
+   ]
+  },
+  {
+   "id": "b26",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s67"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Introduction",
+   "vi": "Mở đầu"
+  },
+  {
+   "id": "s2",
+   "en": "Cochlear implants (CIs) are the most successful neural prostheses developed to date, a designation based on both the sheer number of implant recipients and the degree of functional restoration of speech understanding and hearing for patients with sensorineural hearing loss (SNHL).",
+   "vi": "Ốc tai điện tử (cochlear implant – CI) là thiết bị thay thế thần kinh thành công nhất từng được phát triển cho tới nay, dựa trên cả số lượng người được cấy lẫn mức độ phục hồi chức năng nghe hiểu lời nói ở bệnh nhân nghe kém tiếp nhận (sensorineural hearing loss – SNHL)."
+  },
+  {
+   "id": "s3",
+   "en": "[1, 2] The first cochlear prosthesis was implanted by William F. House and John Doyle in 1961, with innumerable contributors and improvements over the subsequent decades [3–5].",
+   "vi": "[ 1 , 2 ] Thiết bị ốc tai nhân tạo đầu tiên được William F. House và John Doyle cấy năm 1961, với vô số đóng góp và cải tiến trong những thập kỷ sau đó [ 3 – 5 ]."
+  },
+  {
+   "id": "s4",
+   "en": "The first multichannel CI was approved by the US Food and Drug Administration (FDA) in 1985.",
+   "vi": "Ốc tai điện tử đa kênh đầu tiên được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) chấp thuận năm 1985."
+  },
+  {
+   "id": "s5",
+   "en": "Despite early concerns regarding the safety and efficacy of stimulation of the residual neural elements of the cochlea, CIs continue to demonstrate other positive effects beyond their primary aim of treating advanced hearing loss.",
+   "vi": "Dù ban đầu có những lo ngại về tính an toàn và hiệu quả của việc kích thích các thành phần thần kinh còn lại của ốc tai, ốc tai điện tử vẫn liên tục cho thấy nhiều tác dụng tích cực khác ngoài mục tiêu chính là điều trị nghe kém nặng."
+  },
+  {
+   "id": "s6",
+   "en": "Increasingly, cochlear implantation is associated with improved quality of life, psychosocial health, and cognition [6–8].",
+   "vi": "Ngày càng có nhiều bằng chứng cho thấy cấy ốc tai điện tử giúp cải thiện chất lượng sống, sức khỏe tâm lý – xã hội và nhận thức [ 6 – 8 ]."
+  },
+  {
+   "id": "s7",
+   "en": "As of 2015, an estimated 170,000 adults and children with 240,000 total devices had undergone implantation in the United States alone.",
+   "vi": "Tính đến năm 2015, ước tính 170.000 người lớn và trẻ em với tổng cộng 240.000 thiết bị đã được cấy riêng tại Hoa Kỳ."
+  },
+  {
+   "id": "s8",
+   "en": "In that year, approximately 1.34 million people in the United States met the traditional audiometric criteria of severe-to-profound hearing loss in the betterhearing ear, putting device utilization at approximately 12.7% of the population meeting that criterion [9].",
+   "vi": "Cũng trong năm đó, khoảng 1,34 triệu người tại Hoa Kỳ đáp ứng tiêu chuẩn thính lực kinh điển là nghe kém mức nặng đến sâu ở tai nghe tốt hơn, tức tỷ lệ sử dụng thiết bị chỉ khoảng 12,7% số người đạt tiêu chuẩn đó [ 9 ]."
+  },
+  {
+   "id": "s9",
+   "en": "Recently the criteria for CI have expanded to include patients with better residual hearing [10–13], single-sided deafness (SSD) [14–16], asymmetric hearing loss (AHL) [17, 18], and increasingly younger pediatric patients [19–22].",
+   "vi": "Gần đây, tiêu chuẩn cấy ốc tai điện tử đã mở rộng để bao gồm cả bệnh nhân còn sức nghe tốt hơn [ 10 – 13 ], điếc một bên (single-sided deafness – SSD) [ 14 – 16 ], nghe kém không đối xứng (asymmetric hearing loss – AHL) [ 17 , 18 ] và trẻ em ngày càng nhỏ tuổi [ 19 – 22 ]."
+  },
+  {
+   "id": "s10",
+   "en": "Estimates accounting for these additional potential adult and pediatric candidates put CI device utilization at approximately 2.1% overall.",
+   "vi": "Ước tính khi tính thêm những đối tượng người lớn và trẻ em tiềm năng này, tỷ lệ sử dụng thiết bị chỉ vào khoảng 2,1% nói chung."
+  },
+  {
+   "id": "s11",
+   "en": "While device utilization rates for children are approximately 50% in the United States and 90% in parts of Europe, adult rates remain much lower [23].",
+   "vi": "Trong khi tỷ lệ sử dụng ở trẻ em khoảng 50% tại Hoa Kỳ và 90% ở một số nơi tại châu Âu, tỷ lệ ở người lớn vẫn thấp hơn nhiều [ 23 ]."
+  },
+  {
+   "id": "s12",
+   "en": "Despite improved characterization of patient benefits as well as expanded criteria for cochlear implantation, CI provision remains a major challenge.",
+   "vi": "Dù lợi ích cho người bệnh đã được mô tả rõ hơn và tiêu chuẩn cấy ghép đã mở rộng, việc cung cấp ốc tai điện tử vẫn là một thách thức lớn."
+  },
+  {
+   "id": "s13",
+   "en": "Moving forward, we must work to improve patient awareness, the knowledge of healthcare professionals, and streamline referral pathways and uncover financial and cost-effectiveness data to improve the penetrance of these important devices.",
+   "vi": "Trong thời gian tới, cần nâng cao nhận thức của người bệnh và kiến thức của nhân viên y tế, đơn giản hóa quy trình chuyển tuyến, đồng thời thu thập dữ liệu về tài chính và hiệu quả chi phí để tăng độ bao phủ của những thiết bị quan trọng này."
+  },
+  {
+   "id": "s14",
+   "en": "Indications",
+   "vi": "Chỉ định"
+  },
+  {
+   "id": "s15",
+   "en": "In the United States, the FDA regulates three manufacturers with approved CI devices: Advanced Bionics Corporation (Valencia, CA), Cochlear Corporation (Sydney, Australia), and MED-EL Corporation (Innsbruck, Austria).",
+   "vi": "Tại Hoa Kỳ, FDA quản lý ba nhà sản xuất có thiết bị ốc tai điện tử được chấp thuận: Advanced Bionics Corporation (Valencia, CA), Cochlear Corporation (Sydney, Úc) và MED-EL Corporation (Innsbruck, Áo)."
+  },
+  {
+   "id": "s16",
+   "en": "While CI device technology, programming strategies, and patient outcomes continued to improve into the twenty-first century, a relative stagnation of FDA indications followed the approval of the Cochlear Nucleus system for adults scoring 50% on open set sentence recognition in the ear to be implanted and 60% in the best-aided listening condition in the year 2000.",
+   "vi": "Trong khi công nghệ thiết bị, chiến lược lập trình và kết quả điều trị tiếp tục cải thiện sang thế kỷ XXI, các chỉ định của FDA lại tương đối giậm chân tại chỗ sau khi hệ thống Cochlear Nucleus được chấp thuận năm 2000 cho người lớn có điểm nhận biết câu bộ mở ≤50% ở tai dự kiến cấy và ≤60% trong điều kiện trợ thính tốt nhất."
+  },
+  {
+   "id": "s17",
+   "en": "Carlson and coauthors highlighted this trend in a 2017 survey of the American Neurotology Society wherein 78% of surgeons performed implantations for off-label or nontraditional indications within the preceding 2 years [24].",
+   "vi": "Carlson và cộng sự đã nêu rõ xu hướng này trong một khảo sát năm 2017 của Hội Thần kinh – Tai Hoa Kỳ, trong đó 78% phẫu thuật viên đã cấy ghép ngoài nhãn hoặc cho những chỉ định không kinh điển trong 2 năm trước đó [ 24 ]."
+  },
+  {
+   "id": "s18",
+   "en": "Fortunately, the past decade has seen a significant expansion of FDA criteria to include millions of new potential implant candidates (Table 20.1).",
+   "vi": "May mắn là thập kỷ vừa qua đã chứng kiến sự mở rộng đáng kể tiêu chuẩn của FDA, giúp hàng triệu người trở thành ứng viên tiềm năng (Bảng 20.1 )."
+  },
+  {
+   "id": "s19",
+   "en": "FDA approval of the Cochlear Nucleus Hybrid CI device (2014) and the MED-EL EAS device (2016) made it possible for patients with serviceable low-frequency thresholds to receive a CI.",
+   "vi": "Việc FDA chấp thuận thiết bị Cochlear Nucleus Hybrid (2014) và thiết bị MED-EL EAS (2016) đã giúp những bệnh nhân còn ngưỡng nghe hữu dụng ở tần số thấp được cấy ốc tai điện tử."
+  },
+  {
+   "id": "s20",
+   "en": "Importantly, the criteria for these devices was based on open-set word scores in the ear to be implanted and not open-set sentence scores in the best-aided (often bilateral) condition [25].",
+   "vi": "Điều quan trọng là tiêu chuẩn của các thiết bị này dựa trên điểm nhận biết từ bộ mở ở tai dự kiến cấy chứ không phải điểm nhận biết câu bộ mở trong điều kiện trợ thính tốt nhất (thường là nghe hai tai) [ 25 ]."
+  },
+  {
+   "id": "s21",
+   "en": "Further approvals for SSD and AHL with the MED-EL device (2019) and the Cochlear device (2022) stressed the importance of the individual ear in consideration of candidacy.",
+   "vi": "Các chấp thuận sau đó cho điếc một bên và nghe kém không đối xứng với thiết bị MED-EL (2019) và Cochlear (2022) đã nhấn mạnh vai trò của từng tai riêng lẻ khi xét chỉ định."
+  },
+  {
+   "id": "s22",
+   "en": "<b>Table 20.1</b> FDA indications for cochlear implants in adults in the United States AHL indicates asymmetric hearing loss; CNC indicates consonantnucleus-consonant; FDA indicates US Food and Drug Administration; HINT indicates hearing in noise test; PTA indicates pure tone average (defined for most of these indications as the average of 500 Hz, 1000 Hz, 2000 Hz, and 4000 Hz frequencies); SNHL indicates sensorineural hearing loss, SSD indicates single-sided deafness; UHL indicates unilateral hearing loss.",
+   "vi": "<b>Bảng 20.1</b> Chỉ định của FDA cho cấy ốc tai điện tử ở người lớn tại Hoa Kỳ AHL: nghe kém không đối xứng; CNC: phụ âm – nguyên âm – phụ âm; FDA: Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ; HINT: trắc nghiệm nghe trong tiếng ồn; PTA: trung bình đơn âm (trong phần lớn các chỉ định này được định nghĩa là trung bình của các tần số 500 Hz, 1000 Hz, 2000 Hz và 4000 Hz); SNHL: nghe kém tiếp nhận; SSD: điếc một bên; UHL: nghe kém một bên."
+  },
+  {
+   "id": "s23",
+   "en": "Data current as of March 2026.",
+   "vi": "Số liệu cập nhật đến tháng 3 năm 2026."
+  },
+  {
+   "id": "s24",
+   "en": "Preoperative Evaluation",
+   "vi": "Đánh giá trước mổ"
+  },
+  {
+   "id": "s25",
+   "en": "Medical Evaluation",
+   "vi": "Đánh giá nội khoa"
+  },
+  {
+   "id": "s26",
+   "en": "Strictly speaking, the only two absolute contraindications to cochlear implantation are the complete absence of the cochlea and/or the absence of the cochlear nerve.",
+   "vi": "Nói chặt chẽ, chỉ có hai chống chỉ định tuyệt đối của cấy ốc tai điện tử là không có ốc tai và/hoặc không có dây thần kinh ốc tai."
+  },
+  {
+   "id": "s27",
+   "en": "Relative contraindications to implantation may include fibrosis or ossification of the cochlea, inner ear malformations including cochlear nerve hypoplasia/deficiency, active infection, prelingually deafened adults, other medical conditions stemming from inability to tolerate anesthesia, or neuropsychiatric comorbidities that would preclude the successful usage of the device.",
+   "vi": "Chống chỉ định tương đối có thể gồm xơ hóa hoặc cốt hóa ốc tai, dị dạng tai trong kể cả thiểu sản/khiếm khuyết dây thần kinh ốc tai, nhiễm khuẩn đang tiến triển, người lớn điếc trước khi biết nói, các bệnh lý khác khiến không dung nạp được gây mê, hoặc bệnh tâm thần kinh đồng mắc khiến không thể sử dụng thiết bị thành công."
+  },
+  {
+   "id": "s28",
+   "en": "A complete history should focus on uncovering other potential contraindications or conditions that would make the surgery or auditory rehabilitation process either more difficult or less likely to succeed.",
+   "vi": "Hỏi bệnh đầy đủ cần tập trung phát hiện những chống chỉ định hoặc tình trạng khác có thể khiến cuộc mổ hay quá trình phục hồi chức năng nghe khó khăn hơn hoặc ít khả năng thành công hơn."
+  },
+  {
+   "id": "s29",
+   "en": "The assessment of factors such as etiology, progression, and duration of hearing loss as well as psychosocial well-being is vital.",
+   "vi": "Việc đánh giá các yếu tố như nguyên nhân, tiến triển và thời gian nghe kém cũng như tình trạng tâm lý – xã hội là rất quan trọng."
+  },
+  {
+   "id": "s30",
+   "en": "The clinician is wise to investigate a history of meningitis, post-traumatic SNHL, prior infections, surgeries, family history, and associated otologic/neurotologic symptoms and conditions.",
+   "vi": "Thầy thuốc nên tìm hiểu tiền sử viêm màng não, nghe kém tiếp nhận sau chấn thương, các nhiễm khuẩn trước đó, các cuộc mổ đã trải qua, tiền sử gia đình, cùng các triệu chứng và bệnh lý tai – thần kinh tai kèm theo."
+  },
+  {
+   "id": "s31",
+   "en": "A thorough physical examination of the head and neck serves to identify any craniofacial abnormalities or prior surgical sites.",
+   "vi": "Khám kỹ vùng đầu cổ giúp phát hiện bất thường sọ mặt hoặc dấu vết các cuộc mổ trước."
+  },
+  {
+   "id": "s32",
+   "en": "Examination includes otomicroscopy with pneumatic otoscopy to assess for any pathology of the external auditory canal, tympanic membrane, and middle ear.",
+   "vi": "Khám gồm soi tai dưới kính hiển vi kèm soi tai có bơm hơi để đánh giá bệnh lý ống tai ngoài, màng nhĩ và tai giữa."
+  },
+  {
+   "id": "s33",
+   "en": "Straightforward tuning fork assessment and documentation of the cranial nerves, including facial nerve function, is performed.",
+   "vi": "Đánh giá đơn giản bằng âm thoa và ghi nhận tình trạng các dây thần kinh sọ, kể cả chức năng dây thần kinh mặt."
+  },
+  {
+   "id": "s34",
+   "en": "Clinical and laboratory vestibular testing may be utilized at the discretion of the clinician for associated otologic symptoms, elderly patients more likely to have preoperative vestibular hypofunction, or bilateral implant recipients.",
+   "vi": "Thăm dò tiền đình trên lâm sàng và tại phòng xét nghiệm có thể được chỉ định tùy thầy thuốc, với các triệu chứng tai kèm theo, với bệnh nhân cao tuổi vốn dễ có giảm chức năng tiền đình trước mổ, hoặc với người cấy hai bên."
+  },
+  {
+   "id": "s35",
+   "en": "Patients on antiplatelet and/or anticoagulation therapy may be maintained on these regimens throughout the perioperative period, especially for those at risk of major complications (deep venous thrombosis, myocardial infarction, pulmonary embolism, or stroke) with the cessation of these medications [26].",
+   "vi": "Bệnh nhân đang dùng thuốc chống kết tập tiểu cầu và/hoặc chống đông có thể tiếp tục dùng trong suốt giai đoạn quanh cuộc mổ, nhất là những người có nguy cơ biến chứng nặng (huyết khối tĩnh mạch sâu, nhồi máu cơ tim, thuyên tắc phổi hoặc đột quỵ) nếu ngừng thuốc [ 26 ]."
+  },
+  {
+   "id": "s36",
+   "en": "These patients should be cautioned as to possible sequelae such as bruising or hematoma, but the overall risk of complications is low if these therapies are continued in the perioperative period.",
+   "vi": "Cần dặn những bệnh nhân này về các hậu quả có thể gặp như bầm tím hoặc tụ máu, nhưng nguy cơ biến chứng chung là thấp nếu tiếp tục dùng thuốc trong giai đoạn quanh cuộc mổ."
+  },
+  {
+   "id": "s37",
+   "en": "Audiologic Evaluation",
+   "vi": "Đánh giá thính học"
+  },
+  {
+   "id": "s38",
+   "en": "While complete ear-specific audiometric testing remains at the core of CI candidacy evaluation, considerable variability still exists among audiologists regarding their choice of testing materials, testing environment, and definition of the “best-aided” listening condition [27].",
+   "vi": "Tuy đo thính lực đầy đủ cho từng tai vẫn là nền tảng của việc đánh giá chỉ định cấy ốc tai điện tử, vẫn còn khác biệt đáng kể giữa các chuyên viên thính học về lựa chọn vật liệu đo, môi trường đo và định nghĩa điều kiện nghe \"trợ thính tốt nhất\" [ 27 ]."
+  },
+  {
+   "id": "s39",
+   "en": "In a 2018 survey of adult CI audiologists, most respondents utilized at least some components from the Minimum Speech Test Battery (MSTB) to identify adult CI candidates [28].",
+   "vi": "Trong một khảo sát năm 2018 với các chuyên viên thính học làm về ốc tai điện tử ở người lớn, phần lớn người trả lời dùng ít nhất một số thành phần của Bộ trắc nghiệm Lời nói Tối thiểu (Minimum Speech Test Battery – MSTB) để xác định ứng viên người lớn [ 28 ]."
+  },
+  {
+   "id": "s40",
+   "en": "The most recent iteration of the MSTB (Version 3, 2024) refines the definition of \"best-aided\" condition to refer to an individual ear with properly fit hearing aid and streamlines the test to start with testing with CNC monosyllabic words [29] prior to testing with AzBio sentences +10 signal-to-noise ratio (SNR) [30].",
+   "vi": "Phiên bản mới nhất của MSTB (phiên bản 3, năm 2024) làm rõ định nghĩa điều kiện \"trợ thính tốt nhất\" là từng tai riêng lẻ có máy trợ thính được hiệu chỉnh đúng, và đơn giản hóa quy trình bằng cách bắt đầu bằng đo từ đơn âm tiết CNC [ 29 ] trước khi đo câu AzBio ở tỷ số tín hiệu/ồn (SNR) +10 [ 30 ]."
+  },
+  {
+   "id": "s41",
+   "en": "The battery aims to streamline clinical testing, encourages usage of patient reported outcome measures (PROMS), recommends when to consider CI evaluation, and provides test batteries for patients with asymmetric hearing loss or single-sided deafness (https://www.cochlearimplanttraining. com/minimum-speech-test-battery).",
+   "vi": "Bộ trắc nghiệm này nhằm đơn giản hóa việc đo trên lâm sàng, khuyến khích dùng các thang đo do người bệnh tự báo cáo (PROMS), đưa ra khuyến cáo về thời điểm nên cân nhắc đánh giá cấy ốc tai điện tử, và cung cấp bộ trắc nghiệm cho bệnh nhân nghe kém không đối xứng hoặc điếc một bên (https://www.cochlearimplanttraining. com/minimum-speech-test-battery)."
+  },
+  {
+   "id": "s42",
+   "en": "In terms of CI candidacy, the most important aspect of a patient’s audiometric profile is speech understanding with properly fitted hearing aids (HAs), as patients undergoing CI placement should obtain limited benefit from these devices.",
+   "vi": "Về chỉ định cấy ốc tai điện tử, khía cạnh quan trọng nhất trong hồ sơ thính lực của bệnh nhân là khả năng nghe hiểu lời nói với máy trợ thính được hiệu chỉnh đúng, vì bệnh nhân được cấy ốc tai điện tử phải là những người thu được ít lợi ích từ máy trợ thính."
+  },
+  {
+   "id": "s43",
+   "en": "A challenging clinical scenario exists when patients are borderline CI candidates based on audiometric criteria but still struggle with properly fitted HAs.",
+   "vi": "Một tình huống lâm sàng khó là khi bệnh nhân ở ranh giới tiêu chuẩn thính lực nhưng vẫn rất chật vật với máy trợ thính đã hiệu chỉnh đúng."
+  },
+  {
+   "id": "s44",
+   "en": "In these situations, a multidisciplinary, patient-centered discussion regarding options, outcomes, and expectations of both rehabilitation strategies should occur.",
+   "vi": "Trong những trường hợp này, cần có thảo luận đa chuyên khoa, lấy người bệnh làm trung tâm, về các lựa chọn, kết quả và kỳ vọng của cả hai chiến lược phục hồi chức năng."
+  },
+  {
+   "id": "s45",
+   "en": "For patients with less-than-ideally fitted HAs, a retrial after proper fitting may better elucidate the benefit of these assistive devices versus CI for that individual patient.",
+   "vi": "Với bệnh nhân có máy trợ thính chưa được hiệu chỉnh tối ưu, việc thử lại sau khi hiệu chỉnh đúng có thể làm rõ hơn lợi ích của máy trợ thính so với ốc tai điện tử ở từng người bệnh."
+  },
+  {
+   "id": "s46",
+   "en": "In addition to audiometric criteria, other considerations influencing CI candidacy may be multifaceted and nuanced.",
+   "vi": "Ngoài tiêu chuẩn thính lực, những cân nhắc khác ảnh hưởng tới chỉ định cấy ốc tai điện tử có thể rất đa dạng và tinh tế."
+  },
+  {
+   "id": "s47",
+   "en": "Clinicians must consider criteria such as CI manufacturerspecific FDA labeling, especially considering the recent expansion in CI indications.",
+   "vi": "Thầy thuốc phải xét tới các tiêu chuẩn như nhãn FDA riêng của từng nhà sản xuất, nhất là trong bối cảnh chỉ định gần đây mở rộng."
+  },
+  {
+   "id": "s48",
+   "en": "However, such FDA indications are meant as guidelines and should not supersede clinical judgment [31].",
+   "vi": "Tuy nhiên, các chỉ định của FDA chỉ mang tính hướng dẫn và không được lấn át phán đoán lâm sàng [ 31 ]."
+  },
+  {
+   "id": "s49",
+   "en": "Off-label implantation is often performed in the setting of well-informed clinical judgment, solid medical evidence and rationale, ample patient counseling, and proper documentation [24].",
+   "vi": "Việc cấy ghép ngoài nhãn thường được thực hiện dựa trên phán đoán lâm sàng có cơ sở, bằng chứng y khoa vững chắc và lập luận hợp lý, tư vấn đầy đủ cho người bệnh và hồ sơ ghi chép đúng quy cách [ 24 ]."
+  },
+  {
+   "id": "s50",
+   "en": "The surgeon and audiologist must be mindful of insurance criteria and coverage, as this may differ starkly among third-party payors.",
+   "vi": "Phẫu thuật viên và chuyên viên thính học cũng phải lưu ý tiêu chuẩn và phạm vi chi trả của bảo hiểm, vì điều này khác nhau rất nhiều giữa các bên chi trả."
+  },
+  {
+   "id": "s51",
+   "en": "Other factors such as cognitive function, patient expectations, and quality of life measures are important; however, routine assessment of these concerns is not yet ubiquitous [27].",
+   "vi": "Những yếu tố khác như chức năng nhận thức, kỳ vọng của người bệnh và các thang đo chất lượng sống cũng quan trọng; tuy nhiên việc đánh giá thường quy những vấn đề này vẫn chưa phổ biến [ 27 ]."
+  },
+  {
+   "id": "s52",
+   "en": "Radiographic Evaluation",
+   "vi": "Đánh giá hình ảnh"
+  },
+  {
+   "id": "s53",
+   "en": "In general, high-resolution computed tomography (CT) and magnetic resonance imaging (MRI) of the temporal bones/ internal auditory canals (IACs) are the two main radiographic studies utilized in the work-up for prospective CI candidates.",
+   "vi": "Nhìn chung, chụp cắt lớp vi tính (CT) độ phân giải cao và cộng hưởng từ (MRI) xương thái dương/ ống tai trong (internal auditory canal – IAC) là hai thăm dò hình ảnh chính dùng trong đánh giá ứng viên cấy ốc tai điện tử."
+  },
+  {
+   "id": "s54",
+   "en": "Imaging should aim to complete the work-up for the patient’s hearing loss, enable improved surgical planning, and inform any necessary anticipatory guidance for expectations and outcomes.",
+   "vi": "Hình ảnh nhằm hoàn tất chẩn đoán nguyên nhân nghe kém, giúp lập kế hoạch mổ tốt hơn và cung cấp thông tin để tư vấn trước về kỳ vọng và kết quả."
+  },
+  {
+   "id": "s55",
+   "en": "Unlike children, most adult candidates present with postlingual hearing loss, making etiologies such as inner ear malformations or cochlear nerve aplasia less probable.",
+   "vi": "Khác với trẻ em, phần lớn ứng viên người lớn nghe kém sau khi biết nói, nên các nguyên nhân như dị dạng tai trong hay bất sản dây thần kinh ốc tai ít khả năng hơn."
+  },
+  {
+   "id": "s56",
+   "en": "Pediatric patients with sensorineural hearing loss, discussed in Chap. 19, may be reasonable to undergo MRI IAC protocol without contrast CT temporal bone if indicated as part of the CI evaluation.",
+   "vi": "Với bệnh nhi nghe kém tiếp nhận, bàn ở Chương 19 , có thể chỉ cần chụp MRI theo quy trình ống tai trong mà không cần CT xương thái dương không cản quang, nếu được chỉ định như một phần của quá trình đánh giá."
+  },
+  {
+   "id": "s57",
+   "en": "Centers may choose to utilize one or both studies for adult CI candidates depending on clinician preference, insurance coverage, and institution protocol.",
+   "vi": "Mỗi trung tâm có thể chọn dùng một hoặc cả hai thăm dò cho ứng viên người lớn tùy sở thích của thầy thuốc, phạm vi bảo hiểm và quy trình của cơ sở."
+  },
+  {
+   "id": "s58",
+   "en": "While all three FDA-approved manufacturers currently market MRI-conditional devices, CI magnet-related artifact is a major concern for head and brain imaging [32].",
+   "vi": "Tuy cả ba nhà sản xuất được FDA chấp thuận hiện đều bán thiết bị tương thích MRI có điều kiện, nhiễu ảnh do nam châm của thiết bị vẫn là mối lo lớn khi chụp đầu và não [ 32 ]."
+  },
+  {
+   "id": "s59",
+   "en": "MRI studies are advisable prior to CI placement if necessary for the work-up of hearing loss, neurologic processes, or evaluation of intracranial pathology.",
+   "vi": "Nên chụp MRI trước khi cấy ốc tai điện tử nếu cần cho chẩn đoán nguyên nhân nghe kém, bệnh lý thần kinh hoặc đánh giá bệnh lý nội sọ."
+  },
+  {
+   "id": "s60",
+   "en": "Careful consideration of the device/magnet placement, specific manufacturer guidelines, and imaging techniques to reduce artifact are prudent depending on the need for surveillance of intracranial pathology after cochlear implantation [33].",
+   "vi": "Cần cân nhắc kỹ vị trí đặt thiết bị/nam châm, hướng dẫn riêng của từng nhà sản xuất và các kỹ thuật chụp giúp giảm nhiễu ảnh, tùy theo nhu cầu theo dõi bệnh lý nội sọ sau khi cấy [ 33 ]."
+  },
+  {
+   "id": "s61",
+   "en": "CT and MRI provide different information with regard to the anatomy of the temporal bone (Table 20.2).",
+   "vi": "CT và MRI cung cấp những thông tin khác nhau về giải phẫu xương thái dương (Bảng 20.2 )."
+  },
+  {
+   "id": "s62",
+   "en": "Highresolution CT provides superior evaluation of bone including the otic capsule structures such as the cochlea and its aperture, semicircular canals, and vestibular aqueduct.",
+   "vi": "CT độ phân giải cao đánh giá xương tốt hơn, kể cả các cấu trúc của bao mê nhĩ như ốc tai và lỗ vào ốc tai, ống bán khuyên và cống tiền đình."
+  },
+  {
+   "id": "s63",
+   "en": "CT also enables assessment of the location/dehiscence of the fallopian canal as well as the overall aeration/pneumatization of the middle ear and mastoid.",
+   "vi": "CT cũng cho phép đánh giá vị trí/khuyết hở của ống Fallope cũng như mức độ thông khí chung của tai giữa và xương chũm."
+  },
+  {
+   "id": "s64",
+   "en": "MRI, given its improved characterization of soft tissue and neurologic structures, is useful for assessing the T2 fluid signal of the inner ear in cases of meningitis, labyrinthitis, or cochlear fibrosis [34].",
+   "vi": "MRI, nhờ mô tả mô mềm và cấu trúc thần kinh tốt hơn, hữu ích để đánh giá tín hiệu dịch T2 của tai trong trong các trường hợp viêm màng não, viêm mê nhĩ hoặc xơ hóa ốc tai [ 34 ]."
+  },
+  {
+   "id": "s65",
+   "en": "MRI also allows for superior assessment of the vestibulocochlear nerve and identification of potential retrocochlear pathologies.",
+   "vi": "MRI cũng cho phép đánh giá dây thần kinh tiền đình – ốc tai tốt hơn và phát hiện các bệnh lý sau ốc tai tiềm ẩn."
+  },
+  {
+   "id": "s66",
+   "en": "As a result, the CT and MRI modalities should be viewed as complementary in the work-up for adults undergoing cochlear implantation candidacy evaluation.",
+   "vi": "Do đó, CT và MRI nên được xem là hai phương tiện bổ sung cho nhau trong quá trình đánh giá chỉ định cấy ốc tai điện tử ở người lớn."
+  },
+  {
+   "id": "s67",
+   "en": "<b>Table 20.2</b> CT and MRI evaluation of the temporal bone",
+   "vi": "<b>Bảng 20.2</b> Đánh giá xương thái dương bằng CT và MRI"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "sensorineural-hearing-loss",
+   "term": "sensorineural hearing loss",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛnsəriˈnjʊərəl ˈhɪərɪŋ lɒs/",
+   "meaning_vi": "nghe kém tiếp nhận",
+   "category": "disease",
+   "level": 1,
+   "definition_vi": "Nghe kém do tổn thương ốc tai hoặc dây thần kinh thính giác.",
+   "abbreviation": "SNHL",
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "sensorineural hearing loss",
+     "vi_surface": "nghe kém tiếp nhận"
+    },
+    {
+     "sentence_id": "s22",
+     "surface": "sensorineural hearing loss",
+     "vi_surface": "nghe kém tiếp nhận"
+    },
+    {
+     "sentence_id": "s56",
+     "surface": "sensorineural hearing loss",
+     "vi_surface": "nghe kém tiếp nhận"
+    }
+   ]
+  },
+  {
+   "id": "cochlear-implant",
+   "term": "cochlear implant",
+   "pos": "noun phrase",
+   "ipa": "/ˈkoʊkliər ˈɪmplænt/",
+   "meaning_vi": "ốc tai điện tử",
+   "category": "instrument",
+   "level": 1,
+   "abbreviation": "CI",
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "Cochlear implants",
+     "vi_surface": "Ốc tai điện tử"
+    },
+    {
+     "sentence_id": "s22",
+     "surface": "cochlear implants",
+     "vi_surface": "ốc tai điện tử"
+    }
+   ]
+  },
+  {
+   "id": "prosthesis",
+   "term": "prosthesis",
+   "pos": "noun",
+   "ipa": "/prɑːsˈθiːsɪs/",
+   "meaning_vi": "trụ dẫn",
+   "category": "instrument",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "prostheses"
+    },
+    {
+     "sentence_id": "s3",
+     "surface": "prosthesis"
+    }
+   ]
+  },
+  {
+   "id": "cochlea",
+   "term": "cochlea",
+   "pos": "noun",
+   "ipa": "/ˈkoʊkliə/",
+   "meaning_vi": "ốc tai",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần tai trong hình xoắn ốc, chứa cơ quan thính giác.",
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    },
+    {
+     "sentence_id": "s26",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    },
+    {
+     "sentence_id": "s27",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "asymmetric-hearing-loss",
+   "term": "asymmetric hearing loss",
+   "pos": "noun phrase",
+   "ipa": "/ˌeɪsɪˈmɛtrɪk ˈhɪərɪŋ lɒs/",
+   "meaning_vi": "nghe kém không đối xứng",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Hai tai nghe kém mức độ khác nhau rõ.",
+   "abbreviation": "AHL",
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "asymmetric hearing loss",
+     "vi_surface": "nghe kém không đối xứng"
+    },
+    {
+     "sentence_id": "s22",
+     "surface": "asymmetric hearing loss",
+     "vi_surface": "nghe kém không đối xứng"
+    },
+    {
+     "sentence_id": "s41",
+     "surface": "asymmetric hearing loss",
+     "vi_surface": "nghe kém không đối xứng"
+    }
+   ]
+  },
+  {
+   "id": "single-sided-deafness",
+   "term": "single-sided deafness",
+   "pos": "noun phrase",
+   "ipa": "/ˈsɪŋɡəl ˈsaɪdɪd ˈdɛfnəs/",
+   "meaning_vi": "điếc một bên",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Một tai điếc nặng, tai kia nghe bình thường.",
+   "abbreviation": "SSD",
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "single-sided deafness",
+     "vi_surface": "điếc một bên"
+    },
+    {
+     "sentence_id": "s22",
+     "surface": "single-sided deafness",
+     "vi_surface": "điếc một bên"
+    },
+    {
+     "sentence_id": "s41",
+     "surface": "single-sided deafness",
+     "vi_surface": "điếc một bên"
+    }
+   ]
+  },
+  {
+   "id": "penetrance",
+   "term": "penetrance",
+   "pos": "noun",
+   "ipa": "/ˈpɛnɪtrəns/",
+   "meaning_vi": "độ thấm",
+   "category": "academic",
+   "level": 3,
+   "definition_vi": "Tỉ lệ người mang biến thể có biểu hiện bệnh.",
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "penetrance"
+    }
+   ]
+  },
+  {
+   "id": "indication",
+   "term": "indication",
+   "pos": "noun",
+   "ipa": "/ˌɪndɪˈkeɪʃən/",
+   "meaning_vi": "chỉ định",
+   "category": "academic",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s14",
+     "surface": "Indications",
+     "vi_surface": "Chỉ định"
+    },
+    {
+     "sentence_id": "s16",
+     "surface": "indications",
+     "vi_surface": "chỉ định"
+    },
+    {
+     "sentence_id": "s17",
+     "surface": "indications",
+     "vi_surface": "chỉ định"
+    }
+   ]
+  },
+  {
+   "id": "cochlear-nucleus",
+   "term": "cochlear nucleus",
+   "pos": "noun phrase",
+   "ipa": "/ˈkɒkliər ˈnjuːkliəs/",
+   "meaning_vi": "nhân ốc tai",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Trạm đầu tiên của đường thính giác ở thân não.",
+   "occurrences": [
+    {
+     "sentence_id": "s16",
+     "surface": "Cochlear Nucleus"
+    },
+    {
+     "sentence_id": "s19",
+     "surface": "Cochlear Nucleus"
+    }
+   ]
+  },
+  {
+   "id": "neurotology",
+   "term": "neurotology",
+   "pos": "noun",
+   "ipa": "/ˌnʊroʊˈtɑːlədʒi/",
+   "meaning_vi": "thần kinh tai",
+   "category": "academic",
+   "level": 2,
+   "definition_vi": "Chuyên ngành về bệnh tai trong, dây VIII và nền sọ bên.",
+   "morphology": [
+    {
+     "part": "neur(o)-",
+     "type": "root",
+     "meaning_vi": "thần kinh"
+    },
+    {
+     "part": "ot(o)-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-logy",
+     "type": "suffix",
+     "meaning_vi": "môn học"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s17",
+     "surface": "Neurotology"
+    }
+   ]
+  },
+  {
+   "id": "malformation",
+   "term": "malformation",
+   "pos": "noun",
+   "ipa": "/ˌmælfɔːrˈmeɪʃən/",
+   "meaning_vi": "dị dạng",
+   "category": "disease",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "mal-",
+     "type": "prefix",
+     "meaning_vi": "xấu, sai"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "malformations",
+     "vi_surface": "dị dạng"
+    },
+    {
+     "sentence_id": "s55",
+     "surface": "malformations",
+     "vi_surface": "dị dạng"
+    }
+   ]
+  },
+  {
+   "id": "ossification",
+   "term": "ossification",
+   "pos": "noun",
+   "ipa": "/ˌɑːsɪfɪˈkeɪʃən/",
+   "meaning_vi": "cốt hóa",
+   "category": "physiology",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "oss-",
+     "type": "root",
+     "meaning_vi": "xương"
+    },
+    {
+     "part": "-fication",
+     "type": "suffix",
+     "meaning_vi": "sự tạo thành"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "ossification",
+     "vi_surface": "cốt hóa"
+    }
+   ]
+  },
+  {
+   "id": "meningitis",
+   "term": "meningitis",
+   "pos": "noun",
+   "ipa": "/ˌmɛnɪnˈdʒaɪtɪs/",
+   "meaning_vi": "viêm màng não",
+   "category": "disease",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "mening-",
+     "type": "root",
+     "meaning_vi": "màng não"
+    },
+    {
+     "part": "-itis",
+     "type": "suffix",
+     "meaning_vi": "viêm"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s30",
+     "surface": "meningitis",
+     "vi_surface": "viêm màng não"
+    },
+    {
+     "sentence_id": "s64",
+     "surface": "meningitis",
+     "vi_surface": "viêm màng não"
+    }
+   ]
+  },
+  {
+   "id": "external-auditory-canal",
+   "term": "external auditory canal",
+   "pos": "noun phrase",
+   "ipa": "/ɪkˈstɜːrnəl ˈɔːdɪtɔːri kəˈnæl/",
+   "meaning_vi": "ống tai ngoài",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "EAC",
+   "occurrences": [
+    {
+     "sentence_id": "s32",
+     "surface": "external auditory canal",
+     "vi_surface": "ống tai ngoài"
+    }
+   ]
+  },
+  {
+   "id": "tympanic-membrane",
+   "term": "tympanic membrane",
+   "pos": "noun phrase",
+   "ipa": "/tɪmˈpænɪk ˈmɛmbreɪn/",
+   "meaning_vi": "màng nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "TM",
+   "morphology": [
+    {
+     "part": "tympan(o)-",
+     "type": "root",
+     "meaning_vi": "trống, màng nhĩ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s32",
+     "surface": "tympanic membrane",
+     "vi_surface": "màng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "pneumatic-otoscopy",
+   "term": "pneumatic otoscopy",
+   "pos": "noun phrase",
+   "ipa": "/njuːˈmætɪk oʊˈtɒskəpi/",
+   "meaning_vi": "soi tai có bơm hơi",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Soi tai và bơm hơi để xem màng nhĩ di động.",
+   "morphology": [
+    {
+     "part": "pneum-",
+     "type": "root",
+     "meaning_vi": "hơi"
+    },
+    {
+     "part": "-scopy",
+     "type": "suffix",
+     "meaning_vi": "soi"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s32",
+     "surface": "pneumatic otoscopy",
+     "vi_surface": "soi tai có bơm hơi"
+    }
+   ]
+  },
+  {
+   "id": "facial-nerve",
+   "term": "facial nerve",
+   "pos": "noun phrase",
+   "ipa": "/ˈfeɪʃəl nɜːrv/",
+   "meaning_vi": "dây thần kinh mặt",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "CN VII",
+   "occurrences": [
+    {
+     "sentence_id": "s33",
+     "surface": "facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    }
+   ]
+  },
+  {
+   "id": "tuning-fork",
+   "term": "tuning fork",
+   "pos": "noun phrase",
+   "ipa": "/ˈtjuːnɪŋ fɔːrk/",
+   "meaning_vi": "âm thoa",
+   "category": "instrument",
+   "level": 1,
+   "definition_vi": "Dụng cụ phát âm chuẩn dùng trong nghiệm pháp Weber, Rinne.",
+   "occurrences": [
+    {
+     "sentence_id": "s33",
+     "surface": "tuning fork",
+     "vi_surface": "âm thoa"
+    }
+   ]
+  },
+  {
+   "id": "hearing-aid",
+   "term": "hearing aid",
+   "pos": "noun phrase",
+   "ipa": "/ˈhɪərɪŋ eɪd/",
+   "meaning_vi": "máy trợ thính",
+   "category": "instrument",
+   "level": 1,
+   "definition_vi": "Thiết bị khuếch đại âm đeo ở tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s40",
+     "surface": "hearing aid",
+     "vi_surface": "máy trợ thính"
+    },
+    {
+     "sentence_id": "s42",
+     "surface": "hearing aids",
+     "vi_surface": "máy trợ thính"
+    }
+   ]
+  },
+  {
+   "id": "temporal-bone",
+   "term": "temporal bone",
+   "pos": "noun phrase",
+   "ipa": "/ˈtɛmpərəl boʊn/",
+   "meaning_vi": "xương thái dương",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Xương ở hai bên nền sọ, chứa tai giữa và tai trong.",
+   "morphology": [
+    {
+     "part": "tempor-",
+     "type": "root",
+     "meaning_vi": "thái dương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s53",
+     "surface": "temporal bones",
+     "vi_surface": "xương thái dương"
+    },
+    {
+     "sentence_id": "s56",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    },
+    {
+     "sentence_id": "s61",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    }
+   ]
+  },
+  {
+   "id": "magnetic-resonance-imaging",
+   "term": "magnetic resonance imaging",
+   "pos": "noun phrase",
+   "ipa": "/mæɡˈnɛtɪk ˈrɛzənəns ˈɪmɪdʒɪŋ/",
+   "meaning_vi": "cộng hưởng từ",
+   "category": "investigation",
+   "level": 1,
+   "definition_vi": "Kỹ thuật tạo ảnh bằng từ trường, rõ mô mềm.",
+   "abbreviation": "MRI",
+   "occurrences": [
+    {
+     "sentence_id": "s53",
+     "surface": "magnetic resonance imaging",
+     "vi_surface": "cộng hưởng từ"
+    }
+   ]
+  },
+  {
+   "id": "computed-tomography",
+   "term": "computed tomography",
+   "pos": "noun phrase",
+   "ipa": "/kəmˈpjuːtɪd təˈmɑːɡrəfi/",
+   "meaning_vi": "chụp cắt lớp vi tính",
+   "category": "investigation",
+   "level": 1,
+   "abbreviation": "CT",
+   "morphology": [
+    {
+     "part": "tomo-",
+     "type": "root",
+     "meaning_vi": "lát cắt"
+    },
+    {
+     "part": "-graphy",
+     "type": "suffix",
+     "meaning_vi": "ghi hình"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s53",
+     "surface": "computed tomography",
+     "vi_surface": "chụp cắt lớp vi tính"
+    }
+   ]
+  },
+  {
+   "id": "internal-auditory-canal",
+   "term": "internal auditory canal",
+   "pos": "noun phrase",
+   "ipa": "/ɪnˈtɜːrnəl ˈɔːdɪtɔːri kəˈnæl/",
+   "meaning_vi": "ống tai trong",
+   "category": "anatomy",
+   "level": 2,
+   "abbreviation": "IAC",
+   "occurrences": [
+    {
+     "sentence_id": "s53",
+     "surface": "internal auditory canals",
+     "vi_surface": "ống tai trong"
+    }
+   ]
+  },
+  {
+   "id": "postlingual",
+   "term": "postlingual",
+   "pos": "adjective",
+   "ipa": "/poʊstˈlɪŋɡwəl/",
+   "meaning_vi": "sau khi biết nói",
+   "category": "academic",
+   "level": 2,
+   "definition_vi": "Xảy ra sau khi đã có ngôn ngữ.",
+   "morphology": [
+    {
+     "part": "post-",
+     "type": "prefix",
+     "meaning_vi": "sau"
+    },
+    {
+     "part": "lingu-",
+     "type": "root",
+     "meaning_vi": "ngôn ngữ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s55",
+     "surface": "postlingual",
+     "vi_surface": "sau khi biết nói"
+    }
+   ]
+  },
+  {
+   "id": "aplasia",
+   "term": "aplasia",
+   "pos": "noun",
+   "ipa": "/əˈpleɪʒə/",
+   "meaning_vi": "bất sản",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "a-",
+     "type": "prefix",
+     "meaning_vi": "không"
+    },
+    {
+     "part": "-plasia",
+     "type": "suffix",
+     "meaning_vi": "sự tạo thành"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s55",
+     "surface": "aplasia",
+     "vi_surface": "bất sản"
+    }
+   ]
+  },
+  {
+   "id": "semicircular-canal",
+   "term": "semicircular canal",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛmiˈsɜːrkjələr kəˈnæl/",
+   "meaning_vi": "ống bán khuyên",
+   "category": "anatomy",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "semi-",
+     "type": "prefix",
+     "meaning_vi": "nửa"
+    },
+    {
+     "part": "circul-",
+     "type": "root",
+     "meaning_vi": "vòng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s62",
+     "surface": "semicircular canals",
+     "vi_surface": "ống bán khuyên"
+    }
+   ]
+  },
+  {
+   "id": "vestibular-aqueduct",
+   "term": "vestibular aqueduct",
+   "pos": "noun phrase",
+   "ipa": "/vɛˈstɪbjʊlər ˈækwɪdʌkt/",
+   "meaning_vi": "cống tiền đình",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Ống xương chứa ống nội dịch, từ tiền đình đến mặt sau xương đá.",
+   "morphology": [
+    {
+     "part": "aque-",
+     "type": "root",
+     "meaning_vi": "nước"
+    },
+    {
+     "part": "duct",
+     "type": "root",
+     "meaning_vi": "ống"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s62",
+     "surface": "vestibular aqueduct",
+     "vi_surface": "cống tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "otic-capsule",
+   "term": "otic capsule",
+   "pos": "noun phrase",
+   "ipa": "/ˈoʊtɪk ˈkæpsəl/",
+   "meaning_vi": "bao tai",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "ot-",
+     "type": "root",
+     "meaning_vi": "tai"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s62",
+     "surface": "otic capsule"
+    }
+   ]
+  },
+  {
+   "id": "mastoid",
+   "term": "mastoid",
+   "pos": "noun",
+   "ipa": "/ˈmæstɔɪd/",
+   "meaning_vi": "xương chũm",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần xương thái dương sau tai, chứa các tế bào khí.",
+   "morphology": [
+    {
+     "part": "mast-",
+     "type": "root",
+     "meaning_vi": "vú"
+    },
+    {
+     "part": "-oid",
+     "type": "suffix",
+     "meaning_vi": "giống như"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s63",
+     "surface": "mastoid",
+     "vi_surface": "xương chũm"
+    }
+   ]
+  },
+  {
+   "id": "fallopian-canal",
+   "term": "fallopian canal",
+   "pos": "noun phrase",
+   "ipa": "/fəˈloʊpiən kəˈnæl/",
+   "meaning_vi": "ống Fallope",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Ống xương trong xương thái dương mà dây thần kinh mặt đi qua.",
+   "occurrences": [
+    {
+     "sentence_id": "s63",
+     "surface": "fallopian canal",
+     "vi_surface": "ống Fallope"
+    }
+   ]
+  },
+  {
+   "id": "dehiscence",
+   "term": "dehiscence",
+   "pos": "noun",
+   "ipa": "/dɪˈhɪsəns/",
+   "meaning_vi": "hở (vỏ xương)",
+   "category": "sign",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s63",
+     "surface": "dehiscence",
+     "vi_surface": "khuyết hở"
+    }
+   ]
+  },
+  {
+   "id": "pneumatization",
+   "term": "pneumatization",
+   "pos": "noun",
+   "ipa": "/ˌnuːmətəˈzeɪʃən/",
+   "meaning_vi": "thông bào hóa",
+   "category": "physiology",
+   "level": 3,
+   "morphology": [
+    {
+     "part": "pneumat-",
+     "type": "root",
+     "meaning_vi": "khí"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s63",
+     "surface": "pneumatization"
+    }
+   ]
+  },
+  {
+   "id": "vestibulocochlear-nerve",
+   "term": "vestibulocochlear nerve",
+   "pos": "noun phrase",
+   "ipa": "/vɛˌstɪbjəloʊˈkoʊkliər nɜːrv/",
+   "meaning_vi": "dây thần kinh tiền đình – ốc tai",
+   "category": "anatomy",
+   "level": 2,
+   "abbreviation": "CN VIII",
+   "occurrences": [
+    {
+     "sentence_id": "s65",
+     "surface": "vestibulocochlear nerve",
+     "vi_surface": "dây thần kinh tiền đình – ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "retrocochlear",
+   "term": "retrocochlear",
+   "pos": "adjective",
+   "ipa": "/ˌrɛtroʊˈkɒkliər/",
+   "meaning_vi": "sau ốc tai",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Thuộc dây VIII hoặc đường thính giác trung ương.",
+   "morphology": [
+    {
+     "part": "retro-",
+     "type": "prefix",
+     "meaning_vi": "sau"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s65",
+     "surface": "retrocochlear",
+     "vi_surface": "sau ốc tai"
+    }
+   ]
+  }
+ ]
+}

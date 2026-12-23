@@ -512,6 +512,26 @@
    ]
   },
   {
+   "id": "compression",
+   "term": "compression",
+   "pos": "noun",
+   "ipa": "/kəmˈprɛʃən/",
+   "meaning_vi": "nén",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Khuếch đại âm nhỏ nhiều hơn âm lớn để vừa dải nghe còn lại.",
+   "occurrences": [
+    {
+     "sentence_id": "s31",
+     "surface": "compression"
+    },
+    {
+     "sentence_id": "s32",
+     "surface": "compression"
+    }
+   ]
+  },
+  {
    "id": "superior-semicircular-canal-dehiscence",
    "term": "superior semicircular canal dehiscence",
    "pos": "noun phrase",

@@ -555,6 +555,34 @@
    ]
   },
   {
+   "id": "transducer",
+   "term": "transducer",
+   "pos": "noun",
+   "ipa": "/trænzˈdjuːsər/",
+   "meaning_vi": "bộ chuyển đổi",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Bộ phận đổi tín hiệu điện thành rung cơ học.",
+   "morphology": [
+    {
+     "part": "trans-",
+     "type": "prefix",
+     "meaning_vi": "qua"
+    },
+    {
+     "part": "duc-",
+     "type": "root",
+     "meaning_vi": "dẫn"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "transducers"
+    }
+   ]
+  },
+  {
    "id": "saccade",
    "term": "saccade",
    "pos": "noun",

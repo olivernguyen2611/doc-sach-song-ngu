@@ -993,6 +993,23 @@
    ]
   },
   {
+   "id": "compression",
+   "term": "compression",
+   "pos": "noun",
+   "ipa": "/kəmˈprɛʃən/",
+   "meaning_vi": "nén",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Khuếch đại âm nhỏ nhiều hơn âm lớn để vừa dải nghe còn lại.",
+   "occurrences": [
+    {
+     "sentence_id": "s34",
+     "surface": "compression",
+     "vi_surface": "nén"
+    }
+   ]
+  },
+  {
    "id": "cholesteatoma",
    "term": "cholesteatoma",
    "pos": "noun",

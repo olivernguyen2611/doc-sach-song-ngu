@@ -499,6 +499,22 @@
    ]
   },
   {
+   "id": "feedback",
+   "term": "feedback",
+   "pos": "noun",
+   "ipa": "/ˈfiːdbæk/",
+   "meaning_vi": "hú",
+   "category": "symptom",
+   "level": 2,
+   "definition_vi": "Tiếng rít do âm từ loa quay lại micro.",
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "feedback"
+    }
+   ]
+  },
+  {
    "id": "signaling-pathway",
    "term": "signaling pathway",
    "pos": "noun phrase",

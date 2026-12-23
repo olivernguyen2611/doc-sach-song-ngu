@@ -1381,6 +1381,23 @@
    ]
   },
   {
+   "id": "bone-conduction",
+   "term": "bone conduction",
+   "pos": "noun phrase",
+   "ipa": "/boʊn kənˈdʌkʃən/",
+   "meaning_vi": "dẫn truyền xương",
+   "category": "physiology",
+   "level": 1,
+   "definition_vi": "Âm truyền qua xương sọ thẳng vào ốc tai.",
+   "abbreviation": "BC",
+   "occurrences": [
+    {
+     "sentence_id": "s55",
+     "surface": "bone conduction"
+    }
+   ]
+  },
+  {
    "id": "retrocochlear",
    "term": "retrocochlear",
    "pos": "adjective",

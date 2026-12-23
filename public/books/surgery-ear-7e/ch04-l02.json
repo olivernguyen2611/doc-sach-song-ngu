@@ -657,6 +657,53 @@
    ]
   },
   {
+   "id": "bone-conduction",
+   "term": "bone conduction",
+   "pos": "noun phrase",
+   "ipa": "/boʊn kənˈdʌkʃən/",
+   "meaning_vi": "dẫn truyền xương",
+   "category": "physiology",
+   "level": 1,
+   "definition_vi": "Âm truyền qua xương sọ thẳng vào ốc tai.",
+   "abbreviation": "BC",
+   "occurrences": [
+    {
+     "sentence_id": "s29",
+     "surface": "bone conduction",
+     "vi_surface": "dẫn truyền xương"
+    }
+   ]
+  },
+  {
+   "id": "transcutaneous",
+   "term": "transcutaneous",
+   "pos": "adjective",
+   "ipa": "/ˌtrænskjuːˈteɪniəs/",
+   "meaning_vi": "qua da",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Truyền tín hiệu qua da nguyên vẹn, không có trụ.",
+   "morphology": [
+    {
+     "part": "trans-",
+     "type": "prefix",
+     "meaning_vi": "qua"
+    },
+    {
+     "part": "cutane-",
+     "type": "root",
+     "meaning_vi": "da"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s29",
+     "surface": "transcutaneous",
+     "vi_surface": "qua da"
+    }
+   ]
+  },
+  {
    "id": "stapes",
    "term": "stapes",
    "pos": "noun",

@@ -1,0 +1,625 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch18",
+ "lesson_id": "ch18-l02",
+ "title_en": "Transcutaneous Bone-Conduction Implants",
+ "title_vi": "Thiết bị cấy ghép dẫn truyền xương qua da",
+ "specialty": "ent",
+ "source": {
+  "pages": "261-262"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "261"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s5",
+    "s6",
+    "s7",
+    "s8"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s20"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s27"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38",
+    "s39",
+    "s40"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "page_marker",
+   "page": "262"
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s41",
+    "s42",
+    "s43",
+    "s44",
+    "s45",
+    "s46",
+    "s47",
+    "s48",
+    "s49",
+    "s50",
+    "s51",
+    "s52"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Transcutaneous Bone-Conduction Implants",
+   "vi": "Thiết bị cấy ghép dẫn truyền xương qua da"
+  },
+  {
+   "id": "s2",
+   "en": "Though percutaneous BCIs have proven to be useful options for management of CHL and SSD, several new technologies have been developed to address some of the limitations of these devices. These most notably include skin breakdown, need for daily cleaning/maintenance, and poor cosmetic appearance.",
+   "vi": "Tuy BCI xuyên da đã chứng tỏ là lựa chọn hữu ích trong điều trị nghe kém dẫn truyền và điếc một bên, một số công nghệ mới đã ra đời nhằm khắc phục một số hạn chế của chúng, nổi bật nhất là tổn thương da, nhu cầu vệ sinh/bảo dưỡng hằng ngày và thẩm mỹ kém."
+  },
+  {
+   "id": "s3",
+   "en": "Transcutaneous bone-conduction implant systems are increasingly popular and feasible alternatives because they can operate through intact skin.",
+   "vi": "Hệ thống cấy ghép dẫn truyền xương qua da ngày càng phổ biến và khả thi vì chúng hoạt động được qua lớp da nguyên vẹn."
+  },
+  {
+   "id": "s4",
+   "en": "These devices can be divided into passive (skin-drive) and active (directdrive) devices [8].",
+   "vi": "Nhóm thiết bị này chia thành loại thụ động (dẫn động qua da) và loại chủ động (dẫn động trực tiếp) [ 8 ]."
+  },
+  {
+   "id": "s5",
+   "en": "Passive transcutaneous BCIs have an external transducer that vibrates the bone through the skin, which is attached to a magnet implanted into the skull.",
+   "vi": "BCI qua da thụ động có một bộ chuyển đổi bên ngoài làm rung xương xuyên qua da, gắn với một nam châm được cấy vào xương sọ."
+  },
+  {
+   "id": "s6",
+   "en": "Examples include the Baha Attract (Cochlear™) and the Alpha 2 (Sophono Inc., Boulder, CO).",
+   "vi": "Ví dụ gồm Baha Attract (Cochlear™) và Alpha 2 (Sophono Inc., Boulder, CO)."
+  },
+  {
+   "id": "s7",
+   "en": "Outcomes of the Baha Attract and Alpha 2 are similar; patients experience improved hearing (compared to the unaided condition) for conductive, mixed, and unilateral SNHL, but the degree of amplification is often less than that of percutaneous devices (e.g., the traditional Baha or Ponto) due to increased soft tissue attenuation.",
+   "vi": "Kết quả của Baha Attract và Alpha 2 tương tự nhau: người bệnh nghe tốt hơn (so với khi không trợ thính) trong nghe kém dẫn truyền, hỗn hợp và nghe kém tiếp nhận một bên, nhưng mức khuếch đại thường thấp hơn các thiết bị xuyên da (như Baha hoặc Ponto truyền thống) do mô mềm làm suy giảm tín hiệu nhiều hơn."
+  },
+  {
+   "id": "s8",
+   "en": "However, compared to percutaneous devices, patients noted minimal skin complications and better cosmetic appearance [9–11].",
+   "vi": "Bù lại, so với thiết bị xuyên da, người bệnh ít gặp biến chứng da hơn và thẩm mỹ tốt hơn [ 9 – 11 ]."
+  },
+  {
+   "id": "s9",
+   "en": "Active transcutaneous BCIs have an implanted transducer permanently placed in the temporal bone and an external processor that transmits the sound signal through the intact skin.",
+   "vi": "BCI qua da chủ động có một bộ chuyển đổi được cấy cố định trong xương thái dương và một bộ xử lý bên ngoài truyền tín hiệu âm qua lớp da nguyên vẹn."
+  },
+  {
+   "id": "s10",
+   "en": "These devices combine the advantage of direct bone conduction stimulation (similar to a percutaneous BCI) with the additional benefit of maintaining intact skin.",
+   "vi": "Những thiết bị này kết hợp ưu điểm của kích thích dẫn truyền xương trực tiếp (giống BCI xuyên da) với lợi ích giữ nguyên được lớp da."
+  },
+  {
+   "id": "s11",
+   "en": "Examples include the BONEBRIDGE (MED-EL), the Sentio™ (Oticon Medical) and the Osia (Cochlear™, Fig. 18.2).",
+   "vi": "Ví dụ gồm BONEBRIDGE (MED-EL), Sentio™ (Oticon Medical) và Osia (Cochlear™, Hình 18.2 )."
+  },
+  {
+   "id": "s12",
+   "en": "The BONEBRIDGE system was the first active transcutaneous BCI, introduced globally in 2012 and cleared by the FDA in July of 2018; the second-generation device (BCI 602) received FDA clearance in 2019.",
+   "vi": "Hệ thống BONEBRIDGE là BCI qua da chủ động đầu tiên, ra mắt toàn cầu năm 2012 và được FDA cấp phép tháng 7 năm 2018; thiết bị thế hệ hai (BCI 602) được FDA cấp phép năm 2019."
+  },
+  {
+   "id": "s13",
+   "en": "This active system uses an electromagnetic transducer implanted underneath the skin that vibrates the skull in response to a magnetically coupled external sound processor.",
+   "vi": "Hệ thống chủ động này dùng một bộ chuyển đổi điện từ cấy dưới da, làm rung xương sọ khi nhận tín hiệu từ bộ xử lý âm thanh bên ngoài ghép nối bằng từ tính."
+  },
+  {
+   "id": "s14",
+   "en": "While the device does osseointegrate, osseointegration is not required prior to activation of the processor, providing an advantage for fitting external components without waiting for osseointegration to occur.",
+   "vi": "Tuy thiết bị có tích hợp xương, việc tích hợp xương không bắt buộc phải hoàn tất trước khi kích hoạt bộ xử lý, nên có lợi thế là lắp được phần bên ngoài mà không phải chờ tích hợp xương."
+  },
+  {
+   "id": "s15",
+   "en": "The Osia system is considered an active osseointegrated steady-state implant.",
+   "vi": "Hệ thống Osia được xem là thiết bị tích hợp xương chủ động ở trạng thái ổn định."
+  },
+  {
+   "id": "s16",
+   "en": "It employs an implanted piezoelectric transducer to directly vibrate the skull in response to an external sound processor.",
+   "vi": "Thiết bị dùng một bộ chuyển đổi áp điện được cấy để làm rung trực tiếp xương sọ khi nhận tín hiệu từ bộ xử lý âm thanh bên ngoài."
+  },
+  {
+   "id": "s17",
+   "en": "The benefit of a piezoelectric design is that there is no movement between the internal parts, which potentially provides longterm performance and durability.",
+   "vi": "Lợi ích của thiết kế áp điện là không có chuyển động giữa các bộ phận bên trong, nhờ đó có thể cho hiệu năng và độ bền lâu dài."
+  },
+  {
+   "id": "s18",
+   "en": "Following a 1-year multicenter clinical investigation and limited release of a first-generation device, the second-generation Osia 2 system recently gained FDA approval in December of 2019.",
+   "vi": "Sau một nghiên cứu lâm sàng đa trung tâm kéo dài 1 năm và việc phát hành hạn chế thiết bị thế hệ đầu, Osia 2 thế hệ hai vừa được FDA chấp thuận vào tháng 12 năm 2019."
+  },
+  {
+   "id": "s19",
+   "en": "The Sentio™ received FDA clearance in 2024, and involves the use of a Sentio Ti implant that magnetically attaches to an external processor.",
+   "vi": "Sentio™ được FDA cấp phép năm 2024, sử dụng thiết bị cấy Sentio Ti gắn với bộ xử lý bên ngoài bằng từ tính."
+  },
+  {
+   "id": "s20",
+   "en": "Osseointegration: Mechanism and Design",
+   "vi": "Tích hợp xương: cơ chế và thiết kế"
+  },
+  {
+   "id": "s21",
+   "en": "Osseointegration is critical to successful surgical BCI use, percutaneous or transcutaneous.",
+   "vi": "Tích hợp xương có vai trò quyết định đối với sự thành công của BCI phẫu thuật, dù là xuyên da hay qua da."
+  },
+  {
+   "id": "s22",
+   "en": "Osseointegration has been described as the optimal coexistence among the implant, bone, and soft tissue.",
+   "vi": "Tích hợp xương được mô tả là trạng thái cùng tồn tại tối ưu giữa thiết bị cấy, xương và mô mềm."
+  },
+  {
+   "id": "s23",
+   "en": "Successful osseointegration occurs if the load-bearing implant is rigidly fixed into living bone with no reaction at the implant-bone interface [12, 13].",
+   "vi": "Tích hợp xương thành công khi thiết bị cấy chịu lực được cố định cứng chắc trong xương sống, không có phản ứng ở mặt tiếp giáp giữa thiết bị và xương [ 12 , 13 ]."
+  },
+  {
+   "id": "s24",
+   "en": "Living bone and the implant must have <i>direct</i> contact at the histological level, without interposed connective or soft tissue [14].",
+   "vi": "Xương sống và thiết bị cấy phải tiếp xúc <i>trực tiếp</i> ở mức mô học, không có mô liên kết hay mô mềm xen vào [ 14 ]."
+  },
+  {
+   "id": "s25",
+   "en": "Moreover, there should not be any inflammation at the implantation site, such as an infiltrate surrounding the implant or evidence of osteolysis.",
+   "vi": "Hơn nữa, không được có viêm tại vị trí cấy ghép, chẳng hạn thâm nhiễm quanh thiết bị hoặc dấu hiệu tiêu xương."
+  },
+  {
+   "id": "s26",
+   "en": "There are several key determinants of successful osseointegration of an implant, which are discussed below.",
+   "vi": "Có một số yếu tố quyết định chính đối với sự tích hợp xương thành công của thiết bị cấy, được bàn dưới đây."
+  },
+  {
+   "id": "s27",
+   "en": "Implant Material",
+   "vi": "Vật liệu của thiết bị cấy"
+  },
+  {
+   "id": "s28",
+   "en": "Chemical composition of the implant is an important factor for osseointegration.",
+   "vi": "Thành phần hóa học của thiết bị cấy là yếu tố quan trọng đối với tích hợp xương."
+  },
+  {
+   "id": "s29",
+   "en": "The ideal implant material is tissuetolerant, corrosion-resistant, and capable of withstanding heavy loads at the implantation site [14].",
+   "vi": "Vật liệu lý tưởng phải được mô dung nạp tốt, chống ăn mòn và chịu được tải trọng lớn tại vị trí cấy [ 14 ]."
+  },
+  {
+   "id": "s30",
+   "en": "In the 1970s, many attempts were made to implant different metals (e.g., stainless steel, vitallium, tantalum, and titanium) into various bones of the body [15].",
+   "vi": "Thập niên 1970, nhiều kim loại khác nhau (như thép không gỉ, vitallium, tantal và titan) đã được thử cấy vào nhiều xương trên cơ thể [ 15 ]."
+  },
+  {
+   "id": "s31",
+   "en": "Due to complications such as adverse tissue reactions, most of these did not allow for direct contact between the implant and bone, which is required for longterm osseointegration [5].",
+   "vi": "Do các biến chứng như phản ứng bất lợi của mô, phần lớn các vật liệu này không cho phép tiếp xúc trực tiếp giữa thiết bị và xương, điều vốn cần thiết cho tích hợp xương lâu dài [ 5 ]."
+  },
+  {
+   "id": "s32",
+   "en": "In comparison, titanium’s extraordinary biocompatibility and characteristics that enable seamless integration into living bone have been welldocumented over the past 50 years.",
+   "vi": "Ngược lại, tính tương hợp sinh học vượt trội của titan và những đặc tính giúp nó hòa nhập liền mạch vào xương sống đã được ghi nhận rõ ràng suốt 50 năm qua."
+  },
+  {
+   "id": "s33",
+   "en": "Titanium is available commercially in two forms—as 99.75% “pure” titanium and as a titanium alloy, which contains 90% titanium, 6% aluminum, and 4% vanadium.",
+   "vi": "Titan được cung cấp trên thị trường dưới hai dạng: titan \"nguyên chất\" 99,75% và hợp kim titan gồm 90% titan, 6% nhôm và 4% vanadi."
+  },
+  {
+   "id": "s34",
+   "en": "Similar to other metals, titanium forms several types of oxides when exposed to oxygen (e.g., TiO, Ti O, and TiO).",
+   "vi": "Giống nhiều kim loại khác, titan tạo ra vài loại oxit khi tiếp xúc với oxy (ví dụ TiO, Ti O và TiO )."
+  },
+  {
+   "id": "s35",
+   "en": "It is important to note that metals and their respective oxides can have completely different characteristics.",
+   "vi": "Cần lưu ý rằng kim loại và các oxit tương ứng của chúng có thể có đặc tính hoàn toàn khác nhau."
+  },
+  {
+   "id": "s36",
+   "en": "Since the oxide coating of the implant is in contact with host tissue, the biocompatibility of the oxide layer ultimately determines the implant’s interaction with host tissue [13].",
+   "vi": "Vì lớp oxit phủ ngoài thiết bị cấy mới là phần tiếp xúc với mô cơ thể, tính tương hợp sinh học của lớp oxit này quyết định cách thiết bị tương tác với mô [ 13 ]."
+  },
+  {
+   "id": "s37",
+   "en": "Unlike many other metals, titanium forms a tightly bonded and highly corrosion-resistant oxide layer on its surface, making it mostly inert at the implant-bone interface.",
+   "vi": "Khác nhiều kim loại khác, titan tạo trên bề mặt một lớp oxit liên kết chặt và rất chống ăn mòn, khiến nó gần như trơ tại mặt tiếp giáp thiết bị – xương."
+  },
+  {
+   "id": "s38",
+   "en": "It is also important to account for the toxicity of the oxide coating, since the implant may be worn for several decades; titanium is less toxic compared to many other implant materials (e.g., steel, vitallium) [14].",
+   "vi": "Cũng cần tính đến độc tính của lớp oxit phủ ngoài, vì thiết bị có thể được mang trong nhiều thập kỷ; ti- tan ít độc hơn so với nhiều vật liệu cấy ghép khác (như thép, vitallium) [ 14 ]."
+  },
+  {
+   "id": "s39",
+   "en": "Though not as strong as steel, titanium still has approximately 10 times the strength of the bone, more than adequate for implant purposes [13].",
+   "vi": "Tuy không bền bằng thép, titan vẫn có độ bền gấp khoảng 10 lần xương, dư sức đáp ứng yêu cầu của thiết bị cấy [ 13 ]."
+  },
+  {
+   "id": "s40",
+   "en": "These characteristics make titanium an ideal and highly biocompatible implant material that represents a standard by which all other biomaterials are measured.",
+   "vi": "Những đặc tính này khiến titan trở thành vật liệu cấy ghép lý tưởng, có tính tương hợp sinh học rất cao, và là chuẩn mực để so sánh mọi vật liệu sinh học khác."
+  },
+  {
+   "id": "s41",
+   "en": "<b>Fig. 18.2</b> Two of the transcutaneous active bone-conduction devices.",
+   "vi": "<b>Hình 18.2</b> Hai thiết bị dẫn truyền xương chủ động qua da."
+  },
+  {
+   "id": "s42",
+   "en": "(<b>a</b>) Osia 2. (<b>b</b>) BONEBRIDGE BCI 602.",
+   "vi": "( <b>a</b> ) Osia 2. ( <b>b</b> ) BONEBRIDGE BCI 602."
+  },
+  {
+   "id": "s43",
+   "en": "(<b>c</b>) Osia Mechanism.",
+   "vi": "( <b>c</b> ) Cơ chế hoạt động của Osia."
+  },
+  {
+   "id": "s44",
+   "en": "(<b>d</b>) BONEBRIDGE Mechanism.",
+   "vi": "( <b>d</b> ) Cơ chế hoạt động của BONEBRIDGE."
+  },
+  {
+   "id": "s45",
+   "en": "(1) External sound processor captures and analyzes sound signal.",
+   "vi": "(1) Bộ xử lý âm thanh bên ngoài thu và phân tích tín hiệu âm."
+  },
+  {
+   "id": "s46",
+   "en": "(2) Processed signal is sent transcutaneously to the implant.",
+   "vi": "(2) Tín hiệu đã xử lý được truyền qua da tới thiết bị cấy."
+  },
+  {
+   "id": "s47",
+   "en": "(3) Piezoelectric (<b>c</b>) or electromagnetic (<b>d</b>) transducer directly vibrates bone.",
+   "vi": "(3) Bộ chuyển đổi áp điện ( <b>c</b> ) hoặc điện từ ( <b>d</b> ) làm rung xương trực tiếp."
+  },
+  {
+   "id": "s48",
+   "en": "(4) Vibrations travel to the inner ear and are converted to electrical impulses to be sent to the brain.",
+   "vi": "(4) Rung động truyền tới tai trong và được chuyển thành xung điện gửi lên não."
+  },
+  {
+   "id": "s49",
+   "en": "((<b>a</b> and <b>c</b>) © Cochlear™ North America.",
+   "vi": "(( <b>a</b> and <b>c</b> ) © Cochlear™ North America."
+  },
+  {
+   "id": "s50",
+   "en": "Do not reproduce.",
+   "vi": "Do not reproduce."
+  },
+  {
+   "id": "s51",
+   "en": "(<b>b</b> and <b>d</b>) © MED-EL GmbH.",
+   "vi": "( <b>b</b> and <b>d</b> ) © MED-EL GmbH."
+  },
+  {
+   "id": "s52",
+   "en": "Do not reproduce)",
+   "vi": "Do not reproduce)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "transcutaneous",
+   "term": "transcutaneous",
+   "pos": "adjective",
+   "ipa": "/ˌtrænskjuːˈteɪniəs/",
+   "meaning_vi": "qua da",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Truyền tín hiệu qua da nguyên vẹn, không có trụ.",
+   "morphology": [
+    {
+     "part": "trans-",
+     "type": "prefix",
+     "meaning_vi": "qua"
+    },
+    {
+     "part": "cutane-",
+     "type": "root",
+     "meaning_vi": "da"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "Transcutaneous",
+     "vi_surface": "qua da"
+    },
+    {
+     "sentence_id": "s3",
+     "surface": "Transcutaneous",
+     "vi_surface": "qua da"
+    },
+    {
+     "sentence_id": "s5",
+     "surface": "transcutaneous",
+     "vi_surface": "qua da"
+    }
+   ]
+  },
+  {
+   "id": "percutaneous",
+   "term": "percutaneous",
+   "pos": "adjective",
+   "ipa": "/ˌpɜːrkjuːˈteɪniəs/",
+   "meaning_vi": "xuyên da",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Có trụ nối xuyên qua da.",
+   "morphology": [
+    {
+     "part": "per-",
+     "type": "prefix",
+     "meaning_vi": "xuyên"
+    },
+    {
+     "part": "cutane-",
+     "type": "root",
+     "meaning_vi": "da"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "percutaneous",
+     "vi_surface": "xuyên da"
+    },
+    {
+     "sentence_id": "s7",
+     "surface": "percutaneous",
+     "vi_surface": "xuyên da"
+    },
+    {
+     "sentence_id": "s8",
+     "surface": "percutaneous",
+     "vi_surface": "xuyên da"
+    }
+   ]
+  },
+  {
+   "id": "transducer",
+   "term": "transducer",
+   "pos": "noun",
+   "ipa": "/trænzˈdjuːsər/",
+   "meaning_vi": "bộ chuyển đổi",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Bộ phận đổi tín hiệu điện thành rung cơ học.",
+   "morphology": [
+    {
+     "part": "trans-",
+     "type": "prefix",
+     "meaning_vi": "qua"
+    },
+    {
+     "part": "duc-",
+     "type": "root",
+     "meaning_vi": "dẫn"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "transducer",
+     "vi_surface": "bộ chuyển đổi"
+    },
+    {
+     "sentence_id": "s9",
+     "surface": "transducer",
+     "vi_surface": "bộ chuyển đổi"
+    },
+    {
+     "sentence_id": "s13",
+     "surface": "transducer",
+     "vi_surface": "bộ chuyển đổi"
+    }
+   ]
+  },
+  {
+   "id": "temporal-bone",
+   "term": "temporal bone",
+   "pos": "noun phrase",
+   "ipa": "/ˈtɛmpərəl boʊn/",
+   "meaning_vi": "xương thái dương",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Xương ở hai bên nền sọ, chứa tai giữa và tai trong.",
+   "morphology": [
+    {
+     "part": "tempor-",
+     "type": "root",
+     "meaning_vi": "thái dương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    }
+   ]
+  },
+  {
+   "id": "bone-conduction",
+   "term": "bone conduction",
+   "pos": "noun phrase",
+   "ipa": "/boʊn kənˈdʌkʃən/",
+   "meaning_vi": "dẫn truyền xương",
+   "category": "physiology",
+   "level": 1,
+   "definition_vi": "Âm truyền qua xương sọ thẳng vào ốc tai.",
+   "abbreviation": "BC",
+   "occurrences": [
+    {
+     "sentence_id": "s10",
+     "surface": "bone conduction",
+     "vi_surface": "dẫn truyền xương"
+    }
+   ]
+  },
+  {
+   "id": "osseointegration",
+   "term": "osseointegration",
+   "pos": "noun",
+   "ipa": "/ˌɒsioʊˌɪntɪˈɡreɪʃən/",
+   "meaning_vi": "tích hợp xương",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Xương gắn chặt trực tiếp với bề mặt titan.",
+   "morphology": [
+    {
+     "part": "osseo-",
+     "type": "root",
+     "meaning_vi": "xương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s14",
+     "surface": "osseointegration",
+     "vi_surface": "tích hợp xương"
+    },
+    {
+     "sentence_id": "s20",
+     "surface": "Osseointegration",
+     "vi_surface": "Tích hợp xương"
+    },
+    {
+     "sentence_id": "s21",
+     "surface": "Osseointegration",
+     "vi_surface": "Tích hợp xương"
+    }
+   ]
+  },
+  {
+   "id": "piezoelectric",
+   "term": "piezoelectric",
+   "pos": "adjective",
+   "ipa": "/piˌeɪzoʊɪˈlɛktrɪk/",
+   "meaning_vi": "áp điện",
+   "category": "instrument",
+   "level": 3,
+   "definition_vi": "Vật liệu biến dạng khi có điện thế.",
+   "morphology": [
+    {
+     "part": "piezo-",
+     "type": "root",
+     "meaning_vi": "ép"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s16",
+     "surface": "piezoelectric",
+     "vi_surface": "áp điện"
+    },
+    {
+     "sentence_id": "s17",
+     "surface": "piezoelectric",
+     "vi_surface": "áp điện"
+    },
+    {
+     "sentence_id": "s47",
+     "surface": "Piezoelectric",
+     "vi_surface": "áp điện"
+    }
+   ]
+  }
+ ]
+}

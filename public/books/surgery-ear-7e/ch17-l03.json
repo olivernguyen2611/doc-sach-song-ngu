@@ -1,0 +1,839 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch17",
+ "lesson_id": "ch17-l03",
+ "title_en": "MRI Compatibility",
+ "title_vi": "Tương thích MRI",
+ "specialty": "ent",
+ "source": {
+  "pages": "252-253"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "252"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "page_marker",
+   "page": "253"
+  },
+  {
+   "id": "b5",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s7"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s14",
+    "s15",
+    "s16"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s17"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s26",
+    "s27",
+    "s28",
+    "s29"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s30"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s31",
+    "s32",
+    "s33",
+    "s34"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s35"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s36",
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44",
+    "s45",
+    "s46",
+    "s47",
+    "s48"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s49"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s50",
+    "s51",
+    "s52",
+    "s53",
+    "s54",
+    "s55",
+    "s56",
+    "s57",
+    "s58",
+    "s59",
+    "s60",
+    "s61",
+    "s62",
+    "s63",
+    "s64"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "MRI Compatibility",
+   "vi": "Tương thích MRI"
+  },
+  {
+   "id": "s2",
+   "en": "The Vibrant Soundbridge was labeled MRI incompatible until 2014.",
+   "vi": "Vibrant Soundbridge bị xếp là không tương thích MRI cho tới năm 2014."
+  },
+  {
+   "id": "s3",
+   "en": "Patients who underwent scans before this time have reported pain, noise, demagnetization, and movement of the VORP requiring revision surgery [44, 45].",
+   "vi": "Những bệnh nhân được chụp MRI trước thời điểm này đã báo cáo tình trạng đau, tiếng ồn, mất từ tính và di lệch VORP phải mổ lại [ 44 , 45 ]."
+  },
+  {
+   "id": "s4",
+   "en": "No acoustic trauma has been reported [44, 45].",
+   "vi": "Chưa có chấn thương âm thanh nào được báo cáo [ 44 , 45 ]."
+  },
+  {
+   "id": "s5",
+   "en": "With the introduction of the 503 Vibrant Soundbridge in 2014, the implant has been labeled MR conditional for scans of 1.5 Tesla or less [46].",
+   "vi": "Khi Vibrant Soundbridge 503 ra mắt năm 2014, thiết bị được xếp loại MR có điều kiện với máy chụp từ 1,5 Tesla trở xuống [ 46 ]."
+  },
+  {
+   "id": "s6",
+   "en": "An MRI safety study with the 503 implant was published in temporal bones in 2016 [47].",
+   "vi": "Một nghiên cứu về an toàn MRI với thiết bị 503 đã được công bố trên xương thái dương năm 2016 [ 47 ]."
+  },
+  {
+   "id": "s7",
+   "en": "Ototronix MAXUM (Formerly SOUNDTEC Direct System)",
+   "vi": "Ototronix MAXUM (trước đây là hệ thống SOUNDTEC Direct)"
+  },
+  {
+   "id": "s8",
+   "en": "The second active middle ear implant to obtain FDA approval was the SOUNDTEC Direct Hearing System, approved in 2001 (Fig. 17.1).",
+   "vi": "Thiết bị cấy ghép tai giữa chủ động thứ hai được FDA chấp thuận là hệ thống trợ thính SOUNDTEC Direct, được chấp thuận năm 2001 (Hình 17.1 )."
+  },
+  {
+   "id": "s9",
+   "en": "This semi-implantable device was developed based on experiments from the Hough Ear Institute and underwent a phase I clinical trial in 1998, followed by a multicenter phase II clinical trial that showed positive results [48, 49].",
+   "vi": "Thiết bị cấy bán phần này được phát triển dựa trên các thí nghiệm của Viện Tai Hough và đã trải qua thử nghiệm lâm sàng pha I năm 1998, tiếp đó là thử nghiệm pha II đa trung tâm cho kết quả tích cực [ 48 , 49 ]."
+  },
+  {
+   "id": "s10",
+   "en": "The device was voluntarily removed from the market in 2004, however, due to an audible rattle that occurred if the sound processor was not in place.",
+   "vi": "Tuy nhiên, thiết bị đã tự nguyện bị rút khỏi thị trường năm 2004 do có tiếng lạch cạch nghe thấy được khi bộ xử lý âm thanh không được đặt đúng vị trí."
+  },
+  {
+   "id": "s11",
+   "en": "Ototronix purchased the SOUNDTEC technology in 2009.",
+   "vi": "Ototronix mua lại công nghệ SOUNDTEC năm 2009."
+  },
+  {
+   "id": "s12",
+   "en": "After making some improvements, the device became commercially available as the MAXUM Hearing Implant.",
+   "vi": "Sau một số cải tiến, thiết bị được thương mại hóa dưới tên MAXUM Hearing Implant."
+  },
+  {
+   "id": "s13",
+   "en": "[12] The most significant upgrade is a self-crimping attachment wire that no longer requires separation of the incudostapedial (IS) joint.",
+   "vi": "[ 12 ] Cải tiến quan trọng nhất là dây gắn tự bóp ép, không còn đòi hỏi phải tách khớp đe – bàn đạp (IS)."
+  },
+  {
+   "id": "s14",
+   "en": "Ototronix MAXUM uses electromagnetic energy to amplify sound from an in-the-canal external processor and coil to a surgically implanted internal magnet.",
+   "vi": "Ototronix MAXUM dùng năng lượng điện từ để khuếch đại âm thanh từ một bộ xử lý và cuộn dây bên ngoài đặt trong ống tai tới một nam châm được cấy bằng phẫu thuật bên trong."
+  },
+  {
+   "id": "s15",
+   "en": "This differs from the SOUNDTEC system, which relied on a behindthe-ear processor.",
+   "vi": "Điểm này khác với hệ thống SOUNDTEC vốn dùng bộ xử lý đeo sau tai."
+  },
+  {
+   "id": "s16",
+   "en": "The internal component is identical between systems and consists of a magnet attached to the IS joint [50].",
+   "vi": "Phần cấy bên trong giống hệt nhau ở cả hai hệ thống, gồm một nam châm gắn vào khớp đe – bàn đạp [ 50 ]."
+  },
+  {
+   "id": "s17",
+   "en": "Indications",
+   "vi": "Chỉ định"
+  },
+  {
+   "id": "s18",
+   "en": "The MAXUM system is FDA approved for adults (18 years of age and older) with stable moderate to severe sensorineural hearing loss.",
+   "vi": "Hệ thống MAXUM được FDA chấp thuận cho người lớn (từ 18 tuổi trở lên) nghe kém tiếp nhận mức vừa đến nặng và ổn định."
+  },
+  {
+   "id": "s19",
+   "en": "Unaided air conduction threshold upper limits should be 60, 70, 85, and 100 dB at 250, 500, 1000, and 2000–6000 Hz, respectively, with word recognition of 60% or better.",
+   "vi": "Giới hạn trên của ngưỡng dẫn truyền khí khi không trợ thính phải là 60, 70, 85 và 100 dB lần lượt ở 250, 500, 1000 và 2000–6000 Hz, với khả năng nhận biết từ đạt 60% trở lên."
+  },
+  {
+   "id": "s20",
+   "en": "Normal middle ear anatomy, without evidence of chronic otitis media, is required.",
+   "vi": "Cần có giải phẫu tai giữa bình thường, không có bằng chứng viêm tai giữa mạn tính."
+  },
+  {
+   "id": "s21",
+   "en": "A few studies have shown that a positive speech perception gap (defined as the difference in speech discrimination scores between unaided earphone and hearing aid testing) is correlated with active middle ear implant benefit [51–54].",
+   "vi": "Một vài nghiên cứu cho thấy khoảng chênh nhận thức lời nói dương tính (định nghĩa là chênh lệch điểm nghe rõ lời giữa đo qua chụp tai không trợ thính và đo khi đeo máy trợ thính) có tương quan với lợi ích của cấy ghép tai giữa chủ động [ 51 – 54 ]."
+  },
+  {
+   "id": "s22",
+   "en": "While there is overlap with cochlear implant indications (especially for hybrid CI), the MAXUM system preserves the patient’s native hearing function.",
+   "vi": "Tuy có sự chồng lấn với chỉ định cấy ốc tai điện tử (nhất là ốc tai điện tử lai), hệ thống MAXUM vẫn giữ được chức năng nghe tự nhiên của người bệnh."
+  },
+  {
+   "id": "s23",
+   "en": "In a study by Chang and colleagues, 7 of 9 patients implanted with MAXUM would have also met cochlear implant criteria.",
+   "vi": "Trong nghiên cứu của Chang và cộng sự, 7 trong 9 bệnh nhân được cấy MAXUM cũng đủ tiêu chuẩn cấy ốc tai điện tử."
+  },
+  {
+   "id": "s24",
+   "en": "Patients’ postoperative average speech discrimination with MAXUM was 67.4%.",
+   "vi": "Điểm nghe rõ lời trung bình sau mổ của họ với MAXUM là 67,4%."
+  },
+  {
+   "id": "s25",
+   "en": "This was an average improvement of 52.6% over their hearing aids; thus, with the active middle ear implantable hearing aid, they no longer met cochlear implant criteria [52].",
+   "vi": "Mức này cải thiện trung bình 52,6% so với khi đeo máy trợ thính; nhờ đó, với thiết bị trợ thính cấy ghép tai giữa chủ động, họ không còn đủ tiêu chuẩn cấy ốc tai điện tử nữa [ 52 ]."
+  },
+  {
+   "id": "s26",
+   "en": "<b>Fig. 17.1</b> The MAXUM hearing implant.",
+   "vi": "<b>Hình 17.1</b> Thiết bị trợ thính cấy ghép MAXUM."
+  },
+  {
+   "id": "s27",
+   "en": "(Used with permission from de Souza et al. Implantable Hearing Devices.",
+   "vi": "(Used with permission from de Souza et al. Implantable Hearing Devices."
+  },
+  {
+   "id": "s28",
+   "en": "Plural Publishing.",
+   "vi": "Plural Publishing."
+  },
+  {
+   "id": "s29",
+   "en": "2017)",
+   "vi": "2017)"
+  },
+  {
+   "id": "s30",
+   "en": "Preoperative Planning",
+   "vi": "Chuẩn bị trước mổ"
+  },
+  {
+   "id": "s31",
+   "en": "Before surgery, the size and shape of the ear canal should be determined to ensure compatibility with the device.",
+   "vi": "Trước mổ cần xác định kích thước và hình dạng ống tai để bảo đảm tương thích với thiết bị."
+  },
+  {
+   "id": "s32",
+   "en": "This is accomplished by a deep ear impression.",
+   "vi": "Việc này được thực hiện bằng cách lấy khuôn tai sâu."
+  },
+  {
+   "id": "s33",
+   "en": "A mold can be made from this process and used by the patient prior to surgery to help post operative acclimation of the device.",
+   "vi": "Có thể làm một núm tai từ khuôn này cho bệnh nhân dùng trước mổ, giúp họ thích nghi với thiết bị sau mổ."
+  },
+  {
+   "id": "s34",
+   "en": "For the in\u0000the-canal external portion to fit properly, the canal must be a minimum of 20 mm in length from aperture to medial canal, 4 mm in width at the aperture, and 3 mm in diameter from the second bend to the medial canal [50].",
+   "vi": "Để phần ngoài đặt trong ống tai vừa khít, ống tai phải dài tối thiểu 20 mm tính từ cửa ống tai tới phần trong, rộng 4 mm ở cửa ống tai và có đường kính 3 mm tính từ chỗ gấp thứ hai tới phần trong [ 50 ]."
+  },
+  {
+   "id": "s35",
+   "en": "Surgery",
+   "vi": "Phẫu thuật"
+  },
+  {
+   "id": "s36",
+   "en": "The MAXUM system is implanted under local anesthesia using a transcanal approach similar to a stapedotomy.",
+   "vi": "Hệ thống MAXUM được cấy dưới gây tê tại chỗ, theo đường xuyên ống tai tương tự mở xương bàn đạp."
+  },
+  {
+   "id": "s37",
+   "en": "Special nonmagnetic MAXUM instruments are available for handling the implant, which should not be touched directly by the surgeon.",
+   "vi": "Có bộ dụng cụ MAXUM không nhiễm từ chuyên dụng để thao tác với thiết bị cấy ghép; phẫu thuật viên không được chạm trực tiếp vào thiết bị."
+  },
+  {
+   "id": "s38",
+   "en": "The nitinol attachment wire is placed around the IS joint and crimped using a low-temperature heating device such as the SMart Piston Heating Device [50].",
+   "vi": "Dây gắn bằng nitinol được đặt vòng quanh khớp đe – bàn đạp và được bóp ép bằng dụng cụ gia nhiệt ở nhiệt độ thấp, chẳng hạn SMart Piston Heating Device [ 50 ]."
+  },
+  {
+   "id": "s39",
+   "en": "Manual crimping is not recommended.",
+   "vi": "Không khuyến cáo bóp ép bằng tay."
+  },
+  {
+   "id": "s40",
+   "en": "Positioning affects performance of the MAXUM implant.",
+   "vi": "Vị trí đặt ảnh hưởng đến hiệu năng của thiết bị MAXUM."
+  },
+  {
+   "id": "s41",
+   "en": "In particular, the magnet on the IS joint should be positioned parallel to the electromagnetic coil in the ear canal mold to maximize vibration and therefore achieve the greatest functional gain.",
+   "vi": "Cụ thể, nam châm trên khớp đe – bàn đạp phải nằm song song với cuộn điện từ trong núm tai đặt ở ống tai để rung tối đa và nhờ đó đạt độ lợi chức năng cao nhất."
+  },
+  {
+   "id": "s42",
+   "en": "There is a 30 degree angle between the cylinder of the magnet and the attachment ring to aid in optimal placement.",
+   "vi": "Có một góc 30 độ giữa trụ nam châm và vòng gắn nhằm hỗ trợ đặt thiết bị ở vị trí tối ưu."
+  },
+  {
+   "id": "s43",
+   "en": "When the magnet is in the correct position, the surgeon sees only the end of the cylinder of the magnet and not the sides.",
+   "vi": "Khi nam châm ở đúng vị trí, phẫu thuật viên chỉ nhìn thấy đầu trụ nam châm chứ không thấy mặt bên."
+  },
+  {
+   "id": "s44",
+   "en": "The distance between the electromagnetic coil in the ear canal and the internal magnet also affects performance.",
+   "vi": "Khoảng cách giữa cuộn điện từ trong ống tai và nam châm bên trong cũng ảnh hưởng đến hiệu năng."
+  },
+  {
+   "id": "s45",
+   "en": "The attachment wire is designed to be at the base of the magnet in order to position the magnet as close as possible to the tympanic membrane.",
+   "vi": "Dây gắn được thiết kế nằm ở đáy nam châm để đặt nam châm càng gần màng nhĩ càng tốt."
+  },
+  {
+   "id": "s46",
+   "en": "If the magnet touches the tympanic membrane, however, a cartilage graft should be placed to prevent extrusion.",
+   "vi": "Tuy nhiên, nếu nam châm chạm vào màng nhĩ thì cần đặt một mảnh ghép sụn để tránh thiết bị trồi ra."
+  },
+  {
+   "id": "s47",
+   "en": "Lastly, vibration of the magnet will be impeded if it comes into contact with the promontory.",
+   "vi": "Cuối cùng, rung động của nam châm sẽ bị cản trở nếu nó chạm vào ụ nhô."
+  },
+  {
+   "id": "s48",
+   "en": "The magnet cylinder can be rotated into any of three positions in order avoid contact [50].",
+   "vi": "Có thể xoay trụ nam châm theo một trong ba vị trí để tránh tiếp xúc [ 50 ]."
+  },
+  {
+   "id": "s49",
+   "en": "Objective Outcomes",
+   "vi": "Kết quả khách quan"
+  },
+  {
+   "id": "s50",
+   "en": "The published audiometric results currently available were completed with the SOUNDTEC technology that required IS joint separation.",
+   "vi": "Các kết quả thính lực đã công bố hiện có đều được thực hiện với công nghệ SOUNDTEC vốn đòi hỏi phải tách khớp đe – bàn đạp."
+  },
+  {
+   "id": "s51",
+   "en": "In the phase II clinical trial, the average threshold change postoperatively was 4.2 dB for air conduction and 1.1 dB for bone conduction [49].",
+   "vi": "Trong thử nghiệm lâm sàng pha II, mức thay đổi ngưỡng trung bình sau mổ là −4,2 dB với dẫn truyền khí và −1,1 dB với dẫn truyền xương [ 49 ]."
+  },
+  {
+   "id": "s52",
+   "en": "Another series of 42 patients reported by Silverstein and colleagues observed an average decrease of 7 dB and 3 dB in air and bone conduction, respectively [55].",
+   "vi": "Một loạt 42 bệnh nhân do Silverstein và cộng sự báo cáo ghi nhận mức giảm trung bình 7 dB và 3 dB lần lượt ở dẫn truyền khí và dẫn truyền xương [ 55 ]."
+  },
+  {
+   "id": "s53",
+   "en": "Neither study evaluated the statistical significance of these changes.",
+   "vi": "Cả hai nghiên cứu đều không đánh giá ý nghĩa thống kê của những thay đổi này."
+  },
+  {
+   "id": "s54",
+   "en": "In the phase II trial, there was a greater than 15 dB threshold shift in 2 of 95 participants (2%) at 20 weeks after surgery [49].",
+   "vi": "Trong thử nghiệm pha II, có 2 trong 95 người tham gia (2%) bị dịch chuyển ngưỡng trên 15 dB ở thời điểm 20 tuần sau mổ [ 49 ]."
+  },
+  {
+   "id": "s55",
+   "en": "Silverstein and colleagues reported 21 of 47 patients (45%) experienced a threshold shift greater than 10 dB at 4 weeks [55].",
+   "vi": "Silverstein và cộng sự báo cáo 21 trong 47 bệnh nhân (45%) bị dịch chuyển ngưỡng trên 10 dB ở tuần thứ 4 [ 55 ]."
+  },
+  {
+   "id": "s56",
+   "en": "Functional gain with the implant was compared to best fit hearing aids in two studies.",
+   "vi": "Độ lợi chức năng với thiết bị cấy ghép được so sánh với máy trợ thính hiệu chỉnh tốt nhất trong hai nghiên cứu."
+  },
+  {
+   "id": "s57",
+   "en": "Hough and colleagues demonstrated an average 7.9 dB gain over hearing aid in the speech frequencies, and Roland and colleagues observed 9.95 dB gain over best-aided conditions at the same frequencies [49, 56].",
+   "vi": "Hough và cộng sự cho thấy độ lợi trung bình cao hơn máy trợ thính 7,9 dB ở các tần số lời nói, còn Roland và cộng sự ghi nhận mức cao hơn 9,95 dB so với điều kiện trợ thính tốt nhất ở cùng dải tần [ 49 , 56 ]."
+  },
+  {
+   "id": "s58",
+   "en": "Again, neither study documented statistical significance of these findings.",
+   "vi": "Một lần nữa, cả hai nghiên cứu đều không ghi nhận ý nghĩa thống kê của các kết quả này."
+  },
+  {
+   "id": "s59",
+   "en": "Findings on speech discrimination were mixed.",
+   "vi": "Kết quả về nghe rõ lời không thống nhất."
+  },
+  {
+   "id": "s60",
+   "en": "Hough reported a 5.3% statistically significant increase in speech discrimination, while Silverstein reported an average 6% drop in speech discrimination (significance not measured), and Roland found no difference between SOUNDTEC and conventional hearing aids [49, 55, 56].",
+   "vi": "Hough báo cáo mức tăng 5,3% có ý nghĩa thống kê về nghe rõ lời, trong khi Silverstein báo cáo mức giảm trung bình 6% (không đo ý nghĩa thống kê), còn Roland không thấy khác biệt giữa SOUNDTEC và máy trợ thính thông thường [ 49 , 55 , 56 ]."
+  },
+  {
+   "id": "s61",
+   "en": "Chang and colleagues implanted 11 patients with MAXUM, showing an average 17.1 dB improvement in high frequencies over hearing aids, which was statistically significant.",
+   "vi": "Chang và cộng sự cấy MAXUM cho 11 bệnh nhân, cho thấy mức cải thiện trung bình 17,1 dB ở tần số cao so với máy trợ thính, có ý nghĩa thống kê."
+  },
+  {
+   "id": "s62",
+   "en": "Additionally, there was an average 41.6% improvement in speech discrimination scores (23.1–64.7%), which was also statistically significant [52].",
+   "vi": "Ngoài ra, điểm nghe rõ lời cải thiện trung bình 41,6% (23,1–64,7%), cũng có ý nghĩa thống kê [ 52 ]."
+  },
+  {
+   "id": "s63",
+   "en": "Hunter and colleagues reported on MAXUM implantation in 6 ears with high-frequency sensorineural hearing loss, namely, potential cochlear implant ears.",
+   "vi": "Hunter và cộng sự báo cáo việc cấy MAXUM ở 6 tai nghe kém tiếp nhận tần số cao, tức là những tai có thể chỉ định cấy ốc tai điện tử."
+  },
+  {
+   "id": "s64",
+   "en": "Statistically significant results showed a median high-frequency pure tone average functional gain of 47.2 dB and median speech discrimination scores with 42% improvement over optimally fit hearing aids [57].",
+   "vi": "Kết quả có ý nghĩa thống kê cho thấy độ lợi chức năng trung vị của trung bình đơn âm tần số cao là 47,2 dB và điểm nghe rõ lời trung vị cải thiện 42% so với máy trợ thính hiệu chỉnh tối ưu [ 57 ]."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "mr-conditional",
+   "term": "MR conditional",
+   "pos": "adjective phrase",
+   "ipa": "/ˌɛm ˈɑːr kənˈdɪʃənəl/",
+   "meaning_vi": "MR có điều kiện",
+   "category": "instrument",
+   "level": 3,
+   "definition_vi": "Chụp cộng hưởng từ được nếu theo đúng điều kiện nhà sản xuất.",
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "MR conditional",
+     "vi_surface": "MR có điều kiện"
+    }
+   ]
+  },
+  {
+   "id": "temporal-bone",
+   "term": "temporal bone",
+   "pos": "noun phrase",
+   "ipa": "/ˈtɛmpərəl boʊn/",
+   "meaning_vi": "xương thái dương",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Xương ở hai bên nền sọ, chứa tai giữa và tai trong.",
+   "morphology": [
+    {
+     "part": "tempor-",
+     "type": "root",
+     "meaning_vi": "thái dương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "temporal bones",
+     "vi_surface": "xương thái dương"
+    }
+   ]
+  },
+  {
+   "id": "active-middle-ear-implant",
+   "term": "active middle ear implant",
+   "pos": "noun phrase",
+   "ipa": "/ˈæktɪv ˈmɪdəl ɪər ˈɪmplænt/",
+   "meaning_vi": "cấy ghép tai giữa chủ động",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Thiết bị cấy làm rung trực tiếp xương con hoặc cửa sổ tai trong.",
+   "abbreviation": "AMEI",
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "active middle ear implant",
+     "vi_surface": "cấy ghép tai giữa chủ động"
+    },
+    {
+     "sentence_id": "s21",
+     "surface": "active middle ear implant",
+     "vi_surface": "cấy ghép tai giữa chủ động"
+    }
+   ]
+  },
+  {
+   "id": "indication",
+   "term": "indication",
+   "pos": "noun",
+   "ipa": "/ˌɪndɪˈkeɪʃən/",
+   "meaning_vi": "chỉ định",
+   "category": "academic",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s17",
+     "surface": "Indications",
+     "vi_surface": "Chỉ định"
+    },
+    {
+     "sentence_id": "s22",
+     "surface": "indications",
+     "vi_surface": "chỉ định"
+    }
+   ]
+  },
+  {
+   "id": "sensorineural-hearing-loss",
+   "term": "sensorineural hearing loss",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛnsəriˈnjʊərəl ˈhɪərɪŋ lɒs/",
+   "meaning_vi": "nghe kém tiếp nhận",
+   "category": "disease",
+   "level": 1,
+   "definition_vi": "Nghe kém do tổn thương ốc tai hoặc dây thần kinh thính giác.",
+   "abbreviation": "SNHL",
+   "occurrences": [
+    {
+     "sentence_id": "s18",
+     "surface": "sensorineural hearing loss",
+     "vi_surface": "nghe kém tiếp nhận"
+    },
+    {
+     "sentence_id": "s63",
+     "surface": "sensorineural hearing loss",
+     "vi_surface": "nghe kém tiếp nhận"
+    }
+   ]
+  },
+  {
+   "id": "chronic-otitis-media",
+   "term": "chronic otitis media",
+   "pos": "noun phrase",
+   "ipa": "/ˈkrɑːnɪk oʊˈtaɪtɪs ˈmiːdiə/",
+   "meaning_vi": "viêm tai giữa mạn tính",
+   "category": "disease",
+   "level": 1,
+   "abbreviation": "COM",
+   "morphology": [
+    {
+     "part": "ot-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-itis",
+     "type": "suffix",
+     "meaning_vi": "viêm"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s20",
+     "surface": "chronic otitis media",
+     "vi_surface": "viêm tai giữa mạn tính"
+    }
+   ]
+  },
+  {
+   "id": "hearing-aid",
+   "term": "hearing aid",
+   "pos": "noun phrase",
+   "ipa": "/ˈhɪərɪŋ eɪd/",
+   "meaning_vi": "máy trợ thính",
+   "category": "instrument",
+   "level": 1,
+   "definition_vi": "Thiết bị khuếch đại âm đeo ở tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s21",
+     "surface": "hearing aid",
+     "vi_surface": "máy trợ thính"
+    },
+    {
+     "sentence_id": "s25",
+     "surface": "hearing aids",
+     "vi_surface": "máy trợ thính"
+    },
+    {
+     "sentence_id": "s56",
+     "surface": "hearing aids",
+     "vi_surface": "máy trợ thính"
+    }
+   ]
+  },
+  {
+   "id": "cochlear-implant",
+   "term": "cochlear implant",
+   "pos": "noun phrase",
+   "ipa": "/ˈkoʊkliər ˈɪmplænt/",
+   "meaning_vi": "ốc tai điện tử",
+   "category": "instrument",
+   "level": 1,
+   "abbreviation": "CI",
+   "occurrences": [
+    {
+     "sentence_id": "s22",
+     "surface": "cochlear implant",
+     "vi_surface": "ốc tai điện tử"
+    },
+    {
+     "sentence_id": "s23",
+     "surface": "cochlear implant",
+     "vi_surface": "ốc tai điện tử"
+    },
+    {
+     "sentence_id": "s25",
+     "surface": "cochlear implant",
+     "vi_surface": "ốc tai điện tử"
+    }
+   ]
+  },
+  {
+   "id": "postoperative",
+   "term": "postoperative",
+   "pos": "adjective",
+   "ipa": "/poʊstˈɑːpərətɪv/",
+   "meaning_vi": "hậu phẫu",
+   "category": "academic",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "post-",
+     "type": "prefix",
+     "meaning_vi": "sau"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s24",
+     "surface": "postoperative",
+     "vi_surface": "sau mổ"
+    }
+   ]
+  },
+  {
+   "id": "stapedotomy",
+   "term": "stapedotomy",
+   "pos": "noun",
+   "ipa": "/ˌsteɪpəˈdɑːtəmi/",
+   "meaning_vi": "mở lỗ đế xương bàn đạp",
+   "category": "procedure",
+   "level": 3,
+   "morphology": [
+    {
+     "part": "staped-",
+     "type": "root",
+     "meaning_vi": "xương bàn đạp"
+    },
+    {
+     "part": "-tomy",
+     "type": "suffix",
+     "meaning_vi": "rạch, mở"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s36",
+     "surface": "stapedotomy"
+    }
+   ]
+  },
+  {
+   "id": "functional-gain",
+   "term": "functional gain",
+   "pos": "noun phrase",
+   "ipa": "/ˈfʌŋkʃənəl ɡeɪn/",
+   "meaning_vi": "độ lợi chức năng",
+   "category": "investigation",
+   "level": 3,
+   "definition_vi": "Mức ngưỡng nghe cải thiện khi có thiết bị.",
+   "occurrences": [
+    {
+     "sentence_id": "s41",
+     "surface": "functional gain",
+     "vi_surface": "độ lợi chức năng"
+    },
+    {
+     "sentence_id": "s56",
+     "surface": "Functional gain",
+     "vi_surface": "Độ lợi chức năng"
+    },
+    {
+     "sentence_id": "s64",
+     "surface": "functional gain",
+     "vi_surface": "độ lợi chức năng"
+    }
+   ]
+  },
+  {
+   "id": "tympanic-membrane",
+   "term": "tympanic membrane",
+   "pos": "noun phrase",
+   "ipa": "/tɪmˈpænɪk ˈmɛmbreɪn/",
+   "meaning_vi": "màng nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "TM",
+   "morphology": [
+    {
+     "part": "tympan(o)-",
+     "type": "root",
+     "meaning_vi": "trống, màng nhĩ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s45",
+     "surface": "tympanic membrane",
+     "vi_surface": "màng nhĩ"
+    },
+    {
+     "sentence_id": "s46",
+     "surface": "tympanic membrane",
+     "vi_surface": "màng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "graft",
+   "term": "graft",
+   "pos": "noun",
+   "ipa": "/ɡræft/",
+   "meaning_vi": "mảnh ghép",
+   "category": "procedure",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s46",
+     "surface": "graft",
+     "vi_surface": "mảnh ghép"
+    }
+   ]
+  },
+  {
+   "id": "bone-conduction",
+   "term": "bone conduction",
+   "pos": "noun phrase",
+   "ipa": "/boʊn kənˈdʌkʃən/",
+   "meaning_vi": "dẫn truyền xương",
+   "category": "physiology",
+   "level": 1,
+   "definition_vi": "Âm truyền qua xương sọ thẳng vào ốc tai.",
+   "abbreviation": "BC",
+   "occurrences": [
+    {
+     "sentence_id": "s51",
+     "surface": "bone conduction",
+     "vi_surface": "dẫn truyền xương"
+    },
+    {
+     "sentence_id": "s52",
+     "surface": "bone conduction",
+     "vi_surface": "dẫn truyền xương"
+    }
+   ]
+  }
+ ]
+}

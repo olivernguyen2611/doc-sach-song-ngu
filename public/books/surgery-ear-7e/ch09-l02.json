@@ -879,6 +879,23 @@
    ]
   },
   {
+   "id": "hearing-preservation",
+   "term": "hearing preservation",
+   "pos": "noun phrase",
+   "ipa": "/ˈhɪərɪŋ ˌprɛzərˈveɪʃən/",
+   "meaning_vi": "bảo tồn sức nghe",
+   "category": "procedure",
+   "level": 2,
+   "definition_vi": "Giữ lại sức nghe còn lại khi cấy ốc tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s47",
+     "surface": "hearing preservation",
+     "vi_surface": "bảo tồn sức nghe"
+    }
+   ]
+  },
+  {
    "id": "stapedotomy",
    "term": "stapedotomy",
    "pos": "noun",
@@ -1071,6 +1088,35 @@
      "sentence_id": "s64",
      "surface": "electrode",
      "vi_surface": "điện cực"
+    }
+   ]
+  },
+  {
+   "id": "presbycusis",
+   "term": "presbycusis",
+   "pos": "noun",
+   "ipa": "/ˌprɛzbɪˈkjuːsɪs/",
+   "meaning_vi": "lão thính",
+   "category": "disease",
+   "level": 1,
+   "definition_vi": "Nghe kém tiếp nhận do tuổi già.",
+   "morphology": [
+    {
+     "part": "presby-",
+     "type": "root",
+     "meaning_vi": "già"
+    },
+    {
+     "part": "acus-",
+     "type": "root",
+     "meaning_vi": "nghe"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s73",
+     "surface": "presbycusis",
+     "vi_surface": "lão thính"
     }
    ]
   }

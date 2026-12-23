@@ -1,0 +1,621 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch19",
+ "lesson_id": "ch19-l03",
+ "title_en": "Age of Implantation",
+ "title_vi": "Tuổi cấy ghép",
+ "specialty": "ent",
+ "source": {
+  "pages": "274-276"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "274"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "page_marker",
+   "page": "275"
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s20"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s31",
+    "s32",
+    "s33"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s34",
+    "s35",
+    "s36",
+    "s37"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s38",
+    "s39"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "page_marker",
+   "page": "276"
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s40",
+    "s41",
+    "s42"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s43",
+    "s44",
+    "s45",
+    "s46"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Age of Implantation",
+   "vi": "Tuổi cấy ghép"
+  },
+  {
+   "id": "s2",
+   "en": "CI in children younger than 12 months of age has been associated with earlier acquisition of receptive language skills and mastery of auditory skills earlier when compared to older recipients [47, 48].",
+   "vi": "Cấy ốc tai điện tử ở trẻ dưới 12 tháng tuổi đi kèm với việc tiếp thu kỹ năng ngôn ngữ tiếp nhận sớm hơn và thành thạo kỹ năng nghe sớm hơn so với trẻ được cấy muộn [ 47 , 48 ]."
+  },
+  {
+   "id": "s3",
+   "en": "Some data suggest speech production and vocabulary development are superior in children implanted before 12 months of age compared to older children [49, 50].",
+   "vi": "Một số dữ liệu gợi ý khả năng phát âm và phát triển vốn từ vượt trội ở trẻ được cấy trước 12 tháng tuổi so với trẻ lớn hơn [ 49 , 50 ]."
+  },
+  {
+   "id": "s4",
+   "en": "Nonetheless, surgical and anesthetic issues that are unique to infants add additional risks, which complicate surgery.",
+   "vi": "Tuy vậy, những vấn đề riêng về phẫu thuật và gây mê ở trẻ nhũ nhi làm tăng thêm nguy cơ và khiến cuộc mổ phức tạp hơn."
+  },
+  {
+   "id": "s5",
+   "en": "Anatomical studies have demonstrated a more lateral location of the facial nerve, along with thinner calvaria.",
+   "vi": "Các nghiên cứu giải phẫu cho thấy dây thần kinh mặt nằm ra ngoài hơn, cùng với vòm sọ mỏng hơn."
+  },
+  {
+   "id": "s6",
+   "en": "Additionally, there are increased risks of bradycardia and hypoxia in children with an underdeveloped sympathetic response undergoing general anesthesia [51–53].",
+   "vi": "Ngoài ra, nguy cơ nhịp chậm và thiếu oxy cũng tăng ở trẻ có đáp ứng giao cảm chưa phát triển đầy đủ khi gây mê toàn thân [ 51 – 53 ]."
+  },
+  {
+   "id": "s7",
+   "en": "O’Connell and colleagues performed a retrospective review of institutional and national databases to determine the safety of CI in infants younger than 12 months of age [54].",
+   "vi": "O'Connell và cộng sự hồi cứu cơ sở dữ liệu của viện và dữ liệu quốc gia để xác định độ an toàn của cấy ốc tai điện tử ở trẻ dưới 12 tháng tuổi [ 54 ]."
+  },
+  {
+   "id": "s8",
+   "en": "Comparing infants younger than 12 months of age to those aged between 12 and 18 months of age, they found that there was no difference in the incidence of 30-day postoperative surgical complications, and there was no significant difference in long-term surgical complications [54].",
+   "vi": "So sánh trẻ dưới 12 tháng với trẻ 12–18 tháng, họ nhận thấy không có khác biệt về tỷ lệ biến chứng phẫu thuật trong 30 ngày sau mổ, cũng không có khác biệt có ý nghĩa về biến chứng phẫu thuật lâu dài [ 54 ]."
+  },
+  {
+   "id": "s9",
+   "en": "A separate study explored the development of auditory skills in children activated before 9 months of age, indicating that earlier access to sound with earlier CI activations achieved greater number of auditory skills than those with later CI activations [55].",
+   "vi": "Một nghiên cứu khác khảo sát sự phát triển kỹ năng nghe ở trẻ được kích hoạt thiết bị trước 9 tháng tuổi, cho thấy tiếp cận âm thanh sớm hơn nhờ kích hoạt sớm giúp đạt được nhiều kỹ năng nghe hơn so với kích hoạt muộn [ 55 ]."
+  },
+  {
+   "id": "s10",
+   "en": "Various studies have also looked at those children who had delayed CI.",
+   "vi": "Nhiều nghiên cứu cũng xem xét những trẻ được cấy ốc tai điện tử muộn."
+  },
+  {
+   "id": "s11",
+   "en": "Dunn and colleagues determined the effect of age on CI in 83 children with prelingual hearing loss implanted prior to 4 years of age.",
+   "vi": "Dunn và cộng sự đánh giá ảnh hưởng của tuổi tới kết quả cấy ốc tai điện tử ở 83 trẻ nghe kém trước khi biết nói, được cấy trước 4 tuổi."
+  },
+  {
+   "id": "s12",
+   "en": "They found that long-term language and reading performance did not differ between children who were implanted before 2 years of age and those implanted between 2 and 4 years of age.",
+   "vi": "Họ nhận thấy kết quả ngôn ngữ và đọc hiểu lâu dài không khác nhau giữa nhóm được cấy trước 2 tuổi và nhóm được cấy trong khoảng 2–4 tuổi."
+  },
+  {
+   "id": "s13",
+   "en": "The authors attributed this finding to additional factors besides age of implantation, such as the amount of time children used the cochlear implant, as well as the richness of the linguistic input.",
+   "vi": "Các tác giả cho rằng kết quả này còn do những yếu tố khác ngoài tuổi cấy ghép, chẳng hạn thời gian trẻ thực sự dùng thiết bị, cũng như độ phong phú của đầu vào ngôn ngữ."
+  },
+  {
+   "id": "s14",
+   "en": "Specifically, the quality of maternal language input was critical to the outcome measures in these patients [56].",
+   "vi": "Cụ thể, chất lượng ngôn ngữ mà người mẹ cung cấp có vai trò quyết định đối với các chỉ số kết quả ở nhóm bệnh nhân này [ 56 ]."
+  },
+  {
+   "id": "s15",
+   "en": "They also found the effect of age at CI diminishes over time.",
+   "vi": "Họ cũng nhận thấy ảnh hưởng của tuổi khi cấy giảm dần theo thời gian."
+  },
+  {
+   "id": "s16",
+   "en": "While the best results are obtained with CI in younger children, analysis of speech perception demonstrates the effect of age did not differ between patients implanted at 7, 11, or 13 years of age [56].",
+   "vi": "Tuy kết quả tốt nhất đạt được khi cấy cho trẻ nhỏ, phân tích khả năng nhận thức lời nói cho thấy ảnh hưởng của tuổi không khác nhau giữa những bệnh nhân được cấy lúc 7, 11 hay 13 tuổi [ 56 ]."
+  },
+  {
+   "id": "s17",
+   "en": "In adolescents who were prelingually deaf and were implanted at 12 years of age, one review found them able to obtain openset speech understanding [57].",
+   "vi": "Ở thiếu niên điếc trước khi biết nói được cấy lúc 12 tuổi, một bài tổng quan ghi nhận các em vẫn đạt được khả năng hiểu lời nói trong bộ từ mở [ 57 ]."
+  },
+  {
+   "id": "s18",
+   "en": "In another study, pure-tone thresholds have been reported as low as 40 dB HL in prelingually deafened patients implanted during adolescence [58].",
+   "vi": "Trong một nghiên cứu khác, ngưỡng đơn âm được báo cáo thấp tới 40 dB HL ở bệnh nhân điếc trước khi biết nói được cấy trong tuổi thiếu niên [ 58 ]."
+  },
+  {
+   "id": "s19",
+   "en": "In summary, factors affecting CI outcomes in prelingually deafened patients implanted during adolescence include degree of hearing loss, hearing loss etiology, education, speech therapy, device, and therapeutic strategy [59].",
+   "vi": "Tóm lại, các yếu tố ảnh hưởng tới kết quả cấy ốc tai điện tử ở bệnh nhân điếc trước khi biết nói được cấy trong tuổi thiếu niên gồm mức độ nghe kém, nguyên nhân nghe kém, trình độ học vấn, trị liệu ngôn ngữ, loại thiết bị và chiến lược trị liệu [ 59 ]."
+  },
+  {
+   "id": "s20",
+   "en": "Bilateral Implantation",
+   "vi": "Cấy ghép hai bên"
+  },
+  {
+   "id": "s21",
+   "en": "It has been established that binaural hearing provides better sound localization, speech understanding in noise, reduced listening effort, and an improved quality of life [60–64].",
+   "vi": "Đã được khẳng định rằng nghe hai tai giúp định vị âm thanh tốt hơn, hiểu lời trong tiếng ồn tốt hơn, giảm gắng sức khi nghe và cải thiện chất lượng sống [ 60 – 64 ]."
+  },
+  {
+   "id": "s22",
+   "en": "Specifically in children, bilateral CI improves sound localization and speech understanding in quiet and noise compared to unilateral CI alone or with the use of a hearing aid [65–68].",
+   "vi": "Riêng ở trẻ em, cấy ốc tai điện tử hai bên cải thiện khả năng định vị âm thanh và hiểu lời cả trong yên tĩnh lẫn trong tiếng ồn so với cấy một bên đơn thuần hoặc cấy một bên kèm máy trợ thính [ 65 – 68 ]."
+  },
+  {
+   "id": "s23",
+   "en": "As a result, many studies have compared simultaneous versus sequential bilateral CI in children.",
+   "vi": "Vì vậy, nhiều nghiên cứu đã so sánh cấy hai bên đồng thời với cấy hai bên tuần tự ở trẻ em."
+  },
+  {
+   "id": "s24",
+   "en": "One early study showed poorer outcomes in children who underwent sequential CI, possibly due to increased time to receive the second implant [69].",
+   "vi": "Một nghiên cứu ban đầu cho thấy kết quả kém hơn ở trẻ được cấy tuần tự, có thể do thời gian chờ nhận thiết bị thứ hai kéo dài [ 69 ]."
+  },
+  {
+   "id": "s25",
+   "en": "However, other studies have shown no differences in outcomes [61, 65].",
+   "vi": "Tuy nhiên, các nghiên cứu khác lại không thấy khác biệt về kết quả [ 61 , 65 ]."
+  },
+  {
+   "id": "s26",
+   "en": "The risks and complications of bilateral CI are theoretically higher than unilateral CI.",
+   "vi": "Về lý thuyết, nguy cơ và biến chứng của cấy hai bên cao hơn cấy một bên."
+  },
+  {
+   "id": "s27",
+   "en": "However, Ramsden and colleagues looked at simultaneous bilateral CI, compared with unilateral CI, and found no difference in complication rates, immediate postoperative-pain, or length of stay [70].",
+   "vi": "Tuy nhiên, Ramsden và cộng sự so sánh cấy hai bên đồng thời với cấy một bên và không thấy khác biệt về tỷ lệ biến chứng, mức đau ngay sau mổ hay thời gian nằm viện [ 70 ]."
+  },
+  {
+   "id": "s28",
+   "en": "Nonetheless, in another study, the authors found that 26% of families declined simultaneous CI, most commonly citing a lack of acceptance of their child’s deafness for pursuing sequential CI [71].",
+   "vi": "Dù vậy, trong một nghiên cứu khác, các tác giả nhận thấy 26% gia đình từ chối cấy đồng thời, lý do hay gặp nhất là chưa chấp nhận được tình trạng điếc của con nên chọn cấy tuần tự [ 71 ]."
+  },
+  {
+   "id": "s29",
+   "en": "Other reasons for pursuing unilateral CI include waiting for future technologies, concerns about postoperative appearance, and a child’s inability to give up a hearing aid [71].",
+   "vi": "Những lý do khác để chọn cấy một bên gồm chờ công nghệ tương lai, lo ngại về thẩm mỹ sau mổ và việc trẻ không chịu bỏ máy trợ thính [ 71 ]."
+  },
+  {
+   "id": "s30",
+   "en": "However, studies have shown when combining the operative time between two sequential implants, the total operative time was significantly shorter in 50 patients with simultaneous bilateral CI compared with sequential CI [70].",
+   "vi": "Tuy nhiên, các nghiên cứu cho thấy khi cộng thời gian mổ của hai lần cấy tuần tự, tổng thời gian mổ ở 50 bệnh nhân cấy hai bên đồng thời ngắn hơn có ý nghĩa so với cấy tuần tự [ 70 ]."
+  },
+  {
+   "id": "s31",
+   "en": "As a result, several studies have sought to determine if simultaneous or sequential CI have better outcomes.",
+   "vi": "Do đó, nhiều nghiên cứu đã tìm hiểu xem cấy đồng thời hay tuần tự cho kết quả tốt hơn."
+  },
+  {
+   "id": "s32",
+   "en": "Chadha et al. compared patients with bilateral early onset deafness who underwent sequential CI more than 2 years apart with patients who were implanted simultaneously [72].",
+   "vi": "Chadha và cộng sự so sánh bệnh nhân điếc hai bên khởi phát sớm được cấy tuần tự cách nhau trên 2 năm với bệnh nhân được cấy đồng thời [ 72 ]."
+  },
+  {
+   "id": "s33",
+   "en": "They found that when background noise and target speech were spatially separated, also known as spatial unmasking, the patients with simultaneous implants scored significantly better than those implanted sequentially, and the former group of children were comparable to those with normal hearing [72].",
+   "vi": "Họ nhận thấy khi tiếng ồn nền và lời nói đích được tách rời về không gian, tức hiện tượng giải che lấp theo không gian, nhóm cấy đồng thời đạt điểm cao hơn có ý nghĩa so với nhóm cấy tuần tự, và nhóm trẻ cấy đồng thời còn tương đương với trẻ nghe bình thường [ 72 ]."
+  },
+  {
+   "id": "s34",
+   "en": "In a larger sample size, with a longer listening period, Kocdor et al. retrospectively reviewed 290 pediatric patients under 18 years of age who received bilateral cochlear implants with at least 12 months of listening experience [73]. With an average interdevice interval of 3.4 years, they created a ratio of the best Phonetically Balanced Kindergarten (PBK) scores of the second side with the first side, plotting it against the interdevice interval [73].",
+   "vi": "Trên cỡ mẫu lớn hơn và thời gian nghe dài hơn, Kocdor và cộng sự hồi cứu 290 bệnh nhi dưới 18 tuổi được cấy ốc tai điện tử hai bên với ít nhất 12 tháng kinh nghiệm nghe [ 73 ]. Với khoảng cách trung bình giữa hai thiết bị là 3,4 năm, họ lập tỷ số giữa điểm Phonetically Balanced Kindergarten (PBK) tốt nhất của bên thứ hai so với bên thứ nhất và biểu diễn theo khoảng cách giữa hai thiết bị [ 73 ]."
+  },
+  {
+   "id": "s35",
+   "en": "Performing multivariate regression, they found that gender, age, laterality, intellectual disability, labyrinthine malformations, medical comorbidities, hearing loss onset, hearing loss etiology, ANSD, and hearing loss stability all led to little variation in the plot [73].",
+   "vi": "Khi phân tích hồi quy đa biến, họ nhận thấy giới tính, tuổi, bên tai, khuyết tật trí tuệ, dị dạng mê nhĩ, bệnh đồng mắc, thời điểm khởi phát nghe kém, nguyên nhân nghe kém, ANSD và mức ổn định của nghe kém đều ít làm thay đổi biểu đồ [ 73 ]."
+  },
+  {
+   "id": "s36",
+   "en": "However, they found that there was a worse speech perception score with the second implant, as compared to the first, with prolonged interdevice intervals. This was noted to be more pronounced in those individuals with stable severe to profound SNHL [73].",
+   "vi": "Tuy nhiên, họ nhận thấy điểm nhận thức lời nói của thiết bị thứ hai kém hơn thiết bị thứ nhất khi khoảng cách giữa hai lần cấy kéo dài, rõ rệt hơn ở những bệnh nhân nghe kém tiếp nhận mức nặng đến sâu ổn định [ 73 ]."
+  },
+  {
+   "id": "s37",
+   "en": "They concluded that the second device should be implanted within 3–4 years of the first device [73].",
+   "vi": "Họ kết luận nên cấy thiết bị thứ hai trong vòng 3–4 năm kể từ thiết bị thứ nhất [ 73 ]."
+  },
+  {
+   "id": "s38",
+   "en": "Gordon and Papsin reviewed 58 pediatric patients with early-onset deafness and found that patients who were frequent cochlear implant users had better speech perception scores when the time difference between bilateral implants was less than 12 months as opposed to more than 2 years [61].",
+   "vi": "Gordon và Papsin xem xét 58 bệnh nhi điếc khởi phát sớm và nhận thấy những bệnh nhân dùng thiết bị thường xuyên có điểm nhận thức lời nói tốt hơn khi khoảng cách giữa hai lần cấy dưới 12 tháng so với trên 2 năm [ 61 ]."
+  },
+  {
+   "id": "s39",
+   "en": "Nonetheless, patients still benefit from sequential CI up to 10 years after initial implantation [60, 63, 74, 75].",
+   "vi": "Dù vậy, bệnh nhân vẫn hưởng lợi từ cấy tuần tự cho tới 10 năm sau lần cấy đầu tiên [ 60 , 63 , 74 , 75 ]."
+  },
+  {
+   "id": "s40",
+   "en": "One study analyzed those patients with a significant delay between sequential CI surgery.",
+   "vi": "Một nghiên cứu phân tích những bệnh nhân có khoảng cách rất dài giữa hai lần cấy tuần tự."
+  },
+  {
+   "id": "s41",
+   "en": "Friedmann et al. identified 25 individuals who underwent sequential CI, first during childhood, with the second between 10 and 17 years of age and an average time interval of 8.2 years between implants [76].",
+   "vi": "Friedmann và cộng sự xác định 25 trường hợp được cấy tuần tự, lần đầu lúc còn nhỏ và lần hai trong độ tuổi 10–17, với khoảng cách trung bình 8,2 năm giữa hai thiết bị [ 76 ]."
+  },
+  {
+   "id": "s42",
+   "en": "Though there are concerns that delayed sequential CI would lead to central auditory system reorganization and poorer outcomes, they found that age at CI or the time interval between implants did not predict performance outcomes [76].",
+   "vi": "Dù có lo ngại rằng cấy tuần tự muộn sẽ dẫn tới tái tổ chức hệ thính giác trung ương và kết quả kém hơn, họ nhận thấy tuổi khi cấy hay khoảng cách giữa hai lần cấy đều không dự đoán được kết quả [ 76 ]."
+  },
+  {
+   "id": "s43",
+   "en": "Accordingly, the European Bilateral Pediatric Cochlear Implant Forum released a consensus statement in 2010 that an “infant or child with unambiguous cochlear implant candidacy should receive bilateral cochlear implants simultaneously as soon as possible after definitive diagnosis of deafness” [77].",
+   "vi": "Theo đó, Diễn đàn châu Âu về Cấy ốc tai điện tử hai bên ở trẻ em đã ra tuyên bố đồng thuận năm 2010 rằng \"trẻ nhũ nhi hoặc trẻ em có chỉ định cấy ốc tai điện tử rõ ràng nên được cấy hai bên đồng thời càng sớm càng tốt sau khi chẩn đoán xác định điếc\" [ 77 ]."
+  },
+  {
+   "id": "s44",
+   "en": "They mention that bilateral CI was not initially offered given concerns of chorda tympani nerve injuries, vestibular failure, and loss of an intact cochlea to benefit from future therapies.",
+   "vi": "Họ nêu rằng trước đây cấy hai bên chưa được áp dụng vì lo ngại tổn thương dây thừng nhĩ, mất chức năng tiền đình và mất một ốc tai còn nguyên vẹn để hưởng lợi từ các liệu pháp tương lai."
+  },
+  {
+   "id": "s45",
+   "en": "Because the first two reasons are not substantiated by the literature, simultaneous bilateral CI should be the ideal approach [77].",
+   "vi": "Vì hai lý do đầu không được y văn ủng hộ, cấy hai bên đồng thời nên là cách tiếp cận lý tưởng [ 77 ]."
+  },
+  {
+   "id": "s46",
+   "en": "Similarly, Santa Maria and Oghalai reviewed the literature and concluded that the best practice was to implant bilateral candidates simultaneously, considering the surgeon experience, as well as the patient’s family and social situation [64].",
+   "vi": "Tương tự, Santa Maria và Oghalai tổng kết y văn và kết luận thực hành tốt nhất là cấy đồng thời cho các ứng viên hai bên, có cân nhắc kinh nghiệm phẫu thuật viên cũng như hoàn cảnh gia đình và xã hội của người bệnh [ 64 ]."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "facial-nerve",
+   "term": "facial nerve",
+   "pos": "noun phrase",
+   "ipa": "/ˈfeɪʃəl nɜːrv/",
+   "meaning_vi": "dây thần kinh mặt",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "CN VII",
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    }
+   ]
+  },
+  {
+   "id": "calvarium",
+   "term": "calvarium",
+   "pos": "noun",
+   "ipa": "/kælˈvɛəriəm/",
+   "meaning_vi": "vòm sọ",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Phần mái hộp sọ.",
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "calvaria",
+     "vi_surface": "vòm sọ"
+    }
+   ]
+  },
+  {
+   "id": "postoperative",
+   "term": "postoperative",
+   "pos": "adjective",
+   "ipa": "/poʊstˈɑːpərətɪv/",
+   "meaning_vi": "hậu phẫu",
+   "category": "academic",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "post-",
+     "type": "prefix",
+     "meaning_vi": "sau"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "postoperative",
+     "vi_surface": "sau mổ"
+    },
+    {
+     "sentence_id": "s29",
+     "surface": "postoperative",
+     "vi_surface": "sau mổ"
+    }
+   ]
+  },
+  {
+   "id": "prelingual",
+   "term": "prelingual",
+   "pos": "adjective",
+   "ipa": "/priːˈlɪŋɡwəl/",
+   "meaning_vi": "trước khi biết nói",
+   "category": "academic",
+   "level": 2,
+   "definition_vi": "Xảy ra trước khi trẻ phát triển ngôn ngữ.",
+   "morphology": [
+    {
+     "part": "pre-",
+     "type": "prefix",
+     "meaning_vi": "trước"
+    },
+    {
+     "part": "lingu-",
+     "type": "root",
+     "meaning_vi": "ngôn ngữ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s11",
+     "surface": "prelingual",
+     "vi_surface": "trước khi biết nói"
+    }
+   ]
+  },
+  {
+   "id": "sound-localization",
+   "term": "sound localization",
+   "pos": "noun phrase",
+   "ipa": "/saʊnd ˌloʊkəlaɪˈzeɪʃən/",
+   "meaning_vi": "định vị âm",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Khả năng xác định hướng nguồn âm.",
+   "occurrences": [
+    {
+     "sentence_id": "s21",
+     "surface": "sound localization",
+     "vi_surface": "định vị âm"
+    },
+    {
+     "sentence_id": "s22",
+     "surface": "sound localization",
+     "vi_surface": "định vị âm"
+    }
+   ]
+  },
+  {
+   "id": "hearing-aid",
+   "term": "hearing aid",
+   "pos": "noun phrase",
+   "ipa": "/ˈhɪərɪŋ eɪd/",
+   "meaning_vi": "máy trợ thính",
+   "category": "instrument",
+   "level": 1,
+   "definition_vi": "Thiết bị khuếch đại âm đeo ở tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s22",
+     "surface": "hearing aid",
+     "vi_surface": "máy trợ thính"
+    },
+    {
+     "sentence_id": "s29",
+     "surface": "hearing aid",
+     "vi_surface": "máy trợ thính"
+    }
+   ]
+  },
+  {
+   "id": "deafness",
+   "term": "deafness",
+   "pos": "noun",
+   "ipa": "/ˈdɛfnəs/",
+   "meaning_vi": "điếc",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "deafness",
+     "vi_surface": "điếc"
+    },
+    {
+     "sentence_id": "s32",
+     "surface": "deafness",
+     "vi_surface": "điếc"
+    },
+    {
+     "sentence_id": "s38",
+     "surface": "deafness",
+     "vi_surface": "điếc"
+    }
+   ]
+  },
+  {
+   "id": "cochlear-implant",
+   "term": "cochlear implant",
+   "pos": "noun phrase",
+   "ipa": "/ˈkoʊkliər ˈɪmplænt/",
+   "meaning_vi": "ốc tai điện tử",
+   "category": "instrument",
+   "level": 1,
+   "abbreviation": "CI",
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "cochlear implant"
+    },
+    {
+     "sentence_id": "s34",
+     "surface": "cochlear implants",
+     "vi_surface": "ốc tai điện tử"
+    },
+    {
+     "sentence_id": "s43",
+     "surface": "Cochlear Implant",
+     "vi_surface": "ốc tai điện tử"
+    }
+   ]
+  },
+  {
+   "id": "malformation",
+   "term": "malformation",
+   "pos": "noun",
+   "ipa": "/ˌmælfɔːrˈmeɪʃən/",
+   "meaning_vi": "dị dạng",
+   "category": "disease",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "mal-",
+     "type": "prefix",
+     "meaning_vi": "xấu, sai"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s35",
+     "surface": "malformations",
+     "vi_surface": "dị dạng"
+    }
+   ]
+  },
+  {
+   "id": "cochlea",
+   "term": "cochlea",
+   "pos": "noun",
+   "ipa": "/ˈkoʊkliə/",
+   "meaning_vi": "ốc tai",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần tai trong hình xoắn ốc, chứa cơ quan thính giác.",
+   "occurrences": [
+    {
+     "sentence_id": "s44",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "chorda-tympani",
+   "term": "chorda tympani",
+   "pos": "noun phrase",
+   "ipa": "/ˈkɔːrdə ˈtɪmpəni/",
+   "meaning_vi": "dây thừng nhĩ",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s44",
+     "surface": "chorda tympani",
+     "vi_surface": "dây thừng nhĩ"
+    }
+   ]
+  }
+ ]
+}
