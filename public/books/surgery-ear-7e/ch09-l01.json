@@ -1,0 +1,696 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch09",
+ "lesson_id": "ch09-l01",
+ "title_en": "Introduction",
+ "title_vi": "Mở đầu",
+ "specialty": "ent",
+ "source": {
+  "pages": "133-134"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "133"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s9"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "page_marker",
+   "page": "134"
+  },
+  {
+   "id": "b8",
+   "type": "figure",
+   "image": "images/ch09-l01-fig1.webp",
+   "alt_vi": "Hình 9.1 Cơ sở giải phẫu của đưa thuốc qua tai giữa. Dựng hình tai giữa và tai trong cho thấy hướng của tai khi ở tư thế",
+   "caption_sentence_ids": [
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44",
+    "s45",
+    "s46"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Introduction",
+   "vi": "Mở đầu"
+  },
+  {
+   "id": "s2",
+   "en": "Local delivery of medications to the inner ear by injection into the middle ear space has been used for over 30 years for the treatment of Ménière’s disease.",
+   "vi": "Đưa thuốc tại chỗ vào tai trong bằng cách tiêm vào hòm nhĩ đã được sử dụng hơn 30 năm để điều trị bệnh Ménière."
+  },
+  {
+   "id": "s3",
+   "en": "Our increased understanding of inner ear physiology and rapid advancements in biotechnology have significantly expanded the disorders that are being addressed by local therapy and resulting in the development of novel delivery systems.",
+   "vi": "Hiểu biết ngày càng sâu về sinh lý tai trong và những tiến bộ nhanh chóng của công nghệ sinh học đã mở rộng đáng kể các bệnh lý được giải quyết bằng điều trị tại chỗ, dẫn tới sự phát triển của các hệ thống đưa thuốc mới."
+  },
+  {
+   "id": "s4",
+   "en": "When considering inner ear pharmacotherapy, the anatomy and physiology, mode of application, as well as pharmacokinetics need thorough consideration.",
+   "vi": "Khi cân nhắc dược trị liệu tai trong, cần xem xét kỹ giải phẫu và sinh lý, cách đưa thuốc cũng như dược động học."
+  },
+  {
+   "id": "s5",
+   "en": "The inner ear connects to the middle ear space via the round window and oval window and to the cerebrospinal fluid (CSF) space via the cochlear aqueduct.",
+   "vi": "Tai trong thông với hòm nhĩ qua cửa sổ tròn và cửa sổ bầu dục, và thông với khoang dịch não tủy (DNT) qua cống ốc tai."
+  },
+  {
+   "id": "s6",
+   "en": "The blood supply to the inner ear is derived from branches of the anterior inferior cerebellar artery (AICA).",
+   "vi": "Nguồn cấp máu cho tai trong xuất phát từ các nhánh của động mạch tiểu não trước dưới (AICA)."
+  },
+  {
+   "id": "s7",
+   "en": "However, the blood-labyrinth barrier impedes the transfer of therapeutic molecules from systemic circulation to inner ear targets.",
+   "vi": "Tuy nhiên, hàng rào máu – mê nhĩ cản trở sự di chuyển của các phân tử điều trị từ tuần hoàn toàn thân tới các đích ở tai trong."
+  },
+  {
+   "id": "s8",
+   "en": "Direct access to the middle and inner ear is, therefore, required to allow for effective transtympanic or intrascalar/ intralabyrinthine drug delivery.",
+   "vi": "Do đó, cần tiếp cận trực tiếp tai giữa và tai trong để đưa thuốc hiệu quả qua màng nhĩ (transtympanic) hoặc vào trong thang/trong mê nhĩ (intrascalar/intralabyrinthine)."
+  },
+  {
+   "id": "s9",
+   "en": "Transtympanic Drug Delivery: Why and How",
+   "vi": "Đưa thuốc qua màng nhĩ: tại sao và như thế nào"
+  },
+  {
+   "id": "s10",
+   "en": "Delivery of medication to the inner ear can broadly be thought of in two categories: systemic delivery and local therapy.",
+   "vi": "Việc đưa thuốc tới tai trong có thể chia thành hai nhóm lớn: đưa thuốc toàn thân và điều trị tại chỗ."
+  },
+  {
+   "id": "s11",
+   "en": "The inner ear is separated from the systemic circulation by a blood-labyrinth barrier that limits penetration of certain molecules from the systemic circulation to the inner ear [1–3].",
+   "vi": "Tai trong được ngăn cách với tuần hoàn toàn thân bởi hàng rào máu – mê nhĩ, hạn chế sự xâm nhập của một số phân tử từ tuần hoàn toàn thân vào tai trong [1–3]."
+  },
+  {
+   "id": "s12",
+   "en": "Since the human inner ear has a perilymph volume of approximately 160 L, distribution of orally or intravenous administered drug is also inefficient since it must equilibrate through the volume of the human body (approximately 40 L) to deliver a therapeutic effect in the ear, raising the possibility of unwanted systemic side effects.",
+   "vi": "Vì tai trong người có thể tích ngoại dịch khoảng 160 μL, việc phân bố thuốc dùng đường uống hoặc tĩnh mạch cũng kém hiệu quả vì thuốc phải cân bằng trong toàn bộ thể tích cơ thể (khoảng 40 L) mới đạt tác dụng điều trị ở tai, làm tăng khả năng gây tác dụng phụ toàn thân không mong muốn."
+  },
+  {
+   "id": "s13",
+   "en": "The fact that the middle ear can be used as a reservoir for drugs that can then diffuse through the round window has been recognized for many years [4].",
+   "vi": "Từ nhiều năm nay, người ta đã nhận thấy tai giữa có thể được dùng làm nơi chứa thuốc để thuốc sau đó khuếch tán qua cửa sổ tròn [4]."
+  },
+  {
+   "id": "s14",
+   "en": "Direct access and delivery into the inner ear via an intrascalar or transcanal route allow the accumulation of higher concentrations of drugs within the inner ear without systemic side effects.",
+   "vi": "Tiếp cận và đưa thuốc trực tiếp vào tai trong qua đường trong thang hoặc qua ống tai cho phép tích lũy nồng độ thuốc cao hơn trong tai trong mà không gây tác dụng phụ toàn thân."
+  },
+  {
+   "id": "s15",
+   "en": "This approach has become the most common focus of delivery efforts to date.",
+   "vi": "Cách tiếp cận này đã trở thành trọng tâm phổ biến nhất của các nỗ lực đưa thuốc cho đến nay."
+  },
+  {
+   "id": "s16",
+   "en": "Medication can be delivered via a myringotomy or simple puncture of the tympanic membrane (TM) with a needle.",
+   "vi": "Thuốc có thể được đưa vào qua chích rạch màng nhĩ hoặc đơn giản là chọc kim qua màng nhĩ (MN)."
+  },
+  {
+   "id": "s17",
+   "en": "It is important that the patient be in supine position to allow the drug to settle on the round window niche (see Fig. 9.1a, b).",
+   "vi": "Điều quan trọng là bệnh nhân phải nằm ngửa để thuốc đọng lại ở hốc cửa sổ tròn (xem Hình 9.1a, b)."
+  },
+  {
+   "id": "s18",
+   "en": "In this position, the Eustachian tube is oriented toward the ceiling, thus maintaining medication in the middle ear.",
+   "vi": "Ở tư thế này, vòi nhĩ hướng lên trần nhà, nhờ đó giữ thuốc trong tai giữa."
+  },
+  {
+   "id": "s19",
+   "en": "If the medication has low viscosity or is water-like, it will flow toward the Eustachian tube as soon as the patient sits up.",
+   "vi": "Nếu thuốc có độ nhớt thấp hoặc lỏng như nước, thuốc sẽ chảy về phía vòi nhĩ ngay khi bệnh nhân ngồi dậy."
+  },
+  {
+   "id": "s20",
+   "en": "An important factor in performing the procedure is local anesthesia.",
+   "vi": "Một yếu tố quan trọng khi thực hiện thủ thuật là gây tê tại chỗ."
+  },
+  {
+   "id": "s21",
+   "en": "Initially, injections of lidocaine into the ear canal were used, but this is painful and not tolerated by many patients.",
+   "vi": "Ban đầu người ta tiêm lidocain vào ống tai, nhưng cách này gây đau và nhiều bệnh nhân không chịu được."
+  },
+  {
+   "id": "s22",
+   "en": "Anesthesia of the tympanic membrane can be induced with concentrated tetracaine or EMLA (lidocaine/ prilocaine 2.5%) cream [5, 6].",
+   "vi": "Có thể gây tê màng nhĩ bằng kem tetracain đậm đặc hoặc EMLA (lidocain/prilocain 2,5%) [5, 6]."
+  },
+  {
+   "id": "s23",
+   "en": "This can be applied to a small region of the TM with a small cerumen loop or cotton piece.",
+   "vi": "Có thể bôi kem lên một vùng nhỏ của MN bằng một vòng lấy ráy tai nhỏ hoặc miếng bông."
+  },
+  {
+   "id": "s24",
+   "en": "After 10 min, the drum can then be punctured.",
+   "vi": "Sau 10 phút có thể chọc màng nhĩ."
+  },
+  {
+   "id": "s25",
+   "en": "Alternately, application of phenol to the drum anesthetizes and cauterizes a small area.",
+   "vi": "Cách khác là bôi phenol lên màng nhĩ để gây tê và đốt một vùng nhỏ."
+  },
+  {
+   "id": "s26",
+   "en": "Single-use phenol applicators (Apdyne Medical Company, Denver CO, USA) are available and decrease the risk of storing and handling a large amount of phenol.",
+   "vi": "Có sẵn các que bôi phenol dùng một lần (Apdyne Medical Company, Denver CO, Hoa Kỳ), giúp giảm nguy cơ khi bảo quản và thao tác với lượng lớn phenol."
+  },
+  {
+   "id": "s27",
+   "en": "Puncture myringotomies with topical anesthesia generally stay open for 3–4 days, whereas phenol cautery of the drum followed by puncture stays open for 2–3 weeks (Fig. 9.1c).",
+   "vi": "Lỗ chọc màng nhĩ với gây tê bề mặt thường còn mở trong 3–4 ngày, trong khi đốt màng nhĩ bằng phenol rồi chọc kim thì lỗ còn mở 2–3 tuần (Hình 9.1c)."
+  },
+  {
+   "id": "s28",
+   "en": "Refinements of this procedure include the use of iontophore-sis to induce anesthesia or use of a laser-based myringotomy.",
+   "vi": "Các cải tiến của thủ thuật này bao gồm dùng điện di ion (iontophore- sis) để gây tê hoặc chích rạch màng nhĩ bằng laser."
+  },
+  {
+   "id": "s29",
+   "en": "This however requires additional equipment [7].",
+   "vi": "Tuy nhiên, các cách này cần thêm thiết bị [7]."
+  },
+  {
+   "id": "s30",
+   "en": "In clinical practice, a 25-gauge spinal needle can be used to perform the injections since these are long enough to reach through a speculum to the drum and can be bent at an angle to allow the surgeon an unobstructed view (Fig. 9.1d).",
+   "vi": "Trong thực hành lâm sàng, có thể dùng kim chọc tủy sống cỡ 25 gauge để tiêm vì kim đủ dài để đi qua loa soi tai tới màng nhĩ và có thể bẻ cong một góc để phẫu thuật viên có tầm nhìn không bị che khuất (Hình 9.1d)."
+  },
+  {
+   "id": "s31",
+   "en": "The medication should then be slowly filled to about the level of the malleus (usually about 0.5 cc) to ensure that the round window niche and oval window niche are filled (Fig. 9.1b).",
+   "vi": "Sau đó bơm thuốc từ từ đến khoảng ngang mức xương búa (thường khoảng 0,5 mL) để đảm bảo hốc cửa sổ tròn và hốc cửa sổ bầu dục được lấp đầy (Hình 9.1b)."
+  },
+  {
+   "id": "s32",
+   "en": "The injection should be performed over 15–20 s to allow air bubbles to escape the middle ear.",
+   "vi": "Nên tiêm trong 15–20 giây để bọt khí thoát khỏi tai giữa."
+  },
+  {
+   "id": "s33",
+   "en": "The patient is then instructed to lie supine for 20–45 min depending on the protocol to allow the drug to diffuse into the inner ear.",
+   "vi": "Sau đó bệnh nhân được hướng dẫn nằm ngửa 20–45 phút tùy theo phác đồ để thuốc khuếch tán vào tai trong."
+  },
+  {
+   "id": "s34",
+   "en": "As with all myringotomies, there is a theoretical risk of creating a permanent perforation, and this complication should be discussed as part of the consent process.",
+   "vi": "Như mọi trường hợp chích rạch màng nhĩ, về lý thuyết có nguy cơ gây thủng màng nhĩ vĩnh viễn, và biến chứng này cần được trao đổi khi ký cam kết đồng ý."
+  },
+  {
+   "id": "s35",
+   "en": "Dry ear precautions postinjection are also needed to prevent post-procedure infections.",
+   "vi": "Cũng cần giữ tai khô sau tiêm để phòng nhiễm trùng sau thủ thuật."
+  },
+  {
+   "id": "s36",
+   "en": "When multiple injections are planned, some practitioners suggest placing a tube instead of performing repeat injections.",
+   "vi": "Khi dự kiến tiêm nhiều lần, một số thầy thuốc đề nghị đặt ống thông khí thay vì tiêm nhắc lại."
+  },
+  {
+   "id": "s37",
+   "en": "<b>Fig. 9.1</b> Anatomic basis of middle ear drug delivery.",
+   "vi": "<b>Hình 9.1</b> Cơ sở giải phẫu của đưa thuốc qua tai giữa."
+  },
+  {
+   "id": "s38",
+   "en": "Reconstruction of the middle and inner ear demonstrates the orientation of the ear when in the supine position (<b>a</b>).",
+   "vi": "Dựng hình tai giữa và tai trong cho thấy hướng của tai khi ở tư thế nằm ngửa ( <b>a</b> )."
+  },
+  {
+   "id": "s39",
+   "en": "Medication needs to be applied in a large-enough volume to contact the round window (white arrow).",
+   "vi": "Thuốc cần được đưa vào với thể tích đủ lớn để tiếp xúc với cửa sổ tròn (mũi tên trắng)."
+  },
+  {
+   "id": "s40",
+   "en": "The endolymphatic sac (E) can be directly accessed through the mastoid to allow delivery into the scala media.",
+   "vi": "Có thể tiếp cận trực tiếp túi nội dịch (E) qua xương chũm để đưa thuốc vào thang giữa."
+  },
+  {
+   "id": "s41",
+   "en": "The cochlear aqueduct (CA) opens into the posterior fossa; substances injected into the inner ear can reach the CSF space through this route.",
+   "vi": "Cống ốc tai (CA) mở vào hố sau; các chất tiêm vào tai trong có thể tới khoang DNT qua đường này."
+  },
+  {
+   "id": "s42",
+   "en": "The structures of the middle ear are seen in (<b>b</b>).",
+   "vi": "Các cấu trúc của tai giữa được thấy ở ( <b>b</b> )."
+  },
+  {
+   "id": "s43",
+   "en": "The round window niche (white arrow) is often separated from the middle ear by a thin pseudomembrane.",
+   "vi": "Hốc cửa sổ tròn (mũi tên trắng) thường được ngăn cách với tai giữa bởi một màng giả mỏng."
+  },
+  {
+   "id": "s44",
+   "en": "When injecting the middle ear space, filling the space to the level of the malleus results in both the round and oval window niches being covered with the drug.",
+   "vi": "Khi tiêm vào hòm nhĩ, làm đầy khoang tới ngang mức xương búa sẽ giúp thuốc phủ cả hốc cửa sổ tròn lẫn hốc cửa sổ bầu dục."
+  },
+  {
+   "id": "s45",
+   "en": "When performing serial injections, use of phenol to cauterize and anesthetize the TM results in a stable opening into the middle ear space (<b>c</b>).",
+   "vi": "Khi tiêm nhiều lần, dùng phenol để đốt và gây tê MN tạo ra một lỗ mở ổn định vào hòm nhĩ ( <b>c</b> )."
+  },
+  {
+   "id": "s46",
+   "en": "A 25# spinal needle can be used to fill the middle ear space (<b>d</b>)",
+   "vi": "Có thể dùng kim chọc tủy sống số 25 để làm đầy hòm nhĩ ( <b>d</b> )"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "meniere-s-disease",
+   "term": "Ménière's disease",
+   "pos": "noun phrase",
+   "ipa": "/meɪnˈjɛərz dɪˈziːz/",
+   "meaning_vi": "bệnh Ménière",
+   "category": "disease",
+   "level": 1,
+   "definition_vi": "Bệnh tai trong với cơn chóng mặt, nghe kém dao động, ù tai và đầy tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "Ménière’s disease",
+     "vi_surface": "bệnh Ménière"
+    }
+   ]
+  },
+  {
+   "id": "oval-window",
+   "term": "oval window",
+   "pos": "noun phrase",
+   "ipa": "/ˈoʊvəl ˈwɪndoʊ/",
+   "meaning_vi": "cửa sổ bầu dục",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Lỗ ở tiền đình được đế xương bàn đạp đậy kín.",
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "oval window",
+     "vi_surface": "cửa sổ bầu dục"
+    },
+    {
+     "sentence_id": "s31",
+     "surface": "oval window",
+     "vi_surface": "cửa sổ bầu dục"
+    },
+    {
+     "sentence_id": "s44",
+     "surface": "oval window",
+     "vi_surface": "cửa sổ bầu dục"
+    }
+   ]
+  },
+  {
+   "id": "cochlear-aqueduct",
+   "term": "cochlear aqueduct",
+   "pos": "noun phrase",
+   "ipa": "/ˈkɒkliər ˈækwɪdʌkt/",
+   "meaning_vi": "cống ốc tai",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Ống nối khoang ngoại dịch ốc tai với khoang dưới nhện.",
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "cochlear aqueduct",
+     "vi_surface": "cống ốc tai"
+    },
+    {
+     "sentence_id": "s41",
+     "surface": "cochlear aqueduct",
+     "vi_surface": "Cống ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "blood-labyrinth-barrier",
+   "term": "blood-labyrinth barrier",
+   "pos": "noun phrase",
+   "ipa": "/blʌd ˈlæbərɪnθ ˈbæriər/",
+   "meaning_vi": "hàng rào máu – mê nhĩ",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Hàng rào hạn chế thuốc từ máu vào dịch tai trong.",
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "blood-labyrinth barrier",
+     "vi_surface": "hàng rào máu – mê nhĩ"
+    },
+    {
+     "sentence_id": "s11",
+     "surface": "blood-labyrinth barrier",
+     "vi_surface": "hàng rào máu – mê nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "drug-delivery",
+   "term": "drug delivery",
+   "pos": "noun phrase",
+   "ipa": "/drʌɡ dɪˈlɪvəri/",
+   "meaning_vi": "đưa thuốc",
+   "category": "drug",
+   "level": 1,
+   "definition_vi": "Cách đưa thuốc tới nơi cần tác dụng.",
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "drug delivery",
+     "vi_surface": "đưa thuốc"
+    },
+    {
+     "sentence_id": "s9",
+     "surface": "Drug Delivery",
+     "vi_surface": "Đưa thuốc"
+    },
+    {
+     "sentence_id": "s37",
+     "surface": "drug delivery",
+     "vi_surface": "đưa thuốc"
+    }
+   ]
+  },
+  {
+   "id": "perilymph",
+   "term": "perilymph",
+   "pos": "noun",
+   "ipa": "/ˈpɛrɪlɪmf/",
+   "meaning_vi": "ngoại dịch",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Dịch giàu natri bao quanh mê nhĩ màng.",
+   "morphology": [
+    {
+     "part": "peri-",
+     "type": "prefix",
+     "meaning_vi": "quanh"
+    },
+    {
+     "part": "lymph",
+     "type": "root",
+     "meaning_vi": "dịch"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "perilymph",
+     "vi_surface": "ngoại dịch"
+    }
+   ]
+  },
+  {
+   "id": "tympanic-membrane",
+   "term": "tympanic membrane",
+   "pos": "noun phrase",
+   "ipa": "/tɪmˈpænɪk ˈmɛmbreɪn/",
+   "meaning_vi": "màng nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "TM",
+   "morphology": [
+    {
+     "part": "tympan(o)-",
+     "type": "root",
+     "meaning_vi": "trống, màng nhĩ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s16",
+     "surface": "tympanic membrane",
+     "vi_surface": "màng nhĩ"
+    },
+    {
+     "sentence_id": "s22",
+     "surface": "tympanic membrane",
+     "vi_surface": "màng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "round-window-niche",
+   "term": "round window niche",
+   "pos": "noun phrase",
+   "ipa": "/raʊnd ˈwɪndoʊ niːʃ/",
+   "meaning_vi": "hốc cửa sổ tròn",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Hốc xương che trước màng cửa sổ tròn.",
+   "occurrences": [
+    {
+     "sentence_id": "s17",
+     "surface": "round window niche",
+     "vi_surface": "hốc cửa sổ tròn"
+    },
+    {
+     "sentence_id": "s31",
+     "surface": "round window niche",
+     "vi_surface": "hốc cửa sổ tròn"
+    },
+    {
+     "sentence_id": "s43",
+     "surface": "round window niche",
+     "vi_surface": "Hốc cửa sổ tròn"
+    }
+   ]
+  },
+  {
+   "id": "malleus",
+   "term": "malleus",
+   "pos": "noun",
+   "ipa": "/ˈmæliəs/",
+   "meaning_vi": "xương búa",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s31",
+     "surface": "malleus",
+     "vi_surface": "xương búa"
+    },
+    {
+     "sentence_id": "s44",
+     "surface": "malleus",
+     "vi_surface": "xương búa"
+    }
+   ]
+  },
+  {
+   "id": "perforation",
+   "term": "perforation",
+   "pos": "noun",
+   "ipa": "/ˌpɜːrfəˈreɪʃən/",
+   "meaning_vi": "lỗ thủng",
+   "category": "sign",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "per-",
+     "type": "prefix",
+     "meaning_vi": "xuyên qua"
+    },
+    {
+     "part": "for-",
+     "type": "root",
+     "meaning_vi": "khoan"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s34",
+     "surface": "perforation",
+     "vi_surface": "thủng"
+    }
+   ]
+  },
+  {
+   "id": "reconstruction",
+   "term": "reconstruction",
+   "pos": "noun",
+   "ipa": "/ˌriːkənˈstrʌkʃən/",
+   "meaning_vi": "tái tạo",
+   "category": "procedure",
+   "level": 1,
+   "definition_vi": "Phục hồi cấu trúc dẫn truyền của tai giữa.",
+   "morphology": [
+    {
+     "part": "re-",
+     "type": "prefix",
+     "meaning_vi": "lại"
+    },
+    {
+     "part": "construct",
+     "type": "root",
+     "meaning_vi": "dựng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s38",
+     "surface": "Reconstruction"
+    }
+   ]
+  },
+  {
+   "id": "mastoid",
+   "term": "mastoid",
+   "pos": "noun",
+   "ipa": "/ˈmæstɔɪd/",
+   "meaning_vi": "xương chũm",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần xương thái dương sau tai, chứa các tế bào khí.",
+   "morphology": [
+    {
+     "part": "mast-",
+     "type": "root",
+     "meaning_vi": "vú"
+    },
+    {
+     "part": "-oid",
+     "type": "suffix",
+     "meaning_vi": "giống như"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s40",
+     "surface": "mastoid",
+     "vi_surface": "xương chũm"
+    }
+   ]
+  },
+  {
+   "id": "endolymphatic-sac",
+   "term": "endolymphatic sac",
+   "pos": "noun phrase",
+   "ipa": "/ˌɛndoʊlɪmˈfætɪk sæk/",
+   "meaning_vi": "túi nội dịch",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "endo-",
+     "type": "prefix",
+     "meaning_vi": "trong"
+    },
+    {
+     "part": "lymph",
+     "type": "root",
+     "meaning_vi": "dịch"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s40",
+     "surface": "endolymphatic sac",
+     "vi_surface": "túi nội dịch"
+    }
+   ]
+  },
+  {
+   "id": "scala-media",
+   "term": "scala media",
+   "pos": "noun phrase",
+   "ipa": "/ˈskeɪlə ˈmiːdiə/",
+   "meaning_vi": "thang giữa",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Ống ốc tai chứa nội dịch và cơ quan Corti.",
+   "occurrences": [
+    {
+     "sentence_id": "s40",
+     "surface": "scala media",
+     "vi_surface": "thang giữa"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,777 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch07",
+ "lesson_id": "ch07-l02",
+ "title_en": "Vestibular Physiology (Fig. 7.3–7.6)",
+ "title_vi": "Sinh lý tiền đình (Hình 7.3–7.6)",
+ "specialty": "ent",
+ "source": {
+  "pages": "91-93"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "91"
+  },
+  {
+   "id": "b2",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "page_marker",
+   "page": "92"
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s26",
+    "s27",
+    "s28",
+    "s29"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "page_marker",
+   "page": "93"
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "<b>Fig. 7.3</b> There are two hair cell types in the mammalian labyrinth (type 1 and type 2).",
+   "vi": "<b>Hình 7.3</b> Có hai loại tế bào lông trong mê nhĩ động vật có vú (type 1 và type 2)."
+  },
+  {
+   "id": "s2",
+   "en": "Anatomic components of the hair cell are shown.",
+   "vi": "Hình trình bày các thành phần giải phẫu của tế bào lông."
+  },
+  {
+   "id": "s3",
+   "en": "Hair cell stereocilia are arranged in a bundle pattern (inset) with the stereocilia increasing in height toward a single kinocilium [14].",
+   "vi": "Lông lập thể của tế bào lông xếp thành bó (hình nhỏ), cao dần về phía một lông động duy nhất [14]."
+  },
+  {
+   "id": "s4",
+   "en": "Different patterns of hair cell bundles have been described [8].",
+   "vi": "Đã có mô tả các kiểu bó lông khác nhau [8]."
+  },
+  {
+   "id": "s5",
+   "en": "(©Bryan Ward.",
+   "vi": "(©Bryan Ward."
+  },
+  {
+   "id": "s6",
+   "en": "Used with permission)",
+   "vi": "Used with permission)"
+  },
+  {
+   "id": "s7",
+   "en": "The hair cells of the semicircular canals are located within dilated portions of the canals called the ampullae.",
+   "vi": "Tế bào lông của ống bán khuyên nằm trong các phần phình của ống gọi là bóng (ampulla)."
+  },
+  {
+   "id": "s8",
+   "en": "The hair cells are within the membranous labyrinth and arranged in rows along the surface of the sensory epithelium called the crista ampullaris or crest, a saddle-shaped structure along one wall of the membranous labyrinth (Fig. 7.5).",
+   "vi": "Tế bào lông nằm trong mê nhĩ màng và xếp thành hàng dọc bề mặt biểu mô cảm giác gọi là mào bóng (crista ampullaris), một cấu trúc hình yên ngựa dọc một thành của mê nhĩ màng (Hình 7.5)."
+  },
+  {
+   "id": "s9",
+   "en": "Semicircular canal afferents enter the labyrinth through the cristae.",
+   "vi": "Các sợi hướng tâm của ống bán khuyên đi vào mê nhĩ qua các mào."
+  },
+  {
+   "id": "s10",
+   "en": "The apical ends of the hair cells are embedded within a gelatinous cupula that spans the ampullae like a sail.",
+   "vi": "Đầu đỉnh của tế bào lông cắm vào một vòm dạng keo (cupula) căng ngang bóng như một cánh buồm."
+  },
+  {
+   "id": "s11",
+   "en": "This arrangement allows displacement of a cupula to couple with displacement of its hair cells.",
+   "vi": "Sự sắp xếp này cho phép dịch chuyển của vòm đi kèm dịch chuyển của tế bào lông."
+  },
+  {
+   "id": "s12",
+   "en": "In the semicircular canals, the hair cells are aligned in a consistent pattern ascending toward the kinocilium all in the same direction.",
+   "vi": "Ở ống bán khuyên, tế bào lông xếp theo một kiểu nhất quán, bậc thang về phía lông động, tất cả cùng một hướng."
+  },
+  {
+   "id": "s13",
+   "en": "Displacement of a cupula therefore displaces the hair cells of that crista in the same direction, uniformly either exciting or inhibiting associated afferents of that semicircular canal.",
+   "vi": "Do đó, dịch chuyển của vòm làm lệch các tế bào lông của mào đó theo cùng một hướng, đồng loạt kích thích hoặc ức chế các sợi hướng tâm của ống bán khuyên đó."
+  },
+  {
+   "id": "s14",
+   "en": "The utricle and saccule are otoconial end organs.",
+   "vi": "Soan nang và cầu nang là các cơ quan tận sỏi tai."
+  },
+  {
+   "id": "s15",
+   "en": "Just as for the semicircular canals, the sensory components of these organs are surrounded by endolymph within the membranous labyrinth.",
+   "vi": "Cũng như ống bán khuyên, các thành phần cảm giác của các cơ quan này được bao quanh bởi nội dịch trong mê nhĩ màng."
+  },
+  {
+   "id": "s16",
+   "en": "The utricle is oriented in a predominantly horizontal plane (parallel to the Earth when the head is upright, Fig. 7.6a) and the saccule is in a vertical or sagittal plane (Fig. 7.6b).",
+   "vi": "Soan nang định hướng chủ yếu theo mặt phẳng ngang (song song với mặt đất khi đầu thẳng, Hình 7.6a) và cầu nang theo mặt phẳng đứng hay đứng dọc (Hình 7.6b)."
+  },
+  {
+   "id": "s17",
+   "en": "Homologous to the cristae of the semicircular canals, the sensory portion of the otoconial organs is called the macula, a multi-layered structure of glycoproteins, proteoglycans, and calcite (limestone) crystals that sit atop the hair cells (Fig. 7.6c) [49, 56].",
+   "vi": "Tương đồng với mào của ống bán khuyên, phần cảm giác của cơ quan sỏi tai gọi là vết (macula), một cấu trúc nhiều lớp gồm glycoprotein, proteoglycan và tinh thể calcit (đá vôi) nằm trên tế bào lông (Hình 7.6c) [49, 56]."
+  },
+  {
+   "id": "s18",
+   "en": "The most superficial layer is called the otoconial layer: a loose fibrous network interspersed with hexagonal crystals of calcium carbonate called otoconia.",
+   "vi": "Lớp nông nhất gọi là lớp sỏi tai: một mạng sợi lỏng xen kẽ các tinh thể canxi carbonat hình lục giác gọi là sỏi tai (otoconia)."
+  },
+  {
+   "id": "s19",
+   "en": "In fish, this layer is organized as a single large crystal or stone of calcium carbonate called an otolith, whereas in mammals it is seen as a diffuse sheet of smaller otoconia.",
+   "vi": "Ở cá, lớp này tổ chức thành một tinh thể hay viên đá canxi carbonat lớn duy nhất gọi là đá tai (otolith), còn ở động vật có vú, nó là một tấm lan tỏa gồm các sỏi tai nhỏ hơn."
+  },
+  {
+   "id": "s20",
+   "en": "The second layer is the gelatinous layer, which has a dense sheet of cross-linked filaments that allows coupling between the otoconial layer and the looser columnar layer [49].",
+   "vi": "Lớp thứ hai là lớp keo, có một tấm dày đặc các sợi liên kết chéo cho phép ghép nối giữa lớp sỏi tai và lớp trụ lỏng hơn [49]."
+  },
+  {
+   "id": "s21",
+   "en": "The apical ends of hair cells are embedded within this gelatinous matrix.",
+   "vi": "Đầu đỉnh của tế bào lông cắm vào chất nền keo này."
+  },
+  {
+   "id": "s22",
+   "en": "As the otoconial membrane (otoconia and gelatinous layer) moves during head movements, hair cells are deflected, affecting the firing rates of the primary vestibular afferents.",
+   "vi": "Khi màng sỏi tai (sỏi tai và lớp keo) chuyển động trong các cử động đầu, tế bào lông bị lệch, ảnh hưởng đến tần số phóng điện của sợi hướng tâm tiền đình nguyên phát."
+  },
+  {
+   "id": "s23",
+   "en": "Unlike in the cristae of the semicircular canals, however, the hair cells of the maculae are not uniformly arranged.",
+   "vi": "Tuy nhiên, khác với mào của ống bán khuyên, tế bào lông của vết không sắp xếp đồng nhất."
+  },
+  {
+   "id": "s24",
+   "en": "The hair cells of the utricle and saccule are aligned oppositely on either side of a dividing line called the striola.",
+   "vi": "Tế bào lông của soan nang và cầu nang xếp ngược chiều nhau ở hai bên một đường phân chia gọi là striola."
+  },
+  {
+   "id": "s25",
+   "en": "For the saccule, the kinocilium are facing away from the striola, whereas for the utricle, the kinocilium are facing the striola [84].",
+   "vi": "Ở cầu nang, lông động hướng ra xa striola, còn ở soan nang, lông động hướng về phía striola [84]."
+  },
+  {
+   "id": "s26",
+   "en": "<b>Fig. 7.4</b> Afferent firing rate of an individual vestibular nerve afferent fiber as a function of the stereocilia displacement.",
+   "vi": "<b>Hình 7.4</b> Tần số phóng điện hướng tâm của một sợi thần kinh tiền đình hướng tâm riêng lẻ theo dịch chuyển của lông lập thể."
+  },
+  {
+   "id": "s27",
+   "en": "With displacement of the hair cell bundle toward the kinocilium, afferent firing rate increases, and with displacement of the bundle away from the kinocilium, afferent firing rate decreases.",
+   "vi": "Khi bó lông của tế bào lông dịch chuyển về phía lông động, tần số phóng điện hướng tâm tăng, và khi bó lông dịch chuyển ra xa lông động, tần số phóng điện hướng tâm giảm."
+  },
+  {
+   "id": "s28",
+   "en": "(©Bryan Ward.",
+   "vi": "(©Bryan Ward."
+  },
+  {
+   "id": "s29",
+   "en": "Used with permission)",
+   "vi": "Used with permission)"
+  },
+  {
+   "id": "s30",
+   "en": "<b>Fig. 7.5</b> Structure of the semicircular canals.",
+   "vi": "<b>Hình 7.5</b> Cấu trúc của ống bán khuyên."
+  },
+  {
+   "id": "s31",
+   "en": "(<b>a</b>) The membranous labyrinth is anchored to the walls of the bony labyrinth by fibrous collagen filaments.",
+   "vi": "( <b>a</b> ) Mê nhĩ màng được neo vào thành mê nhĩ xương bằng các sợi collagen."
+  },
+  {
+   "id": "s32",
+   "en": "The endolymph filled membranous labyrinth is dilated at the ampulla of each semicircular canal.",
+   "vi": "Mê nhĩ màng chứa nội dịch phình ra ở bóng của mỗi ống bán khuyên."
+  },
+  {
+   "id": "s33",
+   "en": "(<b>b</b>) Hair cells line the cristae and are embedded within a gelatinous cupula that spans like a sail from the cristae to the contralateral wall of the bony labyrinth.",
+   "vi": "( <b>b</b> ) Tế bào lông lót các mào và cắm vào một vòm dạng keo căng như cánh buồm từ mào tới thành đối diện của mê nhĩ xương."
+  },
+  {
+   "id": "s34",
+   "en": "Hair cells in each cupula are arranged in a similar pattern.",
+   "vi": "Tế bào lông trong mỗi vòm được sắp xếp theo một kiểu tương tự."
+  },
+  {
+   "id": "s35",
+   "en": "This allows cupula displacement to be transduced as a neural signal.",
+   "vi": "Điều này cho phép dịch chuyển của vòm được chuyển thành tín hiệu thần kinh."
+  },
+  {
+   "id": "s36",
+   "en": "(©Bryan Ward.",
+   "vi": "(©Bryan Ward."
+  },
+  {
+   "id": "s37",
+   "en": "Used with permission)",
+   "vi": "Used with permission)"
+  },
+  {
+   "id": "s38",
+   "en": "<b>Fig. 7.6</b> Structure of the otoconial organs.",
+   "vi": "<b>Hình 7.6</b> Cấu trúc của các cơ quan sỏi tai."
+  },
+  {
+   "id": "s39",
+   "en": "The orientation of the right utricle is shown in (<b>a</b>) and the right saccule in (<b>b</b>).",
+   "vi": "Định hướng của soan nang phải được trình bày ở ( <b>a</b> ) và cầu nang phải ở ( <b>b</b> )."
+  },
+  {
+   "id": "s40",
+   "en": "(<b>c</b>) The otoconial membrane has three layers: an otoconial layer comprised of otoconia and connecting filaments, a gelatinous layer in which the kinocilium insert, and a columnar layer.",
+   "vi": "( <b>c</b> ) Màng sỏi tai có ba lớp: lớp sỏi tai gồm sỏi tai và các sợi liên kết, lớp keo nơi lông động cắm vào, và lớp trụ."
+  },
+  {
+   "id": "s41",
+   "en": "Shearing movement of the columnar layer is transmitted by the gelatinous layer, a dense mesh of randomly oriented fibers.",
+   "vi": "Chuyển động cắt của lớp trụ được truyền qua lớp keo, một mạng lưới dày đặc các sợi định hướng ngẫu nhiên."
+  },
+  {
+   "id": "s42",
+   "en": "This provides rigidity for all directions of movement.",
+   "vi": "Điều này tạo độ cứng vững cho mọi hướng chuyển động."
+  },
+  {
+   "id": "s43",
+   "en": "(©Bryan Ward.",
+   "vi": "(©Bryan Ward."
+  },
+  {
+   "id": "s44",
+   "en": "Used with permission)",
+   "vi": "Used with permission)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "hair-cell",
+   "term": "hair cell",
+   "pos": "noun phrase",
+   "ipa": "/hɛər sɛl/",
+   "meaning_vi": "tế bào lông",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Tế bào cảm giác chuyển dao động cơ học thành tín hiệu điện.",
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "hair cell",
+     "vi_surface": "tế bào lông"
+    },
+    {
+     "sentence_id": "s2",
+     "surface": "hair cell",
+     "vi_surface": "tế bào lông"
+    },
+    {
+     "sentence_id": "s3",
+     "surface": "Hair cell",
+     "vi_surface": "tế bào lông"
+    }
+   ]
+  },
+  {
+   "id": "labyrinth",
+   "term": "labyrinth",
+   "pos": "noun",
+   "ipa": "/ˈlæbərɪnθ/",
+   "meaning_vi": "mê nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Tai trong, gồm ốc tai và hệ tiền đình.",
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "labyrinth",
+     "vi_surface": "mê nhĩ"
+    },
+    {
+     "sentence_id": "s8",
+     "surface": "labyrinth",
+     "vi_surface": "mê nhĩ"
+    },
+    {
+     "sentence_id": "s9",
+     "surface": "labyrinth",
+     "vi_surface": "mê nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "kinocilium",
+   "term": "kinocilium",
+   "pos": "noun",
+   "ipa": "/ˌkaɪnoʊˈsɪliəm/",
+   "meaning_vi": "lông động",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Lông thật duy nhất ở tế bào lông tiền đình.",
+   "morphology": [
+    {
+     "part": "kino-",
+     "type": "prefix",
+     "meaning_vi": "chuyển động"
+    },
+    {
+     "part": "cilium",
+     "type": "root",
+     "meaning_vi": "lông"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "kinocilium",
+     "vi_surface": "lông động"
+    },
+    {
+     "sentence_id": "s12",
+     "surface": "kinocilium",
+     "vi_surface": "lông động"
+    },
+    {
+     "sentence_id": "s25",
+     "surface": "kinocilium",
+     "vi_surface": "lông động"
+    }
+   ]
+  },
+  {
+   "id": "stereocilia",
+   "term": "stereocilia",
+   "pos": "noun",
+   "ipa": "/ˌstɛrioʊˈsɪliə/",
+   "meaning_vi": "lông lập thể",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Bó lông cứng trên đỉnh tế bào lông.",
+   "morphology": [
+    {
+     "part": "stereo-",
+     "type": "prefix",
+     "meaning_vi": "khối"
+    },
+    {
+     "part": "cilia",
+     "type": "root",
+     "meaning_vi": "lông"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "stereocilia",
+     "vi_surface": "Lông lập thể"
+    },
+    {
+     "sentence_id": "s26",
+     "surface": "stereocilia",
+     "vi_surface": "lông lập thể"
+    }
+   ]
+  },
+  {
+   "id": "semicircular-canal",
+   "term": "semicircular canal",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛmiˈsɜːrkjələr kəˈnæl/",
+   "meaning_vi": "ống bán khuyên",
+   "category": "anatomy",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "semi-",
+     "type": "prefix",
+     "meaning_vi": "nửa"
+    },
+    {
+     "part": "circul-",
+     "type": "root",
+     "meaning_vi": "vòng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "semicircular canals",
+     "vi_surface": "ống bán khuyên"
+    },
+    {
+     "sentence_id": "s9",
+     "surface": "Semicircular canal",
+     "vi_surface": "ống bán khuyên"
+    },
+    {
+     "sentence_id": "s12",
+     "surface": "semicircular canals",
+     "vi_surface": "ống bán khuyên"
+    }
+   ]
+  },
+  {
+   "id": "crista",
+   "term": "crista",
+   "pos": "noun",
+   "ipa": "/ˈkrɪstə/",
+   "meaning_vi": "mào bóng",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Gờ cảm giác trong bóng ống bán khuyên.",
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "crista",
+     "vi_surface": "mào bóng"
+    },
+    {
+     "sentence_id": "s9",
+     "surface": "cristae",
+     "vi_surface": "mào"
+    },
+    {
+     "sentence_id": "s13",
+     "surface": "crista",
+     "vi_surface": "mào"
+    }
+   ]
+  },
+  {
+   "id": "membranous-labyrinth",
+   "term": "membranous labyrinth",
+   "pos": "noun phrase",
+   "ipa": "/ˈmɛmbrənəs ˈlæbərɪnθ/",
+   "meaning_vi": "mê nhĩ màng",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "membranous labyrinth",
+     "vi_surface": "mê nhĩ màng"
+    },
+    {
+     "sentence_id": "s15",
+     "surface": "membranous labyrinth",
+     "vi_surface": "mê nhĩ màng"
+    },
+    {
+     "sentence_id": "s31",
+     "surface": "membranous labyrinth",
+     "vi_surface": "Mê nhĩ màng"
+    }
+   ]
+  },
+  {
+   "id": "afferent",
+   "term": "afferent",
+   "pos": "adjective",
+   "ipa": "/ˈæfərənt/",
+   "meaning_vi": "hướng tâm",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Dẫn tín hiệu từ ngoại vi về trung ương.",
+   "morphology": [
+    {
+     "part": "af-",
+     "type": "prefix",
+     "meaning_vi": "về phía"
+    },
+    {
+     "part": "fer-",
+     "type": "root",
+     "meaning_vi": "mang"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "afferents",
+     "vi_surface": "hướng tâm"
+    },
+    {
+     "sentence_id": "s13",
+     "surface": "afferents",
+     "vi_surface": "hướng tâm"
+    },
+    {
+     "sentence_id": "s22",
+     "surface": "afferents",
+     "vi_surface": "hướng tâm"
+    }
+   ]
+  },
+  {
+   "id": "cupula",
+   "term": "cupula",
+   "pos": "noun",
+   "ipa": "/ˈkjuːpjʊlə/",
+   "meaning_vi": "vòm",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Khối gel trên mào bóng, bị nội dịch đẩy lệch khi quay đầu.",
+   "occurrences": [
+    {
+     "sentence_id": "s10",
+     "surface": "cupula",
+     "vi_surface": "vòm"
+    },
+    {
+     "sentence_id": "s11",
+     "surface": "cupula",
+     "vi_surface": "vòm"
+    },
+    {
+     "sentence_id": "s13",
+     "surface": "cupula",
+     "vi_surface": "vòm"
+    }
+   ]
+  },
+  {
+   "id": "utricle",
+   "term": "utricle",
+   "pos": "noun",
+   "ipa": "/ˈjuːtrɪkəl/",
+   "meaning_vi": "soan nang",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s14",
+     "surface": "utricle",
+     "vi_surface": "Soan nang"
+    },
+    {
+     "sentence_id": "s16",
+     "surface": "utricle",
+     "vi_surface": "Soan nang"
+    },
+    {
+     "sentence_id": "s24",
+     "surface": "utricle",
+     "vi_surface": "soan nang"
+    }
+   ]
+  },
+  {
+   "id": "saccule",
+   "term": "saccule",
+   "pos": "noun",
+   "ipa": "/ˈsækjuːl/",
+   "meaning_vi": "cầu nang",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "sacc-",
+     "type": "root",
+     "meaning_vi": "túi"
+    },
+    {
+     "part": "-ule",
+     "type": "suffix",
+     "meaning_vi": "nhỏ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s14",
+     "surface": "saccule",
+     "vi_surface": "cầu nang"
+    },
+    {
+     "sentence_id": "s16",
+     "surface": "saccule",
+     "vi_surface": "cầu nang"
+    },
+    {
+     "sentence_id": "s24",
+     "surface": "saccule",
+     "vi_surface": "cầu nang"
+    }
+   ]
+  },
+  {
+   "id": "endolymph",
+   "term": "endolymph",
+   "pos": "noun",
+   "ipa": "/ˈɛndoʊlɪmf/",
+   "meaning_vi": "nội dịch",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Dịch giàu kali trong mê nhĩ màng.",
+   "morphology": [
+    {
+     "part": "endo-",
+     "type": "prefix",
+     "meaning_vi": "trong"
+    },
+    {
+     "part": "lymph",
+     "type": "root",
+     "meaning_vi": "dịch"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s15",
+     "surface": "endolymph",
+     "vi_surface": "nội dịch"
+    },
+    {
+     "sentence_id": "s32",
+     "surface": "endolymph",
+     "vi_surface": "nội dịch"
+    }
+   ]
+  },
+  {
+   "id": "macula",
+   "term": "macula",
+   "pos": "noun",
+   "ipa": "/ˈmækjʊlə/",
+   "meaning_vi": "vết",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Biểu mô cảm giác của soan nang và cầu nang, cảm nhận gia tốc thẳng.",
+   "occurrences": [
+    {
+     "sentence_id": "s17",
+     "surface": "macula",
+     "vi_surface": "vết"
+    },
+    {
+     "sentence_id": "s23",
+     "surface": "maculae",
+     "vi_surface": "vết"
+    }
+   ]
+  },
+  {
+   "id": "otoconia",
+   "term": "otoconia",
+   "pos": "noun",
+   "ipa": "/ˌoʊtoʊˈkoʊniə/",
+   "meaning_vi": "sỏi tai",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Tinh thể canxi carbonat trên màng sỏi tai.",
+   "morphology": [
+    {
+     "part": "oto-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "conia",
+     "type": "root",
+     "meaning_vi": "bụi"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s18",
+     "surface": "otoconia",
+     "vi_surface": "sỏi tai"
+    },
+    {
+     "sentence_id": "s19",
+     "surface": "otoconia",
+     "vi_surface": "sỏi tai"
+    },
+    {
+     "sentence_id": "s22",
+     "surface": "otoconia",
+     "vi_surface": "sỏi tai"
+    }
+   ]
+  }
+ ]
+}

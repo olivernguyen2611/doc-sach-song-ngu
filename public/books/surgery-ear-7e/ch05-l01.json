@@ -1,0 +1,1439 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch05",
+ "lesson_id": "ch05-l01",
+ "title_en": "Cochlear Anatomy",
+ "title_vi": "Giải phẫu ốc tai",
+ "specialty": "ent",
+ "source": {
+  "pages": "67-69"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "67"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s2"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s10",
+    "s11",
+    "s12",
+    "s13"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "page_marker",
+   "page": "68"
+  },
+  {
+   "id": "b8",
+   "type": "figure",
+   "image": "images/ch05-l01-fig1.webp",
+   "alt_vi": "Hình 5.1 Mặt cắt ngang ốc tai cho thấy liên quan giữa các khoang màng. Lưu ý cơ quan Corti nằm trên màng đáy trong thang",
+   "caption_sentence_ids": [
+    "s26"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "figure",
+   "image": "images/ch05-l01-fig2.webp",
+   "alt_vi": "Hình 5.2 Cơ quan Corti ở độ phóng đại lớn. Lưu ý liên quan giữa tế bào lông trong và tế bào lông ngoài",
+   "caption_sentence_ids": [
+    "s27",
+    "s28"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s29",
+    "s30",
+    "s31"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s32",
+    "s33",
+    "s34",
+    "s35"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "page_marker",
+   "page": "69"
+  },
+  {
+   "id": "b13",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s36"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44",
+    "s45"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s46",
+    "s47",
+    "s48",
+    "s49",
+    "s50",
+    "s51"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s52",
+    "s53",
+    "s54",
+    "s55",
+    "s56",
+    "s57",
+    "s58"
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s59",
+    "s60",
+    "s61",
+    "s62",
+    "s63",
+    "s64"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Cochlear Anatomy",
+   "vi": "Giải phẫu ốc tai"
+  },
+  {
+   "id": "s2",
+   "en": "Location and Labyrinth",
+   "vi": "Vị trí và mê nhĩ"
+  },
+  {
+   "id": "s3",
+   "en": "The mammalian inner ear containing the cochlea consists of contiguous spaces within the temporal bone that contains the otic capsule or bony labyrinth.",
+   "vi": "Tai trong của động vật có vú, chứa ốc tai, gồm các khoang liên tiếp nằm trong xương thái dương, bao gồm bao tai (otic capsule) hay mê nhĩ xương (bony labyrinth)."
+  },
+  {
+   "id": "s4",
+   "en": "The bone that comprises the otic capsule is touted as some of the hardest in the human body.",
+   "vi": "Xương tạo nên bao tai được xem là thuộc loại cứng nhất cơ thể người."
+  },
+  {
+   "id": "s5",
+   "en": "The inner ear serves important functions involving hearing and balance.",
+   "vi": "Tai trong đảm nhận những chức năng quan trọng liên quan đến nghe và thăng bằng."
+  },
+  {
+   "id": "s6",
+   "en": "Within the bony labyrinth lies a series of interconnected soft tissue ducts and spaces known as the membranous labyrinth (Fig. 5.1).",
+   "vi": "Bên trong mê nhĩ xương là một loạt ống và khoang mô mềm thông nhau, gọi là mê nhĩ màng (membranous labyrinth) (Hình 5.1)."
+  },
+  {
+   "id": "s7",
+   "en": "The term ‘canal’ is often reserved to describe structures within the bony labyrinth, while a ‘duct’ typically denotes membranous channels.",
+   "vi": "Thuật ngữ “ống” (canal) thường dùng để chỉ các cấu trúc trong mê nhĩ xương, còn “ống màng” (duct) thường chỉ các kênh màng."
+  },
+  {
+   "id": "s8",
+   "en": "The membranous labyrinth is divided into inferior (cochlear duct and saccule of the vestibule) and superior (utricle of the vestibule and three semicircular [horizontal, superior/anterior and posterior] canals with respective ampullae) divisions [1].",
+   "vi": "Mê nhĩ màng được chia thành phần dưới (ống ốc tai và cầu nang của tiền đình) và phần trên (soan nang của tiền đình và ba ống bán khuyên [ngang, trên/trước và sau] cùng các bóng tương ứng) [1]."
+  },
+  {
+   "id": "s9",
+   "en": "The organ of Corti (sensory organ of hearing) is housed within the cochlear duct [2–4].",
+   "vi": "Cơ quan Corti (cơ quan cảm giác thính giác) nằm trong ống ốc tai [2–4]."
+  },
+  {
+   "id": "s10",
+   "en": "Following conversion of extraneous sound energy into frank vibrations of the middle ear lateral ossicular chain (malleus and incus), the entry point of converted sound energy into vibrational stimulation of the inner ear occurs at the first inner ear window: the stapes-oval window interface overlying the inner ear vestibule.",
+   "vi": "Sau khi năng lượng âm từ bên ngoài được chuyển thành dao động thực sự của phần ngoài chuỗi xương con tai giữa (xương búa và xương đe), năng lượng âm đã chuyển đổi đi vào tai trong để kích thích dao động tại cửa sổ thứ nhất của tai trong: giao diện xương bàn đạp – cửa sổ bầu dục nằm trên tiền đình tai trong."
+  },
+  {
+   "id": "s11",
+   "en": "The height of the cochlea is approximately 5 mm with an overall length of 34 mm that spans 2 and ¾ turns [1].",
+   "vi": "Ốc tai cao khoảng 5 mm, dài tổng cộng 34 mm, cuộn 2¾ vòng [1]."
+  },
+  {
+   "id": "s12",
+   "en": "At the basal end of the cochlea, adjacent and within 2 mm of the oval window, is the second inner ear window, the round window niche, and round window membrane that opens to the middle ear.",
+   "vi": "Ở đầu đáy của ốc tai, cạnh và cách cửa sổ bầu dục trong vòng 2 mm, là cửa sổ thứ hai của tai trong: hốc cửa sổ tròn và màng cửa sổ tròn, mở vào tai giữa."
+  },
+  {
+   "id": "s13",
+   "en": "The two windows of the cochlea allow for effective propagation of a traveling wave of the inner ear fluids that ultimately stimulates hair cell activity across the length of the cochlea from the wider base (portion closest to the oval window) to the more narrowed apex (portion furthest from the oval window; Fig. 5.2).",
+   "vi": "Hai cửa sổ của ốc tai cho phép lan truyền hiệu quả sóng chạy (traveling wave) của dịch tai trong, rốt cuộc kích thích hoạt động của tế bào lông dọc chiều dài ốc tai, từ phần đáy rộng hơn (phần gần cửa sổ bầu dục nhất) đến phần đỉnh hẹp hơn (phần xa cửa sổ bầu dục nhất; Hình 5.2)."
+  },
+  {
+   "id": "s14",
+   "en": "The bony cochlea is coiled around a central axis point, the modiolus, that consists of thinned bone that allows for passage of auditory nerve fibers that coalesce from hair cell synapses into the auditory nerve that traverses the internal auditory meatus and canal to the brainstem [5, 6].",
+   "vi": "Ốc tai xương cuộn quanh một trục trung tâm là trụ ốc (modiolus), gồm xương mỏng cho phép các sợi thần kinh thính giác đi qua; các sợi này hội tụ từ synap của tế bào lông thành dây thần kinh thính giác, đi qua lỗ và ống tai trong tới thân não [5, 6]."
+  },
+  {
+   "id": "s15",
+   "en": "The modiolus typically points in an antero-lateral and inferior direction in an orientation not too dissimilar from the external auditory canal [1].",
+   "vi": "Trụ ốc thường hướng ra trước – ngoài và xuống dưới, theo một hướng không khác mấy so với ống tai ngoài [1]."
+  },
+  {
+   "id": "s16",
+   "en": "Extending from the modiolus, the central osseous spiral lamina partitions the cochlea into an upper <i>scala vestibuli</i> and lower <i>scala tympani</i>.",
+   "vi": "Xuất phát từ trụ ốc, mảnh xoắn xương (osseous spiral lamina) ở trung tâm chia ốc tai thành <i>thang tiền đình</i> (scala vestibuli) ở trên và <i>thang nhĩ</i> (scala tympani) ở dưới."
+  },
+  {
+   "id": "s17",
+   "en": "The two bony laminae and the osseous spiral lamina provide an attachment for a vital component of the membranous labyrinth known as the basilar membrane.",
+   "vi": "Hai mảnh xương và mảnh xoắn xương là chỗ bám cho một thành phần thiết yếu của mê nhĩ màng là màng đáy (basilar membrane)."
+  },
+  {
+   "id": "s18",
+   "en": "The organ of Corti sits on top of the basilar membrane, a structure that also helps constitute the membranous cochlear duct (third cochlear compartment known as the <i>scala media</i>) and provides the lower border of the membranous labyrinth (Fig. 5.1).",
+   "vi": "Cơ quan Corti nằm trên màng đáy, cấu trúc này cũng góp phần tạo nên ống ốc tai màng (khoang thứ ba của ốc tai, gọi là <i>thang giữa</i> – scala media) và tạo bờ dưới của mê nhĩ màng (Hình 5.1)."
+  },
+  {
+   "id": "s19",
+   "en": "Together, the organ of Corti and the associated basilar membrane are collectively referred to as the cochlear partition.",
+   "vi": "Cơ quan Corti và màng đáy đi kèm được gọi chung là vách ốc tai (cochlear partition)."
+  },
+  {
+   "id": "s20",
+   "en": "A second soft tissue boundary (Reissner’s membrane) extends across the width of the cochlear canal to define the vestibular border of the cochlear duct.",
+   "vi": "Một ranh giới mô mềm thứ hai (màng Reissner) trải ngang chiều rộng của ống ốc tai, tạo bờ phía tiền đình của ống ốc tai."
+  },
+  {
+   "id": "s21",
+   "en": "The <i>scala media</i>, retains the shape of the cochlea and contains many of the neural elements of hearing [7].",
+   "vi": "<i>Thang giữa</i> giữ hình dạng của ốc tai và chứa nhiều thành phần thần kinh của thính giác [7]."
+  },
+  {
+   "id": "s22",
+   "en": "Figure 5.1 shows a cross section of the membranous labyrinth that is bounded by Reissner’s membrane superiorly and the basilar membrane inferiorly.",
+   "vi": "Hình 5.1 trình bày mặt cắt ngang của mê nhĩ màng, giới hạn phía trên bởi màng Reissner và phía dưới bởi màng đáy."
+  },
+  {
+   "id": "s23",
+   "en": "It is bordered on the lateral side by the outer cochlear wall and the spiral ligament.",
+   "vi": "Phía ngoài, nó giáp với thành ngoài ốc tai và dây chằng xoắn."
+  },
+  {
+   "id": "s24",
+   "en": "The lateral wall of the membranous labyrinth is lined by the stria vascularis a vascularized structure that helps to maintain the metabolic environment within the endolymphatic fluid or endolymph within the <i>scala media</i> [8].",
+   "vi": "Thành ngoài của mê nhĩ màng được lót bởi vân mạch (stria vascularis), một cấu trúc giàu mạch máu giúp duy trì môi trường chuyển hóa trong dịch nội dịch (endolymph) của <i>thang giữa</i> [8]."
+  },
+  {
+   "id": "s25",
+   "en": "The <i>scala media</i> separates the <i>scala tympani</i> and <i>scala vestibuli</i> for most of the length of the cochlea as the compartments coil and converge at the narrowed apex known as the helicotrema [8].",
+   "vi": "<i>Thang giữa</i> ngăn cách <i>thang nhĩ</i> và <i>thang tiền đình</i> trên phần lớn chiều dài ốc tai, khi các khoang này cuộn lại và hội tụ ở đỉnh hẹp gọi là lỗ xoắn ốc (helicotrema) [8]."
+  },
+  {
+   "id": "s26",
+   "en": "<b>Fig. 5.1</b> Cross-section of the cochlea demonstrating the relationships of the",
+   "vi": "<b>Hình 5.1</b> Mặt cắt ngang ốc tai cho thấy liên quan giữa các khoang màng. Lưu ý cơ quan Corti nằm trên màng đáy trong thang giữa"
+  },
+  {
+   "id": "s27",
+   "en": "<b>Fig. 5.2</b> High magnification of the Organ of Corti.",
+   "vi": "<b>Hình 5.2</b> Cơ quan Corti ở độ phóng đại lớn."
+  },
+  {
+   "id": "s28",
+   "en": "Note the relationship of the Inner Hair cells to the Outer Hair cells",
+   "vi": "Lưu ý liên quan giữa tế bào lông trong và tế bào lông ngoài"
+  },
+  {
+   "id": "s29",
+   "en": "Anatomically, the spiral lamina and basilar membrane share an inverse relationship with the spiral lamina being wider at the base and narrowed at the apex, while the basilar membrane is typically more narrowed at the base and wider at the apex [8–10].",
+   "vi": "Về giải phẫu, mảnh xoắn và màng đáy có quan hệ nghịch: mảnh xoắn rộng ở đáy và hẹp ở đỉnh, còn màng đáy thường hẹp hơn ở đáy và rộng hơn ở đỉnh [8–10]."
+  },
+  {
+   "id": "s30",
+   "en": "This anatomic disparity is touted to contribute to the frequency specificity of basilar membrane motion.",
+   "vi": "Sự khác biệt giải phẫu này được cho là góp phần vào tính đặc hiệu tần số của chuyển động màng đáy."
+  },
+  {
+   "id": "s31",
+   "en": "Basilar membrane stiffness and thickness decreases from base to apex [11], while in a radial dimension, the basilar membrane is much stiffer than in the longitudinal direction [12].",
+   "vi": "Độ cứng và độ dày của màng đáy giảm dần từ đáy đến đỉnh [11], còn theo chiều xuyên tâm, màng đáy cứng hơn nhiều so với theo chiều dọc [12]."
+  },
+  {
+   "id": "s32",
+   "en": "When sound traverses the external ear canal and middle ear structures, it results in stapes vibrations at the oval window and fenestra vestibuli, which are then transmitted to the basilar membrane via the endolymphatic and perilymphatic fluids being displaced and propagated from cochlear base to apex across the basilar membrane.",
+   "vi": "Khi âm thanh đi qua ống tai ngoài và các cấu trúc tai giữa, nó gây dao động xương bàn đạp tại cửa sổ bầu dục (fenestra vestibuli), dao động này sau đó được truyền đến màng đáy nhờ dịch nội dịch và ngoại dịch bị dịch chuyển và lan truyền từ đáy đến đỉnh ốc tai dọc theo màng đáy."
+  },
+  {
+   "id": "s33",
+   "en": "The inner ear fluid wave travels across the <i>scala vestibuli</i> around the helicotrema and across the <i>scala tympani</i> to the round window.",
+   "vi": "Sóng dịch tai trong đi qua <i>thang tiền đình</i>, vòng qua lỗ xoắn ốc và qua <i>thang nhĩ</i> tới cửa sổ tròn."
+  },
+  {
+   "id": "s34",
+   "en": "A pressure gradient is created due to the fluid pressure in <i>scala vestibuli</i> being greater than that in the <i>scala tympani</i>, which causes the cochlear partition to vibrate.",
+   "vi": "Một gradient áp suất được tạo ra do áp suất dịch trong <i>thang tiền đình</i> lớn hơn trong <i>thang nhĩ</i>, làm vách ốc tai dao động."
+  },
+  {
+   "id": "s35",
+   "en": "Some perilymph fluid is eventually shunted between the basal turn of the <i>scala tym-pani</i> to the <i>scala media</i> of the jugular fossa and cerebrospinal fluid of the subarachnoid space via the cochlear aqueduct [13].",
+   "vi": "Một phần ngoại dịch rốt cuộc được dẫn lưu giữa vòng đáy của <i>thang nhĩ</i> tới <i>thang giữa</i> của hố tĩnh mạch cảnh và dịch não tủy của khoang dưới nhện qua cống ốc tai (cochlear aqueduct) [13]."
+  },
+  {
+   "id": "s36",
+   "en": "Organ of Corti and Inner Ear Fluids",
+   "vi": "Cơ quan Corti và dịch tai trong"
+  },
+  {
+   "id": "s37",
+   "en": "The organ of Corti is an epithelial-based structure that runs the length of the basilar membrane within the <i>scala media</i> [14].",
+   "vi": "Cơ quan Corti là một cấu trúc dạng biểu mô chạy dọc chiều dài màng đáy trong <i>thang giữa</i> [14]."
+  },
+  {
+   "id": "s38",
+   "en": "Located medially and seated on top of the osseous spiral lamina is the periosteal spiral limbus that attaches to Reissner’s membrane and helps to form the tectorial membrane; an acellular collagen-based gelatinous structure that lies over the inner (IHC) and outer hair cells (OHCs) [15].",
+   "vi": "Nằm ở phía trong, trên mảnh xoắn xương, là gờ xoắn (spiral limbus) màng xương, bám vào màng Reissner và góp phần tạo nên màng mái (tectorial membrane) – một cấu trúc dạng gel không tế bào, cấu tạo từ collagen, nằm trên các tế bào lông trong (IHC) và tế bào lông ngoài (OHC) [15]."
+  },
+  {
+   "id": "s39",
+   "en": "Two regions above the organ of Corti constitute the tympanic surface of the tectorial membrane (Fig. 5.2).",
+   "vi": "Hai vùng phía trên cơ quan Corti tạo nên mặt nhĩ của màng mái (Hình 5.2)."
+  },
+  {
+   "id": "s40",
+   "en": "Along the radial border of the tectorial membrane is Hardesty’s membrane that attaches directly to stereocilia of the OHCs [16–18], while the stereocilia of the IHCs are mostly untethered but may be contacted by a thickened region known as Hensen’s stripe [17, 18].",
+   "vi": "Dọc bờ xuyên tâm của màng mái là màng Hardesty, bám trực tiếp vào lông lập thể (stereocilia) của OHC [16–18], còn lông lập thể của IHC phần lớn không bị neo giữ nhưng có thể tiếp xúc với một vùng dày lên gọi là dải Hensen [17, 18]."
+  },
+  {
+   "id": "s41",
+   "en": "Basilar membrane displacement following mechanical forces in relation to the tectorial membrane results in mechano-transduction or shearing force between the stereocilia of the hair cells and the tectorial membrane.",
+   "vi": "Sự dịch chuyển của màng đáy dưới tác động của lực cơ học so với màng mái tạo ra quá trình chuyển đổi cơ – điện (mechano-transduction), hay lực cắt giữa lông lập thể của tế bào lông và màng mái."
+  },
+  {
+   "id": "s42",
+   "en": "This process leads to the generation of an electrical signal following resultant stereocilia deflection on the hair cells [19].",
+   "vi": "Quá trình này tạo ra tín hiệu điện sau khi lông lập thể trên tế bào lông bị lệch [19]."
+  },
+  {
+   "id": "s43",
+   "en": "The cochlea is quite sensitive since even the slightest displacement of the hair cells will provoke a neural response [20, 21].",
+   "vi": "Ốc tai khá nhạy, vì ngay cả dịch chuyển nhỏ nhất của tế bào lông cũng gây ra đáp ứng thần kinh [20, 21]."
+  },
+  {
+   "id": "s44",
+   "en": "The variability in function between IHC and OHCs reflects the nature and variety of the nerve fibers innervating each cell type [22].",
+   "vi": "Sự khác biệt về chức năng giữa IHC và OHC phản ánh bản chất và sự đa dạng của các sợi thần kinh chi phối mỗi loại tế bào [22]."
+  },
+  {
+   "id": "s45",
+   "en": "As a result, IHCs are involved primarily with sensory function [23], while the OHCs are traditionally involved with mechanical feedback [24, 25].",
+   "vi": "Do đó, IHC chủ yếu tham gia chức năng cảm giác [23], còn OHC theo truyền thống tham gia phản hồi cơ học [24, 25]."
+  },
+  {
+   "id": "s46",
+   "en": "The pillars of Corti, forming the tunnel of Corti, lie between the rows of IHCs and OHCs (Fig. 5.2).",
+   "vi": "Các trụ Corti, tạo nên đường hầm Corti, nằm giữa các hàng IHC và OHC (Hình 5.2)."
+  },
+  {
+   "id": "s47",
+   "en": "On the lateral side are three rows of OHCs that are anchored inferiorly by supporting Deiter’s cells that along with the superior aspects of OHCs form an interwoven matrix that supports the hair cells.",
+   "vi": "Ở phía ngoài là ba hàng OHC, được neo phía dưới bởi các tế bào nâng đỡ Deiters; các tế bào này cùng với phần trên của OHC tạo thành một khung đan xen nâng đỡ tế bào lông."
+  },
+  {
+   "id": "s48",
+   "en": "This matrix, or reticular lamina, also forms a protective barrier from endolymph in the <i>scala media</i>; a fluid and electrolyte composition that is toxic to hair cells [7].",
+   "vi": "Khung này, hay lá lưới (reticular lamina), còn tạo hàng rào bảo vệ khỏi nội dịch trong <i>thang giữa</i> – loại dịch có thành phần dịch và điện giải độc với tế bào lông [7]."
+  },
+  {
+   "id": "s49",
+   "en": "Within the organ of Corti, a row of flask-shaped IHCs extends along the axial border of the basilar membrane.",
+   "vi": "Trong cơ quan Corti, một hàng IHC hình bình cổ hẹp chạy dọc bờ trục của màng đáy."
+  },
+  {
+   "id": "s50",
+   "en": "Columnar OHCs occupy a more radial position and contribute to greater than 75% of the sensory cells within the cochlea [12].",
+   "vi": "Các OHC hình trụ chiếm vị trí xuyên tâm hơn và chiếm hơn 75% số tế bào cảm giác trong ốc tai [12]."
+  },
+  {
+   "id": "s51",
+   "en": "The IHC and OHCs not only differ in position and morphology but functionally IHCs are directly correlated with basilar membrane vibration velocity, while OHCs are correlated with basilar membrane displacement potentials [16, 23].",
+   "vi": "IHC và OHC không chỉ khác nhau về vị trí và hình thái mà về chức năng, IHC tương quan trực tiếp với vận tốc dao động của màng đáy, còn OHC tương quan với điện thế dịch chuyển của màng đáy [16, 23]."
+  },
+  {
+   "id": "s52",
+   "en": "The fluid configuration within the cochlea is critical to achieve an optimal basilar membrane traveling wave and resultant cellular depolarization leading to synaptic activity [26–28].",
+   "vi": "Cấu hình dịch trong ốc tai có vai trò then chốt để đạt được sóng chạy tối ưu trên màng đáy và sự khử cực tế bào sau đó dẫn tới hoạt động synap [26–28]."
+  },
+  {
+   "id": "s53",
+   "en": "Between the osseous and membranous labyrinth resides perilymphatic fluid or perilymph; a fluid concentration low in potassium and high in sodium that is like cerebrospinal fluid and blood serum.",
+   "vi": "Giữa mê nhĩ xương và mê nhĩ màng là dịch ngoại dịch (perilymph) – một loại dịch nồng độ kali thấp và natri cao, tương tự dịch não tủy và huyết thanh."
+  },
+  {
+   "id": "s54",
+   "en": "This fluid is found within the <i>scala vestibuli</i> and <i>scala tympani</i>.",
+   "vi": "Dịch này có trong <i>thang tiền đình</i> và <i>thang nhĩ</i>."
+  },
+  {
+   "id": "s55",
+   "en": "Within the <i>scala media</i> lies endolymphatic fluid or endolymph; a fluid with high potassium and low sodium typical of concentrations found in the intra-cellular compartments.",
+   "vi": "Trong <i>thang giữa</i> là dịch nội dịch (endolymph) – một loại dịch kali cao và natri thấp, giống nồng độ thường thấy ở khoang nội bào."
+  },
+  {
+   "id": "s56",
+   "en": "This concentration is maintained, in part, by the stria vascularis and the planum semilunatum (near cristae), dark vestibular cells and from the perilymph across the labyrinth membranes.",
+   "vi": "Nồng độ này được duy trì một phần bởi vân mạch và bán nguyệt phẳng (planum semilunatum, gần các mào), các tế bào tiền đình sẫm màu và từ ngoại dịch qua các màng mê nhĩ."
+  },
+  {
+   "id": "s57",
+   "en": "The longitudinal flow of endolymph is estimated to be quite slow (0.004–0.007 mm/min) as it runs from the stria vascularis to the <i>scala media</i> to the ductus reuniens and saccule and eventually to the endolymphatic sac.",
+   "vi": "Dòng chảy dọc của nội dịch được ước tính khá chậm (0,004–0,007 mm/phút), đi từ vân mạch tới <i>thang giữa</i>, tới ống nối (ductus reuniens) và cầu nang, rồi cuối cùng tới túi nội dịch."
+  },
+  {
+   "id": "s58",
+   "en": "The electrolyte composition of endolymph in the <i>scala media</i> that is maintained, in part, by the stria vascularis creates an endocochlear potential or an electrochemical gradient that is approximately +60 to +100 mV in relation to perilymph.",
+   "vi": "Thành phần điện giải của nội dịch trong <i>thang giữa</i>, được duy trì một phần bởi vân mạch, tạo ra điện thế nội ốc tai (endocochlear potential), hay gradient điện hóa, vào khoảng +60 đến +100 mV so với ngoại dịch."
+  },
+  {
+   "id": "s59",
+   "en": "The basilar membrane is tonotopically organized and anatomically the stiffness of the membrane decreases from the base to the apex as the width also increases across the length of the cochlea.",
+   "vi": "Màng đáy được tổ chức theo tần số (tonotopic), và về giải phẫu, độ cứng của màng giảm từ đáy đến đỉnh trong khi chiều rộng tăng dần dọc chiều dài ốc tai."
+  },
+  {
+   "id": "s60",
+   "en": "To achieve sound specific perception, the inner ear traveling wave of the basilar membrane vibrates optimally and with maximal amplitude at the frequency dependent location that is commensurate with the frequency of the presented sound [29, 30].",
+   "vi": "Để cảm nhận âm đặc hiệu, sóng chạy của màng đáy trong tai trong dao động tối ưu và với biên độ cực đại tại vị trí phụ thuộc tần số tương ứng với tần số của âm được phát [29, 30]."
+  },
+  {
+   "id": "s61",
+   "en": "Cochlear hair cell stimulation following basilar membrane displacement to a traveling wave stimulates adjacent nerve fibers that are organized according to frequencies that they are most sensitive to (Fig. 5.3).",
+   "vi": "Sự kích thích tế bào lông ốc tai sau khi màng đáy dịch chuyển theo sóng chạy sẽ kích thích các sợi thần kinh lân cận, vốn được tổ chức theo tần số mà chúng nhạy nhất (Hình 5.3)."
+  },
+  {
+   "id": "s62",
+   "en": "This tonotopic organization reveals lower frequencies travel further to the apex (apical turn) of the cochlea and high frequencies are retained at the base (basal turn).",
+   "vi": "Tổ chức theo tần số này cho thấy tần số thấp đi xa hơn tới đỉnh (vòng đỉnh) của ốc tai, còn tần số cao được ghi nhận ở đáy (vòng đáy)."
+  },
+  {
+   "id": "s63",
+   "en": "The anatomic organization and tonotopic arrangement of the inner ear allows for the parsing of complex sounds into narrow frequency bands (Fig. 5.3).",
+   "vi": "Tổ chức giải phẫu và sắp xếp theo tần số của tai trong cho phép tách âm phức hợp thành các dải tần hẹp (Hình 5.3)."
+  },
+  {
+   "id": "s64",
+   "en": "The resultant “characteristic” or “best” frequency is that frequency that a hair cell is most sensitive to at that location within the cochlea.",
+   "vi": "Tần số “đặc trưng” hay tần số “tối ưu” là tần số mà một tế bào lông nhạy nhất tại vị trí đó trong ốc tai."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "labyrinth",
+   "term": "labyrinth",
+   "pos": "noun",
+   "ipa": "/ˈlæbərɪnθ/",
+   "meaning_vi": "mê nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Tai trong, gồm ốc tai và hệ tiền đình.",
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "Labyrinth",
+     "vi_surface": "mê nhĩ"
+    },
+    {
+     "sentence_id": "s3",
+     "surface": "labyrinth",
+     "vi_surface": "mê nhĩ"
+    },
+    {
+     "sentence_id": "s6",
+     "surface": "labyrinth",
+     "vi_surface": "mê nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "cochlea",
+   "term": "cochlea",
+   "pos": "noun",
+   "ipa": "/ˈkoʊkliə/",
+   "meaning_vi": "ốc tai",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần tai trong hình xoắn ốc, chứa cơ quan thính giác.",
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    },
+    {
+     "sentence_id": "s11",
+     "surface": "cochlea",
+     "vi_surface": "Ốc tai"
+    },
+    {
+     "sentence_id": "s12",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "otic-capsule",
+   "term": "otic capsule",
+   "pos": "noun phrase",
+   "ipa": "/ˈoʊtɪk ˈkæpsəl/",
+   "meaning_vi": "bao tai",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "ot-",
+     "type": "root",
+     "meaning_vi": "tai"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "otic capsule",
+     "vi_surface": "bao tai"
+    },
+    {
+     "sentence_id": "s4",
+     "surface": "otic capsule",
+     "vi_surface": "bao tai"
+    }
+   ]
+  },
+  {
+   "id": "temporal-bone",
+   "term": "temporal bone",
+   "pos": "noun phrase",
+   "ipa": "/ˈtɛmpərəl boʊn/",
+   "meaning_vi": "xương thái dương",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Xương ở hai bên nền sọ, chứa tai giữa và tai trong.",
+   "morphology": [
+    {
+     "part": "tempor-",
+     "type": "root",
+     "meaning_vi": "thái dương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    }
+   ]
+  },
+  {
+   "id": "membranous-labyrinth",
+   "term": "membranous labyrinth",
+   "pos": "noun phrase",
+   "ipa": "/ˈmɛmbrənəs ˈlæbərɪnθ/",
+   "meaning_vi": "mê nhĩ màng",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "membranous labyrinth",
+     "vi_surface": "mê nhĩ màng"
+    },
+    {
+     "sentence_id": "s8",
+     "surface": "membranous labyrinth",
+     "vi_surface": "Mê nhĩ màng"
+    },
+    {
+     "sentence_id": "s17",
+     "surface": "membranous labyrinth",
+     "vi_surface": "mê nhĩ màng"
+    }
+   ]
+  },
+  {
+   "id": "vestibule",
+   "term": "vestibule",
+   "pos": "noun",
+   "ipa": "/ˈvɛstɪbjuːl/",
+   "meaning_vi": "tiền đình",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "vestibule",
+     "vi_surface": "tiền đình"
+    },
+    {
+     "sentence_id": "s10",
+     "surface": "vestibule",
+     "vi_surface": "tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "saccule",
+   "term": "saccule",
+   "pos": "noun",
+   "ipa": "/ˈsækjuːl/",
+   "meaning_vi": "cầu nang",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "sacc-",
+     "type": "root",
+     "meaning_vi": "túi"
+    },
+    {
+     "part": "-ule",
+     "type": "suffix",
+     "meaning_vi": "nhỏ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "saccule",
+     "vi_surface": "cầu nang"
+    },
+    {
+     "sentence_id": "s57",
+     "surface": "saccule",
+     "vi_surface": "cầu nang"
+    }
+   ]
+  },
+  {
+   "id": "utricle",
+   "term": "utricle",
+   "pos": "noun",
+   "ipa": "/ˈjuːtrɪkəl/",
+   "meaning_vi": "soan nang",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "utricle",
+     "vi_surface": "soan nang"
+    }
+   ]
+  },
+  {
+   "id": "organ-of-corti",
+   "term": "organ of Corti",
+   "pos": "noun phrase",
+   "ipa": "/ˈɔːrɡən əv ˈkɔːrti/",
+   "meaning_vi": "cơ quan Corti",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Cơ quan cảm thụ âm nằm trên màng đáy.",
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "organ of Corti",
+     "vi_surface": "Cơ quan Corti"
+    },
+    {
+     "sentence_id": "s18",
+     "surface": "organ of Corti",
+     "vi_surface": "Cơ quan Corti"
+    },
+    {
+     "sentence_id": "s19",
+     "surface": "organ of Corti",
+     "vi_surface": "Cơ quan Corti"
+    }
+   ]
+  },
+  {
+   "id": "ossicular-chain",
+   "term": "ossicular chain",
+   "pos": "noun phrase",
+   "ipa": "/ɑˈsɪkjələr tʃeɪn/",
+   "meaning_vi": "chuỗi xương con",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s10",
+     "surface": "ossicular chain",
+     "vi_surface": "chuỗi xương con"
+    }
+   ]
+  },
+  {
+   "id": "malleus",
+   "term": "malleus",
+   "pos": "noun",
+   "ipa": "/ˈmæliəs/",
+   "meaning_vi": "xương búa",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s10",
+     "surface": "malleus",
+     "vi_surface": "xương búa"
+    }
+   ]
+  },
+  {
+   "id": "incus",
+   "term": "incus",
+   "pos": "noun",
+   "ipa": "/ˈɪŋkəs/",
+   "meaning_vi": "xương đe",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s10",
+     "surface": "incus",
+     "vi_surface": "xương đe"
+    }
+   ]
+  },
+  {
+   "id": "oval-window",
+   "term": "oval window",
+   "pos": "noun phrase",
+   "ipa": "/ˈoʊvəl ˈwɪndoʊ/",
+   "meaning_vi": "cửa sổ bầu dục",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Lỗ ở tiền đình được đế xương bàn đạp đậy kín.",
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "oval window",
+     "vi_surface": "cửa sổ bầu dục"
+    },
+    {
+     "sentence_id": "s13",
+     "surface": "oval window",
+     "vi_surface": "cửa sổ bầu dục"
+    },
+    {
+     "sentence_id": "s32",
+     "surface": "oval window",
+     "vi_surface": "cửa sổ bầu dục"
+    }
+   ]
+  },
+  {
+   "id": "round-window-membrane",
+   "term": "round window membrane",
+   "pos": "noun phrase",
+   "ipa": "/raʊnd ˈwɪndoʊ ˈmɛmbreɪn/",
+   "meaning_vi": "màng cửa sổ tròn",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Màng ngăn hòm nhĩ với thang nhĩ, đường thuốc thấm vào tai trong.",
+   "abbreviation": "RWM",
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "round window membrane",
+     "vi_surface": "màng cửa sổ tròn"
+    }
+   ]
+  },
+  {
+   "id": "round-window-niche",
+   "term": "round window niche",
+   "pos": "noun phrase",
+   "ipa": "/raʊnd ˈwɪndoʊ niːʃ/",
+   "meaning_vi": "hốc cửa sổ tròn",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Hốc xương che trước màng cửa sổ tròn.",
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "round window niche",
+     "vi_surface": "hốc cửa sổ tròn"
+    }
+   ]
+  },
+  {
+   "id": "hair-cell",
+   "term": "hair cell",
+   "pos": "noun phrase",
+   "ipa": "/hɛər sɛl/",
+   "meaning_vi": "tế bào lông",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Tế bào cảm giác chuyển dao động cơ học thành tín hiệu điện.",
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "hair cell",
+     "vi_surface": "tế bào lông"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "hair cell",
+     "vi_surface": "tế bào lông"
+    },
+    {
+     "sentence_id": "s28",
+     "surface": "Hair cells",
+     "vi_surface": "tế bào lông"
+    }
+   ]
+  },
+  {
+   "id": "traveling-wave",
+   "term": "traveling wave",
+   "pos": "noun phrase",
+   "ipa": "/ˈtrævəlɪŋ weɪv/",
+   "meaning_vi": "sóng chạy",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Sóng lan dọc màng đáy, đạt đỉnh ở vị trí tương ứng tần số.",
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "traveling wave",
+     "vi_surface": "sóng chạy"
+    },
+    {
+     "sentence_id": "s52",
+     "surface": "traveling wave",
+     "vi_surface": "sóng chạy"
+    },
+    {
+     "sentence_id": "s60",
+     "surface": "traveling wave",
+     "vi_surface": "sóng chạy"
+    }
+   ]
+  },
+  {
+   "id": "modiolus",
+   "term": "modiolus",
+   "pos": "noun",
+   "ipa": "/moʊˈdaɪələs/",
+   "meaning_vi": "trụ ốc",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Trục xương xốp trung tâm của ốc tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s14",
+     "surface": "modiolus",
+     "vi_surface": "trụ ốc"
+    },
+    {
+     "sentence_id": "s15",
+     "surface": "modiolus",
+     "vi_surface": "Trụ ốc"
+    },
+    {
+     "sentence_id": "s16",
+     "surface": "modiolus",
+     "vi_surface": "trụ ốc"
+    }
+   ]
+  },
+  {
+   "id": "internal-auditory-meatus",
+   "term": "internal auditory meatus",
+   "pos": "noun phrase",
+   "ipa": "/ɪnˈtɜːrnəl ˈɔːdɪtɔːri miˈeɪtəs/",
+   "meaning_vi": "ống tai trong",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s14",
+     "surface": "internal auditory meatus",
+     "vi_surface": "ống tai trong"
+    }
+   ]
+  },
+  {
+   "id": "external-auditory-canal",
+   "term": "external auditory canal",
+   "pos": "noun phrase",
+   "ipa": "/ɪkˈstɜːrnəl ˈɔːdɪtɔːri kəˈnæl/",
+   "meaning_vi": "ống tai ngoài",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "EAC",
+   "occurrences": [
+    {
+     "sentence_id": "s15",
+     "surface": "external auditory canal",
+     "vi_surface": "ống tai ngoài"
+    }
+   ]
+  },
+  {
+   "id": "scala-vestibuli",
+   "term": "scala vestibuli",
+   "pos": "noun phrase",
+   "ipa": "/ˈskeɪlə vɛˈstɪbjʊlaɪ/",
+   "meaning_vi": "thang tiền đình",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Ngăn trên của ốc tai, chứa ngoại dịch, nối cửa sổ bầu dục.",
+   "occurrences": [
+    {
+     "sentence_id": "s16",
+     "surface": "scala vestibuli",
+     "vi_surface": "thang tiền đình"
+    },
+    {
+     "sentence_id": "s25",
+     "surface": "scala vestibuli",
+     "vi_surface": "thang tiền đình"
+    },
+    {
+     "sentence_id": "s33",
+     "surface": "scala vestibuli",
+     "vi_surface": "thang tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "scala-tympani",
+   "term": "scala tympani",
+   "pos": "noun phrase",
+   "ipa": "/ˈskeɪlə ˈtɪmpənaɪ/",
+   "meaning_vi": "thang nhĩ",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Ngăn dưới của ốc tai, chứa ngoại dịch, kết thúc ở cửa sổ tròn.",
+   "occurrences": [
+    {
+     "sentence_id": "s16",
+     "surface": "scala tympani",
+     "vi_surface": "thang nhĩ"
+    },
+    {
+     "sentence_id": "s25",
+     "surface": "scala tympani",
+     "vi_surface": "thang nhĩ"
+    },
+    {
+     "sentence_id": "s33",
+     "surface": "scala tympani",
+     "vi_surface": "thang nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "basilar-membrane",
+   "term": "basilar membrane",
+   "pos": "noun phrase",
+   "ipa": "/ˈbæsɪlər ˈmɛmbreɪn/",
+   "meaning_vi": "màng đáy",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Màng mang cơ quan Corti, dao động theo tần số âm.",
+   "occurrences": [
+    {
+     "sentence_id": "s17",
+     "surface": "basilar membrane",
+     "vi_surface": "màng đáy"
+    },
+    {
+     "sentence_id": "s18",
+     "surface": "basilar membrane",
+     "vi_surface": "màng đáy"
+    },
+    {
+     "sentence_id": "s19",
+     "surface": "basilar membrane",
+     "vi_surface": "màng đáy"
+    }
+   ]
+  },
+  {
+   "id": "scala-media",
+   "term": "scala media",
+   "pos": "noun phrase",
+   "ipa": "/ˈskeɪlə ˈmiːdiə/",
+   "meaning_vi": "thang giữa",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Ống ốc tai chứa nội dịch và cơ quan Corti.",
+   "occurrences": [
+    {
+     "sentence_id": "s18",
+     "surface": "scala media",
+     "vi_surface": "thang giữa"
+    },
+    {
+     "sentence_id": "s21",
+     "surface": "scala media",
+     "vi_surface": "Thang giữa"
+    },
+    {
+     "sentence_id": "s24",
+     "surface": "scala media",
+     "vi_surface": "thang giữa"
+    }
+   ]
+  },
+  {
+   "id": "endolymph",
+   "term": "endolymph",
+   "pos": "noun",
+   "ipa": "/ˈɛndoʊlɪmf/",
+   "meaning_vi": "nội dịch",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Dịch giàu kali trong mê nhĩ màng.",
+   "morphology": [
+    {
+     "part": "endo-",
+     "type": "prefix",
+     "meaning_vi": "trong"
+    },
+    {
+     "part": "lymph",
+     "type": "root",
+     "meaning_vi": "dịch"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s24",
+     "surface": "endolymph",
+     "vi_surface": "nội dịch"
+    },
+    {
+     "sentence_id": "s48",
+     "surface": "endolymph",
+     "vi_surface": "nội dịch"
+    },
+    {
+     "sentence_id": "s55",
+     "surface": "endolymph",
+     "vi_surface": "nội dịch"
+    }
+   ]
+  },
+  {
+   "id": "stria-vascularis",
+   "term": "stria vascularis",
+   "pos": "noun phrase",
+   "ipa": "/ˈstraɪə ˌvæskjʊˈlɛərɪs/",
+   "meaning_vi": "vân mạch",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Biểu mô nhiều mạch ở thành ngoài ống ốc tai, tạo nội dịch.",
+   "morphology": [
+    {
+     "part": "vascul-",
+     "type": "root",
+     "meaning_vi": "mạch"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s24",
+     "surface": "stria vascularis",
+     "vi_surface": "vân mạch"
+    },
+    {
+     "sentence_id": "s56",
+     "surface": "stria vascularis",
+     "vi_surface": "vân mạch"
+    },
+    {
+     "sentence_id": "s57",
+     "surface": "stria vascularis",
+     "vi_surface": "vân mạch"
+    }
+   ]
+  },
+  {
+   "id": "helicotrema",
+   "term": "helicotrema",
+   "pos": "noun",
+   "ipa": "/ˌhɛlɪkoʊˈtriːmə/",
+   "meaning_vi": "lỗ xoắn ốc",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Chỗ thang tiền đình thông với thang nhĩ ở đỉnh ốc tai.",
+   "morphology": [
+    {
+     "part": "helic-",
+     "type": "root",
+     "meaning_vi": "xoắn"
+    },
+    {
+     "part": "trema",
+     "type": "root",
+     "meaning_vi": "lỗ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s25",
+     "surface": "helicotrema",
+     "vi_surface": "lỗ xoắn ốc"
+    },
+    {
+     "sentence_id": "s33",
+     "surface": "helicotrema",
+     "vi_surface": "lỗ xoắn ốc"
+    }
+   ]
+  },
+  {
+   "id": "stiffness",
+   "term": "stiffness",
+   "pos": "noun",
+   "ipa": "/ˈstɪfnəs/",
+   "meaning_vi": "độ cứng",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Tính chống biến dạng; chi phối đáp ứng ở tần số thấp.",
+   "occurrences": [
+    {
+     "sentence_id": "s31",
+     "surface": "stiffness",
+     "vi_surface": "Độ cứng"
+    },
+    {
+     "sentence_id": "s59",
+     "surface": "stiffness",
+     "vi_surface": "độ cứng"
+    }
+   ]
+  },
+  {
+   "id": "stapes",
+   "term": "stapes",
+   "pos": "noun",
+   "ipa": "/ˈsteɪpiːz/",
+   "meaning_vi": "xương bàn đạp",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s32",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    }
+   ]
+  },
+  {
+   "id": "perilymph",
+   "term": "perilymph",
+   "pos": "noun",
+   "ipa": "/ˈpɛrɪlɪmf/",
+   "meaning_vi": "ngoại dịch",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Dịch giàu natri bao quanh mê nhĩ màng.",
+   "morphology": [
+    {
+     "part": "peri-",
+     "type": "prefix",
+     "meaning_vi": "quanh"
+    },
+    {
+     "part": "lymph",
+     "type": "root",
+     "meaning_vi": "dịch"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s35",
+     "surface": "perilymph",
+     "vi_surface": "ngoại dịch"
+    },
+    {
+     "sentence_id": "s53",
+     "surface": "perilymph",
+     "vi_surface": "ngoại dịch"
+    },
+    {
+     "sentence_id": "s56",
+     "surface": "perilymph",
+     "vi_surface": "ngoại dịch"
+    }
+   ]
+  },
+  {
+   "id": "cochlear-aqueduct",
+   "term": "cochlear aqueduct",
+   "pos": "noun phrase",
+   "ipa": "/ˈkɒkliər ˈækwɪdʌkt/",
+   "meaning_vi": "cống ốc tai",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Ống nối khoang ngoại dịch ốc tai với khoang dưới nhện.",
+   "occurrences": [
+    {
+     "sentence_id": "s35",
+     "surface": "cochlear aqueduct",
+     "vi_surface": "cống ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "tectorial-membrane",
+   "term": "tectorial membrane",
+   "pos": "noun phrase",
+   "ipa": "/tɛkˈtɔːriəl ˈmɛmbreɪn/",
+   "meaning_vi": "màng mái",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Màng phủ lên các tế bào lông của cơ quan Corti.",
+   "morphology": [
+    {
+     "part": "tect-",
+     "type": "root",
+     "meaning_vi": "mái"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s38",
+     "surface": "tectorial membrane",
+     "vi_surface": "màng mái"
+    },
+    {
+     "sentence_id": "s39",
+     "surface": "tectorial membrane",
+     "vi_surface": "màng mái"
+    },
+    {
+     "sentence_id": "s40",
+     "surface": "tectorial membrane",
+     "vi_surface": "màng mái"
+    }
+   ]
+  },
+  {
+   "id": "stereocilia",
+   "term": "stereocilia",
+   "pos": "noun",
+   "ipa": "/ˌstɛrioʊˈsɪliə/",
+   "meaning_vi": "lông lập thể",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Bó lông cứng trên đỉnh tế bào lông.",
+   "morphology": [
+    {
+     "part": "stereo-",
+     "type": "prefix",
+     "meaning_vi": "khối"
+    },
+    {
+     "part": "cilia",
+     "type": "root",
+     "meaning_vi": "lông"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s40",
+     "surface": "stereocilia",
+     "vi_surface": "lông lập thể"
+    },
+    {
+     "sentence_id": "s41",
+     "surface": "stereocilia",
+     "vi_surface": "lông lập thể"
+    },
+    {
+     "sentence_id": "s42",
+     "surface": "stereocilia",
+     "vi_surface": "lông lập thể"
+    }
+   ]
+  },
+  {
+   "id": "crista",
+   "term": "crista",
+   "pos": "noun",
+   "ipa": "/ˈkrɪstə/",
+   "meaning_vi": "mào bóng",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Gờ cảm giác trong bóng ống bán khuyên.",
+   "occurrences": [
+    {
+     "sentence_id": "s56",
+     "surface": "cristae",
+     "vi_surface": "mào"
+    }
+   ]
+  },
+  {
+   "id": "endolymphatic-sac",
+   "term": "endolymphatic sac",
+   "pos": "noun phrase",
+   "ipa": "/ˌɛndoʊlɪmˈfætɪk sæk/",
+   "meaning_vi": "túi nội dịch",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "endo-",
+     "type": "prefix",
+     "meaning_vi": "trong"
+    },
+    {
+     "part": "lymph",
+     "type": "root",
+     "meaning_vi": "dịch"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s57",
+     "surface": "endolymphatic sac",
+     "vi_surface": "túi nội dịch"
+    }
+   ]
+  },
+  {
+   "id": "endocochlear-potential",
+   "term": "endocochlear potential",
+   "pos": "noun phrase",
+   "ipa": "/ˌɛndoʊˈkɒkliər pəˈtɛnʃəl/",
+   "meaning_vi": "điện thế nội ốc tai",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Điện thế dương khoảng +80 mV của nội dịch ốc tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s58",
+     "surface": "endocochlear potential",
+     "vi_surface": "điện thế nội ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "tonotopic",
+   "term": "tonotopic",
+   "pos": "adjective",
+   "ipa": "/ˌtoʊnəˈtɒpɪk/",
+   "meaning_vi": "tổ chức theo tần số",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Mỗi vị trí đáp ứng một tần số riêng.",
+   "morphology": [
+    {
+     "part": "tono-",
+     "type": "root",
+     "meaning_vi": "âm"
+    },
+    {
+     "part": "top-",
+     "type": "root",
+     "meaning_vi": "vị trí"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s62",
+     "surface": "tonotopic",
+     "vi_surface": "Tổ chức theo tần số"
+    },
+    {
+     "sentence_id": "s63",
+     "surface": "tonotopic"
+    }
+   ]
+  }
+ ]
+}

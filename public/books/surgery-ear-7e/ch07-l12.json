@@ -1,0 +1,1668 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch07",
+ "lesson_id": "ch07-l12",
+ "title_en": "MRI-Induced Vertigo",
+ "title_vi": "Chóng mặt do MRI",
+ "specialty": "ent",
+ "source": {
+  "pages": "111-113"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "111"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s10"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s21"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s30"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "page_marker",
+   "page": "112"
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44",
+    "s45",
+    "s46",
+    "s47",
+    "s48",
+    "s49"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "page_marker",
+   "page": "113"
+  },
+  {
+   "id": "b13",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s50"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s51",
+    "s52"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s53"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "references",
+   "items": [
+    {
+     "sentence_ids": [
+      "s54"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s55"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s56"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s57"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s58"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s59"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s60"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s61"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s62"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s63"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s64"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s65"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s66"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s67"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s68"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s69"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s70"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s71"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s72"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s73"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s74"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s75"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s76"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s77"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s78"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s79"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s80"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s81"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s82"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s83"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s84"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s85"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s86"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s87"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s88"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s89"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s90"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s91"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s92"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s93"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s94"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s95"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s96"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s97"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s98"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s99"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s100"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s101"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s102"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s103"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s104"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s105"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s106"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s107"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s108"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s109"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s110"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s111"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s112"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s113"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s114"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s115"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s116"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s117"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s118"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s119"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s120"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s121"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s122"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s123"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s124"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s125"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s126"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s127"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s128"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s129"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s130"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s131"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s132"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s133"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s134"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s135"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s136"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s137"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s138"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s139"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s140"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s141"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s142"
+     ]
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "MRI-Induced Vertigo",
+   "vi": "Chóng mặt do MRI"
+  },
+  {
+   "id": "s2",
+   "en": "People working around strong magnetic fields like those in magnetic resonance imaging (MRI) machines often report transient sensations of vertigo.",
+   "vi": "Người làm việc gần từ trường mạnh như máy chụp cộng hưởng từ (MRI) thường kể cảm giác chóng mặt thoáng qua."
+  },
+  {
+   "id": "s3",
+   "en": "Since the vertigo or sense of rotation is transient, these experiences were thought to be the result of head movements through a magnetic field.",
+   "vi": "Vì chóng mặt hay cảm giác xoay chỉ thoáng qua, các trải nghiệm này từng được cho là do cử động đầu qua từ trường."
+  },
+  {
+   "id": "s4",
+   "en": "It turns out, however, if you look at a subject’s eyes when they are lying still in the MRI and are not fixating (i.e., in darkness), they have constant horizontal nystagmus the entire time they are in a magnetic field of at least 1.5 T [83].",
+   "vi": "Tuy nhiên, hóa ra nếu quan sát mắt người đang nằm yên trong máy MRI và không nhìn cố định (tức là trong bóng tối), họ có rung giật nhãn cầu ngang liên tục suốt thời gian ở trong từ trường từ 1,5 T trở lên [83]."
+  },
+  {
+   "id": "s5",
+   "en": "This occurs regardless of whether any MR images are being obtained.",
+   "vi": "Điều này xảy ra bất kể có đang chụp ảnh MR hay không."
+  },
+  {
+   "id": "s6",
+   "en": "This magnetic vestibular stimulation is the result of interactions between strong static magnetic fields and the constant flow of ions through inner ear endolymph that sustains the resting discharge.",
+   "vi": "Kích thích tiền đình do từ trường này là kết quả của tương tác giữa từ trường tĩnh mạnh và dòng ion liên tục qua nội dịch tai trong duy trì phóng điện nghỉ."
+  },
+  {
+   "id": "s7",
+   "en": "The interaction creates a constant force called a Lorentz force that presses on the cupula of the semicircular canals [75] (Fig. 7.20b).",
+   "vi": "Tương tác tạo ra một lực không đổi gọi là lực Lorentz đè lên vòm của ống bán khuyên [75] (Hình 7.20b)."
+  },
+  {
+   "id": "s8",
+   "en": "The Lorentz force causes a constant displacement of the cupula of the semicircular canals, creating an effect similar to constant acceleration [82].",
+   "vi": "Lực Lorentz gây dịch chuyển liên tục vòm ống bán khuyên, tạo tác động tương tự gia tốc không đổi [82]."
+  },
+  {
+   "id": "s9",
+   "en": "The effect scales with magnetic field strength, but is not harmful, except for inducing transient dizziness and nausea.",
+   "vi": "Tác động tăng theo cường độ từ trường, nhưng không gây hại, ngoài việc gây chóng mặt và buồn nôn thoáng qua."
+  },
+  {
+   "id": "s10",
+   "en": "Acrophobia",
+   "vi": "Chứng sợ độ cao"
+  },
+  {
+   "id": "s11",
+   "en": "Acrophobia or fear of heights spans a spectrum from a formal diagnosis of acrophobia, which affects approximately 5% of the population [23], to visual height intolerance, which occurs in about one-third of people [45].",
+   "vi": "Chứng sợ độ cao (acrophobia) trải dài theo một phổ từ chẩn đoán chính thức chứng sợ độ cao, ảnh hưởng khoảng 5% dân số [23], đến không dung nạp độ cao thị giác, gặp ở khoảng một phần ba số người [45]."
+  },
+  {
+   "id": "s12",
+   "en": "We learned that standing balance relies on a combination of vision, proprioception, and vestibular signals.",
+   "vi": "Ta đã biết thăng bằng khi đứng dựa vào sự kết hợp của thị giác, cảm giác bản thể và tín hiệu tiền đình."
+  },
+  {
+   "id": "s13",
+   "en": "Nearly all people develop unstable posture at heights.",
+   "vi": "Gần như mọi người đều có tư thế không ổn định khi ở trên cao."
+  },
+  {
+   "id": "s14",
+   "en": "The greater the height (capping at approximately 20 m), the less visual feedback people have available for maintaining posture, and the more they rely on vestibular and proprioceptive cues.",
+   "vi": "Độ cao càng lớn (tối đa khoảng 20 m), người ta càng có ít phản hồi thị giác để duy trì tư thế và càng dựa nhiều hơn vào tín hiệu tiền đình và cảm giác bản thể."
+  },
+  {
+   "id": "s15",
+   "en": "As a result, body sway increases during standing [85].",
+   "vi": "Kết quả là lắc lư cơ thể tăng khi đứng [85]."
+  },
+  {
+   "id": "s16",
+   "en": "Body position has a significant impact on a subject’s perception of height intolerance, such that lying on one’s stomach and looking over an edge reduces symptoms (Fig. 7.20c).",
+   "vi": "Tư thế cơ thể ảnh hưởng đáng kể đến cảm nhận không dung nạp độ cao, sao cho nằm sấp nhìn qua mép làm giảm triệu chứng (Hình 7.20c)."
+  },
+  {
+   "id": "s17",
+   "en": "This suggests that body sway at heights due to limited sensory cues promotes anxiety and enhances the experience of height intolerance.",
+   "vi": "Điều này gợi ý rằng lắc lư cơ thể ở trên cao do tín hiệu cảm giác hạn chế thúc đẩy lo âu và làm tăng trải nghiệm không dung nạp độ cao."
+  },
+  {
+   "id": "s18",
+   "en": "Some with visual height intolerance, however, continue to place greater weight on visual cues.",
+   "vi": "Tuy nhiên, một số người không dung nạp độ cao thị giác vẫn tiếp tục dựa nhiều hơn vào tín hiệu thị giác."
+  },
+  {
+   "id": "s19",
+   "en": "Patients with acrophobia, for instance, keep their gaze fixed on the horizon, widen their gait, and stiffen their muscles, leading to increased sway [13].",
+   "vi": "Chẳng hạn, bệnh nhân sợ độ cao giữ ánh nhìn cố định vào đường chân trời, dạng rộng chân và gồng cứng cơ, dẫn tới tăng lắc lư [13]."
+  },
+  {
+   "id": "s20",
+   "en": "This increased reliance that our brain places on vestibular and proprioceptive cues for maintaining balance at heights is also a good reason why patients with vestibular disorders should avoid heights.",
+   "vi": "Sự phụ thuộc tăng lên của não vào tín hiệu tiền đình và cảm giác bản thể để giữ thăng bằng trên cao cũng là lý do chính đáng để bệnh nhân rối loạn tiền đình nên tránh độ cao."
+  },
+  {
+   "id": "s21",
+   "en": "Amusement Rides",
+   "vi": "Trò chơi cảm giác mạnh"
+  },
+  {
+   "id": "s22",
+   "en": "As kids, we often enjoy spinning in circles and experiencing the after effects (and observing others experiencing them).",
+   "vi": "Khi còn nhỏ, chúng ta thường thích xoay vòng và trải nghiệm những hậu quả sau đó (và xem người khác trải nghiệm)."
+  },
+  {
+   "id": "s23",
+   "en": "If a child spins for a prolonged period in one direction and then quickly stops, they experience a strong sense of rotation and disrupted gait.",
+   "vi": "Nếu một đứa trẻ xoay lâu theo một chiều rồi dừng nhanh, trẻ sẽ có cảm giác xoay mạnh và dáng đi rối loạn."
+  },
+  {
+   "id": "s24",
+   "en": "The reason for this feeling is that, when we rotate at constant angular velocity, the cupula eventually resumes a stationary position.",
+   "vi": "Lý do của cảm giác này là khi ta xoay với vận tốc góc không đổi, vòm cuối cùng trở về vị trí đứng yên."
+  },
+  {
+   "id": "s25",
+   "en": "As described above, the semicircular canals detect angular acceleration, and at constant angular velocity, acceleration is zero, so eventually the cupula returns to its original position.",
+   "vi": "Như đã mô tả, ống bán khuyên phát hiện gia tốc góc, và ở vận tốc góc không đổi gia tốc bằng không, nên cuối cùng vòm trở về vị trí ban đầu."
+  },
+  {
+   "id": "s26",
+   "en": "Abruptly stopping causes a temporary deflection of the cupula in the other direction.",
+   "vi": "Dừng đột ngột gây lệch tạm thời vòm theo chiều ngược lại."
+  },
+  {
+   "id": "s27",
+   "en": "This induces a feeling that we are rotating in a direction opposite the one in which we were spinning, and our gait is disrupted as vestibulospinal tracts try to compensate for the vestibular asymmetry.",
+   "vi": "Điều này tạo cảm giác ta đang xoay theo chiều ngược với chiều vừa xoay, và dáng đi rối loạn khi các bó tiền đình – tủy cố bù cho sự bất đối xứng tiền đình."
+  },
+  {
+   "id": "s28",
+   "en": "This forms the basis of the vestibular contribution to feelings that we experience after amusement rides and playground equipment, as well as rotational chair testing, in which we can observe the decay of nystagmus in response to a step in constant angular velocity.",
+   "vi": "Đây là cơ sở của phần đóng góp tiền đình vào những cảm giác ta trải qua sau trò chơi cảm giác mạnh và thiết bị sân chơi, cũng như nghiệm pháp ghế xoay, trong đó ta có thể quan sát sự tắt dần rung giật nhãn cầu đáp ứng với một bước vận tốc góc không đổi."
+  },
+  {
+   "id": "s29",
+   "en": "Rotational chair testing will be discussed further in Chap. 13.",
+   "vi": "Nghiệm pháp ghế xoay sẽ được bàn thêm ở Chương 13."
+  },
+  {
+   "id": "s30",
+   "en": "Space Exploration",
+   "vi": "Thám hiểm không gian"
+  },
+  {
+   "id": "s31",
+   "en": "While not a common encounter for the practicing otologist, people exposed to microgravity environments will become increasingly prevalent as commercial space exploration expands.",
+   "vi": "Dù không thường gặp trong thực hành của nhà tai học, những người tiếp xúc với môi trường vi trọng lực sẽ ngày càng nhiều khi thám hiểm không gian thương mại mở rộng."
+  },
+  {
+   "id": "s32",
+   "en": "The unique environments of microgravity pose problems for humans who have evolved to navigate a world with fixed gravity [51].",
+   "vi": "Môi trường vi trọng lực đặc thù gây khó khăn cho con người vốn tiến hóa để định hướng trong một thế giới có trọng lực cố định [51]."
+  },
+  {
+   "id": "s33",
+   "en": "When astronauts leave the gravity of Earth and enter an environment of weightlessness, their otoconia organs no longer have a net gravitational vector.",
+   "vi": "Khi phi hành gia rời trọng lực Trái Đất và vào môi trường không trọng lượng, các cơ quan sỏi tai của họ không còn véc-tơ trọng lực chung."
+  },
+  {
+   "id": "s34",
+   "en": "As a result, astronauts can become disoriented and develop motion sickness or strange illusions of tilting or inversion (i.e., being upside down).",
+   "vi": "Do đó, phi hành gia có thể mất định hướng và bị say hoặc có ảo giác lạ về nghiêng hay lộn ngược (tức là đầu chúc xuống)."
+  },
+  {
+   "id": "s35",
+   "en": "They also lose the ability to detect a static head tilt, as their otoconial organs now can only detect translation (Fig. 7.20d).",
+   "vi": "Họ cũng mất khả năng phát hiện nghiêng đầu tĩnh, vì cơ quan sỏi tai giờ chỉ phát hiện được tịnh tiến (Hình 7.20d)."
+  },
+  {
+   "id": "s36",
+   "en": "This impairs a person’s ability to determine upright and causes them to become especially dependent on visual cues.",
+   "vi": "Điều này làm suy giảm khả năng xác định phương thẳng đứng và khiến họ đặc biệt phụ thuộc vào tín hiệu thị giác."
+  },
+  {
+   "id": "s37",
+   "en": "Fortunately, the brain can adapt to these changes; nevertheless, transitions among environments with different gravity can induce dizziness and motion sickness.",
+   "vi": "May mắn là não có thể thích nghi với các thay đổi này; tuy nhiên, chuyển tiếp giữa các môi trường có trọng lực khác nhau có thể gây chóng mặt và say."
+  },
+  {
+   "id": "s38",
+   "en": "<b>Fig. 7.20</b> (<b>a</b>) Mechanism of positional alcohol nystagmus depends on relative density of the endolymph and cupula.",
+   "vi": "<b>Hình 7.20</b> ( <b>a</b> ) Cơ chế rung giật nhãn cầu tư thế do rượu phụ thuộc tỉ trọng tương đối của nội dịch và vòm."
+  },
+  {
+   "id": "s39",
+   "en": "Lower density alcohol (EtOH) first perfuses the cupula due to vascular supply and slowly equilibrates with the endolymph space (middle panel) before becoming more concentrated in the endolymph as the alcohol is absorbed.",
+   "vi": "Rượu (EtOH) tỉ trọng thấp hơn trước tiên ngấm vào vòm qua nguồn cấp máu và từ từ cân bằng với khoang nội dịch (khung giữa) trước khi trở nên đậm đặc hơn trong nội dịch khi rượu được hấp thu."
+  },
+  {
+   "id": "s40",
+   "en": "Whenever there is a density difference between the cupula and endolymph, the cupula becomes displaced with head position [34].",
+   "vi": "Bất cứ khi nào có chênh lệch tỉ trọng giữa vòm và nội dịch, vòm bị dịch chuyển theo tư thế đầu [34]."
+  },
+  {
+   "id": "s41",
+   "en": "(<b>b</b>) Magnetic vestibular stimulation occurs due to the interactions between the ionic currents entering the hair cells (<i>j</i>) and the static magnetic field of an MRI (<i>B</i>).",
+   "vi": "( <b>b</b> ) Kích thích tiền đình do từ trường xảy ra do tương tác giữa các dòng ion đi vào tế bào lông ( <i>j</i> ) và từ trường tĩnh của máy MRI ( <i>B</i> )."
+  },
+  {
+   "id": "s42",
+   "en": "This creates a Lorentz force (<i>F</i>) that displaces the cupula and induces nystagmus and vertigo [82].",
+   "vi": "Điều này tạo ra lực Lorentz ( <i>F</i> ) làm dịch chuyển vòm và gây rung giật nhãn cầu và chóng mặt [82]."
+  },
+  {
+   "id": "s43",
+   "en": "The direction of the force is represented by the right-hand rule.",
+   "vi": "Chiều của lực được biểu diễn theo quy tắc bàn tay phải."
+  },
+  {
+   "id": "s44",
+   "en": "(<b>c</b>) The intensity of subjective height vertigo peaks at approximately 20 m and is dependent on body position.",
+   "vi": "( <b>c</b> ) Cường độ chóng mặt chủ quan do độ cao đạt đỉnh ở khoảng 20 m và phụ thuộc tư thế cơ thể."
+  },
+  {
+   "id": "s45",
+   "en": "Upright stance is least stable and induces greatest subjective height vertigo [12].",
+   "vi": "Tư thế đứng thẳng kém ổn định nhất và gây chóng mặt chủ quan do độ cao nhiều nhất [12]."
+  },
+  {
+   "id": "s46",
+   "en": "(<b>d</b>) In low gravity environments like space, there is no net gravitational vector.",
+   "vi": "( <b>d</b> ) Trong môi trường trọng lực thấp như không gian, không có véc-tơ trọng lực chung."
+  },
+  {
+   "id": "s47",
+   "en": "The otoconial organs function similar to on Earth, but in this environment an astronaut’s ability to detect head tilt makes them more visually dependent.",
+   "vi": "Cơ quan sỏi tai hoạt động tương tự như trên Trái Đất, nhưng trong môi trường này khả năng phát hiện nghiêng đầu của phi hành gia khiến họ phụ thuộc nhiều hơn vào thị giác."
+  },
+  {
+   "id": "s48",
+   "en": "(©Bryan Ward.",
+   "vi": "(©Bryan Ward."
+  },
+  {
+   "id": "s49",
+   "en": "Used with permission)",
+   "vi": "Used with permission)"
+  },
+  {
+   "id": "s50",
+   "en": "Conclusion",
+   "vi": "Kết luận"
+  },
+  {
+   "id": "s51",
+   "en": "The vestibular system allows head acceleration to be sensed, processed, and accommodated.",
+   "vi": "Hệ tiền đình cho phép gia tốc của đầu được cảm nhận, xử lý và thích ứng."
+  },
+  {
+   "id": "s52",
+   "en": "It is a critical part of human physiology, without which, motion intolerance would result.",
+   "vi": "Nó là một phần thiết yếu của sinh lý con người; thiếu nó, con người sẽ không dung nạp được chuyển động. # ---- nhãn trong hình (raster + tách tay) ----"
+  },
+  {
+   "id": "s53",
+   "en": "References",
+   "vi": "Tài liệu tham khảo"
+  },
+  {
+   "id": "s54",
+   "en": "Abel LA, Parker L, Daroff RB, Dell’Osso LF. End-point nystagmus. Invest Ophthalmol Vis Sci. 1978;17(6):539–44.",
+   "vi": "Abel LA, Parker L, Daroff RB, Dell’Osso LF. End-point nystagmus. Invest Ophthalmol Vis Sci. 1978;17(6):539–44.",
+   "no_translate": true
+  },
+  {
+   "id": "s55",
+   "en": "Agrawal Y, Carey JP, Hoffman HJ, Sklare DA, Schubert MC. The modified romberg balance test: normative data in U.S. adults. Otol Neurotol. 2011;32(8):1309–11.",
+   "vi": "Agrawal Y, Carey JP, Hoffman HJ, Sklare DA, Schubert MC. The modified romberg balance test: normative data in U.S. adults. Otol Neurotol. 2011;32(8):1309–11.",
+   "no_translate": true
+  },
+  {
+   "id": "s56",
+   "en": "Angelaki DE, McHenry MQ, Dickman JD, Newlands SD, Hess BJ. Computation of inertial motion: neural strategies to resolve ambiguous otolith information. J Neurosci Off J Soc Neurosci. 1999;19(1):316–27.",
+   "vi": "Angelaki DE, McHenry MQ, Dickman JD, Newlands SD, Hess BJ. Computation of inertial motion: neural strategies to resolve ambiguous otolith information. J Neurosci Off J Soc Neurosci. 1999;19(1):316–27.",
+   "no_translate": true
+  },
+  {
+   "id": "s57",
+   "en": "Angelaki DE, Yakusheva TA. How vestibular neurons solve the tilt/ translation ambiguity. Comparison of brainstem, cerebellum, and thalamus. Ann N Y Acad Sci. 2009;1164(May):19–28.",
+   "vi": "Angelaki DE, Yakusheva TA. How vestibular neurons solve the tilt/ translation ambiguity. Comparison of brainstem, cerebellum, and thalamus. Ann N Y Acad Sci. 2009;1164(May):19–28.",
+   "no_translate": true
+  },
+  {
+   "id": "s58",
+   "en": "Anniko M. The aging vestibular hair cell. Am J Otolaryngol. 1983;4(3):151–60.",
+   "vi": "Anniko M. The aging vestibular hair cell. Am J Otolaryngol. 1983;4(3):151–60.",
+   "no_translate": true
+  },
+  {
+   "id": "s59",
+   "en": "Aoki M, Sakaida Y, Tanaka K, Mizuta K, Ito Y. Evidence for vestibular dysfunction in orthostatic hypotension. Exp Brain Res. 2012;217(2):251–9.",
+   "vi": "Aoki M, Sakaida Y, Tanaka K, Mizuta K, Ito Y. Evidence for vestibular dysfunction in orthostatic hypotension. Exp Brain Res. 2012;217(2):251–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s60",
+   "en": "Arnold DB, Robinson DA. The oculomotor integrator: testing of a neural network model. Exp Brain Res. 1997;113(1):57–74.",
+   "vi": "Arnold DB, Robinson DA. The oculomotor integrator: testing of a neural network model. Exp Brain Res. 1997;113(1):57–74.",
+   "no_translate": true
+  },
+  {
+   "id": "s61",
+   "en": "Bagger-Sjöbäck D, Takumida M. Geometrical Array of the vestibular sensory hair bundle. Acta Otolaryngol. 1988;106(5–6):393–403.",
+   "vi": "Bagger-Sjöbäck D, Takumida M. Geometrical Array of the vestibular sensory hair bundle. Acta Otolaryngol. 1988;106(5–6):393–403.",
+   "no_translate": true
+  },
+  {
+   "id": "s62",
+   "en": "Bhattacharyya N, Gubbels SP, Schwartz SR, Edlow JA, El-Kashlan H, Fife T, Holmberg JM, et al. Clinical practice guideline: benign paroxysmal positional vertigo (update). Otolaryngol Head Neck Surg. 2017;156(3_suppl):S1–47.",
+   "vi": "Bhattacharyya N, Gubbels SP, Schwartz SR, Edlow JA, El-Kashlan H, Fife T, Holmberg JM, et al. Clinical practice guideline: benign paroxysmal positional vertigo (update). Otolaryngol Head Neck Surg. 2017;156(3_suppl):S1–47.",
+   "no_translate": true
+  },
+  {
+   "id": "s63",
+   "en": "Bisdorff A, Von Brevern M, Lempert T, Newman-Toker DE. First consensus document of the committee for the classification of vestibular disorders of the B Arany society. J Vestib Res. 2009;19:1–13.",
+   "vi": "Bisdorff A, Von Brevern M, Lempert T, Newman-Toker DE. First consensus document of the committee for the classification of vestibular disorders of the B Arany society. J Vestib Res. 2009;19:1–13.",
+   "no_translate": true
+  },
+  {
+   "id": "s64",
+   "en": "Brandt T. Positional and positioning vertigo and nystagmus. J Neurol Sci. 1990;95(1):3–28.",
+   "vi": "Brandt T. Positional and positioning vertigo and nystagmus. J Neurol Sci. 1990;95(1):3–28.",
+   "no_translate": true
+  },
+  {
+   "id": "s65",
+   "en": "Brandt T, Arnold F, Bles W, Kapteyn TS. The mechanism of physiological height vertigo. I. Theoretical approach and psychophysics. Acta Otolaryngol. 1980;89(5–6):513–23.",
+   "vi": "Brandt T, Arnold F, Bles W, Kapteyn TS. The mechanism of physiological height vertigo. I. Theoretical approach and psychophysics. Acta Otolaryngol. 1980;89(5–6):513–23.",
+   "no_translate": true
+  },
+  {
+   "id": "s66",
+   "en": "Brandt T, Kugler G, Schniepp R, Wuehr M, Huppert D. Acrophobia impairs visual exploration and balance during standing and walking. Ann N Y Acad Sci. 2015;1343(April):37–48.",
+   "vi": "Brandt T, Kugler G, Schniepp R, Wuehr M, Huppert D. Acrophobia impairs visual exploration and balance during standing and walking. Ann N Y Acad Sci. 2015;1343(April):37–48.",
+   "no_translate": true
+  },
+  {
+   "id": "s67",
+   "en": "Brodal A, Pompeiano O, Walberg F, Andkhson PJ, Peble TL, Carpenter MB. The vestibular nuclei and their connections, anatomy and functional correlations. J Neuropathol Exp Neurol. 1964;23(2):345–6. http://insights.ovid.com/jnenneuropathology-experimental-neurology/jnexn/1964/04/000/ vestibular-nuclei-connections-anatomy-functional/14/00005072.",
+   "vi": "Brodal A, Pompeiano O, Walberg F, Andkhson PJ, Peble TL, Carpenter MB. The vestibular nuclei and their connections, anatomy and functional correlations. J Neuropathol Exp Neurol. 1964;23(2):345–6. http://insights.ovid.com/jnenneuropathology-experimental-neurology/jnexn/1964/04/000/ vestibular-nuclei-connections-anatomy-functional/14/00005072.",
+   "no_translate": true
+  },
+  {
+   "id": "s68",
+   "en": "Burr DC, Ross J. Contrast sensitivity at high velocities. Vis Res. 1982;22(4):479–84.",
+   "vi": "Burr DC, Ross J. Contrast sensitivity at high velocities. Vis Res. 1982;22(4):479–84.",
+   "no_translate": true
+  },
+  {
+   "id": "s69",
+   "en": "Cannon SC, Robinson DA. Loss of the neural integrator of the oculomotor system from brain stem lesions in monkey. J Neurophysiol. 1987;57(5):1383–409.",
+   "vi": "Cannon SC, Robinson DA. Loss of the neural integrator of the oculomotor system from brain stem lesions in monkey. J Neurophysiol. 1987;57(5):1383–409.",
+   "no_translate": true
+  },
+  {
+   "id": "s70",
+   "en": "Carl JR, Gellman RS. Human smooth pursuit: stimulus-dependent responses. J Neurophysiol. 1987;57(5):1446–63.",
+   "vi": "Carl JR, Gellman RS. Human smooth pursuit: stimulus-dependent responses. J Neurophysiol. 1987;57(5):1446–63.",
+   "no_translate": true
+  },
+  {
+   "id": "s71",
+   "en": "Casselbrant ML, Villardo RJM, Mandel EM. Balance and otitis media with effusion. Int J Audiol. 2008;47(9):584–9.",
+   "vi": "Casselbrant ML, Villardo RJM, Mandel EM. Balance and otitis media with effusion. Int J Audiol. 2008;47(9):584–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s72",
+   "en": "Cha Y-H, Kane MJ, Baloh RW. Familial clustering of migraine, episodic vertigo, and ménière’s disease. Otol Neurotol. 2008;29(1):93–6.",
+   "vi": "Cha Y-H, Kane MJ, Baloh RW. Familial clustering of migraine, episodic vertigo, and ménière’s disease. Otol Neurotol. 2008;29(1):93–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s73",
+   "en": "Collewijn H, Smeets JB. Early components of the human Vestibuloocular response to head rotation: latency and gain. J Neurophysiol. 2000;84(1):376–89.",
+   "vi": "Collewijn H, Smeets JB. Early components of the human Vestibuloocular response to head rotation: latency and gain. J Neurophysiol. 2000;84(1):376–89.",
+   "no_translate": true
+  },
+  {
+   "id": "s74",
+   "en": "Cremer PD, Halmagyi GM, Aw ST, Curthoys IS, McGarvie LA, Todd MJ, Black RA, Hannigan IP. Semicircular canal plane head impulses detect absent function of individual semicircular canals. Brain. 1998;121(Pt 4):699–716.",
+   "vi": "Cremer PD, Halmagyi GM, Aw ST, Curthoys IS, McGarvie LA, Todd MJ, Black RA, Hannigan IP. Semicircular canal plane head impulses detect absent function of individual semicircular canals. Brain. 1998;121(Pt 4):699–716.",
+   "no_translate": true
+  },
+  {
+   "id": "s75",
+   "en": "Santina D, Charles C, Potyagaylo V, Migliaccio AA, Minor LB, Carey JP. Orientation of human Semicircular canals measured by three-dimensional multiplanar CT reconstruction. J Assoc Res Otolaryngol. 2005;6(3):191–206.",
+   "vi": "Santina D, Charles C, Potyagaylo V, Migliaccio AA, Minor LB, Carey JP. Orientation of human Semicircular canals measured by three-dimensional multiplanar CT reconstruction. J Assoc Res Otolaryngol. 2005;6(3):191–206.",
+   "no_translate": true
+  },
+  {
+   "id": "s76",
+   "en": "Depla MFIA, ten Have ML, van Balkom AJLM, de Graaf R. Specific fears and phobias in the general population: results from The Netherlands mental health survey and incidence study (NEMESIS). Soc Psychiatry Psychiatr Epidemiol. 2008;43(3):200–8.",
+   "vi": "Depla MFIA, ten Have ML, van Balkom AJLM, de Graaf R. Specific fears and phobias in the general population: results from The Netherlands mental health survey and incidence study (NEMESIS). Soc Psychiatry Psychiatr Epidemiol. 2008;43(3):200–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s77",
+   "en": "Ewald JR. Physiologische Untersuchungen ueber das Endorgan des Nervus Octavus. J.F. Bergmann; 1892.",
+   "vi": "Ewald JR. Physiologische Untersuchungen ueber das Endorgan des Nervus Octavus. J.F. Bergmann; 1892.",
+   "no_translate": true
+  },
+  {
+   "id": "s78",
+   "en": "Fenton MB, Bell GP. Recognition of species of insectivorous bats by their echolocation calls. J Mammal. 1981;62(2):233–43.",
+   "vi": "Fenton MB, Bell GP. Recognition of species of insectivorous bats by their echolocation calls. J Mammal. 1981;62(2):233–43.",
+   "no_translate": true
+  },
+  {
+   "id": "s79",
+   "en": "Fernández C, Baird RA, Goldberg JM. The vestibular nerve of the chinchilla. I. Peripheral innervation patterns in the horizontal and superior Semicircular canals. J Neurophysiol. 1988;60(1):167–81.",
+   "vi": "Fernández C, Baird RA, Goldberg JM. The vestibular nerve of the chinchilla. I. Peripheral innervation patterns in the horizontal and superior Semicircular canals. J Neurophysiol. 1988;60(1):167–81.",
+   "no_translate": true
+  },
+  {
+   "id": "s80",
+   "en": "Fernandez C, Goldberg JM. Physiology of peripheral neurons innervating Semicircular canals of the squirrel monkey. II. Response to sinusoidal stimulation and dynamics of peripheral vestibular system. J Neurophysiol. 1971;34(4):661–75.",
+   "vi": "Fernandez C, Goldberg JM. Physiology of peripheral neurons innervating Semicircular canals of the squirrel monkey. II. Response to sinusoidal stimulation and dynamics of peripheral vestibular system. J Neurophysiol. 1971;34(4):661–75.",
+   "no_translate": true
+  },
+  {
+   "id": "s81",
+   "en": "Fernández C, Goldberg JM, Baird RA. The vestibular nerve of the chinchilla. III. Peripheral innervation patterns in the utricular macula. J Neurophysiol. 1990;63(4):767–80.",
+   "vi": "Fernández C, Goldberg JM, Baird RA. The vestibular nerve of the chinchilla. III. Peripheral innervation patterns in the utricular macula. J Neurophysiol. 1990;63(4):767–80.",
+   "no_translate": true
+  },
+  {
+   "id": "s82",
+   "en": "Fetter M, Zee DS, Koenig E, Dichgans J. Head-shaking nystagmus during vestibular compensation in humans and rhesus monkeys. Acta Otolaryngol. 1990;110(3–4):175–81.",
+   "vi": "Fetter M, Zee DS, Koenig E, Dichgans J. Head-shaking nystagmus during vestibular compensation in humans and rhesus monkeys. Acta Otolaryngol. 1990;110(3–4):175–81.",
+   "no_translate": true
+  },
+  {
+   "id": "s83",
+   "en": "Flourens P. Recherches expérimentales sur les propriétés et les fonctions du système nerveux dans les animaux vertébrés. Balliere; 1842.",
+   "vi": "Flourens P. Recherches expérimentales sur les propriétés et les fonctions du système nerveux dans les animaux vertébrés. Balliere; 1842.",
+   "no_translate": true
+  },
+  {
+   "id": "s84",
+   "en": "Friedland DR, Tarima S, Erbe C, Miles A. Development of a statistical model for the prediction of common vestibular diagnoses. JAMA Otolaryngol Head Neck Surg. 2016;142(4):351–6.",
+   "vi": "Friedland DR, Tarima S, Erbe C, Miles A. Development of a statistical model for the prediction of common vestibular diagnoses. JAMA Otolaryngol Head Neck Surg. 2016;142(4):351–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s85",
+   "en": "Fukuda T. The stepping test: two phases of the labyrinthine reflex. Acta Otolaryngol. 1959;50(2):95–108.",
+   "vi": "Fukuda T. The stepping test: two phases of the labyrinthine reflex. Acta Otolaryngol. 1959;50(2):95–108.",
+   "no_translate": true
+  },
+  {
+   "id": "s86",
+   "en": "Gazquez I, Lopez-Escamez JA. Genetics of recurrent vertigo and vestibular disorders. Curr Genomics. 2011;12(6):443–50.",
+   "vi": "Gazquez I, Lopez-Escamez JA. Genetics of recurrent vertigo and vestibular disorders. Curr Genomics. 2011;12(6):443–50.",
+   "no_translate": true
+  },
+  {
+   "id": "s87",
+   "en": "Goldberg JM, Wilson VJ, Cullen KE, Angelaki DE, Broussard DM, Büttner-Ennever JA, Fukushima K, Minor LB. The vestibular system in everyday life. In: The vestibular system: a sixth sense. New York: Oxford Academic; 2012a. p. 2–20.",
+   "vi": "Goldberg JM, Wilson VJ, Cullen KE, Angelaki DE, Broussard DM, Büttner-Ennever JA, Fukushima K, Minor LB. The vestibular system in everyday life. In: The vestibular system: a sixth sense. New York: Oxford Academic; 2012a. p. 2–20.",
+   "no_translate": true
+  },
+  {
+   "id": "s88",
+   "en": "Goldberg JM, Wilson VJ, Cullen KE, Angelaki DE, Broussard DM, Büttner-Ennever JA, Fukushima K, Minor LB. The vestibulospinal system and postural control. In: The vestibular system. New York: Oxford University Press; 2012b.",
+   "vi": "Goldberg JM, Wilson VJ, Cullen KE, Angelaki DE, Broussard DM, Büttner-Ennever JA, Fukushima K, Minor LB. The vestibulospinal system and postural control. In: The vestibular system. New York: Oxford University Press; 2012b.",
+   "no_translate": true
+  },
+  {
+   "id": "s89",
+   "en": "Guldin WO, Grüsser O-J. Is there a vestibular cortex? Trends Neurosci. 1998;21(6):254–9.",
+   "vi": "Guldin WO, Grüsser O-J. Is there a vestibular cortex? Trends Neurosci. 1998;21(6):254–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s90",
+   "en": "Hallgren E, Migeotte P-F, Kornilova L, Delière Q, Fransen E, Glukhikh D, Moore ST, et al. Dysfunctional vestibular system causes a blood pressure drop in astronauts returning from space. Sci Rep. 2015;5(December):17627.",
+   "vi": "Hallgren E, Migeotte P-F, Kornilova L, Delière Q, Fransen E, Glukhikh D, Moore ST, et al. Dysfunctional vestibular system causes a blood pressure drop in astronauts returning from space. Sci Rep. 2015;5(December):17627.",
+   "no_translate": true
+  },
+  {
+   "id": "s91",
+   "en": "Halmagyi GM, Cremer PD. Assessment and treatment of dizziness. J Neurol Neurosurg Psychiatry. 2000;68(2):129–34.",
+   "vi": "Halmagyi GM, Cremer PD. Assessment and treatment of dizziness. J Neurol Neurosurg Psychiatry. 2000;68(2):129–34.",
+   "no_translate": true
+  },
+  {
+   "id": "s92",
+   "en": "Halmagyi GM, Curthoys IS, Cremer PD, Henderson CJ, Todd MJ, Staples MJ, D’Cruz DM. The human horizontal Vestibuloocular reflex in response to high-acceleration stimulation before and after unilateral vestibular neurectomy. Exp Brain Res. 1990;81(3):479–90.",
+   "vi": "Halmagyi GM, Curthoys IS, Cremer PD, Henderson CJ, Todd MJ, Staples MJ, D’Cruz DM. The human horizontal Vestibuloocular reflex in response to high-acceleration stimulation before and after unilateral vestibular neurectomy. Exp Brain Res. 1990;81(3):479–90.",
+   "no_translate": true
+  },
+  {
+   "id": "s93",
+   "en": "Hobhouse E. Aural Vertigo. Lancet. 1924;203(5251):821–2.",
+   "vi": "Hobhouse E. Aural Vertigo. Lancet. 1924;203(5251):821–2.",
+   "no_translate": true
+  },
+  {
+   "id": "s94",
+   "en": "Holstein GR, Martinelli GP, Wearne S, Cohen B. Ultrastructure of vestibular commissural neurons related to velocity storage in the monkey. Neuroscience. 1999;93(1):155–70.",
+   "vi": "Holstein GR, Martinelli GP, Wearne S, Cohen B. Ultrastructure of vestibular commissural neurons related to velocity storage in the monkey. Neuroscience. 1999;93(1):155–70.",
+   "no_translate": true
+  },
+  {
+   "id": "s95",
+   "en": "Honaker JA, Boismier TE, Shepard NP, Shepard NT. Fukuda stepping test: sensitivity and specificity. J Am Acad Audiol. 2009;20(5):311–4. quiz 335.",
+   "vi": "Honaker JA, Boismier TE, Shepard NP, Shepard NT. Fukuda stepping test: sensitivity and specificity. J Am Acad Audiol. 2009;20(5):311–4. quiz 335.",
+   "no_translate": true
+  },
+  {
+   "id": "s96",
+   "en": "Humphriss RL, Baguley DM, Moffat DA. Head-shaking nystagmus in patients with a vestibular schwannoma. Clin Otolaryngol Allied Sci. 2003;28(6):514–9.",
+   "vi": "Humphriss RL, Baguley DM, Moffat DA. Head-shaking nystagmus in patients with a vestibular schwannoma. Clin Otolaryngol Allied Sci. 2003;28(6):514–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s97",
+   "en": "Huppert D, Benson J, Brandt T. A historical view of motion sickness-A plague at sea and on land, also with military impact. Front Neurol. 2017;8(April):114.",
+   "vi": "Huppert D, Benson J, Brandt T. A historical view of motion sickness-A plague at sea and on land, also with military impact. Front Neurol. 2017;8(April):114.",
+   "no_translate": true
+  },
+  {
+   "id": "s98",
+   "en": "Huppert D, Grill E, Brandt T. Down on heights? One in three has visual height intolerance. J Neurol. 2013;260(2):597–604.",
+   "vi": "Huppert D, Grill E, Brandt T. Down on heights? One in three has visual height intolerance. J Neurol. 2013;260(2):597–604.",
+   "no_translate": true
+  },
+  {
+   "id": "s99",
+   "en": "Ishikawa K, Edo M, Yokomizo M, Terada N, Okamoto Y, Togawa K. Analysis of gait in patients with peripheral vestibular disorders. ORL J Otorhinolaryngol Relat Spec. 1994;56(6):325–30.",
+   "vi": "Ishikawa K, Edo M, Yokomizo M, Terada N, Okamoto Y, Togawa K. Analysis of gait in patients with peripheral vestibular disorders. ORL J Otorhinolaryngol Relat Spec. 1994;56(6):325–30.",
+   "no_translate": true
+  },
+  {
+   "id": "s100",
+   "en": "Jamali M, Chacron MJ, Cullen KE. Self-motion evokes precise spike timing in the primate vestibular system. Nat Commun. 2016;7(October):13229.",
+   "vi": "Jamali M, Chacron MJ, Cullen KE. Self-motion evokes precise spike timing in the primate vestibular system. Nat Commun. 2016;7(October):13229.",
+   "no_translate": true
+  },
+  {
+   "id": "s101",
+   "en": "James W. The sense of dizziness in deaf-mutes. Am Ann Deaf Dumb. 1882;28(2):102–17.",
+   "vi": "James W. The sense of dizziness in deaf-mutes. Am Ann Deaf Dumb. 1882;28(2):102–17.",
+   "no_translate": true
+  },
+  {
+   "id": "s102",
+   "en": "Kachar B, Parakkal M, Fex J. Structural basis for mechanical transduction in the frog vestibular sensory apparatus: I. The otolithic membrane. Hear Res. 1990;45(3):179–90.",
+   "vi": "Kachar B, Parakkal M, Fex J. Structural basis for mechanical transduction in the frog vestibular sensory apparatus: I. The otolithic membrane. Hear Res. 1990;45(3):179–90.",
+   "no_translate": true
+  },
+  {
+   "id": "s103",
+   "en": "Kachar B, Parakkal M, Kurc M, Zhao Y, Gillespie PG. Highresolution structure of hair-cell tip links. Proc Natl Acad Sci USA. 2000;97(24):13336–41.",
+   "vi": "Kachar B, Parakkal M, Kurc M, Zhao Y, Gillespie PG. Highresolution structure of hair-cell tip links. Proc Natl Acad Sci USA. 2000;97(24):13336–41.",
+   "no_translate": true
+  },
+  {
+   "id": "s104",
+   "en": "Karmali F, Shelhamer M. Neurovestibular considerations for suborbital space flight: a framework for future investigation. J Vestib Res. 2010;20(1):31–43.",
+   "vi": "Karmali F, Shelhamer M. Neurovestibular considerations for suborbital space flight: a framework for future investigation. J Vestib Res. 2010;20(1):31–43.",
+   "no_translate": true
+  },
+  {
+   "id": "s105",
+   "en": "Kim J-S, Zee DS. Benign paroxysmal positional vertigo. New Engl J Med. 2014;370(12):1138–47.",
+   "vi": "Kim J-S, Zee DS. Benign paroxysmal positional vertigo. New Engl J Med. 2014;370(12):1138–47.",
+   "no_translate": true
+  },
+  {
+   "id": "s106",
+   "en": "King S, Wang J, Priesol AJ, Lewis RF. Central integration of canal and otolith signals is abnormal in vestibular migraine. Front Neurol. 2014;5(November):233.",
+   "vi": "King S, Wang J, Priesol AJ, Lewis RF. Central integration of canal and otolith signals is abnormal in vestibular migraine. Front Neurol. 2014;5(November):233.",
+   "no_translate": true
+  },
+  {
+   "id": "s107",
+   "en": "Leigh RJ, Robinson DA, Zee DS. A hypothetical explanation for periodic alternating nystagmus: instability in the optokineticvestibular system. Ann N Y Acad Sci. 1981;374:619–35.",
+   "vi": "Leigh RJ, Robinson DA, Zee DS. A hypothetical explanation for periodic alternating nystagmus: instability in the optokineticvestibular system. Ann N Y Acad Sci. 1981;374:619–35.",
+   "no_translate": true
+  },
+  {
+   "id": "s108",
+   "en": "Leigh RJ, Zee DS. The neurology of eye movements. Oxford University Press; 2015.",
+   "vi": "Leigh RJ, Zee DS. The neurology of eye movements. Oxford University Press; 2015.",
+   "no_translate": true
+  },
+  {
+   "id": "s109",
+   "en": "Lim DJ. Otoconia in health and disease. Ann Otol Rhinol Laryngol. 1984;93(4_suppl):17–24.",
+   "vi": "Lim DJ. Otoconia in health and disease. Ann Otol Rhinol Laryngol. 1984;93(4_suppl):17–24.",
+   "no_translate": true
+  },
+  {
+   "id": "s110",
+   "en": "Lloyd SKW, Baguley DM, Butler K, Donnelly N, Moffat DA. Bruns’ nystagmus in patients with vestibular schwannoma. Otol Neurotol. 2009;30(5):625–8.",
+   "vi": "Lloyd SKW, Baguley DM, Butler K, Donnelly N, Moffat DA. Bruns’ nystagmus in patients with vestibular schwannoma. Otol Neurotol. 2009;30(5):625–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s111",
+   "en": "Lopez-Escamez JA, Carey J, Chung W-H, Goebel JA, Magnusson M, Mandalà M, Newman-Toker DE, et al. Diagnostic criteria for Menière’s disease. J Vestib Res. 2015;25(1):1–7.",
+   "vi": "Lopez-Escamez JA, Carey J, Chung W-H, Goebel JA, Magnusson M, Mandalà M, Newman-Toker DE, et al. Diagnostic criteria for Menière’s disease. J Vestib Res. 2015;25(1):1–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s112",
+   "en": "Lowenstein O, Sand A. The activity of the horizontal semicircular canal of the dogfish Scyllium canicula. J Exp Biol. 1936;13(4):416–28.",
+   "vi": "Lowenstein O, Sand A. The activity of the horizontal semicircular canal of the dogfish Scyllium canicula. J Exp Biol. 1936;13(4):416–28.",
+   "no_translate": true
+  },
+  {
+   "id": "s113",
+   "en": "Lyford-Pike S, Vogelheim C, Chu E, Della CC, Santina, and John P. Carey. Gentamicin is primarily localized in vestibular type I hair cells after intratympanic administration. J Assoc Res Otolaryngol. 2007;8(4):497–508.",
+   "vi": "Lyford-Pike S, Vogelheim C, Chu E, Della CC, Santina, and John P. Carey. Gentamicin is primarily localized in vestibular type I hair cells after intratympanic administration. J Assoc Res Otolaryngol. 2007;8(4):497–508.",
+   "no_translate": true
+  },
+  {
+   "id": "s114",
+   "en": "McAuley JR, Dickman JD, Mustain W, Anand VK. Positional nystagmus in asymptomatic human subjects. Otolaryngol Head Neck Surg. 1996;114(4):545–53.",
+   "vi": "McAuley JR, Dickman JD, Mustain W, Anand VK. Positional nystagmus in asymptomatic human subjects. Otolaryngol Head Neck Surg. 1996;114(4):545–53.",
+   "no_translate": true
+  },
+  {
+   "id": "s115",
+   "en": "Merfeld DM, Zupan L, Peterka RJ. Humans use internal models to estimate gravity and linear acceleration. Nature. 1999;398(6728):615–8.",
+   "vi": "Merfeld DM, Zupan L, Peterka RJ. Humans use internal models to estimate gravity and linear acceleration. Nature. 1999;398(6728):615–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s116",
+   "en": "Minor LB, Haslwanter T, Straumann D, Zee DS. Hyperventilationinduced nystagmus in patients with vestibular schwannoma. Neurology. 1999;53(9):2158–68.",
+   "vi": "Minor LB, Haslwanter T, Straumann D, Zee DS. Hyperventilationinduced nystagmus in patients with vestibular schwannoma. Neurology. 1999;53(9):2158–68.",
+   "no_translate": true
+  },
+  {
+   "id": "s117",
+   "en": "Minor LB, Solomon D, Zinreich JS, Zee DS. Sound-and/or pressure-induced vertigo due to bone dehiscence of the superior Semicircular Canal. Arch Otolaryngol Head Neck Surg. 1998;124(3):249–58.",
+   "vi": "Minor LB, Solomon D, Zinreich JS, Zee DS. Sound-and/or pressure-induced vertigo due to bone dehiscence of the superior Semicircular Canal. Arch Otolaryngol Head Neck Surg. 1998;124(3):249–58.",
+   "no_translate": true
+  },
+  {
+   "id": "s118",
+   "en": "Money KE. Motion sickness. Physiol Rev. 1970;50(1):1–39.",
+   "vi": "Money KE. Motion sickness. Physiol Rev. 1970;50(1):1–39.",
+   "no_translate": true
+  },
+  {
+   "id": "s119",
+   "en": "Myers SF, Ross MD. Morphological evidence of vestibular pathology in long-term experimental diabetes mellitus. II. Connective tissue and neuroepithelial pathology. Acta Otolaryngol. 1987;104(1–2):40–9.",
+   "vi": "Myers SF, Ross MD. Morphological evidence of vestibular pathology in long-term experimental diabetes mellitus. II. Connective tissue and neuroepithelial pathology. Acta Otolaryngol. 1987;104(1–2):40–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s120",
+   "en": "Nabeya D. A study in the comparative anatomy of the bloodvascular system of the internal ear in Mammalia and in homo (Japanese). Practica Otologica (Kyoto). 1923;16:1–120.",
+   "vi": "Nabeya D. A study in the comparative anatomy of the bloodvascular system of the internal ear in Mammalia and in homo (Japanese). Practica Otologica (Kyoto). 1923;16:1–120.",
+   "no_translate": true
+  },
+  {
+   "id": "s121",
+   "en": "Newman-Toker DE, Edlow JA. TiTrATE: A novel, evidence-based approach to diagnosing acute dizziness and vertigo. Neurol Clin. 2015;33(3):577–99. viii.",
+   "vi": "Newman-Toker DE, Edlow JA. TiTrATE: A novel, evidence-based approach to diagnosing acute dizziness and vertigo. Neurol Clin. 2015;33(3):577–99. viii.",
+   "no_translate": true
+  },
+  {
+   "id": "s122",
+   "en": "Nuti D, Mandalà M. Sensitivity and specificity of mastoid vibration test in detection of effects of vestibular neuritis. Acta Otorhinolaryngol Ital. 2005;25(5):271–6.",
+   "vi": "Nuti D, Mandalà M. Sensitivity and specificity of mastoid vibration test in detection of effects of vestibular neuritis. Acta Otorhinolaryngol Ital. 2005;25(5):271–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s123",
+   "en": "Park JJ, Tang Y, Lopez I, Ishiyama A. Age-related change in the number of neurons in the human vestibular ganglion. J Comp Neurol. 2001;431(4):437–43.",
+   "vi": "Park JJ, Tang Y, Lopez I, Ishiyama A. Age-related change in the number of neurons in the human vestibular ganglion. J Comp Neurol. 2001;431(4):437–43.",
+   "no_translate": true
+  },
+  {
+   "id": "s124",
+   "en": "Polensek SH, Tusa RJ. Nystagmus during attacks of vestibular migraine: an aid in diagnosis. Audiol Neurootol. 2010;15(4):241–6.",
+   "vi": "Polensek SH, Tusa RJ. Nystagmus during attacks of vestibular migraine: an aid in diagnosis. Audiol Neurootol. 2010;15(4):241–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s125",
+   "en": "Precht W. Vestibular mechanisms. Annu Rev Neurosci. 1979;2:265–89.",
+   "vi": "Precht W. Vestibular mechanisms. Annu Rev Neurosci. 1979;2:265–89.",
+   "no_translate": true
+  },
+  {
+   "id": "s126",
+   "en": "Ramat S, Zee DS. Ocular motor responses to abrupt interaural head translation in normal humans. J Neurophysiol. 2003;90(2):887–902.",
+   "vi": "Ramat S, Zee DS. Ocular motor responses to abrupt interaural head translation in normal humans. J Neurophysiol. 2003;90(2):887–902.",
+   "no_translate": true
+  },
+  {
+   "id": "s127",
+   "en": "Reicke N. The Romberg head-shake test within the scope of equilibrium diagnosis. HNO. 1992;40(6):195–201.",
+   "vi": "Reicke N. The Romberg head-shake test within the scope of equilibrium diagnosis. HNO. 1992;40(6):195–201.",
+   "no_translate": true
+  },
+  {
+   "id": "s128",
+   "en": "Roberts DC, Marcelli V, Gillen JS, Carey JP, Della Santina CC, Zee DS. MRI magnetic field stimulates rotational sensors of the brain. Curr Biol. 2011;21(19):1635–40.",
+   "vi": "Roberts DC, Marcelli V, Gillen JS, Carey JP, Della Santina CC, Zee DS. MRI magnetic field stimulates rotational sensors of the brain. Curr Biol. 2011;21(19):1635–40.",
+   "no_translate": true
+  },
+  {
+   "id": "s129",
+   "en": "Rogers JH. Romberg and his test. J Laryngol Otol. 1980;94(12):1401–4.",
+   "vi": "Rogers JH. Romberg and his test. J Laryngol Otol. 1980;94(12):1401–4.",
+   "no_translate": true
+  },
+  {
+   "id": "s130",
+   "en": "Sadeghi SG, Chacron MJ, Taylor MC, Cullen KE. Neural variability, detection thresholds, and information transmission in the vestibular system. J Neurosci Off J Soc Neurosci. 2007;27(4):771–81.",
+   "vi": "Sadeghi SG, Chacron MJ, Taylor MC, Cullen KE. Neural variability, detection thresholds, and information transmission in the vestibular system. J Neurosci Off J Soc Neurosci. 2007;27(4):771–81.",
+   "no_translate": true
+  },
+  {
+   "id": "s131",
+   "en": "Strupp M, Lopez-Escamez JA, Kim J-S, Straumann D, Jen JC, Carey J, Bisdorff A, Brandt T. Vestibular paroxysmia: diagnostic criteria. J Vestib Res. 2016;26(5–6):409–15.",
+   "vi": "Strupp M, Lopez-Escamez JA, Kim J-S, Straumann D, Jen JC, Carey J, Bisdorff A, Brandt T. Vestibular paroxysmia: diagnostic criteria. J Vestib Res. 2016;26(5–6):409–15.",
+   "no_translate": true
+  },
+  {
+   "id": "s132",
+   "en": "Szmulewicz DJ, Waterston JA, MacDougall HG, Mossman S, Chancellor AM, McLean CA, Merchant S, Peter Patrikios G, Halmagyi M, Storey E. Cerebellar ataxia, neuropathy, vestibular areflexia syndrome (CANVAS): A review of the clinical features and video-oculographic diagnosis. Ann N Y Acad Sci. 2011;1233(September):139–47.",
+   "vi": "Szmulewicz DJ, Waterston JA, MacDougall HG, Mossman S, Chancellor AM, McLean CA, Merchant S, Peter Patrikios G, Halmagyi M, Storey E. Cerebellar ataxia, neuropathy, vestibular areflexia syndrome (CANVAS): A review of the clinical features and video-oculographic diagnosis. Ann N Y Acad Sci. 2011;1233(September):139–47.",
+   "no_translate": true
+  },
+  {
+   "id": "s133",
+   "en": "Tabak S, Collewijn H, Boumans LJ, van der Steen J. Gain and delay of human Vestibulo-ocular reflexes to oscillation and steps of the head by a reactive torque helmet. I. Normal subjects. Acta Otolaryngol. 1997;117(6):785–95.",
+   "vi": "Tabak S, Collewijn H, Boumans LJ, van der Steen J. Gain and delay of human Vestibulo-ocular reflexes to oscillation and steps of the head by a reactive torque helmet. I. Normal subjects. Acta Otolaryngol. 1997;117(6):785–95.",
+   "no_translate": true
+  },
+  {
+   "id": "s134",
+   "en": "Tumarkin A. The otolithic catastrophe: a new syndrome. Br Med J. 1936;2(3942):175–7.",
+   "vi": "Tumarkin A. The otolithic catastrophe: a new syndrome. Br Med J. 1936;2(3942):175–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s135",
+   "en": "Ward BK, Otero-Millan J, Jareonsettasin P, Schubert MC, Roberts DC, Zee DS. Magnetic vestibular stimulation (MVS) as a technique for understanding the Normal and diseased labyrinth. Front Neurol. 2017;8(April):122.",
+   "vi": "Ward BK, Otero-Millan J, Jareonsettasin P, Schubert MC, Roberts DC, Zee DS. Magnetic vestibular stimulation (MVS) as a technique for understanding the Normal and diseased labyrinth. Front Neurol. 2017;8(April):122.",
+   "no_translate": true
+  },
+  {
+   "id": "s136",
+   "en": "Ward B, Zee D. Dizziness and Vertigo during MRI. N Engl J Med. 2016;375(21):e44.",
+   "vi": "Ward B, Zee D. Dizziness and Vertigo during MRI. N Engl J Med. 2016;375(21):e44.",
+   "no_translate": true
+  },
+  {
+   "id": "s137",
+   "en": "Wersäll J, Bagger-Sjöbäck D. Morphology of the vestibular sense organ. In: Kornhuber HH, editor. Vestibular system part 1: basic mechanisms. Springer Berlin Heidelberg; 1974. p. 123–70. Handbook of sensory physiology, 6/1.",
+   "vi": "Wersäll J, Bagger-Sjöbäck D. Morphology of the vestibular sense organ. In: Kornhuber HH, editor. Vestibular system part 1: basic mechanisms. Springer Berlin Heidelberg; 1974. p. 123–70. Handbook of sensory physiology, 6/1.",
+   "no_translate": true
+  },
+  {
+   "id": "s138",
+   "en": "Wuehr M, Kugler G, Schniepp R, Eckl M, Pradhan C, Jahn K, Huppert D, Brandt T. Balance control and anti-gravity muscle activity during the experience of fear at heights. Physiol Rep. 2014;2(2):e00232.",
+   "vi": "Wuehr M, Kugler G, Schniepp R, Eckl M, Pradhan C, Jahn K, Huppert D, Brandt T. Balance control and anti-gravity muscle activity during the experience of fear at heights. Physiol Rep. 2014;2(2):e00232.",
+   "no_translate": true
+  },
+  {
+   "id": "s139",
+   "en": "Yakusheva T, Blazquez PM, Angelaki DE. Frequencyselective coding of translation and tilt in macaque cerebellar nodulus and uvula. J Neurosci Off J Soc Neurosci. 2008;28(40):9997–10009.",
+   "vi": "Yakusheva T, Blazquez PM, Angelaki DE. Frequencyselective coding of translation and tilt in macaque cerebellar nodulus and uvula. J Neurosci Off J Soc Neurosci. 2008;28(40):9997–10009.",
+   "no_translate": true
+  },
+  {
+   "id": "s140",
+   "en": "Yates BJ, Bolton PS, Macefield VG. Vestibulo-sympathetic responses. Compr Physiol. 2014;4(2):851–87.",
+   "vi": "Yates BJ, Bolton PS, Macefield VG. Vestibulo-sympathetic responses. Compr Physiol. 2014;4(2):851–87.",
+   "no_translate": true
+  },
+  {
+   "id": "s141",
+   "en": "Yates BJ, Bronstein AM. The effects of vestibular system lesions on autonomic regulation: observations, mechanisms, and clinical implications. J Vestib Res. 2005;15(3):119–29.",
+   "vi": "Yates BJ, Bronstein AM. The effects of vestibular system lesions on autonomic regulation: observations, mechanisms, and clinical implications. J Vestib Res. 2005;15(3):119–29.",
+   "no_translate": true
+  },
+  {
+   "id": "s142",
+   "en": "Zee DS, Yamazaki A, Butler PH, Gücer G. Effects of ablation of flocculus and paraflocculus of eye movements in primate. J Neurophysiol. 1981;46(4):878–99.",
+   "vi": "Zee DS, Yamazaki A, Butler PH, Gücer G. Effects of ablation of flocculus and paraflocculus of eye movements in primate. J Neurophysiol. 1981;46(4):878–99.",
+   "no_translate": true
+  }
+ ],
+ "vocab": [
+  {
+   "id": "vertigo",
+   "term": "vertigo",
+   "pos": "noun",
+   "ipa": "/ˈvɜːrtɪɡoʊ/",
+   "meaning_vi": "chóng mặt",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "Vertigo",
+     "vi_surface": "Chóng mặt"
+    },
+    {
+     "sentence_id": "s2",
+     "surface": "vertigo",
+     "vi_surface": "chóng mặt"
+    },
+    {
+     "sentence_id": "s3",
+     "surface": "vertigo",
+     "vi_surface": "chóng mặt"
+    }
+   ]
+  },
+  {
+   "id": "nystagmus",
+   "term": "nystagmus",
+   "pos": "noun",
+   "ipa": "/nɪˈstæɡməs/",
+   "meaning_vi": "rung giật nhãn cầu",
+   "category": "sign",
+   "level": 1,
+   "definition_vi": "Cử động mắt nhịp nhàng, không tự chủ.",
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "nystagmus",
+     "vi_surface": "rung giật nhãn cầu"
+    },
+    {
+     "sentence_id": "s28",
+     "surface": "nystagmus",
+     "vi_surface": "rung giật nhãn cầu"
+    },
+    {
+     "sentence_id": "s38",
+     "surface": "nystagmus",
+     "vi_surface": "rung giật nhãn cầu"
+    }
+   ]
+  },
+  {
+   "id": "endolymph",
+   "term": "endolymph",
+   "pos": "noun",
+   "ipa": "/ˈɛndoʊlɪmf/",
+   "meaning_vi": "nội dịch",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Dịch giàu kali trong mê nhĩ màng.",
+   "morphology": [
+    {
+     "part": "endo-",
+     "type": "prefix",
+     "meaning_vi": "trong"
+    },
+    {
+     "part": "lymph",
+     "type": "root",
+     "meaning_vi": "dịch"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "endolymph",
+     "vi_surface": "nội dịch"
+    },
+    {
+     "sentence_id": "s38",
+     "surface": "endolymph",
+     "vi_surface": "nội dịch"
+    },
+    {
+     "sentence_id": "s39",
+     "surface": "endolymph",
+     "vi_surface": "nội dịch"
+    }
+   ]
+  },
+  {
+   "id": "cupula",
+   "term": "cupula",
+   "pos": "noun",
+   "ipa": "/ˈkjuːpjʊlə/",
+   "meaning_vi": "vòm",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Khối gel trên mào bóng, bị nội dịch đẩy lệch khi quay đầu.",
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "cupula",
+     "vi_surface": "vòm"
+    },
+    {
+     "sentence_id": "s8",
+     "surface": "cupula",
+     "vi_surface": "vòm"
+    },
+    {
+     "sentence_id": "s24",
+     "surface": "cupula",
+     "vi_surface": "vòm"
+    }
+   ]
+  },
+  {
+   "id": "semicircular-canal",
+   "term": "semicircular canal",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛmiˈsɜːrkjələr kəˈnæl/",
+   "meaning_vi": "ống bán khuyên",
+   "category": "anatomy",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "semi-",
+     "type": "prefix",
+     "meaning_vi": "nửa"
+    },
+    {
+     "part": "circul-",
+     "type": "root",
+     "meaning_vi": "vòng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "semicircular canals",
+     "vi_surface": "ống bán khuyên"
+    },
+    {
+     "sentence_id": "s8",
+     "surface": "semicircular canals",
+     "vi_surface": "ống bán khuyên"
+    },
+    {
+     "sentence_id": "s25",
+     "surface": "semicircular canals",
+     "vi_surface": "ống bán khuyên"
+    }
+   ]
+  },
+  {
+   "id": "dizziness",
+   "term": "dizziness",
+   "pos": "noun",
+   "ipa": "/ˈdɪzinəs/",
+   "meaning_vi": "chóng mặt",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Cảm giác mất thăng bằng hoặc choáng váng.",
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "dizziness",
+     "vi_surface": "chóng mặt"
+    },
+    {
+     "sentence_id": "s37",
+     "surface": "dizziness",
+     "vi_surface": "chóng mặt"
+    }
+   ]
+  },
+  {
+   "id": "otologist",
+   "term": "otologist",
+   "pos": "noun",
+   "ipa": "/oʊˈtɑːlədʒɪst/",
+   "meaning_vi": "bác sĩ tai học",
+   "category": "academic",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "ot(o)-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-logist",
+     "type": "suffix",
+     "meaning_vi": "người chuyên về"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s31",
+     "surface": "otologist",
+     "vi_surface": "nhà tai học"
+    }
+   ]
+  },
+  {
+   "id": "otoconia",
+   "term": "otoconia",
+   "pos": "noun",
+   "ipa": "/ˌoʊtoʊˈkoʊniə/",
+   "meaning_vi": "sỏi tai",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Tinh thể canxi carbonat trên màng sỏi tai.",
+   "morphology": [
+    {
+     "part": "oto-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "conia",
+     "type": "root",
+     "meaning_vi": "bụi"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s33",
+     "surface": "otoconia",
+     "vi_surface": "sỏi tai"
+    }
+   ]
+  },
+  {
+   "id": "hair-cell",
+   "term": "hair cell",
+   "pos": "noun phrase",
+   "ipa": "/hɛər sɛl/",
+   "meaning_vi": "tế bào lông",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Tế bào cảm giác chuyển dao động cơ học thành tín hiệu điện.",
+   "occurrences": [
+    {
+     "sentence_id": "s41",
+     "surface": "hair cells",
+     "vi_surface": "tế bào lông"
+    }
+   ]
+  }
+ ]
+}

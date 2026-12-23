@@ -1217,29 +1217,6 @@
    ]
   },
   {
-   "id": "otic-capsule",
-   "term": "otic capsule",
-   "pos": "noun phrase",
-   "ipa": "/ˈoʊtɪk ˈkæpsəl/",
-   "meaning_vi": "bao tai",
-   "category": "anatomy",
-   "level": 2,
-   "morphology": [
-    {
-     "part": "ot-",
-     "type": "root",
-     "meaning_vi": "tai"
-    }
-   ],
-   "occurrences": [
-    {
-     "sentence_id": "s33",
-     "surface": "otic capsule",
-     "vi_surface": "bao tai"
-    }
-   ]
-  },
-  {
    "id": "malleus",
    "term": "malleus",
    "pos": "noun",
@@ -1428,36 +1405,19 @@
    ]
   },
   {
-   "id": "otosclerosis",
-   "term": "otosclerosis",
-   "pos": "noun",
-   "ipa": "/ˌoʊtoʊskləˈroʊsɪs/",
-   "meaning_vi": "xốp xơ tai",
-   "category": "disease",
-   "level": 2,
-   "definition_vi": "Bệnh loạn sản xương bao tai, thường gây cố định xương bàn đạp.",
-   "morphology": [
-    {
-     "part": "ot(o)-",
-     "type": "root",
-     "meaning_vi": "tai"
-    },
-    {
-     "part": "scler-",
-     "type": "root",
-     "meaning_vi": "cứng"
-    },
-    {
-     "part": "-osis",
-     "type": "suffix",
-     "meaning_vi": "tình trạng"
-    }
-   ],
+   "id": "oval-window",
+   "term": "oval window",
+   "pos": "noun phrase",
+   "ipa": "/ˈoʊvəl ˈwɪndoʊ/",
+   "meaning_vi": "cửa sổ bầu dục",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Lỗ ở tiền đình được đế xương bàn đạp đậy kín.",
    "occurrences": [
     {
-     "sentence_id": "s45",
-     "surface": "otosclerosis",
-     "vi_surface": "xốp xơ tai"
+     "sentence_id": "s46",
+     "surface": "oval window",
+     "vi_surface": "cửa sổ bầu dục"
     }
    ]
   },
@@ -1487,6 +1447,30 @@
      "sentence_id": "s47",
      "surface": "Computed tomography",
      "vi_surface": "Chụp cắt lớp vi tính"
+    }
+   ]
+  },
+  {
+   "id": "temporal-bone",
+   "term": "temporal bone",
+   "pos": "noun phrase",
+   "ipa": "/ˈtɛmpərəl boʊn/",
+   "meaning_vi": "xương thái dương",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Xương ở hai bên nền sọ, chứa tai giữa và tai trong.",
+   "morphology": [
+    {
+     "part": "tempor-",
+     "type": "root",
+     "meaning_vi": "thái dương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s47",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
     }
    ]
   },

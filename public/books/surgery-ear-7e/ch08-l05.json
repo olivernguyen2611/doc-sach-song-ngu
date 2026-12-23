@@ -1,0 +1,1027 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch08",
+ "lesson_id": "ch08-l05",
+ "title_en": "Alport Syndrome",
+ "title_vi": "Hội chứng Alport",
+ "specialty": "ent",
+ "source": {
+  "pages": "123-124"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "123"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s4"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s5",
+    "s6",
+    "s7"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s8"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s15",
+    "s16",
+    "s17",
+    "s18"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s24"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s25",
+    "s26",
+    "s27",
+    "s28"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s29"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "page_marker",
+   "page": "124"
+  },
+  {
+   "id": "b15",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s36"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s37",
+    "s38",
+    "s39",
+    "s40"
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s41"
+   ]
+  },
+  {
+   "id": "b18",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s42",
+    "s43"
+   ]
+  },
+  {
+   "id": "b19",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s44",
+    "s45",
+    "s46",
+    "s47",
+    "s48",
+    "s49",
+    "s50",
+    "s51"
+   ]
+  },
+  {
+   "id": "b20",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s52",
+    "s53",
+    "s54",
+    "s55",
+    "s56"
+   ]
+  },
+  {
+   "id": "b21",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s57",
+    "s58",
+    "s59",
+    "s60",
+    "s61"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Alport Syndrome",
+   "vi": "Hội chứng Alport"
+  },
+  {
+   "id": "s2",
+   "en": "Alport Syndrome describes a condition characterized by proteinuria and hematuria, corneal defects, and bilateral late childhood onset progressive sensorineural hearing loss due to defective basement membranes in the affected organs.",
+   "vi": "Hội chứng Alport mô tả một bệnh đặc trưng bởi protein niệu và đái máu, khiếm khuyết giác mạc và nghe kém tiếp nhận hai bên tiến triển khởi phát cuối tuổi trẻ em do màng đáy khiếm khuyết ở các cơ quan bị ảnh hưởng."
+  },
+  {
+   "id": "s3",
+   "en": "Improper basement membrane function in the glomerulus, cornea, and organ of Corti is due to abnormalities in collagen 4 subunits encoded by <i>COL4A5</i>, <i>COL4A3,</i> and <i>COL4A4</i> [101].",
+   "vi": "Chức năng màng đáy bất thường ở cầu thận, giác mạc và cơ quan Corti là do bất thường các tiểu đơn vị collagen 4 được mã hóa bởi <i>COL4A5</i>, <i>COL4A3,</i> và <i>COL4A4</i> [101]."
+  },
+  {
+   "id": "s4",
+   "en": "While the X-linked form of Alport Syndrome, caused by pathogenic variants in <i>COL4A5</i>, has been the most prevalent, accounting for up to 80% of affected cases, the prevalence of the autosomal forms, both dominant and recessive due to pathogenic variants in <i>COL4A3</i> and <i>COL4A4</i>, are being detected more frequently due to the advent of unbiased next-generation sequencing of patients with glomerulonephritis [102].",
+   "vi": "Dù dạng liên kết X của hội chứng Alport, do các biến thể gây bệnh ở <i>COL4A5</i>, là phổ biến nhất, chiếm tới 80% số trường hợp, các dạng nhiễm sắc thể thường, cả trội lẫn lặn, do các biến thể gây bệnh ở <i>COL4A3</i> và <i>COL4A4</i>, ngày càng được phát hiện nhiều hơn nhờ sự ra đời của giải trình tự thế hệ mới không thiên lệch ở bệnh nhân viêm cầu thận [102]."
+  },
+  {
+   "id": "s5",
+   "en": "Patients with Alport Syndrome will present first with kidney disease and later with hearing loss.",
+   "vi": "Bệnh nhân hội chứng Alport biểu hiện bệnh thận trước, nghe kém sau."
+  },
+  {
+   "id": "s6",
+   "en": "The X-linked form is the most severe in males, although females are affected.",
+   "vi": "Dạng liên kết X nặng nhất ở nam, dù nữ cũng bị ảnh hưởng."
+  },
+  {
+   "id": "s7",
+   "en": "Endstage kidney disease occurs more rapidly in the X-linked form and the prevalence of hearing loss is also greater [101].",
+   "vi": "Bệnh thận giai đoạn cuối xảy ra nhanh hơn ở dạng liên kết X và tỉ lệ nghe kém cũng cao hơn [101]."
+  },
+  {
+   "id": "s8",
+   "en": "Waardenburg Syndrome",
+   "vi": "Hội chứng Waardenburg"
+  },
+  {
+   "id": "s9",
+   "en": "Waardenburg syndrome describes a condition associated with congenital unilateral or bilateral non-progressive severe to profound sensorineural hearing loss and pigment abnormalities.",
+   "vi": "Hội chứng Waardenburg mô tả một bệnh liên quan đến nghe kém tiếp nhận nặng đến sâu bẩm sinh một hoặc hai bên không tiến triển và bất thường sắc tố."
+  },
+  {
+   "id": "s10",
+   "en": "It is divided into four types.",
+   "vi": "Bệnh được chia thành bốn type."
+  },
+  {
+   "id": "s11",
+   "en": "Type I describes an individual with dystopia canthorum (widely spaced eyes) and pigmentary abnormalities that can include a lightly pigmented area of hair (white forelock) or skin, different colored eyes (heterochromia).",
+   "vi": "Type I mô tả người có dị vị góc mắt (dystopia canthorum – hai mắt cách xa) và bất thường sắc tố có thể bao gồm một vùng tóc (chỏm tóc trắng) hoặc da giảm sắc tố, hai mắt khác màu (loạn sắc mống mắt – heterochromia)."
+  },
+  {
+   "id": "s12",
+   "en": "Type II is the same as Type I but without the dystopia canthorum [103].",
+   "vi": "Type II giống type I nhưng không có dị vị góc mắt [103]."
+  },
+  {
+   "id": "s13",
+   "en": "Type III, also known as Klein-Waardenburg Syndrome, has facial findings like Type I and is associated with limb contractures and hypoplasia of the hypothenar eminence [104].",
+   "vi": "Type III, còn gọi là hội chứng Klein-Waardenburg, có các đặc điểm mặt giống type I và kèm co rút chi và thiểu sản gò út [104]."
+  },
+  {
+   "id": "s14",
+   "en": "Type IV is associated with Hirschsprung disease, a condition characterized by incomplete gut innervation resulting in functional bowel obstruction and severe constipation where unrecognized significant abdominal symptoms can lead to perforation and sepsis [103].",
+   "vi": "Type IV liên quan đến bệnh Hirschsprung, một bệnh đặc trưng bởi phân bố thần kinh ruột không hoàn chỉnh gây tắc ruột cơ năng và táo bón nặng, trong đó các triệu chứng bụng đáng kể không được nhận biết có thể dẫn tới thủng ruột và nhiễm khuẩn huyết [103]."
+  },
+  {
+   "id": "s15",
+   "en": "In all subtypes of Waardenburg Syndrome, penetrance of hearing loss is incomplete.",
+   "vi": "Ở mọi phân type của hội chứng Waardenburg, độ thấm của nghe kém là không hoàn toàn."
+  },
+  {
+   "id": "s16",
+   "en": "Up to 60% of affected individuals within families of Type1 Waardenburg Syndrome will have hearing loss [103].",
+   "vi": "Tới 60% người bệnh trong các gia đình mắc hội chứng Waardenburg type 1 sẽ bị nghe kém [103]."
+  },
+  {
+   "id": "s17",
+   "en": "Temporal bone malformations are observed and can include enlargement of the vestibular aqueduct, hypoplasia of the modiolus and the internal auditory canal [105].",
+   "vi": "Có thể quan sát thấy dị dạng xương thái dương, bao gồm giãn cống tiền đình, thiểu sản trụ ốc và ống tai trong [105]."
+  },
+  {
+   "id": "s18",
+   "en": "The hearing loss when it occurs in Waardenburg syndrome is typically severe/profound [105].",
+   "vi": "Khi xảy ra, nghe kém trong hội chứng Waardenburg thường ở mức nặng/sâu [105]."
+  },
+  {
+   "id": "s19",
+   "en": "Autosomal-dominant variants in <i>PAX3</i> are associated with Type I and III, although autosomal-recessive variants have been associated with Type III [106–108].",
+   "vi": "Các biến thể trội nhiễm sắc thể thường ở <i>PAX3</i> liên quan đến type I và III, dù các biến thể lặn nhiễm sắc thể thường cũng đã được ghi nhận liên quan đến type III [106–108]."
+  },
+  {
+   "id": "s20",
+   "en": "Autosomaldominant variants in <i>MITF</i> are associated with Type II and typically have a higher penetrance of hearing loss than patients with variants in Type III [103].",
+   "vi": "Các biến thể trội nhiễm sắc thể thường ở <i>MITF</i> liên quan đến type II và thường có độ thấm nghe kém cao hơn so với bệnh nhân có biến thể ở type III [103]."
+  },
+  {
+   "id": "s21",
+   "en": "Autosomal-dominant variants in <i>EDNRB</i> [109], <i>EDN3</i> [110], <i>SNAI2</i> [111], and <i>SOX10</i> are associated with Type IV [112].",
+   "vi": "Các biến thể trội nhiễm sắc thể thường ở <i>EDNRB</i> [109], <i>EDN3</i> [110], <i>SNAI2</i> [111] và <i>SOX10</i> liên quan đến type IV [112]."
+  },
+  {
+   "id": "s22",
+   "en": "Variants in SOX10 can be associated with hypoplasia or absence of the eighth cranial nerve [113].",
+   "vi": "Các biến thể ở SOX10 có thể liên quan đến thiểu sản hoặc không có dây thần kinh sọ số VIII [113]."
+  },
+  {
+   "id": "s23",
+   "en": "This is important to resolve by magnetic resonance imaging, as this will have implications for cochlear implantation.",
+   "vi": "Điều này cần được làm rõ bằng chụp cộng hưởng từ, vì nó sẽ ảnh hưởng đến việc cấy ốc tai điện tử."
+  },
+  {
+   "id": "s24",
+   "en": "<i>POU3F4</i> and Endolymphatic Gusher",
+   "vi": "<i>POU3F4</i> và trào dịch nội dịch (gusher)"
+  },
+  {
+   "id": "s25",
+   "en": "Pathogenic variants in <i>POU3F4</i> are the most common cause of X-linked hearing loss. This condition is associated with a mixed hearing loss and congenital fixation of the stapes (DFNX2).",
+   "vi": "Các biến thể gây bệnh ở <i>POU3F4</i> là nguyên nhân phổ biến nhất của nghe kém liên kết X. Bệnh này liên quan đến nghe kém hỗn hợp và cố định xương bàn đạp bẩm sinh (DFNX2)."
+  },
+  {
+   "id": "s26",
+   "en": "Temporal bone imaging reveals bilateral dilatation of the internal auditory canal that is considered classic for this condition, although cases have been reported to have normally interpreted imaging [114].",
+   "vi": "Chẩn đoán hình ảnh xương thái dương cho thấy giãn ống tai trong hai bên, được coi là kinh điển cho bệnh này, dù đã có trường hợp được báo cáo với hình ảnh được đọc là bình thường [114]."
+  },
+  {
+   "id": "s27",
+   "en": "While males with this condition have pre-lingual hearing loss, females are also affected, but are typically milder and later onset [115].",
+   "vi": "Dù nam mắc bệnh này bị nghe kém trước khi biết nói, nữ cũng bị ảnh hưởng nhưng thường nhẹ hơn và khởi phát muộn hơn [115]."
+  },
+  {
+   "id": "s28",
+   "en": "Surgical intervention may result in endolymphatic gusher and acute loss of hearing although anticipation of this condition can allow planning for alternative surgical strategies to prevent complications [116].",
+   "vi": "Can thiệp phẫu thuật có thể gây trào dịch nội dịch (gusher) và mất sức nghe cấp, dù việc dự đoán trước bệnh này cho phép lên kế hoạch các chiến lược phẫu thuật thay thế để phòng biến chứng [116]."
+  },
+  {
+   "id": "s29",
+   "en": "Auditory Neuropathy",
+   "vi": "Bệnh lý thần kinh thính giác"
+  },
+  {
+   "id": "s30",
+   "en": "Auditory neuropathy refers to a form of deafness/hard of hearing that affects the eighth nerve while maintaining cochlear function [117].",
+   "vi": "Bệnh lý thần kinh thính giác (auditory neuropathy) chỉ một dạng điếc/nghe kém ảnh hưởng dây thần kinh số VIII trong khi chức năng ốc tai vẫn được duy trì [117]."
+  },
+  {
+   "id": "s31",
+   "en": "Auditory neuropathy may appear non-syndromic but can be identified in conditions such as Friedreich’s Ataxia or Charcot-Marie-Tooth.",
+   "vi": "Bệnh lý thần kinh thính giác có thể biểu hiện không hội chứng nhưng có thể gặp trong các bệnh như thất điều Friedreich hoặc Charcot-Marie-Tooth."
+  },
+  {
+   "id": "s32",
+   "en": "To date, four genes have been identified to be associated with nonsyndromic auditory neuropathy: <i>OTOF, PJVK, DIAPH3, and GJB2</i> [118].",
+   "vi": "Cho đến nay, bốn gen đã được xác định liên quan đến bệnh lý thần kinh thính giác không hội chứng: <i>OTOF, PJVK, DIAPH3 và GJB2</i> [118]."
+  },
+  {
+   "id": "s33",
+   "en": "Early in 2024, multiple centers reported successful gene therapy in patients with OTOF-related auditory neuropathy [119–121] Up until the last 15 years, genetic testing for hearing loss consisted of sequencing one single gene at a time using genomic DNA isolated from peripheral blood leukocytes.",
+   "vi": "Đầu năm 2024, nhiều trung tâm đã báo cáo liệu pháp gen thành công ở bệnh nhân bệnh lý thần kinh thính giác liên quan đến OTOF [119–121] Cho đến khoảng 15 năm trước, xét nghiệm di truyền cho nghe kém gồm giải trình tự từng gen một bằng DNA bộ gen tách từ bạch cầu máu ngoại vi."
+  },
+  {
+   "id": "s34",
+   "en": "For most patients, testing was limited to sequencing <i>GJB2</i> and testing for deletions that encompassed the <i>GJB6</i> locus [42].",
+   "vi": "Với hầu hết bệnh nhân, xét nghiệm chỉ giới hạn ở giải trình tự <i>GJB2</i> và xét nghiệm các mất đoạn bao gồm locus <i>GJB6</i> [42]."
+  },
+  {
+   "id": "s35",
+   "en": "As this testing was diagnostic in only 25% of deaf/hard of hearing patients in North America, it became apparent that as many other non-syndromic (Fig. 8.1) and syndromic genes were discovered, it was important to provide patients with a more comprehensive diagnostic tool to determine the reason for hearing loss.",
+   "vi": "Vì xét nghiệm này chỉ chẩn đoán được ở 25% bệnh nhân điếc/nghe kém ở Bắc Mỹ, và khi nhiều gen không hội chứng (Hình 8.1) và hội chứng khác được phát hiện, người ta nhận thấy cần cung cấp cho bệnh nhân một công cụ chẩn đoán toàn diện hơn để xác định nguyên nhân nghe kém."
+  },
+  {
+   "id": "s36",
+   "en": "Testing Strategies",
+   "vi": "Chiến lược xét nghiệm"
+  },
+  {
+   "id": "s37",
+   "en": "To meet this need, next-generation targeted sequencing panels were developed to interrogate the sequencing of a broad range of hearing loss genes with the first such targeted panel coming from the group at the University of Iowa [122].",
+   "vi": "Để đáp ứng nhu cầu này, các panel giải trình tự thế hệ mới có định hướng đã được phát triển để khảo sát trình tự của nhiều gen gây nghe kém, với panel có định hướng đầu tiên đến từ nhóm nghiên cứu tại Đại học Iowa [122]."
+  },
+  {
+   "id": "s38",
+   "en": "Using “next-generation sequencing” techniques to simultaneously sequence between 80 and 200 known hearing loss genes, many groups have demonstrated benefits to patients in the form of more rapid diagnosis [123–126].",
+   "vi": "Sử dụng kỹ thuật “giải trình tự thế hệ mới” để giải trình tự đồng thời 80 đến 200 gen gây nghe kém đã biết, nhiều nhóm đã chứng minh lợi ích cho bệnh nhân dưới dạng chẩn đoán nhanh hơn [123–126]."
+  },
+  {
+   "id": "s39",
+   "en": "Next-generation targeted panels are helpful for patients to determine if they are at risk for progressive loss or an association with other health issues, particularly for patients with Usher Syndrome Type 1, who are profoundly deaf and may not be able to effectively use American Sign Language in their adult years as they lose their vision.",
+   "vi": "Các panel thế hệ mới có định hướng giúp bệnh nhân xác định mình có nguy cơ nghe kém tiến triển hay liên quan với các vấn đề sức khỏe khác hay không, đặc biệt với bệnh nhân hội chứng Usher type 1, những người bị điếc sâu và có thể không sử dụng hiệu quả Ngôn ngữ ký hiệu Mỹ ở tuổi trưởng thành khi họ mất thị lực."
+  },
+  {
+   "id": "s40",
+   "en": "Several studies have demonstrated the diagnostic advantage of offering targeted next-generation sequencing panels, but additional benefits may include an economic advantage as knowing the cause of hearing loss limits the number of other diagnostic tests and reduces cost [127].",
+   "vi": "Một số nghiên cứu đã chứng minh ưu thế chẩn đoán của việc cung cấp các panel giải trình tự thế hệ mới có định hướng, nhưng lợi ích khác có thể bao gồm ưu thế kinh tế vì biết nguyên nhân nghe kém giúp hạn chế số xét nghiệm chẩn đoán khác và giảm chi phí [127]."
+  },
+  {
+   "id": "s41",
+   "en": "Interpretation of Results",
+   "vi": "Diễn giải kết quả"
+  },
+  {
+   "id": "s42",
+   "en": "While genetic testing has several advantages, the interpretation of results is an evolving field and requires effort on the part of the laboratory providing results as well as the provider [10].",
+   "vi": "Dù xét nghiệm di truyền có nhiều ưu điểm, việc diễn giải kết quả là một lĩnh vực đang phát triển và đòi hỏi nỗ lực từ phía phòng xét nghiệm trả kết quả cũng như người chỉ định [10]."
+  },
+  {
+   "id": "s43",
+   "en": "For most genetic testing, there are three types of results: a positive result, a negative result, and an ambiguous or indeterminate result.",
+   "vi": "Với hầu hết các xét nghiệm di truyền, có ba loại kết quả: kết quả dương tính, kết quả âm tính và kết quả không rõ ràng hoặc chưa xác định."
+  },
+  {
+   "id": "s44",
+   "en": "A positive result: A positive result means that for an autosomal-recessive form of hearing loss, there are two confirmed pathogenic variants, in a specific gene.",
+   "vi": "Kết quả dương tính: Kết quả dương tính có nghĩa là với một dạng nghe kém lặn nhiễm sắc thể thường, có hai biến thể gây bệnh đã được khẳng định ở một gen cụ thể."
+  },
+  {
+   "id": "s45",
+   "en": "For example, in a 2-year-old patient who has bilateral congenital progressive sensorineural hearing loss with enlarged vestibular aqueduct, who has two pathogenic variants in <i>SLC26A4</i>, each variant confirmed to be inherited from each parent, would be considered a positive result.",
+   "vi": "Ví dụ, ở một bệnh nhân 2 tuổi bị nghe kém tiếp nhận hai bên bẩm sinh tiến triển kèm giãn cống tiền đình, có hai biến thể gây bệnh ở <i>SLC26A4</i>, mỗi biến thể được khẳng định là di truyền từ mỗi bố mẹ, sẽ được coi là kết quả dương tính."
+  },
+  {
+   "id": "s46",
+   "en": "Another example would be a 9-month-old with congenital profound sensorineural hearing loss who is not yet sitting up and has two pathogenic variants in <i>MYO7A</i> inherited from each parent, may have Usher Syndrome or possibly non-syndromic hearing loss.",
+   "vi": "Một ví dụ khác là trẻ 9 tháng tuổi bị nghe kém tiếp nhận sâu bẩm sinh, chưa biết ngồi và có hai biến thể gây bệnh ở <i>MYO7A</i> di truyền từ mỗi bố mẹ, có thể bị hội chứng Usher hoặc có thể là nghe kém không hội chứng."
+  },
+  {
+   "id": "s47",
+   "en": "There are important points in this interpretation.",
+   "vi": "Có những điểm quan trọng trong việc diễn giải này."
+  },
+  {
+   "id": "s48",
+   "en": "The first is that phenotype plays an important role in variant interpretation.",
+   "vi": "Thứ nhất, kiểu hình đóng vai trò quan trọng trong diễn giải biến thể."
+  },
+  {
+   "id": "s49",
+   "en": "The second is that each variant in a recessive condition must come from each parent (see next section on setting phase).",
+   "vi": "Thứ hai, mỗi biến thể trong một bệnh lặn phải đến từ mỗi bố mẹ (xem phần tiếp theo về xác định pha)."
+  },
+  {
+   "id": "s50",
+   "en": "For a dominant form of hearing loss, a positive result would be finding a pathogenic variant in one copy of the gene.",
+   "vi": "Với một dạng nghe kém trội, kết quả dương tính là phát hiện một biến thể gây bệnh ở một bản sao của gen."
+  },
+  {
+   "id": "s51",
+   "en": "For large families, many family members may need to be tested to determine if that variant segregates with the hearing phenotype or is a new or “ <i>de novo</i> ” genetic change in a child with two hearing parents.",
+   "vi": "Với các gia đình lớn, có thể cần xét nghiệm nhiều thành viên để xác định biến thể đó có phân ly cùng kiểu hình nghe kém hay là một thay đổi di truyền mới hay “ <i>de novo</i> ” ở một trẻ có bố mẹ nghe bình thường."
+  },
+  {
+   "id": "s52",
+   "en": "A negative result: When a result is called “negative,” no variants were identified in the patient’s genomic DNA in any of the genes that are part of the targeted next-generation sequencing panel.",
+   "vi": "Kết quả âm tính: Khi một kết quả được gọi là “âm tính”, không có biến thể nào được xác định trong DNA bộ gen của bệnh nhân ở bất kỳ gen nào thuộc panel giải trình tự thế hệ mới có định hướng."
+  },
+  {
+   "id": "s53",
+   "en": "This is not to be confused with hearing loss not being genetic.",
+   "vi": "Không nên nhầm điều này với việc nghe kém không do di truyền."
+  },
+  {
+   "id": "s54",
+   "en": "As all possible genes cannot be included on targeted panels, it is possible that the patient’s genetic cause is not represented on the panel.",
+   "vi": "Vì không thể đưa mọi gen có thể vào các panel có định hướng, nguyên nhân di truyền của bệnh nhân có thể không có mặt trên panel."
+  },
+  {
+   "id": "s55",
+   "en": "Panels are designed to sequence coding regions of genes and have limited representation of genomic regions that are important for gene expression and other genetic regulation.",
+   "vi": "Các panel được thiết kế để giải trình tự vùng mã hóa của gen và có ít đại diện cho các vùng bộ gen quan trọng đối với biểu hiện gen và các cơ chế điều hòa di truyền khác."
+  },
+  {
+   "id": "s56",
+   "en": "Sequencing of the entire genome might be considered in this scenario, particularly if a patient has a phenotype that suggests a rare syndromic condition.",
+   "vi": "Có thể cân nhắc giải trình tự toàn bộ bộ gen trong tình huống này, đặc biệt nếu bệnh nhân có kiểu hình gợi ý một bệnh hội chứng hiếm gặp."
+  },
+  {
+   "id": "s57",
+   "en": "An ambiguous or indeterminate result: An ambiguous or indeterminate result can occur in several situations.",
+   "vi": "Kết quả không rõ ràng hoặc chưa xác định: Kết quả không rõ ràng hoặc chưa xác định có thể xảy ra trong một số tình huống."
+  },
+  {
+   "id": "s58",
+   "en": "One example of an indeterminate result is a single pathogenic variant in a known recessive gene.",
+   "vi": "Một ví dụ về kết quả chưa xác định là một biến thể gây bệnh đơn lẻ ở một gen lặn đã biết."
+  },
+  {
+   "id": "s59",
+   "en": "In this situation, it is difficult to disambiguate whether the patient is only a carrier of a recessive variant or if there is another variant that was not detected by the panel design.",
+   "vi": "Trong tình huống này, khó phân định bệnh nhân chỉ là người mang một biến thể lặn hay còn một biến thể khác không được phát hiện do thiết kế panel."
+  },
+  {
+   "id": "s60",
+   "en": "Another example would be the presence of variants of unknown significance in a specific gene that lack sufficient evidence of pathogenicity to be considered causative or benign.",
+   "vi": "Một ví dụ khác là sự hiện diện của các biến thể chưa rõ ý nghĩa ở một gen cụ thể, thiếu đủ bằng chứng về khả năng gây bệnh để được coi là nguyên nhân hay lành tính."
+  },
+  {
+   "id": "s61",
+   "en": "Additional testing and follow up might be considered in this situation.",
+   "vi": "Có thể cân nhắc xét nghiệm bổ sung và theo dõi trong tình huống này."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "organ-of-corti",
+   "term": "organ of Corti",
+   "pos": "noun phrase",
+   "ipa": "/ˈɔːrɡən əv ˈkɔːrti/",
+   "meaning_vi": "cơ quan Corti",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Cơ quan cảm thụ âm nằm trên màng đáy.",
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "organ of Corti",
+     "vi_surface": "cơ quan Corti"
+    }
+   ]
+  },
+  {
+   "id": "variant",
+   "term": "variant",
+   "pos": "noun",
+   "ipa": "/ˈvɛəriənt/",
+   "meaning_vi": "biến thể",
+   "category": "academic",
+   "level": 1,
+   "definition_vi": "Thay đổi trong trình tự ADN so với trình tự tham chiếu.",
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "variants",
+     "vi_surface": "biến thể"
+    },
+    {
+     "sentence_id": "s19",
+     "surface": "variants",
+     "vi_surface": "biến thể"
+    },
+    {
+     "sentence_id": "s20",
+     "surface": "variants",
+     "vi_surface": "biến thể"
+    }
+   ]
+  },
+  {
+   "id": "pathogenic",
+   "term": "pathogenic",
+   "pos": "adjective",
+   "ipa": "/ˌpæθəˈdʒɛnɪk/",
+   "meaning_vi": "gây bệnh",
+   "category": "academic",
+   "level": 2,
+   "definition_vi": "Được xếp loại là gây bệnh.",
+   "morphology": [
+    {
+     "part": "path-",
+     "type": "root",
+     "meaning_vi": "bệnh"
+    },
+    {
+     "part": "-genic",
+     "type": "suffix",
+     "meaning_vi": "sinh ra"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "pathogenic",
+     "vi_surface": "gây bệnh"
+    },
+    {
+     "sentence_id": "s25",
+     "surface": "Pathogenic",
+     "vi_surface": "gây bệnh"
+    },
+    {
+     "sentence_id": "s44",
+     "surface": "pathogenic",
+     "vi_surface": "gây bệnh"
+    }
+   ]
+  },
+  {
+   "id": "next-generation-sequencing",
+   "term": "next-generation sequencing",
+   "pos": "noun phrase",
+   "ipa": "/nɛkst ˌdʒɛnəˈreɪʃən ˈsiːkwənsɪŋ/",
+   "meaning_vi": "giải trình tự thế hệ mới",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Giải trình tự song song nhiều gen cùng lúc.",
+   "abbreviation": "NGS",
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "next-generation sequencing",
+     "vi_surface": "giải trình tự thế hệ mới"
+    },
+    {
+     "sentence_id": "s38",
+     "surface": "next-generation sequencing",
+     "vi_surface": "giải trình tự thế hệ mới"
+    },
+    {
+     "sentence_id": "s40",
+     "surface": "next-generation sequencing",
+     "vi_surface": "giải trình tự thế hệ mới"
+    }
+   ]
+  },
+  {
+   "id": "x-linked",
+   "term": "X-linked",
+   "pos": "adjective",
+   "ipa": "/ˈɛks lɪŋkt/",
+   "meaning_vi": "liên kết X",
+   "category": "academic",
+   "level": 2,
+   "definition_vi": "Gen bệnh nằm trên nhiễm sắc thể X.",
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "X-linked",
+     "vi_surface": "liên kết X"
+    },
+    {
+     "sentence_id": "s6",
+     "surface": "X-linked",
+     "vi_surface": "liên kết X"
+    },
+    {
+     "sentence_id": "s7",
+     "surface": "X-linked",
+     "vi_surface": "liên kết X"
+    }
+   ]
+  },
+  {
+   "id": "congenital",
+   "term": "congenital",
+   "pos": "adjective",
+   "ipa": "/kənˈdʒɛnɪtəl/",
+   "meaning_vi": "bẩm sinh",
+   "category": "academic",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "con-",
+     "type": "prefix",
+     "meaning_vi": "cùng"
+    },
+    {
+     "part": "genit-",
+     "type": "root",
+     "meaning_vi": "sinh ra"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "congenital",
+     "vi_surface": "bẩm sinh"
+    },
+    {
+     "sentence_id": "s25",
+     "surface": "congenital",
+     "vi_surface": "bẩm sinh"
+    },
+    {
+     "sentence_id": "s45",
+     "surface": "congenital",
+     "vi_surface": "bẩm sinh"
+    }
+   ]
+  },
+  {
+   "id": "heterochromia",
+   "term": "heterochromia",
+   "pos": "noun",
+   "ipa": "/ˌhɛtəroʊˈkroʊmiə/",
+   "meaning_vi": "loạn sắc mống mắt",
+   "category": "sign",
+   "level": 3,
+   "definition_vi": "Hai mống mắt khác màu, gặp trong hội chứng Waardenburg.",
+   "morphology": [
+    {
+     "part": "hetero-",
+     "type": "prefix",
+     "meaning_vi": "khác"
+    },
+    {
+     "part": "chrom-",
+     "type": "root",
+     "meaning_vi": "màu"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s11",
+     "surface": "heterochromia",
+     "vi_surface": "loạn sắc mống mắt"
+    }
+   ]
+  },
+  {
+   "id": "perforation",
+   "term": "perforation",
+   "pos": "noun",
+   "ipa": "/ˌpɜːrfəˈreɪʃən/",
+   "meaning_vi": "lỗ thủng",
+   "category": "sign",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "per-",
+     "type": "prefix",
+     "meaning_vi": "xuyên qua"
+    },
+    {
+     "part": "for-",
+     "type": "root",
+     "meaning_vi": "khoan"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s14",
+     "surface": "perforation",
+     "vi_surface": "thủng"
+    }
+   ]
+  },
+  {
+   "id": "innervation",
+   "term": "innervation",
+   "pos": "noun",
+   "ipa": "/ˌɪnərˈveɪʃən/",
+   "meaning_vi": "chi phối thần kinh",
+   "category": "physiology",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "in-",
+     "type": "prefix",
+     "meaning_vi": "vào trong"
+    },
+    {
+     "part": "nerv-",
+     "type": "root",
+     "meaning_vi": "thần kinh"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s14",
+     "surface": "innervation"
+    }
+   ]
+  },
+  {
+   "id": "penetrance",
+   "term": "penetrance",
+   "pos": "noun",
+   "ipa": "/ˈpɛnɪtrəns/",
+   "meaning_vi": "độ thấm",
+   "category": "academic",
+   "level": 3,
+   "definition_vi": "Tỉ lệ người mang biến thể có biểu hiện bệnh.",
+   "occurrences": [
+    {
+     "sentence_id": "s15",
+     "surface": "penetrance",
+     "vi_surface": "độ thấm"
+    },
+    {
+     "sentence_id": "s20",
+     "surface": "penetrance",
+     "vi_surface": "độ thấm"
+    }
+   ]
+  },
+  {
+   "id": "temporal-bone",
+   "term": "temporal bone",
+   "pos": "noun phrase",
+   "ipa": "/ˈtɛmpərəl boʊn/",
+   "meaning_vi": "xương thái dương",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Xương ở hai bên nền sọ, chứa tai giữa và tai trong.",
+   "morphology": [
+    {
+     "part": "tempor-",
+     "type": "root",
+     "meaning_vi": "thái dương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s17",
+     "surface": "Temporal bone",
+     "vi_surface": "xương thái dương"
+    },
+    {
+     "sentence_id": "s26",
+     "surface": "Temporal bone",
+     "vi_surface": "xương thái dương"
+    }
+   ]
+  },
+  {
+   "id": "internal-auditory-canal",
+   "term": "internal auditory canal",
+   "pos": "noun phrase",
+   "ipa": "/ɪnˈtɜːrnəl ˈɔːdɪtɔːri kəˈnæl/",
+   "meaning_vi": "ống tai trong",
+   "category": "anatomy",
+   "level": 2,
+   "abbreviation": "IAC",
+   "occurrences": [
+    {
+     "sentence_id": "s17",
+     "surface": "internal auditory canal",
+     "vi_surface": "ống tai trong"
+    },
+    {
+     "sentence_id": "s26",
+     "surface": "internal auditory canal",
+     "vi_surface": "ống tai trong"
+    }
+   ]
+  },
+  {
+   "id": "vestibular-aqueduct",
+   "term": "vestibular aqueduct",
+   "pos": "noun phrase",
+   "ipa": "/vɛˈstɪbjʊlər ˈækwɪdʌkt/",
+   "meaning_vi": "cống tiền đình",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Ống xương chứa ống nội dịch, từ tiền đình đến mặt sau xương đá.",
+   "morphology": [
+    {
+     "part": "aque-",
+     "type": "root",
+     "meaning_vi": "nước"
+    },
+    {
+     "part": "duct",
+     "type": "root",
+     "meaning_vi": "ống"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s17",
+     "surface": "vestibular aqueduct",
+     "vi_surface": "cống tiền đình"
+    },
+    {
+     "sentence_id": "s45",
+     "surface": "vestibular aqueduct",
+     "vi_surface": "cống tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "malformation",
+   "term": "malformation",
+   "pos": "noun",
+   "ipa": "/ˌmælfɔːrˈmeɪʃən/",
+   "meaning_vi": "dị dạng",
+   "category": "disease",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "mal-",
+     "type": "prefix",
+     "meaning_vi": "xấu, sai"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s17",
+     "surface": "malformations",
+     "vi_surface": "dị dạng"
+    }
+   ]
+  },
+  {
+   "id": "modiolus",
+   "term": "modiolus",
+   "pos": "noun",
+   "ipa": "/moʊˈdaɪələs/",
+   "meaning_vi": "trụ ốc",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Trục xương xốp trung tâm của ốc tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s17",
+     "surface": "modiolus",
+     "vi_surface": "trụ ốc"
+    }
+   ]
+  },
+  {
+   "id": "stapes",
+   "term": "stapes",
+   "pos": "noun",
+   "ipa": "/ˈsteɪpiːz/",
+   "meaning_vi": "xương bàn đạp",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s25",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    }
+   ]
+  },
+  {
+   "id": "deafness",
+   "term": "deafness",
+   "pos": "noun",
+   "ipa": "/ˈdɛfnəs/",
+   "meaning_vi": "điếc",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s30",
+     "surface": "deafness",
+     "vi_surface": "điếc"
+    }
+   ]
+  },
+  {
+   "id": "non-syndromic",
+   "term": "non-syndromic",
+   "pos": "adjective",
+   "ipa": "/ˌnɒnsɪnˈdroʊmɪk/",
+   "meaning_vi": "không hội chứng",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Nghe kém đơn độc, không kèm bất thường khác.",
+   "morphology": [
+    {
+     "part": "non-",
+     "type": "prefix",
+     "meaning_vi": "không"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s31",
+     "surface": "non-syndromic",
+     "vi_surface": "không hội chứng"
+    },
+    {
+     "sentence_id": "s35",
+     "surface": "non-syndromic",
+     "vi_surface": "không hội chứng"
+    },
+    {
+     "sentence_id": "s46",
+     "surface": "non-syndromic",
+     "vi_surface": "không hội chứng"
+    }
+   ]
+  },
+  {
+   "id": "gene-therapy",
+   "term": "gene therapy",
+   "pos": "noun phrase",
+   "ipa": "/dʒiːn ˈθɛrəpi/",
+   "meaning_vi": "liệu pháp gen",
+   "category": "procedure",
+   "level": 2,
+   "definition_vi": "Đưa gen vào tế bào để chữa bệnh.",
+   "occurrences": [
+    {
+     "sentence_id": "s33",
+     "surface": "gene therapy",
+     "vi_surface": "liệu pháp gen"
+    }
+   ]
+  },
+  {
+   "id": "syndromic",
+   "term": "syndromic",
+   "pos": "adjective",
+   "ipa": "/sɪnˈdroʊmɪk/",
+   "meaning_vi": "hội chứng",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Nghe kém kèm bất thường ở cơ quan khác.",
+   "occurrences": [
+    {
+     "sentence_id": "s35",
+     "surface": "syndromic",
+     "vi_surface": "hội chứng"
+    },
+    {
+     "sentence_id": "s56",
+     "surface": "syndromic",
+     "vi_surface": "hội chứng"
+    }
+   ]
+  }
+ ]
+}

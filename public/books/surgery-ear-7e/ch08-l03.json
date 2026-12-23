@@ -1,0 +1,917 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch08",
+ "lesson_id": "ch08-l03",
+ "title_en": "Mitochondria and Hearing Loss",
+ "title_vi": "Ty thể và nghe kém",
+ "specialty": "ent",
+ "source": {
+  "pages": "119-121"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "119"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s8",
+    "s9",
+    "s10"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "page_marker",
+   "page": "120"
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s16",
+    "s17",
+    "s18",
+    "s19"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s20",
+    "s21"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s22"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s23",
+    "s24",
+    "s25",
+    "s26"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s27"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s28",
+    "s29"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s36",
+    "s37"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s38",
+    "s39"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "page_marker",
+   "page": "121"
+  },
+  {
+   "id": "b17",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44",
+    "s45",
+    "s46"
+   ]
+  },
+  {
+   "id": "b18",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s47",
+    "s48"
+   ]
+  },
+  {
+   "id": "b19",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s49",
+    "s50"
+   ]
+  },
+  {
+   "id": "b20",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s51",
+    "s52",
+    "s53",
+    "s54"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Mitochondria and Hearing Loss",
+   "vi": "Ty thể và nghe kém"
+  },
+  {
+   "id": "s2",
+   "en": "All cells harbor hundreds of mitochondria with the role of generating energy and meeting other cellular metabolic needs.",
+   "vi": "Mọi tế bào đều chứa hàng trăm ty thể với vai trò tạo năng lượng và đáp ứng các nhu cầu chuyển hóa khác của tế bào."
+  },
+  {
+   "id": "s3",
+   "en": "Unique among other organelles, mitochondria have multiple copies of their own genome.",
+   "vi": "Khác biệt so với các bào quan khác, ty thể có nhiều bản sao bộ gen riêng của chúng."
+  },
+  {
+   "id": "s4",
+   "en": "Each mitochondrial genome encodes proteins, transfer RNAs and ribosomal RNAs [27].",
+   "vi": "Mỗi bộ gen ty thể mã hóa các protein, RNA vận chuyển và RNA ribosom [27]."
+  },
+  {
+   "id": "s5",
+   "en": "Mitochondria also rely upon the cell’s nuclear genome to complete the full set of proteins needed to function properly.",
+   "vi": "Ty thể cũng dựa vào bộ gen nhân của tế bào để có đủ bộ protein cần thiết cho hoạt động bình thường."
+  },
+  {
+   "id": "s6",
+   "en": "Mitochondria are inherited through the maternal line only and not through males.",
+   "vi": "Ty thể chỉ được di truyền theo dòng mẹ, không qua nam giới."
+  },
+  {
+   "id": "s7",
+   "en": "Normal mitochondrial function is essential to hearing.",
+   "vi": "Chức năng ty thể bình thường là thiết yếu đối với thính giác."
+  },
+  {
+   "id": "s8",
+   "en": "The first reports of mitochondrial abnormalities as a cause of hearing loss date back to the early 1990s with observations of familial deafness that were only inherited through the maternal lineage [28, 29].",
+   "vi": "Những báo cáo đầu tiên về bất thường ty thể là nguyên nhân gây nghe kém có từ đầu những năm 1990, với quan sát các trường hợp điếc gia đình chỉ di truyền theo dòng mẹ [28, 29]."
+  },
+  {
+   "id": "s9",
+   "en": "It was also observed that this deafness was associated with exposure to aminoglycoside antibiotics but could also occur at an older age and with variable penetrance without aminoglycoside exposure [29–32].",
+   "vi": "Người ta cũng nhận thấy rằng tình trạng điếc này liên quan đến tiếp xúc với kháng sinh aminoglycosid nhưng cũng có thể xảy ra ở tuổi lớn hơn và với độ thấm thay đổi khi không tiếp xúc aminoglycosid [29–32]."
+  },
+  {
+   "id": "s10",
+   "en": "Furthermore, it was observed that deafness associated with aminoglycoside exposure did not result from elevated peak or trough levels but could occur within a short period of time after a single exposure [33, 34].",
+   "vi": "Hơn nữa, người ta nhận thấy điếc liên quan đến tiếp xúc aminoglycosid không phải do nồng độ đỉnh hay nồng độ đáy tăng cao mà có thể xảy ra trong thời gian ngắn sau một lần tiếp xúc duy nhất [33, 34]."
+  },
+  {
+   "id": "s11",
+   "en": "Mitochondrial deafness can occur as a non-syndromic condition or as part of a syndrome and is associated with the genes for the mitochondrial 12S ribosomal RNA1 <i>MT-RNR1</i> or the mitochondrial transfer RNA for serine, <i>MT-TS1</i>.",
+   "vi": "Điếc do ty thể có thể xảy ra như một bệnh không hội chứng hoặc là một phần của hội chứng, và liên quan đến các gen mã hóa RNA ribosom 12S ty thể <i>MT-RNR1</i> hoặc RNA vận chuyển serin ty thể <i>MT-TS1</i>."
+  },
+  {
+   "id": "s12",
+   "en": "Pathogenic variants in the gene for mitochondrial, <i>MT-RNR1</i>, specifically m.1555A > G and m.1494C > T, are the most described variants and are associated with aminoglycoside sensitivity [34].",
+   "vi": "Các biến thể gây bệnh ở gen ty thể <i>MT-RNR1</i>, cụ thể là m.1555A > G và m.1494C > T, là các biến thể được mô tả nhiều nhất và liên quan đến tính nhạy cảm với aminoglycosid [34]."
+  },
+  {
+   "id": "s13",
+   "en": "Hearing loss is described as bilateral profound sensorineural hearing loss and occurs within days of aminoglycoside administration [35].",
+   "vi": "Nghe kém được mô tả là nghe kém tiếp nhận sâu hai bên và xảy ra trong vòng vài ngày sau khi dùng aminoglycosid [35]."
+  },
+  {
+   "id": "s14",
+   "en": "Hearing loss associated with the m.1555A > G variant has been reported in the absence of aminoglycoside exposure and can vary based on the degree of heteroplasmy of mitochondrial mutations [36].",
+   "vi": "Nghe kém liên quan đến biến thể m.1555A > G đã được báo cáo cả khi không tiếp xúc aminoglycosid và có thể thay đổi tùy theo mức độ dị tế bào chất (heteroplasmy) của các đột biến ty thể [36]."
+  },
+  {
+   "id": "s15",
+   "en": "Mutations in the MT-TS1, specifically m.7445 > C/T/G, are associated with non-syndromic hearing loss, but not associated with aminoglycoside sensitivity.",
+   "vi": "Các đột biến ở MT-TS1, cụ thể là m.7445 > C/T/G, liên quan đến nghe kém không hội chứng, nhưng không liên quan đến tính nhạy cảm với aminoglycosid."
+  },
+  {
+   "id": "s16",
+   "en": "In addition to conditions where only deafness is observed in an apparent non-syndromic manner, nearly all maternally inherited mitochondrial syndromes present with deafness as one of the first signs of disease.",
+   "vi": "Ngoài các bệnh chỉ biểu hiện điếc theo kiểu có vẻ không hội chứng, gần như mọi hội chứng ty thể di truyền theo dòng mẹ đều biểu hiện điếc là một trong những dấu hiệu bệnh đầu tiên."
+  },
+  {
+   "id": "s17",
+   "en": "Syndromic mitochondrial conditions characterized by hearing loss include Mitochondrial Encephalopathy, Lactic Acidosis, and Stroke (MELAS) [37], Mitochondrial Deafness and Diabetes (MIDD) [38], Mitochondrial Encephalopathy and Ragged Red Fibers (MERRF) [39], and Kearns-Sayre Syndrome [40].",
+   "vi": "Các hội chứng ty thể đặc trưng bởi nghe kém bao gồm bệnh não ty thể, nhiễm toan lactic và đột quỵ (MELAS) [37], điếc và đái tháo đường do ty thể (MIDD) [38], bệnh não ty thể với sợi đỏ rách nát (MERRF) [39] và hội chứng Kearns-Sayre [40]."
+  },
+  {
+   "id": "s18",
+   "en": "It should be noted that in patients with symptoms of mitochondrial disease in addition to deafness, one should suspect a possible mitochondrial diagnosis.",
+   "vi": "Cần lưu ý rằng ở bệnh nhân có các triệu chứng bệnh ty thể ngoài điếc, cần nghi ngờ chẩn đoán bệnh ty thể."
+  },
+  {
+   "id": "s19",
+   "en": "These symptoms include, but are not limited to, Type 2 diabetes, hypothyroidism, renal dysfunction, early onset stroke, myopathy, neuropathy, and cardiomyopathy [34].",
+   "vi": "Các triệu chứng này bao gồm, nhưng không giới hạn ở, đái tháo đường type 2, suy giáp, rối loạn chức năng thận, đột quỵ khởi phát sớm, bệnh cơ, bệnh lý thần kinh và bệnh cơ tim [34]."
+  },
+  {
+   "id": "s20",
+   "en": "The prevalence of mitochondrial pathogenic variants as a cause of non-syndromic hearing loss in the North American population may account for up to 3.5% in a large deaf cohort of 2434 probands from the National Hereditary Deafness DNA repository obtained between 1997 and 2009 [35].",
+   "vi": "Tỉ lệ các biến thể gây bệnh ty thể là nguyên nhân gây nghe kém không hội chứng ở quần thể Bắc Mỹ có thể lên tới 3,5% trong một nhóm lớn người điếc gồm 2434 người đầu dòng (proband) từ Kho DNA điếc di truyền quốc gia thu thập từ 1997 đến 2009 [35]."
+  },
+  {
+   "id": "s21",
+   "en": "It should be noted that this study was performed prior to the widespread use of targeted testing, thus it is unknown if the patients in this study had other causes of hearing loss [33].",
+   "vi": "Cần lưu ý rằng nghiên cứu này được thực hiện trước khi xét nghiệm có định hướng được dùng rộng rãi, do đó không rõ các bệnh nhân trong nghiên cứu này có nguyên nhân nghe kém khác hay không [33]."
+  },
+  {
+   "id": "s22",
+   "en": "Deaf/Hard of Hearing Genetics",
+   "vi": "Di truyền học điếc/nghe kém"
+  },
+  {
+   "id": "s23",
+   "en": "The significant locus heterogeneity of hearing genes makes genetic testing and variant classification complex.",
+   "vi": "Tính không đồng nhất locus đáng kể của các gen thính giác khiến xét nghiệm di truyền và phân loại biến thể trở nên phức tạp."
+  },
+  {
+   "id": "s24",
+   "en": "To organize both hearing loss genotypes and phenotypes, a system was developed to communicate each deafness-associated gene according to its inheritance pattern and then numbered successively in the order of historical discovery based on genetic linkage studies in the 1990s and early 2000s.",
+   "vi": "Để hệ thống hóa cả kiểu gen lẫn kiểu hình nghe kém, người ta đã xây dựng một hệ thống gọi tên mỗi gen liên quan đến điếc theo kiểu di truyền và đánh số liên tiếp theo thứ tự phát hiện trong lịch sử, dựa trên các nghiên cứu liên kết di truyền trong những năm 1990 và đầu những năm 2000."
+  },
+  {
+   "id": "s25",
+   "en": "This system consists of the first three letters, <i>DFN</i> for deafness followed by <i>A</i> for dominant, <i>B</i> for recessive, and <i>X</i> for X-linked. Thus, the first locus identified on chromosome 13 that was associated with autosomal recessive hearing loss was <i>DFNB1,</i> known to be associated with pathogenic variants in <i>GJB2</i> and <i>GJB6.</i>",
+   "vi": "Hệ thống này gồm ba chữ cái đầu <i>DFN</i> cho deafness (điếc) theo sau là <i>A</i> cho trội, <i>B</i> cho lặn và <i>X</i> cho liên kết X. Như vậy, locus đầu tiên được xác định trên nhiễm sắc thể 13 liên quan đến nghe kém lặn nhiễm sắc thể thường là <i>DFNB1,</i> được biết là liên quan đến các biến thể gây bệnh ở <i>GJB2</i> và <i>GJB6.</i>"
+  },
+  {
+   "id": "s26",
+   "en": "While this system is used in much of the literature, as genes are being discovered by other means such as next-generation sequencing rather than linkage, this nomenclature is being used less often and the conditions more often recognized by association with a specific gene name.",
+   "vi": "Dù hệ thống này được dùng trong nhiều tài liệu, khi các gen ngày càng được phát hiện bằng các phương tiện khác như giải trình tự thế hệ mới thay vì phân tích liên kết, cách gọi tên này ít được dùng hơn và các bệnh thường được nhận biết qua tên gen cụ thể liên quan."
+  },
+  {
+   "id": "s27",
+   "en": "Hearing Loss Associated with Pathogenic Variants in <i>GJB2</i> and <i>GJB6</i>",
+   "vi": "Nghe kém liên quan đến biến thể gây bệnh ở <i>GJB2</i> và <i>GJB6</i>"
+  },
+  {
+   "id": "s28",
+   "en": "The most common genes associated with human hearing loss worldwide are <i>GJB2</i> and <i>GJB6</i>, and account for up 25% of deafness/hard of hearing in North American populations [41–43] with up to 50% prevalence among deaf/hard of hearing individuals in Europe, the Mediterranean basin, and East Asia [44–47].",
+   "vi": "Các gen phổ biến nhất liên quan đến nghe kém ở người trên toàn thế giới là <i>GJB2</i> và <i>GJB6</i>, chiếm tới 25% số trường hợp điếc/nghe kém ở quần thể Bắc Mỹ [41–43], với tỉ lệ lên tới 50% ở người điếc/nghe kém tại châu Âu, lưu vực Địa Trung Hải và Đông Á [44–47]."
+  },
+  {
+   "id": "s29",
+   "en": "The carrier frequency of pathogenic alleles is quite high in European and Asian populations.",
+   "vi": "Tần suất người mang alen gây bệnh khá cao ở các quần thể châu Âu và châu Á."
+  },
+  {
+   "id": "s30",
+   "en": "Specific variants, such as c.35delG, which is a deletion of a G nucleotide at position 35 from the start codon in the cDNA transcript is the most common in Europe and North America and can be identified in 4% of hearing individuals who carry a single pathogenic variant [44, 48].",
+   "vi": "Các biến thể cụ thể, như c.35delG, là mất một nucleotid G ở vị trí 35 tính từ codon khởi đầu trong bản phiên mã cDNA, là biến thể phổ biến nhất ở châu Âu và Bắc Mỹ và có thể gặp ở 4% người nghe bình thường mang một biến thể gây bệnh [44, 48]."
+  },
+  {
+   "id": "s31",
+   "en": "The variant c.235delC can be found in the carrier state in up to 2% of individuals of East Asian heritage [49].",
+   "vi": "Biến thể c.235delC có thể gặp ở trạng thái người mang ở tới 2% người gốc Đông Á [49]."
+  },
+  {
+   "id": "s32",
+   "en": "The variant c.167delT can be found in up to 3% of individuals of Ashkenazi heritage [50].",
+   "vi": "Biến thể c.167delT có thể gặp ở tới 3% người gốc Ashkenazi [50]."
+  },
+  {
+   "id": "s33",
+   "en": "The variant p.V37I is highly prevalent in East Asia, in up to 10% of individuals [51].",
+   "vi": "Biến thể p.V37I rất phổ biến ở Đông Á, ở tới 10% dân số [51]."
+  },
+  {
+   "id": "s34",
+   "en": "The variants that result from a nucleotide deletion are called frameshift variants.",
+   "vi": "Các biến thể do mất một nucleotid được gọi là biến thể lệch khung (frameshift)."
+  },
+  {
+   "id": "s35",
+   "en": "Frameshift variants result in premature stop codons and loss of the connexin 26 protein. The high carrier frequency of these known ethnic specific pathogenic variants is the reason why <i>GJB2-</i> related hearing loss is commonly encountered.",
+   "vi": "Biến thể lệch khung dẫn tới codon kết thúc sớm và mất protein connexin 26. Tần suất người mang cao của các biến thể gây bệnh đặc thù theo chủng tộc đã biết này là lý do nghe kém liên quan đến <i>GJB2</i> thường gặp."
+  },
+  {
+   "id": "s36",
+   "en": "In addition to single nucleotide variants in <i>GJB2</i>, large deletions in <i>GJB6</i> are commonly encountered in European and Middle Eastern populations [52–55].",
+   "vi": "Ngoài các biến thể đơn nucleotid ở <i>GJB2</i>, các mất đoạn lớn ở <i>GJB6</i> thường gặp ở quần thể châu Âu và Trung Đông [52–55]."
+  },
+  {
+   "id": "s37",
+   "en": "This deletion results in both loss of <i>GJB2</i> and <i>GJB6</i> expression from the chromosome bearing this deletion [56].",
+   "vi": "Mất đoạn này dẫn tới mất biểu hiện cả <i>GJB2</i> lẫn <i>GJB6</i> từ nhiễm sắc thể mang mất đoạn [56]."
+  },
+  {
+   "id": "s38",
+   "en": "<i>GJB2</i> and the adjacent gene on human chromosome 13, <i>GJB6</i>, encode the proteins named Connexin 26 and Connexin 30, respectively. These gap junction proteins are expressed throughout the cochlea in supporting cells surrounding hair cells, the stria vascularis, as well as other cells in the cochlear but <i>not</i> the hair cells themselves [57].",
+   "vi": "<i>GJB2</i> và gen kế cận trên nhiễm sắc thể 13 ở người, <i>GJB6</i>, lần lượt mã hóa các protein Connexin 26 và Connexin 30. Các protein khe nối (gap junction) này được biểu hiện khắp ốc tai ở các tế bào nâng đỡ bao quanh tế bào lông, vân mạch, cũng như các tế bào khác trong ốc tai nhưng <i>không</i> ở chính các tế bào lông [57]."
+  },
+  {
+   "id": "s39",
+   "en": "The mechanism by which loss of function variants in <i>GJB2</i> and <i>GJB6</i> cause hearing loss is a topic of intense study but current evidence supports a critical role in early development by facilitating the functional maturation of hair cells through gap junction mediated regulation of calcium transport in supporting cells and other surrounding cells of the cochlea [58].",
+   "vi": "Cơ chế các biến thể mất chức năng ở <i>GJB2</i> và <i>GJB6</i> gây nghe kém đang được nghiên cứu mạnh mẽ, nhưng bằng chứng hiện tại ủng hộ vai trò then chốt trong giai đoạn phát triển sớm bằng cách tạo thuận lợi cho sự trưởng thành chức năng của tế bào lông thông qua điều hòa vận chuyển canxi qua trung gian khe nối ở các tế bào nâng đỡ và các tế bào xung quanh khác của ốc tai [58]."
+  },
+  {
+   "id": "s40",
+   "en": "The phenotype of hearing loss associated with autosomalrecessive <i>GJB2</i> -related hearing loss is congenital bilateral sensorineural hearing loss.",
+   "vi": "Kiểu hình nghe kém liên quan đến nghe kém lặn nhiễm sắc thể thường do <i>GJB2</i> là nghe kém tiếp nhận hai bên bẩm sinh."
+  },
+  {
+   "id": "s41",
+   "en": "Significant genotype–phenotype correlation has been observed.",
+   "vi": "Đã quan sát thấy tương quan kiểu gen – kiểu hình đáng kể."
+  },
+  {
+   "id": "s42",
+   "en": "A large international consortium demonstrated that individuals harboring variants in <i>GJB2</i> that resulted in a premature stop codon, either a nonsense or frameshift variant in both copies of the gene, results in a severe to profound sensorineural hearing loss.",
+   "vi": "Một liên minh quốc tế lớn đã chứng minh rằng những người mang biến thể ở <i>GJB2</i> dẫn tới codon kết thúc sớm, dù là biến thể vô nghĩa hay lệch khung, ở cả hai bản sao của gen, sẽ bị nghe kém tiếp nhận nặng đến sâu."
+  },
+  {
+   "id": "s43",
+   "en": "Thus, an individual who has a c.35delG on both copies of <i>GJB2</i> would be expected to have severe to profound sensorineural hearing loss; however, variability has been observed.",
+   "vi": "Như vậy, một người có c.35delG trên cả hai bản sao <i>GJB2</i> được dự đoán sẽ bị nghe kém tiếp nhận nặng đến sâu; tuy nhiên, đã quan sát thấy có sự thay đổi."
+  },
+  {
+   "id": "s44",
+   "en": "An individual who has two missense variants would be expected to have mild-moderate hearing loss.",
+   "vi": "Một người có hai biến thể sai nghĩa được dự đoán sẽ bị nghe kém nhẹ – trung bình."
+  },
+  {
+   "id": "s45",
+   "en": "An individual who has one missense variant and one frameshift or early stop codon variant could have hearing loss somewhere in the mild-severe range depending upon the variant.",
+   "vi": "Một người có một biến thể sai nghĩa và một biến thể lệch khung hoặc codon kết thúc sớm có thể bị nghe kém ở đâu đó trong khoảng nhẹ – nặng tùy theo biến thể."
+  },
+  {
+   "id": "s46",
+   "en": "Individuals who have a frameshift variant in <i>GJB2</i> and a deletion in <i>GJB6</i> are profoundly deaf [59].",
+   "vi": "Những người có một biến thể lệch khung ở <i>GJB2</i> và một mất đoạn ở <i>GJB6</i> bị điếc sâu [59]."
+  },
+  {
+   "id": "s47",
+   "en": "It was initially believed that <i>GJB2-</i> related hearing loss was non-progressive.",
+   "vi": "Ban đầu người ta cho rằng nghe kém liên quan đến <i>GJB2</i> không tiến triển."
+  },
+  {
+   "id": "s48",
+   "en": "Two longitudinal studies have demonstrated mild progression of hearing loss over time [60, 61].",
+   "vi": "Hai nghiên cứu dọc đã chứng minh nghe kém tiến triển nhẹ theo thời gian [60, 61]."
+  },
+  {
+   "id": "s49",
+   "en": "Individuals with autosomal-recessive pathogenic variants in <i>GJB2</i> have no other health issues as this is a nonsyndromic form of hearing loss.",
+   "vi": "Những người mang biến thể gây bệnh lặn nhiễm sắc thể thường ở <i>GJB2</i> không có vấn đề sức khỏe nào khác vì đây là một dạng nghe kém không hội chứng."
+  },
+  {
+   "id": "s50",
+   "en": "Temporal bone anomalies are rare [61, 62].",
+   "vi": "Dị dạng xương thái dương hiếm gặp [61, 62]."
+  },
+  {
+   "id": "s51",
+   "en": "There are a small number of individuals who have autosomal-dominant variants in <i>GJB2</i>.",
+   "vi": "Có một số ít người mang biến thể trội nhiễm sắc thể thường ở <i>GJB2</i>."
+  },
+  {
+   "id": "s52",
+   "en": "Hearing loss associated with autosomal-dominant <i>GJB2</i> pathogenic variants is typically bilateral, sensorineural hearing loss that ranges from mild to profound.",
+   "vi": "Nghe kém liên quan đến các biến thể gây bệnh trội nhiễm sắc thể thường ở <i>GJB2</i> thường là nghe kém tiếp nhận hai bên, từ nhẹ đến sâu."
+  },
+  {
+   "id": "s53",
+   "en": "Autosomal-dominant <i>GJB2</i> pathogenic variants are typically found in syndromic form with hyperkeratotic skin conditions such as Vohwinkle Syndrome, Bart-Pumphery, KID syndrome, Hystrix-like ichthyosis and deafness, and Palmoplantar Keratoderma and Deafness and Clouston Syndrome [63].",
+   "vi": "Các biến thể gây bệnh trội nhiễm sắc thể thường ở <i>GJB2</i> thường gặp ở dạng hội chứng kèm các bệnh da tăng sừng như hội chứng Vohwinkel, Bart-Pumphrey, hội chứng KID, bệnh vảy cá dạng nhím (hystrix-like) kèm điếc, dày sừng lòng bàn tay – bàn chân kèm điếc và hội chứng Clouston [63]."
+  },
+  {
+   "id": "s54",
+   "en": "In contrast to the recessive variants that confer loss of function of the Connexin 26 protein, the autosomal-dominant variants confer a gain of function [64].",
+   "vi": "Ngược với các biến thể lặn gây mất chức năng protein Connexin 26, các biến thể trội nhiễm sắc thể thường gây tăng chức năng [64]."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "deafness",
+   "term": "deafness",
+   "pos": "noun",
+   "ipa": "/ˈdɛfnəs/",
+   "meaning_vi": "điếc",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "deafness",
+     "vi_surface": "điếc"
+    },
+    {
+     "sentence_id": "s9",
+     "surface": "deafness",
+     "vi_surface": "điếc"
+    },
+    {
+     "sentence_id": "s10",
+     "surface": "deafness",
+     "vi_surface": "điếc"
+    }
+   ]
+  },
+  {
+   "id": "penetrance",
+   "term": "penetrance",
+   "pos": "noun",
+   "ipa": "/ˈpɛnɪtrəns/",
+   "meaning_vi": "độ thấm",
+   "category": "academic",
+   "level": 3,
+   "definition_vi": "Tỉ lệ người mang biến thể có biểu hiện bệnh.",
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "penetrance",
+     "vi_surface": "độ thấm"
+    }
+   ]
+  },
+  {
+   "id": "non-syndromic",
+   "term": "non-syndromic",
+   "pos": "adjective",
+   "ipa": "/ˌnɒnsɪnˈdroʊmɪk/",
+   "meaning_vi": "không hội chứng",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Nghe kém đơn độc, không kèm bất thường khác.",
+   "morphology": [
+    {
+     "part": "non-",
+     "type": "prefix",
+     "meaning_vi": "không"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s11",
+     "surface": "non-syndromic",
+     "vi_surface": "không hội chứng"
+    },
+    {
+     "sentence_id": "s15",
+     "surface": "non-syndromic",
+     "vi_surface": "không hội chứng"
+    },
+    {
+     "sentence_id": "s16",
+     "surface": "non-syndromic",
+     "vi_surface": "không hội chứng"
+    }
+   ]
+  },
+  {
+   "id": "variant",
+   "term": "variant",
+   "pos": "noun",
+   "ipa": "/ˈvɛəriənt/",
+   "meaning_vi": "biến thể",
+   "category": "academic",
+   "level": 1,
+   "definition_vi": "Thay đổi trong trình tự ADN so với trình tự tham chiếu.",
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "variants",
+     "vi_surface": "biến thể"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "variant",
+     "vi_surface": "biến thể"
+    },
+    {
+     "sentence_id": "s20",
+     "surface": "variants",
+     "vi_surface": "biến thể"
+    }
+   ]
+  },
+  {
+   "id": "pathogenic",
+   "term": "pathogenic",
+   "pos": "adjective",
+   "ipa": "/ˌpæθəˈdʒɛnɪk/",
+   "meaning_vi": "gây bệnh",
+   "category": "academic",
+   "level": 2,
+   "definition_vi": "Được xếp loại là gây bệnh.",
+   "morphology": [
+    {
+     "part": "path-",
+     "type": "root",
+     "meaning_vi": "bệnh"
+    },
+    {
+     "part": "-genic",
+     "type": "suffix",
+     "meaning_vi": "sinh ra"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "Pathogenic",
+     "vi_surface": "gây bệnh"
+    },
+    {
+     "sentence_id": "s20",
+     "surface": "pathogenic",
+     "vi_surface": "gây bệnh"
+    },
+    {
+     "sentence_id": "s25",
+     "surface": "pathogenic",
+     "vi_surface": "gây bệnh"
+    }
+   ]
+  },
+  {
+   "id": "syndromic",
+   "term": "syndromic",
+   "pos": "adjective",
+   "ipa": "/sɪnˈdroʊmɪk/",
+   "meaning_vi": "hội chứng",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Nghe kém kèm bất thường ở cơ quan khác.",
+   "occurrences": [
+    {
+     "sentence_id": "s17",
+     "surface": "Syndromic",
+     "vi_surface": "hội chứng"
+    },
+    {
+     "sentence_id": "s53",
+     "surface": "syndromic",
+     "vi_surface": "hội chứng"
+    }
+   ]
+  },
+  {
+   "id": "proband",
+   "term": "proband",
+   "pos": "noun",
+   "ipa": "/ˈproʊbænd/",
+   "meaning_vi": "người đầu dòng",
+   "category": "academic",
+   "level": 3,
+   "definition_vi": "Người bệnh đầu tiên được phát hiện trong gia đình.",
+   "occurrences": [
+    {
+     "sentence_id": "s20",
+     "surface": "probands",
+     "vi_surface": "người đầu dòng"
+    }
+   ]
+  },
+  {
+   "id": "autosomal-recessive",
+   "term": "autosomal recessive",
+   "pos": "adjective phrase",
+   "ipa": "/ˌɔːtəˈsoʊməl rɪˈsɛsɪv/",
+   "meaning_vi": "lặn nhiễm sắc thể thường",
+   "category": "academic",
+   "level": 2,
+   "definition_vi": "Kiểu di truyền cần hai alen bệnh mới biểu hiện.",
+   "morphology": [
+    {
+     "part": "auto-",
+     "type": "prefix",
+     "meaning_vi": "tự"
+    },
+    {
+     "part": "som-",
+     "type": "root",
+     "meaning_vi": "thể"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s25",
+     "surface": "autosomal recessive",
+     "vi_surface": "lặn nhiễm sắc thể thường"
+    }
+   ]
+  },
+  {
+   "id": "x-linked",
+   "term": "X-linked",
+   "pos": "adjective",
+   "ipa": "/ˈɛks lɪŋkt/",
+   "meaning_vi": "liên kết X",
+   "category": "academic",
+   "level": 2,
+   "definition_vi": "Gen bệnh nằm trên nhiễm sắc thể X.",
+   "occurrences": [
+    {
+     "sentence_id": "s25",
+     "surface": "X-linked",
+     "vi_surface": "liên kết X"
+    }
+   ]
+  },
+  {
+   "id": "next-generation-sequencing",
+   "term": "next-generation sequencing",
+   "pos": "noun phrase",
+   "ipa": "/nɛkst ˌdʒɛnəˈreɪʃən ˈsiːkwənsɪŋ/",
+   "meaning_vi": "giải trình tự thế hệ mới",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Giải trình tự song song nhiều gen cùng lúc.",
+   "abbreviation": "NGS",
+   "occurrences": [
+    {
+     "sentence_id": "s26",
+     "surface": "next-generation sequencing",
+     "vi_surface": "giải trình tự thế hệ mới"
+    }
+   ]
+  },
+  {
+   "id": "frameshift",
+   "term": "frameshift",
+   "pos": "adjective",
+   "ipa": "/ˈfreɪmʃɪft/",
+   "meaning_vi": "lệch khung",
+   "category": "academic",
+   "level": 3,
+   "definition_vi": "Biến thể thêm/mất nucleotid làm lệch khung đọc.",
+   "occurrences": [
+    {
+     "sentence_id": "s34",
+     "surface": "frameshift",
+     "vi_surface": "lệch khung"
+    },
+    {
+     "sentence_id": "s35",
+     "surface": "Frameshift",
+     "vi_surface": "lệch khung"
+    },
+    {
+     "sentence_id": "s42",
+     "surface": "frameshift",
+     "vi_surface": "lệch khung"
+    }
+   ]
+  },
+  {
+   "id": "hair-cell",
+   "term": "hair cell",
+   "pos": "noun phrase",
+   "ipa": "/hɛər sɛl/",
+   "meaning_vi": "tế bào lông",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Tế bào cảm giác chuyển dao động cơ học thành tín hiệu điện.",
+   "occurrences": [
+    {
+     "sentence_id": "s38",
+     "surface": "hair cells",
+     "vi_surface": "tế bào lông"
+    },
+    {
+     "sentence_id": "s39",
+     "surface": "hair cells",
+     "vi_surface": "tế bào lông"
+    }
+   ]
+  },
+  {
+   "id": "cochlea",
+   "term": "cochlea",
+   "pos": "noun",
+   "ipa": "/ˈkoʊkliə/",
+   "meaning_vi": "ốc tai",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần tai trong hình xoắn ốc, chứa cơ quan thính giác.",
+   "occurrences": [
+    {
+     "sentence_id": "s38",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    },
+    {
+     "sentence_id": "s39",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "stria-vascularis",
+   "term": "stria vascularis",
+   "pos": "noun phrase",
+   "ipa": "/ˈstraɪə ˌvæskjʊˈlɛərɪs/",
+   "meaning_vi": "vân mạch",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Biểu mô nhiều mạch ở thành ngoài ống ốc tai, tạo nội dịch.",
+   "morphology": [
+    {
+     "part": "vascul-",
+     "type": "root",
+     "meaning_vi": "mạch"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s38",
+     "surface": "stria vascularis",
+     "vi_surface": "vân mạch"
+    }
+   ]
+  },
+  {
+   "id": "congenital",
+   "term": "congenital",
+   "pos": "adjective",
+   "ipa": "/kənˈdʒɛnɪtəl/",
+   "meaning_vi": "bẩm sinh",
+   "category": "academic",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "con-",
+     "type": "prefix",
+     "meaning_vi": "cùng"
+    },
+    {
+     "part": "genit-",
+     "type": "root",
+     "meaning_vi": "sinh ra"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s40",
+     "surface": "congenital",
+     "vi_surface": "bẩm sinh"
+    }
+   ]
+  },
+  {
+   "id": "nonsense",
+   "term": "nonsense",
+   "pos": "adjective",
+   "ipa": "/ˈnɒnsɛns/",
+   "meaning_vi": "vô nghĩa",
+   "category": "academic",
+   "level": 3,
+   "definition_vi": "Biến thể tạo mã kết thúc sớm.",
+   "occurrences": [
+    {
+     "sentence_id": "s42",
+     "surface": "nonsense",
+     "vi_surface": "vô nghĩa"
+    }
+   ]
+  },
+  {
+   "id": "missense",
+   "term": "missense",
+   "pos": "adjective",
+   "ipa": "/ˈmɪsˌsɛns/",
+   "meaning_vi": "sai nghĩa",
+   "category": "academic",
+   "level": 3,
+   "definition_vi": "Biến thể đổi một axit amin.",
+   "morphology": [
+    {
+     "part": "mis-",
+     "type": "prefix",
+     "meaning_vi": "sai"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s44",
+     "surface": "missense",
+     "vi_surface": "sai nghĩa"
+    },
+    {
+     "sentence_id": "s45",
+     "surface": "missense",
+     "vi_surface": "sai nghĩa"
+    }
+   ]
+  },
+  {
+   "id": "temporal-bone",
+   "term": "temporal bone",
+   "pos": "noun phrase",
+   "ipa": "/ˈtɛmpərəl boʊn/",
+   "meaning_vi": "xương thái dương",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Xương ở hai bên nền sọ, chứa tai giữa và tai trong.",
+   "morphology": [
+    {
+     "part": "tempor-",
+     "type": "root",
+     "meaning_vi": "thái dương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s50",
+     "surface": "Temporal bone",
+     "vi_surface": "xương thái dương"
+    }
+   ]
+  },
+  {
+   "id": "anomaly",
+   "term": "anomaly",
+   "pos": "noun",
+   "ipa": "/əˈnɑːməli/",
+   "meaning_vi": "dị tật",
+   "category": "disease",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s50",
+     "surface": "anomalies"
+    }
+   ]
+  }
+ ]
+}

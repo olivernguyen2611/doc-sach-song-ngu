@@ -1,0 +1,788 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch07",
+ "lesson_id": "ch07-l08",
+ "title_en": "Other Medical Conditions",
+ "title_vi": "Các bệnh lý nội khoa khác",
+ "specialty": "ent",
+ "source": {
+  "pages": "103-105"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "103"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "page_marker",
+   "page": "104"
+  },
+  {
+   "id": "b5",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s8"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s9",
+    "s10"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s11"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s19"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s20"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s36",
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s42",
+    "s43",
+    "s44",
+    "s45"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "page_marker",
+   "page": "105"
+  },
+  {
+   "id": "b16",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s46",
+    "s47",
+    "s48"
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s49",
+    "s50",
+    "s51",
+    "s52",
+    "s53",
+    "s54",
+    "s55"
+   ]
+  },
+  {
+   "id": "b18",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s56",
+    "s57",
+    "s58",
+    "s59",
+    "s60",
+    "s61"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Other Medical Conditions",
+   "vi": "Các bệnh lý nội khoa khác"
+  },
+  {
+   "id": "s2",
+   "en": "Many medications taken for conditions such as epilepsy, hypertension, cardiac arrhythmias, and hyperglycemia can induce dizziness symptoms that mimic a vestibular disorder.",
+   "vi": "Nhiều thuốc dùng cho các bệnh như động kinh, tăng huyết áp, rối loạn nhịp tim và tăng đường huyết có thể gây triệu chứng chóng mặt giống rối loạn tiền đình."
+  },
+  {
+   "id": "s3",
+   "en": "Hypoglycemia is common and can cause dizziness.",
+   "vi": "Hạ đường huyết thường gặp và có thể gây chóng mặt."
+  },
+  {
+   "id": "s4",
+   "en": "Psychiatric disorders such as generalized anxiety disorders, panic disorders, agoraphobia (fear of particular locations or situations that induce panic), or acrophobia (fear of heights) can induce dizziness and vertigo.",
+   "vi": "Các rối loạn tâm thần như rối loạn lo âu lan tỏa, rối loạn hoảng sợ, chứng sợ khoảng rộng (sợ những nơi hoặc tình huống nhất định gây hoảng sợ) hoặc chứng sợ độ cao có thể gây choáng váng và chóng mặt."
+  },
+  {
+   "id": "s5",
+   "en": "Chronic ear disease including cholesteatoma can lead to peripheral vestibular disorders, particularly if there is a fistula in the lateral semicircular canal.",
+   "vi": "Bệnh tai mạn tính bao gồm cholesteatoma có thể dẫn tới rối loạn tiền đình ngoại biên, đặc biệt nếu có lỗ rò ở ống bán khuyên ngoài."
+  },
+  {
+   "id": "s6",
+   "en": "In children, otitis media has been linked to dizziness as well [18].",
+   "vi": "Ở trẻ em, viêm tai giữa cũng được ghi nhận có liên quan đến chóng mặt [18]."
+  },
+  {
+   "id": "s7",
+   "en": "Other common conditions including diabetes mellitus, thyroid disease, anemia, autoimmune diseases, and cardiovascular disease can cause dizziness symptoms.",
+   "vi": "Các bệnh thường gặp khác bao gồm đái tháo đường, bệnh tuyến giáp, thiếu máu, bệnh tự miễn và bệnh tim mạch có thể gây triệu chứng chóng mặt."
+  },
+  {
+   "id": "s8",
+   "en": "Family History",
+   "vi": "Tiền sử gia đình"
+  },
+  {
+   "id": "s9",
+   "en": "Several vestibular conditions such as migraine and Menière’s disease can be familial [19].",
+   "vi": "Một số bệnh lý tiền đình như migraine và bệnh Ménière có thể có tính gia đình [19]."
+  },
+  {
+   "id": "s10",
+   "en": "Some familial bilateral vestibular loss syndromes have been identified, and as the cerebellum is involved in control of vestibular function, there are also neurologic conditions that affect the cerebellum such as spinocerebellar ataxia 6 and episodic ataxia syndromes that can cause vertigo symptoms [33].",
+   "vi": "Một số hội chứng mất chức năng tiền đình hai bên có tính gia đình đã được xác định, và vì tiểu não tham gia kiểm soát chức năng tiền đình, cũng có các bệnh thần kinh ảnh hưởng đến tiểu não như thất điều tiểu não – tủy sống type 6 và các hội chứng thất điều từng cơn có thể gây triệu chứng chóng mặt [33]."
+  },
+  {
+   "id": "s11",
+   "en": "Physical Exam",
+   "vi": "Khám thực thể"
+  },
+  {
+   "id": "s12",
+   "en": "The otolaryngologist must evaluate whether the cause of a patient’s dizziness is peripheral (i.e., with its origins in the labyrinth and vestibular nerves), or central (at the level of the brainstem or above).",
+   "vi": "Bác sĩ tai mũi họng phải đánh giá nguyên nhân chóng mặt của bệnh nhân là ngoại biên (tức là có nguồn gốc ở mê nhĩ và dây thần kinh tiền đình) hay trung ương (ở mức thân não trở lên)."
+  },
+  {
+   "id": "s13",
+   "en": "There are two general categories of the bedside vestibular exam: evaluating for static vestibular imbalance and dynamic vestibular imbalance.",
+   "vi": "Khám tiền đình tại giường có hai nhóm chung: đánh giá mất cân bằng tiền đình tĩnh và mất cân bằng tiền đình động."
+  },
+  {
+   "id": "s14",
+   "en": "In performing a clinical examination of the vestibular system, much of the assessment relies on inspecting the eyes.",
+   "vi": "Khi khám lâm sàng hệ tiền đình, phần lớn việc đánh giá dựa vào quan sát mắt."
+  },
+  {
+   "id": "s15",
+   "en": "The static components are observed without performing any provocative maneuvers.",
+   "vi": "Các thành phần tĩnh được quan sát mà không cần thực hiện nghiệm pháp kích thích nào."
+  },
+  {
+   "id": "s16",
+   "en": "These include interpreting the pattern of spontaneous nystagmus if present as well as assessing for proper alignment of the eyes.",
+   "vi": "Chúng gồm diễn giải kiểu rung giật nhãn cầu tự phát nếu có, cũng như đánh giá sự thẳng hàng của hai mắt."
+  },
+  {
+   "id": "s17",
+   "en": "The dynamic components require participation and are observed after the examiner perturbs the patient’s vestibular system.",
+   "vi": "Các thành phần động đòi hỏi sự tham gia và được quan sát sau khi người khám gây nhiễu hệ tiền đình của bệnh nhân."
+  },
+  {
+   "id": "s18",
+   "en": "These dynamic components include assessing for the presence of head-shaking nystagmus, appropriate eye movement responses to head impulse testing, and positional nystagmus.",
+   "vi": "Các thành phần động này gồm đánh giá rung giật nhãn cầu sau lắc đầu, đáp ứng cử động mắt phù hợp với nghiệm pháp lắc đầu nhanh và rung giật nhãn cầu tư thế."
+  },
+  {
+   "id": "s19",
+   "en": "Assessing Static Vestibular Imbalance",
+   "vi": "Đánh giá mất cân bằng tiền đình tĩnh"
+  },
+  {
+   "id": "s20",
+   "en": "Nystagmus",
+   "vi": "Rung giật nhãn cầu"
+  },
+  {
+   "id": "s21",
+   "en": "Nystagmus (Greek for nod off, sleepiness) is the back and forth beating of the eyes.",
+   "vi": "Rung giật nhãn cầu (nystagmus – tiếng Hy Lạp nghĩa là gật gù, buồn ngủ) là sự đập qua lại của mắt."
+  },
+  {
+   "id": "s22",
+   "en": "When nystagmus has two different components—one slow and one fast—we call it jerk nystagmus (Fig. 7.15).",
+   "vi": "Khi rung giật nhãn cầu có hai thành phần khác nhau – một chậm và một nhanh – ta gọi là rung giật nhãn cầu kiểu giật (jerk nystagmus) (Hình 7.15)."
+  },
+  {
+   "id": "s23",
+   "en": "The slow-phase component of nystagmus is the part that is due to the vestibular system.",
+   "vi": "Thành phần pha chậm của rung giật nhãn cầu là phần do hệ tiền đình gây ra."
+  },
+  {
+   "id": "s24",
+   "en": "Nystagmus is often described as referring to the fast or quick phase (e.g., right-beating or left-beating) because the quick phase is the more obvious component on exam.",
+   "vi": "Rung giật nhãn cầu thường được mô tả theo pha nhanh (ví dụ đập phải hay đập trái) vì pha nhanh là thành phần dễ thấy hơn khi khám."
+  },
+  {
+   "id": "s25",
+   "en": "This is unfortunate because it is more useful to understand nystagmus by describing the slow phase, the component of nystagmus that is driven by the vestibular afferents.",
+   "vi": "Điều này đáng tiếc vì sẽ hữu ích hơn nếu hiểu rung giật nhãn cầu bằng cách mô tả pha chậm, thành phần rung giật nhãn cầu do các sợi hướng tâm tiền đình điều khiển."
+  },
+  {
+   "id": "s26",
+   "en": "By knowing the direction of the slow-phase eye movements, we can deduce what part of the labyrinth is being stimulated.",
+   "vi": "Biết hướng của các cử động mắt pha chậm, ta có thể suy ra phần nào của mê nhĩ đang bị kích thích."
+  },
+  {
+   "id": "s27",
+   "en": "Recall that for a peripheral vestibular stimulus, the eyes move in the plane of the stimulated semicircular canal.",
+   "vi": "Nhớ lại rằng với một kích thích tiền đình ngoại biên, mắt chuyển động trong mặt phẳng của ống bán khuyên bị kích thích."
+  },
+  {
+   "id": "s28",
+   "en": "If the physiology above is understood, it is much easier to interpret the nystagmus.",
+   "vi": "Nếu hiểu phần sinh lý ở trên, việc diễn giải rung giật nhãn cầu sẽ dễ dàng hơn nhiều."
+  },
+  {
+   "id": "s29",
+   "en": "<b>Fig. 7.15</b> Jerk nystagmus.",
+   "vi": "<b>Hình 7.15</b> Rung giật nhãn cầu kiểu giật."
+  },
+  {
+   "id": "s30",
+   "en": "Nystagmus due to vestibular stimulation has a slow-phase and a quick-phase.",
+   "vi": "Rung giật nhãn cầu do kích thích tiền đình có một pha chậm và một pha nhanh."
+  },
+  {
+   "id": "s31",
+   "en": "(<b>a</b>) The eyes slowly drift to the left and rapidly reset to the right.",
+   "vi": "( <b>a</b> ) Mắt trôi chậm sang trái và nhanh chóng quay lại sang phải."
+  },
+  {
+   "id": "s32",
+   "en": "(<b>b</b>) If the horizontal position of the pupil is tracked over time, this generates a “sawtooth” pattern of jerk nystagmus, with a slow-phase and quick-phase.",
+   "vi": "( <b>b</b> ) Nếu theo dõi vị trí ngang của đồng tử theo thời gian, sẽ tạo ra dạng “răng cưa” của rung giật nhãn cầu kiểu giật, với pha chậm và pha nhanh."
+  },
+  {
+   "id": "s33",
+   "en": "Nystagmus is often defined as the observed quick-phase (e.g., right-beating), but the slow-phases are the vestibular components.",
+   "vi": "Rung giật nhãn cầu thường được xác định theo pha nhanh quan sát được (ví dụ đập phải), nhưng các pha chậm mới là thành phần tiền đình."
+  },
+  {
+   "id": "s34",
+   "en": "(©Bryan Ward.",
+   "vi": "(©Bryan Ward."
+  },
+  {
+   "id": "s35",
+   "en": "Used with permission)",
+   "vi": "Used with permission)"
+  },
+  {
+   "id": "s36",
+   "en": "For example, in a patient when a left vestibular schwannoma is removed, a spontaneous nystagmus develops immediately after emerging from anesthesia.",
+   "vi": "Ví dụ, ở một bệnh nhân được lấy u bao sợi thần kinh tiền đình bên trái, rung giật nhãn cầu tự phát xuất hiện ngay sau khi tỉnh mê."
+  },
+  {
+   "id": "s37",
+   "en": "We expect the vestibular system on the side of surgery is no longer providing information to the brainstem.",
+   "vi": "Ta dự đoán hệ tiền đình bên phẫu thuật không còn cung cấp thông tin tới thân não."
+  },
+  {
+   "id": "s38",
+   "en": "Spontaneous nystagmus therefore results from imbalance in vestibular input.",
+   "vi": "Do đó, rung giật nhãn cầu tự phát là kết quả của mất cân bằng đường vào tiền đình."
+  },
+  {
+   "id": "s39",
+   "en": "The left labyrinth that underwent surgery no longer provides input to the vestibular nuclei, and the brainstem is therefore receiving an imbalanced signal between the two sides, with relatively greater signal coming from the contralateral right ear.",
+   "vi": "Mê nhĩ trái đã phẫu thuật không còn cung cấp đường vào tới các nhân tiền đình, nên thân não nhận một tín hiệu mất cân bằng giữa hai bên, với tín hiệu từ tai phải đối bên tương đối lớn hơn."
+  },
+  {
+   "id": "s40",
+   "en": "The brain interprets this imbalance as a head rotation to the side of the non-operated ear.",
+   "vi": "Não diễn giải sự mất cân bằng này là đầu xoay về phía tai không phẫu thuật."
+  },
+  {
+   "id": "s41",
+   "en": "We therefore observe a mixed horizontal-torsional nystagmus.",
+   "vi": "Do đó ta quan sát thấy rung giật nhãn cầu hỗn hợp ngang – xoay."
+  },
+  {
+   "id": "s42",
+   "en": "We expect this pattern of nystagmus by thinking about what components of the vestibular system remain.",
+   "vi": "Ta dự đoán được kiểu rung giật nhãn cầu này bằng cách xét những thành phần nào của hệ tiền đình còn lại."
+  },
+  {
+   "id": "s43",
+   "en": "In this case, the contralateral lateral semicircular canal input tells the patient’s brain she must be rotating to that side.",
+   "vi": "Trong trường hợp này, đường vào từ ống bán khuyên ngoài đối bên báo cho não bệnh nhân rằng cô ấy hẳn đang xoay về phía bên đó."
+  },
+  {
+   "id": "s44",
+   "en": "For a rotation to the right ear, the appropriate compensatory reflex is a vestibular-induced eye movement directed toward the surgical side (slow phase), followed by a resetting (quick phase) that is directed away from the side of surgery.",
+   "vi": "Với cử động xoay về phía tai phải, phản xạ bù trừ thích hợp là một cử động mắt do tiền đình hướng về phía bên phẫu thuật (pha chậm), tiếp theo là một cử động hồi vị (pha nhanh) hướng ra xa bên phẫu thuật."
+  },
+  {
+   "id": "s45",
+   "en": "The contralateral posterior canal provides a vertical (slow-phase down or upbeating) and torsional component (slow-phase top-pole of the eyes rolling to the left), and the contralateral superior canal provides a vertical (slow-phase up or downbeating) and torsional component (slow-phase top-pole of the eyes rolling to the left)",
+   "vi": "Ống sau đối bên tạo thành phần dọc (pha chậm xuống hay đập lên) và thành phần xoay (pha chậm cực trên của mắt lăn sang trái), và ống trên đối bên tạo thành phần dọc (pha chậm lên hay đập xuống) và thành phần xoay (pha chậm cực trên của mắt lăn sang trái)"
+  },
+  {
+   "id": "s46",
+   "en": "Right Horizontal Canal Right Superior Canal Right Posterior Canal (Fig. 7.16).",
+   "vi": "Right Horizontal Canal Right Superior Canal Right Posterior Canal (Hình 7.16)."
+  },
+  {
+   "id": "s47",
+   "en": "If these are combined, there is an unopposed horizontal component, the vertical components cancel, and the torsional components sum.",
+   "vi": "Nếu kết hợp các thành phần này, có một thành phần ngang không bị đối kháng, các thành phần dọc triệt tiêu nhau và các thành phần xoay cộng lại."
+  },
+  {
+   "id": "s48",
+   "en": "This is why we observe a mixed horizontal-torsional nystagmus for a peripheral vestibular lesion.",
+   "vi": "Đó là lý do ta quan sát thấy rung giật nhãn cầu hỗn hợp ngang – xoay trong tổn thương tiền đình ngoại biên."
+  },
+  {
+   "id": "s49",
+   "en": "<b>Fig. 7.16</b> Slow-phase eye movements generated by sustained excitation of the individual semicircular canals.",
+   "vi": "<b>Hình 7.16</b> Cử động mắt pha chậm do kích thích kéo dài từng ống bán khuyên."
+  },
+  {
+   "id": "s50",
+   "en": "Excitation of the right lateral semicircular canal generates a horizontal nystagmus with leftward slow phases.",
+   "vi": "Kích thích ống bán khuyên ngoài bên phải gây rung giật nhãn cầu ngang với pha chậm sang trái."
+  },
+  {
+   "id": "s51",
+   "en": "Excitation of the right superior semicircular canal generates an upward and torsional eye movement (counterclockwise with respect to the patient, i.e., superior poles of the eyes move leftward with intorsion of the right eye and extorsion of the left eye).",
+   "vi": "Kích thích ống bán khuyên trên bên phải gây cử động mắt lên trên và xoay (ngược chiều kim đồng hồ đối với bệnh nhân, tức là cực trên của mắt di chuyển sang trái với xoay trong của mắt phải và xoay ngoài của mắt trái)."
+  },
+  {
+   "id": "s52",
+   "en": "Excitation of the right posterior canal results in downward and torsional slow-phase eye movements.",
+   "vi": "Kích thích ống sau bên phải gây cử động mắt pha chậm xuống dưới và xoay."
+  },
+  {
+   "id": "s53",
+   "en": "Note that the torsional eye movements are the same direction for the superior and posterior canals on the same side.",
+   "vi": "Lưu ý các cử động mắt xoay cùng chiều với ống trên và ống sau cùng bên."
+  },
+  {
+   "id": "s54",
+   "en": "(©Bryan Ward.",
+   "vi": "(©Bryan Ward."
+  },
+  {
+   "id": "s55",
+   "en": "Used with permission)",
+   "vi": "Used with permission)"
+  },
+  {
+   "id": "s56",
+   "en": "A nystagmus of peripheral origin can be suppressed by visual fixation.",
+   "vi": "Rung giật nhãn cầu nguồn gốc ngoại biên có thể bị ức chế bởi nhìn cố định."
+  },
+  {
+   "id": "s57",
+   "en": "This means that when looking at a patient’s eyes in room light and asking them to fixate on a target, any nystagmus is likely to be suppressed unless it is robust.",
+   "vi": "Nghĩa là khi quan sát mắt bệnh nhân dưới ánh sáng phòng và yêu cầu họ nhìn cố định vào một mục tiêu, mọi rung giật nhãn cầu có khả năng bị ức chế trừ khi nó mạnh."
+  },
+  {
+   "id": "s58",
+   "en": "In our example above, a spontaneous nystagmus may be seen in visible light only for a few hours after surgery.",
+   "vi": "Trong ví dụ trên, rung giật nhãn cầu tự phát có thể chỉ thấy được dưới ánh sáng thường trong vài giờ sau phẫu thuật."
+  },
+  {
+   "id": "s59",
+   "en": "To bring out the nystagmus, the eyes should be examined with Frenzel lenses (high-diopter glasses, which allow the examiner to see the patient’s eyes clearly but minimize the patient’s ability to fixate) or in darkness with infrared light using video-oculography goggles.",
+   "vi": "Để làm lộ rung giật nhãn cầu, cần khám mắt bằng kính Frenzel (kính độ cao giúp người khám thấy rõ mắt bệnh nhân nhưng hạn chế tối đa khả năng nhìn cố định của bệnh nhân) hoặc trong bóng tối với ánh sáng hồng ngoại bằng kính ghi động mắt video (video-oculography)."
+  },
+  {
+   "id": "s60",
+   "en": "Some observations that should alert the clinician that there may be a central cause of nystagmus include pure vertical and pure torsional nystagmus, regardless of direction of gaze.",
+   "vi": "Một số dấu hiệu nên cảnh báo bác sĩ về khả năng nguyên nhân trung ương gồm rung giật nhãn cầu dọc đơn thuần và xoay đơn thuần, bất kể hướng nhìn."
+  },
+  {
+   "id": "s61",
+   "en": "A mixed horizontal-torsional nystagmus is commonly peripheral (acute unilateral loss as described above) and a mixed vertical-torsional nystagmus is consistent with BPPV and superior canal dehiscence syndrome.",
+   "vi": "Rung giật nhãn cầu hỗn hợp ngang – xoay thường là ngoại biên (mất chức năng cấp một bên như mô tả ở trên) và rung giật nhãn cầu hỗn hợp dọc – xoay phù hợp với BPPV và hội chứng hở ống bán khuyên trên."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "dizziness",
+   "term": "dizziness",
+   "pos": "noun",
+   "ipa": "/ˈdɪzinəs/",
+   "meaning_vi": "chóng mặt",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Cảm giác mất thăng bằng hoặc choáng váng.",
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "dizziness",
+     "vi_surface": "chóng mặt"
+    },
+    {
+     "sentence_id": "s3",
+     "surface": "dizziness",
+     "vi_surface": "chóng mặt"
+    },
+    {
+     "sentence_id": "s4",
+     "surface": "dizziness",
+     "vi_surface": "chóng mặt"
+    }
+   ]
+  },
+  {
+   "id": "vertigo",
+   "term": "vertigo",
+   "pos": "noun",
+   "ipa": "/ˈvɜːrtɪɡoʊ/",
+   "meaning_vi": "chóng mặt",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "vertigo",
+     "vi_surface": "chóng mặt"
+    },
+    {
+     "sentence_id": "s10",
+     "surface": "vertigo",
+     "vi_surface": "chóng mặt"
+    }
+   ]
+  },
+  {
+   "id": "semicircular-canal",
+   "term": "semicircular canal",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛmiˈsɜːrkjələr kəˈnæl/",
+   "meaning_vi": "ống bán khuyên",
+   "category": "anatomy",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "semi-",
+     "type": "prefix",
+     "meaning_vi": "nửa"
+    },
+    {
+     "part": "circul-",
+     "type": "root",
+     "meaning_vi": "vòng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "semicircular canal",
+     "vi_surface": "ống bán khuyên"
+    },
+    {
+     "sentence_id": "s27",
+     "surface": "semicircular canal",
+     "vi_surface": "ống bán khuyên"
+    },
+    {
+     "sentence_id": "s43",
+     "surface": "semicircular canal",
+     "vi_surface": "ống bán khuyên"
+    }
+   ]
+  },
+  {
+   "id": "fistula",
+   "term": "fistula",
+   "pos": "noun",
+   "ipa": "/ˈfɪstʃələ/",
+   "meaning_vi": "lỗ rò",
+   "category": "sign",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "fistula",
+     "vi_surface": "lỗ rò"
+    }
+   ]
+  },
+  {
+   "id": "cholesteatoma",
+   "term": "cholesteatoma",
+   "pos": "noun",
+   "ipa": "/koʊˌlɛstiəˈtoʊmə/",
+   "meaning_vi": "cholesteatoma",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Khối biểu mô sừng hóa phát triển trong tai giữa, phá hủy xương.",
+   "morphology": [
+    {
+     "part": "chole-",
+     "type": "root",
+     "meaning_vi": "mật"
+    },
+    {
+     "part": "steat-",
+     "type": "root",
+     "meaning_vi": "mỡ"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "cholesteatoma",
+     "vi_surface": "cholesteatoma"
+    }
+   ]
+  },
+  {
+   "id": "labyrinth",
+   "term": "labyrinth",
+   "pos": "noun",
+   "ipa": "/ˈlæbərɪnθ/",
+   "meaning_vi": "mê nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Tai trong, gồm ốc tai và hệ tiền đình.",
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "labyrinth",
+     "vi_surface": "mê nhĩ"
+    },
+    {
+     "sentence_id": "s26",
+     "surface": "labyrinth",
+     "vi_surface": "mê nhĩ"
+    },
+    {
+     "sentence_id": "s39",
+     "surface": "labyrinth",
+     "vi_surface": "Mê nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "imbalance",
+   "term": "imbalance",
+   "pos": "noun",
+   "ipa": "/ɪmˈbæləns/",
+   "meaning_vi": "mất thăng bằng",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Khó giữ tư thế, dễ ngã.",
+   "morphology": [
+    {
+     "part": "im-",
+     "type": "prefix",
+     "meaning_vi": "không"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "imbalance"
+    },
+    {
+     "sentence_id": "s19",
+     "surface": "Imbalance"
+    },
+    {
+     "sentence_id": "s38",
+     "surface": "imbalance"
+    }
+   ]
+  },
+  {
+   "id": "nystagmus",
+   "term": "nystagmus",
+   "pos": "noun",
+   "ipa": "/nɪˈstæɡməs/",
+   "meaning_vi": "rung giật nhãn cầu",
+   "category": "sign",
+   "level": 1,
+   "definition_vi": "Cử động mắt nhịp nhàng, không tự chủ.",
+   "occurrences": [
+    {
+     "sentence_id": "s16",
+     "surface": "nystagmus",
+     "vi_surface": "rung giật nhãn cầu"
+    },
+    {
+     "sentence_id": "s18",
+     "surface": "nystagmus",
+     "vi_surface": "rung giật nhãn cầu"
+    },
+    {
+     "sentence_id": "s20",
+     "surface": "Nystagmus",
+     "vi_surface": "Rung giật nhãn cầu"
+    }
+   ]
+  },
+  {
+   "id": "afferent",
+   "term": "afferent",
+   "pos": "adjective",
+   "ipa": "/ˈæfərənt/",
+   "meaning_vi": "hướng tâm",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Dẫn tín hiệu từ ngoại vi về trung ương.",
+   "morphology": [
+    {
+     "part": "af-",
+     "type": "prefix",
+     "meaning_vi": "về phía"
+    },
+    {
+     "part": "fer-",
+     "type": "root",
+     "meaning_vi": "mang"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s25",
+     "surface": "afferents",
+     "vi_surface": "hướng tâm"
+    }
+   ]
+  },
+  {
+   "id": "vestibular-schwannoma",
+   "term": "vestibular schwannoma",
+   "pos": "noun phrase",
+   "ipa": "/vɛˈstɪbjələr ʃwɑːˈnoʊmə/",
+   "meaning_vi": "u bao sợi thần kinh tiền đình",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "schwann",
+     "type": "root",
+     "meaning_vi": "tế bào Schwann"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s36",
+     "surface": "vestibular schwannoma",
+     "vi_surface": "u bao sợi thần kinh tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "dehiscence",
+   "term": "dehiscence",
+   "pos": "noun",
+   "ipa": "/dɪˈhɪsəns/",
+   "meaning_vi": "hở (vỏ xương)",
+   "category": "sign",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s61",
+     "surface": "dehiscence"
+    }
+   ]
+  }
+ ]
+}

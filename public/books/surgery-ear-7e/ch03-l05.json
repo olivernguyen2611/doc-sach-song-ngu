@@ -1,0 +1,1281 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch03",
+ "lesson_id": "ch03-l05",
+ "title_en": "Anatomy of the Temporal Bone and Skull Base with Surgical Implications (Fig. 3.44–3.55)",
+ "title_vi": "Giải phẫu xương thái dương và nền sọ, ứng dụng trong phẫu thuật (Hình 3.44–3.55)",
+ "specialty": "ent",
+ "source": {
+  "pages": "48-54"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "48"
+  },
+  {
+   "id": "b2",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "page_marker",
+   "page": "49"
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s18",
+    "s19",
+    "s20",
+    "s21"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "page_marker",
+   "page": "50"
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s27",
+    "s28",
+    "s29",
+    "s30"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "page_marker",
+   "page": "51"
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "page_marker",
+   "page": "52"
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s43",
+    "s44",
+    "s45",
+    "s46",
+    "s47",
+    "s48"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s49",
+    "s50",
+    "s51",
+    "s52",
+    "s53",
+    "s54"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "page_marker",
+   "page": "53"
+  },
+  {
+   "id": "b16",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s55",
+    "s56",
+    "s57",
+    "s58",
+    "s59",
+    "s60",
+    "s61",
+    "s62",
+    "s63"
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s64",
+    "s65",
+    "s66",
+    "s67",
+    "s68"
+   ]
+  },
+  {
+   "id": "b18",
+   "type": "page_marker",
+   "page": "54"
+  },
+  {
+   "id": "b19",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s69",
+    "s70",
+    "s71",
+    "s72"
+   ]
+  },
+  {
+   "id": "b20",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s73"
+   ]
+  },
+  {
+   "id": "b21",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s74",
+    "s75"
+   ]
+  },
+  {
+   "id": "b22",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s76"
+   ]
+  },
+  {
+   "id": "b23",
+   "type": "references",
+   "items": [
+    {
+     "sentence_ids": [
+      "s77"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s78"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s79"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s80"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s81"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s82"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s83"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s84"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s85"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s86"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s87"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s88"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s89"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s90"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s91"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s92"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s93"
+     ]
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "<b>Fig. 3.44</b> Posterior view of the internal auditory canal and cerebellopontine angle as seen from a retrosigmoid perspective.",
+   "vi": "<b>Hình 3.44</b> Ống tai trong và góc cầu tiểu não nhìn từ phía sau theo góc nhìn sau xoang sigma."
+  },
+  {
+   "id": "s2",
+   "en": "The seventh and eighth cranial nerves traverse the internal auditory canal from their origin at the pons.",
+   "vi": "Dây thần kinh sọ VII và VIII đi qua ống tai trong từ nguyên ủy ở cầu não."
+  },
+  {
+   "id": "s3",
+   "en": "The facial nerve (7) begins anteroinferior to the origin of the eighth nerve (8) at the brainstem, rotating to become anterosuperior at the canal’s lateral boundary, known as the fundus.",
+   "vi": "Dây thần kinh mặt (7) bắt đầu ở phía trước dưới so với nguyên ủy của dây VIII (8) tại thân não, xoay dần để nằm ở trước trên tại giới hạn ngoài của ống, gọi là đáy ống tai trong."
+  },
+  {
+   "id": "s4",
+   "en": "The eighth nerve fibers split into vestibular (VN) and cochlear (CN) components, which rotate 90° from the porus (medial opening to the canal) to the fundus [16].",
+   "vi": "Các sợi của dây VIII tách thành phần tiền đình (VN) và ốc tai (CN), xoay 90° từ lỗ ống tai trong (lỗ mở phía trong của ống) đến đáy ống [16]."
+  },
+  {
+   "id": "s5",
+   "en": "At the brainstem, the cochlear fibers are inferior to the vestibular fibers, but become anterior to the vestibular nerve at the fundus.",
+   "vi": "Tại thân não, các sợi ốc tai nằm dưới các sợi tiền đình, nhưng nằm trước dây thần kinh tiền đình ở đáy ống."
+  },
+  {
+   "id": "s6",
+   "en": "The vestibular nerve further splits into superior (SV) and inferior (IV) vestibular nerves.",
+   "vi": "Dây thần kinh tiền đình lại chia thành dây tiền đình trên (SV) và dưới (IV)."
+  },
+  {
+   "id": "s7",
+   "en": "The cell bodies for the firstorder vestibular afferent neurons are found in the vestibular (Scarpa’s)",
+   "vi": "Thân tế bào của các neuron tiền đình hướng tâm bậc một nằm trong hạch tiền đình (Scarpa),"
+  },
+  {
+   "id": "s8",
+   "en": "<b>Fig. 3.45</b> Orientation of nerves at the fundus of the internal auditory canal.",
+   "vi": "<b>Hình 3.45</b> Hướng của các dây thần kinh ở đáy ống tai trong."
+  },
+  {
+   "id": "s9",
+   "en": "A Anterior, P posterior, S superior, I inferior, SV superior vestibular nerve, IV inferior vestibular nerve, 7 facial nerve, C cochlear nerve, VC vertical crest also known eponymously as “Bill’s Bar,” TC transverse crest.",
+   "vi": "A: trước; P: sau; S: trên; I: dưới; SV: dây thần kinh tiền đình trên; IV: dây thần kinh tiền đình dưới; 7: dây thần kinh mặt; C: dây thần kinh ốc tai; VC: mào dọc, còn gọi theo tên người là “thanh Bill” (Bill’s Bar); TC: mào ngang."
+  },
+  {
+   "id": "s10",
+   "en": "It is important to emphasize that the orientation of the nerves at the fundus varies as the bundles traverse their course towards the pons.",
+   "vi": "Cần nhấn mạnh rằng hướng của các dây thần kinh ở đáy ống thay đổi khi các bó đi dần về phía cầu não."
+  },
+  {
+   "id": "s11",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use) ganglia, found at the distal SV and IV nerves.",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use) ở đoạn xa của dây SV và IV."
+  },
+  {
+   "id": "s12",
+   "en": "The superior vestibular nerve innervates the lateral semicircular canal, superior semicircular canal, and utricle.",
+   "vi": "Dây thần kinh tiền đình trên chi phối ống bán khuyên ngoài, ống bán khuyên trên và soan nang."
+  },
+  {
+   "id": "s13",
+   "en": "The inferior vestibular nerve innervates the saccule, and also gives off the singular nerve to innervate the posterior semicircular canal.",
+   "vi": "Dây thần kinh tiền đình dưới chi phối cầu nang và cũng tách ra dây thần kinh đơn độc (singular nerve) để chi phối ống bán khuyên sau."
+  },
+  {
+   "id": "s14",
+   "en": "The glial-Schwann sheath junction, also known eponymously as the Obersteiner-Redlich zone, represents the transition point along the nerve from central to peripheral myelin.",
+   "vi": "Chỗ nối bao thần kinh đệm – Schwann, còn gọi là vùng Obersteiner-Redlich, là điểm chuyển tiếp dọc theo dây thần kinh từ myelin trung ương sang myelin ngoại biên."
+  },
+  {
+   "id": "s15",
+   "en": "Though variable in location, this zone is typically found at or medial to the porus [3].",
+   "vi": "Dù vị trí thay đổi, vùng này thường nằm tại hoặc phía trong lỗ ống tai trong [3]."
+  },
+  {
+   "id": "s16",
+   "en": "While historically vestibular schwannomas have been thought to arise from this transition zone, more recent evidence suggests most schwannomas arise more distally [15].",
+   "vi": "Trước đây u bao sợi thần kinh tiền đình được cho là phát sinh từ vùng chuyển tiếp này, nhưng bằng chứng gần đây hơn cho thấy phần lớn các u phát sinh ở đoạn xa hơn [15]."
+  },
+  {
+   "id": "s17",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  },
+  {
+   "id": "s18",
+   "en": "<b>Fig. 3.46</b> Ventral perspective of the pons and medulla illustrating the anatomical relationships of the cranial nerves.",
+   "vi": "<b>Hình 3.46</b> Mặt bụng cầu não và hành não minh họa liên quan giải phẫu của các dây thần kinh sọ."
+  },
+  {
+   "id": "s19",
+   "en": "Note that the facial nerve (7) enters the lower lateral pons inferior to the eighth (8) nerve.",
+   "vi": "Lưu ý dây thần kinh mặt (7) đi vào phần dưới – ngoài cầu não ở phía dưới dây VIII (8)."
+  },
+  {
+   "id": "s20",
+   "en": "5 Trigeminal nerve, 6 abducens nerve [5].",
+   "vi": "5: dây thần kinh sinh ba; 6: dây thần kinh vận nhãn ngoài [5]."
+  },
+  {
+   "id": "s21",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  },
+  {
+   "id": "s22",
+   "en": "<b>Fig. 3.47</b> Arterial supply to the cerebellum includes the posterior inferior cerebellar artery (PICA), anterior inferior cerebellar artery (AICA), and superior cerebellar artery (SCA).",
+   "vi": "<b>Hình 3.47</b> Nguồn cấp máu cho tiểu não gồm động mạch tiểu não sau dưới (PICA), động mạch tiểu não trước dưới (AICA) và động mạch tiểu não trên (SCA)."
+  },
+  {
+   "id": "s23",
+   "en": "The SCA arises from the basilar artery near its terminal bifurcation.",
+   "vi": "SCA xuất phát từ động mạch thân nền gần chỗ chia đôi tận."
+  },
+  {
+   "id": "s24",
+   "en": "The PICA is often the largest branch of the vertebral artery.",
+   "vi": "PICA thường là nhánh lớn nhất của động mạch đốt sống."
+  },
+  {
+   "id": "s25",
+   "en": "Its anterior medullary segment passes near the hypoglossal nerve rootlets, while its lateral and tonsillomedullary segment passes near the origins of the 9th, 10th, and 11th cranial nerves.",
+   "vi": "Đoạn hành não trước của nó đi gần các rễ con dây thần kinh hạ thiệt, trong khi đoạn bên và đoạn hạnh nhân – hành não đi gần nguyên ủy của các dây thần kinh sọ IX, X và XI."
+  },
+  {
+   "id": "s26",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  },
+  {
+   "id": "s27",
+   "en": "<b>Fig. 3.48</b> Frontal (<b>a</b>) and lateral (<b>b</b>) views of the brainstem and vertebrobasilar system.",
+   "vi": "<b>Hình 3.48</b> Thân não và hệ động mạch đốt sống – thân nền nhìn trước (<b>a</b>) và nhìn bên (<b>b</b>)."
+  },
+  {
+   "id": "s28",
+   "en": "Paired vertebral arteries merge to form a single midline basilar artery, supplying the spinal cord, brainstem, cerebellum, and occipital lobes.",
+   "vi": "Hai động mạch đốt sống hợp lại tạo thành một động mạch thân nền duy nhất ở đường giữa, cấp máu cho tủy sống, thân não, tiểu não và thùy chẩm."
+  },
+  {
+   "id": "s29",
+   "en": "The anterior inferior cerebellar artery (AICA) most commonly branches from the basilar artery, but may also arise more inferiorly at the vertebrobasilar junction, or even less frequently, from the vertebral artery.",
+   "vi": "Động mạch tiểu não trước dưới (AICA) thường tách từ động mạch thân nền, nhưng cũng có thể xuất phát thấp hơn ở chỗ nối đốt sống – thân nền, hoặc hiếm hơn nữa, từ động mạch đốt sống."
+  },
+  {
+   "id": "s30",
+   "en": "Proximal penetrating AICA",
+   "vi": "Các nhánh xuyên đoạn gần của AICA"
+  },
+  {
+   "id": "s31",
+   "en": "<b>Fig. 3.49</b> Cranial nerves 9, 10, and 11 as well as the internal jugular vein pass through the jugular foramen.",
+   "vi": "<b>Hình 3.49</b> Các dây thần kinh sọ IX, X và XI cùng tĩnh mạch cảnh trong đi qua lỗ tĩnh mạch cảnh."
+  },
+  {
+   "id": "s32",
+   "en": "Cranial nerve 12, which passes through the hypoglossal canal, is another important neural consideration in surgeries involving the jugular foramen.",
+   "vi": "Dây thần kinh sọ XII, đi qua ống thần kinh hạ thiệt, là một yếu tố thần kinh quan trọng khác cần lưu ý trong các phẫu thuật liên quan đến lỗ tĩnh mạch cảnh."
+  },
+  {
+   "id": "s33",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use) branches supply the brainstem, while a lateral branch gives off the internal auditory or labyrinthine artery.",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use) cấp máu cho thân não, trong khi một nhánh bên tách ra động mạch ống tai trong hay động mạch mê nhĩ."
+  },
+  {
+   "id": "s34",
+   "en": "Less commonly, the labyrinthine artery can arise as a branch of the basilar artery.",
+   "vi": "Ít gặp hơn, động mạch mê nhĩ có thể là một nhánh của động mạch thân nền."
+  },
+  {
+   "id": "s35",
+   "en": "A small branch is frequently seen to pass between the 7th and 8th cranial nerves, and can serve as a useful surgical landmark.",
+   "vi": "Một nhánh nhỏ thường được thấy đi giữa dây thần kinh sọ VII và VIII và có thể là mốc phẫu thuật hữu ích."
+  },
+  {
+   "id": "s36",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  },
+  {
+   "id": "s37",
+   "en": "<b>Fig. 3.50</b> Axial (<b>a</b>), coronal (<b>b</b>), and lateral (<b>c</b>) views of the jugular foramen region.",
+   "vi": "<b>Hình 3.50</b> Vùng lỗ tĩnh mạch cảnh nhìn trên mặt phẳng ngang (<b>a</b>), đứng ngang (<b>b</b>) và nhìn bên (<b>c</b>)."
+  },
+  {
+   "id": "s38",
+   "en": "The jugular foramen is divided into two parts by a fibrous or bony septum called the jugular spine into the anteromedial pars nervosa and the posterolateral pars vascularis.",
+   "vi": "Lỗ tĩnh mạch cảnh được một vách xơ hoặc xương gọi là gai tĩnh mạch cảnh chia thành hai phần: phần thần kinh ở trước trong và phần mạch ở sau ngoài."
+  },
+  {
+   "id": "s39",
+   "en": "The pars nervosa contains the inferior petrosal sinus and CN 9, while the pars vascularis contains the jugular bulb and cranial nerves 10 and 11. The jugular tubercle, part of the occipital bone, forms the roof of the hypoglossal canal.",
+   "vi": "Phần thần kinh chứa xoang đá dưới và dây IX, trong khi phần mạch chứa hành tĩnh mạch cảnh và các dây thần kinh sọ X và XI. Củ tĩnh mạch cảnh, một phần của xương chẩm, tạo nên trần của ống thần kinh hạ thiệt."
+  },
+  {
+   "id": "s40",
+   "en": "The jugular vein is separated from the carotid anteriorly by a thin ridge of bone called the carotid ridge.",
+   "vi": "Tĩnh mạch cảnh được ngăn cách với động mạch cảnh ở phía trước bởi một gờ xương mỏng gọi là gờ cảnh."
+  },
+  {
+   "id": "s41",
+   "en": "TMJ Temporomandibular joint, ET Eustachian tube, ME middle ear, FN facial nerve, IPS inferior petrosal sinus, JT jugular tubercle, 7 facial nerve, 8 vestibulocochlear nerve, 9 glossopharyngeal nerve, 10 vagus nerve, 11c cranial root of the accessory nerve, 11a spinal root of the accessory nerve, HC hypoglossal canal, CA cochlear aqueduct.",
+   "vi": "TMJ: khớp thái dương – hàm dưới; ET: vòi nhĩ; ME: tai giữa; FN: dây thần kinh mặt; IPS: xoang đá dưới; JT: củ tĩnh mạch cảnh; 7: dây thần kinh mặt; 8: dây thần kinh tiền đình – ốc tai; 9: dây thần kinh thiệt hầu; 10: dây thần kinh lang thang; 11c: rễ sọ của dây thần kinh phụ; 11a: rễ tủy của dây thần kinh phụ; HC: ống thần kinh hạ thiệt; CA: cống ốc tai."
+  },
+  {
+   "id": "s42",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  },
+  {
+   "id": "s43",
+   "en": "<b>Fig. 3.51</b> Axial cross-sections demonstrate the relationship of the cranial nerves to the jugular vein and carotid artery in a jugular foramen approach.",
+   "vi": "<b>Hình 3.51</b> Các lát cắt ngang minh họa liên quan của các dây thần kinh sọ với tĩnh mạch cảnh và động mạch cảnh trong đường vào lỗ tĩnh mạch cảnh."
+  },
+  {
+   "id": "s44",
+   "en": "(<b>a</b>) The lower cranial nerves lie below the plane of the jugular bulb.",
+   "vi": "(<b>a</b>) Các dây thần kinh sọ thấp nằm dưới mặt phẳng hành tĩnh mạch cảnh."
+  },
+  {
+   "id": "s45",
+   "en": "Here, there is relatively wide bony separation between the vein and carotid artery.",
+   "vi": "Ở đây có khoảng cách xương tương đối rộng giữa tĩnh mạch và động mạch cảnh."
+  },
+  {
+   "id": "s46",
+   "en": "(<b>b</b>) The lower cranial nerves are aligned in the fibroosseous septum between the jugular vein and inferior petrosal sinus at the level of the mid-jugular foramen.",
+   "vi": "(<b>b</b>) Các dây thần kinh sọ thấp nằm thẳng hàng trong vách xơ – xương giữa tĩnh mạch cảnh và xoang đá dưới ở mức giữa lỗ tĩnh mạch cảnh."
+  },
+  {
+   "id": "s47",
+   "en": "(<b>c</b>) Extracranially, the lower cranial nerves are narrowly sandwiched between the carotid and jugular vein.",
+   "vi": "(<b>c</b>) Ở ngoài sọ, các dây thần kinh sọ thấp bị kẹp sát giữa động mạch cảnh và tĩnh mạch cảnh."
+  },
+  {
+   "id": "s48",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  },
+  {
+   "id": "s49",
+   "en": "<b>Fig. 3.52</b> Detail of the neurovascular relationships of the jugular foramen in lateral (surgical) (<b>a</b>) and axial (<b>b</b>) views.",
+   "vi": "<b>Hình 3.52</b> Chi tiết liên quan mạch – thần kinh của lỗ tĩnh mạch cảnh nhìn bên (theo hướng phẫu thuật) (<b>a</b>) và trên mặt phẳng ngang (<b>b</b>)."
+  },
+  {
+   "id": "s50",
+   "en": "The dashed line marks the level of the axial view.",
+   "vi": "Đường đứt nét đánh dấu mức của hình cắt ngang."
+  },
+  {
+   "id": "s51",
+   "en": "The lower cranial nerves turn 90° from their root entry zone to their exit out of the jugular foramen.",
+   "vi": "Các dây thần kinh sọ thấp đổi hướng 90° từ vùng rễ vào đến chỗ ra khỏi lỗ tĩnh mạch cảnh."
+  },
+  {
+   "id": "s52",
+   "en": "Several perforations connect the medial jugular vein to the lateral aspect of the inferior petrosal sinus.",
+   "vi": "Một số lỗ thủng nối tĩnh mạch cảnh phía trong với mặt ngoài xoang đá dưới."
+  },
+  {
+   "id": "s53",
+   "en": "When jugular foramen tumors penetrate the medial pars nervosa, it is often through these perforations that the tumor can involve the inferior petrosal sinus.",
+   "vi": "Khi khối u lỗ tĩnh mạch cảnh xâm lấn phần thần kinh phía trong, thường chính qua các lỗ này mà khối u có thể lan đến xoang đá dưới."
+  },
+  {
+   "id": "s54",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  },
+  {
+   "id": "s55",
+   "en": "<b>Fig. 3.53</b> (<b>a</b>) In this exposure of the jugular foramen, the facial nerve has been rerouted anteriorly, and the canal wall taken down.",
+   "vi": "<b>Hình 3.53</b> (<b>a</b>) Trong phẫu trường bộc lộ lỗ tĩnh mạch cảnh này, dây thần kinh mặt đã được chuyển hướng ra trước và tường ống tai đã được hạ."
+  },
+  {
+   "id": "s56",
+   "en": "Neither maneuver is required for most jugular foramen tumors.",
+   "vi": "Phần lớn các u lỗ tĩnh mạch cảnh không cần cả hai thao tác này."
+  },
+  {
+   "id": "s57",
+   "en": "The sternocleidomastoid muscle is retracted posteriorly, while the digastric and stylohyoid muscles have been reflected anteriorly.",
+   "vi": "Cơ ức đòn chũm được banh ra sau, trong khi cơ hai bụng và cơ trâm móng được lật ra trước."
+  },
+  {
+   "id": "s58",
+   "en": "Note the lateral process of C1, which serves as a surgical landmark for the vertebral artery as it exits the vertebra’s foramen transversarium to enter the brainstem.",
+   "vi": "Lưu ý mỏm ngang C1, là mốc phẫu thuật của động mạch đốt sống khi nó ra khỏi lỗ ngang đốt sống để đi vào thân não."
+  },
+  {
+   "id": "s59",
+   "en": "MC Mandibular condyle, EAM external acoustic meatus, 7 facial nerve, 9 glossopharyngeal nerve, 10 vagus nerve, 11 accessory nerve, 12 hypoglossal nerve, SM styloid muscle, AP ascending pharyngeal artery, EC external carotid, IC internal carotid, JV jugular vein, SCM sternocleidomastoid muscle, C1 transverse process of C1, DM digastric muscle.",
+   "vi": "MC: lồi cầu xương hàm dưới; EAM: lỗ ống tai ngoài; 7: dây thần kinh mặt; 9: dây thần kinh thiệt hầu; 10: dây thần kinh lang thang; 11: dây thần kinh phụ; 12: dây thần kinh hạ thiệt; SM: cơ trâm; AP: động mạch hầu lên; EC: động mạch cảnh ngoài; IC: động mạch cảnh trong; JV: tĩnh mạch cảnh; SCM: cơ ức đòn chũm; C1: mỏm ngang C1; DM: cơ hai bụng."
+  },
+  {
+   "id": "s60",
+   "en": "(<b>b</b>) Surgical view following a postauricular infratemporal fossa type B approach.",
+   "vi": "(<b>b</b>) Phẫu trường sau đường vào hố dưới thái dương típ B qua đường sau tai."
+  },
+  {
+   "id": "s61",
+   "en": "The carotid artery has been exposed along its horizontal portion, allowing access to the apical petrous bone and clivus.",
+   "vi": "Động mạch cảnh đã được bộc lộ dọc đoạn ngang, cho phép tiếp cận phần đỉnh xương đá và dốc nền."
+  },
+  {
+   "id": "s62",
+   "en": "ET Eustachian tube, MMA middle meningeal artery, MFD middle fossa dura, V3 third division of trigeminal nerve, MC mandibular condyle, ZA zygomatic arch.",
+   "vi": "ET: vòi nhĩ; MMA: động mạch màng não giữa; MFD: màng cứng hố sọ giữa; V3: nhánh ba của dây thần kinh sinh ba; MC: lồi cầu xương hàm dưới; ZA: cung gò má."
+  },
+  {
+   "id": "s63",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  },
+  {
+   "id": "s64",
+   "en": "<b>Fig. 3.54</b> Bone removal in a far lateral approach to the foramen magnum as seen from above (<b>a</b>) and below (<b>b</b>).",
+   "vi": "<b>Hình 3.54</b> Lấy bỏ xương trong đường vào xa bên đến lỗ chẩm, nhìn từ trên (<b>a</b>) và từ dưới (<b>b</b>)."
+  },
+  {
+   "id": "s65",
+   "en": "The anterior limits of bony removal are the ear canal (EC), facial nerve (FN), and jugular foramen (JF).",
+   "vi": "Giới hạn trước của việc lấy xương là ống tai (EC), dây thần kinh mặt (FN) và lỗ tĩnh mạch cảnh (JF)."
+  },
+  {
+   "id": "s66",
+   "en": "A portion of the occipital condyle (C) is removed.",
+   "vi": "Một phần lồi cầu chẩm (C) được lấy bỏ."
+  },
+  {
+   "id": "s67",
+   "en": "HC Hypoglossal canal.",
+   "vi": "HC: ống thần kinh hạ thiệt."
+  },
+  {
+   "id": "s68",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  },
+  {
+   "id": "s69",
+   "en": "<b>Fig. 3.55</b> In this posterolateral view of a far lateral approach, laminectomy of the first three cervical vertebrae has been performed, allowing increased cervical exposure.",
+   "vi": "<b>Hình 3.55</b> Trong hình nhìn sau – bên của đường vào xa bên này, đã cắt cung sau ba đốt sống cổ đầu tiên, cho phép bộc lộ vùng cổ rộng hơn."
+  },
+  {
+   "id": "s70",
+   "en": "The vertebral artery (VA) can be seen passing through the foramen transversarium of the cervical vertebrae.",
+   "vi": "Có thể thấy động mạch đốt sống (VA) đi qua lỗ ngang của các đốt sống cổ."
+  },
+  {
+   "id": "s71",
+   "en": "JV Jugular vein.",
+   "vi": "JV: tĩnh mạch cảnh."
+  },
+  {
+   "id": "s72",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  },
+  {
+   "id": "s73",
+   "en": "Conclusions",
+   "vi": "Kết luận"
+  },
+  {
+   "id": "s74",
+   "en": "The temporal bone is irregularly shaped and filled with numerous neurovascular structures that are critically important for the maintenance of life and quality of life.",
+   "vi": "Xương thái dương có hình dạng không đều và chứa nhiều cấu trúc mạch – thần kinh có tầm quan trọng sống còn đối với sự sống và chất lượng cuộc sống."
+  },
+  {
+   "id": "s75",
+   "en": "Consequently, understanding the surgical anatomy of the temporal bone is extremely important for otologic surgeons.",
+   "vi": "Vì vậy, hiểu biết giải phẫu phẫu thuật của xương thái dương là cực kỳ quan trọng đối với phẫu thuật viên tai. # bổ sung nhãn OCR lỗi (Hình 3.18, 3.39)"
+  },
+  {
+   "id": "s76",
+   "en": "References",
+   "vi": "Tài liệu tham khảo"
+  },
+  {
+   "id": "s77",
+   "en": "Bennett ML, Zhang D, Labadie RF, Noble JH. Comparison of middle ear visualization with endoscopy and microscopy. Otol Neurotol. 2016;37:362–6.",
+   "vi": "Bennett ML, Zhang D, Labadie RF, Noble JH. Comparison of middle ear visualization with endoscopy and microscopy. Otol Neurotol. 2016;37:362–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s78",
+   "en": "Bloustine S, Langston L, Miller T. Ear-cough (Arnold’s) reflex. Ann Otol Rhinol Laryngol. 1976;85:406–7.",
+   "vi": "Bloustine S, Langston L, Miller T. Ear-cough (Arnold’s) reflex. Ann Otol Rhinol Laryngol. 1976;85:406–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s79",
+   "en": "Bridger MW, Farkashidy J. The distribution of neuroglia and Schwann cells in the 8th nerve of man. J Laryngol Otol. 1980;94:1353–62.",
+   "vi": "Bridger MW, Farkashidy J. The distribution of neuroglia and Schwann cells in the 8th nerve of man. J Laryngol Otol. 1980;94:1353–62.",
+   "no_translate": true
+  },
+  {
+   "id": "s80",
+   "en": "Cheatle AH. Surgical anatomy of the temporal bone. London: Churchill; 1907.",
+   "vi": "Cheatle AH. Surgical anatomy of the temporal bone. London: Churchill; 1907.",
+   "no_translate": true
+  },
+  {
+   "id": "s81",
+   "en": "Corrales CE, Jackler RK, Mudry A. Perpetuation of errors in illustrations of cranial nerve anatomy. J Neurosurg. 2016;28:1–7.",
+   "vi": "Corrales CE, Jackler RK, Mudry A. Perpetuation of errors in illustrations of cranial nerve anatomy. J Neurosurg. 2016;28:1–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s82",
+   "en": "Donaldson JA, Duckert LG, Lambert PM, et al. Anson-Donaldson surgical anatomy of the temporal bone. New York: Raven Press. Appeared in 4 editions over 1967–1992.",
+   "vi": "Donaldson JA, Duckert LG, Lambert PM, et al. Anson-Donaldson surgical anatomy of the temporal bone. New York: Raven Press. Appeared in 4 editions over 1967–1992.",
+   "no_translate": true
+  },
+  {
+   "id": "s83",
+   "en": "Gulya AJ, Schuknecht HF. Anatomy of the temporal bone with surgical implications. New York: Informa. Appeared in 3 editions over the years 1995–2007.",
+   "vi": "Gulya AJ, Schuknecht HF. Anatomy of the temporal bone with surgical implications. New York: Informa. Appeared in 3 editions over the years 1995–2007.",
+   "no_translate": true
+  },
+  {
+   "id": "s84",
+   "en": "Hitselberger WE, House WF. Acoustic neuroma diagnosis. External auditory canal hypesthesia as an early sign. Arch Otolaryngol. 1966;83:218–21.",
+   "vi": "Hitselberger WE, House WF. Acoustic neuroma diagnosis. External auditory canal hypesthesia as an early sign. Arch Otolaryngol. 1966;83:218–21.",
+   "no_translate": true
+  },
+  {
+   "id": "s85",
+   "en": "Jackler RK, Cho M. A new theory to explain the genesis of petrous apex cholesterol granuloma. Otol Neurotol. 2003;24:96–106.",
+   "vi": "Jackler RK, Cho M. A new theory to explain the genesis of petrous apex cholesterol granuloma. Otol Neurotol. 2003;24:96–106.",
+   "no_translate": true
+  },
+  {
+   "id": "s86",
+   "en": "Jackler RK. Atlas of skull base surgery and neurotology. 2nd ed. New York: Thieme; 2009.",
+   "vi": "Jackler RK. Atlas of skull base surgery and neurotology. 2nd ed. New York: Thieme; 2009.",
+   "no_translate": true
+  },
+  {
+   "id": "s87",
+   "en": "Jackler RK, Gralapp C, Mudry A. Revisiting Max Brödel’s 1939 classic coronal illustration of the ear. Otol Neurotol. 2014;35:555–60.",
+   "vi": "Jackler RK, Gralapp C, Mudry A. Revisiting Max Brödel’s 1939 classic coronal illustration of the ear. Otol Neurotol. 2014;35:555–60.",
+   "no_translate": true
+  },
+  {
+   "id": "s88",
+   "en": "Lustig LR, Jackler RK, Mandelcorn R. The history of otology through its eponyms I: anatomy. Am J Otol. 1998;19:371–38.",
+   "vi": "Lustig LR, Jackler RK, Mandelcorn R. The history of otology through its eponyms I: anatomy. Am J Otol. 1998;19:371–38.",
+   "no_translate": true
+  },
+  {
+   "id": "s89",
+   "en": "Mudry A. The origin of eponyms used in cochlear anatomy. Otol Neurotol. 2001;22:258–63.",
+   "vi": "Mudry A. The origin of eponyms used in cochlear anatomy. Otol Neurotol. 2001;22:258–63.",
+   "no_translate": true
+  },
+  {
+   "id": "s90",
+   "en": "Rhoton A. 3D anatomy and surgical approaches of the temporal bone and adjacent areas, Supplement to neurosurgery a three-part supplement, 61. Dublin: Medtronic & Carl Zeiss Meditec; 2007.",
+   "vi": "Rhoton A. 3D anatomy and surgical approaches of the temporal bone and adjacent areas, Supplement to neurosurgery a three-part supplement, 61. Dublin: Medtronic & Carl Zeiss Meditec; 2007.",
+   "no_translate": true
+  },
+  {
+   "id": "s91",
+   "en": "Roosli C, Linthicum FH Jr, Cureoglu S, Merchant SN. What is the site of origin of Cochleovestibular Schwannomas? Audiol Neurotol. 2012;17:121–5.",
+   "vi": "Roosli C, Linthicum FH Jr, Cureoglu S, Merchant SN. What is the site of origin of Cochleovestibular Schwannomas? Audiol Neurotol. 2012;17:121–5.",
+   "no_translate": true
+  },
+  {
+   "id": "s92",
+   "en": "Silverstein H, Norrell H, Haberkamp T, McDaniel AB. The unrecognized rotation of the vestibular and cochlear nerves from the labyrinth to the brain stem: its implications to surgery of the eighth cranial nerve. Otolaryngol Head Neck Surg. 1986;95:543–9.",
+   "vi": "Silverstein H, Norrell H, Haberkamp T, McDaniel AB. The unrecognized rotation of the vestibular and cochlear nerves from the labyrinth to the brain stem: its implications to surgery of the eighth cranial nerve. Otolaryngol Head Neck Surg. 1986;95:543–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s93",
+   "en": "Tuttle AH, The surgical anatomy and surgery of the ear. Detroit: Davis, 1892.",
+   "vi": "Tuttle AH, The surgical anatomy and surgery of the ear. Detroit: Davis, 1892.",
+   "no_translate": true
+  }
+ ],
+ "vocab": [
+  {
+   "id": "internal-auditory-canal",
+   "term": "internal auditory canal",
+   "pos": "noun phrase",
+   "ipa": "/ɪnˈtɜːrnəl ˈɔːdɪtɔːri kəˈnæl/",
+   "meaning_vi": "ống tai trong",
+   "category": "anatomy",
+   "level": 2,
+   "abbreviation": "IAC",
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "internal auditory canal",
+     "vi_surface": "Ống tai trong"
+    },
+    {
+     "sentence_id": "s2",
+     "surface": "internal auditory canal",
+     "vi_surface": "ống tai trong"
+    },
+    {
+     "sentence_id": "s8",
+     "surface": "internal auditory canal",
+     "vi_surface": "ống tai trong"
+    }
+   ]
+  },
+  {
+   "id": "cerebellopontine-angle",
+   "term": "cerebellopontine angle",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛrəˌbɛloʊˈpɑːntaɪn ˈæŋɡəl/",
+   "meaning_vi": "góc cầu tiểu não",
+   "category": "anatomy",
+   "level": 2,
+   "abbreviation": "CPA",
+   "morphology": [
+    {
+     "part": "cerebell-",
+     "type": "root",
+     "meaning_vi": "tiểu não"
+    },
+    {
+     "part": "pont-",
+     "type": "root",
+     "meaning_vi": "cầu não"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "cerebellopontine angle",
+     "vi_surface": "góc cầu tiểu não"
+    }
+   ]
+  },
+  {
+   "id": "facial-nerve",
+   "term": "facial nerve",
+   "pos": "noun phrase",
+   "ipa": "/ˈfeɪʃəl nɜːrv/",
+   "meaning_vi": "dây thần kinh mặt",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "CN VII",
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "facial nerve",
+     "vi_surface": "Dây thần kinh mặt"
+    },
+    {
+     "sentence_id": "s9",
+     "surface": "facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    },
+    {
+     "sentence_id": "s19",
+     "surface": "facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    }
+   ]
+  },
+  {
+   "id": "afferent",
+   "term": "afferent",
+   "pos": "adjective",
+   "ipa": "/ˈæfərənt/",
+   "meaning_vi": "hướng tâm",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Dẫn tín hiệu từ ngoại vi về trung ương.",
+   "morphology": [
+    {
+     "part": "af-",
+     "type": "prefix",
+     "meaning_vi": "về phía"
+    },
+    {
+     "part": "fer-",
+     "type": "root",
+     "meaning_vi": "mang"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "afferent",
+     "vi_surface": "hướng tâm"
+    }
+   ]
+  },
+  {
+   "id": "bill-s-bar",
+   "term": "Bill's bar",
+   "pos": "noun phrase",
+   "ipa": "/bɪlz bɑːr/",
+   "meaning_vi": "thanh Bill",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Mào xương dọc ở đáy ống tai trong, ngăn dây VII với dây tiền đình trên.",
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "Bill’s Bar",
+     "vi_surface": "thanh Bill"
+    }
+   ]
+  },
+  {
+   "id": "semicircular-canal",
+   "term": "semicircular canal",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛmiˈsɜːrkjələr kəˈnæl/",
+   "meaning_vi": "ống bán khuyên",
+   "category": "anatomy",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "semi-",
+     "type": "prefix",
+     "meaning_vi": "nửa"
+    },
+    {
+     "part": "circul-",
+     "type": "root",
+     "meaning_vi": "vòng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "semicircular canal",
+     "vi_surface": "ống bán khuyên"
+    },
+    {
+     "sentence_id": "s13",
+     "surface": "semicircular canal",
+     "vi_surface": "ống bán khuyên"
+    }
+   ]
+  },
+  {
+   "id": "utricle",
+   "term": "utricle",
+   "pos": "noun",
+   "ipa": "/ˈjuːtrɪkəl/",
+   "meaning_vi": "soan nang",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "utricle",
+     "vi_surface": "soan nang"
+    }
+   ]
+  },
+  {
+   "id": "saccule",
+   "term": "saccule",
+   "pos": "noun",
+   "ipa": "/ˈsækjuːl/",
+   "meaning_vi": "cầu nang",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "sacc-",
+     "type": "root",
+     "meaning_vi": "túi"
+    },
+    {
+     "part": "-ule",
+     "type": "suffix",
+     "meaning_vi": "nhỏ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "saccule",
+     "vi_surface": "cầu nang"
+    }
+   ]
+  },
+  {
+   "id": "vestibular-schwannoma",
+   "term": "vestibular schwannoma",
+   "pos": "noun phrase",
+   "ipa": "/vɛˈstɪbjələr ʃwɑːˈnoʊmə/",
+   "meaning_vi": "u bao sợi thần kinh tiền đình",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "schwann",
+     "type": "root",
+     "meaning_vi": "tế bào Schwann"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s16",
+     "surface": "vestibular schwannomas",
+     "vi_surface": "u bao sợi thần kinh tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "ventral",
+   "term": "ventral",
+   "pos": "adjective",
+   "ipa": "/ˈvɛntrəl/",
+   "meaning_vi": "bụng",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "ventr-",
+     "type": "root",
+     "meaning_vi": "bụng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s18",
+     "surface": "Ventral",
+     "vi_surface": "bụng"
+    }
+   ]
+  },
+  {
+   "id": "trigeminal-nerve",
+   "term": "trigeminal nerve",
+   "pos": "noun phrase",
+   "ipa": "/traɪˈdʒɛmɪnəl nɜːrv/",
+   "meaning_vi": "dây thần kinh sinh ba",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "CN V",
+   "morphology": [
+    {
+     "part": "tri-",
+     "type": "prefix",
+     "meaning_vi": "ba"
+    },
+    {
+     "part": "gemin-",
+     "type": "root",
+     "meaning_vi": "sinh đôi"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s20",
+     "surface": "Trigeminal nerve",
+     "vi_surface": "dây thần kinh sinh ba"
+    },
+    {
+     "sentence_id": "s62",
+     "surface": "trigeminal nerve",
+     "vi_surface": "dây thần kinh sinh ba"
+    }
+   ]
+  },
+  {
+   "id": "jugular-foramen",
+   "term": "jugular foramen",
+   "pos": "noun phrase",
+   "ipa": "/ˈdʒʌɡjʊlər fəˈreɪmən/",
+   "meaning_vi": "lỗ tĩnh mạch cảnh",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Lỗ ở nền sọ cho tĩnh mạch cảnh trong và dây IX, X, XI đi qua.",
+   "occurrences": [
+    {
+     "sentence_id": "s31",
+     "surface": "jugular foramen",
+     "vi_surface": "lỗ tĩnh mạch cảnh"
+    },
+    {
+     "sentence_id": "s32",
+     "surface": "jugular foramen",
+     "vi_surface": "lỗ tĩnh mạch cảnh"
+    },
+    {
+     "sentence_id": "s37",
+     "surface": "jugular foramen",
+     "vi_surface": "lỗ tĩnh mạch cảnh"
+    }
+   ]
+  },
+  {
+   "id": "jugular-bulb",
+   "term": "jugular bulb",
+   "pos": "noun phrase",
+   "ipa": "/ˈdʒʌɡjʊlər bʌlb/",
+   "meaning_vi": "hành tĩnh mạch cảnh",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Chỗ phình đầu tĩnh mạch cảnh trong, nằm dưới hòm nhĩ.",
+   "occurrences": [
+    {
+     "sentence_id": "s39",
+     "surface": "jugular bulb",
+     "vi_surface": "hành tĩnh mạch cảnh"
+    },
+    {
+     "sentence_id": "s44",
+     "surface": "jugular bulb",
+     "vi_surface": "hành tĩnh mạch cảnh"
+    }
+   ]
+  },
+  {
+   "id": "glossopharyngeal-nerve",
+   "term": "glossopharyngeal nerve",
+   "pos": "noun phrase",
+   "ipa": "/ˌɡlɑːsoʊfəˈrɪndʒiəl nɜːrv/",
+   "meaning_vi": "dây thần kinh thiệt hầu",
+   "category": "anatomy",
+   "level": 2,
+   "abbreviation": "CN IX",
+   "morphology": [
+    {
+     "part": "gloss(o)-",
+     "type": "root",
+     "meaning_vi": "lưỡi"
+    },
+    {
+     "part": "pharyng-",
+     "type": "root",
+     "meaning_vi": "hầu"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s41",
+     "surface": "glossopharyngeal nerve",
+     "vi_surface": "dây thần kinh thiệt hầu"
+    },
+    {
+     "sentence_id": "s59",
+     "surface": "glossopharyngeal nerve",
+     "vi_surface": "dây thần kinh thiệt hầu"
+    }
+   ]
+  },
+  {
+   "id": "vestibulocochlear-nerve",
+   "term": "vestibulocochlear nerve",
+   "pos": "noun phrase",
+   "ipa": "/vɛˌstɪbjəloʊˈkoʊkliər nɜːrv/",
+   "meaning_vi": "dây thần kinh tiền đình – ốc tai",
+   "category": "anatomy",
+   "level": 2,
+   "abbreviation": "CN VIII",
+   "occurrences": [
+    {
+     "sentence_id": "s41",
+     "surface": "vestibulocochlear nerve",
+     "vi_surface": "dây thần kinh tiền đình – ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "cochlear-aqueduct",
+   "term": "cochlear aqueduct",
+   "pos": "noun phrase",
+   "ipa": "/ˈkɒkliər ˈækwɪdʌkt/",
+   "meaning_vi": "cống ốc tai",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Ống nối khoang ngoại dịch ốc tai với khoang dưới nhện.",
+   "occurrences": [
+    {
+     "sentence_id": "s41",
+     "surface": "cochlear aqueduct",
+     "vi_surface": "cống ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "perforation",
+   "term": "perforation",
+   "pos": "noun",
+   "ipa": "/ˌpɜːrfəˈreɪʃən/",
+   "meaning_vi": "lỗ thủng",
+   "category": "sign",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "per-",
+     "type": "prefix",
+     "meaning_vi": "xuyên qua"
+    },
+    {
+     "part": "for-",
+     "type": "root",
+     "meaning_vi": "khoan"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s52",
+     "surface": "perforations",
+     "vi_surface": "lỗ thủng"
+    },
+    {
+     "sentence_id": "s53",
+     "surface": "perforations"
+    }
+   ]
+  },
+  {
+   "id": "middle-meningeal-artery",
+   "term": "middle meningeal artery",
+   "pos": "noun phrase",
+   "ipa": "/ˈmɪdəl məˈnɪndʒiəl ˈɑːrtəri/",
+   "meaning_vi": "động mạch màng não giữa",
+   "category": "anatomy",
+   "level": 2,
+   "abbreviation": "MMA",
+   "occurrences": [
+    {
+     "sentence_id": "s62",
+     "surface": "middle meningeal artery",
+     "vi_surface": "động mạch màng não giữa"
+    }
+   ]
+  },
+  {
+   "id": "temporal-bone",
+   "term": "temporal bone",
+   "pos": "noun phrase",
+   "ipa": "/ˈtɛmpərəl boʊn/",
+   "meaning_vi": "xương thái dương",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Xương ở hai bên nền sọ, chứa tai giữa và tai trong.",
+   "morphology": [
+    {
+     "part": "tempor-",
+     "type": "root",
+     "meaning_vi": "thái dương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s74",
+     "surface": "temporal bone",
+     "vi_surface": "Xương thái dương"
+    },
+    {
+     "sentence_id": "s75",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    }
+   ]
+  }
+ ]
+}

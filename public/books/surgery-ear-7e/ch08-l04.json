@@ -1,0 +1,952 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch08",
+ "lesson_id": "ch08-l04",
+ "title_en": "Hearing Loss Associated with SLC26A4",
+ "title_vi": "Nghe kém liên quan đến SLC26A4",
+ "specialty": "ent",
+ "source": {
+  "pages": "121-123"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "121"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s5",
+    "s6",
+    "s7"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s8",
+    "s9",
+    "s10",
+    "s11"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s12",
+    "s13"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s14"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s15",
+    "s16",
+    "s17",
+    "s18"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s19",
+    "s20",
+    "s21"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "page_marker",
+   "page": "122"
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s22",
+    "s23",
+    "s24",
+    "s25"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s26"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s32"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s33"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43"
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s44",
+    "s45",
+    "s46",
+    "s47"
+   ]
+  },
+  {
+   "id": "b18",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s48",
+    "s49"
+   ]
+  },
+  {
+   "id": "b19",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s50"
+   ]
+  },
+  {
+   "id": "b20",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s51",
+    "s52",
+    "s53",
+    "s54"
+   ]
+  },
+  {
+   "id": "b21",
+   "type": "page_marker",
+   "page": "123"
+  },
+  {
+   "id": "b22",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s55",
+    "s56",
+    "s57",
+    "s58",
+    "s59"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Hearing Loss Associated with <i>SLC26A4</i>",
+   "vi": "Nghe kém liên quan đến <i>SLC26A4</i>"
+  },
+  {
+   "id": "s2",
+   "en": "<i>SLC26A4</i>, a gene encoding protein that functions as a chloride, bicarbonate, and iodine transporter, is expressed in supporting cells of the cochlea, thyroid, and kidney.",
+   "vi": "<i>SLC26A4</i>, một gen mã hóa protein có chức năng vận chuyển clorua, bicarbonat và iod, được biểu hiện ở các tế bào nâng đỡ của ốc tai, tuyến giáp và thận."
+  },
+  {
+   "id": "s3",
+   "en": "<i>SLC26A4</i> autosomal-recessive pathogenic variants are associated with non-syndromic hearing loss with enlargement of the vestibular aqueduct as well as Pendred Syndrome [65, 66].",
+   "vi": "Các biến thể gây bệnh lặn nhiễm sắc thể thường ở <i>SLC26A4</i> liên quan đến nghe kém không hội chứng kèm giãn cống tiền đình cũng như hội chứng Pendred [65, 66]."
+  },
+  {
+   "id": "s4",
+   "en": "Pendred Syndrome describes a condition characterized by bilateral sensorineural hearing loss with the development of thyroid goiter [67].",
+   "vi": "Hội chứng Pendred mô tả một bệnh đặc trưng bởi nghe kém tiếp nhận hai bên kèm sự phát triển bướu giáp [67]."
+  },
+  {
+   "id": "s5",
+   "en": "Variants in <i>SLC26A4</i> are the second-most commonly identified genetic cause found in patients who are deaf or hard of hearing [8, 68, 69].",
+   "vi": "Các biến thể ở <i>SLC26A4</i> là nguyên nhân di truyền được xác định phổ biến thứ hai ở bệnh nhân điếc hoặc nghe kém [8, 68, 69]."
+  },
+  {
+   "id": "s6",
+   "en": "In patients who have undergone temporal bone imaging and are identified to have enlarged vestibular aqueduct, bi-allelic pathogenic variants in <i>SLC26A4</i>, can be identified in up to 40% of individuals [68].",
+   "vi": "Ở bệnh nhân đã được chẩn đoán hình ảnh xương thái dương và phát hiện giãn cống tiền đình, có thể xác định các biến thể gây bệnh hai alen ở <i>SLC26A4</i> ở tới 40% số người [68]."
+  },
+  {
+   "id": "s7",
+   "en": "Furthermore, individuals with unilateral hearing loss and unilateral enlargement of the vestibular aqueduct, pathogenic variants in <i>SLC26A4</i> are frequently identified [70].",
+   "vi": "Hơn nữa, ở những người nghe kém một bên và giãn cống tiền đình một bên, thường phát hiện được các biến thể gây bệnh ở <i>SLC26A4</i> [70]."
+  },
+  {
+   "id": "s8",
+   "en": "Patients with bi-allelic <i>SLC26A4</i> variants have a broad range of sensorineural hearing loss severity from mild to profound.",
+   "vi": "Bệnh nhân có biến thể hai alen ở <i>SLC26A4</i> có mức độ nghe kém tiếp nhận rất khác nhau, từ nhẹ đến sâu."
+  },
+  {
+   "id": "s9",
+   "en": "Progression of hearing loss is typical, particularly rapid progression.",
+   "vi": "Nghe kém tiến triển là điển hình, đặc biệt là tiến triển nhanh."
+  },
+  {
+   "id": "s10",
+   "en": "Even within families, there is a range of hearing severity and progression with little genotype/phenotype correlation.",
+   "vi": "Ngay cả trong cùng gia đình, mức độ nghe kém và tiến triển cũng khác nhau với rất ít tương quan kiểu gen/kiểu hình."
+  },
+  {
+   "id": "s11",
+   "en": "Discovery of hearing loss can be at birth or shortly thereafter [71, 72].",
+   "vi": "Nghe kém có thể được phát hiện lúc sinh hoặc ngay sau đó [71, 72]."
+  },
+  {
+   "id": "s12",
+   "en": "The penetrance of thyroid phenotypes is quite variable with some family members developing thyroid goiter and others not [72, 73].",
+   "vi": "Độ thấm của kiểu hình tuyến giáp rất thay đổi, có thành viên gia đình phát triển bướu giáp và có người không [72, 73]."
+  },
+  {
+   "id": "s13",
+   "en": "While it has been believed that thyroid goiter and thyroid insufficiency in Pendred syndrome occurred during or after the second decade, it has now become apparent that thyroid insufficiency can occur at birth and affected infants can present with congenital hypothyroidism [74].",
+   "vi": "Dù trước đây người ta cho rằng bướu giáp và suy giáp trong hội chứng Pendred xảy ra trong hoặc sau thập niên thứ hai của cuộc đời, nay đã rõ rằng suy giáp có thể xảy ra ngay lúc sinh và trẻ mắc bệnh có thể biểu hiện suy giáp bẩm sinh [74]."
+  },
+  {
+   "id": "s14",
+   "en": "Hearing Loss Associated with Variants in <i>MYO7A</i>, <i>CDH23</i>, and Other Genes Associated with Stereocilia Apparatus",
+   "vi": "Nghe kém liên quan đến biến thể ở <i>MYO7A</i>, <i>CDH23</i> và các gen khác liên quan đến bộ máy lông lập thể"
+  },
+  {
+   "id": "s15",
+   "en": "The organ of Corti contains hair cells; specialized mechanosensors that respond to sound.",
+   "vi": "Cơ quan Corti chứa các tế bào lông – những thụ thể cơ học chuyên biệt đáp ứng với âm thanh."
+  },
+  {
+   "id": "s16",
+   "en": "The apical surface of each hair cell supports a size-organized cluster of actin fibril packed stereocilia [75].",
+   "vi": "Mặt đỉnh của mỗi tế bào lông mang một cụm lông lập thể xếp theo kích thước, chứa đầy sợi actin [75]."
+  },
+  {
+   "id": "s17",
+   "en": "Stereocilia, ordered from shortest to tallest, are tethered in succession through tip-links composed of PCDH15 and CDH23 [76–78].",
+   "vi": "Các lông lập thể, xếp từ ngắn nhất đến cao nhất, được nối liên tiếp với nhau bằng các liên kết đỉnh cấu tạo từ PCDH15 và CDH23 [76–78]."
+  },
+  {
+   "id": "s18",
+   "en": "Each tip link forms an attachment to the adjacent tallest stereocilia through an upper tip link density composed of MYO7A, Harmonin (USH1C), and Sans (USH1G) [79, 80].",
+   "vi": "Mỗi liên kết đỉnh gắn vào lông lập thể cao hơn kế cận qua một vùng đậm đặc liên kết đỉnh phía trên (upper tip link density) cấu tạo từ MYO7A, Harmonin (USH1C) và Sans (USH1G) [79, 80]."
+  },
+  {
+   "id": "s19",
+   "en": "Pathogenic variants in all genes encoding this group of proteins known to be expressed in stereocilia tip link [81], apart from <i>USH1G</i>, can be associated with either non-syndromic hearing loss or with Usher Syndrome.",
+   "vi": "Các biến thể gây bệnh ở tất cả các gen mã hóa nhóm protein được biết là biểu hiện ở liên kết đỉnh lông lập thể [81], trừ <i>USH1G</i>, đều có thể liên quan đến nghe kém không hội chứng hoặc hội chứng Usher."
+  },
+  {
+   "id": "s20",
+   "en": "Autosomal-recessive pathogenic variants in <i>MYO7A</i>, <i>CDH23</i>, <i>PCDH15</i>, <i>USH1C</i>, and <i>USH1G</i> are associated with Usher Syndrome Type 1 as each are expressed in the retina as well the inner ear cite: [157].",
+   "vi": "Các biến thể gây bệnh lặn nhiễm sắc thể thường ở <i>MYO7A</i>, <i>CDH23</i>, <i>PCDH15</i>, <i>USH1C</i> và <i>USH1G</i> liên quan đến hội chứng Usher type 1 vì mỗi gen đều được biểu hiện ở võng mạc cũng như tai trong cite: [157]."
+  },
+  {
+   "id": "s21",
+   "en": "<i>MYO7A</i> is associated with both recessive and dominant non-syndromic hearing loss, <i>DFNB2, DFNA11</i>; CDH23 is associated with recessive non\u0000syn-dromic hearing loss <i>DFNB12</i>; PCDH15 is associated with <i>DFNB23;</i> and USH1C is associated with recessive non\u0000syn-dromic hearing loss <i>DFNB18A</i> (OMIM).",
+   "vi": "<i>MYO7A</i> liên quan đến cả nghe kém không hội chứng lặn và trội, <i>DFNB2, DFNA11</i>; CDH23 liên quan đến nghe kém không hội chứng lặn <i>DFNB12</i>; PCDH15 liên quan đến <i>DFNB23;</i> và USH1C liên quan đến nghe kém không hội chứng lặn <i>DFNB18A</i> (OMIM)."
+  },
+  {
+   "id": "s22",
+   "en": "One of the greatest challenges for patients who harbor pathogenic variants in genes that can cause either Usher Syndrome or non-syndromic hearing loss is to predict which patients will have non-syndromic hearing loss versus those that will go on to develop retinitis pigmentosa and fall under the category of Usher Syndrome Type 1. For <i>MYO7A, CDH23, or PCDH15 pathogenic variants identified</i> in deaf or hard of hearing infants, there remain ambiguities, but some correlations exist to reasonably predict whether a child has non-syndromic hearing loss or Usher Syndrome Type 1. For <i>CDH23</i>, genotype–phenotype correlations have emerged where missense variants that retain some functions are associated with non-syndromic hearing loss (<i>DFNB12</i>) while variants that result in absent or severely impaired proteins result in Usher Syndrome [82].",
+   "vi": "Một trong những thách thức lớn nhất đối với bệnh nhân mang biến thể gây bệnh ở các gen có thể gây hội chứng Usher hoặc nghe kém không hội chứng là dự đoán bệnh nhân nào sẽ chỉ bị nghe kém không hội chứng và bệnh nhân nào sẽ tiến tới viêm võng mạc sắc tố và thuộc nhóm hội chứng Usher type 1. Với <i>các biến thể gây bệnh MYO7A, CDH23 hoặc PCDH15 được phát hiện</i> ở trẻ nhũ nhi điếc hoặc nghe kém, vẫn còn nhiều điểm chưa rõ, nhưng có một số tương quan giúp dự đoán hợp lý một trẻ bị nghe kém không hội chứng hay hội chứng Usher type 1. Với <i>CDH23</i>, các tương quan kiểu gen – kiểu hình đã xuất hiện, trong đó các biến thể sai nghĩa còn giữ một phần chức năng liên quan đến nghe kém không hội chứng (<i>DFNB12</i>), còn các biến thể gây mất hoặc suy giảm nặng protein dẫn tới hội chứng Usher [82]."
+  },
+  {
+   "id": "s23",
+   "en": "For individuals who harbor bi-allelic variants where at least one of the variants retains protein function, that individual is more likely to have only hearing loss and not develop vision loss.",
+   "vi": "Với những người mang biến thể hai alen trong đó ít nhất một biến thể còn giữ chức năng protein, người đó nhiều khả năng chỉ bị nghe kém mà không bị mất thị lực."
+  },
+  {
+   "id": "s24",
+   "en": "For <i>MYO7A</i>, similar predictions are made where variant proteins with residual function are more likely to result in hearing loss only (<i>DFNB2</i>) whereas those with loss of function are more likely to result in Usher Syndrome Type 1 [83].",
+   "vi": "Với <i>MYO7A</i>, các dự đoán tương tự cũng được đưa ra, trong đó các protein biến thể còn chức năng tồn dư nhiều khả năng chỉ gây nghe kém (<i>DFNB2</i>), còn các biến thể mất chức năng nhiều khả năng gây hội chứng Usher type 1 [83]."
+  },
+  {
+   "id": "s25",
+   "en": "For <i>PCDH15</i>, missense variants that retain protein function are more likely to be associated with <i>DFNB23</i> and variants causing loss of protein function associated with Usher Syndrome Type 1 [84].",
+   "vi": "Với <i>PCDH15</i>, các biến thể sai nghĩa còn giữ chức năng protein nhiều khả năng liên quan đến <i>DFNB23</i>, và các biến thể gây mất chức năng protein liên quan đến hội chứng Usher type 1 [84]."
+  },
+  {
+   "id": "s26",
+   "en": "Hearing Loss Associated with <i>TMC1</i> and Other Genes Associated with the Mechanoelectrical Transduction Channel",
+   "vi": "Nghe kém liên quan đến <i>TMC1</i> và các gen khác liên quan đến kênh chuyển đổi cơ – điện"
+  },
+  {
+   "id": "s27",
+   "en": "Despite two decades of research into the composition and function of the mechanotransduction channel, the complete set of proteins composing this channel remains unknown [85, 86].",
+   "vi": "Dù đã có hai thập kỷ nghiên cứu về thành phần và chức năng của kênh chuyển đổi cơ – điện, bộ protein đầy đủ cấu thành kênh này vẫn chưa được biết [85, 86]."
+  },
+  {
+   "id": "s28",
+   "en": "Nonetheless, evidence points to a group of proteins encoded by the genes <i>TMC1, LHFPL5</i>, and <i>TMIE</i> that compose part of the mechanoelectrical transduction channel.",
+   "vi": "Dù vậy, bằng chứng chỉ ra một nhóm protein được mã hóa bởi các gen <i>TMC1, LHFPL5</i> và <i>TMIE</i> cấu thành một phần của kênh chuyển đổi cơ – điện."
+  },
+  {
+   "id": "s29",
+   "en": "Autosomal-recessive or autosomal-dominant pathogenic variants in <i>TMC1</i> are associated with sensorineural hearing loss [81].",
+   "vi": "Các biến thể gây bệnh lặn hoặc trội nhiễm sắc thể thường ở <i>TMC1</i> liên quan đến nghe kém tiếp nhận [81]."
+  },
+  {
+   "id": "s30",
+   "en": "<i>LHFPL5</i>, and <i>TMIE</i> are only associated with autosomal-recessive bilateral congenital sensorineural hearing loss.",
+   "vi": "<i>LHFPL5</i> và <i>TMIE</i> chỉ liên quan đến nghe kém tiếp nhận bẩm sinh hai bên lặn nhiễm sắc thể thường."
+  },
+  {
+   "id": "s31",
+   "en": "The phenotype associated with this group of genes is progressive bilateral sensorineural [87–89].",
+   "vi": "Kiểu hình liên quan đến nhóm gen này là nghe kém tiếp nhận hai bên tiến triển [87–89]."
+  },
+  {
+   "id": "s32",
+   "en": "Syndromic Hearing Loss",
+   "vi": "Nghe kém hội chứng"
+  },
+  {
+   "id": "s33",
+   "en": "Usher Syndrome",
+   "vi": "Hội chứng Usher"
+  },
+  {
+   "id": "s34",
+   "en": "Usher Syndrome is an autosomal-recessive condition characterized by early onset sensorineural hearing loss with or without balance issues followed by the development of retinitis pigmentosa.",
+   "vi": "Hội chứng Usher là một bệnh lặn nhiễm sắc thể thường đặc trưng bởi nghe kém tiếp nhận khởi phát sớm có hoặc không kèm rối loạn thăng bằng, sau đó là sự phát triển viêm võng mạc sắc tố."
+  },
+  {
+   "id": "s35",
+   "en": "Usher Syndrome is characterized into three types.",
+   "vi": "Hội chứng Usher được chia thành ba type."
+  },
+  {
+   "id": "s36",
+   "en": "Usher Syndrome Type 1 is characterized by profound congenital bilateral sensorineural hearing loss, balance dysfunction, and retinitis pigmentosa.",
+   "vi": "Hội chứng Usher type 1 đặc trưng bởi nghe kém tiếp nhận sâu hai bên bẩm sinh, rối loạn chức năng thăng bằng và viêm võng mạc sắc tố."
+  },
+  {
+   "id": "s37",
+   "en": "Retinitis pigmentosa is typically absent in infancy and early childhood but symptoms can begin in the first decade of life.",
+   "vi": "Viêm võng mạc sắc tố thường không có ở tuổi nhũ nhi và đầu tuổi trẻ em nhưng triệu chứng có thể bắt đầu trong thập niên đầu đời."
+  },
+  {
+   "id": "s38",
+   "en": "Early signs of retinitis pigmentosa can include difficulty with night vision with young children reporting being afraid of the dark.",
+   "vi": "Dấu hiệu sớm của viêm võng mạc sắc tố có thể là khó nhìn ban đêm, trẻ nhỏ kể là sợ bóng tối."
+  },
+  {
+   "id": "s39",
+   "en": "The retinopathy progresses to loss of peripheral vision with the remaining vision being a small area of central vision.",
+   "vi": "Bệnh võng mạc tiến triển tới mất thị lực ngoại vi, thị lực còn lại chỉ là một vùng nhỏ thị lực trung tâm."
+  },
+  {
+   "id": "s40",
+   "en": "Balance abnormalities may become evident in infancy and early childhood presenting as motor delays in the acquisition of sitting independently and walking prior to 16 months of age.",
+   "vi": "Bất thường thăng bằng có thể biểu hiện rõ ở tuổi nhũ nhi và đầu tuổi trẻ em dưới dạng chậm phát triển vận động như chậm tự ngồi và chậm biết đi (sau 16 tháng tuổi)."
+  },
+  {
+   "id": "s41",
+   "en": "The genes associated with Usher Syndrome Type 1 are <i>MYO7A, CDH23, PCDH15, USH1C</i>, and <i>USH1G</i> [90].",
+   "vi": "Các gen liên quan đến hội chứng Usher type 1 là <i>MYO7A, CDH23, PCDH15, USH1C</i> và <i>USH1G</i> [90]."
+  },
+  {
+   "id": "s42",
+   "en": "Prior to onset of retinal disease, Usher Syndrome Type 1 is clinically indistinguishable from non-syndromic profound sensorineural hearing loss.",
+   "vi": "Trước khi khởi phát bệnh võng mạc, hội chứng Usher type 1 trên lâm sàng không phân biệt được với nghe kém tiếp nhận sâu không hội chứng."
+  },
+  {
+   "id": "s43",
+   "en": "Hence, genetic testing is needed to identify this condition early and to help make habilitation decisions in an infant or young child who may have significant vision limitations in teenage years.",
+   "vi": "Vì vậy, cần xét nghiệm di truyền để xác định sớm bệnh này và giúp đưa ra các quyết định phục hồi chức năng nghe ở trẻ nhũ nhi hoặc trẻ nhỏ có thể bị hạn chế thị lực đáng kể ở tuổi thiếu niên."
+  },
+  {
+   "id": "s44",
+   "en": "Usher Syndrome Type 2 is characterized by mildmoderate congenital sensorineural hearing loss that does not progress.",
+   "vi": "Hội chứng Usher type 2 đặc trưng bởi nghe kém tiếp nhận bẩm sinh mức nhẹ – trung bình không tiến triển."
+  },
+  {
+   "id": "s45",
+   "en": "Vision loss begins in the second decade and will present as difficulty with tasks requiring peripheral vision such as passing the vision screening to obtain a state-issued driver’s license.",
+   "vi": "Mất thị lực bắt đầu ở thập niên thứ hai và biểu hiện bằng khó khăn khi làm các việc đòi hỏi thị lực ngoại vi, như vượt qua bài sàng lọc thị lực để được cấp giấy phép lái xe của bang."
+  },
+  {
+   "id": "s46",
+   "en": "The genes associated with Usher Syndrome Type 2 are <i>USH2A</i>, <i>ADGRV1,</i> and <i>WHRN</i> [91].",
+   "vi": "Các gen liên quan đến hội chứng Usher type 2 là <i>USH2A</i>, <i>ADGRV1</i> và <i>WHRN</i> [91]."
+  },
+  {
+   "id": "s47",
+   "en": "Like Usher Syndrome Type 1, this condition is clinically indistinguishable from non-syndromic hearing loss until the onset of retinitis pigmentosa during teenage years.",
+   "vi": "Giống hội chứng Usher type 1, bệnh này trên lâm sàng không phân biệt được với nghe kém không hội chứng cho đến khi khởi phát viêm võng mạc sắc tố ở tuổi thiếu niên."
+  },
+  {
+   "id": "s48",
+   "en": "Usher Syndrome Type 3 is the most variable with later onset hearing loss with or without balance issues followed by the development of retinitis pigmentosa [92].",
+   "vi": "Hội chứng Usher type 3 thay đổi nhiều nhất, với nghe kém khởi phát muộn hơn có hoặc không kèm rối loạn thăng bằng, sau đó là sự phát triển viêm võng mạc sắc tố [92]."
+  },
+  {
+   "id": "s49",
+   "en": "Until recently, Clarin (<i>CLR</i>) was the only gene associated with Usher Syndrome Type 3. There is much excitement and hope surrounding a small molecule-based therapy that will undergo clinical trials to treat Clarin associated Usher Syndrome Type 3 [93].",
+   "vi": "Cho đến gần đây, Clarin (<i>CLR</i>) là gen duy nhất liên quan đến hội chứng Usher type 3. Có nhiều hào hứng và hy vọng xung quanh một liệu pháp dựa trên phân tử nhỏ sắp được thử nghiệm lâm sàng để điều trị hội chứng Usher type 3 liên quan đến Clarin [93]."
+  },
+  {
+   "id": "s50",
+   "en": "Jervell and Lange-Nielsen Syndrome",
+   "vi": "Hội chứng Jervell và Lange-Nielsen"
+  },
+  {
+   "id": "s51",
+   "en": "Jervell and Lange-Nielsen Syndrome describes a condition characterized by profound congenital bilateral sensorineural hearing loss and prolonged corrected QT interval (QTc) by electrocardiogram [94].",
+   "vi": "Hội chứng Jervell và Lange-Nielsen mô tả một bệnh đặc trưng bởi nghe kém tiếp nhận sâu hai bên bẩm sinh và khoảng QT hiệu chỉnh (QTc) kéo dài trên điện tâm đồ [94]."
+  },
+  {
+   "id": "s52",
+   "en": "Affected individuals are at risk for life-threatening tachy-arrythmias and may require pharmacologic as well as electrophysiologic management to prevent life threatening events.",
+   "vi": "Người bệnh có nguy cơ rối loạn nhịp nhanh đe dọa tính mạng và có thể cần điều trị bằng thuốc cũng như điện sinh lý để phòng các biến cố đe dọa tính mạng."
+  },
+  {
+   "id": "s53",
+   "en": "Jervell and Lange-Nielsen is an autosomal-recessive condition caused by bi-allelic variants in <i>KCNQ1</i> or <i>KCNE1</i>.",
+   "vi": "Jervell và Lange-Nielsen là một bệnh lặn nhiễm sắc thể thường do các biến thể hai alen ở <i>KCNQ1</i> hoặc <i>KCNE1</i>."
+  },
+  {
+   "id": "s54",
+   "en": "Parents of affected children will not have hearing loss, but will have prolonged QTc, known as Romano-Ward Syndrome [95].",
+   "vi": "Bố mẹ của trẻ mắc bệnh không bị nghe kém nhưng sẽ có QTc kéo dài, được gọi là hội chứng Romano-Ward [95]."
+  },
+  {
+   "id": "s55",
+   "en": "The prevalence of Jervell and Lange-Nielsen Syndrome is a subject of debate.",
+   "vi": "Tỉ lệ hội chứng Jervell và Lange-Nielsen còn đang tranh luận."
+  },
+  {
+   "id": "s56",
+   "en": "A study in California screening 707 children under 6 years of age with unilateral or bilateral severe to profound sensorineural or mixed hearing loss uncovered no cases of Jervell and Lange-Nielsen, however, they did uncover three cases of children with long-QT due to other genetic causes [96].",
+   "vi": "Một nghiên cứu ở California sàng lọc 707 trẻ dưới 6 tuổi bị nghe kém tiếp nhận hoặc hỗn hợp mức nặng đến sâu một hoặc hai bên không phát hiện trường hợp Jervell và Lange-Nielsen nào, tuy nhiên đã phát hiện ba trường hợp trẻ có QT dài do các nguyên nhân di truyền khác [96]."
+  },
+  {
+   "id": "s57",
+   "en": "In specific populations, particularly those in Scandinavia and in the Middle East, the prevalence of Jervell and Lange-Nielsen is higher due to founder pathogenic variants as well as consanguinity [97, 98].",
+   "vi": "Ở một số quần thể cụ thể, đặc biệt ở Bắc Âu (Scandinavia) và Trung Đông, tỉ lệ Jervell và Lange-Nielsen cao hơn do các biến thể gây bệnh từ người khởi tổ (founder) cũng như hôn nhân cận huyết [97, 98]."
+  },
+  {
+   "id": "s58",
+   "en": "Recent studies using molecular testing suggest that the prevalence of Jervell and Lange-Nielsen Syndrome worldwide may be lower than expected, however, the prevalence of long QTc among the deaf population is higher than in the general population, suggesting that other genes may be responsible for this phenotype [99].",
+   "vi": "Các nghiên cứu gần đây sử dụng xét nghiệm phân tử cho thấy tỉ lệ hội chứng Jervell và Lange-Nielsen trên thế giới có thể thấp hơn dự kiến, tuy nhiên tỉ lệ QTc dài trong cộng đồng người điếc cao hơn trong dân số chung, gợi ý rằng các gen khác có thể chịu trách nhiệm cho kiểu hình này [99]."
+  },
+  {
+   "id": "s59",
+   "en": "Currently, screening EKGs for deaf children are still recommended [100].",
+   "vi": "Hiện nay, vẫn khuyến cáo sàng lọc điện tâm đồ cho trẻ điếc [100]."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "cochlea",
+   "term": "cochlea",
+   "pos": "noun",
+   "ipa": "/ˈkoʊkliə/",
+   "meaning_vi": "ốc tai",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần tai trong hình xoắn ốc, chứa cơ quan thính giác.",
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "variant",
+   "term": "variant",
+   "pos": "noun",
+   "ipa": "/ˈvɛəriənt/",
+   "meaning_vi": "biến thể",
+   "category": "academic",
+   "level": 1,
+   "definition_vi": "Thay đổi trong trình tự ADN so với trình tự tham chiếu.",
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "variants",
+     "vi_surface": "biến thể"
+    },
+    {
+     "sentence_id": "s5",
+     "surface": "Variants",
+     "vi_surface": "biến thể"
+    },
+    {
+     "sentence_id": "s6",
+     "surface": "variants",
+     "vi_surface": "biến thể"
+    }
+   ]
+  },
+  {
+   "id": "pathogenic",
+   "term": "pathogenic",
+   "pos": "adjective",
+   "ipa": "/ˌpæθəˈdʒɛnɪk/",
+   "meaning_vi": "gây bệnh",
+   "category": "academic",
+   "level": 2,
+   "definition_vi": "Được xếp loại là gây bệnh.",
+   "morphology": [
+    {
+     "part": "path-",
+     "type": "root",
+     "meaning_vi": "bệnh"
+    },
+    {
+     "part": "-genic",
+     "type": "suffix",
+     "meaning_vi": "sinh ra"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "pathogenic",
+     "vi_surface": "gây bệnh"
+    },
+    {
+     "sentence_id": "s6",
+     "surface": "pathogenic",
+     "vi_surface": "gây bệnh"
+    },
+    {
+     "sentence_id": "s7",
+     "surface": "pathogenic",
+     "vi_surface": "gây bệnh"
+    }
+   ]
+  },
+  {
+   "id": "non-syndromic",
+   "term": "non-syndromic",
+   "pos": "adjective",
+   "ipa": "/ˌnɒnsɪnˈdroʊmɪk/",
+   "meaning_vi": "không hội chứng",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Nghe kém đơn độc, không kèm bất thường khác.",
+   "morphology": [
+    {
+     "part": "non-",
+     "type": "prefix",
+     "meaning_vi": "không"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "non-syndromic",
+     "vi_surface": "không hội chứng"
+    },
+    {
+     "sentence_id": "s19",
+     "surface": "non-syndromic",
+     "vi_surface": "không hội chứng"
+    },
+    {
+     "sentence_id": "s21",
+     "surface": "non-syndromic",
+     "vi_surface": "không hội chứng"
+    }
+   ]
+  },
+  {
+   "id": "vestibular-aqueduct",
+   "term": "vestibular aqueduct",
+   "pos": "noun phrase",
+   "ipa": "/vɛˈstɪbjʊlər ˈækwɪdʌkt/",
+   "meaning_vi": "cống tiền đình",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Ống xương chứa ống nội dịch, từ tiền đình đến mặt sau xương đá.",
+   "morphology": [
+    {
+     "part": "aque-",
+     "type": "root",
+     "meaning_vi": "nước"
+    },
+    {
+     "part": "duct",
+     "type": "root",
+     "meaning_vi": "ống"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "vestibular aqueduct",
+     "vi_surface": "cống tiền đình"
+    },
+    {
+     "sentence_id": "s6",
+     "surface": "vestibular aqueduct",
+     "vi_surface": "cống tiền đình"
+    },
+    {
+     "sentence_id": "s7",
+     "surface": "vestibular aqueduct",
+     "vi_surface": "cống tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "temporal-bone",
+   "term": "temporal bone",
+   "pos": "noun phrase",
+   "ipa": "/ˈtɛmpərəl boʊn/",
+   "meaning_vi": "xương thái dương",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Xương ở hai bên nền sọ, chứa tai giữa và tai trong.",
+   "morphology": [
+    {
+     "part": "tempor-",
+     "type": "root",
+     "meaning_vi": "thái dương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    }
+   ]
+  },
+  {
+   "id": "penetrance",
+   "term": "penetrance",
+   "pos": "noun",
+   "ipa": "/ˈpɛnɪtrəns/",
+   "meaning_vi": "độ thấm",
+   "category": "academic",
+   "level": 3,
+   "definition_vi": "Tỉ lệ người mang biến thể có biểu hiện bệnh.",
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "penetrance",
+     "vi_surface": "Độ thấm"
+    }
+   ]
+  },
+  {
+   "id": "congenital",
+   "term": "congenital",
+   "pos": "adjective",
+   "ipa": "/kənˈdʒɛnɪtəl/",
+   "meaning_vi": "bẩm sinh",
+   "category": "academic",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "con-",
+     "type": "prefix",
+     "meaning_vi": "cùng"
+    },
+    {
+     "part": "genit-",
+     "type": "root",
+     "meaning_vi": "sinh ra"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "congenital",
+     "vi_surface": "bẩm sinh"
+    },
+    {
+     "sentence_id": "s30",
+     "surface": "congenital",
+     "vi_surface": "bẩm sinh"
+    },
+    {
+     "sentence_id": "s36",
+     "surface": "congenital",
+     "vi_surface": "bẩm sinh"
+    }
+   ]
+  },
+  {
+   "id": "stereocilia",
+   "term": "stereocilia",
+   "pos": "noun",
+   "ipa": "/ˌstɛrioʊˈsɪliə/",
+   "meaning_vi": "lông lập thể",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Bó lông cứng trên đỉnh tế bào lông.",
+   "morphology": [
+    {
+     "part": "stereo-",
+     "type": "prefix",
+     "meaning_vi": "khối"
+    },
+    {
+     "part": "cilia",
+     "type": "root",
+     "meaning_vi": "lông"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s14",
+     "surface": "Stereocilia",
+     "vi_surface": "lông lập thể"
+    },
+    {
+     "sentence_id": "s16",
+     "surface": "stereocilia",
+     "vi_surface": "lông lập thể"
+    },
+    {
+     "sentence_id": "s17",
+     "surface": "Stereocilia",
+     "vi_surface": "lông lập thể"
+    }
+   ]
+  },
+  {
+   "id": "hair-cell",
+   "term": "hair cell",
+   "pos": "noun phrase",
+   "ipa": "/hɛər sɛl/",
+   "meaning_vi": "tế bào lông",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Tế bào cảm giác chuyển dao động cơ học thành tín hiệu điện.",
+   "occurrences": [
+    {
+     "sentence_id": "s15",
+     "surface": "hair cells",
+     "vi_surface": "tế bào lông"
+    },
+    {
+     "sentence_id": "s16",
+     "surface": "hair cell",
+     "vi_surface": "tế bào lông"
+    }
+   ]
+  },
+  {
+   "id": "organ-of-corti",
+   "term": "organ of Corti",
+   "pos": "noun phrase",
+   "ipa": "/ˈɔːrɡən əv ˈkɔːrti/",
+   "meaning_vi": "cơ quan Corti",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Cơ quan cảm thụ âm nằm trên màng đáy.",
+   "occurrences": [
+    {
+     "sentence_id": "s15",
+     "surface": "organ of Corti",
+     "vi_surface": "Cơ quan Corti"
+    }
+   ]
+  },
+  {
+   "id": "tip-link",
+   "term": "tip link",
+   "pos": "noun phrase",
+   "ipa": "/tɪp lɪŋk/",
+   "meaning_vi": "liên kết đỉnh",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Sợi nối đỉnh các lông lập thể, mở kênh chuyển đổi cơ – điện.",
+   "occurrences": [
+    {
+     "sentence_id": "s18",
+     "surface": "tip link",
+     "vi_surface": "liên kết đỉnh"
+    },
+    {
+     "sentence_id": "s19",
+     "surface": "tip link",
+     "vi_surface": "liên kết đỉnh"
+    }
+   ]
+  },
+  {
+   "id": "missense",
+   "term": "missense",
+   "pos": "adjective",
+   "ipa": "/ˈmɪsˌsɛns/",
+   "meaning_vi": "sai nghĩa",
+   "category": "academic",
+   "level": 3,
+   "definition_vi": "Biến thể đổi một axit amin.",
+   "morphology": [
+    {
+     "part": "mis-",
+     "type": "prefix",
+     "meaning_vi": "sai"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s22",
+     "surface": "missense",
+     "vi_surface": "sai nghĩa"
+    },
+    {
+     "sentence_id": "s25",
+     "surface": "missense",
+     "vi_surface": "sai nghĩa"
+    }
+   ]
+  },
+  {
+   "id": "mechanotransduction",
+   "term": "mechanotransduction",
+   "pos": "noun",
+   "ipa": "/ˌmɛkənoʊtrænzˈdʌkʃən/",
+   "meaning_vi": "chuyển đổi cơ – điện",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Biến kích thích cơ học thành tín hiệu điện ở tế bào lông.",
+   "morphology": [
+    {
+     "part": "mechano-",
+     "type": "prefix",
+     "meaning_vi": "cơ học"
+    },
+    {
+     "part": "trans-",
+     "type": "prefix",
+     "meaning_vi": "qua"
+    },
+    {
+     "part": "duct",
+     "type": "root",
+     "meaning_vi": "dẫn"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "mechanotransduction",
+     "vi_surface": "chuyển đổi cơ – điện"
+    }
+   ]
+  },
+  {
+   "id": "syndromic",
+   "term": "syndromic",
+   "pos": "adjective",
+   "ipa": "/sɪnˈdroʊmɪk/",
+   "meaning_vi": "hội chứng",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Nghe kém kèm bất thường ở cơ quan khác.",
+   "occurrences": [
+    {
+     "sentence_id": "s32",
+     "surface": "Syndromic",
+     "vi_surface": "hội chứng"
+    }
+   ]
+  },
+  {
+   "id": "consanguinity",
+   "term": "consanguinity",
+   "pos": "noun",
+   "ipa": "/ˌkɒnsæŋˈɡwɪnɪti/",
+   "meaning_vi": "hôn nhân cận huyết",
+   "category": "academic",
+   "level": 3,
+   "definition_vi": "Cha mẹ có quan hệ huyết thống.",
+   "morphology": [
+    {
+     "part": "con-",
+     "type": "prefix",
+     "meaning_vi": "cùng"
+    },
+    {
+     "part": "sanguin-",
+     "type": "root",
+     "meaning_vi": "máu"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s57",
+     "surface": "consanguinity",
+     "vi_surface": "hôn nhân cận huyết"
+    }
+   ]
+  }
+ ]
+}

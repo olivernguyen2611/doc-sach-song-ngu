@@ -1,0 +1,962 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch06",
+ "lesson_id": "ch06-l01",
+ "title_en": "Introduction",
+ "title_vi": "Mở đầu",
+ "specialty": "ent",
+ "source": {
+  "pages": "76-78"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "76"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s11"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "page_marker",
+   "page": "77"
+  },
+  {
+   "id": "b7",
+   "type": "figure",
+   "image": "images/ch06-l01-fig1.webp",
+   "alt_vi": "Hình 6.1 Đường thính giác trung ương. Các nhân chính trong hệ thính giác của mèo và các thành phần của đường dải cảm giá",
+   "caption_sentence_ids": [
+    "s28",
+    "s29",
+    "s30"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s31"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38",
+    "s39"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s40",
+    "s41",
+    "s42",
+    "s43"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s44",
+    "s45",
+    "s46",
+    "s47",
+    "s48",
+    "s49"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s50",
+    "s51",
+    "s52",
+    "s53",
+    "s54",
+    "s55",
+    "s56",
+    "s57",
+    "s58",
+    "s59",
+    "s60",
+    "s61"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "page_marker",
+   "page": "78"
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s62",
+    "s63",
+    "s64",
+    "s65",
+    "s66"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s67",
+    "s68",
+    "s69",
+    "s70",
+    "s71",
+    "s72"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s73",
+    "s74",
+    "s75",
+    "s76",
+    "s77",
+    "s78",
+    "s79",
+    "s80"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Introduction",
+   "vi": "Mở đầu"
+  },
+  {
+   "id": "s2",
+   "en": "The auditory nervous system is an elaborate neural system that governs sound representation.",
+   "vi": "Hệ thần kinh thính giác là một hệ thống thần kinh tinh vi chi phối sự biểu diễn âm thanh."
+  },
+  {
+   "id": "s3",
+   "en": "This elegant and exquisitely tuned circuitry allows a listener to choose to attend or ignore sensory information that he or she receives in the face of competing stimuli and suboptimal listening conditions—almost without conscious effort.",
+   "vi": "Mạch thần kinh tinh tế và được điều hưởng cực kỳ chính xác này cho phép người nghe lựa chọn chú ý hoặc bỏ qua thông tin cảm giác mà họ nhận được khi có các kích thích cạnh tranh và trong điều kiện nghe không tối ưu – gần như không cần nỗ lực có ý thức."
+  },
+  {
+   "id": "s4",
+   "en": "Yet, a listener’s ability to determine whether an acoustic event is worthwhile is also derived from the auditory system’s intrinsic and enormously intricate capacity to extract multiple cues from sound.",
+   "vi": "Tuy nhiên, khả năng của người nghe trong việc xác định một sự kiện âm học có đáng chú ý hay không cũng xuất phát từ năng lực nội tại và vô cùng phức tạp của hệ thính giác trong việc trích xuất nhiều tín hiệu từ âm thanh."
+  },
+  {
+   "id": "s5",
+   "en": "Despite the fact that sound frequently evolves on several dimensions (e.g., pitch, loudness, location) over the span of milliseconds, a listener is able to recognize the changes and maintain attention during its acoustic transformation.",
+   "vi": "Dù âm thanh thường biến đổi theo nhiều chiều (ví dụ cao độ, độ to, vị trí) trong khoảng vài mili giây, người nghe vẫn nhận ra được các thay đổi và duy trì sự chú ý trong suốt quá trình biến đổi âm học đó."
+  },
+  {
+   "id": "s6",
+   "en": "Indeed, the central auditory system is a remarkable neural network capable of undefined levels of auditory information processing.",
+   "vi": "Quả thực, hệ thính giác trung ương là một mạng lưới thần kinh đáng kinh ngạc, có khả năng xử lý thông tin thính giác ở những mức độ chưa xác định được."
+  },
+  {
+   "id": "s7",
+   "en": "The purpose of this chapter is to provide the reader with an overview of central auditory processing and the functional characteristics that define each subcenter.",
+   "vi": "Mục đích của chương này là cung cấp cho người đọc cái nhìn tổng quan về xử lý thính giác trung ương và các đặc điểm chức năng xác định từng trung khu dưới."
+  },
+  {
+   "id": "s8",
+   "en": "This chapter reviews how sound is represented by the central auditory system; beginning from the cochlear nucleus to the auditory cortex.",
+   "vi": "Chương này điểm lại cách âm thanh được biểu diễn bởi hệ thính giác trung ương, bắt đầu từ nhân ốc tai đến vỏ não thính giác."
+  },
+  {
+   "id": "s9",
+   "en": "We characterize each major auditory nucleus involved in sound-driven activity and summarize the neuroanatomy and neurophysiology of auditory pathways and cortex that give way to sound perception in normal hearing listeners.",
+   "vi": "Chúng tôi mô tả đặc điểm từng nhân thính giác chính tham gia hoạt động do âm thanh kích thích, và tóm tắt giải phẫu thần kinh và sinh lý thần kinh của các đường thính giác và vỏ não tạo nên tri giác âm thanh ở người nghe có thính lực bình thường."
+  },
+  {
+   "id": "s10",
+   "en": "Within each section, we introduce relevant studies that demonstrate the clinical implications of auditory nuclei.",
+   "vi": "Trong mỗi phần, chúng tôi giới thiệu các nghiên cứu liên quan cho thấy ý nghĩa lâm sàng của các nhân thính giác."
+  },
+  {
+   "id": "s11",
+   "en": "Methodology to Study Auditory Processing and Disorders",
+   "vi": "Phương pháp nghiên cứu xử lý thính giác và các rối loạn"
+  },
+  {
+   "id": "s12",
+   "en": "The animal model is a common method used to study central auditory processing.",
+   "vi": "Mô hình động vật là phương pháp phổ biến để nghiên cứu xử lý thính giác trung ương."
+  },
+  {
+   "id": "s13",
+   "en": "Cats and nonhuman primates are the most frequently used animal models and, in many ways, have shaped our current understanding of the central auditory system (Fig. 6.1) [1].",
+   "vi": "Mèo và linh trưởng không phải người là các mô hình động vật được dùng nhiều nhất và, theo nhiều cách, đã định hình hiểu biết hiện nay của chúng ta về hệ thính giác trung ương (Hình 6.1) [1]."
+  },
+  {
+   "id": "s14",
+   "en": "While much of our knowledge on the auditory system has been derived from nonhuman species, experimental animals are limited as a model system in studying higher cognitive processes such as the human auditory cortex.",
+   "vi": "Dù phần lớn kiến thức về hệ thính giác có được từ các loài không phải người, động vật thực nghiệm có hạn chế khi làm mô hình nghiên cứu các quá trình nhận thức bậc cao như vỏ não thính giác người."
+  },
+  {
+   "id": "s15",
+   "en": "As a result, our continual understanding of human auditory function is much more reliant on indirect measures of neural activity, such as functional neural imaging.",
+   "vi": "Do đó, hiểu biết ngày càng tăng của chúng ta về chức năng thính giác ở người phụ thuộc nhiều hơn vào các phép đo gián tiếp hoạt động thần kinh, như chẩn đoán hình ảnh thần kinh chức năng."
+  },
+  {
+   "id": "s16",
+   "en": "The obvious difficulties of studying in vivo human auditory function are further complicated by large heterogeneity among individual auditory anatomy and physiology.",
+   "vi": "Những khó khăn rõ ràng khi nghiên cứu chức năng thính giác in vivo ở người còn phức tạp thêm do tính không đồng nhất lớn về giải phẫu và sinh lý thính giác giữa các cá thể."
+  },
+  {
+   "id": "s17",
+   "en": "Within the existing literature, cytoarchitectonic and chemoarchitectonic methods have been used in anatomical studies to define subregions of the auditory cortex and neural circuitry involved in the central auditory system.",
+   "vi": "Trong y văn hiện có, các phương pháp kiến trúc tế bào và kiến trúc hóa học đã được dùng trong các nghiên cứu giải phẫu để xác định các tiểu vùng của vỏ não thính giác và mạch thần kinh tham gia hệ thính giác trung ương."
+  },
+  {
+   "id": "s18",
+   "en": "Investigators have also found success in using physiological approaches based on receptive field properties, determination of bandwidths, spectral bandwidths of target neurons, and temporal response qualities.",
+   "vi": "Các nhà nghiên cứu cũng thành công khi dùng các tiếp cận sinh lý dựa trên đặc tính trường tiếp nhận, xác định độ rộng dải, độ rộng dải phổ của các nơron đích và đặc tính đáp ứng theo thời gian."
+  },
+  {
+   "id": "s19",
+   "en": "To a certain extent, our current understanding of the auditory system has been largely shaped by approaches that subdivide the central auditory system into subunits.",
+   "vi": "Ở mức độ nhất định, hiểu biết hiện nay về hệ thính giác phần lớn được định hình bởi các tiếp cận chia hệ thính giác trung ương thành các tiểu đơn vị."
+  },
+  {
+   "id": "s20",
+   "en": "The inevitable outcome from this approach is that we know a great deal more about each individual subunit than its relationship with one another or with other sensory systems.",
+   "vi": "Hệ quả tất yếu của cách tiếp cận này là chúng ta biết nhiều về từng tiểu đơn vị hơn là về mối quan hệ giữa chúng với nhau hoặc với các hệ cảm giác khác."
+  },
+  {
+   "id": "s21",
+   "en": "In other words, this approach makes it difficult to understand the whole brain model for acoustic processing.",
+   "vi": "Nói cách khác, cách tiếp cận này khiến khó hiểu được mô hình toàn não về xử lý âm."
+  },
+  {
+   "id": "s22",
+   "en": "For these reasons, broad brain mapping strategies (e.g., functional magnetic resonance imaging (fMRI), functional near-infrared spectroscopy (fNIRS)) are increasingly more common tools used in studying how auditory regions interact with nonauditory regions.",
+   "vi": "Vì những lý do đó, các chiến lược lập bản đồ não rộng (ví dụ cộng hưởng từ chức năng (fMRI), quang phổ cận hồng ngoại chức năng (fNIRS)) ngày càng được dùng phổ biến để nghiên cứu cách các vùng thính giác tương tác với các vùng không thính giác."
+  },
+  {
+   "id": "s23",
+   "en": "Electroencephalography (EEG) and magnetoencephalography (MEG) are two neuroimaging techniques that uniquely provide excellent temporal resolution on a millisecond time-scale.",
+   "vi": "Điện não đồ (EEG) và từ não đồ (MEG) là hai kỹ thuật hình ảnh thần kinh đặc biệt có độ phân giải thời gian rất tốt, ở thang thời gian mili giây."
+  },
+  {
+   "id": "s24",
+   "en": "EEG measures electrical signals provided by a group of neurons, whereas MEG measures the concurrent magnetic signals induced by these electric signals.",
+   "vi": "EEG đo tín hiệu điện do một nhóm nơron tạo ra, còn MEG đo tín hiệu từ đồng thời do các tín hiệu điện này cảm ứng."
+  },
+  {
+   "id": "s25",
+   "en": "There are limitations to both techniques.",
+   "vi": "Cả hai kỹ thuật đều có hạn chế."
+  },
+  {
+   "id": "s26",
+   "en": "Electric signals are attenuated by the skull, limiting accurate EEG source-localization.",
+   "vi": "Tín hiệu điện bị hộp sọ làm suy giảm, hạn chế độ chính xác định vị nguồn của EEG."
+  },
+  {
+   "id": "s27",
+   "en": "However, MEGs are much less accessible and much more expensive to use.",
+   "vi": "Tuy nhiên, MEG khó tiếp cận hơn nhiều và chi phí sử dụng cao hơn nhiều."
+  },
+  {
+   "id": "s28",
+   "en": "<b>Fig. 6.1</b> The central auditory pathway.",
+   "vi": "<b>Hình 6.1</b> Đường thính giác trung ương."
+  },
+  {
+   "id": "s29",
+   "en": "Key nuclei in the feline auditory system and elements of the lemniscal pathway from the medulla (1), midbrain (2), thalamus (3), and auditory cortex (4).",
+   "vi": "Các nhân chính trong hệ thính giác của mèo và các thành phần của đường dải cảm giác (lemniscal) từ hành não (1), não giữa (2), đồi thị (3) và vỏ não thính giác (4)."
+  },
+  {
+   "id": "s30",
+   "en": "(Figure and caption adapted from Lee et al. [1] Licensed under CC-BY 4.0)",
+   "vi": "(Hình và chú thích phỏng theo Lee và cs. [1], cấp phép CC-BY 4.0)"
+  },
+  {
+   "id": "s31",
+   "en": "Cochlear Nucleus",
+   "vi": "Nhân ốc tai"
+  },
+  {
+   "id": "s32",
+   "en": "As previously described, sounds are broken into constituent frequency components within the cochlea, and each individual auditory nerve fiber corresponds to a particular area of the cochlea in a tonotopic fashion.",
+   "vi": "Như đã mô tả, âm thanh được tách thành các thành phần tần số cấu thành trong ốc tai, và mỗi sợi thần kinh thính giác riêng lẻ tương ứng với một vùng nhất định của ốc tai theo kiểu phân bố theo tần số (tonotopic)."
+  },
+  {
+   "id": "s33",
+   "en": "Approximately 30,000 auditory nerve fibers carry the ascending peripheral information toward the cochlear nucleus [2]—what many regard as the first nucleus involved in central auditory processing [3].",
+   "vi": "Khoảng 30.000 sợi thần kinh thính giác mang thông tin ngoại vi đi lên tới nhân ốc tai [2] – nơi nhiều người xem là nhân đầu tiên tham gia xử lý thính giác trung ương [3]."
+  },
+  {
+   "id": "s34",
+   "en": "Early anatomic descriptions of the auditory brainstem [4] and cellular morphology led to the understanding that the cochlear nucleus can be effectively divided into two functional components: the ventral and dorsal subdivisions.",
+   "vi": "Các mô tả giải phẫu ban đầu về thân não thính giác [4] và hình thái tế bào đã dẫn tới nhận thức rằng nhân ốc tai có thể được chia thành hai thành phần chức năng: phân khu bụng và phân khu lưng."
+  },
+  {
+   "id": "s35",
+   "en": "The ventral cochlear nucleus (VCN) provides the primary afferent input to the superior olive, lateral lemniscus, and inferior colliculus (ICC).",
+   "vi": "Nhân ốc tai bụng (VCN) cung cấp đường vào hướng tâm chính tới phức hợp trám trên, dải cảm giác bên (lateral lemniscus) và lồi não dưới (ICC)."
+  },
+  {
+   "id": "s36",
+   "en": "Each of these structures regulate the selective coding of both local (e.g., phase, level of individual frequency components) and global properties (e.g., amplitude modulations of the spectral envelope) of sound.",
+   "vi": "Mỗi cấu trúc này điều hòa sự mã hóa chọn lọc cả các đặc tính cục bộ (ví dụ pha, mức của từng thành phần tần số) lẫn các đặc tính toàn thể (ví dụ điều biến biên độ của đường bao phổ) của âm thanh."
+  },
+  {
+   "id": "s37",
+   "en": "Projections to the VCN bifurcate into an ascending branch toward the anterior VCN and a descending branch toward the posterior VCN and dorsal cochlear nucleus (DCN), with approximately a ratio of two VCN neurons per auditory nerve fiber [5].",
+   "vi": "Các đường chiếu tới VCN chia đôi thành một nhánh lên hướng tới VCN trước và một nhánh xuống hướng tới VCN sau và nhân ốc tai lưng (DCN), với tỉ lệ khoảng hai nơron VCN cho mỗi sợi thần kinh thính giác [5]."
+  },
+  {
+   "id": "s38",
+   "en": "Again, the systematic arrangement of the projections reflects the tonotopic organization recapitulated in the cochlea’s frequency map.",
+   "vi": "Một lần nữa, sự sắp xếp có hệ thống của các đường chiếu phản ánh tổ chức theo tần số được tái hiện từ bản đồ tần số của ốc tai."
+  },
+  {
+   "id": "s39",
+   "en": "However, the VCN has multiple terminal fields, which transform the previously one\u0000dimen-sional frequency map into two-dimensional frequency laminas for sound encoding.",
+   "vi": "Tuy nhiên, VCN có nhiều trường tận cùng, biến bản đồ tần số vốn một chiều thành các lá tần số hai chiều để mã hóa âm thanh."
+  },
+  {
+   "id": "s40",
+   "en": "In the VCN, there are anatomically defined neuronal populations that are regionally organized [5].",
+   "vi": "Trong VCN có các quần thể nơron được xác định về giải phẫu, tổ chức theo vùng [5]."
+  },
+  {
+   "id": "s41",
+   "en": "These include the spherical bushy cells (anteriorly located), the globular bushy cells (intermediately located), and the octopus cells (posteriorly located).",
+   "vi": "Gồm tế bào bụi hình cầu (spherical bushy cells, nằm ở phía trước), tế bào bụi hình cầu dạng hạt (globular bushy cells, nằm ở giữa) và tế bào bạch tuộc (octopus cells, nằm ở phía sau)."
+  },
+  {
+   "id": "s42",
+   "en": "Multipolar cells are not only the most structurally diverse neurons but also the most dispersed neurons within the VCN.",
+   "vi": "Tế bào đa cực không chỉ là các nơron đa dạng nhất về cấu trúc mà còn phân tán nhất trong VCN."
+  },
+  {
+   "id": "s43",
+   "en": "Our understanding of these basic physiological properties arose from early intracellular experiments that used labeling materials, such as horseradish peroxidase, to track cellular migration within the cochlear nucleus [6].",
+   "vi": "Hiểu biết về các đặc tính sinh lý cơ bản này xuất phát từ các thực nghiệm nội bào ban đầu sử dụng chất đánh dấu như horseradish peroxidase để theo dõi sự di chuyển của tế bào trong nhân ốc tai [6]."
+  },
+  {
+   "id": "s44",
+   "en": "Previous studies have ablated projections exciting the VCN via the trapezoid body [7, 8].",
+   "vi": "Các nghiên cứu trước đây đã cắt bỏ các đường chiếu kích thích VCN qua thể thang [7, 8]."
+  },
+  {
+   "id": "s45",
+   "en": "As expected, the effect was deafness, akin to removal of the cochlea or the auditory nerve.",
+   "vi": "Như dự đoán, hệ quả là điếc, tương tự cắt bỏ ốc tai hay dây thần kinh thính giác."
+  },
+  {
+   "id": "s46",
+   "en": "Unilateral lesions to the VCN result in sound localization impairments due to a lack of binaural information.",
+   "vi": "Tổn thương một bên VCN gây suy giảm định vị âm do thiếu thông tin hai tai."
+  },
+  {
+   "id": "s47",
+   "en": "Without VCN inputs, particularly in the early stages of development, sound-driven patterns of neural connectivity are disrupted in the cochlear nucleus [9].",
+   "vi": "Khi không có đường vào VCN, đặc biệt ở giai đoạn sớm của quá trình phát triển, các kiểu kết nối thần kinh do âm thanh định hướng trong nhân ốc tai bị phá vỡ [9]."
+  },
+  {
+   "id": "s48",
+   "en": "These synapses may be rescued in part by swift intervention to restore input (e.g., cochlear implantation or hearing aid amplification) to the VCN, and will consequentially inhibit the hypertrophic effect on sound processing [10].",
+   "vi": "Các synap này có thể được cứu vãn một phần nhờ can thiệp nhanh để phục hồi đường vào (ví dụ cấy ốc tai điện tử hoặc khuếch đại bằng máy trợ thính) tới VCN, và nhờ đó sẽ ức chế tác động phì đại lên xử lý âm thanh [10]."
+  },
+  {
+   "id": "s49",
+   "en": "In noise-exposed animal studies, VCN bushy cells become more excitable and exhibit hyperacusis-like firing patterns—suggesting that this functional component of the central nervous system may be an important contributor to hyperacusis [11].",
+   "vi": "Trong các nghiên cứu trên động vật tiếp xúc tiếng ồn, tế bào bụi của VCN trở nên dễ kích thích hơn và có kiểu phóng điện giống tăng thính lực (hyperacusis) – gợi ý rằng thành phần chức năng này của hệ thần kinh trung ương có thể góp phần quan trọng vào chứng tăng thính lực [11]."
+  },
+  {
+   "id": "s50",
+   "en": "While the VCN representations are linear, narrowly tuned, and distributed, dorsal cochlear nucleus (DCN) representations are nonlinear, broadly tuned, and integrative.",
+   "vi": "Trong khi biểu diễn ở VCN là tuyến tính, điều hưởng hẹp và phân bố, thì biểu diễn ở nhân ốc tai lưng (DCN) là phi tuyến, điều hưởng rộng và tích hợp."
+  },
+  {
+   "id": "s51",
+   "en": "The DCN is a center for multisensory integration [12] and is thought to be involved with acousticomotor behaviors and pinna-based sound localization [13].",
+   "vi": "DCN là một trung khu tích hợp đa giác quan [12] và được cho là tham gia các hành vi âm – vận động và định vị âm dựa vào vành tai [13]."
+  },
+  {
+   "id": "s52",
+   "en": "Here, principal output neurons are bipolar in appearance and deliver excitatory information to the apical dendrites and the cell bodies of the vestibular, cerebellar, and somatosensory nuclei [14].",
+   "vi": "Ở đây, các nơron đầu ra chính có dạng lưỡng cực và truyền thông tin kích thích tới các đuôi gai đỉnh và thân tế bào của các nhân tiền đình, tiểu não và cảm giác thân thể [14]."
+  },
+  {
+   "id": "s53",
+   "en": "This three-layered structure receives descending inputs from outside the nucleus and local target neurons from the outer molecular layer via mossy fibers.",
+   "vi": "Cấu trúc ba lớp này nhận đường vào đi xuống từ bên ngoài nhân và các nơron đích tại chỗ từ lớp phân tử ngoài qua sợi rêu."
+  },
+  {
+   "id": "s54",
+   "en": "This information converges onto granule cells which are small cell bodies scattered along the outer molecular layer [15].",
+   "vi": "Thông tin này hội tụ lên tế bào hạt, là những thân tế bào nhỏ rải rác dọc lớp phân tử ngoài [15]."
+  },
+  {
+   "id": "s55",
+   "en": "The axons of granule cells traverse the DCN to excite pyramidal cells (otherwise known as fusiform cells) or inhibit local interneurons called the cartwheel cells [5].",
+   "vi": "Sợi trục của tế bào hạt đi ngang DCN để kích thích tế bào tháp (còn gọi là tế bào hình thoi) hoặc ức chế các nơron trung gian tại chỗ gọi là tế bào bánh xe (cartwheel cells) [5]."
+  },
+  {
+   "id": "s56",
+   "en": "In addition to its input from the granule and cartwheel cells, pyramidal cells sometimes receive inputs from the auditory nerve fibers and other inhibitory sources in the deep layer.",
+   "vi": "Ngoài đường vào từ tế bào hạt và tế bào bánh xe, tế bào tháp đôi khi nhận đường vào từ sợi thần kinh thính giác và các nguồn ức chế khác ở lớp sâu."
+  },
+  {
+   "id": "s57",
+   "en": "Similar to the VCN, the tonotopic organization demonstrated in the cochlea is preserved within the DCN.",
+   "vi": "Tương tự VCN, tổ chức theo tần số ở ốc tai được bảo tồn trong DCN."
+  },
+  {
+   "id": "s58",
+   "en": "The deep layer of the DCN is comprised of giant cell and vertical cells [16].",
+   "vi": "Lớp sâu của DCN gồm tế bào khổng lồ và tế bào đứng [16]."
+  },
+  {
+   "id": "s59",
+   "en": "Giant cells are similar to pyramidal cells in their physiological properties and are ideal for encoding the spectral shape of complex sounds [17].",
+   "vi": "Tế bào khổng lồ có đặc tính sinh lý tương tự tế bào tháp và lý tưởng để mã hóa hình dạng phổ của âm phức hợp [17]."
+  },
+  {
+   "id": "s60",
+   "en": "However, unlike pyramidal cells, giant cell dendrites do not reach the molecular layer where parallel fibers lie.",
+   "vi": "Tuy nhiên, khác với tế bào tháp, đuôi gai của tế bào khổng lồ không vươn tới lớp phân tử, nơi có các sợi song song."
+  },
+  {
+   "id": "s61",
+   "en": "Vertical cells, on the other hand, are inhibitory interneurons.",
+   "vi": "Trong khi đó, tế bào đứng là các nơron trung gian ức chế."
+  },
+  {
+   "id": "s62",
+   "en": "In DCN processing, biologically relevant spectral information is provided by the head-related transfer function (HRTF) [18, 19].",
+   "vi": "Trong xử lý ở DCN, thông tin phổ có ý nghĩa sinh học được cung cấp bởi hàm truyền liên quan đến đầu (head-related transfer function – HRTF) [18, 19]."
+  },
+  {
+   "id": "s63",
+   "en": "This filter shape illustrates the directional effects of the head and the pinna on a free-field stimulus as it propagates to the ear drum.",
+   "vi": "Dạng bộ lọc này minh họa tác động định hướng của đầu và vành tai lên một kích thích trường tự do khi nó lan truyền tới màng nhĩ."
+  },
+  {
+   "id": "s64",
+   "en": "This sort of information is crucial for accurate localization of sound source elevation.",
+   "vi": "Loại thông tin này thiết yếu để định vị chính xác độ cao của nguồn âm."
+  },
+  {
+   "id": "s65",
+   "en": "Type IV neurons are responsible for encoding spectral cues for sound localization by driving the HRTF-related discharge rates in the DCN.",
+   "vi": "Nơron type IV chịu trách nhiệm mã hóa các tín hiệu phổ cho định vị âm bằng cách điều khiển tần số phóng điện liên quan đến HRTF trong DCN."
+  },
+  {
+   "id": "s66",
+   "en": "Because type IV neurons have nonlinear spectral integration properties, these neurons can respond selectively to spectral shapes as opposed to solely the magnitude to individual frequency components [20].",
+   "vi": "Vì nơron type IV có đặc tính tích hợp phổ phi tuyến, các nơron này có thể đáp ứng chọn lọc với hình dạng phổ chứ không chỉ với độ lớn của từng thành phần tần số [20]."
+  },
+  {
+   "id": "s67",
+   "en": "Although the mechanisms have not yet been fully elucidated, the most widely accepted physiological model for tinnitus remains neural hyperactivity.",
+   "vi": "Dù cơ chế chưa được làm sáng tỏ hoàn toàn, mô hình sinh lý được chấp nhận rộng rãi nhất cho ù tai vẫn là tình trạng tăng hoạt động thần kinh."
+  },
+  {
+   "id": "s68",
+   "en": "As it stands, tinnitus may be a reflection of a disruption in DCN processing [21].",
+   "vi": "Theo hiểu biết hiện nay, ù tai có thể phản ánh sự rối loạn xử lý ở DCN [21]."
+  },
+  {
+   "id": "s69",
+   "en": "Studies have suggested that spontaneous discharge rates in the DCN increases with aging or with metaplasticity as a result of transient exposure to loud noise [22].",
+   "vi": "Các nghiên cứu cho thấy tần số phóng điện tự phát ở DCN tăng theo tuổi hoặc do tính siêu dẻo (metaplasticity) sau tiếp xúc thoáng qua với tiếng ồn lớn [22]."
+  },
+  {
+   "id": "s70",
+   "en": "Unfortunately, the neural hyperactivity runs the risk of activating the very same neural pathways as an auditory stimulus, resulting in the perception of a phantom sound [23, 24].",
+   "vi": "Đáng tiếc, tình trạng tăng hoạt động thần kinh có nguy cơ hoạt hóa chính các đường thần kinh mà một kích thích thính giác sử dụng, dẫn tới cảm nhận một âm thanh ma [23, 24]."
+  },
+  {
+   "id": "s71",
+   "en": "In studies with guinea pigs, it was found that DCN bimodal plasticity is stimulus timingdependent [25, 26].",
+   "vi": "Trong các nghiên cứu trên chuột lang, người ta thấy tính dẻo hai phương thức của DCN phụ thuộc thời điểm kích thích [25, 26]."
+  },
+  {
+   "id": "s72",
+   "en": "The investigators, in addition to several other authors, suggest that tinnitus may be related to abnormal cross-modal plasticity of somatic-auditory interactions [26–29].",
+   "vi": "Các nhà nghiên cứu, cùng một số tác giả khác, cho rằng ù tai có thể liên quan đến tính dẻo liên phương thức bất thường của các tương tác cảm giác thân thể – thính giác [26–29]."
+  },
+  {
+   "id": "s73",
+   "en": "More recently, DCN-mediated representation of complex sounds was evaluated using rats with moderate highfrequency hearing loss following acoustic trauma [30].",
+   "vi": "Gần đây hơn, biểu diễn âm phức hợp qua trung gian DCN đã được đánh giá trên chuột cống bị nghe kém tần số cao mức độ trung bình sau chấn thương âm [30]."
+  },
+  {
+   "id": "s74",
+   "en": "Following acoustic trauma, there was a transient degradation in the tuning of auditory nerve fibers and a loss of inhibitory inputs in DCN.",
+   "vi": "Sau chấn thương âm, có sự suy giảm thoáng qua về điều hưởng của sợi thần kinh thính giác và mất các đường vào ức chế ở DCN."
+  },
+  {
+   "id": "s75",
+   "en": "The authors report that even after several months, the quality of spectral representation remained poor in post-trauma neurons (Fig. 6.2) [8, 30].",
+   "vi": "Các tác giả báo cáo rằng ngay cả sau vài tháng, chất lượng biểu diễn phổ vẫn kém ở các nơron sau chấn thương (Hình 6.2) [8, 30]."
+  },
+  {
+   "id": "s76",
+   "en": "Additional experiments have attempted to characterize DCN processing disorders by sectioning the ascending axonal projections of pyramidal cells and giant cells—otherwise known as the dorsal acoustic stria (DAS).",
+   "vi": "Các thực nghiệm khác đã cố gắng mô tả các rối loạn xử lý ở DCN bằng cách cắt các đường chiếu sợi trục đi lên của tế bào tháp và tế bào khổng lồ – còn gọi là vân thính giác lưng (dorsal acoustic stria – DAS)."
+  },
+  {
+   "id": "s77",
+   "en": "Unlike lesions to the pathways affecting the VCN, DAS abnormalities have little effect on basic perceptual hearing such as absolute thresholds in quiet and background noise [8].",
+   "vi": "Khác với tổn thương các đường ảnh hưởng đến VCN, bất thường DAS ít ảnh hưởng đến các chức năng nghe tri giác cơ bản như ngưỡng tuyệt đối trong yên tĩnh và trong tiếng ồn nền [8]."
+  },
+  {
+   "id": "s78",
+   "en": "Significant deficits are observed, however, in tasks that require identification of sound source elevation [31, 32].",
+   "vi": "Tuy nhiên, có suy giảm rõ rệt ở các nhiệm vụ đòi hỏi xác định độ cao của nguồn âm [31, 32]."
+  },
+  {
+   "id": "s79",
+   "en": "For instances, cats are normally able to make reflexive head movements toward sudden, unexpected sounds and their accuracy in sound-guided response approaches the performance levels of humans.",
+   "vi": "Chẳng hạn, mèo bình thường có thể quay đầu phản xạ về phía âm thanh đột ngột, bất ngờ, và độ chính xác trong đáp ứng định hướng theo âm của chúng gần bằng mức của người."
+  },
+  {
+   "id": "s80",
+   "en": "Although cats with bilaterally lesioned DAS are somewhat able to compensate for directional hearing impairments in the horizontal dimension (using binaural cues from the ventral pathways toward the superior olivary complex), they perform poorly with any task involving the vertical dimension [31].",
+   "vi": "Dù mèo bị tổn thương DAS hai bên có thể phần nào bù trừ suy giảm nghe định hướng theo chiều ngang (dùng tín hiệu hai tai từ các đường bụng tới phức hợp trám trên), chúng thực hiện kém mọi nhiệm vụ liên quan đến chiều dọc [31]."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "cochlear-nucleus",
+   "term": "cochlear nucleus",
+   "pos": "noun phrase",
+   "ipa": "/ˈkɒkliər ˈnjuːkliəs/",
+   "meaning_vi": "nhân ốc tai",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Trạm đầu tiên của đường thính giác ở thân não.",
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "cochlear nucleus",
+     "vi_surface": "nhân ốc tai"
+    },
+    {
+     "sentence_id": "s31",
+     "surface": "Cochlear Nucleus",
+     "vi_surface": "Nhân ốc tai"
+    },
+    {
+     "sentence_id": "s33",
+     "surface": "cochlear nucleus",
+     "vi_surface": "nhân ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "auditory-cortex",
+   "term": "auditory cortex",
+   "pos": "noun phrase",
+   "ipa": "/ˈɔːdɪtɔːri ˈkɔːrtɛks/",
+   "meaning_vi": "vỏ não thính giác",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Vùng vỏ não thái dương xử lý âm thanh.",
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "auditory cortex",
+     "vi_surface": "vỏ não thính giác"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "auditory cortex",
+     "vi_surface": "vỏ não thính giác"
+    },
+    {
+     "sentence_id": "s17",
+     "surface": "auditory cortex",
+     "vi_surface": "vỏ não thính giác"
+    }
+   ]
+  },
+  {
+   "id": "cochlea",
+   "term": "cochlea",
+   "pos": "noun",
+   "ipa": "/ˈkoʊkliə/",
+   "meaning_vi": "ốc tai",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần tai trong hình xoắn ốc, chứa cơ quan thính giác.",
+   "occurrences": [
+    {
+     "sentence_id": "s32",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    },
+    {
+     "sentence_id": "s38",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    },
+    {
+     "sentence_id": "s45",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "ventral",
+   "term": "ventral",
+   "pos": "adjective",
+   "ipa": "/ˈvɛntrəl/",
+   "meaning_vi": "bụng",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "ventr-",
+     "type": "root",
+     "meaning_vi": "bụng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s34",
+     "surface": "ventral",
+     "vi_surface": "bụng"
+    },
+    {
+     "sentence_id": "s35",
+     "surface": "ventral",
+     "vi_surface": "bụng"
+    },
+    {
+     "sentence_id": "s80",
+     "surface": "ventral",
+     "vi_surface": "bụng"
+    }
+   ]
+  },
+  {
+   "id": "inferior-colliculus",
+   "term": "inferior colliculus",
+   "pos": "noun phrase",
+   "ipa": "/ɪnˈfɪəriər kəˈlɪkjʊləs/",
+   "meaning_vi": "lồi não dưới",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Trạm thính giác lớn ở trung não.",
+   "occurrences": [
+    {
+     "sentence_id": "s35",
+     "surface": "inferior colliculus",
+     "vi_surface": "lồi não dưới"
+    }
+   ]
+  },
+  {
+   "id": "afferent",
+   "term": "afferent",
+   "pos": "adjective",
+   "ipa": "/ˈæfərənt/",
+   "meaning_vi": "hướng tâm",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Dẫn tín hiệu từ ngoại vi về trung ương.",
+   "morphology": [
+    {
+     "part": "af-",
+     "type": "prefix",
+     "meaning_vi": "về phía"
+    },
+    {
+     "part": "fer-",
+     "type": "root",
+     "meaning_vi": "mang"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s35",
+     "surface": "afferent",
+     "vi_surface": "hướng tâm"
+    }
+   ]
+  },
+  {
+   "id": "lateral-lemniscus",
+   "term": "lateral lemniscus",
+   "pos": "noun phrase",
+   "ipa": "/ˈlætərəl lɛmˈnɪskəs/",
+   "meaning_vi": "dải cảm giác bên",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Bó sợi thính giác đi lên từ cầu não tới lồi não dưới.",
+   "occurrences": [
+    {
+     "sentence_id": "s35",
+     "surface": "lateral lemniscus",
+     "vi_surface": "dải cảm giác bên"
+    }
+   ]
+  },
+  {
+   "id": "tonotopic",
+   "term": "tonotopic",
+   "pos": "adjective",
+   "ipa": "/ˌtoʊnəˈtɒpɪk/",
+   "meaning_vi": "tổ chức theo tần số",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Mỗi vị trí đáp ứng một tần số riêng.",
+   "morphology": [
+    {
+     "part": "tono-",
+     "type": "root",
+     "meaning_vi": "âm"
+    },
+    {
+     "part": "top-",
+     "type": "root",
+     "meaning_vi": "vị trí"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s32",
+     "surface": "tonotopic"
+    },
+    {
+     "sentence_id": "s38",
+     "surface": "tonotopic",
+     "vi_surface": "tổ chức theo tần số"
+    },
+    {
+     "sentence_id": "s57",
+     "surface": "tonotopic",
+     "vi_surface": "tổ chức theo tần số"
+    }
+   ]
+  },
+  {
+   "id": "trapezoid-body",
+   "term": "trapezoid body",
+   "pos": "noun phrase",
+   "ipa": "/ˈtræpɪzɔɪd ˈbɒdi/",
+   "meaning_vi": "thể thang",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Bó sợi bắt chéo đường giữa của đường thính giác ở cầu não.",
+   "occurrences": [
+    {
+     "sentence_id": "s44",
+     "surface": "trapezoid body",
+     "vi_surface": "thể thang"
+    }
+   ]
+  },
+  {
+   "id": "deafness",
+   "term": "deafness",
+   "pos": "noun",
+   "ipa": "/ˈdɛfnəs/",
+   "meaning_vi": "điếc",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s45",
+     "surface": "deafness",
+     "vi_surface": "điếc"
+    }
+   ]
+  },
+  {
+   "id": "sound-localization",
+   "term": "sound localization",
+   "pos": "noun phrase",
+   "ipa": "/saʊnd ˌloʊkəlaɪˈzeɪʃən/",
+   "meaning_vi": "định vị âm",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Khả năng xác định hướng nguồn âm.",
+   "occurrences": [
+    {
+     "sentence_id": "s46",
+     "surface": "sound localization",
+     "vi_surface": "định vị âm"
+    },
+    {
+     "sentence_id": "s51",
+     "surface": "sound localization",
+     "vi_surface": "định vị âm"
+    },
+    {
+     "sentence_id": "s65",
+     "surface": "sound localization",
+     "vi_surface": "định vị âm"
+    }
+   ]
+  },
+  {
+   "id": "hyperacusis",
+   "term": "hyperacusis",
+   "pos": "noun",
+   "ipa": "/ˌhaɪpərəˈkjuːsɪs/",
+   "meaning_vi": "tăng thính lực",
+   "category": "symptom",
+   "level": 2,
+   "definition_vi": "Không chịu được âm thanh có cường độ bình thường.",
+   "morphology": [
+    {
+     "part": "hyper-",
+     "type": "prefix",
+     "meaning_vi": "quá"
+    },
+    {
+     "part": "acus-",
+     "type": "root",
+     "meaning_vi": "nghe"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s49",
+     "surface": "hyperacusis",
+     "vi_surface": "tăng thính lực"
+    }
+   ]
+  },
+  {
+   "id": "transfer-function",
+   "term": "transfer function",
+   "pos": "noun phrase",
+   "ipa": "/ˈtrænsfɜːr ˈfʌŋkʃən/",
+   "meaning_vi": "hàm truyền",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Quan hệ giữa đầu ra và đầu vào của hệ theo tần số.",
+   "occurrences": [
+    {
+     "sentence_id": "s62",
+     "surface": "transfer function",
+     "vi_surface": "hàm truyền"
+    }
+   ]
+  },
+  {
+   "id": "tinnitus",
+   "term": "tinnitus",
+   "pos": "noun",
+   "ipa": "/ˈtɪnɪtəs/",
+   "meaning_vi": "ù tai",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Nghe tiếng kêu trong tai khi không có nguồn âm bên ngoài.",
+   "occurrences": [
+    {
+     "sentence_id": "s67",
+     "surface": "tinnitus",
+     "vi_surface": "ù tai"
+    },
+    {
+     "sentence_id": "s68",
+     "surface": "tinnitus",
+     "vi_surface": "ù tai"
+    },
+    {
+     "sentence_id": "s72",
+     "surface": "tinnitus",
+     "vi_surface": "ù tai"
+    }
+   ]
+  },
+  {
+   "id": "superior-olivary-complex",
+   "term": "superior olivary complex",
+   "pos": "noun phrase",
+   "ipa": "/suːˈpɪəriər ˈɒlɪvəri ˈkɒmplɛks/",
+   "meaning_vi": "phức hợp trám trên",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Nhóm nhân ở cầu não so sánh âm hai tai để định hướng.",
+   "occurrences": [
+    {
+     "sentence_id": "s80",
+     "surface": "superior olivary complex",
+     "vi_surface": "phức hợp trám trên"
+    }
+   ]
+  }
+ ]
+}

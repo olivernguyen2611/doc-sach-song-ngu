@@ -1,0 +1,1977 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch09",
+ "lesson_id": "ch09-l04",
+ "title_en": "Antioxidants",
+ "title_vi": "Các chất chống oxy hóa",
+ "specialty": "ent",
+ "source": {
+  "pages": "139-140"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "139"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s5",
+    "s6",
+    "s7",
+    "s8"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s9"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s10",
+    "s11",
+    "s12"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s13"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s25"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "page_marker",
+   "page": "140"
+  },
+  {
+   "id": "b12",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s33"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s39"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s45",
+    "s46",
+    "s47",
+    "s48",
+    "s49",
+    "s50",
+    "s51",
+    "s52"
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s53"
+   ]
+  },
+  {
+   "id": "b18",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s54",
+    "s55",
+    "s56",
+    "s57",
+    "s58",
+    "s59",
+    "s60",
+    "s61"
+   ]
+  },
+  {
+   "id": "b19",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s62"
+   ]
+  },
+  {
+   "id": "b20",
+   "type": "references",
+   "items": [
+    {
+     "sentence_ids": [
+      "s63"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s64"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s65"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s66"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s67"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s68"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s69"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s70"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s71"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s72"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s73"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s74"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s75"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s76"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s77"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s78"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s79"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s80"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s81"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s82"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s83"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s84"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s85"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s86"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s87"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s88"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s89"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s90"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s91"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s92"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s93"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s94"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s95"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s96"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s97"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s98"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s99"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s100"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s101"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s102"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s103"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s104"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s105"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s106"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s107"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s108"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s109"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s110"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s111"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s112"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s113"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s114"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s115"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s116"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s117"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s118"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s119"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s120"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s121"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s122"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s123"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s124"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s125"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s126"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s127"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s128"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s129"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s130"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s131"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s132"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s133"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s134"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s135"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s136"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s137"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s138"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s139"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s140"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s141"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s142"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s143"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s144"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s145"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s146"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s147"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s148"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s149"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s150"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s151"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s152"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s153"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s154"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s155"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s156"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s157"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s158"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s159"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s160"
+     ]
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Antioxidants",
+   "vi": "Các chất chống oxy hóa"
+  },
+  {
+   "id": "s2",
+   "en": "Oxidative stress has been implicated in the pathophysiology of ototoxicity and noise trauma.",
+   "vi": "Stress oxy hóa được cho là có liên quan đến sinh lý bệnh của độc tính tai và chấn thương do tiếng ồn."
+  },
+  {
+   "id": "s3",
+   "en": "A wide variety of different antioxidants have been tested both systemically and with local delivery after insults to the inner ear.",
+   "vi": "Nhiều chất chống oxy hóa khác nhau đã được thử nghiệm cả đường toàn thân lẫn tại chỗ sau các tổn thương tai trong."
+  },
+  {
+   "id": "s4",
+   "en": "D-Methionine has been proposed as a protective agent against cisplatin.",
+   "vi": "D-Methionin đã được đề xuất làm chất bảo vệ chống cisplatin."
+  },
+  {
+   "id": "s5",
+   "en": "Development in the delivery of medications include both devices and novel therapeutic strategies for inner ear disease ototoxicity and noise trauma [44, 71].",
+   "vi": "Phát triển trong việc đưa thuốc bao gồm cả dụng cụ lẫn các chiến lược điều trị mới cho bệnh tai trong, độc tính tai và chấn thương do tiếng ồn [44, 71]."
+  },
+  {
+   "id": "s6",
+   "en": "Local delivery of these medications may have advantages of systemic delivery in terms of potency and lack of interference with chemotherapeutic agents such as cisplatin when locally delivered.",
+   "vi": "Đưa các thuốc này tại chỗ có thể có ưu điểm so với đưa toàn thân về hiệu lực và không gây cản trở các thuốc hóa trị như cisplatin khi đưa tại chỗ."
+  },
+  {
+   "id": "s7",
+   "en": "Potential disadvantages are the requirement for repeated dosing to maintain inner ear drug levels.",
+   "vi": "Nhược điểm tiềm tàng là cần dùng nhắc lại để duy trì nồng độ thuốc trong tai trong."
+  },
+  {
+   "id": "s8",
+   "en": "For drugs that have the potential for systemic toxicity, such as cisplatin, local delivery of a protectant molecule will of course only protect the inner ear and not offer any protection of other organs such as the kidneys.",
+   "vi": "Với các thuốc có khả năng gây độc toàn thân như cisplatin, đưa tại chỗ một phân tử bảo vệ dĩ nhiên chỉ bảo vệ tai trong mà không bảo vệ các cơ quan khác như thận."
+  },
+  {
+   "id": "s9",
+   "en": "The Future of Drug Delivery to the Inner Ear",
+   "vi": "Tương lai của đưa thuốc vào tai trong"
+  },
+  {
+   "id": "s10",
+   "en": "Increasing data from human trials and cochlear implantation have demonstrated the ability to instrument the inner ear without loss of function.",
+   "vi": "Ngày càng nhiều dữ liệu từ các thử nghiệm trên người và cấy ốc tai điện tử đã cho thấy khả năng thao tác dụng cụ trong tai trong mà không mất chức năng."
+  },
+  {
+   "id": "s11",
+   "en": "This opens the possibility of developing a range of novel therapeutics for inner ear disease.",
+   "vi": "Điều này mở ra khả năng phát triển nhiều phương pháp điều trị mới cho bệnh tai trong."
+  },
+  {
+   "id": "s12",
+   "en": "Delivery of large molecules, viral vectors, and cells requires direct delivery into the inner ear.",
+   "vi": "Đưa các phân tử lớn, vectơ virus và tế bào đòi hỏi đưa trực tiếp vào tai trong."
+  },
+  {
+   "id": "s13",
+   "en": "Gene Therapy",
+   "vi": "Liệu pháp gen"
+  },
+  {
+   "id": "s14",
+   "en": "The same characteristics that make the inner ear an ideal target for local drug delivery also make it an ideal target for gene therapy.",
+   "vi": "Cũng chính những đặc điểm khiến tai trong là đích lý tưởng cho đưa thuốc tại chỗ cũng khiến nó trở thành đích lý tưởng cho liệu pháp gen."
+  },
+  {
+   "id": "s15",
+   "en": "Gene delivery has the potential to address some of the concerns raised with treatment of chronic progressive inner ear disease, namely, that the presence of a catheter or pump predisposes the inner ear to infection.",
+   "vi": "Đưa gen có tiềm năng giải quyết một số lo ngại khi điều trị bệnh tai trong mạn tính tiến triển, cụ thể là sự hiện diện của catheter hoặc bơm làm tai trong dễ bị nhiễm trùng."
+  },
+  {
+   "id": "s16",
+   "en": "Gene therapy research in the inner ear has focused on regeneration of sensory cells and on chronic delivery of neurotrophins to the inner ear (refer to section “ Neurotrophin Delivery to the Inner Ear ”).",
+   "vi": "Nghiên cứu liệu pháp gen ở tai trong tập trung vào tái tạo tế bào cảm giác và đưa kéo dài các yếu tố dinh dưỡng thần kinh (neurotrophin) vào tai trong (xem mục “ Đưa neurotrophin vào tai trong ”)."
+  },
+  {
+   "id": "s17",
+   "en": "Gene therapy also has the potential to address a number of genetic and degenerative disorders of the inner ear, and recently significant progress has been achieved in this domain in animal models [72–74].",
+   "vi": "Liệu pháp gen cũng có tiềm năng giải quyết nhiều rối loạn di truyền và thoái hóa của tai trong, và gần đây đã đạt được tiến bộ đáng kể trong lĩnh vực này trên mô hình động vật [72–74]."
+  },
+  {
+   "id": "s18",
+   "en": "The effort to determine the molecular basis for hair cell generation has led to examination of factors controlling hair cell differentiation [75].",
+   "vi": "Nỗ lực xác định cơ sở phân tử của sự hình thành tế bào lông đã dẫn tới việc khảo sát các yếu tố kiểm soát sự biệt hóa tế bào lông [75]."
+  },
+  {
+   "id": "s19",
+   "en": "One of the genes involved in the development of hair cells is the mammalian homolog of the atonal gene (<i>math1/ atoh1</i>).",
+   "vi": "Một trong các gen tham gia phát triển tế bào lông là gen tương đồng ở động vật có vú của gen atonal ( <i>math1/atoh1</i> )."
+  },
+  {
+   "id": "s20",
+   "en": "Further investigation of this pathway has demonstrated that a complex regulatory pathway specifies the differentiation of hair cells and supporting cells and that suppression of atonal effects is what specifies a cell as a supporting cell.",
+   "vi": "Nghiên cứu sâu hơn con đường này cho thấy một con đường điều hòa phức tạp quy định sự biệt hóa tế bào lông và tế bào nâng đỡ, và việc ức chế tác động của atonal là điều quy định một tế bào trở thành tế bào nâng đỡ."
+  },
+  {
+   "id": "s21",
+   "en": "Transfer of atoh1 using an adenoviral vector was demonstrated to restore damaged auditory vestibular neuroepithelium [76, 77].",
+   "vi": "Chuyển gen atoh1 bằng vectơ adenovirus đã được chứng minh phục hồi biểu mô thần kinh thính giác – tiền đình bị tổn thương [76, 77]."
+  },
+  {
+   "id": "s22",
+   "en": "Translation to human clinical trials required intracochlear administration of the vector since diffusion through the round window for large biomolecules such as viruses is very inefficient [78].",
+   "vi": "Việc chuyển sang thử nghiệm lâm sàng trên người đòi hỏi đưa vectơ vào trong ốc tai vì khuếch tán qua cửa sổ tròn rất kém hiệu quả với các phân tử sinh học lớn như virus [78]."
+  },
+  {
+   "id": "s23",
+   "en": "For the human clinical trial NCT02133120, viral vector was infused though a stapedotomy (Fig. 9.3b).",
+   "vi": "Trong thử nghiệm lâm sàng trên người NCT02133120, vectơ virus được truyền qua lỗ mở đế xương bàn đạp (Hình 9.3b)."
+  },
+  {
+   "id": "s24",
+   "en": "Currently, clinical trials for a variety of congenital genetic hearing loss are being planned with intrascalar injection approaches.",
+   "vi": "Hiện nay, các thử nghiệm lâm sàng cho nhiều dạng nghe kém di truyền bẩm sinh đang được lên kế hoạch với các phương pháp tiêm trong thang."
+  },
+  {
+   "id": "s25",
+   "en": "Neurotrophin Delivery to the Inner Ear",
+   "vi": "Đưa neurotrophin vào tai trong"
+  },
+  {
+   "id": "s26",
+   "en": "In animal models, the loss of neurotrophic support after destruction of the organ of Corti results in progressive degeneration of the spiral ganglion population which can potentially impact cochlear implant outcomes.",
+   "vi": "Trên mô hình động vật, mất hỗ trợ dinh dưỡng thần kinh sau khi cơ quan Corti bị phá hủy dẫn tới thoái hóa tiến triển quần thể hạch xoắn ốc, có thể ảnh hưởng đến kết quả cấy ốc tai điện tử."
+  },
+  {
+   "id": "s27",
+   "en": "The additional delivery of various growth factors to the cochlea has resulted in increased preservation of neurons after deafness, regrowth of peripheral processes, and reduction of the threshold of electrical stimulation, suggesting potential benefits for cochlear implant function.",
+   "vi": "Việc đưa thêm các yếu tố tăng trưởng khác nhau vào ốc tai đã giúp tăng bảo tồn nơron sau điếc, tái mọc các nhánh ngoại biên, và giảm ngưỡng kích thích điện, gợi ý lợi ích tiềm năng cho chức năng cấy ốc tai điện tử."
+  },
+  {
+   "id": "s28",
+   "en": "Functional recovery of ABR wave I was found in mice in whom neurotrophin-3 was administered to the round window niche 24 h after noise exposure [79, 80].",
+   "vi": "Phục hồi chức năng sóng I ABR đã được ghi nhận ở chuột được dùng neurotrophin-3 vào hốc cửa sổ tròn 24 giờ sau tiếp xúc tiếng ồn [79, 80]."
+  },
+  {
+   "id": "s29",
+   "en": "Feasible methodologies for short-term delivery of these agents include single-shot injection of particles, delivery from a pump or from a reservoir within the body of the electrode array, polymer-based delivery, or delivery from cells coating the electrode array [81, 82].",
+   "vi": "Các phương pháp khả thi để đưa các chất này ngắn hạn gồm tiêm một lần các hạt, đưa từ bơm hoặc từ nơi chứa trong thân dãy điện cực, đưa dựa trên polyme, hoặc đưa từ các tế bào phủ trên dãy điện cực [81, 82]."
+  },
+  {
+   "id": "s30",
+   "en": "Longer-term delivery might be obtained using, for example, encapsulated cells or local cell manipulation through gene therapy-based approaches [83, 84].",
+   "vi": "Có thể đưa dài hạn hơn bằng, ví dụ, tế bào được bao vỏ hoặc thao tác tế bào tại chỗ qua các phương pháp dựa trên liệu pháp gen [83, 84]."
+  },
+  {
+   "id": "s31",
+   "en": "Several animal cochlear implant models have shown effective support of spiral ganglion survival and function with neurotrophin gene therapy [85, 86].",
+   "vi": "Một số mô hình cấy ốc tai điện tử trên động vật đã cho thấy liệu pháp gen neurotrophin hỗ trợ hiệu quả sự sống còn và chức năng của hạch xoắn ốc [85, 86]."
+  },
+  {
+   "id": "s32",
+   "en": "Currently cochlear implants are being developed to deliver nonviral vectors expressing the neurotrophin BDNF using electroporation [87, 88].",
+   "vi": "Hiện nay, các điện cực ốc tai đang được phát triển để đưa vectơ không virus biểu hiện neurotrophin BDNF bằng phương pháp điện xuyên lỗ (electroporation) [87, 88]."
+  },
+  {
+   "id": "s33",
+   "en": "Nanoparticles",
+   "vi": "Hạt nano"
+  },
+  {
+   "id": "s34",
+   "en": "Nanoparticles have been utilized to provide reservoirs for drugs on the RWM as well as materials to improve delivery to individual cells within the inner ear.",
+   "vi": "Hạt nano đã được dùng làm nơi chứa thuốc trên RWM cũng như làm vật liệu cải thiện việc đưa thuốc tới từng tế bào trong tai trong."
+  },
+  {
+   "id": "s35",
+   "en": "As described above, a variety of different materials have been used to improve contact between a drug and the RWM.",
+   "vi": "Như mô tả ở trên, nhiều vật liệu khác nhau đã được dùng để cải thiện tiếp xúc giữa thuốc và RWM."
+  },
+  {
+   "id": "s36",
+   "en": "Most of these are various types of biodegradable polymers that prevent escape of a liquid drug formulation via the Eustachian tube, as well as a thermosensitive hydrogel-based delivery system, similar to that described for steroid administration above.",
+   "vi": "Phần lớn là các loại polyme tự tiêu sinh học ngăn dạng thuốc lỏng thoát qua vòi nhĩ, cũng như một hệ thống đưa thuốc dựa trên hydrogel nhạy nhiệt tương tự hệ thống đã mô tả cho dùng steroid ở trên."
+  },
+  {
+   "id": "s37",
+   "en": "Use of more sophisticated nanomaterials is currently improving delivery to the inner ear without the use of virus-derived vectors.",
+   "vi": "Sử dụng các vật liệu nano tinh vi hơn hiện đang cải thiện việc đưa thuốc vào tai trong mà không cần vectơ có nguồn gốc virus."
+  },
+  {
+   "id": "s38",
+   "en": "Magnetic nanoparticles injected into the inner ear can potentially be driven to their target using a magnetic field [89].",
+   "vi": "Hạt nano từ tính tiêm vào tai trong có thể được dẫn tới đích bằng từ trường [89]."
+  },
+  {
+   "id": "s39",
+   "en": "Cell Therapy",
+   "vi": "Liệu pháp tế bào"
+  },
+  {
+   "id": "s40",
+   "en": "Cell transplantation to the inner ear has been investigated in animal models for different purposes.",
+   "vi": "Cấy ghép tế bào vào tai trong đã được nghiên cứu trên mô hình động vật cho nhiều mục đích khác nhau."
+  },
+  {
+   "id": "s41",
+   "en": "Initial attempts aimed to replace lost sensory of neural cells by transplanting stem or progenitor cells to the cochlea [90].",
+   "vi": "Những nỗ lực ban đầu nhằm thay thế các tế bào cảm giác hoặc thần kinh bị mất bằng cách cấy tế bào gốc hoặc tế bào tiền thân vào ốc tai [90]."
+  },
+  {
+   "id": "s42",
+   "en": "Survival and integration of transplanted cells to the inner ear are limited and usually improved in sound-damaged cochleae or when co-transplanted with embryonic cells [91, 92].",
+   "vi": "Sự sống sót và hòa nhập của tế bào cấy ghép vào tai trong còn hạn chế và thường cải thiện ở ốc tai bị tổn thương do âm thanh hoặc khi cấy cùng tế bào phôi [91, 92]."
+  },
+  {
+   "id": "s43",
+   "en": "Indeed, transplantation of cells into embryonic stages of the inner ear has been successfully performed to treat connexin 30 deficiency in mice suggesting that in the future cell therapy could be used in a range of different inner ear pathologies [93].",
+   "vi": "Thật vậy, cấy tế bào vào tai trong ở giai đoạn phôi đã được thực hiện thành công để điều trị thiếu hụt connexin 30 ở chuột, gợi ý trong tương lai liệu pháp tế bào có thể được dùng cho nhiều bệnh lý tai trong khác nhau [93]."
+  },
+  {
+   "id": "s44",
+   "en": "Factors impacting the integration of cells include the acuity of damage and the underlying matrix they are integrating into [94, 95].",
+   "vi": "Các yếu tố ảnh hưởng đến sự hòa nhập của tế bào gồm tính cấp tính của tổn thương và chất nền mà tế bào hòa nhập vào [94, 95]."
+  },
+  {
+   "id": "s45",
+   "en": "Autologous cell transplantation may offer several advantages over allogeneic cell transplantation by reducing the risk of transmission of infectious diseases and of rejection reactions.",
+   "vi": "Cấy ghép tế bào tự thân có thể có một số ưu điểm so với cấy ghép tế bào đồng loài nhờ giảm nguy cơ lây truyền bệnh nhiễm trùng và phản ứng thải ghép."
+  },
+  {
+   "id": "s46",
+   "en": "When cells are transplanted as a source of protective and anti-inflammatory factors, the potency of the transplanted cells to release such factors needs to be considered.",
+   "vi": "Khi tế bào được cấy ghép làm nguồn cung cấp các yếu tố bảo vệ và chống viêm, cần xem xét hiệu lực giải phóng các yếu tố đó của tế bào cấy ghép."
+  },
+  {
+   "id": "s47",
+   "en": "For example, mesenchymal stromal cells are well known for their protective and immunemodulative secretome and may present clinically feasible and effective methods for the delivery of human neuroprotective factors into the spatially constricted inner ear.",
+   "vi": "Ví dụ, tế bào mô đệm trung mô được biết rõ có bộ tiết (secretome) bảo vệ và điều hòa miễn dịch, và có thể là phương pháp khả thi và hiệu quả trên lâm sàng để đưa các yếu tố bảo vệ thần kinh của người vào không gian chật hẹp của tai trong."
+  },
+  {
+   "id": "s48",
+   "en": "Autologous mononuclear cells derived from the human bone marrow were investigated not only as suitable sources for regulating inflammation and mediating neuroprotective and immunomodulatory effects but also as sources of a balanced composition of various naturally occurring neuroprotective factors [96].",
+   "vi": "Các tế bào đơn nhân tự thân lấy từ tủy xương người đã được nghiên cứu không chỉ như nguồn phù hợp để điều hòa viêm và trung gian các tác dụng bảo vệ thần kinh và điều hòa miễn dịch mà còn như nguồn cung cấp hỗn hợp cân bằng nhiều yếu tố bảo vệ thần kinh tự nhiên [96]."
+  },
+  {
+   "id": "s49",
+   "en": "To overcome the disadvantages associated with cell therapies, extracellular vesicles (EVs) can be used since they are considered as a next-generation cell therapy.",
+   "vi": "Để khắc phục các nhược điểm của liệu pháp tế bào, có thể dùng túi ngoại bào (EV) vì chúng được coi là liệu pháp tế bào thế hệ mới."
+  },
+  {
+   "id": "s50",
+   "en": "They allow the delivery of the therapeutic secretome of the cells without the need to transplant the cells themselves.",
+   "vi": "EV cho phép đưa bộ tiết điều trị của tế bào mà không cần cấy chính các tế bào."
+  },
+  {
+   "id": "s51",
+   "en": "As such, EVs can be delivered directly to the inner ear via a catheter as has been shown recently in a first-in-man application.",
+   "vi": "Như vậy, EV có thể được đưa trực tiếp vào tai trong qua catheter như đã được chứng minh gần đây trong một lần áp dụng đầu tiên trên người."
+  },
+  {
+   "id": "s52",
+   "en": "They can be manufactured under GMP conditions and provide an opportunity to modulate a wide range of pathologic and physiologic pathways [97, 98].",
+   "vi": "EV có thể được sản xuất theo tiêu chuẩn GMP và mở ra cơ hội điều biến nhiều con đường bệnh lý và sinh lý [97, 98]."
+  },
+  {
+   "id": "s53",
+   "en": "Conclusion",
+   "vi": "Kết luận"
+  },
+  {
+   "id": "s54",
+   "en": "Local drug delivery to the inner ear grew out of an attempt to avoid the side effects of systemically administered medications.",
+   "vi": "Đưa thuốc tại chỗ vào tai trong xuất phát từ nỗ lực tránh tác dụng phụ của thuốc dùng toàn thân."
+  },
+  {
+   "id": "s55",
+   "en": "Our increased understanding of inner ear drug distribution has shown that increased efficacy of drug delivery will require improvement of local delivery in terms of substances that maintain a drug in the middle ear and direct delivery of medication to the inner ear.",
+   "vi": "Hiểu biết ngày càng sâu về sự phân bố thuốc trong tai trong cho thấy để tăng hiệu quả đưa thuốc, cần cải thiện đưa thuốc tại chỗ về mặt các chất giữ thuốc trong tai giữa và đưa thuốc trực tiếp vào tai trong."
+  },
+  {
+   "id": "s56",
+   "en": "Development of novel instrumentation to aid delivery also has to be considered.",
+   "vi": "Cũng cần xem xét phát triển các dụng cụ mới hỗ trợ đưa thuốc."
+  },
+  {
+   "id": "s57",
+   "en": "The first area of development will likely be micro-endoscopes to evaluate the middle ear prior to delivery of a drug to the middle ear.",
+   "vi": "Lĩnh vực phát triển đầu tiên có lẽ sẽ là vi nội soi để đánh giá tai giữa trước khi đưa thuốc vào tai giữa."
+  },
+  {
+   "id": "s58",
+   "en": "Further development of micromanipulators and microinjectors will be needed as more potential intracochlear interventions are developed.",
+   "vi": "Cần phát triển thêm các vi thao tác và vi tiêm khi ngày càng có nhiều can thiệp trong ốc tai tiềm năng được phát triển."
+  },
+  {
+   "id": "s59",
+   "en": "Currently, application of steroids and aminoglycosides is commonly used in middle ear-based delivery.",
+   "vi": "Hiện nay, steroid và aminoglycosid thường được dùng đưa qua tai giữa."
+  },
+  {
+   "id": "s60",
+   "en": "Steroids have also been applied to the inner ear.",
+   "vi": "Steroid cũng đã được đưa vào tai trong."
+  },
+  {
+   "id": "s61",
+   "en": "As our diagnosis of inner ear disorders begins to reflect the molecular processes going on in the ear, local delivery of medication will play an increasing role in the treatment of inner ear disorders.",
+   "vi": "Khi chẩn đoán các rối loạn tai trong bắt đầu phản ánh các quá trình phân tử diễn ra trong tai, việc đưa thuốc tại chỗ sẽ đóng vai trò ngày càng lớn trong điều trị các rối loạn tai trong."
+  },
+  {
+   "id": "s62",
+   "en": "References",
+   "vi": "Tài liệu tham khảo"
+  },
+  {
+   "id": "s63",
+   "en": "Nyberg S, Joan Abbott N, Shi X, Steyger PS, Dabdoub A. Delivery of therapeutics to the inner ear: the challenge of the blood-labyrinth barrier. Sci Transl Med. 2019;11(482). https://doi.org/10.1126/scitranslmed.aao0935.",
+   "vi": "Nyberg S, Joan Abbott N, Shi X, Steyger PS, Dabdoub A. Delivery of therapeutics to the inner ear: the challenge of the blood-labyrinth barrier. Sci Transl Med. 2019;11(482). https://doi.org/10.1126/scitranslmed.aao0935.",
+   "no_translate": true
+  },
+  {
+   "id": "s64",
+   "en": "Hirose K, Li SZ. The role of monocytes and macrophages in the dynamic permeability of the blood-perilymph barrier. Hear Res. 2019;374:49–57. https://doi.org/10.1016/j.heares.2019.01.006.",
+   "vi": "Hirose K, Li SZ. The role of monocytes and macrophages in the dynamic permeability of the blood-perilymph barrier. Hear Res. 2019;374:49–57. https://doi.org/10.1016/j.heares.2019.01.006.",
+   "no_translate": true
+  },
+  {
+   "id": "s65",
+   "en": "Shi X. Pathophysiology of the cochlear intrastrial fluid-blood barrier (review). Hear Res. 2016;338:52–63. https://doi.org/10.1016/j. heares.2016.01.010.",
+   "vi": "Shi X. Pathophysiology of the cochlear intrastrial fluid-blood barrier (review). Hear Res. 2016;338:52–63. https://doi.org/10.1016/j. heares.2016.01.010.",
+   "no_translate": true
+  },
+  {
+   "id": "s66",
+   "en": "Kohonen A, Tarkkanen J. Cochlear damage from ototoxic antibiotics by intratympanic application. Acta Otolaryngol. 1969;68(1–6):90–7. https://doi. org/10.3109/00016486909121547.",
+   "vi": "Kohonen A, Tarkkanen J. Cochlear damage from ototoxic antibiotics by intratympanic application. Acta Otolaryngol. 1969;68(1–6):90–7. https://doi. org/10.3109/00016486909121547.",
+   "no_translate": true
+  },
+  {
+   "id": "s67",
+   "en": "Silverstein H, Call DL. Tetracaine base: an effective surface anesthetic for the tympanic membrane. Arch Otolaryngol. 1969;90(2):150–1. https://doi.org/10.1001/archo tol.1969.00770030152010.",
+   "vi": "Silverstein H, Call DL. Tetracaine base: an effective surface anesthetic for the tympanic membrane. Arch Otolaryngol. 1969;90(2):150–1. https://doi.org/10.1001/archo tol.1969.00770030152010.",
+   "no_translate": true
+  },
+  {
+   "id": "s68",
+   "en": "Jyväkorpi M. A comparison of topical Emla cream with Bonain’s solution for anesthesia of the tympanic membrane during tympanocentesis. Eur Arch Oto-Rhino-Laryngol. 1996;253(4–5):234–6. https://doi.org/10.1007/bf00171133.",
+   "vi": "Jyväkorpi M. A comparison of topical Emla cream with Bonain’s solution for anesthesia of the tympanic membrane during tympanocentesis. Eur Arch Oto-Rhino-Laryngol. 1996;253(4–5):234–6. https://doi.org/10.1007/bf00171133.",
+   "no_translate": true
+  },
+  {
+   "id": "s69",
+   "en": "Comeau M, Brummett R. Anesthesia of the human tympanic membrane by iontophoresis of a local anesthetic. Laryngoscope. 1978;88(2):277–85. https://doi. org/10.1288/00005537-197802000-00010.",
+   "vi": "Comeau M, Brummett R. Anesthesia of the human tympanic membrane by iontophoresis of a local anesthetic. Laryngoscope. 1978;88(2):277–85. https://doi. org/10.1288/00005537-197802000-00010.",
+   "no_translate": true
+  },
+  {
+   "id": "s70",
+   "en": "Goycoolea MV, Lundman L. Round window membrane. Structure function and permeability: a review. Microsc Res Tech. 1997;36(3):201–11. https://doi.org/10.1002/(SICI)1097-0029(19970201)36:3<201::AID-JEMT8>3.0.CO;2-R.",
+   "vi": "Goycoolea MV, Lundman L. Round window membrane. Structure function and permeability: a review. Microsc Res Tech. 1997;36(3):201–11. https://doi.org/10.1002/(SICI)1097-0029(19970201)36:3<201::AID-JEMT8>3.0.CO;2-R.",
+   "no_translate": true
+  },
+  {
+   "id": "s71",
+   "en": "Plontke SK-R, Plinkert PK, Plinkert B, Koitschev A, Zenner H-P, Löwenheim H. Transtympanic endoscopy for drug delivery to the inner ear using a new microendoscope. In: Rational pharmacotherapy of the inner ear, vol. 59. Basel: KARGER; 2002. p. 149–55. https://doi.org/10.1159/000059253.",
+   "vi": "Plontke SK-R, Plinkert PK, Plinkert B, Koitschev A, Zenner H-P, Löwenheim H. Transtympanic endoscopy for drug delivery to the inner ear using a new microendoscope. In: Rational pharmacotherapy of the inner ear, vol. 59. Basel: KARGER; 2002. p. 149–55. https://doi.org/10.1159/000059253.",
+   "no_translate": true
+  },
+  {
+   "id": "s72",
+   "en": "Marchioni D, Alicandri-Ciufelli M, Pothier DD, Rubini A, Presutti L. The round window region and contiguous areas: endoscopic anatomy and surgical implications. Eur Arch Otorrinolaringol. 2015;272(5):1103–12. https://doi.org/10.1007/ s00405-014-2923-8.",
+   "vi": "Marchioni D, Alicandri-Ciufelli M, Pothier DD, Rubini A, Presutti L. The round window region and contiguous areas: endoscopic anatomy and surgical implications. Eur Arch Otorrinolaringol. 2015;272(5):1103–12. https://doi.org/10.1007/ s00405-014-2923-8.",
+   "no_translate": true
+  },
+  {
+   "id": "s73",
+   "en": "Hentzer E. Ultrastructure of the human tympanic membrane. Acta Otolaryngol. 1969;68(1–6):376–90. https://doi. org/10.3109/00016486909121576.",
+   "vi": "Hentzer E. Ultrastructure of the human tympanic membrane. Acta Otolaryngol. 1969;68(1–6):376–90. https://doi. org/10.3109/00016486909121576.",
+   "no_translate": true
+  },
+  {
+   "id": "s74",
+   "en": "McLean WJ, Hinton AS, Herby JTJ, et al. Improved speech intelligibility in subjects with stable sensorineural hearing loss following intratympanic dosing of FX-322 in a phase 1b study. Otol Neurotol. 2021; Publish Ah; https://doi.org/10.1097/ MAO.0000000000003120.",
+   "vi": "McLean WJ, Hinton AS, Herby JTJ, et al. Improved speech intelligibility in subjects with stable sensorineural hearing loss following intratympanic dosing of FX-322 in a phase 1b study. Otol Neurotol. 2021; Publish Ah; https://doi.org/10.1097/ MAO.0000000000003120.",
+   "no_translate": true
+  },
+  {
+   "id": "s75",
+   "en": "Pritz CO, Dudás J, Rask-Andersen H, Schrott-Fischer A, Glueckert R. Nanomedicine strategies for drug delivery to the ear. Nanomedicine. 2013;8(7):1155–72. https://doi.org/10.2217/ nnm.13.104.",
+   "vi": "Pritz CO, Dudás J, Rask-Andersen H, Schrott-Fischer A, Glueckert R. Nanomedicine strategies for drug delivery to the ear. Nanomedicine. 2013;8(7):1155–72. https://doi.org/10.2217/ nnm.13.104.",
+   "no_translate": true
+  },
+  {
+   "id": "s76",
+   "en": "Sakamoto T, Nakagawa T, Horie RT, et al. Inner ear drug delivery system from the clinical point of view. Acta Otolaryngol. 2010;130(SUPPL. 563):101–4. https://doi.org/10.3109/00016489. 2010.486801.",
+   "vi": "Sakamoto T, Nakagawa T, Horie RT, et al. Inner ear drug delivery system from the clinical point of view. Acta Otolaryngol. 2010;130(SUPPL. 563):101–4. https://doi.org/10.3109/00016489. 2010.486801.",
+   "no_translate": true
+  },
+  {
+   "id": "s77",
+   "en": "Camarero G, Varela-Nieto I, Rivera T, Sanz L. Drug delivery to the inner ear: strategies and their therapeutic implications for sensorineural hearing loss IGF1R and chronic lung diseases view project genetic and molecular bases of age-related hearing loss view project drug delivery to the inner ear: strategies and their therapeutic implications for sensorineural hearing loss. Drug Deliv. 2012; https://doi.org/10.2174/156720112800389098.",
+   "vi": "Camarero G, Varela-Nieto I, Rivera T, Sanz L. Drug delivery to the inner ear: strategies and their therapeutic implications for sensorineural hearing loss IGF1R and chronic lung diseases view project genetic and molecular bases of age-related hearing loss view project drug delivery to the inner ear: strategies and their therapeutic implications for sensorineural hearing loss. Drug Deliv. 2012; https://doi.org/10.2174/156720112800389098.",
+   "no_translate": true
+  },
+  {
+   "id": "s78",
+   "en": "Salt A, Plontke S. Pharmacokinetic principles in the inner ear: influence of drug properties on intratympanic applications. Hear Res. 2018; https://www.sciencedirect.com/science/ article/pii/S0378595517306202?casa_token=YPoOxGJzST sAAAAA:vFCxfsCkK2FRMSqL-cVj3Fj4vrCk__uGCYvy_ avcOP6X6BetMyC8CF7KnubEs7Ow-yfv5T3V. Accessed 9 May 2020",
+   "vi": "Salt A, Plontke S. Pharmacokinetic principles in the inner ear: influence of drug properties on intratympanic applications. Hear Res. 2018; https://www.sciencedirect.com/science/ article/pii/S0378595517306202?casa_token=YPoOxGJzST sAAAAA:vFCxfsCkK2FRMSqL-cVj3Fj4vrCk__uGCYvy_ avcOP6X6BetMyC8CF7KnubEs7Ow-yfv5T3V. Accessed 9 May 2020",
+   "no_translate": true
+  },
+  {
+   "id": "s79",
+   "en": "Daina A, Zoete V. A boiled-egg to predict gastrointestinal absorption and brain penetration of small molecules. ChemMedChem. 2016:1117–21. https://doi.org/10.1002/cmdc.201600182.",
+   "vi": "Daina A, Zoete V. A boiled-egg to predict gastrointestinal absorption and brain penetration of small molecules. ChemMedChem. 2016:1117–21. https://doi.org/10.1002/cmdc.201600182.",
+   "no_translate": true
+  },
+  {
+   "id": "s80",
+   "en": "Mäder K, Lehner E, Liebau A, Plontke SK. Controlled drug release to the inner ear: concepts, materials, mechanisms, and performance. Hear Res. 2018;368:49–66. https://doi.org/10.1016/j. heares.2018.03.006.",
+   "vi": "Mäder K, Lehner E, Liebau A, Plontke SK. Controlled drug release to the inner ear: concepts, materials, mechanisms, and performance. Hear Res. 2018;368:49–66. https://doi.org/10.1016/j. heares.2018.03.006.",
+   "no_translate": true
+  },
+  {
+   "id": "s81",
+   "en": "Dormer NH, Nelson-Brantley J, Staecker H, Berkland CJ. Evaluation of a transtympanic delivery system in Mus musculus for extended release steroids. Eur J Pharm Sci. 2018; https://doi. org/10.1016/j.ejps.2018.01.020.",
+   "vi": "Dormer NH, Nelson-Brantley J, Staecker H, Berkland CJ. Evaluation of a transtympanic delivery system in Mus musculus for extended release steroids. Eur J Pharm Sci. 2018; https://doi. org/10.1016/j.ejps.2018.01.020.",
+   "no_translate": true
+  },
+  {
+   "id": "s82",
+   "en": "Mikulec A, Plontke S, Hartsock J. Entry of substances into perilymph through the bone of the otic capsule following intratympanic applications in Guinea pigs: implications for local drug delivery. Otol Neurotol. 2009; https://www.ncbi.nlm.nih.gov/pmc/articles/ PMC2729139/. Accessed 9 May 2020",
+   "vi": "Mikulec A, Plontke S, Hartsock J. Entry of substances into perilymph through the bone of the otic capsule following intratympanic applications in Guinea pigs: implications for local drug delivery. Otol Neurotol. 2009; https://www.ncbi.nlm.nih.gov/pmc/articles/ PMC2729139/. Accessed 9 May 2020",
+   "no_translate": true
+  },
+  {
+   "id": "s83",
+   "en": "Glueckert R, Chacko LJ, Rask-andersen H, Liu W, Handschuh S, Schrott-fischer A. Anatomical basis of drug delivery to the inner ear. Hear Res. 2018:1–18. https://doi.org/10.1016/j.heares.2018.06.017.",
+   "vi": "Glueckert R, Chacko LJ, Rask-andersen H, Liu W, Handschuh S, Schrott-fischer A. Anatomical basis of drug delivery to the inner ear. Hear Res. 2018:1–18. https://doi.org/10.1016/j.heares.2018.06.017.",
+   "no_translate": true
+  },
+  {
+   "id": "s84",
+   "en": "Salt AN, King EB, Hartsock JJ. Marker entry into vestibular perilymph via the stapes following applications to the round window niche of Guinea pigs. Hear Res. 2012;283:14. https://doi. org/10.1016/j.heares.2011.11.012.",
+   "vi": "Salt AN, King EB, Hartsock JJ. Marker entry into vestibular perilymph via the stapes following applications to the round window niche of Guinea pigs. Hear Res. 2012;283:14. https://doi. org/10.1016/j.heares.2011.11.012.",
+   "no_translate": true
+  },
+  {
+   "id": "s85",
+   "en": "Rajan GP, Kuthubutheen J, Hedne N, Krishnaswamy J. The role of preoperative, intratympanic glucocorticoids for hearing preservation in cochlear implantation: a prospective clinical study. Laryngoscope. 2012;122(1):190–5. https://doi.org/10.1002/ lary.22142.",
+   "vi": "Rajan GP, Kuthubutheen J, Hedne N, Krishnaswamy J. The role of preoperative, intratympanic glucocorticoids for hearing preservation in cochlear implantation: a prospective clinical study. Laryngoscope. 2012;122(1):190–5. https://doi.org/10.1002/ lary.22142.",
+   "no_translate": true
+  },
+  {
+   "id": "s86",
+   "en": "Salt A, Plontke SK. Local inner-ear drug delivery and pharmacokinetics. Drug Discov Today. 2005; https://www.sciencedirect.com/ science/article/pii/S1359644605035749?casa_token=HG7sBDIRd qkAAAAA:4GMymmNmHgGiyHgs9uD5H0VYJAQUkRBlKnF DY1a_4Xifm6I-50O5gDpd1f1W2xuqJmRtg1nr. Accessed 9 May 2020.",
+   "vi": "Salt A, Plontke SK. Local inner-ear drug delivery and pharmacokinetics. Drug Discov Today. 2005; https://www.sciencedirect.com/ science/article/pii/S1359644605035749?casa_token=HG7sBDIRd qkAAAAA:4GMymmNmHgGiyHgs9uD5H0VYJAQUkRBlKnF DY1a_4Xifm6I-50O5gDpd1f1W2xuqJmRtg1nr. Accessed 9 May 2020.",
+   "no_translate": true
+  },
+  {
+   "id": "s87",
+   "en": "Salt AN, Plontke SK. Pharmacokinetic principles in the inner ear: influence of drug properties on intratympanic applications. Hear Res. 2018;368:28–40. https://doi.org/10.1016/j.heares.2018.03.002.",
+   "vi": "Salt AN, Plontke SK. Pharmacokinetic principles in the inner ear: influence of drug properties on intratympanic applications. Hear Res. 2018;368:28–40. https://doi.org/10.1016/j.heares.2018.03.002.",
+   "no_translate": true
+  },
+  {
+   "id": "s88",
+   "en": "Salt AN, Hartsock JJ, Gill RM. Perilymph pharmacokinetics of markers and dexamethasone applied and sampled at the lateral semi-circular canal. J Assoc Res Otolaryngol. 2012;13:771. https:// doi.org/10.1007/s10162-012-0347-y.",
+   "vi": "Salt AN, Hartsock JJ, Gill RM. Perilymph pharmacokinetics of markers and dexamethasone applied and sampled at the lateral semi-circular canal. J Assoc Res Otolaryngol. 2012;13:771. https:// doi.org/10.1007/s10162-012-0347-y.",
+   "no_translate": true
+  },
+  {
+   "id": "s89",
+   "en": "Silverstein H. Use of a new device, the MicroWick™, to deliver medication to the inner ear. Ear Nose Throat J. 1999;78(8):595–600. https://doi.org/10.1177/014556139907800816.",
+   "vi": "Silverstein H. Use of a new device, the MicroWick™, to deliver medication to the inner ear. Ear Nose Throat J. 1999;78(8):595–600. https://doi.org/10.1177/014556139907800816.",
+   "no_translate": true
+  },
+  {
+   "id": "s90",
+   "en": "Plontke SK, Hartsock JJ, Gill RM. Intracochlear drug injections through the round window membrane: measures to improve drug retention. Audiol Neurootol. 2016;21:72. https://doi. org/10.1159/000442514.",
+   "vi": "Plontke SK, Hartsock JJ, Gill RM. Intracochlear drug injections through the round window membrane: measures to improve drug retention. Audiol Neurootol. 2016;21:72. https://doi. org/10.1159/000442514.",
+   "no_translate": true
+  },
+  {
+   "id": "s91",
+   "en": "Davies E, Gladstone HB, Williams H, Hradek G, Shah SB, Schindler RA. A model for long-term intracochlear administration of pharmacologic agents. Am J Otol. 1994;15(6):757–61. http:// www.ncbi.nlm.nih.gov/pubmed/8572088",
+   "vi": "Davies E, Gladstone HB, Williams H, Hradek G, Shah SB, Schindler RA. A model for long-term intracochlear administration of pharmacologic agents. Am J Otol. 1994;15(6):757–61. http:// www.ncbi.nlm.nih.gov/pubmed/8572088",
+   "no_translate": true
+  },
+  {
+   "id": "s92",
+   "en": "Miller JM, Miller AL, Yamagata T, Bredberg G, Altschuler RA. Protection and regrowth of the auditory nerve after deafness: neurotrophins, antioxidants and depolarization are effective in vivo. Audiol Neurootol. 2002;7(3):175–9. https://doi. org/10.1159/000058306.",
+   "vi": "Miller JM, Miller AL, Yamagata T, Bredberg G, Altschuler RA. Protection and regrowth of the auditory nerve after deafness: neurotrophins, antioxidants and depolarization are effective in vivo. Audiol Neurootol. 2002;7(3):175–9. https://doi. org/10.1159/000058306.",
+   "no_translate": true
+  },
+  {
+   "id": "s93",
+   "en": "d’Aldin CG, Ruel J, Assie R, Pujol R, Puel JL. Implication of NMDA type glutamate receptors in neural regeneration and neoformation of synapses after excitotoxic injury in the Guinea pig cochlea. Int J Dev Neurosci. 1997;15(4–5):619–29. http://www. ncbi.nlm.nih.gov/pubmed/9263038",
+   "vi": "d’Aldin CG, Ruel J, Assie R, Pujol R, Puel JL. Implication of NMDA type glutamate receptors in neural regeneration and neoformation of synapses after excitotoxic injury in the Guinea pig cochlea. Int J Dev Neurosci. 1997;15(4–5):619–29. http://www. ncbi.nlm.nih.gov/pubmed/9263038",
+   "no_translate": true
+  },
+  {
+   "id": "s94",
+   "en": "Pillsbury HC, Dillon MT, Buchman CA, et al. Multicenter US clinical trial with an electric-acoustic stimulation (EAS) system in adults: final outcomes. Otol Neurotol. 2018;39(3):299. https://doi. org/10.1097/MAO.0000000000001691.",
+   "vi": "Pillsbury HC, Dillon MT, Buchman CA, et al. Multicenter US clinical trial with an electric-acoustic stimulation (EAS) system in adults: final outcomes. Otol Neurotol. 2018;39(3):299. https://doi. org/10.1097/MAO.0000000000001691.",
+   "no_translate": true
+  },
+  {
+   "id": "s95",
+   "en": "Rodgers B, Prentiss S, Staecker H. Expanding cochlear implantation to patients with residual mid and high frequency hearing. Otorinolaringol. 2012;62(4):183.",
+   "vi": "Rodgers B, Prentiss S, Staecker H. Expanding cochlear implantation to patients with residual mid and high frequency hearing. Otorinolaringol. 2012;62(4):183.",
+   "no_translate": true
+  },
+  {
+   "id": "s96",
+   "en": "Kitahara T, Fukushima M, Uno Y, Mishiro Y, Kubo T. Up-regulation of cochlear aquaporin-3 mRNA expression after intra-endolymphatic sac application of dexamethasone. Neurol Res. 2003;25(8):865–70. https://doi. org/10.1179/016164103771953989.",
+   "vi": "Kitahara T, Fukushima M, Uno Y, Mishiro Y, Kubo T. Up-regulation of cochlear aquaporin-3 mRNA expression after intra-endolymphatic sac application of dexamethasone. Neurol Res. 2003;25(8):865–70. https://doi. org/10.1179/016164103771953989.",
+   "no_translate": true
+  },
+  {
+   "id": "s97",
+   "en": "Kitahara T, Kubo T, Okumura SI, Kitahara M. Effects of endolymphatic sac drainage with steroids for intractable Ménière’s disease: a long-term follow-up and randomized controlled study. Laryngoscope. 2008;118(5):854–61. https://doi.org/10.1097/ MLG.0b013e3181651c4a.",
+   "vi": "Kitahara T, Kubo T, Okumura SI, Kitahara M. Effects of endolymphatic sac drainage with steroids for intractable Ménière’s disease: a long-term follow-up and randomized controlled study. Laryngoscope. 2008;118(5):854–61. https://doi.org/10.1097/ MLG.0b013e3181651c4a.",
+   "no_translate": true
+  },
+  {
+   "id": "s98",
+   "en": "Colletti V, Mandalà M, Carner M, et al. Evidence of gadolinium distribution from the endolymphatic sac to the endolymphatic compartments of the human inner ear. Audiol Neurootol. 2010;15(6):353–63. https://doi.org/10.1159/000292929.",
+   "vi": "Colletti V, Mandalà M, Carner M, et al. Evidence of gadolinium distribution from the endolymphatic sac to the endolymphatic compartments of the human inner ear. Audiol Neurootol. 2010;15(6):353–63. https://doi.org/10.1159/000292929.",
+   "no_translate": true
+  },
+  {
+   "id": "s99",
+   "en": "Plontke SK, Götze G, Rahne T, Liebau A. Intracochlear drug delivery in combination with cochlear implants. HNO. 2017;65(S1):19–28. https://doi.org/10.1007/s00106-016-0285-9.",
+   "vi": "Plontke SK, Götze G, Rahne T, Liebau A. Intracochlear drug delivery in combination with cochlear implants. HNO. 2017;65(S1):19–28. https://doi.org/10.1007/s00106-016-0285-9.",
+   "no_translate": true
+  },
+  {
+   "id": "s100",
+   "en": "Jolly C, Garnham C, Mirzadeh H. Electrode features for hearing preservation and drug delivery strategies. In: Adv Otorhinolaryngol, vol. 67; 2010.",
+   "vi": "Jolly C, Garnham C, Mirzadeh H. Electrode features for hearing preservation and drug delivery strategies. In: Adv Otorhinolaryngol, vol. 67; 2010.",
+   "no_translate": true
+  },
+  {
+   "id": "s101",
+   "en": "Shepherd RK, Xu J. A multichannel scala tympani electrode array incorporating a drug delivery system for chronic intracochlear infusion. Hear Res. 2002;172:92. https://doi.org/10.1016/ S0378-5955(02)00517-8.",
+   "vi": "Shepherd RK, Xu J. A multichannel scala tympani electrode array incorporating a drug delivery system for chronic intracochlear infusion. Hear Res. 2002;172:92. https://doi.org/10.1016/ S0378-5955(02)00517-8.",
+   "no_translate": true
+  },
+  {
+   "id": "s102",
+   "en": "Prenzler NK, Salcher R, Timm M, Gaertner L, Lenarz T, Warnecke A. Intracochlear administration of steroids with a catheter during human cochlear implantation: a safety and feasibility study. Drug Deliv Transl Res. 2018;8(5):1191–9. https://doi.org/10.1007/ s13346-018-0539-z.",
+   "vi": "Prenzler NK, Salcher R, Timm M, Gaertner L, Lenarz T, Warnecke A. Intracochlear administration of steroids with a catheter during human cochlear implantation: a safety and feasibility study. Drug Deliv Transl Res. 2018;8(5):1191–9. https://doi.org/10.1007/ s13346-018-0539-z.",
+   "no_translate": true
+  },
+  {
+   "id": "s103",
+   "en": "Prenzler NK, Salcher R, Lenarz T, Gaertner L, Warnecke A. Dosedependent transient decrease of impedances by deep Intracochlear injection of triamcinolone with a cochlear catheter prior to cochlear implantation–1 year data. Front Neurol. 2020;11:258. https://doi. org/10.3389/fneur.2020.00258.",
+   "vi": "Prenzler NK, Salcher R, Lenarz T, Gaertner L, Warnecke A. Dosedependent transient decrease of impedances by deep Intracochlear injection of triamcinolone with a cochlear catheter prior to cochlear implantation–1 year data. Front Neurol. 2020;11:258. https://doi. org/10.3389/fneur.2020.00258.",
+   "no_translate": true
+  },
+  {
+   "id": "s104",
+   "en": "Tandon V, Kang WS, Spencer AJ, et al. Microfabricated infusewithdraw micropump component for an integrated inner-ear drugdelivery platform. Biomed Microdevices. 2015;17(2):37. https:// doi.org/10.1007/s10544-014-9923-8.",
+   "vi": "Tandon V, Kang WS, Spencer AJ, et al. Microfabricated infusewithdraw micropump component for an integrated inner-ear drugdelivery platform. Biomed Microdevices. 2015;17(2):37. https:// doi.org/10.1007/s10544-014-9923-8.",
+   "no_translate": true
+  },
+  {
+   "id": "s105",
+   "en": "Kim ES, Gustenhoven E, Mescher MJ, et al. A microfluidic reciprocating intracochlear drug delivery system with reservoir and active dose control. Lab Chip. 2014;14(4):710–21. https://doi. org/10.1039/c3lc51105g.",
+   "vi": "Kim ES, Gustenhoven E, Mescher MJ, et al. A microfluidic reciprocating intracochlear drug delivery system with reservoir and active dose control. Lab Chip. 2014;14(4):710–21. https://doi. org/10.1039/c3lc51105g.",
+   "no_translate": true
+  },
+  {
+   "id": "s106",
+   "en": "Rybak LP, Dhukhwa A, Mukherjea D, Ramkumar V. Local drug delivery for prevention of hearing loss. Front Cell Neurosci. 2019;13:300. https://doi.org/10.3389/fncel.2019.00300.",
+   "vi": "Rybak LP, Dhukhwa A, Mukherjea D, Ramkumar V. Local drug delivery for prevention of hearing loss. Front Cell Neurosci. 2019;13:300. https://doi.org/10.3389/fncel.2019.00300.",
+   "no_translate": true
+  },
+  {
+   "id": "s107",
+   "en": "Piu F, Bishop K. Local drug delivery for the treatment of neurotology disorders. Front Cell Neurosci. 2019; https://www.frontiersin. org/articles/10.3389/fncel.2019.00238/abstract. Accessed 9 May 2020",
+   "vi": "Piu F, Bishop K. Local drug delivery for the treatment of neurotology disorders. Front Cell Neurosci. 2019; https://www.frontiersin. org/articles/10.3389/fncel.2019.00238/abstract. Accessed 9 May 2020",
+   "no_translate": true
+  },
+  {
+   "id": "s108",
+   "en": "Silverstein H. Streptomycin treatment for Meniere’s disease. Ann Otol Rhinol Laryngol. 1984;93(4 II SUPPL. 112):44–8. https://doi. org/10.1177/00034894840930s408.",
+   "vi": "Silverstein H. Streptomycin treatment for Meniere’s disease. Ann Otol Rhinol Laryngol. 1984;93(4 II SUPPL. 112):44–8. https://doi. org/10.1177/00034894840930s408.",
+   "no_translate": true
+  },
+  {
+   "id": "s109",
+   "en": "Miller MW, Agrawal Y. Intratympanic therapies for Menière’s disease. Curr Otorhinolaryngol Rep. 2014;2(3):137–43. https://doi. org/10.1007/s40136-014-0055-8.",
+   "vi": "Miller MW, Agrawal Y. Intratympanic therapies for Menière’s disease. Curr Otorhinolaryngol Rep. 2014;2(3):137–43. https://doi. org/10.1007/s40136-014-0055-8.",
+   "no_translate": true
+  },
+  {
+   "id": "s110",
+   "en": "Devantier L, Djurhuus B, Hougaard D. Intratympanic steroid for Menière’s disease: a systematic review. Otology. 2019; https:// journals.lww.com/otology-neurotology/Fulltext/2019/07000/ Intratympanic_Steroid_for_Meni_re_s_Disease__A.26. aspx?casa_token=fbugQNLQf_gAAAAA:wivGVtLOG0cI-JaMkdgvrR1TohKtT2qxITMpuHocfVVOlADvYQOpl4Xt09MX9 Zm90JAnimO3kwV6DgYGlDPwa_dywabYjA7FTzkEnEAVang. Accessed 9 May 2020",
+   "vi": "Devantier L, Djurhuus B, Hougaard D. Intratympanic steroid for Menière’s disease: a systematic review. Otology. 2019; https:// journals.lww.com/otology-neurotology/Fulltext/2019/07000/ Intratympanic_Steroid_for_Meni_re_s_Disease__A.26. aspx?casa_token=fbugQNLQf_gAAAAA:wivGVtLOG0cI-JaMkdgvrR1TohKtT2qxITMpuHocfVVOlADvYQOpl4Xt09MX9 Zm90JAnimO3kwV6DgYGlDPwa_dywabYjA7FTzkEnEAVang. Accessed 9 May 2020",
+   "no_translate": true
+  },
+  {
+   "id": "s111",
+   "en": "Barrs DM, Keyser JS, Stallworth C, McElveen JT. Intratympanic steroid injections for intractable Ménière’s disease. Laryngoscope. 2001;111(12):2100–4. https://doi. org/10.1097/00005537-200112000-00003.",
+   "vi": "Barrs DM, Keyser JS, Stallworth C, McElveen JT. Intratympanic steroid injections for intractable Ménière’s disease. Laryngoscope. 2001;111(12):2100–4. https://doi. org/10.1097/00005537-200112000-00003.",
+   "no_translate": true
+  },
+  {
+   "id": "s112",
+   "en": "Carey J, Mikulec A, LeBel C. Intratympanic sustained-exposure dexamethasone thermosensitive gel for symptoms of Meniere’s disease: randomized phase 2b safety and efficacy trial. Otol Neurotol. 2016; https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5414596/. Accessed 9 May 2020",
+   "vi": "Carey J, Mikulec A, LeBel C. Intratympanic sustained-exposure dexamethasone thermosensitive gel for symptoms of Meniere’s disease: randomized phase 2b safety and efficacy trial. Otol Neurotol. 2016; https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5414596/. Accessed 9 May 2020",
+   "no_translate": true
+  },
+  {
+   "id": "s113",
+   "en": "Wang X, Dellamary L, Fernandez R, Ye Q, Lebel C, Piu F. Principles of inner ear sustained release following intratympanic administration. Laryngoscope. 2011;121(2):385–91. https://doi.org/10.1002/ lary.21370.",
+   "vi": "Wang X, Dellamary L, Fernandez R, Ye Q, Lebel C, Piu F. Principles of inner ear sustained release following intratympanic administration. Laryngoscope. 2011;121(2):385–91. https://doi.org/10.1002/ lary.21370.",
+   "no_translate": true
+  },
+  {
+   "id": "s114",
+   "en": "Lustig L, Fletcher M, Bear M, LeBel C. Placebo-controlled clinical study to assess safety and clinical activity of OTO-104 given as a single intratympanic injection in patients with unilateral Ménière’s …. Otology. 2012. https://journals.lww.com/otology-neurotology/Fulltext/2012/09000/A_ Randomized,_Double_Blind,_Placebo_Controlled.25. aspx?casa_token=4GmyeYZ94HkAAAAA:FHKYeXk-J9VoTdCaQJqx8zIxrFWJDeulxQ_rhe8ll_aeBkMII1zkM9rFQ_4 c85lIMBzTLoBSOA8Jxi67n0V-pGXNvyQFU1ZydGqezcp-5Q. Accessed 9 May 2020.",
+   "vi": "Lustig L, Fletcher M, Bear M, LeBel C. Placebo-controlled clinical study to assess safety and clinical activity of OTO-104 given as a single intratympanic injection in patients with unilateral Ménière’s …. Otology. 2012. https://journals.lww.com/otology-neurotology/Fulltext/2012/09000/A_ Randomized,_Double_Blind,_Placebo_Controlled.25. aspx?casa_token=4GmyeYZ94HkAAAAA:FHKYeXk-J9VoTdCaQJqx8zIxrFWJDeulxQ_rhe8ll_aeBkMII1zkM9rFQ_4 c85lIMBzTLoBSOA8Jxi67n0V-pGXNvyQFU1ZydGqezcp-5Q. Accessed 9 May 2020.",
+   "no_translate": true
+  },
+  {
+   "id": "s115",
+   "en": "Vanwijck F, Rogister F, Pierre Barriat S, Camby S, Lefebvre P. Intratympanic steroid therapy for refractory sudden sensory hearing loss: a 12-year experience with the Silverstein catheter. Acta Otolaryngol. 2019;139(2):111–6. https://doi.org/10.1080/0001648 9.2018.1532107.",
+   "vi": "Vanwijck F, Rogister F, Pierre Barriat S, Camby S, Lefebvre P. Intratympanic steroid therapy for refractory sudden sensory hearing loss: a 12-year experience with the Silverstein catheter. Acta Otolaryngol. 2019;139(2):111–6. https://doi.org/10.1080/0001648 9.2018.1532107.",
+   "no_translate": true
+  },
+  {
+   "id": "s116",
+   "en": "Taha A, Shlamkovitch N, AbuEta R. High dose of intratympanic steroids for sudden sensorineural hearing loss salvage. Otology. 2019; https://journals.lww.com/otology-neurotology/ Fulltext/2019/10000/High_Dose_of_Intratympanic_Steroids_for_ Sudden.7.aspx?casa_token=wTp58EbOfeQAAAAA:oityAdfxlR 17jOsAR151ZdVAzH1wZ2-mFrS5ButEFptLqkvJErH5w50Zj_ cqZDH7oKjcgsJzHrK1hrvde1lydJxroxYts3M9Pjd_jY0Yjg. Accessed 9 May 2020",
+   "vi": "Taha A, Shlamkovitch N, AbuEta R. High dose of intratympanic steroids for sudden sensorineural hearing loss salvage. Otology. 2019; https://journals.lww.com/otology-neurotology/ Fulltext/2019/10000/High_Dose_of_Intratympanic_Steroids_for_ Sudden.7.aspx?casa_token=wTp58EbOfeQAAAAA:oityAdfxlR 17jOsAR151ZdVAzH1wZ2-mFrS5ButEFptLqkvJErH5w50Zj_ cqZDH7oKjcgsJzHrK1hrvde1lydJxroxYts3M9Pjd_jY0Yjg. Accessed 9 May 2020",
+   "no_translate": true
+  },
+  {
+   "id": "s117",
+   "en": "Ermutlu G, Süslü N, Y lmaz T, Saraç S. Sudden hearing loss: an effectivity comparison of intratympanic and systemic steroid treatments. Eur Arch Oto-Rhino-Laryngol. 2017;274(10):3585–91. https://doi.org/10.1007/s00405-017-4691-8. ı",
+   "vi": "Ermutlu G, Süslü N, Y lmaz T, Saraç S. Sudden hearing loss: an effectivity comparison of intratympanic and systemic steroid treatments. Eur Arch Oto-Rhino-Laryngol. 2017;274(10):3585–91. https://doi.org/10.1007/s00405-017-4691-8. ı",
+   "no_translate": true
+  },
+  {
+   "id": "s118",
+   "en": "Witsell DL, Mulder H, Rauch S, Schulz KA, Tucci DL. Steroid use for sudden sensorineural hearing loss: a CHEER network study. Otolaryngol - Head Neck Surg (United States). 2018;159(5):895–9. https://doi.org/10.1177/0194599818785142.",
+   "vi": "Witsell DL, Mulder H, Rauch S, Schulz KA, Tucci DL. Steroid use for sudden sensorineural hearing loss: a CHEER network study. Otolaryngol - Head Neck Surg (United States). 2018;159(5):895–9. https://doi.org/10.1177/0194599818785142.",
+   "no_translate": true
+  },
+  {
+   "id": "s119",
+   "en": "Liebau A, Pogorzelski O, Salt A. Hearing changes after intratympanic steroids for secondary (salvage) therapy of sudden hearing loss: a meta-analysis using mathematical simulations of drug. Otol Neurotol. 2018; https://www.ncbi.nlm.nih.gov/pmc/articles/ PMC6481671/. Accessed 9 May 2020",
+   "vi": "Liebau A, Pogorzelski O, Salt A. Hearing changes after intratympanic steroids for secondary (salvage) therapy of sudden hearing loss: a meta-analysis using mathematical simulations of drug. Otol Neurotol. 2018; https://www.ncbi.nlm.nih.gov/pmc/articles/ PMC6481671/. Accessed 9 May 2020",
+   "no_translate": true
+  },
+  {
+   "id": "s120",
+   "en": "Kuthubutheen J, Joglekar S, Smith L, et al. The role of preoperative steroids for hearing preservation cochlear implantation: results of a randomized controlled trial. Audiol Neurootol. 2017;22(4–5):292–302. https://doi.org/10.1159/000485310.",
+   "vi": "Kuthubutheen J, Joglekar S, Smith L, et al. The role of preoperative steroids for hearing preservation cochlear implantation: results of a randomized controlled trial. Audiol Neurootol. 2017;22(4–5):292–302. https://doi.org/10.1159/000485310.",
+   "no_translate": true
+  },
+  {
+   "id": "s121",
+   "en": "OLeary S, Bester C, Tari S, Hearing ARJ of. Results of a double-blinded placebo controlled trial on the efficacy of highdose systemic steroids for hearing preservation in cochlear implantation. J Hear. 2018; http://search.ebscohost.com/login. aspx?direct=true&profile=ehost&scope=site&authtype=crawl er&jrnl=2083389X&AN=131274595&h=XSU4e9IDjubUSGk cIcZ8WGPMiLSn%2FJISNTFn6eo9CF8YB9w0BpUnAEvDIu 0MqExffJV5G0VVGnnWk1vc%2BisaPA%3D%3D&crl=c. Accessed 21 October 2018",
+   "vi": "OLeary S, Bester C, Tari S, Hearing ARJ of. Results of a double-blinded placebo controlled trial on the efficacy of highdose systemic steroids for hearing preservation in cochlear implantation. J Hear. 2018; http://search.ebscohost.com/login. aspx?direct=true&profile=ehost&scope=site&authtype=crawl er&jrnl=2083389X&AN=131274595&h=XSU4e9IDjubUSGk cIcZ8WGPMiLSn%2FJISNTFn6eo9CF8YB9w0BpUnAEvDIu 0MqExffJV5G0VVGnnWk1vc%2BisaPA%3D%3D&crl=c. Accessed 21 October 2018",
+   "no_translate": true
+  },
+  {
+   "id": "s122",
+   "en": "Lyu AR, Kim DH, Lee SH, Shin DS, Shin SA, Park YH. Effects of dexamethasone on intracochlear inflammation and residual hearing after cochleostomy: a comparison of administration routes. PLoS One. 2018;13(3):e0195230. https://doi.org/10.1371/journal. pone.0195230.",
+   "vi": "Lyu AR, Kim DH, Lee SH, Shin DS, Shin SA, Park YH. Effects of dexamethasone on intracochlear inflammation and residual hearing after cochleostomy: a comparison of administration routes. PLoS One. 2018;13(3):e0195230. https://doi.org/10.1371/journal. pone.0195230.",
+   "no_translate": true
+  },
+  {
+   "id": "s123",
+   "en": "Liu Y, Jolly C, Braun S. Effects of a dexamethasone-releasing implant on cochleae: a functional, morphological and pharmacokinetic study. Hear Res. 2015;327:89. https://doi.org/10.1016/j. heares.2015.04.019.",
+   "vi": "Liu Y, Jolly C, Braun S. Effects of a dexamethasone-releasing implant on cochleae: a functional, morphological and pharmacokinetic study. Hear Res. 2015;327:89. https://doi.org/10.1016/j. heares.2015.04.019.",
+   "no_translate": true
+  },
+  {
+   "id": "s124",
+   "en": "Ghavi FF, Mirzadeh H, Imani M, Jolly C, Farhadi M. Corticosteroidreleasing cochlear implant: a novel hybrid of biomaterial and drug delivery system. J Biomed Mater Res - Part B Appl Biomater. 2010;94(2):388–98. https://doi.org/10.1002/jbm.b.31666.",
+   "vi": "Ghavi FF, Mirzadeh H, Imani M, Jolly C, Farhadi M. Corticosteroidreleasing cochlear implant: a novel hybrid of biomaterial and drug delivery system. J Biomed Mater Res - Part B Appl Biomater. 2010;94(2):388–98. https://doi.org/10.1002/jbm.b.31666.",
+   "no_translate": true
+  },
+  {
+   "id": "s125",
+   "en": "Farhadi M, Jalessi M, Salehian P, et al. Dexamethasone eluting cochlear implant: histological study in animal model. Cochlear Implants Int. 2013;14(1):45–50. https://doi.org/10.1179/17547628 11Y.0000000024.",
+   "vi": "Farhadi M, Jalessi M, Salehian P, et al. Dexamethasone eluting cochlear implant: histological study in animal model. Cochlear Implants Int. 2013;14(1):45–50. https://doi.org/10.1179/17547628 11Y.0000000024.",
+   "no_translate": true
+  },
+  {
+   "id": "s126",
+   "en": "Puel JL, Saffiedine S, Gervais d’Aldin C, Eybalin M, Pujol R. Synaptic regeneration and functional recovery after excitotoxic injury in the Guinea pig cochlea. CR Acad Sci III. 1995;318(1):67–75. pubmed/7538893 http://www.ncbi.nlm.nih.gov/",
+   "vi": "Puel JL, Saffiedine S, Gervais d’Aldin C, Eybalin M, Pujol R. Synaptic regeneration and functional recovery after excitotoxic injury in the Guinea pig cochlea. CR Acad Sci III. 1995;318(1):67–75. pubmed/7538893 http://www.ncbi.nlm.nih.gov/",
+   "no_translate": true
+  },
+  {
+   "id": "s127",
+   "en": "Bing D, Lee SC, Campanelli D, et al. Cochlear NMDA receptors as a therapeutic target of noise-induced tinnitus. Cell Physiol Biochem. 2015;35(5):1905–23. https://doi.org/10.1159/000374000.",
+   "vi": "Bing D, Lee SC, Campanelli D, et al. Cochlear NMDA receptors as a therapeutic target of noise-induced tinnitus. Cell Physiol Biochem. 2015;35(5):1905–23. https://doi.org/10.1159/000374000.",
+   "no_translate": true
+  },
+  {
+   "id": "s128",
+   "en": "Staecker H, Maxwell KS, Morris JR, et al. Selecting appropriate dose regimens for AM-101 in the intratympanic treatment of acute inner ear tinnitus. Audiol Neurotol. 2015;20(3):172. https://doi. org/10.1159/000369608.",
+   "vi": "Staecker H, Maxwell KS, Morris JR, et al. Selecting appropriate dose regimens for AM-101 in the intratympanic treatment of acute inner ear tinnitus. Audiol Neurotol. 2015;20(3):172. https://doi. org/10.1159/000369608.",
+   "no_translate": true
+  },
+  {
+   "id": "s129",
+   "en": "Van de Heyning P, Muehlmeier G, Cox T. Efficacy and safety of AM-101 in the treatment of acute inner ear tinnitus—a doubleblind, randomized, placebo-controlled phase II study. Otology. 2014; https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3966923/. Accessed 9 May 2020",
+   "vi": "Van de Heyning P, Muehlmeier G, Cox T. Efficacy and safety of AM-101 in the treatment of acute inner ear tinnitus—a doubleblind, randomized, placebo-controlled phase II study. Otology. 2014; https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3966923/. Accessed 9 May 2020",
+   "no_translate": true
+  },
+  {
+   "id": "s130",
+   "en": "Eshraghi AA, He J, Mou CH. D-JNKI-1 treatment prevents the progression of hearing loss in a model of cochlear implantation trauma. Otol Neurotol. 2006;27:504.",
+   "vi": "Eshraghi AA, He J, Mou CH. D-JNKI-1 treatment prevents the progression of hearing loss in a model of cochlear implantation trauma. Otol Neurotol. 2006;27:504.",
+   "no_translate": true
+  },
+  {
+   "id": "s131",
+   "en": "Suckfuell M, Canis M, Strieth S. Intratympanic treatment of acute acoustic trauma with a cell-permeable JNK ligand: a prospective randomized phase I/II study. Acta Otolaryngol. 2007;127:938. https://doi.org/10.1080/00016480601110212.",
+   "vi": "Suckfuell M, Canis M, Strieth S. Intratympanic treatment of acute acoustic trauma with a cell-permeable JNK ligand: a prospective randomized phase I/II study. Acta Otolaryngol. 2007;127:938. https://doi.org/10.1080/00016480601110212.",
+   "no_translate": true
+  },
+  {
+   "id": "s132",
+   "en": "Suckfuell M, Lisowska G, Domka W. Efficacy and safety of AM-111 in the treatment of acute sensorineural hearing loss: a double-blind, randomized, placebo-controlled phase II study. Otol Neurotol. 2014;35:1317. https://doi.org/10.1097/ MAO.0000000000000466.",
+   "vi": "Suckfuell M, Lisowska G, Domka W. Efficacy and safety of AM-111 in the treatment of acute sensorineural hearing loss: a double-blind, randomized, placebo-controlled phase II study. Otol Neurotol. 2014;35:1317. https://doi.org/10.1097/ MAO.0000000000000466.",
+   "no_translate": true
+  },
+  {
+   "id": "s133",
+   "en": "Gabaizadeh R, Staecker H, Liu W, et al. Protection of both auditory hair cells and auditory neurons from cisplatin induced damage. Acta Otolaryngol. 1997;117(2):232.",
+   "vi": "Gabaizadeh R, Staecker H, Liu W, et al. Protection of both auditory hair cells and auditory neurons from cisplatin induced damage. Acta Otolaryngol. 1997;117(2):232.",
+   "no_translate": true
+  },
+  {
+   "id": "s134",
+   "en": "Lustig LR, Akil O. Cochlear gene therapy. Curr Opin Neurol. 2012;25(1):57–60. WCO.0b013e32834f038c. https://doi.org/10.1097/",
+   "vi": "Lustig LR, Akil O. Cochlear gene therapy. Curr Opin Neurol. 2012;25(1):57–60. WCO.0b013e32834f038c. https://doi.org/10.1097/",
+   "no_translate": true
+  },
+  {
+   "id": "s135",
+   "en": "Ahmed H, Shubina-Oleinik O, Holt JR. Emerging gene therapies for genetic hearing loss. J Assoc Res Otolaryngol. 2017;18(5):649–70. https://doi.org/10.1007/s10162-017-0634-8.",
+   "vi": "Ahmed H, Shubina-Oleinik O, Holt JR. Emerging gene therapies for genetic hearing loss. J Assoc Res Otolaryngol. 2017;18(5):649–70. https://doi.org/10.1007/s10162-017-0634-8.",
+   "no_translate": true
+  },
+  {
+   "id": "s136",
+   "en": "Büning H, Schambach A, Morgan M, et al. Challenges and advances in translating gene therapy for hearing disorders. Expert Rev Precis Med Drug Dev. 2020;5(1):23–34. https://doi.org/10.1080/2380899 3.2020.1707077.",
+   "vi": "Büning H, Schambach A, Morgan M, et al. Challenges and advances in translating gene therapy for hearing disorders. Expert Rev Precis Med Drug Dev. 2020;5(1):23–34. https://doi.org/10.1080/2380899 3.2020.1707077.",
+   "no_translate": true
+  },
+  {
+   "id": "s137",
+   "en": "Hildebrand MS, Newton SS, Gubbels SP, et al. Advances in molecular and cellular therapies for hearing loss. Mol Ther. 2008;16(2):224–36. https://doi.org/10.1038/sj.mt.6300351.",
+   "vi": "Hildebrand MS, Newton SS, Gubbels SP, et al. Advances in molecular and cellular therapies for hearing loss. Mol Ther. 2008;16(2):224–36. https://doi.org/10.1038/sj.mt.6300351.",
+   "no_translate": true
+  },
+  {
+   "id": "s138",
+   "en": "Izumikawa M, Minoda R, Kawamoto K, Abrashkin K. Auditory hair cell replacement and hearing improvement by Atoh1 gene therapy in deaf mammals. Nat Med. 2005; http://www.nature.com/ nm/journal/v11/n3/abs/nm1193.html. Accessed 7 June 2017",
+   "vi": "Izumikawa M, Minoda R, Kawamoto K, Abrashkin K. Auditory hair cell replacement and hearing improvement by Atoh1 gene therapy in deaf mammals. Nat Med. 2005; http://www.nature.com/ nm/journal/v11/n3/abs/nm1193.html. Accessed 7 June 2017",
+   "no_translate": true
+  },
+  {
+   "id": "s139",
+   "en": "Schlecker C, Praetorius M, Brough DE, et al. Selective atonal gene delivery improves balance function in a mouse model of vestibular disease. Gene Ther. 2011;18(9):884. https://doi.org/10.1038/ gt.2011.33.",
+   "vi": "Schlecker C, Praetorius M, Brough DE, et al. Selective atonal gene delivery improves balance function in a mouse model of vestibular disease. Gene Ther. 2011;18(9):884. https://doi.org/10.1038/ gt.2011.33.",
+   "no_translate": true
+  },
+  {
+   "id": "s140",
+   "en": "Jero J, Mhatre AN, Tseng CJ, et al. Cochlear gene delivery through an intact round window membrane in mouse. Hum Gene Ther. 2001;12(5):539–48. https://doi. org/10.1089/104303401300042465.",
+   "vi": "Jero J, Mhatre AN, Tseng CJ, et al. Cochlear gene delivery through an intact round window membrane in mouse. Hum Gene Ther. 2001;12(5):539–48. https://doi. org/10.1089/104303401300042465.",
+   "no_translate": true
+  },
+  {
+   "id": "s141",
+   "en": "Wan G, Gómez-Casati ME, Gigliello AR, Charles Liberman M, Corfas G. Neurotrophin-3 regulates ribbon synapse density in the cochlea and induces synapse regeneration after acoustic trauma. elife. 2014;2014:1–35. https://doi.org/10.7554/eLife.03564.",
+   "vi": "Wan G, Gómez-Casati ME, Gigliello AR, Charles Liberman M, Corfas G. Neurotrophin-3 regulates ribbon synapse density in the cochlea and induces synapse regeneration after acoustic trauma. elife. 2014;2014:1–35. https://doi.org/10.7554/eLife.03564.",
+   "no_translate": true
+  },
+  {
+   "id": "s142",
+   "en": "Suzuki J, Corfas G, Liberman MC. Round-window delivery of neurotrophin 3 regenerates cochlear synapses after acoustic overexposure. Sci Rep. 2016;6(1):24907. https://doi.org/10.1038/srep24907.",
+   "vi": "Suzuki J, Corfas G, Liberman MC. Round-window delivery of neurotrophin 3 regenerates cochlear synapses after acoustic overexposure. Sci Rep. 2016;6(1):24907. https://doi.org/10.1038/srep24907.",
+   "no_translate": true
+  },
+  {
+   "id": "s143",
+   "en": "Radeloff A, Unkelbach MH, Mack MG, et al. A coated electrode carrier for cochlear implantation reduces insertion forces. Laryngoscope. 2009;119(5):959–63. https://doi.org/10.1002/ lary.20206.",
+   "vi": "Radeloff A, Unkelbach MH, Mack MG, et al. A coated electrode carrier for cochlear implantation reduces insertion forces. Laryngoscope. 2009;119(5):959–63. https://doi.org/10.1002/ lary.20206.",
+   "no_translate": true
+  },
+  {
+   "id": "s144",
+   "en": "Richardson RT, Wise AK, Thompson BC. Polypyrrole-coated electrodes for the delivery of charge and neurotrophins to cochlear neurons. Biomaterials. 2009;30:2614. https://doi.org/10.1016/j. biomaterials.2009.01.015.",
+   "vi": "Richardson RT, Wise AK, Thompson BC. Polypyrrole-coated electrodes for the delivery of charge and neurotrophins to cochlear neurons. Biomaterials. 2009;30:2614. https://doi.org/10.1016/j. biomaterials.2009.01.015.",
+   "no_translate": true
+  },
+  {
+   "id": "s145",
+   "en": "Scheper V, Hoffmann A, Gepp MM, et al. Stem cell based drug delivery for protection of auditory neurons in a Guinea pig model of cochlear implantation. Front Cell Neurosci. 2019;13:177. https:// doi.org/10.3389/fncel.2019.00177.",
+   "vi": "Scheper V, Hoffmann A, Gepp MM, et al. Stem cell based drug delivery for protection of auditory neurons in a Guinea pig model of cochlear implantation. Front Cell Neurosci. 2019;13:177. https:// doi.org/10.3389/fncel.2019.00177.",
+   "no_translate": true
+  },
+  {
+   "id": "s146",
+   "en": "Schwieger J, Hamm A, Gepp M. Alginate-encapsulated brain-derived neurotrophic factor–overexpressing mesenchymal stem cells are a promising drug delivery system for protection of auditory. J Tissue. 2020;11. https://doi. org/10.1177/2041731420911313.",
+   "vi": "Schwieger J, Hamm A, Gepp M. Alginate-encapsulated brain-derived neurotrophic factor–overexpressing mesenchymal stem cells are a promising drug delivery system for protection of auditory. J Tissue. 2020;11. https://doi. org/10.1177/2041731420911313.",
+   "no_translate": true
+  },
+  {
+   "id": "s147",
+   "en": "Leake PA, Rebscher SJ, Dore C, Akil O. AAV-mediated neurotrophin gene therapy promotes improved survival of cochlear spiral ganglion neurons in neonatally deafened cats: comparison of AAV2-hBDNF and AAV5-hGDNF. J Assoc Res Otolaryngol. 2019:1–21. https://doi.org/10.1007/s10162-019-00723-5.",
+   "vi": "Leake PA, Rebscher SJ, Dore C, Akil O. AAV-mediated neurotrophin gene therapy promotes improved survival of cochlear spiral ganglion neurons in neonatally deafened cats: comparison of AAV2-hBDNF and AAV5-hGDNF. J Assoc Res Otolaryngol. 2019:1–21. https://doi.org/10.1007/s10162-019-00723-5.",
+   "no_translate": true
+  },
+  {
+   "id": "s148",
+   "en": "Pfingst BE, Colesa DJ, Swiderski DL, et al. Neurotrophin gene therapy in deafened ears with cochlear implants: long-term effects on nerve survival and functional measures. J Assoc Res Otolaryngol. 2017;18(6):731–50. https://doi.org/10.1007/ s10162-017-0633-9.",
+   "vi": "Pfingst BE, Colesa DJ, Swiderski DL, et al. Neurotrophin gene therapy in deafened ears with cochlear implants: long-term effects on nerve survival and functional measures. J Assoc Res Otolaryngol. 2017;18(6):731–50. https://doi.org/10.1007/ s10162-017-0633-9.",
+   "no_translate": true
+  },
+  {
+   "id": "s149",
+   "en": "Pinyon JL, von Jonquieres G, Crawford EN, et al. Neurotrophin gene augmentation by electrotransfer to improve cochlear implant hearing outcomes. Hear Res. 2019; https://doi.org/10.1016/J. HEARES.2019.06.002.",
+   "vi": "Pinyon JL, von Jonquieres G, Crawford EN, et al. Neurotrophin gene augmentation by electrotransfer to improve cochlear implant hearing outcomes. Hear Res. 2019; https://doi.org/10.1016/J. HEARES.2019.06.002.",
+   "no_translate": true
+  },
+  {
+   "id": "s150",
+   "en": "Pinyon JL, Tadros SF, Froud KE, et al. Close-field electroporation gene delivery using the cochlear implant electrode array enhances the bionic ear. Sci Transl Med. 2014; www. ScienceTranslationalMedicine.org. Accessed 9 May 2020",
+   "vi": "Pinyon JL, Tadros SF, Froud KE, et al. Close-field electroporation gene delivery using the cochlear implant electrode array enhances the bionic ear. Sci Transl Med. 2014; www. ScienceTranslationalMedicine.org. Accessed 9 May 2020",
+   "no_translate": true
+  },
+  {
+   "id": "s151",
+   "en": "Frisina RD, Budzevich M, Zhu X, Martinez GV, Walton JP, Borkholder DA. Animal model studies yield translational solu-tions for cochlear drug delivery. Hear Res. 2018; https://doi. org/10.1016/J.HEARES.2018.05.002.",
+   "vi": "Frisina RD, Budzevich M, Zhu X, Martinez GV, Walton JP, Borkholder DA. Animal model studies yield translational solu-tions for cochlear drug delivery. Hear Res. 2018; https://doi. org/10.1016/J.HEARES.2018.05.002.",
+   "no_translate": true
+  },
+  {
+   "id": "s152",
+   "en": "Warnecke A, Mellott AJ, Römer A, Lenarz T, Staecker H. Advances in translational inner ear stem cell research. Hear Res. 2017; https:// doi.org/10.1016/j.heares.2017.05.011.",
+   "vi": "Warnecke A, Mellott AJ, Römer A, Lenarz T, Staecker H. Advances in translational inner ear stem cell research. Hear Res. 2017; https:// doi.org/10.1016/j.heares.2017.05.011.",
+   "no_translate": true
+  },
+  {
+   "id": "s153",
+   "en": "Coleman B, Hardman J, Coco A, et al. Fate of embryonic stem cells transplanted into the deafened mammalian cochlea. Cell Transplant. 2006;15(5):369–80. https://doi. org/10.3727/000000006783981819.",
+   "vi": "Coleman B, Hardman J, Coco A, et al. Fate of embryonic stem cells transplanted into the deafened mammalian cochlea. Cell Transplant. 2006;15(5):369–80. https://doi. org/10.3727/000000006783981819.",
+   "no_translate": true
+  },
+  {
+   "id": "s154",
+   "en": "Hildebrand MS, Dahl HHM, Hardman J, Coleman B, Shepherd RK, De Silva MG. Survival of partially differentiated mouse embryonic stem cells in the scala media of the Guinea pig cochlea. J Assoc Res Otolaryngol. 2005;6(4):341–54. https://doi.org/10.1007/ s10162-005-0012-9.",
+   "vi": "Hildebrand MS, Dahl HHM, Hardman J, Coleman B, Shepherd RK, De Silva MG. Survival of partially differentiated mouse embryonic stem cells in the scala media of the Guinea pig cochlea. J Assoc Res Otolaryngol. 2005;6(4):341–54. https://doi.org/10.1007/ s10162-005-0012-9.",
+   "no_translate": true
+  },
+  {
+   "id": "s155",
+   "en": "Takeda H, Dondzillo A, Randall JA, Gubbels SP. Challenges in cellbased therapies for the treatment of hearing loss. Trends Neurosci. 2018;41(11):823–37. https://doi.org/10.1016/j.tins.2018.06.008.",
+   "vi": "Takeda H, Dondzillo A, Randall JA, Gubbels SP. Challenges in cellbased therapies for the treatment of hearing loss. Trends Neurosci. 2018;41(11):823–37. https://doi.org/10.1016/j.tins.2018.06.008.",
+   "no_translate": true
+  },
+  {
+   "id": "s156",
+   "en": "Lang H, Ebihara Y, Schmiedt R, et al. Contribution of bone marrow hematopoietic stem cells to adult mouse inner ear: mesenchymal cells and fibrocytes. J Comp Neurol. 2006;496(2):187–201. https:// doi.org/10.1002/cne.20929.",
+   "vi": "Lang H, Ebihara Y, Schmiedt R, et al. Contribution of bone marrow hematopoietic stem cells to adult mouse inner ear: mesenchymal cells and fibrocytes. J Comp Neurol. 2006;496(2):187–201. https:// doi.org/10.1002/cne.20929.",
+   "no_translate": true
+  },
+  {
+   "id": "s157",
+   "en": "Schulze J, Sasse S, Prenzler N, et al. Microenvironmental support for cell delivery to the inner ear. Hear Res. 2018;368:109–22. https://doi.org/10.1016/j.heares.2018.06.015.",
+   "vi": "Schulze J, Sasse S, Prenzler N, et al. Microenvironmental support for cell delivery to the inner ear. Hear Res. 2018;368:109–22. https://doi.org/10.1016/j.heares.2018.06.015.",
+   "no_translate": true
+  },
+  {
+   "id": "s158",
+   "en": "Roemer A, Köhl U, Majdani O, et al. Biohybrid cochlear implants in human neurosensory restoration. Stem Cell Res Ther. 2016;7(1):148. https://doi.org/10.1186/ s13287-016-0408-y.",
+   "vi": "Roemer A, Köhl U, Majdani O, et al. Biohybrid cochlear implants in human neurosensory restoration. Stem Cell Res Ther. 2016;7(1):148. https://doi.org/10.1186/ s13287-016-0408-y.",
+   "no_translate": true
+  },
+  {
+   "id": "s159",
+   "en": "Warnecke A, Prenzler N, Harre J, et al. First-in-human intracochlear application of human stromal cell-derived extracellular vesicles. J Extracell Vesicles. 2021;10(8):e12094. https://doi.org/10.1002/ JEV2.12094.",
+   "vi": "Warnecke A, Prenzler N, Harre J, et al. First-in-human intracochlear application of human stromal cell-derived extracellular vesicles. J Extracell Vesicles. 2021;10(8):e12094. https://doi.org/10.1002/ JEV2.12094.",
+   "no_translate": true
+  },
+  {
+   "id": "s160",
+   "en": "Warnecke A, Harre J, Staecker H, et al. Extracellular vesicles from human multipotent stromal cells protect against hearing loss after noise trauma in vivo. Clin Transl Med. 2020;10(8):e262. https:// doi.org/10.1002/ctm2.262.",
+   "vi": "Warnecke A, Harre J, Staecker H, et al. Extracellular vesicles from human multipotent stromal cells protect against hearing loss after noise trauma in vivo. Clin Transl Med. 2020;10(8):e262. https:// doi.org/10.1002/ctm2.262.",
+   "no_translate": true
+  }
+ ],
+ "vocab": [
+  {
+   "id": "antioxidant",
+   "term": "antioxidant",
+   "pos": "noun",
+   "ipa": "/ˌæntiˈɒksɪdənt/",
+   "meaning_vi": "chất chống oxy hóa",
+   "category": "drug",
+   "level": 2,
+   "definition_vi": "Chất giảm tổn thương do gốc tự do.",
+   "morphology": [
+    {
+     "part": "anti-",
+     "type": "prefix",
+     "meaning_vi": "chống"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "Antioxidants",
+     "vi_surface": "chất chống oxy hóa"
+    },
+    {
+     "sentence_id": "s3",
+     "surface": "antioxidants",
+     "vi_surface": "chất chống oxy hóa"
+    }
+   ]
+  },
+  {
+   "id": "ototoxicity",
+   "term": "ototoxicity",
+   "pos": "noun",
+   "ipa": "/ˌoʊtoʊtɒkˈsɪsɪti/",
+   "meaning_vi": "độc tính trên tai",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Tổn thương tai trong do thuốc hoặc hóa chất.",
+   "morphology": [
+    {
+     "part": "oto-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "toxic-",
+     "type": "root",
+     "meaning_vi": "độc"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "ototoxicity"
+    },
+    {
+     "sentence_id": "s5",
+     "surface": "ototoxicity"
+    }
+   ]
+  },
+  {
+   "id": "drug-delivery",
+   "term": "drug delivery",
+   "pos": "noun phrase",
+   "ipa": "/drʌɡ dɪˈlɪvəri/",
+   "meaning_vi": "đưa thuốc",
+   "category": "drug",
+   "level": 1,
+   "definition_vi": "Cách đưa thuốc tới nơi cần tác dụng.",
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "Drug Delivery",
+     "vi_surface": "đưa thuốc"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "drug delivery",
+     "vi_surface": "đưa thuốc"
+    },
+    {
+     "sentence_id": "s54",
+     "surface": "drug delivery",
+     "vi_surface": "Đưa thuốc"
+    }
+   ]
+  },
+  {
+   "id": "gene-therapy",
+   "term": "gene therapy",
+   "pos": "noun phrase",
+   "ipa": "/dʒiːn ˈθɛrəpi/",
+   "meaning_vi": "liệu pháp gen",
+   "category": "procedure",
+   "level": 2,
+   "definition_vi": "Đưa gen vào tế bào để chữa bệnh.",
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "Gene Therapy",
+     "vi_surface": "Liệu pháp gen"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "gene therapy",
+     "vi_surface": "liệu pháp gen"
+    },
+    {
+     "sentence_id": "s16",
+     "surface": "Gene therapy",
+     "vi_surface": "liệu pháp gen"
+    }
+   ]
+  },
+  {
+   "id": "neurotrophin",
+   "term": "neurotrophin",
+   "pos": "noun",
+   "ipa": "/ˌnjʊəroʊˈtroʊfɪn/",
+   "meaning_vi": "yếu tố dinh dưỡng thần kinh",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Protein giúp tế bào thần kinh sống và phát triển.",
+   "morphology": [
+    {
+     "part": "neuro-",
+     "type": "root",
+     "meaning_vi": "thần kinh"
+    },
+    {
+     "part": "troph-",
+     "type": "root",
+     "meaning_vi": "nuôi"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s16",
+     "surface": "neurotrophins",
+     "vi_surface": "yếu tố dinh dưỡng thần kinh"
+    },
+    {
+     "sentence_id": "s25",
+     "surface": "Neurotrophin"
+    },
+    {
+     "sentence_id": "s31",
+     "surface": "neurotrophin"
+    }
+   ]
+  },
+  {
+   "id": "hair-cell",
+   "term": "hair cell",
+   "pos": "noun phrase",
+   "ipa": "/hɛər sɛl/",
+   "meaning_vi": "tế bào lông",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Tế bào cảm giác chuyển dao động cơ học thành tín hiệu điện.",
+   "occurrences": [
+    {
+     "sentence_id": "s18",
+     "surface": "hair cell",
+     "vi_surface": "tế bào lông"
+    },
+    {
+     "sentence_id": "s19",
+     "surface": "hair cells",
+     "vi_surface": "tế bào lông"
+    },
+    {
+     "sentence_id": "s20",
+     "surface": "hair cells",
+     "vi_surface": "tế bào lông"
+    }
+   ]
+  },
+  {
+   "id": "stapedotomy",
+   "term": "stapedotomy",
+   "pos": "noun",
+   "ipa": "/ˌsteɪpəˈdɑːtəmi/",
+   "meaning_vi": "mở lỗ đế xương bàn đạp",
+   "category": "procedure",
+   "level": 3,
+   "morphology": [
+    {
+     "part": "staped-",
+     "type": "root",
+     "meaning_vi": "xương bàn đạp"
+    },
+    {
+     "part": "-tomy",
+     "type": "suffix",
+     "meaning_vi": "rạch, mở"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s23",
+     "surface": "stapedotomy"
+    }
+   ]
+  },
+  {
+   "id": "congenital",
+   "term": "congenital",
+   "pos": "adjective",
+   "ipa": "/kənˈdʒɛnɪtəl/",
+   "meaning_vi": "bẩm sinh",
+   "category": "academic",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "con-",
+     "type": "prefix",
+     "meaning_vi": "cùng"
+    },
+    {
+     "part": "genit-",
+     "type": "root",
+     "meaning_vi": "sinh ra"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s24",
+     "surface": "congenital",
+     "vi_surface": "bẩm sinh"
+    }
+   ]
+  },
+  {
+   "id": "cochlear-implant",
+   "term": "cochlear implant",
+   "pos": "noun phrase",
+   "ipa": "/ˈkoʊkliər ˈɪmplænt/",
+   "meaning_vi": "ốc tai điện tử",
+   "category": "instrument",
+   "level": 1,
+   "abbreviation": "CI",
+   "occurrences": [
+    {
+     "sentence_id": "s26",
+     "surface": "cochlear implant",
+     "vi_surface": "ốc tai điện tử"
+    },
+    {
+     "sentence_id": "s27",
+     "surface": "cochlear implant",
+     "vi_surface": "ốc tai điện tử"
+    },
+    {
+     "sentence_id": "s31",
+     "surface": "cochlear implant",
+     "vi_surface": "ốc tai điện tử"
+    }
+   ]
+  },
+  {
+   "id": "organ-of-corti",
+   "term": "organ of Corti",
+   "pos": "noun phrase",
+   "ipa": "/ˈɔːrɡən əv ˈkɔːrti/",
+   "meaning_vi": "cơ quan Corti",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Cơ quan cảm thụ âm nằm trên màng đáy.",
+   "occurrences": [
+    {
+     "sentence_id": "s26",
+     "surface": "organ of Corti",
+     "vi_surface": "cơ quan Corti"
+    }
+   ]
+  },
+  {
+   "id": "cochlea",
+   "term": "cochlea",
+   "pos": "noun",
+   "ipa": "/ˈkoʊkliə/",
+   "meaning_vi": "ốc tai",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần tai trong hình xoắn ốc, chứa cơ quan thính giác.",
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    },
+    {
+     "sentence_id": "s41",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    },
+    {
+     "sentence_id": "s42",
+     "surface": "cochleae",
+     "vi_surface": "ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "deafness",
+   "term": "deafness",
+   "pos": "noun",
+   "ipa": "/ˈdɛfnəs/",
+   "meaning_vi": "điếc",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "deafness",
+     "vi_surface": "điếc"
+    }
+   ]
+  },
+  {
+   "id": "round-window-niche",
+   "term": "round window niche",
+   "pos": "noun phrase",
+   "ipa": "/raʊnd ˈwɪndoʊ niːʃ/",
+   "meaning_vi": "hốc cửa sổ tròn",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Hốc xương che trước màng cửa sổ tròn.",
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "round window niche",
+     "vi_surface": "hốc cửa sổ tròn"
+    }
+   ]
+  },
+  {
+   "id": "electrode",
+   "term": "electrode",
+   "pos": "noun",
+   "ipa": "/ɪˈlɛktroʊd/",
+   "meaning_vi": "điện cực",
+   "category": "instrument",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s29",
+     "surface": "electrode",
+     "vi_surface": "điện cực"
+    }
+   ]
+  },
+  {
+   "id": "autologous",
+   "term": "autologous",
+   "pos": "adjective",
+   "ipa": "/ɔːˈtɑːləɡəs/",
+   "meaning_vi": "tự thân",
+   "category": "academic",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "auto-",
+     "type": "prefix",
+     "meaning_vi": "tự thân"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s45",
+     "surface": "Autologous",
+     "vi_surface": "tự thân"
+    },
+    {
+     "sentence_id": "s48",
+     "surface": "Autologous",
+     "vi_surface": "tự thân"
+    }
+   ]
+  }
+ ]
+}

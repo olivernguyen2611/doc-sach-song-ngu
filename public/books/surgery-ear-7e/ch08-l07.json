@@ -1,0 +1,2131 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch08",
+ "lesson_id": "ch08-l07",
+ "title_en": "Paraganglioma-Pheochromocytoma Syndrome",
+ "title_vi": "Hội chứng u cận hạch – u tủy thượng thận",
+ "specialty": "ent",
+ "source": {
+  "pages": "126-127"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "126"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "page_marker",
+   "page": "127"
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s20"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s21",
+    "s22",
+    "s23",
+    "s24"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s25"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "references",
+   "items": [
+    {
+     "sentence_ids": [
+      "s26"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s27"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s28"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s29"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s30"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s31"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s32"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s33"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s34"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s35"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s36"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s37"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s38"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s39"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s40"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s41"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s42"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s43"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s44"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s45"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s46"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s47"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s48"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s49"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s50"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s51"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s52"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s53"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s54"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s55"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s56"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s57"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s58"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s59"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s60"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s61"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s62"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s63"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s64"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s65"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s66"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s67"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s68"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s69"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s70"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s71"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s72"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s73"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s74"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s75"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s76"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s77"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s78"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s79"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s80"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s81"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s82"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s83"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s84"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s85"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s86"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s87"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s88"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s89"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s90"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s91"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s92"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s93"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s94"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s95"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s96"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s97"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s98"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s99"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s100"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s101"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s102"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s103"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s104"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s105"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s106"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s107"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s108"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s109"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s110"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s111"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s112"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s113"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s114"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s115"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s116"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s117"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s118"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s119"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s120"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s121"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s122"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s123"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s124"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s125"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s126"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s127"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s128"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s129"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s130"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s131"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s132"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s133"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s134"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s135"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s136"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s137"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s138"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s139"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s140"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s141"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s142"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s143"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s144"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s145"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s146"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s147"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s148"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s149"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s150"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s151"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s152"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s153"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s154"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s155"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s156"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s157"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s158"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s159"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s160"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s161"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s162"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s163"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s164"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s165"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s166"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s167"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s168"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s169"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s170"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s171"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s172"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s173"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s174"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s175"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s176"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s177"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s178"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s179"
+     ]
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Paraganglioma-Pheochromocytoma Syndrome",
+   "vi": "Hội chứng u cận hạch – u tủy thượng thận"
+  },
+  {
+   "id": "s2",
+   "en": "Paraganglioma-Pheochromocytoma Syndrome describes a hereditary tumor predisposition condition where tumors arise from neural crest-derived paravertebral neuroendocrine tissues.",
+   "vi": "Hội chứng u cận hạch – u tủy thượng thận (paraganglioma-pheochromocytoma) mô tả một bệnh di truyền dễ mắc u, trong đó các khối u phát sinh từ mô thần kinh nội tiết cạnh cột sống có nguồn gốc mào thần kinh."
+  },
+  {
+   "id": "s3",
+   "en": "Tumors may arise anywhere from the skull base to pelvis and are called paraganglioma.",
+   "vi": "Khối u có thể phát sinh ở bất kỳ đâu từ nền sọ đến khung chậu và được gọi là u cận hạch (paraganglioma)."
+  },
+  {
+   "id": "s4",
+   "en": "Tumors that arise within the adrenal medulla are pheochromocytomas.",
+   "vi": "Các khối u phát sinh trong tủy thượng thận là u tủy thượng thận (pheochromocytoma)."
+  },
+  {
+   "id": "s5",
+   "en": "Skull base and neck tumors are of parasympathetic origin and typically do not secrete catecholamines.",
+   "vi": "Các khối u nền sọ và cổ có nguồn gốc phó giao cảm và thường không tiết catecholamin."
+  },
+  {
+   "id": "s6",
+   "en": "In contrast to those of the adrenal gland, thoracic, lumbar, and sacral paraspinal neuroendocrine tissue are typically sympathetic and secrete catecholamines [150].",
+   "vi": "Ngược lại, giống như các khối u của tuyến thượng thận, mô thần kinh nội tiết cạnh cột sống vùng ngực, thắt lưng và cùng thường thuộc hệ giao cảm và tiết catecholamin [150]."
+  },
+  {
+   "id": "s7",
+   "en": "While most tumors are benign, malignant degeneration has been reported in a genotype-specific manner.",
+   "vi": "Dù hầu hết các khối u là lành tính, thoái hóa ác tính đã được báo cáo theo kiểu đặc thù kiểu gen."
+  },
+  {
+   "id": "s8",
+   "en": "The genetic basis of Paraganglioma-Pheochromocytoma was originally limited to pathogenic variants in genes comprising subunits of succinate dehydrogenase complex.",
+   "vi": "Cơ sở di truyền của u cận hạch – u tủy thượng thận ban đầu chỉ giới hạn ở các biến thể gây bệnh ở các gen cấu thành tiểu đơn vị của phức hợp succinat dehydrogenase."
+  },
+  {
+   "id": "s9",
+   "en": "The first gene identified to be associated with paragangliomapheochromocytoma syndrome was <i>SDHD</i> [151].",
+   "vi": "Gen đầu tiên được xác định liên quan đến hội chứng u cận hạch – u tủy thượng thận là <i>SDHD</i> [151]."
+  },
+  {
+   "id": "s10",
+   "en": "Subsequently, other subunits of the mitochondrial succinic dehydrogenase complex were identified, <i>SDHA, SDHAF2,</i> <i>SDHB</i>, and <i>SDHC</i> and known collectively as <i>SDHx</i>.",
+   "vi": "Sau đó, các tiểu đơn vị khác của phức hợp succinic dehydrogenase ty thể đã được xác định, <i>SDHA, SDHAF2,</i> <i>SDHB</i> và <i>SDHC</i>, gọi chung là <i>SDHx</i>."
+  },
+  {
+   "id": "s11",
+   "en": "Paragangliomas-pheochromocytomas have the highest degree of heritability of any human tumor condition with over 40% having an identifiable germline driver predisposing pathogenic variant [152].",
+   "vi": "U cận hạch – u tủy thượng thận có mức độ di truyền cao nhất trong các bệnh u ở người, với hơn 40% có một biến thể gây bệnh dòng mầm tạo thuận lợi có thể xác định được [152]."
+  },
+  {
+   "id": "s12",
+   "en": "A recent consensus statement from the NGS in PPGL study group and published in 2017 Nature Reviews Endocrinology [153] lists 27 known genes associated with this condition and recommended panel testing that includes in addition to the <i>SDHx</i> group and includes <i>FH, MAX, NF1, RET, TMEM127, VHL, EGLN1/PHD2, EPAS1, KIF1B, MET, ATRX, BRAF, CDKN2A, EGLN2/ PHD1, FGFR1, H3F3A, HRAS, IDH2, KMT2D, MDH2, MERTK, and TP53</i>.",
+   "vi": "Một tuyên bố đồng thuận gần đây của nhóm nghiên cứu NGS in PPGL, công bố năm 2017 trên Nature Reviews Endocrinology [153], liệt kê 27 gen đã biết liên quan đến bệnh này và khuyến cáo xét nghiệm panel, ngoài nhóm <i>SDHx</i> còn bao gồm <i>FH, MAX, NF1, RET, TMEM127, VHL, EGLN1/PHD2, EPAS1, KIF1B, MET, ATRX, BRAF, CDKN2A, EGLN2/PHD1, FGFR1, H3F3A, HRAS, IDH2, KMT2D, MDH2, MERTK và TP53</i>."
+  },
+  {
+   "id": "s13",
+   "en": "While nearly all the genes listed to be associated with Paraganglioma-Pheochromocytoma Syndrome are inherited as an autosomal dominant, there are some important caveats to keep in mind.",
+   "vi": "Dù gần như mọi gen được liệt kê liên quan đến hội chứng u cận hạch – u tủy thượng thận đều di truyền trội nhiễm sắc thể thường, có một số lưu ý quan trọng."
+  },
+  {
+   "id": "s14",
+   "en": "For patients with pathogenic variants in <i>SDHD</i>, it has been observed that there is a parent of origin effect where if the pathogenic variant is inherited from a father, then the offspring would be affected.",
+   "vi": "Với bệnh nhân có biến thể gây bệnh ở <i>SDHD</i>, đã quan sát thấy hiệu ứng nguồn gốc bố mẹ, trong đó nếu biến thể gây bệnh được di truyền từ bố thì con sẽ mắc bệnh."
+  },
+  {
+   "id": "s15",
+   "en": "However, if the pathogenic variant is inherited from a mother, then offspring would carry the pathogenic variant but not manifest paraganglioma-pheochromocytoma syndrome [151].",
+   "vi": "Tuy nhiên, nếu biến thể gây bệnh được di truyền từ mẹ, con sẽ mang biến thể gây bệnh nhưng không biểu hiện hội chứng u cận hạch – u tủy thượng thận [151]."
+  },
+  {
+   "id": "s16",
+   "en": "This observation has been called into question [154].",
+   "vi": "Quan sát này đã bị đặt nghi vấn [154]."
+  },
+  {
+   "id": "s17",
+   "en": "For patients with pathogenic variants in <i>SDHB</i>, there is a much higher chance of malignancy.",
+   "vi": "Với bệnh nhân có biến thể gây bệnh ở <i>SDHB</i>, khả năng ác tính cao hơn nhiều."
+  },
+  {
+   "id": "s18",
+   "en": "Even small paragangliomas in an individual with an <i>SDHB</i> pathogenic variant should be resected due to the increased risk of malignancy and metastasis [155, 156].",
+   "vi": "Ngay cả u cận hạch nhỏ ở người mang biến thể gây bệnh <i>SDHB</i> cũng nên được cắt bỏ do tăng nguy cơ ác tính và di căn [155, 156]."
+  },
+  {
+   "id": "s19",
+   "en": "Mosaicism has been reported and for patients with negative studies from genomic DNA from peripheral blood lymphocytes, testing of tumor derived DNA is encouraged [153].",
+   "vi": "Thể khảm đã được báo cáo, và với bệnh nhân có kết quả âm tính từ DNA bộ gen của lympho bào máu ngoại vi, khuyến khích xét nghiệm DNA từ khối u [153]."
+  },
+  {
+   "id": "s20",
+   "en": "Conclusions",
+   "vi": "Kết luận"
+  },
+  {
+   "id": "s21",
+   "en": "Genetic testing can inform medical management in patients with hearing loss and head and neck tumors.",
+   "vi": "Xét nghiệm di truyền có thể định hướng xử trí y khoa ở bệnh nhân nghe kém và u vùng đầu cổ."
+  },
+  {
+   "id": "s22",
+   "en": "Genetic testing has become increasingly complex as conditions thought to be caused by only a few genes are now known to be highly heterogeneous.",
+   "vi": "Xét nghiệm di truyền ngày càng phức tạp khi các bệnh từng được cho là chỉ do một vài gen gây ra nay được biết là rất không đồng nhất."
+  },
+  {
+   "id": "s23",
+   "en": "While we have the technology to sequence many genes at once through next-generation sequencing, we are still limited by our ability to interpret sequence variants and establish their pathogenicity.",
+   "vi": "Dù chúng ta có công nghệ giải trình tự nhiều gen cùng lúc bằng giải trình tự thế hệ mới, chúng ta vẫn bị giới hạn bởi khả năng diễn giải các biến thể trình tự và xác lập khả năng gây bệnh của chúng."
+  },
+  {
+   "id": "s24",
+   "en": "Collaboration between clinical geneticists, genetic counselors, otologists, and neurotologists can help facilitate genetic testing and interpretation while informing medical management and decision-making.",
+   "vi": "Sự phối hợp giữa các bác sĩ di truyền lâm sàng, chuyên viên tư vấn di truyền, bác sĩ tai học và thần kinh tai học có thể giúp thuận lợi hóa xét nghiệm và diễn giải di truyền, đồng thời định hướng xử trí y khoa và ra quyết định."
+  },
+  {
+   "id": "s25",
+   "en": "References",
+   "vi": "Tài liệu tham khảo"
+  },
+  {
+   "id": "s26",
+   "en": "Morton CC, Nance WE. Newborn hearing screening--a silent revolution. N Engl J Med. 2006;354(20):2151–64. https://doi. org/10.1056/NEJMra050700.",
+   "vi": "Morton CC, Nance WE. Newborn hearing screening--a silent revolution. N Engl J Med. 2006;354(20):2151–64. https://doi. org/10.1056/NEJMra050700.",
+   "no_translate": true
+  },
+  {
+   "id": "s27",
+   "en": "ClinVar. https://www.ncbi.nlm.nih.gov/clinvar/.",
+   "vi": "ClinVar. https://www.ncbi.nlm.nih.gov/clinvar/.",
+   "no_translate": true
+  },
+  {
+   "id": "s28",
+   "en": "Online Mendelian Inheritance in Man. www.omim.org.",
+   "vi": "Online Mendelian Inheritance in Man. www.omim.org.",
+   "no_translate": true
+  },
+  {
+   "id": "s29",
+   "en": "Van Camp G, Smith R. Hereditary hearing loss homepage. http:// hereditaryhearingloss.org/.",
+   "vi": "Van Camp G, Smith R. Hereditary hearing loss homepage. http:// hereditaryhearingloss.org/.",
+   "no_translate": true
+  },
+  {
+   "id": "s30",
+   "en": "Boudewyns A, van den Ende J, Peeters N, et al. Targeted nextgeneration sequencing in children with bilateral sensorineural hearing loss: diagnostic yield and predictors of a genetic cause. Otol Neurotol. 2023;44(4):360–6. https://doi.org/10.1097/ MAO.0000000000003841.",
+   "vi": "Boudewyns A, van den Ende J, Peeters N, et al. Targeted nextgeneration sequencing in children with bilateral sensorineural hearing loss: diagnostic yield and predictors of a genetic cause. Otol Neurotol. 2023;44(4):360–6. https://doi.org/10.1097/ MAO.0000000000003841.",
+   "no_translate": true
+  },
+  {
+   "id": "s31",
+   "en": "Abou Tayoun AN, Al Turki SH, Oza AM, et al. Improving hearing loss gene testing: a systematic review of gene evidence toward more efficient next-generation sequencing-based diagnostic testing and interpretation. Genet Med. 2016;18(6):545–53. https:// doi.org/10.1038/gim.2015.141.",
+   "vi": "Abou Tayoun AN, Al Turki SH, Oza AM, et al. Improving hearing loss gene testing: a systematic review of gene evidence toward more efficient next-generation sequencing-based diagnostic testing and interpretation. Genet Med. 2016;18(6):545–53. https:// doi.org/10.1038/gim.2015.141.",
+   "no_translate": true
+  },
+  {
+   "id": "s32",
+   "en": "Sloan-Heggen CM, Bierer AO, Shearer AE, et al. Comprehensive genetic testing in the clinical evaluation of 1119 patients with hearing loss. Hum Genet. 2016;135(4):441–50. https://doi. org/10.1007/s00439-016-1648-8.",
+   "vi": "Sloan-Heggen CM, Bierer AO, Shearer AE, et al. Comprehensive genetic testing in the clinical evaluation of 1119 patients with hearing loss. Hum Genet. 2016;135(4):441–50. https://doi. org/10.1007/s00439-016-1648-8.",
+   "no_translate": true
+  },
+  {
+   "id": "s33",
+   "en": "Yan D, Tekin D, Bademci G, et al. Spectrum of DNA variants for non-syndromic deafness in a large cohort from multiple continents. Hum Genet. 2016;135(8):953–61. https://doi.org/10.1007/ s00439-016-1697-z.",
+   "vi": "Yan D, Tekin D, Bademci G, et al. Spectrum of DNA variants for non-syndromic deafness in a large cohort from multiple continents. Hum Genet. 2016;135(8):953–61. https://doi.org/10.1007/ s00439-016-1697-z.",
+   "no_translate": true
+  },
+  {
+   "id": "s34",
+   "en": "Zazo Seco C, Wesdorp M, Feenstra I, et al. The diagnostic yield of whole-exome sequencing targeting a gene panel for hearing impairment in The Netherlands. Eur J Hum Genet. 2017;25(3):308–14. https://doi.org/10.1038/ejhg.2016.182.",
+   "vi": "Zazo Seco C, Wesdorp M, Feenstra I, et al. The diagnostic yield of whole-exome sequencing targeting a gene panel for hearing impairment in The Netherlands. Eur J Hum Genet. 2017;25(3):308–14. https://doi.org/10.1038/ejhg.2016.182.",
+   "no_translate": true
+  },
+  {
+   "id": "s35",
+   "en": "Richards S, Aziz N, Bale S, et al. Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology. Genet Med. 2015;17(5):405–24. https://doi.org/10.1038/ gim.2015.30.",
+   "vi": "Richards S, Aziz N, Bale S, et al. Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology. Genet Med. 2015;17(5):405–24. https://doi.org/10.1038/ gim.2015.30.",
+   "no_translate": true
+  },
+  {
+   "id": "s36",
+   "en": "Moser T, Vogl C. New insights into cochlear sound encoding. F1000Res. 2016;5:F1000 Faculty Rev-2081. https://doi. org/10.12688/f1000research.8924.1.",
+   "vi": "Moser T, Vogl C. New insights into cochlear sound encoding. F1000Res. 2016;5:F1000 Faculty Rev-2081. https://doi. org/10.12688/f1000research.8924.1.",
+   "no_translate": true
+  },
+  {
+   "id": "s37",
+   "en": "Zhao B, Muller U. The elusive mechanotransduction machinery of hair cells. Curr Opin Neurobiol. 2015;34:172–9. https://doi. org/10.1016/j.conb.2015.08.006.",
+   "vi": "Zhao B, Muller U. The elusive mechanotransduction machinery of hair cells. Curr Opin Neurobiol. 2015;34:172–9. https://doi. org/10.1016/j.conb.2015.08.006.",
+   "no_translate": true
+  },
+  {
+   "id": "s38",
+   "en": "Alberts B, Johnson A, Lewis J, et al. Molecular biology of the cell. 6th ed. Garland Science; 2008.",
+   "vi": "Alberts B, Johnson A, Lewis J, et al. Molecular biology of the cell. 6th ed. Garland Science; 2008.",
+   "no_translate": true
+  },
+  {
+   "id": "s39",
+   "en": "Toriello HV, Smith SD. Hereditary hearing loss and its syndromes. Oxford: Oxford University Press; 2013.",
+   "vi": "Toriello HV, Smith SD. Hereditary hearing loss and its syndromes. Oxford: Oxford University Press; 2013.",
+   "no_translate": true
+  },
+  {
+   "id": "s40",
+   "en": "Kimberling WJ, Hildebrand MS, Shearer AE, et al. Frequency of Usher syndrome in two pediatric populations: implications for genetic screening of deaf and hard of hearing children. Genet Med. 2010;12(8):512–6. https://doi.org/10.1097/ GIM.0b013e3181e5afb8.",
+   "vi": "Kimberling WJ, Hildebrand MS, Shearer AE, et al. Frequency of Usher syndrome in two pediatric populations: implications for genetic screening of deaf and hard of hearing children. Genet Med. 2010;12(8):512–6. https://doi.org/10.1097/ GIM.0b013e3181e5afb8.",
+   "no_translate": true
+  },
+  {
+   "id": "s41",
+   "en": "Fraser FC, Sproule JR, Halal F. Frequency of the branchio\u0000oto-renal (BOR) syndrome in children with profound hearing loss. Am J Med Genet. 1980;7(3):341–9. https://doi.org/10.1002/ ajmg.1320070316.",
+   "vi": "Fraser FC, Sproule JR, Halal F. Frequency of the branchio\u0000oto-renal (BOR) syndrome in children with profound hearing loss. Am J Med Genet. 1980;7(3):341–9. https://doi.org/10.1002/ ajmg.1320070316.",
+   "no_translate": true
+  },
+  {
+   "id": "s42",
+   "en": "Ito T, Muskett J, Chattaraj P, et al. SLC26A4 mutation testing for hearing loss associated with enlargement of the vestibular aqueduct. World J Otorhinolaryngol. 2013;3(2):26–34. https://doi. org/10.5319/wjo.v3.i2.26.",
+   "vi": "Ito T, Muskett J, Chattaraj P, et al. SLC26A4 mutation testing for hearing loss associated with enlargement of the vestibular aqueduct. World J Otorhinolaryngol. 2013;3(2):26–34. https://doi. org/10.5319/wjo.v3.i2.26.",
+   "no_translate": true
+  },
+  {
+   "id": "s43",
+   "en": "ClinGen. affiliation/40007/. 2024. https://www.clinicalgenome.org/",
+   "vi": "ClinGen. affiliation/40007/. 2024. https://www.clinicalgenome.org/",
+   "no_translate": true
+  },
+  {
+   "id": "s44",
+   "en": "Miyagawa M, Nishio SY, Usami S. A comprehensive study on the etiology of patients receiving cochlear implantation with special emphasis on genetic epidemiology. Otol Neurotol. 2016;37(2):e126–34. https://doi.org/10.1097/ MAO.0000000000000936.",
+   "vi": "Miyagawa M, Nishio SY, Usami S. A comprehensive study on the etiology of patients receiving cochlear implantation with special emphasis on genetic epidemiology. Otol Neurotol. 2016;37(2):e126–34. https://doi.org/10.1097/ MAO.0000000000000936.",
+   "no_translate": true
+  },
+  {
+   "id": "s45",
+   "en": "Park JH, Kim NK, Kim AR, et al. Exploration of molecular genetic etiology for Korean cochlear implantees with severe to profound hearing loss and its implication. Orphanet J Rare Dis. 2014;9:167. https://doi.org/10.1186/s13023-014-0167-8.",
+   "vi": "Park JH, Kim NK, Kim AR, et al. Exploration of molecular genetic etiology for Korean cochlear implantees with severe to profound hearing loss and its implication. Orphanet J Rare Dis. 2014;9:167. https://doi.org/10.1186/s13023-014-0167-8.",
+   "no_translate": true
+  },
+  {
+   "id": "s46",
+   "en": "Panel CE. ClinGen Clinical Genomics Resource. https://www. clinicalgenome.org/.",
+   "vi": "Panel CE. ClinGen Clinical Genomics Resource. https://www. clinicalgenome.org/.",
+   "no_translate": true
+  },
+  {
+   "id": "s47",
+   "en": "DiStefano MT, Hemphill SE, Oza AM, et al. ClinGen expert clinical validity curation of 164 hearing loss gene-disease pairs. Genet Med. 2019;21(10):2239–47. https://doi.org/10.1038/ s41436-019-0487-0.",
+   "vi": "DiStefano MT, Hemphill SE, Oza AM, et al. ClinGen expert clinical validity curation of 164 hearing loss gene-disease pairs. Genet Med. 2019;21(10):2239–47. https://doi.org/10.1038/ s41436-019-0487-0.",
+   "no_translate": true
+  },
+  {
+   "id": "s48",
+   "en": "Nussbaum RL, Rehm HL, ClinGen. ClinGen and genetic testing. N Engl J Med. 2015;373(14):1379. https://www.ncbi.nlm.nih. gov/pubmed/26430707.",
+   "vi": "Nussbaum RL, Rehm HL, ClinGen. ClinGen and genetic testing. N Engl J Med. 2015;373(14):1379. https://www.ncbi.nlm.nih. gov/pubmed/26430707.",
+   "no_translate": true
+  },
+  {
+   "id": "s49",
+   "en": "Abou Tayoun AN, Pesaran T, DiStefano MT, et al. Recommendations for interpreting the loss of function PVS1 ACMG/AMP variant criterion. Hum Mutat. 2018;39(11):1517–24. https://doi.org/10.1002/humu.23626.",
+   "vi": "Abou Tayoun AN, Pesaran T, DiStefano MT, et al. Recommendations for interpreting the loss of function PVS1 ACMG/AMP variant criterion. Hum Mutat. 2018;39(11):1517–24. https://doi.org/10.1002/humu.23626.",
+   "no_translate": true
+  },
+  {
+   "id": "s50",
+   "en": "Chaussenot A, Rouzier C, Quere M, et al. Mutation update and uncommon phenotypes in a French cohort of 96 patients with WFS1-related disorders. Clin Genet. 2015;87(5):430–9. https:// doi.org/10.1111/cge.12437.",
+   "vi": "Chaussenot A, Rouzier C, Quere M, et al. Mutation update and uncommon phenotypes in a French cohort of 96 patients with WFS1-related disorders. Clin Genet. 2015;87(5):430–9. https:// doi.org/10.1111/cge.12437.",
+   "no_translate": true
+  },
+  {
+   "id": "s51",
+   "en": "Lyon MF. Gene action in the X-chromosome of the mouse (Mus musculus L.). Nature. 1961;190:372–3. https://www.ncbi.nlm. nih.gov/pubmed/13764598",
+   "vi": "Lyon MF. Gene action in the X-chromosome of the mouse (Mus musculus L.). Nature. 1961;190:372–3. https://www.ncbi.nlm. nih.gov/pubmed/13764598",
+   "no_translate": true
+  },
+  {
+   "id": "s52",
+   "en": "Anderson S, Bankier AT, Barrell BG, et al. Sequence and organization of the human mitochondrial genome. Nature. 1981;290(5806):457–65. https://www.ncbi.nlm.nih.gov/ pubmed/7219534.",
+   "vi": "Anderson S, Bankier AT, Barrell BG, et al. Sequence and organization of the human mitochondrial genome. Nature. 1981;290(5806):457–65. https://www.ncbi.nlm.nih.gov/ pubmed/7219534.",
+   "no_translate": true
+  },
+  {
+   "id": "s53",
+   "en": "Jaber L, Shohat M, Bu X, et al. Sensorineural deafness inherited as a tissue specific mitochondrial disorder. J Med Genet. 1992;29(2):86–90. https://doi.org/10.1136/jmg.29.2.86.",
+   "vi": "Jaber L, Shohat M, Bu X, et al. Sensorineural deafness inherited as a tissue specific mitochondrial disorder. J Med Genet. 1992;29(2):86–90. https://doi.org/10.1136/jmg.29.2.86.",
+   "no_translate": true
+  },
+  {
+   "id": "s54",
+   "en": "Prezant TR, Agapian JV, Bohlman MC, et al. Mitochondrial ribosomal RNA mutation associated with both antibiotic-induced and non-syndromic deafness. Nat Genet. 1993;4(3):289–94. https:// doi.org/10.1038/ng0793-289.",
+   "vi": "Prezant TR, Agapian JV, Bohlman MC, et al. Mitochondrial ribosomal RNA mutation associated with both antibiotic-induced and non-syndromic deafness. Nat Genet. 1993;4(3):289–94. https:// doi.org/10.1038/ng0793-289.",
+   "no_translate": true
+  },
+  {
+   "id": "s55",
+   "en": "Estivill X, Govea N, Barcelo E, et al. Familial progressive sensorineural deafness is mainly due to the mtDNA A1555G mutation and is enhanced by treatment of aminoglycosides. Am J Hum Genet. 1998;62(1):27–35. https://doi.org/10.1086/301676.",
+   "vi": "Estivill X, Govea N, Barcelo E, et al. Familial progressive sensorineural deafness is mainly due to the mtDNA A1555G mutation and is enhanced by treatment of aminoglycosides. Am J Hum Genet. 1998;62(1):27–35. https://doi.org/10.1086/301676.",
+   "no_translate": true
+  },
+  {
+   "id": "s56",
+   "en": "Fischel-Ghodsian N, Prezant TR, Bu X, Oztas S. Mitochondrial ribosomal RNA gene mutation in a patient with sporadic aminoglycoside ototoxicity. Am J Otolaryngol. 1993;14(6):399–403. https://doi.org/10.1016/0196-0709(93)90113-l.",
+   "vi": "Fischel-Ghodsian N, Prezant TR, Bu X, Oztas S. Mitochondrial ribosomal RNA gene mutation in a patient with sporadic aminoglycoside ototoxicity. Am J Otolaryngol. 1993;14(6):399–403. https://doi.org/10.1016/0196-0709(93)90113-l.",
+   "no_translate": true
+  },
+  {
+   "id": "s57",
+   "en": "Pandya A, Xia X, Radnaabazar J, et al. Mutation in the mitochondrial 12S rRNA gene in two families from Mongolia with matrilineal aminoglycoside ototoxicity. J Med Genet. 1997;34(2):169–72. https://doi.org/10.1136/jmg.34.2.169.",
+   "vi": "Pandya A, Xia X, Radnaabazar J, et al. Mutation in the mitochondrial 12S rRNA gene in two families from Mongolia with matrilineal aminoglycoside ototoxicity. J Med Genet. 1997;34(2):169–72. https://doi.org/10.1136/jmg.34.2.169.",
+   "no_translate": true
+  },
+  {
+   "id": "s58",
+   "en": "Dean L. Gentamycin therapy and MT-RNR1 genotype. Bethesda (MD): National Center for Biotechnology Information (US); 2012.",
+   "vi": "Dean L. Gentamycin therapy and MT-RNR1 genotype. Bethesda (MD): National Center for Biotechnology Information (US); 2012.",
+   "no_translate": true
+  },
+  {
+   "id": "s59",
+   "en": "Usami S, Nishio S. Nonsyndromic hearing loss and deafness, mitochondrial. In: Adam MP, Ardinger HH, Pagon RA, et al., editors. GeneReviews((R)). Seattle (WA): University of Washington; 1993.",
+   "vi": "Usami S, Nishio S. Nonsyndromic hearing loss and deafness, mitochondrial. In: Adam MP, Ardinger HH, Pagon RA, et al., editors. GeneReviews((R)). Seattle (WA): University of Washington; 1993.",
+   "no_translate": true
+  },
+  {
+   "id": "s60",
+   "en": "Yelverton JC, Arnos K, Xia XJ, Nance WE, Pandya A, Dodson KM. The clinical and audiologic features of hearing loss due to mitochondrial mutations. Otolaryngol Head Neck Surg. 2013;148(6):1017–22. https://doi. org/10.1177/0194599813482705.",
+   "vi": "Yelverton JC, Arnos K, Xia XJ, Nance WE, Pandya A, Dodson KM. The clinical and audiologic features of hearing loss due to mitochondrial mutations. Otolaryngol Head Neck Surg. 2013;148(6):1017–22. https://doi. org/10.1177/0194599813482705.",
+   "no_translate": true
+  },
+  {
+   "id": "s61",
+   "en": "Zhu Y, Huang S, Kang D, et al. Analysis of the heteroplasmy level and transmitted features in hearing-loss pedigrees with mitochondrial 12S rRNA A1555G mutation. BMC Genet. 2014;15:26. https://doi.org/10.1186/1471-2156-15-26.",
+   "vi": "Zhu Y, Huang S, Kang D, et al. Analysis of the heteroplasmy level and transmitted features in hearing-loss pedigrees with mitochondrial 12S rRNA A1555G mutation. BMC Genet. 2014;15:26. https://doi.org/10.1186/1471-2156-15-26.",
+   "no_translate": true
+  },
+  {
+   "id": "s62",
+   "en": "Hougaard DD, Hestoy DH, Hojland AT, Gailhede M, Petersen MB. Audiological and vestibular findings in subjects with MELAS syndrome. J Int Adv Otol. 2019;15(2):296–303. https:// doi.org/10.5152/iao.2019.5913.",
+   "vi": "Hougaard DD, Hestoy DH, Hojland AT, Gailhede M, Petersen MB. Audiological and vestibular findings in subjects with MELAS syndrome. J Int Adv Otol. 2019;15(2):296–303. https:// doi.org/10.5152/iao.2019.5913.",
+   "no_translate": true
+  },
+  {
+   "id": "s63",
+   "en": "Hendrickx JJ, Mudde AH, t Hart LM, Huygen PL, Cremers CW. Progressive sensorineural hearing impairment in maternally inherited diabetes mellitus and deafness (MIDD). Otol Neurotol. 2006;27(6):802–8. https://doi.org/10.1097/01. mao.0000224091.02506.a0.",
+   "vi": "Hendrickx JJ, Mudde AH, t Hart LM, Huygen PL, Cremers CW. Progressive sensorineural hearing impairment in maternally inherited diabetes mellitus and deafness (MIDD). Otol Neurotol. 2006;27(6):802–8. https://doi.org/10.1097/01. mao.0000224091.02506.a0.",
+   "no_translate": true
+  },
+  {
+   "id": "s64",
+   "en": "DiMauro S, Hirano M. Merrf. In: Adam MP, Ardinger HH, Pagon RA, et al., editors. GeneReviews((R)). Seattle (WA): University of Washington; 1993.",
+   "vi": "DiMauro S, Hirano M. Merrf. In: Adam MP, Ardinger HH, Pagon RA, et al., editors. GeneReviews((R)). Seattle (WA): University of Washington; 1993.",
+   "no_translate": true
+  },
+  {
+   "id": "s65",
+   "en": "Kornblum C, Broicher R, Walther E, et al. Sensorineural hearing loss in patients with chronic progressive external ophthalmoplegia or Kearns-Sayre syndrome. J Neurol. 2005;252(9):1101–7. https://doi.org/10.1007/s00415-005-0827-7.",
+   "vi": "Kornblum C, Broicher R, Walther E, et al. Sensorineural hearing loss in patients with chronic progressive external ophthalmoplegia or Kearns-Sayre syndrome. J Neurol. 2005;252(9):1101–7. https://doi.org/10.1007/s00415-005-0827-7.",
+   "no_translate": true
+  },
+  {
+   "id": "s66",
+   "en": "Pandya A, Arnos KS, Xia XJ, et al. Frequency and distribution of GJB2 (connexin 26) and GJB6 (connexin 30) mutations in a large North American repository of deaf probands. Genet Med. 2003;5(4):295–303. https://doi.org/10.1097/01. GIM.0000078026.01140.68.",
+   "vi": "Pandya A, Arnos KS, Xia XJ, et al. Frequency and distribution of GJB2 (connexin 26) and GJB6 (connexin 30) mutations in a large North American repository of deaf probands. Genet Med. 2003;5(4):295–303. https://doi.org/10.1097/01. GIM.0000078026.01140.68.",
+   "no_translate": true
+  },
+  {
+   "id": "s67",
+   "en": "Putcha GV, Bejjani BA, Bleoo S, et al. A multicenter study of the frequency and distribution of GJB2 and GJB6 mutations in a large North American cohort. Genet Med. 2007;9(7):413–26. https:// doi.org/10.1097/gim.0b013e3180a03276.",
+   "vi": "Putcha GV, Bejjani BA, Bleoo S, et al. A multicenter study of the frequency and distribution of GJB2 and GJB6 mutations in a large North American cohort. Genet Med. 2007;9(7):413–26. https:// doi.org/10.1097/gim.0b013e3180a03276.",
+   "no_translate": true
+  },
+  {
+   "id": "s68",
+   "en": "Schimmenti LA, Martinez A, Telatar M, et al. Infant hearing loss and connexin testing in a diverse population. Genet Med. 2008;10(7):517–24. https://doi.org/10.1097/ gim.0b013e31817708fa.",
+   "vi": "Schimmenti LA, Martinez A, Telatar M, et al. Infant hearing loss and connexin testing in a diverse population. Genet Med. 2008;10(7):517–24. https://doi.org/10.1097/ gim.0b013e31817708fa.",
+   "no_translate": true
+  },
+  {
+   "id": "s69",
+   "en": "Denoyelle F, Weil D, Maw MA, et al. Prelingual deafness: high prevalence of a 30delG mutation in the connexin 26 gene. Hum Mol Genet. 1997;6(12):2173–7. https://www.ncbi.nlm.nih.gov/ pubmed/9336442.",
+   "vi": "Denoyelle F, Weil D, Maw MA, et al. Prelingual deafness: high prevalence of a 30delG mutation in the connexin 26 gene. Hum Mol Genet. 1997;6(12):2173–7. https://www.ncbi.nlm.nih.gov/ pubmed/9336442.",
+   "no_translate": true
+  },
+  {
+   "id": "s70",
+   "en": "Lee KY, Choi SY, Bae JW, et al. Molecular analysis of the GJB2, GJB6 and SLC26A4 genes in Korean deafness patients. Int J Pediatr Otorhinolaryngol. 2008;72(9):1301–9. https://doi. org/10.1016/j.ijporl.2008.05.007.",
+   "vi": "Lee KY, Choi SY, Bae JW, et al. Molecular analysis of the GJB2, GJB6 and SLC26A4 genes in Korean deafness patients. Int J Pediatr Otorhinolaryngol. 2008;72(9):1301–9. https://doi. org/10.1016/j.ijporl.2008.05.007.",
+   "no_translate": true
+  },
+  {
+   "id": "s71",
+   "en": "Prasad S, Cucci RA, Green GE, Smith RJ. Genetic testing for hereditary hearing loss: connexin 26 (GJB2) allele variants and two novel deafness-causing mutations (R32C and 645-648delTAGA). Hum Mutat. 2000;16(6):502–8. https:// doi.org/10.1002/1098-1004(200012)16:6%3c502::AID-HUMU7%3e3.0.CO;2-4.",
+   "vi": "Prasad S, Cucci RA, Green GE, Smith RJ. Genetic testing for hereditary hearing loss: connexin 26 (GJB2) allele variants and two novel deafness-causing mutations (R32C and 645-648delTAGA). Hum Mutat. 2000;16(6):502–8. https:// doi.org/10.1002/1098-1004(200012)16:6%3c502::AID-HUMU7%3e3.0.CO;2-4.",
+   "no_translate": true
+  },
+  {
+   "id": "s72",
+   "en": "Tsukada K, Nishio S, Usami S, Deafness Gene Study C. A large cohort study of GJB2 mutations in Japanese hearing loss patients. Clin Genet. 2010;78(5):464–70. https://doi. org/10.1111/j.1399-0004.2010.01407.x.",
+   "vi": "Tsukada K, Nishio S, Usami S, Deafness Gene Study C. A large cohort study of GJB2 mutations in Japanese hearing loss patients. Clin Genet. 2010;78(5):464–70. https://doi. org/10.1111/j.1399-0004.2010.01407.x.",
+   "no_translate": true
+  },
+  {
+   "id": "s73",
+   "en": "Green GE, Scott DA, JM MD, Woodworth GG, Sheffield VC, Smith RJ. Carrier rates in the midwestern United States for GJB2 mutations causing inherited deafness. JAMA. 1999;281(23):2211–6. https://www.ncbi.nlm.nih.gov/pubmed/10376574.",
+   "vi": "Green GE, Scott DA, JM MD, Woodworth GG, Sheffield VC, Smith RJ. Carrier rates in the midwestern United States for GJB2 mutations causing inherited deafness. JAMA. 1999;281(23):2211–6. https://www.ncbi.nlm.nih.gov/pubmed/10376574.",
+   "no_translate": true
+  },
+  {
+   "id": "s74",
+   "en": "Abe S, Usami S, Shinkawa H, Kelley PM, Kimberling WJ. Prevalent connexin 26 gene (GJB2) mutations in Japanese. J Med Genet. 2000;37(1):41–3. https://www.ncbi.nlm.nih.gov/ pubmed/10633133.",
+   "vi": "Abe S, Usami S, Shinkawa H, Kelley PM, Kimberling WJ. Prevalent connexin 26 gene (GJB2) mutations in Japanese. J Med Genet. 2000;37(1):41–3. https://www.ncbi.nlm.nih.gov/ pubmed/10633133.",
+   "no_translate": true
+  },
+  {
+   "id": "s75",
+   "en": "Sobe T, Erlich P, Berry A, et al. High frequency of the deafnessassociated 167delT mutation in the connexin 26 (GJB2) gene in Israeli Ashkenazim. Am J Med Genet. 1999;86(5):499–500. https://www.ncbi.nlm.nih.gov/pubmed/10508996.",
+   "vi": "Sobe T, Erlich P, Berry A, et al. High frequency of the deafnessassociated 167delT mutation in the connexin 26 (GJB2) gene in Israeli Ashkenazim. Am J Med Genet. 1999;86(5):499–500. https://www.ncbi.nlm.nih.gov/pubmed/10508996.",
+   "no_translate": true
+  },
+  {
+   "id": "s76",
+   "en": "Wattanasirichaigoon D, Limwongse C, Jariengprasert C, et al. High prevalence of V37I genetic variant in the connexin-26 (GJB2) gene among non-syndromic hearing-impaired and control Thai individuals. Clin Genet. 2004;66(5):452–60. https://doi. org/10.1111/j.1399-0004.2004.00325.x.",
+   "vi": "Wattanasirichaigoon D, Limwongse C, Jariengprasert C, et al. High prevalence of V37I genetic variant in the connexin-26 (GJB2) gene among non-syndromic hearing-impaired and control Thai individuals. Clin Genet. 2004;66(5):452–60. https://doi. org/10.1111/j.1399-0004.2004.00325.x.",
+   "no_translate": true
+  },
+  {
+   "id": "s77",
+   "en": "Del Castillo I, Moreno-Pelayo MA, Del Castillo FJ, et al. Prevalence and evolutionary origins of the del(GJB6-D13S1830) mutation in the DFNB1 locus in hearing-impaired subjects: a multicenter study. Am J Hum Genet. 2003;73(6):1452–8. https://doi. org/10.1086/380205.",
+   "vi": "Del Castillo I, Moreno-Pelayo MA, Del Castillo FJ, et al. Prevalence and evolutionary origins of the del(GJB6-D13S1830) mutation in the DFNB1 locus in hearing-impaired subjects: a multicenter study. Am J Hum Genet. 2003;73(6):1452–8. https://doi. org/10.1086/380205.",
+   "no_translate": true
+  },
+  {
+   "id": "s78",
+   "en": "del Castillo I, Villamar M, Moreno-Pelayo MA, et al. A deletion involving the connexin 30 gene in nonsyndromic hearing impairment. N Engl J Med. 2002;346(4):243–9. https://doi.org/10.1056/ NEJMoa012052.",
+   "vi": "del Castillo I, Villamar M, Moreno-Pelayo MA, et al. A deletion involving the connexin 30 gene in nonsyndromic hearing impairment. N Engl J Med. 2002;346(4):243–9. https://doi.org/10.1056/ NEJMoa012052.",
+   "no_translate": true
+  },
+  {
+   "id": "s79",
+   "en": "Lerer I, Sagi M, Ben-Neriah Z, Wang T, Levi H, Abeliovich D. A deletion mutation in GJB6 cooperating with a GJB2 mutation in trans in non-syndromic deafness: a novel founder mutation in Ashkenazi Jews. Hum Mutat. 2001;18(5):460. https://doi. org/10.1002/humu.1222.",
+   "vi": "Lerer I, Sagi M, Ben-Neriah Z, Wang T, Levi H, Abeliovich D. A deletion mutation in GJB6 cooperating with a GJB2 mutation in trans in non-syndromic deafness: a novel founder mutation in Ashkenazi Jews. Hum Mutat. 2001;18(5):460. https://doi. org/10.1002/humu.1222.",
+   "no_translate": true
+  },
+  {
+   "id": "s80",
+   "en": "Pandya A, O’Brien A, Kovasala M, Bademci G, Tekin M, Arnos KS. Analyses of del(GJB6-D13S1830) and del(GJB6-D13S1834) deletions in a large cohort with hearing loss: caveats to interpretation of molecular test results in multiplex families. Mol Genet Genomic Med. 2020;8(4):e1171. https://doi.org/10.1002/ mgg3.1171.",
+   "vi": "Pandya A, O’Brien A, Kovasala M, Bademci G, Tekin M, Arnos KS. Analyses of del(GJB6-D13S1830) and del(GJB6-D13S1834) deletions in a large cohort with hearing loss: caveats to interpretation of molecular test results in multiplex families. Mol Genet Genomic Med. 2020;8(4):e1171. https://doi.org/10.1002/ mgg3.1171.",
+   "no_translate": true
+  },
+  {
+   "id": "s81",
+   "en": "Rodriguez-Paris J, Schrijver I. The digenic hypothesis unraveled: the GJB6 del(GJB6-D13S1830) mutation causes allele-specific loss of GJB2 expression in cis. Biochem Biophys Res Commun. 2009;389(2):354–9. https://doi.org/10.1016/j.bbrc.2009.08.152.",
+   "vi": "Rodriguez-Paris J, Schrijver I. The digenic hypothesis unraveled: the GJB6 del(GJB6-D13S1830) mutation causes allele-specific loss of GJB2 expression in cis. Biochem Biophys Res Commun. 2009;389(2):354–9. https://doi.org/10.1016/j.bbrc.2009.08.152.",
+   "no_translate": true
+  },
+  {
+   "id": "s82",
+   "en": "gEAR portal. 2024. http://umgear.org/.",
+   "vi": "gEAR portal. 2024. http://umgear.org/.",
+   "no_translate": true
+  },
+  {
+   "id": "s83",
+   "en": "Johnson SL, Ceriani F, Houston O, et al. Connexin-mediated signaling in nonsensory cells is crucial for the development of sensory inner hair cells in the mouse cochlea. J Neurosci. 2017;37(2):258–68. https://doi.org/10.1523/ JNEUROSCI.2251-16.2017.",
+   "vi": "Johnson SL, Ceriani F, Houston O, et al. Connexin-mediated signaling in nonsensory cells is crucial for the development of sensory inner hair cells in the mouse cochlea. J Neurosci. 2017;37(2):258–68. https://doi.org/10.1523/ JNEUROSCI.2251-16.2017.",
+   "no_translate": true
+  },
+  {
+   "id": "s84",
+   "en": "Snoeckx RL, Huygen PL, Feldmann D, et al. GJB2 mutations and degree of hearing loss: a multicenter study. Am J Hum Genet. 2005;77(6):945–57. https://doi.org/10.1086/497996.",
+   "vi": "Snoeckx RL, Huygen PL, Feldmann D, et al. GJB2 mutations and degree of hearing loss: a multicenter study. Am J Hum Genet. 2005;77(6):945–57. https://doi.org/10.1086/497996.",
+   "no_translate": true
+  },
+  {
+   "id": "s85",
+   "en": "Chan DK, Schrijver I, Chang KW. Connexin-26-associated deafness: phenotypic variability and progression of hearing loss. Genet Med. 2010;12(3):174–81. https://doi.org/10.1097/ GIM.0b013e3181d0d42b.",
+   "vi": "Chan DK, Schrijver I, Chang KW. Connexin-26-associated deafness: phenotypic variability and progression of hearing loss. Genet Med. 2010;12(3):174–81. https://doi.org/10.1097/ GIM.0b013e3181d0d42b.",
+   "no_translate": true
+  },
+  {
+   "id": "s86",
+   "en": "Kenna MA, Feldman HA, Neault MW, et al. Audiologic phenotype and progression in GJB2 (Connexin 26) hearing loss. Arch Otolaryngol Head Neck Surg. 2010;136(1):81–7. https://doi. org/10.1001/archoto.2009.202.",
+   "vi": "Kenna MA, Feldman HA, Neault MW, et al. Audiologic phenotype and progression in GJB2 (Connexin 26) hearing loss. Arch Otolaryngol Head Neck Surg. 2010;136(1):81–7. https://doi. org/10.1001/archoto.2009.202.",
+   "no_translate": true
+  },
+  {
+   "id": "s87",
+   "en": "Kenna MA, Rehm HL, Frangulov A, Feldman HA, Robson CD. Temporal bone abnormalities in children with GJB2 mutations. Laryngoscope. 2011;121(3):630–5. https://doi.org/10.1002/ lary.21414.",
+   "vi": "Kenna MA, Rehm HL, Frangulov A, Feldman HA, Robson CD. Temporal bone abnormalities in children with GJB2 mutations. Laryngoscope. 2011;121(3):630–5. https://doi.org/10.1002/ lary.21414.",
+   "no_translate": true
+  },
+  {
+   "id": "s88",
+   "en": "Lee JR, White TW. Connexin-26 mutations in deafness and skin disease. Expert Rev Mol Med. 2009;11:e35. https://doi. org/10.1017/S1462399409001276.",
+   "vi": "Lee JR, White TW. Connexin-26 mutations in deafness and skin disease. Expert Rev Mol Med. 2009;11:e35. https://doi. org/10.1017/S1462399409001276.",
+   "no_translate": true
+  },
+  {
+   "id": "s89",
+   "en": "Garcia IE, Bosen F, Mujica P, et al. From hyperactive connexin26 hemichannels to impairments in epidermal calcium gradient and permeability barrier in the keratitis-ichthyosis-deafness syndrome. J Invest Dermatol. 2016;136(3):574–83. https://doi.org/10.1016/j. jid.2015.11.017.",
+   "vi": "Garcia IE, Bosen F, Mujica P, et al. From hyperactive connexin26 hemichannels to impairments in epidermal calcium gradient and permeability barrier in the keratitis-ichthyosis-deafness syndrome. J Invest Dermatol. 2016;136(3):574–83. https://doi.org/10.1016/j. jid.2015.11.017.",
+   "no_translate": true
+  },
+  {
+   "id": "s90",
+   "en": "Everett LA, Glaser B, Beck JC, et al. Pendred syndrome is caused by mutations in a putative sulphate transporter gene (PDS). Nat Genet. 1997;17(4):411–22. https://doi.org/10.1038/ ng1297-411.",
+   "vi": "Everett LA, Glaser B, Beck JC, et al. Pendred syndrome is caused by mutations in a putative sulphate transporter gene (PDS). Nat Genet. 1997;17(4):411–22. https://doi.org/10.1038/ ng1297-411.",
+   "no_translate": true
+  },
+  {
+   "id": "s91",
+   "en": "Li XC, Everett LA, Lalwani AK, et al. A mutation in PDS causes non-syndromic recessive deafness. Nat Genet. 1998;18(3):215–7. https://doi.org/10.1038/ng0398-215.",
+   "vi": "Li XC, Everett LA, Lalwani AK, et al. A mutation in PDS causes non-syndromic recessive deafness. Nat Genet. 1998;18(3):215–7. https://doi.org/10.1038/ng0398-215.",
+   "no_translate": true
+  },
+  {
+   "id": "s92",
+   "en": "Pendred V. Deaf-mutism and goitre. Lancet. 1896;148(3808):532.",
+   "vi": "Pendred V. Deaf-mutism and goitre. Lancet. 1896;148(3808):532.",
+   "no_translate": true
+  },
+  {
+   "id": "s93",
+   "en": "Albert S, Blons H, Jonard L, et al. SLC26A4 gene is frequently involved in nonsyndromic hearing impairment with enlarged vestibular aqueduct in Caucasian populations. Eur J Hum Genet. 2006;14(6):773–9. https://doi.org/10.1038/sj.ejhg.5201611.",
+   "vi": "Albert S, Blons H, Jonard L, et al. SLC26A4 gene is frequently involved in nonsyndromic hearing impairment with enlarged vestibular aqueduct in Caucasian populations. Eur J Hum Genet. 2006;14(6):773–9. https://doi.org/10.1038/sj.ejhg.5201611.",
+   "no_translate": true
+  },
+  {
+   "id": "s94",
+   "en": "Park HJ, Shaukat S, Liu XZ, et al. Origins and frequencies of SLC26A4 (PDS) mutations in east and south Asians: global implications for the epidemiology of deafness. J Med Genet. 2003;40(4):242–8. https://www.ncbi.nlm.nih.gov/ pubmed/12676893.",
+   "vi": "Park HJ, Shaukat S, Liu XZ, et al. Origins and frequencies of SLC26A4 (PDS) mutations in east and south Asians: global implications for the epidemiology of deafness. J Med Genet. 2003;40(4):242–8. https://www.ncbi.nlm.nih.gov/ pubmed/12676893.",
+   "no_translate": true
+  },
+  {
+   "id": "s95",
+   "en": "Chattaraj P, Reimold FR, Muskett JA, et al. Use of SLC26A4 mutation testing for unilateral enlargement of the vestibular aqueduct. JAMA Otolaryngol Head Neck Surg. 2013;139(9):907–13. https://doi.org/10.1001/jamaoto.2013.4185.",
+   "vi": "Chattaraj P, Reimold FR, Muskett JA, et al. Use of SLC26A4 mutation testing for unilateral enlargement of the vestibular aqueduct. JAMA Otolaryngol Head Neck Surg. 2013;139(9):907–13. https://doi.org/10.1001/jamaoto.2013.4185.",
+   "no_translate": true
+  },
+  {
+   "id": "s96",
+   "en": "Kim BG, Roh KJ, Park AY, et al. Early deterioration of residual hearing in patients with SLC26A4 mutations. Laryngoscope. 2016;126(8):E286–91. https://doi.org/10.1002/lary.25786.",
+   "vi": "Kim BG, Roh KJ, Park AY, et al. Early deterioration of residual hearing in patients with SLC26A4 mutations. Laryngoscope. 2016;126(8):E286–91. https://doi.org/10.1002/lary.25786.",
+   "no_translate": true
+  },
+  {
+   "id": "s97",
+   "en": "Suzuki H, Oshima A, Tsukamoto K, et al. Clinical characteristics and genotype-phenotype correlation of hearing loss patients with SLC26A4 mutations. Acta Otolaryngol. 2007;127(12):1292–7. https://doi.org/10.1080/00016480701258739.",
+   "vi": "Suzuki H, Oshima A, Tsukamoto K, et al. Clinical characteristics and genotype-phenotype correlation of hearing loss patients with SLC26A4 mutations. Acta Otolaryngol. 2007;127(12):1292–7. https://doi.org/10.1080/00016480701258739.",
+   "no_translate": true
+  },
+  {
+   "id": "s98",
+   "en": "Blons H, Feldmann D, Duval V, et al. Screening of SLC26A4 (PDS) gene in Pendred’s syndrome: a large spectrum of mutations in France and phenotypic heterogeneity. Clin Genet. 2004;66(4):333–40. https://doi. org/10.1111/j.1399-0004.2004.00296.x.",
+   "vi": "Blons H, Feldmann D, Duval V, et al. Screening of SLC26A4 (PDS) gene in Pendred’s syndrome: a large spectrum of mutations in France and phenotypic heterogeneity. Clin Genet. 2004;66(4):333–40. https://doi. org/10.1111/j.1399-0004.2004.00296.x.",
+   "no_translate": true
+  },
+  {
+   "id": "s99",
+   "en": "Kuhnen P, Turan S, Frohler S, et al. Identification of PENDRIN (SLC26A4) mutations in patients with congenital hypothyroidism and “apparent” thyroid dysgenesis. J Clin Endocrinol Metab. 2014;99(1):E169–76. https://doi.org/10.1210/jc.2013-2619.",
+   "vi": "Kuhnen P, Turan S, Frohler S, et al. Identification of PENDRIN (SLC26A4) mutations in patients with congenital hypothyroidism and “apparent” thyroid dysgenesis. J Clin Endocrinol Metab. 2014;99(1):E169–76. https://doi.org/10.1210/jc.2013-2619.",
+   "no_translate": true
+  },
+  {
+   "id": "s100",
+   "en": "Flock A, Cheung HC. Actin filaments in sensory hairs of inner ear receptor cells. J Cell Biol. 1977;75(2 Pt 1):339–43. https://www. ncbi.nlm.nih.gov/pubmed/318131.",
+   "vi": "Flock A, Cheung HC. Actin filaments in sensory hairs of inner ear receptor cells. J Cell Biol. 1977;75(2 Pt 1):339–43. https://www. ncbi.nlm.nih.gov/pubmed/318131.",
+   "no_translate": true
+  },
+  {
+   "id": "s101",
+   "en": "Kazmierczak P, Sakaguchi H, Tokita J, et al. Cadherin 23 and protocadherin 15 interact to form tip-link filaments in sensory hair cells. Nature. 2007;449(7158):87–91. https://doi.org/10.1038/ nature06091.",
+   "vi": "Kazmierczak P, Sakaguchi H, Tokita J, et al. Cadherin 23 and protocadherin 15 interact to form tip-link filaments in sensory hair cells. Nature. 2007;449(7158):87–91. https://doi.org/10.1038/ nature06091.",
+   "no_translate": true
+  },
+  {
+   "id": "s102",
+   "en": "Pepermans E, Petit C. The tip-link molecular complex of the auditory mechano-electrical transduction machinery. Hear Res. 2015;330(Pt A):10–7. https://doi.org/10.1016/j. heares.2015.05.005.",
+   "vi": "Pepermans E, Petit C. The tip-link molecular complex of the auditory mechano-electrical transduction machinery. Hear Res. 2015;330(Pt A):10–7. https://doi.org/10.1016/j. heares.2015.05.005.",
+   "no_translate": true
+  },
+  {
+   "id": "s103",
+   "en": "Siemens J, Lillo C, Dumont RA, et al. Cadherin 23 is a component of the tip link in hair-cell stereocilia. Nature. 2004;428(6986):950–5. https://doi.org/10.1038/nature02483.",
+   "vi": "Siemens J, Lillo C, Dumont RA, et al. Cadherin 23 is a component of the tip link in hair-cell stereocilia. Nature. 2004;428(6986):950–5. https://doi.org/10.1038/nature02483.",
+   "no_translate": true
+  },
+  {
+   "id": "s104",
+   "en": "Grati M, Kachar B. Myosin VIIa and sans localization at stereocilia upper tip-link density implicates these Usher syndrome proteins in mechanotransduction. Proc Natl Acad Sci USA. 2011;108(28):11476–81. https://doi.org/10.1073/ pnas.1104161108.",
+   "vi": "Grati M, Kachar B. Myosin VIIa and sans localization at stereocilia upper tip-link density implicates these Usher syndrome proteins in mechanotransduction. Proc Natl Acad Sci USA. 2011;108(28):11476–81. https://doi.org/10.1073/ pnas.1104161108.",
+   "no_translate": true
+  },
+  {
+   "id": "s105",
+   "en": "Grillet N, Xiong W, Reynolds A, et al. Harmonin mutations cause mechanotransduction defects in cochlear hair cells. Neuron. 2009;62(3):375–87. https://doi.org/10.1016/j. neuron.2009.04.006.",
+   "vi": "Grillet N, Xiong W, Reynolds A, et al. Harmonin mutations cause mechanotransduction defects in cochlear hair cells. Neuron. 2009;62(3):375–87. https://doi.org/10.1016/j. neuron.2009.04.006.",
+   "no_translate": true
+  },
+  {
+   "id": "s106",
+   "en": "Beurg M, Schimmenti LA, Koleilat A, et al. New Tmc1 deafness mutations impact mechanotransduction in auditory hair cells. J Neurosci. 2021;41(20):4378–91. https://doi.org/10.1523/ JNEUROSCI.2537-20.2021.",
+   "vi": "Beurg M, Schimmenti LA, Koleilat A, et al. New Tmc1 deafness mutations impact mechanotransduction in auditory hair cells. J Neurosci. 2021;41(20):4378–91. https://doi.org/10.1523/ JNEUROSCI.2537-20.2021.",
+   "no_translate": true
+  },
+  {
+   "id": "s107",
+   "en": "Schultz JM, Bhatti R, Madeo AC, et al. Allelic hierarchy of CDH23 mutations causing non-syndromic deafness DFNB12 or Usher syndrome USH1D in compound heterozygotes. J Med Genet. 2011;48(11):767–75. https://doi.org/10.1136/ jmedgenet-2011-100262.",
+   "vi": "Schultz JM, Bhatti R, Madeo AC, et al. Allelic hierarchy of CDH23 mutations causing non-syndromic deafness DFNB12 or Usher syndrome USH1D in compound heterozygotes. J Med Genet. 2011;48(11):767–75. https://doi.org/10.1136/ jmedgenet-2011-100262.",
+   "no_translate": true
+  },
+  {
+   "id": "s108",
+   "en": "Riazuddin S, Nazli S, Ahmed ZM, et al. Mutation spectrum of MYO7A and evaluation of a novel nonsyndromic deafness DFNB2 allele with residual function. Hum Mutat. 2008;29(4):502–11. https://doi.org/10.1002/humu.20677.",
+   "vi": "Riazuddin S, Nazli S, Ahmed ZM, et al. Mutation spectrum of MYO7A and evaluation of a novel nonsyndromic deafness DFNB2 allele with residual function. Hum Mutat. 2008;29(4):502–11. https://doi.org/10.1002/humu.20677.",
+   "no_translate": true
+  },
+  {
+   "id": "s109",
+   "en": "Ahmed ZM, Riazuddin S, Ahmad J, et al. PCDH15 is expressed in the neurosensory epithelium of the eye and ear and mutant alleles are responsible for both USH1F and DFNB23. Hum Mol Genet. 2003;12(24):3215–23. https://doi.org/10.1093/ hmg/ddg358.",
+   "vi": "Ahmed ZM, Riazuddin S, Ahmad J, et al. PCDH15 is expressed in the neurosensory epithelium of the eye and ear and mutant alleles are responsible for both USH1F and DFNB23. Hum Mol Genet. 2003;12(24):3215–23. https://doi.org/10.1093/ hmg/ddg358.",
+   "no_translate": true
+  },
+  {
+   "id": "s110",
+   "en": "Wu Z, Grillet N, Zhao B, et al. Mechanosensory hair cells express two molecularly distinct mechanotransduction channels. Nat Neurosci. 2017;20(1):24–33. https://doi.org/10.1038/nn.4449.",
+   "vi": "Wu Z, Grillet N, Zhao B, et al. Mechanosensory hair cells express two molecularly distinct mechanotransduction channels. Nat Neurosci. 2017;20(1):24–33. https://doi.org/10.1038/nn.4449.",
+   "no_translate": true
+  },
+  {
+   "id": "s111",
+   "en": "Wu Z, Muller U. Molecular identity of the mechanotransduction channel in hair cells: not quiet there yet. J Neurosci. 2016;36(43):10927–34. https://doi.org/10.1523/ JNEUROSCI.1149-16.2016.",
+   "vi": "Wu Z, Muller U. Molecular identity of the mechanotransduction channel in hair cells: not quiet there yet. J Neurosci. 2016;36(43):10927–34. https://doi.org/10.1523/ JNEUROSCI.1149-16.2016.",
+   "no_translate": true
+  },
+  {
+   "id": "s112",
+   "en": "Kalay E, Li Y, Uzumcu A, et al. Mutations in the lipoma HMGIC fusion partner-like 5 (LHFPL5) gene cause autosomal reces-sive nonsyndromic hearing loss. Hum Mutat. 2006;27(7):633–9. https://doi.org/10.1002/humu.20368.",
+   "vi": "Kalay E, Li Y, Uzumcu A, et al. Mutations in the lipoma HMGIC fusion partner-like 5 (LHFPL5) gene cause autosomal reces-sive nonsyndromic hearing loss. Hum Mutat. 2006;27(7):633–9. https://doi.org/10.1002/humu.20368.",
+   "no_translate": true
+  },
+  {
+   "id": "s113",
+   "en": "Kurima K, Peters LM, Yang Y, et al. Dominant and recessive deafness caused by mutations of a novel gene, TMC1, required for cochlear hair-cell function. Nat Genet. 2002;30(3):277–84. https://doi.org/10.1038/ng842.",
+   "vi": "Kurima K, Peters LM, Yang Y, et al. Dominant and recessive deafness caused by mutations of a novel gene, TMC1, required for cochlear hair-cell function. Nat Genet. 2002;30(3):277–84. https://doi.org/10.1038/ng842.",
+   "no_translate": true
+  },
+  {
+   "id": "s114",
+   "en": "Naz S, Giguere CM, Kohrman DC, et al. Mutations in a novel gene, TMIE, are associated with hearing loss linked to the DFNB6 locus. Am J Hum Genet. 2002;71(3):632–6. https://doi. org/10.1086/342193.",
+   "vi": "Naz S, Giguere CM, Kohrman DC, et al. Mutations in a novel gene, TMIE, are associated with hearing loss linked to the DFNB6 locus. Am J Hum Genet. 2002;71(3):632–6. https://doi. org/10.1086/342193.",
+   "no_translate": true
+  },
+  {
+   "id": "s115",
+   "en": "Lentz J, Keats BJB. Usher Syndrome Type I. In: Pagon RA, Adam MP, Ardinger HH, et al., editors. GeneReviews(R). Seattle (WA): University of Washington; 1993.",
+   "vi": "Lentz J, Keats BJB. Usher Syndrome Type I. In: Pagon RA, Adam MP, Ardinger HH, et al., editors. GeneReviews(R). Seattle (WA): University of Washington; 1993.",
+   "no_translate": true
+  },
+  {
+   "id": "s116",
+   "en": "Lentz J, Keats B. Usher Syndrome Type II. In: Pagon RA, Adam MP, Ardinger HH, et al., editors. GeneReviews(R). Seattle (WA): University of Washington; 1993.",
+   "vi": "Lentz J, Keats B. Usher Syndrome Type II. In: Pagon RA, Adam MP, Ardinger HH, et al., editors. GeneReviews(R). Seattle (WA): University of Washington; 1993.",
+   "no_translate": true
+  },
+  {
+   "id": "s117",
+   "en": "Adato A, Vreugde S, Joensuu T, et al. USH3A transcripts encode clarin-1, a four-transmembrane-domain protein with a possible role in sensory synapses. Eur J Hum Genet. 2002;10(6):339–50. https://doi.org/10.1038/sj.ejhg.5200831.",
+   "vi": "Adato A, Vreugde S, Joensuu T, et al. USH3A transcripts encode clarin-1, a four-transmembrane-domain protein with a possible role in sensory synapses. Eur J Hum Genet. 2002;10(6):339–50. https://doi.org/10.1038/sj.ejhg.5200831.",
+   "no_translate": true
+  },
+  {
+   "id": "s118",
+   "en": "Alagramam KN, Gopal SR, Geng R, et al. A small molecule mitigates hearing loss in a mouse model of Usher syndrome III. Nat Chem Biol. 2016;12(6):444–51. https://doi.org/10.1038/ nchembio.2069.",
+   "vi": "Alagramam KN, Gopal SR, Geng R, et al. A small molecule mitigates hearing loss in a mouse model of Usher syndrome III. Nat Chem Biol. 2016;12(6):444–51. https://doi.org/10.1038/ nchembio.2069.",
+   "no_translate": true
+  },
+  {
+   "id": "s119",
+   "en": "Jervell A, Lange-Nielsen F. Congenital deaf-mutism, functional heart disease with prolongation of the Q-T interval and sudden death. Am Heart J. 1957;54(1):59–68. https://www.ncbi.nlm.nih. gov/pubmed/13435203.",
+   "vi": "Jervell A, Lange-Nielsen F. Congenital deaf-mutism, functional heart disease with prolongation of the Q-T interval and sudden death. Am Heart J. 1957;54(1):59–68. https://www.ncbi.nlm.nih. gov/pubmed/13435203.",
+   "no_translate": true
+  },
+  {
+   "id": "s120",
+   "en": "Tranebjaerg L, Samson RA, Green GE. Jervell and Lange-Nielsen syndrome. In: Pagon RA, Adam MP, Ardinger HH, et al., editors. GeneReviews(R). Seattle (WA): University of Washington; 1993.",
+   "vi": "Tranebjaerg L, Samson RA, Green GE. Jervell and Lange-Nielsen syndrome. In: Pagon RA, Adam MP, Ardinger HH, et al., editors. GeneReviews(R). Seattle (WA): University of Washington; 1993.",
+   "no_translate": true
+  },
+  {
+   "id": "s121",
+   "en": "Chang RK, Lan YT, Silka MJ, et al. Genetic variants for long QT syndrome among infants and children from a statewide newborn hearing screening program cohort. J Pediatr. 2014;164(3):590–5 e1–3. https://doi.org/10.1016/j.jpeds.2013.11.011.",
+   "vi": "Chang RK, Lan YT, Silka MJ, et al. Genetic variants for long QT syndrome among infants and children from a statewide newborn hearing screening program cohort. J Pediatr. 2014;164(3):590–5 e1–3. https://doi.org/10.1016/j.jpeds.2013.11.011.",
+   "no_translate": true
+  },
+  {
+   "id": "s122",
+   "en": "Ocal B, Imamoglu A, Atalay S, Ercan TH. Prevalence of idiopathic long QT syndrome in children with congenital deafness. Pediatr Cardiol. 1997;18(6):401–5. https://doi.org/10.1007/ s002469900215.",
+   "vi": "Ocal B, Imamoglu A, Atalay S, Ercan TH. Prevalence of idiopathic long QT syndrome in children with congenital deafness. Pediatr Cardiol. 1997;18(6):401–5. https://doi.org/10.1007/ s002469900215.",
+   "no_translate": true
+  },
+  {
+   "id": "s123",
+   "en": "Tranebjaerg L, Bathen J, Tyson J, Bitner-Glindzicz M. Jervell and Lange-Nielsen syndrome: a Norwegian perspective. Am J Med Genet. 1999;89(3):137–46. https://www.ncbi.nlm.nih.gov/ pubmed/10704188.",
+   "vi": "Tranebjaerg L, Bathen J, Tyson J, Bitner-Glindzicz M. Jervell and Lange-Nielsen syndrome: a Norwegian perspective. Am J Med Genet. 1999;89(3):137–46. https://www.ncbi.nlm.nih.gov/ pubmed/10704188.",
+   "no_translate": true
+  },
+  {
+   "id": "s124",
+   "en": "Sanecka A, Biernacka EK, Szperl M, et al. QTc prolongation in patients with hearing loss: electrocardiographic and genetic study. Cardiol J. 2016;23(1):34–41. https://doi.org/10.5603/ CJ.a2015.0062.",
+   "vi": "Sanecka A, Biernacka EK, Szperl M, et al. QTc prolongation in patients with hearing loss: electrocardiographic and genetic study. Cardiol J. 2016;23(1):34–41. https://doi.org/10.5603/ CJ.a2015.0062.",
+   "no_translate": true
+  },
+  {
+   "id": "s125",
+   "en": "Alford RL, Arnos KS, Fox M, et al. American College of Medical Genetics and Genomics guideline for the clinical evaluation and etiologic diagnosis of hearing loss. Genet Med. 2014;16(4):347–55. https://doi.org/10.1038/gim.2014.2.",
+   "vi": "Alford RL, Arnos KS, Fox M, et al. American College of Medical Genetics and Genomics guideline for the clinical evaluation and etiologic diagnosis of hearing loss. Genet Med. 2014;16(4):347–55. https://doi.org/10.1038/gim.2014.2.",
+   "no_translate": true
+  },
+  {
+   "id": "s126",
+   "en": "Kashtan C. Alport syndrome: facts and opinions. F1000Res. 2017;6:50. https://doi.org/10.12688/f1000research.9636.1. 102. Fallerini C, Dosa L, Tita R, et al. Unbiased next generation sequencing analysis confirms the existence of autosomal dominant Alport syndrome in a relevant fraction of cases. Clin Genet. 2014;86(3):252–7. https://doi.org/10.1111/cge.12258.",
+   "vi": "Kashtan C. Alport syndrome: facts and opinions. F1000Res. 2017;6:50. https://doi.org/10.12688/f1000research.9636.1. 102. Fallerini C, Dosa L, Tita R, et al. Unbiased next generation sequencing analysis confirms the existence of autosomal dominant Alport syndrome in a relevant fraction of cases. Clin Genet. 2014;86(3):252–7. https://doi.org/10.1111/cge.12258.",
+   "no_translate": true
+  },
+  {
+   "id": "s127",
+   "en": "Milunsky JM. Waardenburg Syndrome Type I. In: Pagon RA, Adam MP, Ardinger HH, et al., editors. GeneReviews(R). Seattle (WA): University of Washington; 1993.",
+   "vi": "Milunsky JM. Waardenburg Syndrome Type I. In: Pagon RA, Adam MP, Ardinger HH, et al., editors. GeneReviews(R). Seattle (WA): University of Washington; 1993.",
+   "no_translate": true
+  },
+  {
+   "id": "s128",
+   "en": "Hoth CF, Milunsky A, Lipsky N, Sheffer R, Clarren SK, Baldwin CT. Mutations in the paired domain of the human PAX3 gene cause Klein-Waardenburg syndrome (WS-III) as well as Waardenburg syndrome type I (WS-I). Am J Hum Genet. 1993;52(3):455–62. https://www.ncbi.nlm.nih.gov/pubmed/8447316.",
+   "vi": "Hoth CF, Milunsky A, Lipsky N, Sheffer R, Clarren SK, Baldwin CT. Mutations in the paired domain of the human PAX3 gene cause Klein-Waardenburg syndrome (WS-III) as well as Waardenburg syndrome type I (WS-I). Am J Hum Genet. 1993;52(3):455–62. https://www.ncbi.nlm.nih.gov/pubmed/8447316.",
+   "no_translate": true
+  },
+  {
+   "id": "s129",
+   "en": "Madden C, Halsted MJ, Hopkin RJ, Choo DI, Benton C, Greinwald JH Jr. Temporal bone abnormalities associated with hearing loss in Waardenburg syndrome. Laryngoscope. 2003;113(11):2035–41. https://www.ncbi.nlm.nih.gov/ pubmed/14603070.",
+   "vi": "Madden C, Halsted MJ, Hopkin RJ, Choo DI, Benton C, Greinwald JH Jr. Temporal bone abnormalities associated with hearing loss in Waardenburg syndrome. Laryngoscope. 2003;113(11):2035–41. https://www.ncbi.nlm.nih.gov/ pubmed/14603070.",
+   "no_translate": true
+  },
+  {
+   "id": "s130",
+   "en": "Tassabehji M, Read AP, Newton VE, et al. Waardenburg’s syn-drome patients have mutations in the human homologue of the Pax-3 paired box gene. Nature. 1992;355(6361):635–6. https:// doi.org/10.1038/355635a0.",
+   "vi": "Tassabehji M, Read AP, Newton VE, et al. Waardenburg’s syn-drome patients have mutations in the human homologue of the Pax-3 paired box gene. Nature. 1992;355(6361):635–6. https:// doi.org/10.1038/355635a0.",
+   "no_translate": true
+  },
+  {
+   "id": "s131",
+   "en": "Wollnik B, Tukel T, Uyguner O, et al. Homozygous and hetero-zygous inheritance of PAX3 mutations causes different types of Waardenburg syndrome. Am J Med Genet A. 2003;122A(1):42–5. https://doi.org/10.1002/ajmg.a.20260.",
+   "vi": "Wollnik B, Tukel T, Uyguner O, et al. Homozygous and hetero-zygous inheritance of PAX3 mutations causes different types of Waardenburg syndrome. Am J Med Genet A. 2003;122A(1):42–5. https://doi.org/10.1002/ajmg.a.20260.",
+   "no_translate": true
+  },
+  {
+   "id": "s132",
+   "en": "Zlotogora J, Lerer I, Bar-David S, Ergaz Z, Abeliovich D. Homozygosity for Waardenburg syndrome. Am J Hum Genet. 1995;56(5):1173–8. https://www.ncbi.nlm.nih.gov/ pubmed/7726174.",
+   "vi": "Zlotogora J, Lerer I, Bar-David S, Ergaz Z, Abeliovich D. Homozygosity for Waardenburg syndrome. Am J Hum Genet. 1995;56(5):1173–8. https://www.ncbi.nlm.nih.gov/ pubmed/7726174.",
+   "no_translate": true
+  },
+  {
+   "id": "s133",
+   "en": "Hofstra RM, Osinga J, Tan-Sindhunata G, et al. A homo-zygous mutation in the endothelin-3 gene associated with a combined Waardenburg type 2 and Hirschsprung phenotype (Shah-Waardenburg syndrome). Nat Genet. 1996;12(4):445–7. https://doi.org/10.1038/ng0496-445.",
+   "vi": "Hofstra RM, Osinga J, Tan-Sindhunata G, et al. A homo-zygous mutation in the endothelin-3 gene associated with a combined Waardenburg type 2 and Hirschsprung phenotype (Shah-Waardenburg syndrome). Nat Genet. 1996;12(4):445–7. https://doi.org/10.1038/ng0496-445.",
+   "no_translate": true
+  },
+  {
+   "id": "s134",
+   "en": "Edery P, Attie T, Amiel J, et al. Mutation of the endothelin-3 gene in the Waardenburg-Hirschsprung disease (Shah-Waardenburg syndrome). Nat Genet. 1996;12(4):442–4. https://doi.org/10.1038/ ng0496-442.",
+   "vi": "Edery P, Attie T, Amiel J, et al. Mutation of the endothelin-3 gene in the Waardenburg-Hirschsprung disease (Shah-Waardenburg syndrome). Nat Genet. 1996;12(4):442–4. https://doi.org/10.1038/ ng0496-442.",
+   "no_translate": true
+  },
+  {
+   "id": "s135",
+   "en": "Sanchez-Martin M, Rodriguez-Garcia A, Perez-Losada J, Sagrera A, Read AP, Sanchez-Garcia I. SLUG (SNAI2) deletions in patients with Waardenburg disease. Hum Mol Genet. 2002;11(25):3231–6. https://www.ncbi.nlm.nih.gov/ pubmed/12444107.",
+   "vi": "Sanchez-Martin M, Rodriguez-Garcia A, Perez-Losada J, Sagrera A, Read AP, Sanchez-Garcia I. SLUG (SNAI2) deletions in patients with Waardenburg disease. Hum Mol Genet. 2002;11(25):3231–6. https://www.ncbi.nlm.nih.gov/ pubmed/12444107.",
+   "no_translate": true
+  },
+  {
+   "id": "s136",
+   "en": "Pingault V, Bondurand N, Kuhlbrodt K, et al. SOX10 mutations in patients with Waardenburg-Hirschsprung disease. Nat Genet. 1998;18(2):171–3. https://doi.org/10.1038/ng0298-171.",
+   "vi": "Pingault V, Bondurand N, Kuhlbrodt K, et al. SOX10 mutations in patients with Waardenburg-Hirschsprung disease. Nat Genet. 1998;18(2):171–3. https://doi.org/10.1038/ng0298-171.",
+   "no_translate": true
+  },
+  {
+   "id": "s137",
+   "en": "Pingault V, Faubert E, Baral V, et al. SOX10 mutations mimic isolated hearing loss. Clin Genet. 2015;88(4):352–9. https://doi. org/10.1111/cge.12506.",
+   "vi": "Pingault V, Faubert E, Baral V, et al. SOX10 mutations mimic isolated hearing loss. Clin Genet. 2015;88(4):352–9. https://doi. org/10.1111/cge.12506.",
+   "no_translate": true
+  },
+  {
+   "id": "s138",
+   "en": "Krouchi L, Callonnec F, Bouchetemble P, Tollard E, Dehesdin D, Marie JP. Preoperative computed tomography scan may fail to predict perilymphatic gusher. Ann Otol Rhinol Laryngol. 2013;122(6):374–7. https://doi. org/10.1177/000348941312200605.",
+   "vi": "Krouchi L, Callonnec F, Bouchetemble P, Tollard E, Dehesdin D, Marie JP. Preoperative computed tomography scan may fail to predict perilymphatic gusher. Ann Otol Rhinol Laryngol. 2013;122(6):374–7. https://doi. org/10.1177/000348941312200605.",
+   "no_translate": true
+  },
+  {
+   "id": "s139",
+   "en": "Marlin S, Moizard MP, David A, et al. Phenotype and genotype in females with POU3F4 mutations. Clin Genet. 2009;76(6):558–63. https://doi.org/10.1111/j.1399-0004.2009.01215.x.",
+   "vi": "Marlin S, Moizard MP, David A, et al. Phenotype and genotype in females with POU3F4 mutations. Clin Genet. 2009;76(6):558–63. https://doi.org/10.1111/j.1399-0004.2009.01215.x.",
+   "no_translate": true
+  },
+  {
+   "id": "s140",
+   "en": "Stanton SG, Griffin A, Stockley TL, et al. X-linked hearing loss: two gene mutation examples provide generalizable implications for clinical care. Am J Audiol. 2014;23(2):190–200. https://doi. org/10.1044/2014_AJA-13-0040.",
+   "vi": "Stanton SG, Griffin A, Stockley TL, et al. X-linked hearing loss: two gene mutation examples provide generalizable implications for clinical care. Am J Audiol. 2014;23(2):190–200. https://doi. org/10.1044/2014_AJA-13-0040.",
+   "no_translate": true
+  },
+  {
+   "id": "s141",
+   "en": "Starr A, Picton TW, Sininger Y, Hood LJ, Berlin CI. Auditory neuropathy. Brain. 1996;119(Pt 3):741–53. https://www.ncbi.nlm. nih.gov/pubmed/8673487.",
+   "vi": "Starr A, Picton TW, Sininger Y, Hood LJ, Berlin CI. Auditory neuropathy. Brain. 1996;119(Pt 3):741–53. https://www.ncbi.nlm. nih.gov/pubmed/8673487.",
+   "no_translate": true
+  },
+  {
+   "id": "s142",
+   "en": "Carvalho GM, Ramos PZ, Castilho AM, Guimaraes AC, Sartorato EL. Molecular study of patients with auditory neuropathy. Mol Med Rep. 2016;14(1):481–90. https://doi.org/10.3892/ mmr.2016.5226.",
+   "vi": "Carvalho GM, Ramos PZ, Castilho AM, Guimaraes AC, Sartorato EL. Molecular study of patients with auditory neuropathy. Mol Med Rep. 2016;14(1):481–90. https://doi.org/10.3892/ mmr.2016.5226.",
+   "no_translate": true
+  },
+  {
+   "id": "s143",
+   "en": "Lv J, Wang H, Cheng X, et al. AAV1-hOTOF gene ther-apy for autosomal recessive deafness 9: a single-arm trial. Lancet. 2024;403(10441):2317–25. https://doi.org/10.1016/ S0140-6736(23)02874-X.",
+   "vi": "Lv J, Wang H, Cheng X, et al. AAV1-hOTOF gene ther-apy for autosomal recessive deafness 9: a single-arm trial. Lancet. 2024;403(10441):2317–25. https://doi.org/10.1016/ S0140-6736(23)02874-X.",
+   "no_translate": true
+  },
+  {
+   "id": "s144",
+   "en": "Qi J, Tan F, Zhang L, et al. AAV-mediated gene therapy restores hearing in patients with DFNB9 deafness. Adv Sci (Weinh). 2024;11(11):e2306788. https://doi.org/10.1002/ advs.202306788.",
+   "vi": "Qi J, Tan F, Zhang L, et al. AAV-mediated gene therapy restores hearing in patients with DFNB9 deafness. Adv Sci (Weinh). 2024;11(11):e2306788. https://doi.org/10.1002/ advs.202306788.",
+   "no_translate": true
+  },
+  {
+   "id": "s145",
+   "en": "Wang H, Chen Y, Lv J, et al. Bilateral gene therapy in children with autosomal recessive deafness 9: single-arm trial results. Nat Med. 2024;30(7):1898–904. https://doi.org/10.1038/ s41591-024-03023-5.",
+   "vi": "Wang H, Chen Y, Lv J, et al. Bilateral gene therapy in children with autosomal recessive deafness 9: single-arm trial results. Nat Med. 2024;30(7):1898–904. https://doi.org/10.1038/ s41591-024-03023-5.",
+   "no_translate": true
+  },
+  {
+   "id": "s146",
+   "en": "Shearer AE, DeLuca AP, Hildebrand MS, et al. Comprehensive genetic testing for hereditary hearing loss using massively parallel sequencing. Proc Natl Acad Sci USA. 2010;107(49):21104–9. https://doi.org/10.1073/pnas.1012989107.",
+   "vi": "Shearer AE, DeLuca AP, Hildebrand MS, et al. Comprehensive genetic testing for hereditary hearing loss using massively parallel sequencing. Proc Natl Acad Sci USA. 2010;107(49):21104–9. https://doi.org/10.1073/pnas.1012989107.",
+   "no_translate": true
+  },
+  {
+   "id": "s147",
+   "en": "Atik T, Onay H, Aykut A, et al. Comprehensive analysis of deaf-ness genes in families with autosomal recessive nonsyndromic hearing loss. PLoS One. 2015;10(11):e0142154. https://doi. org/10.1371/journal.pone.0142154.",
+   "vi": "Atik T, Onay H, Aykut A, et al. Comprehensive analysis of deaf-ness genes in families with autosomal recessive nonsyndromic hearing loss. PLoS One. 2015;10(11):e0142154. https://doi. org/10.1371/journal.pone.0142154.",
+   "no_translate": true
+  },
+  {
+   "id": "s148",
+   "en": "Brownstein Z, Friedman LM, Shahin H, et al. Targeted genomic capture and massively parallel sequencing to identify genes for hereditary hearing loss in Middle Eastern families. Genome Biol. 2011;12(9):R89. https://doi.org/10.1186/gb-2011-12-9- r89.",
+   "vi": "Brownstein Z, Friedman LM, Shahin H, et al. Targeted genomic capture and massively parallel sequencing to identify genes for hereditary hearing loss in Middle Eastern families. Genome Biol. 2011;12(9):R89. https://doi.org/10.1186/gb-2011-12-9- r89.",
+   "no_translate": true
+  },
+  {
+   "id": "s149",
+   "en": "Sivakumaran TA, Husami A, Kissell D, et al. Performance evaluation of the next-generation sequencing approach for molecular diagnosis of hereditary hearing loss. Otolaryngol Head Neck Surg. 2013;148(6):1007–16. https://doi. org/10.1177/0194599813482294.",
+   "vi": "Sivakumaran TA, Husami A, Kissell D, et al. Performance evaluation of the next-generation sequencing approach for molecular diagnosis of hereditary hearing loss. Otolaryngol Head Neck Surg. 2013;148(6):1007–16. https://doi. org/10.1177/0194599813482294.",
+   "no_translate": true
+  },
+  {
+   "id": "s150",
+   "en": "Vozzi D, Morgan A, Vuckovic D, et al. Hereditary hearing loss: a 96 gene targeted sequencing protocol reveals novel alleles in a series of Italian and Qatari patients. Gene. 2014;542(2):209–16. https://doi.org/10.1016/j.gene.2014.03.033.",
+   "vi": "Vozzi D, Morgan A, Vuckovic D, et al. Hereditary hearing loss: a 96 gene targeted sequencing protocol reveals novel alleles in a series of Italian and Qatari patients. Gene. 2014;542(2):209–16. https://doi.org/10.1016/j.gene.2014.03.033.",
+   "no_translate": true
+  },
+  {
+   "id": "s151",
+   "en": "Sabatini LM, Mathews C, Ptak D, et al. Genomic sequencing pro-cedure microcosting analysis and health economic cost-impact analysis: a report of the Association for Molecular Pathology. J Mol Diagn. 2016;18(3):319–28. https://doi.org/10.1016/j. jmoldx.2015.11.010.",
+   "vi": "Sabatini LM, Mathews C, Ptak D, et al. Genomic sequencing pro-cedure microcosting analysis and health economic cost-impact analysis: a report of the Association for Molecular Pathology. J Mol Diagn. 2016;18(3):319–28. https://doi.org/10.1016/j. jmoldx.2015.11.010.",
+   "no_translate": true
+  },
+  {
+   "id": "s152",
+   "en": "Cooper GM. Parlez-vous VUS? Genome Res. 2015;25(10):1423–6. https://doi.org/10.1101/gr.190116.115.",
+   "vi": "Cooper GM. Parlez-vous VUS? Genome Res. 2015;25(10):1423–6. https://doi.org/10.1101/gr.190116.115.",
+   "no_translate": true
+  },
+  {
+   "id": "s153",
+   "en": "gnomAD browser genome Aggregation Database v.4.1.0. http:// | gnomad.broadinstitute.org/.",
+   "vi": "gnomAD browser genome Aggregation Database v.4.1.0. http:// | gnomad.broadinstitute.org/.",
+   "no_translate": true
+  },
+  {
+   "id": "s154",
+   "en": "Kumar P, Henikoff S, Ng PC. Predicting the effects of coding non-synonymous variants on protein function using the SIFT algorithm. Nat Protoc. 2009;4(7):1073–81. https://doi.org/10.1038/ nprot.2009.86.",
+   "vi": "Kumar P, Henikoff S, Ng PC. Predicting the effects of coding non-synonymous variants on protein function using the SIFT algorithm. Nat Protoc. 2009;4(7):1073–81. https://doi.org/10.1038/ nprot.2009.86.",
+   "no_translate": true
+  },
+  {
+   "id": "s155",
+   "en": "Adzhubei IA, Schmidt S, Peshkin L, et al. A method and server for predicting damaging missense mutations. Nat Methods. 2010;7(4):248–9. https://doi.org/10.1038/nmeth0410-248.",
+   "vi": "Adzhubei IA, Schmidt S, Peshkin L, et al. A method and server for predicting damaging missense mutations. Nat Methods. 2010;7(4):248–9. https://doi.org/10.1038/nmeth0410-248.",
+   "no_translate": true
+  },
+  {
+   "id": "s156",
+   "en": "Schwarz JM, Cooper DN, Schuelke M, Seelow D. MutationTaster2: mutation prediction for the deep-sequencing age. Nat Methods. 2014;11(4):361–2. https://doi.org/10.1038/nmeth.2890.",
+   "vi": "Schwarz JM, Cooper DN, Schuelke M, Seelow D. MutationTaster2: mutation prediction for the deep-sequencing age. Nat Methods. 2014;11(4):361–2. https://doi.org/10.1038/nmeth.2890.",
+   "no_translate": true
+  },
+  {
+   "id": "s157",
+   "en": "Oliver GR, Zimmermann MT, Klee EW, Urrutia RA. “The molecule’s the thing:” the promise of molecular modeling and dynamic simulations in aiding the prioritization and interpretation of genomic testing results. F1000Res. 2016;5:766. https://doi. org/10.12688/f1000research.8600.3.",
+   "vi": "Oliver GR, Zimmermann MT, Klee EW, Urrutia RA. “The molecule’s the thing:” the promise of molecular modeling and dynamic simulations in aiding the prioritization and interpretation of genomic testing results. F1000Res. 2016;5:766. https://doi. org/10.12688/f1000research.8600.3.",
+   "no_translate": true
+  },
+  {
+   "id": "s158",
+   "en": "Wang J, Al-Ouran R, Hu Y, et al. MARRVEL: integration of human and model organism genetic resources to facilitate functional annotation of the human genome. Am J Hum Genet. 2017;100(6):843–53. https://doi.org/10.1016/j.ajhg.2017.04.010. 135. Oza AM, DiStefano MT, Hemphill SE, et al. Expert specification of the ACMG/AMP variant interpretation guidelines for genetic hearing loss. Hum Mutat. 2018;39(11):1593–613. https://doi. org/10.1002/humu.23630.",
+   "vi": "Wang J, Al-Ouran R, Hu Y, et al. MARRVEL: integration of human and model organism genetic resources to facilitate functional annotation of the human genome. Am J Hum Genet. 2017;100(6):843–53. https://doi.org/10.1016/j.ajhg.2017.04.010. 135. Oza AM, DiStefano MT, Hemphill SE, et al. Expert specification of the ACMG/AMP variant interpretation guidelines for genetic hearing loss. Hum Mutat. 2018;39(11):1593–613. https://doi. org/10.1002/humu.23630.",
+   "no_translate": true
+  },
+  {
+   "id": "s159",
+   "en": "Patel MJ, DiStefano MT, Oza AM, et al. Disease-specific ACMG/ AMP guidelines improve sequence variant interpretation for hearing loss. Genet Med. 2021;23(11):2208–12. https://doi. org/10.1038/s41436-021-01254-2.",
+   "vi": "Patel MJ, DiStefano MT, Oza AM, et al. Disease-specific ACMG/ AMP guidelines improve sequence variant interpretation for hearing loss. Genet Med. 2021;23(11):2208–12. https://doi. org/10.1038/s41436-021-01254-2.",
+   "no_translate": true
+  },
+  {
+   "id": "s160",
+   "en": "Schimmenti LA, Bower M, Steyermark J. Genetic testing for deaf and hard of hearing individuals: genetic counseling. Curr Genet Med Rep. 2016;4:27–34.",
+   "vi": "Schimmenti LA, Bower M, Steyermark J. Genetic testing for deaf and hard of hearing individuals: genetic counseling. Curr Genet Med Rep. 2016;4:27–34.",
+   "no_translate": true
+  },
+  {
+   "id": "s161",
+   "en": "Evans DG. Neurofibromatosis type 2 (NF2): a clinical and molecular review. Orphanet J Rare Dis. 2009;4:16. https://doi. org/10.1186/1750-1172-4- 16.",
+   "vi": "Evans DG. Neurofibromatosis type 2 (NF2): a clinical and molecular review. Orphanet J Rare Dis. 2009;4:16. https://doi. org/10.1186/1750-1172-4- 16.",
+   "no_translate": true
+  },
+  {
+   "id": "s162",
+   "en": "Baser ME, De Rienzo A, Altomare D, et al. Neurofibromatosis 2 and malignant mesothelioma. Neurology. 2002;59(2):290–1. https://www.ncbi.nlm.nih.gov/pubmed/12136076.",
+   "vi": "Baser ME, De Rienzo A, Altomare D, et al. Neurofibromatosis 2 and malignant mesothelioma. Neurology. 2002;59(2):290–1. https://www.ncbi.nlm.nih.gov/pubmed/12136076.",
+   "no_translate": true
+  },
+  {
+   "id": "s163",
+   "en": "Trofatter JA, MacCollin MM, Rutter JL, et al. A novel moesin-, ezrin-, radixin-like gene is a candidate for the neurofibromatosis 2 tumor suppressor. Cell. 1993;72(5):791–800. https://www.ncbi. nlm.nih.gov/pubmed/8453669.",
+   "vi": "Trofatter JA, MacCollin MM, Rutter JL, et al. A novel moesin-, ezrin-, radixin-like gene is a candidate for the neurofibromatosis 2 tumor suppressor. Cell. 1993;72(5):791–800. https://www.ncbi. nlm.nih.gov/pubmed/8453669.",
+   "no_translate": true
+  },
+  {
+   "id": "s164",
+   "en": "Evans DG. NF2-related schwannomatosis. In: Adam MP, Mirzaa GM, Pagon RA, et al., editors. GeneReviews((R)). Seattle (WA): University of Washington; 1993.",
+   "vi": "Evans DG. NF2-related schwannomatosis. In: Adam MP, Mirzaa GM, Pagon RA, et al., editors. GeneReviews((R)). Seattle (WA): University of Washington; 1993.",
+   "no_translate": true
+  },
+  {
+   "id": "s165",
+   "en": "Asthagiri AR, Parry DM, Butman JA, et al. Neurofibromatosis type 2. Lancet. 2009;373(9679):1974–86. https://doi.org/10.1016/ S0140-6736(09)60259-2.",
+   "vi": "Asthagiri AR, Parry DM, Butman JA, et al. Neurofibromatosis type 2. Lancet. 2009;373(9679):1974–86. https://doi.org/10.1016/ S0140-6736(09)60259-2.",
+   "no_translate": true
+  },
+  {
+   "id": "s166",
+   "en": "Evans DG, Moran A, King A, Saeed S, Gurusinghe N, Ramsden R. Incidence of vestibular schwannoma and neurofibromatosis 2 in the North West of England over a 10-year period: higher incidence than previously thought. Otol Neurotol. 2005;26(1):93–7. https://www.ncbi.nlm.nih.gov/pubmed/15699726.",
+   "vi": "Evans DG, Moran A, King A, Saeed S, Gurusinghe N, Ramsden R. Incidence of vestibular schwannoma and neurofibromatosis 2 in the North West of England over a 10-year period: higher incidence than previously thought. Otol Neurotol. 2005;26(1):93–7. https://www.ncbi.nlm.nih.gov/pubmed/15699726.",
+   "no_translate": true
+  },
+  {
+   "id": "s167",
+   "en": "Halliday D, Emmanouil B, Evans DGR. Updated protocol for genetic testing, screening and clinical management of individuals at risk of NF2-related schwannomatosis. Clin Genet. 2023;103(5):540–52. https://doi.org/10.1111/cge.14310.",
+   "vi": "Halliday D, Emmanouil B, Evans DGR. Updated protocol for genetic testing, screening and clinical management of individuals at risk of NF2-related schwannomatosis. Clin Genet. 2023;103(5):540–52. https://doi.org/10.1111/cge.14310.",
+   "no_translate": true
+  },
+  {
+   "id": "s168",
+   "en": "Plotkin SR, Messiaen L, Legius E, et al. Updated diagnos-tic criteria and nomenclature for neurofibromatosis type 2 and schwannomatosis: an international consensus recommendation. Genet Med. 2022;24(9):1967–77. https://doi.org/10.1016/j. gim.2022.05.007.",
+   "vi": "Plotkin SR, Messiaen L, Legius E, et al. Updated diagnos-tic criteria and nomenclature for neurofibromatosis type 2 and schwannomatosis: an international consensus recommendation. Genet Med. 2022;24(9):1967–77. https://doi.org/10.1016/j. gim.2022.05.007.",
+   "no_translate": true
+  },
+  {
+   "id": "s169",
+   "en": "Evans DG. Neurofibromatosis 2. In: Pagon RA, Adam MP, Ardinger HH, et al., editors. GeneReviews(R). Seattle (WA): University of Washington; 1993.",
+   "vi": "Evans DG. Neurofibromatosis 2. In: Pagon RA, Adam MP, Ardinger HH, et al., editors. GeneReviews(R). Seattle (WA): University of Washington; 1993.",
+   "no_translate": true
+  },
+  {
+   "id": "s170",
+   "en": "Evans DGR, Salvador H, Chang VY, et al. Cancer and central nervous system tumor surveillance in pediatric neurofibromatosis 2 and related disorders. Clin Cancer Res. 2017;23(12):e54–61. https://doi.org/10.1158/1078-0432.CCR-17-0590.",
+   "vi": "Evans DGR, Salvador H, Chang VY, et al. Cancer and central nervous system tumor surveillance in pediatric neurofibromatosis 2 and related disorders. Clin Cancer Res. 2017;23(12):e54–61. https://doi.org/10.1158/1078-0432.CCR-17-0590.",
+   "no_translate": true
+  },
+  {
+   "id": "s171",
+   "en": "Plotkin SR, Blakeley JO, Evans DG, et al. Update from the 2011 International Schwannomatosis Workshop: from genetics to diagnostic criteria. Am J Med Genet A. 2013;161A(3):405–16. https:// doi.org/10.1002/ajmg.a.35760.",
+   "vi": "Plotkin SR, Blakeley JO, Evans DG, et al. Update from the 2011 International Schwannomatosis Workshop: from genetics to diagnostic criteria. Am J Med Genet A. 2013;161A(3):405–16. https:// doi.org/10.1002/ajmg.a.35760.",
+   "no_translate": true
+  },
+  {
+   "id": "s172",
+   "en": "Smith MJ, Bowers NL, Bulman M, et al. Revisiting neurofibroma-tosis type 2 diagnostic criteria to exclude LZTR1-related schwannomatosis. Neurology. 2017;88(1):87–92. https://doi.org/10.1212/ WNL.0000000000003418.",
+   "vi": "Smith MJ, Bowers NL, Bulman M, et al. Revisiting neurofibroma-tosis type 2 diagnostic criteria to exclude LZTR1-related schwannomatosis. Neurology. 2017;88(1):87–92. https://doi.org/10.1212/ WNL.0000000000003418.",
+   "no_translate": true
+  },
+  {
+   "id": "s173",
+   "en": "Kirmani S, Young WF. Hereditary paraganglioma-pheochromocytoma syndromes. In: Pagon RA, Adam MP, Ardinger HH, et al., editors. GeneReviews(R). Seattle (WA): University of Washington; 1993.",
+   "vi": "Kirmani S, Young WF. Hereditary paraganglioma-pheochromocytoma syndromes. In: Pagon RA, Adam MP, Ardinger HH, et al., editors. GeneReviews(R). Seattle (WA): University of Washington; 1993.",
+   "no_translate": true
+  },
+  {
+   "id": "s174",
+   "en": "Baysal BE, Ferrell RE, Willett-Brozick JE, et al. Mutations in SDHD, a mitochondrial complex II gene, in hereditary paraganglioma. Science. 2000;287(5454):848–51. https://www.ncbi.nlm. nih.gov/pubmed/10657297.",
+   "vi": "Baysal BE, Ferrell RE, Willett-Brozick JE, et al. Mutations in SDHD, a mitochondrial complex II gene, in hereditary paraganglioma. Science. 2000;287(5454):848–51. https://www.ncbi.nlm. nih.gov/pubmed/10657297.",
+   "no_translate": true
+  },
+  {
+   "id": "s175",
+   "en": "Dahia PL. Pheochromocytomas and paragangliomas, geneti-cally diverse and minimalist, all at once! Cancer Cell. 2017;31(2):159–61. https://doi.org/10.1016/j.ccell.2017.01.009. 153. Group NGSiPS, Toledo RA, Burnichon N, et al. Consensus Statement on next-generation-sequencing-based diagnostic testing of hereditary phaeochromocytomas and paragangliomas. Nat Rev Endocrinol. 2017;13(4):233–47. https://doi.org/10.1038/ nrendo.2016.185.",
+   "vi": "Dahia PL. Pheochromocytomas and paragangliomas, geneti-cally diverse and minimalist, all at once! Cancer Cell. 2017;31(2):159–61. https://doi.org/10.1016/j.ccell.2017.01.009. 153. Group NGSiPS, Toledo RA, Burnichon N, et al. Consensus Statement on next-generation-sequencing-based diagnostic testing of hereditary phaeochromocytomas and paragangliomas. Nat Rev Endocrinol. 2017;13(4):233–47. https://doi.org/10.1038/ nrendo.2016.185.",
+   "no_translate": true
+  },
+  {
+   "id": "s176",
+   "en": "Pigny P, Vincent A, Cardot Bauters C, et al. Paraganglioma after maternal transmission of a succinate dehydrogenase gene mutation. J Clin Endocrinol Metab. 2008;93(5):1609–15. https://doi. org/10.1210/jc.2007-1989.",
+   "vi": "Pigny P, Vincent A, Cardot Bauters C, et al. Paraganglioma after maternal transmission of a succinate dehydrogenase gene mutation. J Clin Endocrinol Metab. 2008;93(5):1609–15. https://doi. org/10.1210/jc.2007-1989.",
+   "no_translate": true
+  },
+  {
+   "id": "s177",
+   "en": "Taieb D, Nolting S, Perrier ND, et al. Management of phaeochro-mocytoma and paraganglioma in patients with germline SDHB pathogenic variants: an international expert Consensus statement. Nat Rev Endocrinol. 2024;20(3):168–84. https://doi.org/10.1038/ s41574-023-00926-0.",
+   "vi": "Taieb D, Nolting S, Perrier ND, et al. Management of phaeochro-mocytoma and paraganglioma in patients with germline SDHB pathogenic variants: an international expert Consensus statement. Nat Rev Endocrinol. 2024;20(3):168–84. https://doi.org/10.1038/ s41574-023-00926-0.",
+   "no_translate": true
+  },
+  {
+   "id": "s178",
+   "en": "Gimenez-Roqueplo AP, Favier J, Rustin P, et al. Mutations in the SDHB gene are associated with extra-adrenal and/or malignant phaeochromocytomas. Cancer Res. 2003;63(17):5615–21. https:// www.ncbi.nlm.nih.gov/pubmed/14500403.",
+   "vi": "Gimenez-Roqueplo AP, Favier J, Rustin P, et al. Mutations in the SDHB gene are associated with extra-adrenal and/or malignant phaeochromocytomas. Cancer Res. 2003;63(17):5615–21. https:// www.ncbi.nlm.nih.gov/pubmed/14500403.",
+   "no_translate": true
+  },
+  {
+   "id": "s179",
+   "en": "Cosgrove D, Zallocchi M. Usher protein functions in hair cells and photoreceptors. Int J Biochem Cell Biol. 2014;46:80–9. https://doi.org/10.1016/j.biocel.2013.11.001 Epub 2013 Nov 12. 158. Ioannidis NM, Rothstein JH, Pejaver V, Middha S, McDonnell SK, Baheti S, Musolf A, Li Q, Holzinger E, Karyadi D, Cannon-Albright LA, Teerlink CC, Stanford JL, Isaacs WB, Xu J, Cooney KA, Lange EM, Schleutker J, Carpten JD, Powell IJ, Cussenot O, Cancel-Tassin G, Giles GG, MacInnis RJ, Maier C, Hsieh CL, Wiklund F, Catalona WJ, Foulkes WD, Mandal D, Eeles RA, Kote-Jarai Z, Bustamante CD, Schaid DJ, Hastie T, Ostrander EA, Bailey-Wilson JE, Radivojac P, Thibodeau SN, Whittemore AS, Sieh W. REVEL: An Ensemble Method for Predicting the Pathogenicity of Rare Missense Variants. Am J Hum Genet. 2016;99(4):877–885. https://doi.org/10.1016/j.ajhg.2016.08.016. Epub 2016 Sep 22.",
+   "vi": "Cosgrove D, Zallocchi M. Usher protein functions in hair cells and photoreceptors. Int J Biochem Cell Biol. 2014;46:80–9. https://doi.org/10.1016/j.biocel.2013.11.001 Epub 2013 Nov 12. 158. Ioannidis NM, Rothstein JH, Pejaver V, Middha S, McDonnell SK, Baheti S, Musolf A, Li Q, Holzinger E, Karyadi D, Cannon-Albright LA, Teerlink CC, Stanford JL, Isaacs WB, Xu J, Cooney KA, Lange EM, Schleutker J, Carpten JD, Powell IJ, Cussenot O, Cancel-Tassin G, Giles GG, MacInnis RJ, Maier C, Hsieh CL, Wiklund F, Catalona WJ, Foulkes WD, Mandal D, Eeles RA, Kote-Jarai Z, Bustamante CD, Schaid DJ, Hastie T, Ostrander EA, Bailey-Wilson JE, Radivojac P, Thibodeau SN, Whittemore AS, Sieh W. REVEL: An Ensemble Method for Predicting the Pathogenicity of Rare Missense Variants. Am J Hum Genet. 2016;99(4):877–885. https://doi.org/10.1016/j.ajhg.2016.08.016. Epub 2016 Sep 22.",
+   "no_translate": true
+  }
+ ],
+ "vocab": [
+  {
+   "id": "skull-base",
+   "term": "skull base",
+   "pos": "noun phrase",
+   "ipa": "/skʌl beɪs/",
+   "meaning_vi": "nền sọ",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần đáy hộp sọ, nơi các mạch máu và dây thần kinh đi qua.",
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "skull base",
+     "vi_surface": "nền sọ"
+    },
+    {
+     "sentence_id": "s5",
+     "surface": "Skull base",
+     "vi_surface": "nền sọ"
+    }
+   ]
+  },
+  {
+   "id": "paraganglioma",
+   "term": "paraganglioma",
+   "pos": "noun",
+   "ipa": "/ˌpærəˌɡæŋɡliˈoʊmə/",
+   "meaning_vi": "u cận hạch",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "U từ mô cận hạch, ở tai thường là u cuộn cảnh/nhĩ.",
+   "morphology": [
+    {
+     "part": "para-",
+     "type": "prefix",
+     "meaning_vi": "cạnh"
+    },
+    {
+     "part": "gangli-",
+     "type": "root",
+     "meaning_vi": "hạch"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "paraganglioma",
+     "vi_surface": "u cận hạch"
+    },
+    {
+     "sentence_id": "s18",
+     "surface": "paragangliomas",
+     "vi_surface": "u cận hạch"
+    }
+   ]
+  },
+  {
+   "id": "variant",
+   "term": "variant",
+   "pos": "noun",
+   "ipa": "/ˈvɛəriənt/",
+   "meaning_vi": "biến thể",
+   "category": "academic",
+   "level": 1,
+   "definition_vi": "Thay đổi trong trình tự ADN so với trình tự tham chiếu.",
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "variants",
+     "vi_surface": "biến thể"
+    },
+    {
+     "sentence_id": "s11",
+     "surface": "variant",
+     "vi_surface": "biến thể"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "variants",
+     "vi_surface": "biến thể"
+    }
+   ]
+  },
+  {
+   "id": "pathogenic",
+   "term": "pathogenic",
+   "pos": "adjective",
+   "ipa": "/ˌpæθəˈdʒɛnɪk/",
+   "meaning_vi": "gây bệnh",
+   "category": "academic",
+   "level": 2,
+   "definition_vi": "Được xếp loại là gây bệnh.",
+   "morphology": [
+    {
+     "part": "path-",
+     "type": "root",
+     "meaning_vi": "bệnh"
+    },
+    {
+     "part": "-genic",
+     "type": "suffix",
+     "meaning_vi": "sinh ra"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "pathogenic",
+     "vi_surface": "gây bệnh"
+    },
+    {
+     "sentence_id": "s11",
+     "surface": "pathogenic",
+     "vi_surface": "gây bệnh"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "pathogenic",
+     "vi_surface": "gây bệnh"
+    }
+   ]
+  },
+  {
+   "id": "autosomal-dominant",
+   "term": "autosomal dominant",
+   "pos": "adjective phrase",
+   "ipa": "/ˌɔːtəˈsoʊməl ˈdɒmɪnənt/",
+   "meaning_vi": "trội nhiễm sắc thể thường",
+   "category": "academic",
+   "level": 2,
+   "definition_vi": "Kiểu di truyền chỉ cần một alen bệnh là biểu hiện.",
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "autosomal dominant",
+     "vi_surface": "trội nhiễm sắc thể thường"
+    }
+   ]
+  },
+  {
+   "id": "mosaicism",
+   "term": "mosaicism",
+   "pos": "noun",
+   "ipa": "/moʊˈzeɪɪsɪzəm/",
+   "meaning_vi": "thể khảm",
+   "category": "academic",
+   "level": 3,
+   "definition_vi": "Cơ thể có hai dòng tế bào khác nhau về di truyền.",
+   "occurrences": [
+    {
+     "sentence_id": "s19",
+     "surface": "Mosaicism",
+     "vi_surface": "Thể khảm"
+    }
+   ]
+  },
+  {
+   "id": "next-generation-sequencing",
+   "term": "next-generation sequencing",
+   "pos": "noun phrase",
+   "ipa": "/nɛkst ˌdʒɛnəˈreɪʃən ˈsiːkwənsɪŋ/",
+   "meaning_vi": "giải trình tự thế hệ mới",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Giải trình tự song song nhiều gen cùng lúc.",
+   "abbreviation": "NGS",
+   "occurrences": [
+    {
+     "sentence_id": "s23",
+     "surface": "next-generation sequencing",
+     "vi_surface": "giải trình tự thế hệ mới"
+    }
+   ]
+  },
+  {
+   "id": "otologist",
+   "term": "otologist",
+   "pos": "noun",
+   "ipa": "/oʊˈtɑːlədʒɪst/",
+   "meaning_vi": "bác sĩ tai học",
+   "category": "academic",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "ot(o)-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-logist",
+     "type": "suffix",
+     "meaning_vi": "người chuyên về"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s24",
+     "surface": "otologists",
+     "vi_surface": "bác sĩ tai học"
+    }
+   ]
+  }
+ ]
+}

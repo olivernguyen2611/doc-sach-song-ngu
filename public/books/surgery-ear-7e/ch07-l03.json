@@ -1,0 +1,1039 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch07",
+ "lesson_id": "ch07-l03",
+ "title_en": "Neurophysiology",
+ "title_vi": "Sinh lý thần kinh",
+ "specialty": "ent",
+ "source": {
+  "pages": "93-94"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "93"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s23",
+    "s24"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s25"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s26"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "page_marker",
+   "page": "94"
+  },
+  {
+   "id": "b9",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s27"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s38",
+    "s39"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s45",
+    "s46",
+    "s47"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s48",
+    "s49",
+    "s50",
+    "s51",
+    "s52",
+    "s53"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s54",
+    "s55",
+    "s56",
+    "s57"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s58",
+    "s59",
+    "s60",
+    "s61"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Neurophysiology",
+   "vi": "Sinh lý thần kinh"
+  },
+  {
+   "id": "s2",
+   "en": "Mammalian vestibular hair cells have two flavors: type 1 and type 2 (Fig. 7.2).",
+   "vi": "Tế bào lông tiền đình của động vật có vú có hai dạng: type 1 và type 2 (Hình 7.2)."
+  },
+  {
+   "id": "s3",
+   "en": "Type 1 vestibular hair cells are phylogenetically younger than type 2 and are enveloped by a calyx, an axon of a primary vestibular afferent.",
+   "vi": "Tế bào lông tiền đình type 1 trẻ hơn về phát sinh loài so với type 2 và được bao bọc bởi một đài (calyx) – sợi trục của một sợi hướng tâm tiền đình nguyên phát."
+  },
+  {
+   "id": "s4",
+   "en": "These type 1 calyx hair cells are located more in the central areas of the semicircular canal cristae and near the striola of the utricle and saccule [26, 28].",
+   "vi": "Các tế bào lông type 1 có đài này nằm nhiều hơn ở vùng trung tâm của mào ống bán khuyên và gần striola của soan nang và cầu nang [26, 28]."
+  },
+  {
+   "id": "s5",
+   "en": "Type 2 bouton hair cells are located more in the periphery.",
+   "vi": "Tế bào lông type 2 có cúc tận (bouton) nằm nhiều hơn ở ngoại vi."
+  },
+  {
+   "id": "s6",
+   "en": "The type 1 hair cells primarily synapse on primary vestibular afferents with an irregularly spaced discharge pattern.",
+   "vi": "Tế bào lông type 1 chủ yếu tạo synap với các sợi hướng tâm tiền đình nguyên phát có kiểu phóng điện không đều."
+  },
+  {
+   "id": "s7",
+   "en": "The type 2 hair cells primarily communicate with synapses that have afferents that discharge with a regularly spaced pattern.",
+   "vi": "Tế bào lông type 2 chủ yếu liên lạc qua các synap với sợi hướng tâm phóng điện đều đặn."
+  },
+  {
+   "id": "s8",
+   "en": "Some vestibular afferents synapse on both type 1 and type 2 hair cells and are called dimorphic afferents.",
+   "vi": "Một số sợi hướng tâm tiền đình tạo synap với cả tế bào lông type 1 và type 2 và được gọi là sợi hướng tâm lưỡng hình (dimorphic)."
+  },
+  {
+   "id": "s9",
+   "en": "Dimorphic afferents can have either regular or irregular discharge patterns and tend to discharge regularly when in the periphery and irregularly when in the central areas of the crista or near the striola.",
+   "vi": "Sợi hướng tâm lưỡng hình có thể có kiểu phóng điện đều hoặc không đều, có xu hướng phóng điện đều khi ở ngoại vi và không đều khi ở vùng trung tâm của mào hoặc gần striola."
+  },
+  {
+   "id": "s10",
+   "en": "Vestibular afferents with regular and irregular discharge patterns have a range of unique properties that can translate to clinical observations.",
+   "vi": "Các sợi hướng tâm tiền đình có kiểu phóng điện đều và không đều có một loạt đặc tính riêng có thể liên hệ với các quan sát lâm sàng."
+  },
+  {
+   "id": "s11",
+   "en": "Gentamicin, for instance, preferentially affects the type 1 hair cells that are associated with irregularly discharging afferents [60].",
+   "vi": "Chẳng hạn, gentamicin ưu tiên tác động lên tế bào lông type 1, vốn liên kết với các sợi hướng tâm phóng điện không đều [60]."
+  },
+  {
+   "id": "s12",
+   "en": "These afferents are thought to primarily encode information about the timing of head movements, for instance, during complex stimuli such as keeping one’s gaze fixed during walking [47].",
+   "vi": "Các sợi hướng tâm này được cho là chủ yếu mã hóa thông tin về thời điểm cử động đầu, chẳng hạn trong các kích thích phức tạp như giữ ánh nhìn cố định khi đi bộ [47]."
+  },
+  {
+   "id": "s13",
+   "en": "They are also more sensitive to high frequency stimuli and electrical currents.",
+   "vi": "Chúng cũng nhạy hơn với kích thích tần số cao và dòng điện."
+  },
+  {
+   "id": "s14",
+   "en": "These irregular afferents also are preferentially lost with aging [5] or with chronic metabolic conditions like type 2 diabetes mellitus [66].",
+   "vi": "Các sợi hướng tâm không đều này cũng bị mất ưu tiên theo tuổi [5] hoặc trong các bệnh chuyển hóa mạn tính như đái tháo đường type 2 [66]."
+  },
+  {
+   "id": "s15",
+   "en": "On the other hand, regularly firing vestibular afferents (associated with type 2 hair cells) are thought to better encode the fidelity of a head movement signal but are less sensitive to more complex stimuli [77].",
+   "vi": "Mặt khác, các sợi hướng tâm tiền đình phóng điện đều (liên kết với tế bào lông type 2) được cho là mã hóa tốt hơn độ trung thực của tín hiệu cử động đầu nhưng kém nhạy hơn với các kích thích phức tạp [77]."
+  },
+  {
+   "id": "s16",
+   "en": "In the absence of a stimulus, vestibular afferents maintain a baseline neural discharge or firing rate that can be either increased with excitation or decreased during inhibition (Fig. 7.4) [59].",
+   "vi": "Khi không có kích thích, các sợi hướng tâm tiền đình duy trì một mức phóng điện nền, có thể tăng khi bị kích thích hoặc giảm khi bị ức chế (Hình 7.4) [59]."
+  },
+  {
+   "id": "s17",
+   "en": "The system is therefore bidirectional, allowing it to maintain linear responses over a wide range of different frequency stimuli and to eliminate a stimulus threshold.",
+   "vi": "Do đó, hệ thống có tính hai chiều, cho phép duy trì đáp ứng tuyến tính trên một dải rộng các tần số kích thích và loại bỏ ngưỡng kích thích."
+  },
+  {
+   "id": "s18",
+   "en": "Finally, it provides constant input to the vestibular nucleus.",
+   "vi": "Cuối cùng, nó cung cấp đường vào liên tục tới nhân tiền đình."
+  },
+  {
+   "id": "s19",
+   "en": "The brain is continuously comparing the firing rates of each side’s vestibular afferents, with differences interpreted as head movement.",
+   "vi": "Não liên tục so sánh tần số phóng điện của các sợi hướng tâm tiền đình mỗi bên, và sự chênh lệch được diễn giải là cử động đầu."
+  },
+  {
+   "id": "s20",
+   "en": "When the vestibular nuclei identify an asymmetry in firing rate between the two sides, the brain interprets this difference as a head rotation toward the side with increased firing rate.",
+   "vi": "Khi các nhân tiền đình nhận ra sự bất đối xứng tần số phóng điện giữa hai bên, não diễn giải sự chênh lệch này là đầu xoay về phía bên có tần số phóng điện cao hơn."
+  },
+  {
+   "id": "s21",
+   "en": "For prolonged asymmetries, such as during an attack of Menière’s disease or vestibular neuritis, nystagmus is generated that persists until either the brain adapts to the new asymmetry or the stimulus resolves.",
+   "vi": "Với các bất đối xứng kéo dài, như trong cơn bệnh Ménière hay viêm thần kinh tiền đình, sẽ xuất hiện rung giật nhãn cầu kéo dài cho đến khi não thích nghi với sự bất đối xứng mới hoặc kích thích hết."
+  },
+  {
+   "id": "s22",
+   "en": "Vertigo or the sense of rotation also occurs but adapts separately from the activity in the vestibular nucleus.",
+   "vi": "Chóng mặt quay hay cảm giác xoay cũng xảy ra nhưng thích nghi riêng rẽ với hoạt động ở nhân tiền đình."
+  },
+  {
+   "id": "s23",
+   "en": "The vestibular system contains efferent nerve fibers that originate in the brainstem and project bilaterally to synapse on any of the vestibular end organs.",
+   "vi": "Hệ tiền đình có các sợi thần kinh ly tâm xuất phát từ thân não và chiếu hai bên để tạo synap tại bất kỳ cơ quan tận tiền đình nào."
+  },
+  {
+   "id": "s24",
+   "en": "There are several hypotheses of the functional role of efferents, but generally their function in human vestibular physiology is unknown.",
+   "vi": "Có một số giả thuyết về vai trò chức năng của sợi ly tâm, nhưng nhìn chung chức năng của chúng trong sinh lý tiền đình ở người chưa được biết."
+  },
+  {
+   "id": "s25",
+   "en": "Vestibular Physiology",
+   "vi": "Sinh lý tiền đình"
+  },
+  {
+   "id": "s26",
+   "en": "The semicircular canals detect head angular (rotational) acceleration and the otoconial end organs detect head linear acceleration (translation) as well as head tilt.",
+   "vi": "Ống bán khuyên phát hiện gia tốc góc (xoay) của đầu, còn các cơ quan tận sỏi tai phát hiện gia tốc thẳng (tịnh tiến) của đầu cũng như nghiêng đầu."
+  },
+  {
+   "id": "s27",
+   "en": "Semicircular Canal Physiology",
+   "vi": "Sinh lý ống bán khuyên"
+  },
+  {
+   "id": "s28",
+   "en": "Early vestibular physiologists identified the function of the semicircular canals first in pigeons.",
+   "vi": "Các nhà sinh lý tiền đình thời kỳ đầu đã xác định chức năng của ống bán khuyên trước tiên trên chim bồ câu."
+  },
+  {
+   "id": "s29",
+   "en": "By studying the effects of individual canal stimulation on head movements, J.R.",
+   "vi": "Bằng cách nghiên cứu tác động của kích thích từng ống lên cử động đầu, J.R."
+  },
+  {
+   "id": "s30",
+   "en": "Ewald discovered fundamental concepts in vestibular physiology upon which we continue to rely [24].",
+   "vi": "Ewald đã khám phá những khái niệm cơ bản của sinh lý tiền đình mà chúng ta vẫn dựa vào đến nay [24]."
+  },
+  {
+   "id": "s31",
+   "en": "One of his observations was that each semicircular canal has a preferential direction of stimulation.",
+   "vi": "Một trong các quan sát của ông là mỗi ống bán khuyên có một hướng kích thích ưu tiên."
+  },
+  {
+   "id": "s32",
+   "en": "The hair cells of semicircular canal cristae are arranged in a consistent pattern, such that deflection of the cupula either excites or inhibits all hair cells of the crista of that canal.",
+   "vi": "Tế bào lông ở mào ống bán khuyên xếp theo một kiểu nhất quán, sao cho sự lệch của vòm hoặc kích thích hoặc ức chế toàn bộ tế bào lông của mào ống đó."
+  },
+  {
+   "id": "s33",
+   "en": "This creates polarization vectors for each semicircular canal (Fig. 7.7a).",
+   "vi": "Điều này tạo ra các véc-tơ phân cực cho mỗi ống bán khuyên (Hình 7.7a)."
+  },
+  {
+   "id": "s34",
+   "en": "For the lateral semicircular canals, for instance, the stereocilia are arranged such that the kinocilium is closest to the vestibule, so that displacement of the cupula <i>toward</i> the vestibule (ampullopetal flow) excites the lateral semicircular canals.",
+   "vi": "Chẳng hạn, ở ống bán khuyên ngoài, lông lập thể xếp sao cho lông động gần tiền đình nhất, vì vậy dịch chuyển của vòm <i>về phía</i> tiền đình (dòng hướng về bóng – ampullopetal) kích thích ống bán khuyên ngoài."
+  },
+  {
+   "id": "s35",
+   "en": "The opposite is true for the vertical canals (superior and posterior semicircular canals).",
+   "vi": "Điều ngược lại đúng với các ống đứng (ống bán khuyên trên và sau)."
+  },
+  {
+   "id": "s36",
+   "en": "For the vertical canals displacement of the cupula <i>away</i> from the vestibule (ampullofugal flow) is excitatory.",
+   "vi": "Với các ống đứng, dịch chuyển của vòm <i>ra xa</i> tiền đình (dòng rời bóng – ampullofugal) là kích thích."
+  },
+  {
+   "id": "s37",
+   "en": "While this arrangement may seem counterintuitive, it allows for a simple rule: head rotation in the plane of each semicircular canal and toward that side is maximally excitatory to that semicircular canal.",
+   "vi": "Dù sự sắp xếp này có vẻ trái trực giác, nó cho phép một quy tắc đơn giản: xoay đầu trong mặt phẳng của mỗi ống bán khuyên và về phía bên đó kích thích tối đa ống bán khuyên đó."
+  },
+  {
+   "id": "s38",
+   "en": "To further understand how semicircular canals are preferentially excited by a head rotation in that plane and toward that side, it is helpful to consider what occurs in the cupula during a head rotation.",
+   "vi": "Để hiểu rõ hơn vì sao ống bán khuyên được kích thích ưu tiên khi xoay đầu trong mặt phẳng đó và về phía bên đó, nên xem xét điều gì xảy ra ở vòm khi xoay đầu."
+  },
+  {
+   "id": "s39",
+   "en": "As the head turns or rotates, both the labyrinth and head rotate in the same direction in a spacefixed reference frame (i.e., when looking at the head from above, both seem to be moving through space (Fig. 7.8).",
+   "vi": "Khi đầu quay hay xoay, cả mê nhĩ và đầu xoay cùng chiều trong hệ quy chiếu cố định theo không gian (tức là khi nhìn đầu từ trên xuống, cả hai dường như chuyển động trong không gian (Hình 7.8)."
+  },
+  {
+   "id": "s40",
+   "en": "<b>Fig. 7.7</b> Force polarization vectors for the cristae and maculae.",
+   "vi": "<b>Hình 7.7</b> Các véc-tơ phân cực lực của mào và vết."
+  },
+  {
+   "id": "s41",
+   "en": "(<b>a</b>) The semicircular canal cristae are polarized in a uniform direction, with forces directed away from the vestibule preferentially stimulating the anterior (superior) and posterior semicircular canals (ampullofugal flow) and those directed toward the vestibule stimulating the lateral semicircular canal (ampullopetal flow).",
+   "vi": "( <b>a</b> ) Mào ống bán khuyên phân cực theo một hướng đồng nhất: lực hướng ra xa tiền đình kích thích ưu tiên ống bán khuyên trước (trên) và sau (dòng rời bóng), còn lực hướng về tiền đình kích thích ống bán khuyên ngoài (dòng hướng về bóng)."
+  },
+  {
+   "id": "s42",
+   "en": "(<b>b</b>) In the utricular macula the kinocilia are directed toward the striola, whereas in the saccule they are directed away from the striola.",
+   "vi": "( <b>b</b> ) Ở vết soan nang, lông động hướng về phía striola, còn ở cầu nang chúng hướng ra xa striola."
+  },
+  {
+   "id": "s43",
+   "en": "(©Bryan Ward.",
+   "vi": "(©Bryan Ward."
+  },
+  {
+   "id": "s44",
+   "en": "Used with permission)",
+   "vi": "Used with permission)"
+  },
+  {
+   "id": "s45",
+   "en": "However, due to viscosity of the endolymph and elasticity of the cupula, there is relatively less movement of the cupula.",
+   "vi": "Tuy nhiên, do độ nhớt của nội dịch và tính đàn hồi của vòm, vòm chuyển động tương đối ít hơn."
+  },
+  {
+   "id": "s46",
+   "en": "From a canal-fixed reference frame (i.e., if one was standing in the cupula), therefore, it appears the cupula is being deflected in the direction opposite the head rotation.",
+   "vi": "Vì vậy, từ hệ quy chiếu cố định theo ống (tức là nếu ta đứng trong vòm), vòm dường như bị lệch theo chiều ngược với chiều xoay đầu."
+  },
+  {
+   "id": "s47",
+   "en": "It is this <i>relative motion</i> of the cupula that the brain uses to determine the direction to which the head is rotating.",
+   "vi": "Chính <i>chuyển động tương đối</i> này của vòm được não sử dụng để xác định chiều đầu đang xoay."
+  },
+  {
+   "id": "s48",
+   "en": "Recall that the semicircular canals are organized as coplanar pairs with the canals of the opposite ear.",
+   "vi": "Nhớ lại rằng các ống bán khuyên được tổ chức thành các cặp đồng phẳng với các ống của tai đối bên."
+  },
+  {
+   "id": "s49",
+   "en": "The left superior (or anterior) semicircular canal is coplanar with the right posterior semicircular canal (LARP plane) and the right superior (or anterior) semicircular canal is coplanar with the left posterior semicircular canal (RALP plane), Fig. 7.2.",
+   "vi": "Ống bán khuyên trên (hay trước) trái đồng phẳng với ống bán khuyên sau phải (mặt phẳng LARP), và ống bán khuyên trên (hay trước) phải đồng phẳng với ống bán khuyên sau trái (mặt phẳng RALP), Hình 7.2."
+  },
+  {
+   "id": "s50",
+   "en": "As a result, any head rotation will excite one side and inhibit the other.",
+   "vi": "Kết quả là mọi cử động xoay đầu sẽ kích thích một bên và ức chế bên kia."
+  },
+  {
+   "id": "s51",
+   "en": "For the lateral semicircular canals, horizontal head rotations toward the side of the canal stimulates that canal, while simultaneously inhibiting the contralateral lateral semicircular canal.",
+   "vi": "Với các ống bán khuyên ngoài, xoay đầu theo chiều ngang về phía bên của ống sẽ kích thích ống đó, đồng thời ức chế ống bán khuyên ngoài đối bên."
+  },
+  {
+   "id": "s52",
+   "en": "The superior canal is excited by head rotations that are downward and to the side in the plane of the canal, and the posterior canal is excited by head rotations that are upward and to the side in the plane of that canal.",
+   "vi": "Ống trên được kích thích bởi xoay đầu xuống dưới và sang bên trong mặt phẳng của ống, và ống sau được kích thích bởi xoay đầu lên trên và sang bên trong mặt phẳng của ống đó."
+  },
+  {
+   "id": "s53",
+   "en": "For each of these head rotations, there is a contralateral canal that is being inhibited during the head rotation.",
+   "vi": "Với mỗi cử động xoay đầu này, có một ống đối bên bị ức chế trong khi xoay đầu."
+  },
+  {
+   "id": "s54",
+   "en": "Another of Ewald’s observations was that excitation provides stronger stimuli to semicircular canals than inhibition.",
+   "vi": "Một quan sát khác của Ewald là kích thích tạo ra tác động lên ống bán khuyên mạnh hơn ức chế."
+  },
+  {
+   "id": "s55",
+   "en": "This asymmetry in sensitivity to excitation and inhibition occurs because of the resting firing rate of vestibular afferents described above.",
+   "vi": "Sự bất đối xứng về độ nhạy giữa kích thích và ức chế này xảy ra do tần số phóng điện nghỉ của sợi hướng tâm tiền đình đã mô tả ở trên."
+  },
+  {
+   "id": "s56",
+   "en": "If we assume that a baseline firing rate for a vestibular nerve afferent at rest is approximately 100 spikes per second [27], this rate can increase to several hundred spikes per second during excitation, but can only decrease to zero during inhibition.",
+   "vi": "Nếu giả định tần số phóng điện nền của một sợi hướng tâm thần kinh tiền đình lúc nghỉ khoảng 100 xung mỗi giây [27], tần số này có thể tăng lên vài trăm xung mỗi giây khi bị kích thích, nhưng khi bị ức chế chỉ có thể giảm về không."
+  },
+  {
+   "id": "s57",
+   "en": "This creates an imbalance such that excitation imparts a greater vestibular stimulus than inhibition.",
+   "vi": "Điều này tạo ra sự mất cân bằng, khiến kích thích tạo ra kích thích tiền đình lớn hơn so với ức chế."
+  },
+  {
+   "id": "s58",
+   "en": "The above principles of semicircular canal physiology are known as Ewald’s laws and can be seen during clinical head impulse testing.",
+   "vi": "Các nguyên lý sinh lý ống bán khuyên nói trên được gọi là các định luật Ewald và có thể thấy được trong nghiệm pháp lắc đầu nhanh (head impulse test) trên lâm sàng."
+  },
+  {
+   "id": "s59",
+   "en": "If a clinician wants to assess the function of a specific semicircular canal, one can ask the patient to keep his gaze fixed on a target (e.g., the examiner’s nose) and then deliver a head impulse (high acceleration, low amplitude head rotation) in the plane of the semicircular canal being tested.",
+   "vi": "Nếu muốn đánh giá chức năng của một ống bán khuyên cụ thể, bác sĩ có thể yêu cầu bệnh nhân giữ ánh nhìn cố định vào một mục tiêu (ví dụ mũi người khám) rồi thực hiện một cú xoay đầu nhanh (gia tốc cao, biên độ nhỏ) trong mặt phẳng của ống bán khuyên cần kiểm tra."
+  },
+  {
+   "id": "s60",
+   "en": "During the head impulse, the firing rate of semicircular canal afferents for the tested canal increase, whereas those of the contralateral side decrease to “inhibitory cutoff” or approximately zero firing rate.",
+   "vi": "Trong cú xoay đầu nhanh, tần số phóng điện của sợi hướng tâm ống bán khuyên được kiểm tra tăng lên, còn của bên đối diện giảm tới “ngưỡng cắt ức chế”, tức tần số phóng điện gần bằng không."
+  },
+  {
+   "id": "s61",
+   "en": "When delivered at the appropriate velocity (at least 200° per second), the clinical head impulse test isolates the function of the semicircular canal in the plane being stimulated with a head rotation.",
+   "vi": "Khi thực hiện ở vận tốc thích hợp (ít nhất 200° mỗi giây), nghiệm pháp lắc đầu nhanh trên lâm sàng tách riêng được chức năng của ống bán khuyên trong mặt phẳng đang được kích thích bằng cú xoay đầu."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "hair-cell",
+   "term": "hair cell",
+   "pos": "noun phrase",
+   "ipa": "/hɛər sɛl/",
+   "meaning_vi": "tế bào lông",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Tế bào cảm giác chuyển dao động cơ học thành tín hiệu điện.",
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "hair cells",
+     "vi_surface": "Tế bào lông"
+    },
+    {
+     "sentence_id": "s3",
+     "surface": "hair cells",
+     "vi_surface": "Tế bào lông"
+    },
+    {
+     "sentence_id": "s4",
+     "surface": "hair cells",
+     "vi_surface": "tế bào lông"
+    }
+   ]
+  },
+  {
+   "id": "afferent",
+   "term": "afferent",
+   "pos": "adjective",
+   "ipa": "/ˈæfərənt/",
+   "meaning_vi": "hướng tâm",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Dẫn tín hiệu từ ngoại vi về trung ương.",
+   "morphology": [
+    {
+     "part": "af-",
+     "type": "prefix",
+     "meaning_vi": "về phía"
+    },
+    {
+     "part": "fer-",
+     "type": "root",
+     "meaning_vi": "mang"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "afferent",
+     "vi_surface": "hướng tâm"
+    },
+    {
+     "sentence_id": "s6",
+     "surface": "afferents",
+     "vi_surface": "hướng tâm"
+    },
+    {
+     "sentence_id": "s7",
+     "surface": "afferents",
+     "vi_surface": "hướng tâm"
+    }
+   ]
+  },
+  {
+   "id": "semicircular-canal",
+   "term": "semicircular canal",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛmiˈsɜːrkjələr kəˈnæl/",
+   "meaning_vi": "ống bán khuyên",
+   "category": "anatomy",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "semi-",
+     "type": "prefix",
+     "meaning_vi": "nửa"
+    },
+    {
+     "part": "circul-",
+     "type": "root",
+     "meaning_vi": "vòng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "semicircular canal",
+     "vi_surface": "ống bán khuyên"
+    },
+    {
+     "sentence_id": "s26",
+     "surface": "semicircular canals",
+     "vi_surface": "Ống bán khuyên"
+    },
+    {
+     "sentence_id": "s27",
+     "surface": "Semicircular Canal",
+     "vi_surface": "ống bán khuyên"
+    }
+   ]
+  },
+  {
+   "id": "crista",
+   "term": "crista",
+   "pos": "noun",
+   "ipa": "/ˈkrɪstə/",
+   "meaning_vi": "mào bóng",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Gờ cảm giác trong bóng ống bán khuyên.",
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "cristae",
+     "vi_surface": "mào"
+    },
+    {
+     "sentence_id": "s9",
+     "surface": "crista",
+     "vi_surface": "mào"
+    },
+    {
+     "sentence_id": "s32",
+     "surface": "cristae",
+     "vi_surface": "mào"
+    }
+   ]
+  },
+  {
+   "id": "saccule",
+   "term": "saccule",
+   "pos": "noun",
+   "ipa": "/ˈsækjuːl/",
+   "meaning_vi": "cầu nang",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "sacc-",
+     "type": "root",
+     "meaning_vi": "túi"
+    },
+    {
+     "part": "-ule",
+     "type": "suffix",
+     "meaning_vi": "nhỏ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "saccule",
+     "vi_surface": "cầu nang"
+    },
+    {
+     "sentence_id": "s42",
+     "surface": "saccule",
+     "vi_surface": "cầu nang"
+    }
+   ]
+  },
+  {
+   "id": "utricle",
+   "term": "utricle",
+   "pos": "noun",
+   "ipa": "/ˈjuːtrɪkəl/",
+   "meaning_vi": "soan nang",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "utricle",
+     "vi_surface": "soan nang"
+    }
+   ]
+  },
+  {
+   "id": "gentamicin",
+   "term": "gentamicin",
+   "pos": "noun",
+   "ipa": "/ˌdʒɛntəˈmaɪsɪn/",
+   "meaning_vi": "gentamicin",
+   "category": "drug",
+   "level": 2,
+   "definition_vi": "Kháng sinh nhóm aminoglycosid; tiêm hòm nhĩ để phá tiền đình trong bệnh Ménière.",
+   "occurrences": [
+    {
+     "sentence_id": "s11",
+     "surface": "Gentamicin",
+     "vi_surface": "gentamicin"
+    }
+   ]
+  },
+  {
+   "id": "nystagmus",
+   "term": "nystagmus",
+   "pos": "noun",
+   "ipa": "/nɪˈstæɡməs/",
+   "meaning_vi": "rung giật nhãn cầu",
+   "category": "sign",
+   "level": 1,
+   "definition_vi": "Cử động mắt nhịp nhàng, không tự chủ.",
+   "occurrences": [
+    {
+     "sentence_id": "s21",
+     "surface": "nystagmus",
+     "vi_surface": "rung giật nhãn cầu"
+    }
+   ]
+  },
+  {
+   "id": "vertigo",
+   "term": "vertigo",
+   "pos": "noun",
+   "ipa": "/ˈvɜːrtɪɡoʊ/",
+   "meaning_vi": "chóng mặt",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s22",
+     "surface": "Vertigo",
+     "vi_surface": "Chóng mặt"
+    }
+   ]
+  },
+  {
+   "id": "efferent",
+   "term": "efferent",
+   "pos": "adjective",
+   "ipa": "/ˈɛfərənt/",
+   "meaning_vi": "ly tâm",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Dẫn tín hiệu từ trung ương ra ngoại vi.",
+   "morphology": [
+    {
+     "part": "ef-",
+     "type": "prefix",
+     "meaning_vi": "ra khỏi"
+    },
+    {
+     "part": "fer-",
+     "type": "root",
+     "meaning_vi": "mang"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s23",
+     "surface": "efferent",
+     "vi_surface": "ly tâm"
+    },
+    {
+     "sentence_id": "s24",
+     "surface": "efferents",
+     "vi_surface": "ly tâm"
+    }
+   ]
+  },
+  {
+   "id": "cupula",
+   "term": "cupula",
+   "pos": "noun",
+   "ipa": "/ˈkjuːpjʊlə/",
+   "meaning_vi": "vòm",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Khối gel trên mào bóng, bị nội dịch đẩy lệch khi quay đầu.",
+   "occurrences": [
+    {
+     "sentence_id": "s32",
+     "surface": "cupula",
+     "vi_surface": "vòm"
+    },
+    {
+     "sentence_id": "s34",
+     "surface": "cupula",
+     "vi_surface": "vòm"
+    },
+    {
+     "sentence_id": "s36",
+     "surface": "cupula",
+     "vi_surface": "vòm"
+    }
+   ]
+  },
+  {
+   "id": "vestibule",
+   "term": "vestibule",
+   "pos": "noun",
+   "ipa": "/ˈvɛstɪbjuːl/",
+   "meaning_vi": "tiền đình",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s34",
+     "surface": "vestibule",
+     "vi_surface": "tiền đình"
+    },
+    {
+     "sentence_id": "s36",
+     "surface": "vestibule",
+     "vi_surface": "tiền đình"
+    },
+    {
+     "sentence_id": "s41",
+     "surface": "vestibule",
+     "vi_surface": "tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "ampullopetal",
+   "term": "ampullopetal",
+   "pos": "adjective",
+   "ipa": "/ˌæmpəˈlɒpɪtəl/",
+   "meaning_vi": "hướng về bóng",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Dòng nội dịch chảy về phía bóng.",
+   "morphology": [
+    {
+     "part": "ampull-",
+     "type": "root",
+     "meaning_vi": "bóng"
+    },
+    {
+     "part": "-petal",
+     "type": "suffix",
+     "meaning_vi": "hướng về"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s34",
+     "surface": "ampullopetal",
+     "vi_surface": "hướng về bóng"
+    },
+    {
+     "sentence_id": "s41",
+     "surface": "ampullopetal",
+     "vi_surface": "hướng về bóng"
+    }
+   ]
+  },
+  {
+   "id": "kinocilium",
+   "term": "kinocilium",
+   "pos": "noun",
+   "ipa": "/ˌkaɪnoʊˈsɪliəm/",
+   "meaning_vi": "lông động",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Lông thật duy nhất ở tế bào lông tiền đình.",
+   "morphology": [
+    {
+     "part": "kino-",
+     "type": "prefix",
+     "meaning_vi": "chuyển động"
+    },
+    {
+     "part": "cilium",
+     "type": "root",
+     "meaning_vi": "lông"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s34",
+     "surface": "kinocilium",
+     "vi_surface": "lông động"
+    },
+    {
+     "sentence_id": "s42",
+     "surface": "kinocilia",
+     "vi_surface": "lông động"
+    }
+   ]
+  },
+  {
+   "id": "stereocilia",
+   "term": "stereocilia",
+   "pos": "noun",
+   "ipa": "/ˌstɛrioʊˈsɪliə/",
+   "meaning_vi": "lông lập thể",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Bó lông cứng trên đỉnh tế bào lông.",
+   "morphology": [
+    {
+     "part": "stereo-",
+     "type": "prefix",
+     "meaning_vi": "khối"
+    },
+    {
+     "part": "cilia",
+     "type": "root",
+     "meaning_vi": "lông"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s34",
+     "surface": "stereocilia",
+     "vi_surface": "lông lập thể"
+    }
+   ]
+  },
+  {
+   "id": "ampullofugal",
+   "term": "ampullofugal",
+   "pos": "adjective",
+   "ipa": "/ˌæmpəˈlɒfjʊɡəl/",
+   "meaning_vi": "rời bóng",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Dòng nội dịch chảy ra xa bóng.",
+   "morphology": [
+    {
+     "part": "ampull-",
+     "type": "root",
+     "meaning_vi": "bóng"
+    },
+    {
+     "part": "-fugal",
+     "type": "suffix",
+     "meaning_vi": "rời xa"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s36",
+     "surface": "ampullofugal",
+     "vi_surface": "rời bóng"
+    },
+    {
+     "sentence_id": "s41",
+     "surface": "ampullofugal",
+     "vi_surface": "rời bóng"
+    }
+   ]
+  },
+  {
+   "id": "labyrinth",
+   "term": "labyrinth",
+   "pos": "noun",
+   "ipa": "/ˈlæbərɪnθ/",
+   "meaning_vi": "mê nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Tai trong, gồm ốc tai và hệ tiền đình.",
+   "occurrences": [
+    {
+     "sentence_id": "s39",
+     "surface": "labyrinth",
+     "vi_surface": "mê nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "macula",
+   "term": "macula",
+   "pos": "noun",
+   "ipa": "/ˈmækjʊlə/",
+   "meaning_vi": "vết",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Biểu mô cảm giác của soan nang và cầu nang, cảm nhận gia tốc thẳng.",
+   "occurrences": [
+    {
+     "sentence_id": "s40",
+     "surface": "maculae",
+     "vi_surface": "vết"
+    },
+    {
+     "sentence_id": "s42",
+     "surface": "macula",
+     "vi_surface": "vết"
+    }
+   ]
+  },
+  {
+   "id": "endolymph",
+   "term": "endolymph",
+   "pos": "noun",
+   "ipa": "/ˈɛndoʊlɪmf/",
+   "meaning_vi": "nội dịch",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Dịch giàu kali trong mê nhĩ màng.",
+   "morphology": [
+    {
+     "part": "endo-",
+     "type": "prefix",
+     "meaning_vi": "trong"
+    },
+    {
+     "part": "lymph",
+     "type": "root",
+     "meaning_vi": "dịch"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s45",
+     "surface": "endolymph",
+     "vi_surface": "nội dịch"
+    }
+   ]
+  },
+  {
+   "id": "imbalance",
+   "term": "imbalance",
+   "pos": "noun",
+   "ipa": "/ɪmˈbæləns/",
+   "meaning_vi": "mất thăng bằng",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Khó giữ tư thế, dễ ngã.",
+   "morphology": [
+    {
+     "part": "im-",
+     "type": "prefix",
+     "meaning_vi": "không"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s57",
+     "surface": "imbalance"
+    }
+   ]
+  },
+  {
+   "id": "head-impulse-test",
+   "term": "head impulse test",
+   "pos": "noun phrase",
+   "ipa": "/hɛd ˈɪmpʌls tɛst/",
+   "meaning_vi": "nghiệm pháp lắc đầu nhanh",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Xoay đầu nhanh để phát hiện saccade hồi định thị do giảm phản xạ tiền đình – mắt.",
+   "abbreviation": "HIT",
+   "occurrences": [
+    {
+     "sentence_id": "s61",
+     "surface": "head impulse test",
+     "vi_surface": "nghiệm pháp lắc đầu nhanh"
+    }
+   ]
+  }
+ ]
+}

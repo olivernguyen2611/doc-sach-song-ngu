@@ -1,0 +1,871 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch07",
+ "lesson_id": "ch07-l07",
+ "title_en": "Evaluating the Dizzy Patient",
+ "title_vi": "Đánh giá bệnh nhân chóng mặt",
+ "specialty": "ent",
+ "source": {
+  "pages": "102-103"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "102"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s9",
+    "s10",
+    "s11",
+    "s12"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s13"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s14"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "page_marker",
+   "page": "103"
+  },
+  {
+   "id": "b9",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s26"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s27",
+    "s28",
+    "s29",
+    "s30"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s31"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s43"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s44",
+    "s45",
+    "s46",
+    "s47",
+    "s48",
+    "s49",
+    "s50"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s51",
+    "s52",
+    "s53",
+    "s54",
+    "s55",
+    "s56",
+    "s57"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Evaluating the Dizzy Patient",
+   "vi": "Đánh giá bệnh nhân chóng mặt"
+  },
+  {
+   "id": "s2",
+   "en": "Detailed descriptions of the workup and management of specific vestibular disorders will be discussed in later chapters.",
+   "vi": "Mô tả chi tiết về thăm khám và xử trí từng rối loạn tiền đình cụ thể sẽ được trình bày ở các chương sau."
+  },
+  {
+   "id": "s3",
+   "en": "A general approach to the dizzy patient using the fundamentals of vestibular physiology, however, will help distinguish among the various vestibular conditions.",
+   "vi": "Tuy nhiên, một cách tiếp cận chung với bệnh nhân chóng mặt dựa trên nền tảng sinh lý tiền đình sẽ giúp phân biệt các bệnh lý tiền đình khác nhau."
+  },
+  {
+   "id": "s4",
+   "en": "The differential diagnosis for dizziness is broad and can range in severity from benign (e.g., benign paroxysmal positional vertigo, BPPV) to life-threatening (e.g., brainstem ischemia).",
+   "vi": "Chẩn đoán phân biệt chóng mặt rất rộng, mức độ có thể từ lành tính (ví dụ chóng mặt tư thế kịch phát lành tính, BPPV) đến đe dọa tính mạng (ví dụ thiếu máu thân não)."
+  },
+  {
+   "id": "s5",
+   "en": "While asking open-ended questions and requesting that patients describe the first episode of dizziness in greater detail is important, having patients complete a symptombased questionnaire prior to the appointment can facilitate discussion [31].",
+   "vi": "Dù việc đặt câu hỏi mở và yêu cầu bệnh nhân mô tả chi tiết cơn chóng mặt đầu tiên là quan trọng, việc cho bệnh nhân hoàn thành bộ câu hỏi dựa trên triệu chứng trước buổi khám có thể giúp việc trao đổi thuận lợi hơn [31]."
+  },
+  {
+   "id": "s6",
+   "en": "Accumulating evidence supports placing less weight on the patient’s descriptions of dizziness (vertigo, dizziness, or presyncope) and more weight on the timing and triggers of symptoms [68].",
+   "vi": "Ngày càng có nhiều bằng chứng ủng hộ việc ít dựa vào mô tả chóng mặt của bệnh nhân (chóng mặt quay, choáng váng hay tiền ngất) mà dựa nhiều hơn vào diễn biến thời gian và yếu tố khởi phát triệu chứng [68]."
+  },
+  {
+   "id": "s7",
+   "en": "A conceptual framework can narrow the differential diagnosis.",
+   "vi": "Một khung khái niệm có thể thu hẹp chẩn đoán phân biệt."
+  },
+  {
+   "id": "s8",
+   "en": "One approach for the workup of a patient with dizziness using timing and triggers is shown in Fig. 7.14.",
+   "vi": "Một cách tiếp cận thăm khám bệnh nhân chóng mặt dựa trên thời gian và yếu tố khởi phát được trình bày ở Hình 7.14."
+  },
+  {
+   "id": "s9",
+   "en": "<b>Fig. 7.14</b> The “Triage–TITRATE–Test” approach to diagnosing a patient with dizziness and vertigo.",
+   "vi": "<b>Hình 7.14</b> Cách tiếp cận “Phân loại – TITRATE – Xét nghiệm” để chẩn đoán bệnh nhân choáng váng và chóng mặt quay."
+  },
+  {
+   "id": "s10",
+   "en": "The ‘TITRATE’ acronym stands for <i>TI</i> ming, <i>TR</i> iggers, <i>A</i> nd, <i>T</i> argeted <i>E</i> xam.",
+   "vi": "Từ viết tắt “TITRATE” là <i>TI</i> ming (thời gian), <i>TR</i> iggers (yếu tố khởi phát), <i>A</i> nd (và), <i>T</i> argeted <i>E</i> xam (khám có trọng tâm)."
+  },
+  {
+   "id": "s11",
+   "en": "(Figure adapted by Bryan Ward from [68]. ©Bryan Ward.",
+   "vi": "(Figure adapted by Bryan Ward from [68]. ©Bryan Ward."
+  },
+  {
+   "id": "s12",
+   "en": "Used with permission) Vestibular Slow-phases Quick-phases",
+   "vi": "Used with permission) Vestibular Slow-phases Quick-phases"
+  },
+  {
+   "id": "s13",
+   "en": "History",
+   "vi": "Bệnh sử"
+  },
+  {
+   "id": "s14",
+   "en": "Description of the Complaint",
+   "vi": "Mô tả than phiền"
+  },
+  {
+   "id": "s15",
+   "en": "Vestibular sensation goes unnoticed until the normal function of the vestibular system is disturbed.",
+   "vi": "Cảm giác tiền đình không được để ý cho đến khi chức năng bình thường của hệ tiền đình bị rối loạn."
+  },
+  {
+   "id": "s16",
+   "en": "This unfamiliarity is likely why patients often are unsure how best to describe their symptoms of abnormal vestibular perception.",
+   "vi": "Sự xa lạ này có lẽ là lý do bệnh nhân thường không chắc cách mô tả tốt nhất các triệu chứng tri giác tiền đình bất thường của họ."
+  },
+  {
+   "id": "s17",
+   "en": "Patients may report a general sense of dizziness, which could mean a sensation of spinning, rocking, lightheadedness, or visual distortion, among other perceptions.",
+   "vi": "Bệnh nhân có thể kể một cảm giác chóng mặt chung chung, có thể là cảm giác quay, đung đưa, choáng váng hay biến dạng thị giác, cùng các cảm nhận khác."
+  },
+  {
+   "id": "s18",
+   "en": "Vertigo means an illusory sense of self-motion when no movement is occurring.",
+   "vi": "Chóng mặt quay (vertigo) là cảm giác ảo về chuyển động của bản thân khi không có chuyển động nào."
+  },
+  {
+   "id": "s19",
+   "en": "This definition includes spinning, but also rocking, tilting, swaying, or sliding [10].",
+   "vi": "Định nghĩa này bao gồm cảm giác quay, nhưng cả đung đưa, nghiêng, lắc lư hay trượt [10]."
+  },
+  {
+   "id": "s20",
+   "en": "Spinning vertigo can indicate involvement of the semicircular canals or their central projections and resolves over time as rebalancing occurs within the vestibular nuclei [38].",
+   "vi": "Chóng mặt quay kiểu xoay tròn có thể gợi ý tổn thương ống bán khuyên hoặc các đường chiếu trung ương của chúng và hết dần theo thời gian khi các nhân tiền đình tái cân bằng [38]."
+  },
+  {
+   "id": "s21",
+   "en": "Other symptoms such as tilting or rocking or drop attacks (sudden loss of postural tone) suggest a disorder of the otoconial organs or their central projections.",
+   "vi": "Các triệu chứng khác như cảm giác nghiêng, đung đưa hay cơn ngã đột ngột (mất trương lực tư thế đột ngột) gợi ý rối loạn cơ quan sỏi tai hoặc các đường chiếu trung ương của chúng."
+  },
+  {
+   "id": "s22",
+   "en": "More general sensations of disequilibrium or fear of falling can have vestibular causes, but also problems with proprioception or musculoskeletal weakness.",
+   "vi": "Các cảm giác chung hơn như mất thăng bằng hay sợ ngã có thể do nguyên nhân tiền đình, nhưng cũng do rối loạn cảm giác bản thể hoặc yếu cơ – xương."
+  },
+  {
+   "id": "s23",
+   "en": "Presyncope may occur with anxiety, cardiovascular disease, or autonomic dysfunction.",
+   "vi": "Tiền ngất có thể xảy ra trong lo âu, bệnh tim mạch hoặc rối loạn chức năng tự chủ."
+  },
+  {
+   "id": "s24",
+   "en": "As mentioned above, qualitative descriptions do not often correlate well to a diagnosis [68].",
+   "vi": "Như đã đề cập, mô tả định tính thường không tương quan tốt với chẩn đoán [68]."
+  },
+  {
+   "id": "s25",
+   "en": "Syncope or loss of consciousness, however, should prompt a workup for cardiovascular causes or seizures.",
+   "vi": "Tuy nhiên, ngất hay mất ý thức cần được thăm khám tìm nguyên nhân tim mạch hoặc co giật."
+  },
+  {
+   "id": "s26",
+   "en": "Timing of the Initial Episode",
+   "vi": "Thời gian của cơn đầu tiên"
+  },
+  {
+   "id": "s27",
+   "en": "Descriptions of events around the time of the first episode may suggest contributing factors, for instance, onset of symptoms around a motor vehicle accident or head trauma (temporal bone fracture or traumatic brain injury), stapes surgery (perilymph fistula or misplaced prosthesis), or hospital infection (ototoxicity).",
+   "vi": "Mô tả các sự kiện quanh thời điểm cơn đầu tiên có thể gợi ý yếu tố góp phần, ví dụ khởi phát triệu chứng quanh một tai nạn giao thông hay chấn thương đầu (vỡ xương thái dương hoặc chấn thương sọ não), phẫu thuật xương bàn đạp (rò ngoại dịch hoặc trụ dẫn đặt sai vị trí), hay nhiễm trùng bệnh viện (nhiễm độc tai)."
+  },
+  {
+   "id": "s28",
+   "en": "The duration of symptoms during an episode is critical for obtaining a history from a patient with dizziness.",
+   "vi": "Thời gian kéo dài triệu chứng trong một cơn là yếu tố then chốt khi khai thác bệnh sử bệnh nhân chóng mặt."
+  },
+  {
+   "id": "s29",
+   "en": "In some conditions like benign paroxysmal positional vertigo is short-lasting (typically less than 1 min), whereas others like an episode of Menière’s disease or vestibular neuritis last hours.",
+   "vi": "Một số bệnh như chóng mặt tư thế kịch phát lành tính có cơn ngắn (thường dưới 1 phút), trong khi những bệnh khác như cơn Ménière hay viêm thần kinh tiền đình kéo dài nhiều giờ."
+  },
+  {
+   "id": "s30",
+   "en": "Episodes of vestibular migraine can last minutes to days, while in other conditions like bilateral vestibulopathy symptoms are chronic rather than episodic.",
+   "vi": "Cơn migraine tiền đình có thể kéo dài từ vài phút đến vài ngày, còn ở các bệnh khác như bệnh lý tiền đình hai bên, triệu chứng mạn tính chứ không thành cơn."
+  },
+  {
+   "id": "s31",
+   "en": "Precipitating Factors",
+   "vi": "Yếu tố khởi phát"
+  },
+  {
+   "id": "s32",
+   "en": "Vertigo can occur spontaneously, but oftentimes is triggered or temporally associated with a preceding event.",
+   "vi": "Chóng mặt có thể xảy ra tự phát, nhưng thường được khởi phát hoặc liên quan về thời gian với một sự kiện trước đó."
+  },
+  {
+   "id": "s33",
+   "en": "Ask patients to identify any repetitive or reproducible triggers.",
+   "vi": "Hãy yêu cầu bệnh nhân xác định mọi yếu tố khởi phát lặp lại hoặc tái tạo được."
+  },
+  {
+   "id": "s34",
+   "en": "Orthostatic dizziness occurs after arising from a supine or sitting position and may indicate orthostatic hypotension or postural orthostatic tachycardia syndrome (POTS).",
+   "vi": "Chóng mặt tư thế đứng xảy ra sau khi đứng dậy từ tư thế nằm ngửa hoặc ngồi và có thể gợi ý hạ huyết áp tư thế đứng hoặc hội chứng nhịp nhanh tư thế đứng (POTS)."
+  },
+  {
+   "id": "s35",
+   "en": "Other triggers can include head positions (i.e., after achieving a head position), head movements (i.e., time-locked to the head movement), or movements in the visual scene.",
+   "vi": "Các yếu tố khởi phát khác có thể gồm tư thế đầu (tức là sau khi đầu đạt một tư thế), cử động đầu (tức là gắn về thời gian với cử động đầu), hoặc chuyển động của cảnh vật."
+  },
+  {
+   "id": "s36",
+   "en": "Some visual scene movements can induce a sense of self-motion in people without vestibular disorders called <i>vection</i>.",
+   "vi": "Một số chuyển động của cảnh vật có thể gây cảm giác tự chuyển động ở người không có rối loạn tiền đình, gọi là <i>vection</i> (ảo giác chuyển động do thị giác)."
+  },
+  {
+   "id": "s37",
+   "en": "A common example is the illusory backward movement one can experience, for instance, when sitting on a stopped train and seeing out of one’s peripheral vision a neighboring train beginning to move forward.",
+   "vi": "Ví dụ thường gặp là cảm giác ảo chuyển động lùi mà ta có thể trải nghiệm khi ngồi trên một đoàn tàu đang dừng và thấy qua thị giác ngoại vi một đoàn tàu bên cạnh bắt đầu chạy về phía trước."
+  },
+  {
+   "id": "s38",
+   "en": "Sounds or changes in pressure as in a Valsalva maneuver can also induce vertigo in some patients.",
+   "vi": "Âm thanh hoặc thay đổi áp suất như trong nghiệm pháp Valsalva cũng có thể gây chóng mặt ở một số bệnh nhân."
+  },
+  {
+   "id": "s39",
+   "en": "Sounds that induce vertigo in association with nystagmus is called Tullio phenomenon and pressure applied to the external ear canal that induces vertigo and nystagmus is called Hennebert sign.",
+   "vi": "Âm thanh gây chóng mặt kèm rung giật nhãn cầu gọi là hiện tượng Tullio, và áp lực đặt vào ống tai ngoài gây chóng mặt và rung giật nhãn cầu gọi là dấu hiệu Hennebert."
+  },
+  {
+   "id": "s40",
+   "en": "Both findings should prompt clinicians to consider a third mobile window syndrome like superior semicircular canal dehiscence syndrome.",
+   "vi": "Cả hai dấu hiệu nên khiến bác sĩ nghĩ đến hội chứng cửa sổ di động thứ ba như hội chứng hở ống bán khuyên trên."
+  },
+  {
+   "id": "s41",
+   "en": "Sometimes chemical triggers such as certain foods or beverages (e.g., sharp cheeses, red wine, etc.), medications, weather, or hormonal changes can lead a clinician to consider a diagnosis of vestibular migraine.",
+   "vi": "Đôi khi các yếu tố khởi phát hóa học như một số thức ăn hoặc đồ uống (ví dụ phô mai lâu năm, rượu vang đỏ, v.v.), thuốc, thời tiết hoặc thay đổi nội tiết có thể khiến bác sĩ nghĩ đến chẩn đoán migraine tiền đình."
+  },
+  {
+   "id": "s42",
+   "en": "Other rarer precipitating factors include prolonged passive motion like on a cruise ship (mal de débarquement), heights, exercise, or deep-sea diving.",
+   "vi": "Các yếu tố khởi phát hiếm hơn gồm chuyển động thụ động kéo dài như trên tàu du lịch (mal de débarquement – hội chứng say đất liền), độ cao, gắng sức hoặc lặn sâu."
+  },
+  {
+   "id": "s43",
+   "en": "Associated Symptoms",
+   "vi": "Triệu chứng kèm theo"
+  },
+  {
+   "id": "s44",
+   "en": "Visual symptoms, particularly during head movements, can be associated with vestibular disorders.",
+   "vi": "Triệu chứng thị giác, nhất là khi cử động đầu, có thể liên quan đến rối loạn tiền đình."
+  },
+  {
+   "id": "s45",
+   "en": "Oscillopsia is a false sense that the world is oscillating.",
+   "vi": "Dao động thị giác là cảm giác sai rằng thế giới đang dao động."
+  },
+  {
+   "id": "s46",
+   "en": "Patients describe that when moving the head, the world appears to bob or shake.",
+   "vi": "Bệnh nhân mô tả khi cử động đầu, thế giới như nhấp nhô hay rung lắc."
+  },
+  {
+   "id": "s47",
+   "en": "With bilateral vestibulopathy (e.g., after systemic gentamicin or streptomycin ototoxicity), the VOR cannot compensate for head movements and the patient is unable to maintain fixation on a target during even minor head movements.",
+   "vi": "Với bệnh lý tiền đình hai bên (ví dụ sau nhiễm độc tai do gentamicin hoặc streptomycin toàn thân), VOR không thể bù cho cử động đầu và bệnh nhân không giữ được ánh nhìn cố định vào mục tiêu ngay cả khi cử động đầu nhẹ."
+  },
+  {
+   "id": "s48",
+   "en": "This greatly impairs one’s ability to read during walking or driving and should tip off the clinician to search for peripheral vestibular impairment.",
+   "vi": "Điều này làm suy giảm nhiều khả năng đọc khi đi bộ hay lái xe và nên gợi ý bác sĩ tìm suy giảm tiền đình ngoại biên."
+  },
+  {
+   "id": "s49",
+   "en": "If patients describe “visual lag” after a head movement, there may be a deficit in part of the labyrinth.",
+   "vi": "Nếu bệnh nhân mô tả “trễ hình” sau cử động đầu, có thể có thiếu hụt ở một phần mê nhĩ."
+  },
+  {
+   "id": "s50",
+   "en": "For example, when a patient with a plugged semicircular canal performs a fast head movement in the plane of that canal, the VOR can fail to keep the eyes on target for fast head movements in that plane and toward the plugged side.",
+   "vi": "Ví dụ, khi một bệnh nhân đã bị bít một ống bán khuyên thực hiện cử động đầu nhanh trong mặt phẳng của ống đó, VOR có thể không giữ được mắt vào mục tiêu khi cử động đầu nhanh trong mặt phẳng đó và về phía bên đã bít."
+  },
+  {
+   "id": "s51",
+   "en": "The presence of aural fullness and changes in hearing or tinnitus around the time of vertigo is part of the diagnosis of Menière’s disease [58].",
+   "vi": "Sự hiện diện của cảm giác đầy tai và thay đổi sức nghe hoặc ù tai quanh thời điểm chóng mặt là một phần của chẩn đoán bệnh Ménière [58]."
+  },
+  {
+   "id": "s52",
+   "en": "Sweating, palpitations, and dyspnea can be associated with panic attacks.",
+   "vi": "Vã mồ hôi, hồi hộp và khó thở có thể liên quan đến cơn hoảng sợ."
+  },
+  {
+   "id": "s53",
+   "en": "Some central causes of vertigo are associated with a number of other neurologic findings.",
+   "vi": "Một số nguyên nhân trung ương của chóng mặt đi kèm nhiều dấu hiệu thần kinh khác."
+  },
+  {
+   "id": "s54",
+   "en": "Headaches or visual changes are often associated with vestibular migraine.",
+   "vi": "Đau đầu hoặc thay đổi thị giác thường liên quan đến migraine tiền đình."
+  },
+  {
+   "id": "s55",
+   "en": "Vertebrobasilar insufficiency can cause associated dysarthria, paresthesia, or diplopia.",
+   "vi": "Thiểu năng động mạch sống – nền có thể gây kèm theo nói khó, dị cảm hoặc nhìn đôi."
+  },
+  {
+   "id": "s56",
+   "en": "Facial numbness or weakness, ataxia, dysphagia, or hoarseness, in association with dizziness or vertigo can indicate a cerebellopontine angle tumor, or if occurring together and acutely, could represent ischemia of the lateral medulla (Wallenberg syndrome).",
+   "vi": "Tê hoặc yếu mặt, thất điều, nuốt khó hoặc khàn tiếng kèm choáng váng hay chóng mặt có thể gợi ý u góc cầu tiểu não, hoặc nếu xảy ra cùng lúc và cấp tính, có thể là thiếu máu hành não bên (hội chứng Wallenberg)."
+  },
+  {
+   "id": "s57",
+   "en": "Changes in vision associated with oscillopsia and imbalance could reflect Cogan’s syndrome.",
+   "vi": "Thay đổi thị lực kèm dao động thị giác và mất thăng bằng có thể phản ánh hội chứng Cogan."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "vertigo",
+   "term": "vertigo",
+   "pos": "noun",
+   "ipa": "/ˈvɜːrtɪɡoʊ/",
+   "meaning_vi": "chóng mặt",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "vertigo",
+     "vi_surface": "chóng mặt"
+    },
+    {
+     "sentence_id": "s6",
+     "surface": "vertigo",
+     "vi_surface": "chóng mặt"
+    },
+    {
+     "sentence_id": "s9",
+     "surface": "vertigo",
+     "vi_surface": "chóng mặt"
+    }
+   ]
+  },
+  {
+   "id": "dizziness",
+   "term": "dizziness",
+   "pos": "noun",
+   "ipa": "/ˈdɪzinəs/",
+   "meaning_vi": "chóng mặt",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Cảm giác mất thăng bằng hoặc choáng váng.",
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "dizziness",
+     "vi_surface": "chóng mặt"
+    },
+    {
+     "sentence_id": "s5",
+     "surface": "dizziness",
+     "vi_surface": "chóng mặt"
+    },
+    {
+     "sentence_id": "s6",
+     "surface": "dizziness",
+     "vi_surface": "chóng mặt"
+    }
+   ]
+  },
+  {
+   "id": "semicircular-canal",
+   "term": "semicircular canal",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛmiˈsɜːrkjələr kəˈnæl/",
+   "meaning_vi": "ống bán khuyên",
+   "category": "anatomy",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "semi-",
+     "type": "prefix",
+     "meaning_vi": "nửa"
+    },
+    {
+     "part": "circul-",
+     "type": "root",
+     "meaning_vi": "vòng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s20",
+     "surface": "semicircular canals",
+     "vi_surface": "ống bán khuyên"
+    },
+    {
+     "sentence_id": "s40",
+     "surface": "semicircular canal",
+     "vi_surface": "ống bán khuyên"
+    },
+    {
+     "sentence_id": "s50",
+     "surface": "semicircular canal",
+     "vi_surface": "ống bán khuyên"
+    }
+   ]
+  },
+  {
+   "id": "ototoxicity",
+   "term": "ototoxicity",
+   "pos": "noun",
+   "ipa": "/ˌoʊtoʊtɒkˈsɪsɪti/",
+   "meaning_vi": "độc tính trên tai",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Tổn thương tai trong do thuốc hoặc hóa chất.",
+   "morphology": [
+    {
+     "part": "oto-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "toxic-",
+     "type": "root",
+     "meaning_vi": "độc"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "ototoxicity"
+    },
+    {
+     "sentence_id": "s47",
+     "surface": "ototoxicity"
+    }
+   ]
+  },
+  {
+   "id": "temporal-bone",
+   "term": "temporal bone",
+   "pos": "noun phrase",
+   "ipa": "/ˈtɛmpərəl boʊn/",
+   "meaning_vi": "xương thái dương",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Xương ở hai bên nền sọ, chứa tai giữa và tai trong.",
+   "morphology": [
+    {
+     "part": "tempor-",
+     "type": "root",
+     "meaning_vi": "thái dương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    }
+   ]
+  },
+  {
+   "id": "fistula",
+   "term": "fistula",
+   "pos": "noun",
+   "ipa": "/ˈfɪstʃələ/",
+   "meaning_vi": "lỗ rò",
+   "category": "sign",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "fistula"
+    }
+   ]
+  },
+  {
+   "id": "stapes",
+   "term": "stapes",
+   "pos": "noun",
+   "ipa": "/ˈsteɪpiːz/",
+   "meaning_vi": "xương bàn đạp",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    }
+   ]
+  },
+  {
+   "id": "prosthesis",
+   "term": "prosthesis",
+   "pos": "noun",
+   "ipa": "/prɑːsˈθiːsɪs/",
+   "meaning_vi": "trụ dẫn",
+   "category": "instrument",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "prosthesis",
+     "vi_surface": "trụ dẫn"
+    }
+   ]
+  },
+  {
+   "id": "perilymph",
+   "term": "perilymph",
+   "pos": "noun",
+   "ipa": "/ˈpɛrɪlɪmf/",
+   "meaning_vi": "ngoại dịch",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Dịch giàu natri bao quanh mê nhĩ màng.",
+   "morphology": [
+    {
+     "part": "peri-",
+     "type": "prefix",
+     "meaning_vi": "quanh"
+    },
+    {
+     "part": "lymph",
+     "type": "root",
+     "meaning_vi": "dịch"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "perilymph",
+     "vi_surface": "ngoại dịch"
+    }
+   ]
+  },
+  {
+   "id": "nystagmus",
+   "term": "nystagmus",
+   "pos": "noun",
+   "ipa": "/nɪˈstæɡməs/",
+   "meaning_vi": "rung giật nhãn cầu",
+   "category": "sign",
+   "level": 1,
+   "definition_vi": "Cử động mắt nhịp nhàng, không tự chủ.",
+   "occurrences": [
+    {
+     "sentence_id": "s39",
+     "surface": "nystagmus",
+     "vi_surface": "rung giật nhãn cầu"
+    }
+   ]
+  },
+  {
+   "id": "dehiscence",
+   "term": "dehiscence",
+   "pos": "noun",
+   "ipa": "/dɪˈhɪsəns/",
+   "meaning_vi": "hở (vỏ xương)",
+   "category": "sign",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s40",
+     "surface": "dehiscence"
+    }
+   ]
+  },
+  {
+   "id": "mal-de-debarquement",
+   "term": "mal de débarquement",
+   "pos": "noun phrase",
+   "ipa": "/mæl də ˌdeɪbɑːrkˈmɑ̃/",
+   "meaning_vi": "hội chứng say đất liền",
+   "category": "disease",
+   "level": 3,
+   "definition_vi": "Cảm giác bập bềnh kéo dài sau khi rời tàu thuyền.",
+   "occurrences": [
+    {
+     "sentence_id": "s42",
+     "surface": "mal de débarquement",
+     "vi_surface": "hội chứng say đất liền"
+    }
+   ]
+  },
+  {
+   "id": "oscillopsia",
+   "term": "oscillopsia",
+   "pos": "noun",
+   "ipa": "/ˌɒsɪˈlɒpsiə/",
+   "meaning_vi": "dao động thị giác",
+   "category": "symptom",
+   "level": 2,
+   "definition_vi": "Cảm giác cảnh vật rung lắc khi cử động đầu.",
+   "morphology": [
+    {
+     "part": "oscill-",
+     "type": "root",
+     "meaning_vi": "dao động"
+    },
+    {
+     "part": "-opsia",
+     "type": "suffix",
+     "meaning_vi": "nhìn"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s45",
+     "surface": "Oscillopsia",
+     "vi_surface": "Dao động thị giác"
+    },
+    {
+     "sentence_id": "s57",
+     "surface": "oscillopsia",
+     "vi_surface": "dao động thị giác"
+    }
+   ]
+  },
+  {
+   "id": "gentamicin",
+   "term": "gentamicin",
+   "pos": "noun",
+   "ipa": "/ˌdʒɛntəˈmaɪsɪn/",
+   "meaning_vi": "gentamicin",
+   "category": "drug",
+   "level": 2,
+   "definition_vi": "Kháng sinh nhóm aminoglycosid; tiêm hòm nhĩ để phá tiền đình trong bệnh Ménière.",
+   "occurrences": [
+    {
+     "sentence_id": "s47",
+     "surface": "gentamicin",
+     "vi_surface": "gentamicin"
+    }
+   ]
+  },
+  {
+   "id": "labyrinth",
+   "term": "labyrinth",
+   "pos": "noun",
+   "ipa": "/ˈlæbərɪnθ/",
+   "meaning_vi": "mê nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Tai trong, gồm ốc tai và hệ tiền đình.",
+   "occurrences": [
+    {
+     "sentence_id": "s49",
+     "surface": "labyrinth",
+     "vi_surface": "mê nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "tinnitus",
+   "term": "tinnitus",
+   "pos": "noun",
+   "ipa": "/ˈtɪnɪtəs/",
+   "meaning_vi": "ù tai",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Nghe tiếng kêu trong tai khi không có nguồn âm bên ngoài.",
+   "occurrences": [
+    {
+     "sentence_id": "s51",
+     "surface": "tinnitus",
+     "vi_surface": "ù tai"
+    }
+   ]
+  },
+  {
+   "id": "cerebellopontine-angle",
+   "term": "cerebellopontine angle",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛrəˌbɛloʊˈpɑːntaɪn ˈæŋɡəl/",
+   "meaning_vi": "góc cầu tiểu não",
+   "category": "anatomy",
+   "level": 2,
+   "abbreviation": "CPA",
+   "morphology": [
+    {
+     "part": "cerebell-",
+     "type": "root",
+     "meaning_vi": "tiểu não"
+    },
+    {
+     "part": "pont-",
+     "type": "root",
+     "meaning_vi": "cầu não"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s56",
+     "surface": "cerebellopontine angle",
+     "vi_surface": "góc cầu tiểu não"
+    }
+   ]
+  },
+  {
+   "id": "imbalance",
+   "term": "imbalance",
+   "pos": "noun",
+   "ipa": "/ɪmˈbæləns/",
+   "meaning_vi": "mất thăng bằng",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Khó giữ tư thế, dễ ngã.",
+   "morphology": [
+    {
+     "part": "im-",
+     "type": "prefix",
+     "meaning_vi": "không"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s57",
+     "surface": "imbalance",
+     "vi_surface": "mất thăng bằng"
+    }
+   ]
+  }
+ ]
+}

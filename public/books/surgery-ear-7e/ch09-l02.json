@@ -1,0 +1,1078 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch09",
+ "lesson_id": "ch09-l02",
+ "title_en": "Anatomic Consideration for Delivery",
+ "title_vi": "Các cân nhắc giải phẫu khi đưa thuốc",
+ "specialty": "ent",
+ "source": {
+  "pages": "135-137"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "135"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s2"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s25"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "page_marker",
+   "page": "136"
+  },
+  {
+   "id": "b8",
+   "type": "figure",
+   "image": "images/ch09-l02-fig1.webp",
+   "alt_vi": "Hình 9.2 Mô hình hóa sự phân bố thuốc trong tai trong. Các đường vào được thể hiện bằng màu xanh lục ( a ). Thuốc có thể",
+   "caption_sentence_ids": [
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s44"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s45",
+    "s46",
+    "s47",
+    "s48",
+    "s49"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "page_marker",
+   "page": "137"
+  },
+  {
+   "id": "b12",
+   "type": "figure",
+   "image": "images/ch09-l02-fig2.webp",
+   "alt_vi": "Hình 9.3 Các dụng cụ đưa thuốc mới dùng trong tai. Catheter ốc tai Med-El là một catheter mềm có thể đưa sâu tới 20 mm v",
+   "caption_sentence_ids": [
+    "s50",
+    "s51",
+    "s52",
+    "s53",
+    "s54"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s55",
+    "s56",
+    "s57",
+    "s58",
+    "s59",
+    "s60",
+    "s61",
+    "s62",
+    "s63",
+    "s64",
+    "s65",
+    "s66",
+    "s67",
+    "s68",
+    "s69",
+    "s70",
+    "s71",
+    "s72",
+    "s73",
+    "s74"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Anatomic Consideration for Delivery",
+   "vi": "Các cân nhắc giải phẫu khi đưa thuốc"
+  },
+  {
+   "id": "s2",
+   "en": "Entry into the Inner Ear",
+   "vi": "Đường vào tai trong"
+  },
+  {
+   "id": "s3",
+   "en": "In humans, medications can diffuse into the inner ear via either the round window or the oval window/stapediovestibular ligament.",
+   "vi": "Ở người, thuốc có thể khuếch tán vào tai trong qua cửa sổ tròn hoặc cửa sổ bầu dục/dây chằng bàn đạp – tiền đình."
+  },
+  {
+   "id": "s4",
+   "en": "The round window membrane (RWM) is a three-layered membrane that separates the scala tympani from the middle ear space.",
+   "vi": "Màng cửa sổ tròn (RWM) là một màng ba lớp ngăn cách thang nhĩ với hòm nhĩ."
+  },
+  {
+   "id": "s5",
+   "en": "It is integral to impedance matching of sound energy entering the middle ear, and its ability to transport medicines to the inner ear is a side effect of its physiologic function.",
+   "vi": "Màng này đóng vai trò không thể thiếu trong phối hợp trở kháng của năng lượng âm thanh đi vào tai giữa, và khả năng vận chuyển thuốc vào tai trong là một tác dụng phụ của chức năng sinh lý đó."
+  },
+  {
+   "id": "s6",
+   "en": "The round window has an outer epithelium that faces the middle ear, a central core of connective tissue, and an inner epithelium.",
+   "vi": "Cửa sổ tròn có một lớp biểu mô ngoài hướng về tai giữa, một lõi mô liên kết ở giữa và một lớp biểu mô trong."
+  },
+  {
+   "id": "s7",
+   "en": "The outer epithelium consists of a single layer of cells with sparse microvilli.",
+   "vi": "Biểu mô ngoài gồm một lớp tế bào với ít vi nhung mao."
+  },
+  {
+   "id": "s8",
+   "en": "The connective tissue layer consists of fibroblasts, collagen myelinated and unmyelinated nerve fibers, blood vessels, and lymphatics.",
+   "vi": "Lớp mô liên kết gồm nguyên bào sợi, collagen, các sợi thần kinh có myelin và không myelin, mạch máu và mạch bạch huyết."
+  },
+  {
+   "id": "s9",
+   "en": "The inner epithelium is a squamous epithelium with lateral extensions that overlap.",
+   "vi": "Biểu mô trong là biểu mô lát với các nhánh bên chồng lên nhau."
+  },
+  {
+   "id": "s10",
+   "en": "There are extensive extracellular spaces that allow the sequestration and transport of substances [8].",
+   "vi": "Có nhiều khoảng gian bào rộng cho phép giữ lại và vận chuyển các chất [8]."
+  },
+  {
+   "id": "s11",
+   "en": "Factors impacting permeability include size, molecular weight, electrical charge of the substance being transported, and thickness of the round window.",
+   "vi": "Các yếu tố ảnh hưởng đến tính thấm gồm kích thước, trọng lượng phân tử, điện tích của chất được vận chuyển và độ dày của cửa sổ tròn."
+  },
+  {
+   "id": "s12",
+   "en": "Additionally, adhesions causing obstruction of the round window have been shown to impede local drug delivery, making an argument for endoscopic inspection of the middle ear space prior to delivery [9, 10].",
+   "vi": "Ngoài ra, các dải dính gây bít cửa sổ tròn đã được chứng minh cản trở việc đưa thuốc tại chỗ, là lý do nên nội soi kiểm tra hòm nhĩ trước khi đưa thuốc [9, 10]."
+  },
+  {
+   "id": "s13",
+   "en": "Electron microscopic studies have also demonstrated that there are different transport pathways for different types of substances suggesting that certain types of molecules may be more suited to local delivery than others [11].",
+   "vi": "Các nghiên cứu kính hiển vi điện tử cũng cho thấy có các con đường vận chuyển khác nhau cho các loại chất khác nhau, gợi ý một số loại phân tử có thể phù hợp với đưa thuốc tại chỗ hơn các loại khác [11]."
+  },
+  {
+   "id": "s14",
+   "en": "When evaluating delivery in humans, one has to consider that the orientation of the round window is such that in normal sitting or standing position drugs are carried away from contact with the round window (Fig. 9.1a).",
+   "vi": "Khi đánh giá việc đưa thuốc ở người, cần lưu ý hướng của cửa sổ tròn là sao cho ở tư thế ngồi hoặc đứng bình thường, thuốc bị kéo ra khỏi chỗ tiếp xúc với cửa sổ tròn (Hình 9.1a)."
+  },
+  {
+   "id": "s15",
+   "en": "Although the size of the round window is constant, there is significant variability between patients in the depth and orientation of the round window niche which may further alter delivery characteristics in patients.",
+   "vi": "Dù kích thước cửa sổ tròn là hằng định, có sự khác biệt đáng kể giữa các bệnh nhân về độ sâu và hướng của hốc cửa sổ tròn, có thể làm thay đổi thêm đặc điểm đưa thuốc ở bệnh nhân."
+  },
+  {
+   "id": "s16",
+   "en": "In addition, a false membrane covering the round window may further impair the entry of drugs to the inner ear.",
+   "vi": "Ngoài ra, một màng giả che phủ cửa sổ tròn có thể cản trở thêm sự xâm nhập của thuốc vào tai trong."
+  },
+  {
+   "id": "s17",
+   "en": "However, human cochlear pharmacokinetic studies showed the two active agents present in the investigational drug in FX-322 consistently entered the human cochlea regardless of anatomical variations such as false membranes or prominent bony round window overhangs [12].",
+   "vi": "Tuy nhiên, các nghiên cứu dược động học ốc tai ở người cho thấy hai hoạt chất có trong thuốc nghiên cứu FX-322 luôn đi vào ốc tai người bất kể các biến đổi giải phẫu như màng giả hay gờ xương cửa sổ tròn nhô [12]."
+  },
+  {
+   "id": "s18",
+   "en": "To improve delivery of medications, drugs have to be modified to increase time of contact with the round window or directly injected into the inner ear [13–15].",
+   "vi": "Để cải thiện việc đưa thuốc, thuốc phải được biến đổi để tăng thời gian tiếp xúc với cửa sổ tròn hoặc được tiêm trực tiếp vào tai trong [13–15]."
+  },
+  {
+   "id": "s19",
+   "en": "Modeling of a potential drug’s permeability and distribution within the cochlea can be used to design the optimal delivery route.",
+   "vi": "Có thể dùng mô hình hóa tính thấm và sự phân bố của một thuốc tiềm năng trong ốc tai để thiết kế đường đưa thuốc tối ưu."
+  },
+  {
+   "id": "s20",
+   "en": "Looking at an “egg plot” of medications that compares the hydrophobicity to the number of polar groups across the molecule surface can help predict the optimal formulation of a drug for distribution in the inner ear [16, 17].",
+   "vi": "Xem “biểu đồ quả trứng” (egg plot) của thuốc, so sánh tính kỵ nước với số nhóm phân cực trên bề mặt phân tử, có thể giúp dự đoán dạng bào chế tối ưu của thuốc để phân bố trong tai trong [16, 17]."
+  },
+  {
+   "id": "s21",
+   "en": "Alternately, medications may also be delivered in conjunction with substances that increase the permeability of the RWM.",
+   "vi": "Ngoài ra, thuốc cũng có thể được đưa cùng các chất làm tăng tính thấm của RWM."
+  },
+  {
+   "id": "s22",
+   "en": "Recent studies on liposome and polymersome delivery of fluorescent markers demonstrated effective delivery to the spiral ganglion and to a lesser degree the organ of Corti [13, 18].",
+   "vi": "Các nghiên cứu gần đây về đưa chất đánh dấu huỳnh quang bằng liposome và polymersome cho thấy thuốc tới hiệu quả hạch xoắn ốc và ở mức độ thấp hơn là cơ quan Corti [13, 18]."
+  },
+  {
+   "id": "s23",
+   "en": "Microparticle-based formulations have also been used to try to control the degree of release of an agent into the cochlea.",
+   "vi": "Các dạng bào chế dựa trên vi hạt cũng đã được dùng nhằm kiểm soát mức giải phóng hoạt chất vào ốc tai."
+  },
+  {
+   "id": "s24",
+   "en": "Nanoparticles have also been shown to enhance cochlear entry and distribution [19].",
+   "vi": "Hạt nano cũng đã được chứng minh làm tăng sự xâm nhập và phân bố trong ốc tai [19]."
+  },
+  {
+   "id": "s25",
+   "en": "Distribution in Perilymph",
+   "vi": "Phân bố trong ngoại dịch"
+  },
+  {
+   "id": "s26",
+   "en": "Animal studies suggest that there is also absorption directly through the otic capsule [20].",
+   "vi": "Các nghiên cứu trên động vật gợi ý thuốc cũng được hấp thu trực tiếp qua bao tai [20]."
+  },
+  {
+   "id": "s27",
+   "en": "This may not occur in humans because of the thickness of the bone surrounding the cochlea but needs to be considered when translating animal studies to potential human trials [21].",
+   "vi": "Điều này có thể không xảy ra ở người do độ dày của xương bao quanh ốc tai, nhưng cần được xem xét khi chuyển các nghiên cứu động vật sang thử nghiệm trên người [21]."
+  },
+  {
+   "id": "s28",
+   "en": "Recently, there has also been documentation of absorption of drugs through the stapediovestibular ligament (the ligament that anchors the stapes bone in the oval window) allowing distribution to the scala vestibuli [22].",
+   "vi": "Gần đây, cũng đã có ghi nhận thuốc được hấp thu qua dây chằng bàn đạp – tiền đình (dây chằng giữ xương bàn đạp ở cửa sổ bầu dục), cho phép phân bố tới thang tiền đình [22]."
+  },
+  {
+   "id": "s29",
+   "en": "This implies that the oval window niche may also be used as a reservoir for drug delivery [23].",
+   "vi": "Điều này hàm ý hốc cửa sổ bầu dục cũng có thể được dùng làm nơi chứa thuốc [23]."
+  },
+  {
+   "id": "s30",
+   "en": "Interestingly, this anatomic feature of the middle ear may allow better retention of drugs in humans (Fig. 9.1b).",
+   "vi": "Điều thú vị là đặc điểm giải phẫu này của tai giữa có thể giúp giữ thuốc tốt hơn ở người (Hình 9.1b)."
+  },
+  {
+   "id": "s31",
+   "en": "The distribution of a molecule through the cochlea is dependent on the size of the cochlea and the diffusion coefficient of the substance being delivered.",
+   "vi": "Sự phân bố của một phân tử trong ốc tai phụ thuộc vào kích thước ốc tai và hệ số khuếch tán của chất được đưa vào."
+  },
+  {
+   "id": "s32",
+   "en": "Using quantitative sampling methods developed in the Salt Lab (Washington University, USA, oto.wustl.edu/cochlea/), it has been determined that distribution of drugs within the scala tympani is passive.",
+   "vi": "Sử dụng các phương pháp lấy mẫu định lượng được phát triển tại Phòng thí nghiệm Salt (Đại học Washington, Hoa Kỳ, oto.wustl.edu/cochlea/), người ta đã xác định rằng sự phân bố thuốc trong thang nhĩ là thụ động."
+  },
+  {
+   "id": "s33",
+   "en": "Therefore, once placed on the RWM and distributed to the inner ear by diffusion, drug concentration will be highest in the basal turn or the high-frequency region of the inner ear [24–26].",
+   "vi": "Do đó, một khi được đặt lên RWM và phân bố vào tai trong bằng khuếch tán, nồng độ thuốc sẽ cao nhất ở vòng đáy hay vùng tần số cao của tai trong [24–26]."
+  },
+  {
+   "id": "s34",
+   "en": "High molecular weight substances will tend to collect at the basal turn and will not reach the apical turn or low-frequency region of the cochlea.",
+   "vi": "Các chất có trọng lượng phân tử cao sẽ có xu hướng tập trung ở vòng đáy và không tới được vùng đỉnh của ốc tai."
+  },
+  {
+   "id": "s35",
+   "en": "Similar techniques have also demonstrated that there is no significant flow within the cochlear fluids.",
+   "vi": "Các kỹ thuật tương tự cũng cho thấy không có dòng chảy đáng kể trong dịch ốc tai."
+  },
+  {
+   "id": "s36",
+   "en": "The elimination of the drug from the cochlea is dependent on metabolism or elimination to blood.",
+   "vi": "Việc thải trừ thuốc khỏi ốc tai phụ thuộc vào chuyển hóa hoặc thải vào máu."
+  },
+  {
+   "id": "s37",
+   "en": "Improvements in delivery via the middle ear can therefore only be achieved by permeabilization of the RWM or formulation of drugs so that they have contact with the RWM for longer time periods (Fig. 9.2).",
+   "vi": "Vì vậy, chỉ có thể cải thiện việc đưa thuốc qua tai giữa bằng cách tăng tính thấm của RWM hoặc bào chế thuốc sao cho thuốc tiếp xúc với RWM trong thời gian dài hơn (Hình 9.2)."
+  },
+  {
+   "id": "s38",
+   "en": "Devices such as the Silverstein wick have also been proposed to prolong drug contact with the round window [27].",
+   "vi": "Các dụng cụ như bấc Silverstein cũng đã được đề xuất để kéo dài thời gian thuốc tiếp xúc với cửa sổ tròn [27]."
+  },
+  {
+   "id": "s39",
+   "en": "<b>Fig. 9.2</b> Modeling distribution of medication in the inner ear.",
+   "vi": "<b>Hình 9.2</b> Mô hình hóa sự phân bố thuốc trong tai trong."
+  },
+  {
+   "id": "s40",
+   "en": "Routes of entry are shown in green (<b>a</b>).",
+   "vi": "Các đường vào được thể hiện bằng màu xanh lục ( <b>a</b> )."
+  },
+  {
+   "id": "s41",
+   "en": "Drugs can be applied to or injected via the stapes footplate or the round window.",
+   "vi": "Thuốc có thể được bôi lên hoặc tiêm qua đế xương bàn đạp hoặc cửa sổ tròn. Thuốc cũng có thể được đưa qua một dụng cụ đặt trong khoang ngoại dịch. Thuốc bị loại khỏi tai giữa do niêm mạc tai giữa hấp thu hoặc chảy xuống vòi nhĩ."
+  },
+  {
+   "id": "s42",
+   "en": "Drugs can also be applied via a device in the perilymph space.",
+   "vi": "Khi đã phân bố trong ngoại dịch, thuốc khuếch tán vào mô xung quanh và được loại bỏ qua nguồn cấp máu ốc tai. Đưa thuốc vào hòm nhĩ ( <b>b</b> ) dẫn tới thuốc khuếch tán vào ngoại dịch. Sự phân bố phụ thuộc vào thời gian tiếp xúc trong tai giữa, tính chất vật lý của thuốc và tốc độ thải trừ."
+  },
+  {
+   "id": "s43",
+   "en": "Drugs are removed from the middle ear via absorption from the",
+   "vi": "Mô hình hóa gợi ý rằng ở người, hầu hết các thuốc khó vượt quá các vùng đáy của tai trong. Đưa thuốc một lần vào tai trong có thể giúp thuốc phân bố đầy đủ hơn ( <b>c</b> ); tuy nhiên, thuốc bị thải nhanh sau khi đưa vào. Các dụng cụ mới hơn như điện cực ốc tai giải phóng thuốc có thể phủ đầy đủ hơn toàn bộ tai trong ( <b>d</b> )"
+  },
+  {
+   "id": "s44",
+   "en": "Intrascalar Therapy",
+   "vi": "Điều trị trong thang"
+  },
+  {
+   "id": "s45",
+   "en": "To overcome the limitations of diffusion-based therapy, active injection of drugs into the inner ear has been proposed [28].",
+   "vi": "Để khắc phục hạn chế của điều trị dựa vào khuếch tán, người ta đã đề xuất tiêm chủ động thuốc vào tai trong [28]."
+  },
+  {
+   "id": "s46",
+   "en": "Examples of direct delivery of pharmacologic agents via osmotic pumps without damage to residual inner ear function are present throughout the hearing research literature [29–31].",
+   "vi": "Các ví dụ về đưa trực tiếp các tác nhân dược lý bằng bơm thẩm thấu mà không làm tổn hại chức năng tai trong còn lại có mặt khắp y văn nghiên cứu thính giác [29–31]."
+  },
+  {
+   "id": "s47",
+   "en": "Recent advances in hearing preservation cochlear implantation demonstrate that instrumentation and displacement of perilymph within the human inner ear are possible without loss of residual function [32, 33].",
+   "vi": "Những tiến bộ gần đây trong cấy ốc tai điện tử bảo tồn sức nghe cho thấy có thể thao tác dụng cụ và làm dịch chuyển ngoại dịch trong tai trong người mà không mất chức năng còn lại [32, 33]."
+  },
+  {
+   "id": "s48",
+   "en": "Therefore, microinjection of drug into the scala tympani via the RWM or into the scala vestibuli via a stapedotomy could be performed without damage to residual inner ear function (Fig. 9.3).",
+   "vi": "Do đó, có thể vi tiêm thuốc vào thang nhĩ qua RWM hoặc vào thang tiền đình qua mở cửa sổ đế xương bàn đạp mà không làm tổn hại chức năng tai trong còn lại (Hình 9.3)."
+  },
+  {
+   "id": "s49",
+   "en": "This would require the development of new equipment and injection devices that are not available in current neurotologic practice.",
+   "vi": "Điều này đòi hỏi phát triển thiết bị và dụng cụ tiêm mới hiện chưa có trong thực hành thần kinh tai học."
+  },
+  {
+   "id": "s50",
+   "en": "<b>Fig. 9.3</b> Novel drug delivery devices for use in the ear.",
+   "vi": "<b>Hình 9.3</b> Các dụng cụ đưa thuốc mới dùng trong tai."
+  },
+  {
+   "id": "s51",
+   "en": "The Med-El cochlear catheter is a flexible catheter that can be inserted up to 20 mm into the scala tympani via the round window.",
+   "vi": "Catheter ốc tai Med-El là một catheter mềm có thể đưa sâu tới 20 mm vào thang nhĩ qua cửa sổ tròn."
+  },
+  {
+   "id": "s52",
+   "en": "It is presently CE marked in Europe and has been used in clinical studies (<b>a</b>).",
+   "vi": "Hiện catheter đã có dấu CE ở châu Âu và đã được dùng trong các nghiên cứu lâm sàng ( <b>a</b> )."
+  },
+  {
+   "id": "s53",
+   "en": "In the first-in-human inner ear gene therapy study, the study drug was infused through the stapes footplate via a 200-m-wide metal catheter (arrow) (<b>b</b>).",
+   "vi": "Trong nghiên cứu liệu pháp gen tai trong đầu tiên trên người, thuốc nghiên cứu được truyền qua đế xương bàn đạp bằng một catheter kim loại rộng 200 μm (mũi tên) ( <b>b</b> )."
+  },
+  {
+   "id": "s54",
+   "en": "Most recently, medications have been incorporated in bands fused onto a cochlear implant to provide more long-term delivery",
+   "vi": "Gần đây nhất, thuốc đã được gắn vào các dải hợp nhất trên điện cực ốc tai để giải phóng thuốc dài hạn hơn"
+  },
+  {
+   "id": "s55",
+   "en": "The endolymphatic sac has also been proposed as a potential space to deliver drugs.",
+   "vi": "Túi nội dịch cũng đã được đề xuất là một khoang tiềm năng để đưa thuốc."
+  },
+  {
+   "id": "s56",
+   "en": "This organ connects to the scala media (Fig. 9.1a) and is thought to be involved in the reabsorption of endolymph.",
+   "vi": "Cơ quan này thông với thang giữa (Hình 9.1a) và được cho là tham gia tái hấp thu nội dịch."
+  },
+  {
+   "id": "s57",
+   "en": "In an animal study, steroids were injected into the endolymphatic sac and shown to modulate aquaporin 3 expression [34, 35].",
+   "vi": "Trong một nghiên cứu trên động vật, steroid được tiêm vào túi nội dịch và được chứng minh điều hòa biểu hiện aquaporin 3 [34, 35]."
+  },
+  {
+   "id": "s58",
+   "en": "A recent study has also demonstrated that gadolinium injected into the endolymphatic sac of human patients undergoing a surgery for Ménière’s disease is distributed all the way to the apical portion of the scala media.",
+   "vi": "Một nghiên cứu gần đây cũng cho thấy gadolinium tiêm vào túi nội dịch ở bệnh nhân được phẫu thuật bệnh Ménière phân bố tới tận phần đỉnh của thang giữa."
+  },
+  {
+   "id": "s59",
+   "en": "This occurred without any damage to residual hearing [36].",
+   "vi": "Điều này xảy ra mà không gây tổn hại sức nghe còn lại [36]."
+  },
+  {
+   "id": "s60",
+   "en": "The endolymphatic sac is easily accessible in humans and could thus be used as a reservoir for drug delivery.",
+   "vi": "Túi nội dịch dễ tiếp cận ở người và do đó có thể được dùng làm nơi chứa thuốc."
+  },
+  {
+   "id": "s61",
+   "en": "Cochlear implant candidates may provide a population in which intrascalar drug delivery can be tested [37].",
+   "vi": "Các ứng viên cấy ốc tai điện tử có thể là quần thể để thử nghiệm đưa thuốc trong thang [37]."
+  },
+  {
+   "id": "s62",
+   "en": "These patients already have a significant hearing loss, reducing the risk of drug-related hearing loss, and undergo an invasive procedure to improve their hearing.",
+   "vi": "Những bệnh nhân này đã bị nghe kém đáng kể, làm giảm nguy cơ nghe kém do thuốc, và phải trải qua một thủ thuật xâm lấn để cải thiện sức nghe."
+  },
+  {
+   "id": "s63",
+   "en": "Drugs could be tested acutely via injection into the inner ear during placement of the electrode.",
+   "vi": "Có thể thử thuốc cấp tính bằng tiêm vào tai trong khi đặt điện cực."
+  },
+  {
+   "id": "s64",
+   "en": "Alternatively, several different electrode designs have been proposed in which a drug delivery channel is incorporated into the cochlear implant electrode [38, 39].",
+   "vi": "Ngoài ra, một số thiết kế điện cực khác nhau đã được đề xuất, trong đó một kênh đưa thuốc được tích hợp vào điện cực ốc tai [38, 39]."
+  },
+  {
+   "id": "s65",
+   "en": "This could then be used to deliver drugs via a pump that is connected to the implant [37].",
+   "vi": "Kênh này sau đó có thể được dùng để đưa thuốc qua một bơm nối với thiết bị cấy [37]."
+  },
+  {
+   "id": "s66",
+   "en": "Catheter-based designs have been tested in humans.",
+   "vi": "Các thiết kế dựa trên catheter đã được thử nghiệm trên người."
+  },
+  {
+   "id": "s67",
+   "en": "Single-shot intrascalar application of drugs via a catheter inserted in the cochlea does not require pumps or similar reservoirs and has been shown to be safe and effective in humans during cochlear implantation.",
+   "vi": "Đưa thuốc một lần vào trong thang qua một catheter đặt trong ốc tai không cần bơm hay nơi chứa tương tự và đã được chứng minh là an toàn và hiệu quả ở người trong khi cấy ốc tai điện tử."
+  },
+  {
+   "id": "s68",
+   "en": "Dose-dependent effects were also observed by using a catheter to deliver different steroid concentrations to more apical regions of the cochlea [40, 41].",
+   "vi": "Tác dụng phụ thuộc liều cũng đã được quan sát khi dùng catheter đưa các nồng độ steroid khác nhau tới các vùng đỉnh hơn của ốc tai [40, 41]."
+  },
+  {
+   "id": "s69",
+   "en": "However, the effects achieved with the catheter are transient and require depot formulation of drugs for longer efficacy periods (Figs. 9.2 and 9.3).",
+   "vi": "Tuy nhiên, tác dụng đạt được bằng catheter chỉ thoáng qua và cần dạng bào chế giải phóng kéo dài (depot) để có thời gian hiệu quả dài hơn (Hình 9.2 và 9.3)."
+  },
+  {
+   "id": "s70",
+   "en": "Another approach to circumvent the lack of distribution of drugs within the cochlea after delivery via the RWM is the use of a reciprocating pump [42, 43].",
+   "vi": "Một cách khác để khắc phục việc thuốc phân bố kém trong ốc tai sau khi đưa qua RWM là dùng bơm tịnh tiến qua lại (reciprocating pump) [42, 43]."
+  },
+  {
+   "id": "s71",
+   "en": "The system works by picking up perilymph from the inner ear, which is then combined with the drug to be delivered and subsequently reinjected into the perilymph at controllable cycles.",
+   "vi": "Hệ thống hoạt động bằng cách hút ngoại dịch từ tai trong, trộn với thuốc cần đưa, rồi bơm trở lại vào ngoại dịch theo các chu kỳ có thể điều chỉnh."
+  },
+  {
+   "id": "s72",
+   "en": "Studies in animals have shown effective delivery into the scala tympani with rapid equilibration of drug.",
+   "vi": "Các nghiên cứu trên động vật cho thấy thuốc được đưa hiệu quả vào thang nhĩ với cân bằng thuốc nhanh."
+  },
+  {
+   "id": "s73",
+   "en": "Delivery from this type of system will probably be required to treat ear disease that evolves over long periods of time, such as presbycusis.",
+   "vi": "Có lẽ cần đưa thuốc bằng loại hệ thống này để điều trị các bệnh tai tiến triển trong thời gian dài, như lão thính."
+  },
+  {
+   "id": "s74",
+   "en": "Prior to implementation of long-term delivery in humans, researchers will have to address potential risks such as the transmission of infection into the cochlea from an externally refillable drug reservoir.",
+   "vi": "Trước khi áp dụng đưa thuốc dài hạn ở người, các nhà nghiên cứu sẽ phải giải quyết các nguy cơ tiềm tàng như lây nhiễm vào ốc tai từ một bình chứa thuốc nạp lại từ bên ngoài."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "oval-window",
+   "term": "oval window",
+   "pos": "noun phrase",
+   "ipa": "/ˈoʊvəl ˈwɪndoʊ/",
+   "meaning_vi": "cửa sổ bầu dục",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Lỗ ở tiền đình được đế xương bàn đạp đậy kín.",
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "oval window",
+     "vi_surface": "cửa sổ bầu dục"
+    },
+    {
+     "sentence_id": "s28",
+     "surface": "oval window",
+     "vi_surface": "cửa sổ bầu dục"
+    },
+    {
+     "sentence_id": "s29",
+     "surface": "oval window",
+     "vi_surface": "cửa sổ bầu dục"
+    }
+   ]
+  },
+  {
+   "id": "scala-tympani",
+   "term": "scala tympani",
+   "pos": "noun phrase",
+   "ipa": "/ˈskeɪlə ˈtɪmpənaɪ/",
+   "meaning_vi": "thang nhĩ",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Ngăn dưới của ốc tai, chứa ngoại dịch, kết thúc ở cửa sổ tròn.",
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "scala tympani",
+     "vi_surface": "thang nhĩ"
+    },
+    {
+     "sentence_id": "s32",
+     "surface": "scala tympani",
+     "vi_surface": "thang nhĩ"
+    },
+    {
+     "sentence_id": "s48",
+     "surface": "scala tympani",
+     "vi_surface": "thang nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "round-window-membrane",
+   "term": "round window membrane",
+   "pos": "noun phrase",
+   "ipa": "/raʊnd ˈwɪndoʊ ˈmɛmbreɪn/",
+   "meaning_vi": "màng cửa sổ tròn",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Màng ngăn hòm nhĩ với thang nhĩ, đường thuốc thấm vào tai trong.",
+   "abbreviation": "RWM",
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "round window membrane",
+     "vi_surface": "Màng cửa sổ tròn"
+    }
+   ]
+  },
+  {
+   "id": "impedance-matching",
+   "term": "impedance matching",
+   "pos": "noun phrase",
+   "ipa": "/ɪmˈpiːdəns ˈmætʃɪŋ/",
+   "meaning_vi": "phối hợp trở kháng",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Vai trò tai giữa chuyển âm từ không khí vào dịch tai trong ít hao tổn.",
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "impedance matching",
+     "vi_surface": "phối hợp trở kháng"
+    }
+   ]
+  },
+  {
+   "id": "squamous",
+   "term": "squamous",
+   "pos": "adjective",
+   "ipa": "/ˈskweɪməs/",
+   "meaning_vi": "trai",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Phần dẹt hình vảy của xương thái dương.",
+   "morphology": [
+    {
+     "part": "squam-",
+     "type": "root",
+     "meaning_vi": "vảy"
+    },
+    {
+     "part": "-ous",
+     "type": "suffix",
+     "meaning_vi": "thuộc về"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "squamous"
+    }
+   ]
+  },
+  {
+   "id": "drug-delivery",
+   "term": "drug delivery",
+   "pos": "noun phrase",
+   "ipa": "/drʌɡ dɪˈlɪvəri/",
+   "meaning_vi": "đưa thuốc",
+   "category": "drug",
+   "level": 1,
+   "definition_vi": "Cách đưa thuốc tới nơi cần tác dụng.",
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "drug delivery",
+     "vi_surface": "đưa thuốc"
+    },
+    {
+     "sentence_id": "s50",
+     "surface": "drug delivery",
+     "vi_surface": "đưa thuốc"
+    },
+    {
+     "sentence_id": "s61",
+     "surface": "drug delivery",
+     "vi_surface": "đưa thuốc"
+    }
+   ]
+  },
+  {
+   "id": "round-window-niche",
+   "term": "round window niche",
+   "pos": "noun phrase",
+   "ipa": "/raʊnd ˈwɪndoʊ niːʃ/",
+   "meaning_vi": "hốc cửa sổ tròn",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Hốc xương che trước màng cửa sổ tròn.",
+   "occurrences": [
+    {
+     "sentence_id": "s15",
+     "surface": "round window niche",
+     "vi_surface": "hốc cửa sổ tròn"
+    }
+   ]
+  },
+  {
+   "id": "cochlea",
+   "term": "cochlea",
+   "pos": "noun",
+   "ipa": "/ˈkoʊkliə/",
+   "meaning_vi": "ốc tai",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần tai trong hình xoắn ốc, chứa cơ quan thính giác.",
+   "occurrences": [
+    {
+     "sentence_id": "s17",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    },
+    {
+     "sentence_id": "s19",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    },
+    {
+     "sentence_id": "s23",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "organ-of-corti",
+   "term": "organ of Corti",
+   "pos": "noun phrase",
+   "ipa": "/ˈɔːrɡən əv ˈkɔːrti/",
+   "meaning_vi": "cơ quan Corti",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Cơ quan cảm thụ âm nằm trên màng đáy.",
+   "occurrences": [
+    {
+     "sentence_id": "s22",
+     "surface": "organ of Corti",
+     "vi_surface": "cơ quan Corti"
+    }
+   ]
+  },
+  {
+   "id": "perilymph",
+   "term": "perilymph",
+   "pos": "noun",
+   "ipa": "/ˈpɛrɪlɪmf/",
+   "meaning_vi": "ngoại dịch",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Dịch giàu natri bao quanh mê nhĩ màng.",
+   "morphology": [
+    {
+     "part": "peri-",
+     "type": "prefix",
+     "meaning_vi": "quanh"
+    },
+    {
+     "part": "lymph",
+     "type": "root",
+     "meaning_vi": "dịch"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s25",
+     "surface": "Perilymph",
+     "vi_surface": "ngoại dịch"
+    },
+    {
+     "sentence_id": "s42",
+     "surface": "perilymph",
+     "vi_surface": "ngoại dịch"
+    },
+    {
+     "sentence_id": "s47",
+     "surface": "perilymph",
+     "vi_surface": "ngoại dịch"
+    }
+   ]
+  },
+  {
+   "id": "otic-capsule",
+   "term": "otic capsule",
+   "pos": "noun phrase",
+   "ipa": "/ˈoʊtɪk ˈkæpsəl/",
+   "meaning_vi": "bao tai",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "ot-",
+     "type": "root",
+     "meaning_vi": "tai"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s26",
+     "surface": "otic capsule",
+     "vi_surface": "bao tai"
+    }
+   ]
+  },
+  {
+   "id": "stapes",
+   "term": "stapes",
+   "pos": "noun",
+   "ipa": "/ˈsteɪpiːz/",
+   "meaning_vi": "xương bàn đạp",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    },
+    {
+     "sentence_id": "s41",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    },
+    {
+     "sentence_id": "s53",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    }
+   ]
+  },
+  {
+   "id": "scala-vestibuli",
+   "term": "scala vestibuli",
+   "pos": "noun phrase",
+   "ipa": "/ˈskeɪlə vɛˈstɪbjʊlaɪ/",
+   "meaning_vi": "thang tiền đình",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Ngăn trên của ốc tai, chứa ngoại dịch, nối cửa sổ bầu dục.",
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "scala vestibuli",
+     "vi_surface": "thang tiền đình"
+    },
+    {
+     "sentence_id": "s48",
+     "surface": "scala vestibuli",
+     "vi_surface": "thang tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "footplate",
+   "term": "footplate",
+   "pos": "noun",
+   "ipa": "/ˈfʊtˌpleɪt/",
+   "meaning_vi": "đế xương bàn đạp",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s41",
+     "surface": "footplate",
+     "vi_surface": "đế xương bàn đạp"
+    },
+    {
+     "sentence_id": "s53",
+     "surface": "footplate",
+     "vi_surface": "đế xương bàn đạp"
+    }
+   ]
+  },
+  {
+   "id": "stapedotomy",
+   "term": "stapedotomy",
+   "pos": "noun",
+   "ipa": "/ˌsteɪpəˈdɑːtəmi/",
+   "meaning_vi": "mở lỗ đế xương bàn đạp",
+   "category": "procedure",
+   "level": 3,
+   "morphology": [
+    {
+     "part": "staped-",
+     "type": "root",
+     "meaning_vi": "xương bàn đạp"
+    },
+    {
+     "part": "-tomy",
+     "type": "suffix",
+     "meaning_vi": "rạch, mở"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s48",
+     "surface": "stapedotomy"
+    }
+   ]
+  },
+  {
+   "id": "gene-therapy",
+   "term": "gene therapy",
+   "pos": "noun phrase",
+   "ipa": "/dʒiːn ˈθɛrəpi/",
+   "meaning_vi": "liệu pháp gen",
+   "category": "procedure",
+   "level": 2,
+   "definition_vi": "Đưa gen vào tế bào để chữa bệnh.",
+   "occurrences": [
+    {
+     "sentence_id": "s53",
+     "surface": "gene therapy",
+     "vi_surface": "liệu pháp gen"
+    }
+   ]
+  },
+  {
+   "id": "endolymphatic-sac",
+   "term": "endolymphatic sac",
+   "pos": "noun phrase",
+   "ipa": "/ˌɛndoʊlɪmˈfætɪk sæk/",
+   "meaning_vi": "túi nội dịch",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "endo-",
+     "type": "prefix",
+     "meaning_vi": "trong"
+    },
+    {
+     "part": "lymph",
+     "type": "root",
+     "meaning_vi": "dịch"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s55",
+     "surface": "endolymphatic sac",
+     "vi_surface": "Túi nội dịch"
+    },
+    {
+     "sentence_id": "s57",
+     "surface": "endolymphatic sac",
+     "vi_surface": "túi nội dịch"
+    },
+    {
+     "sentence_id": "s58",
+     "surface": "endolymphatic sac",
+     "vi_surface": "túi nội dịch"
+    }
+   ]
+  },
+  {
+   "id": "scala-media",
+   "term": "scala media",
+   "pos": "noun phrase",
+   "ipa": "/ˈskeɪlə ˈmiːdiə/",
+   "meaning_vi": "thang giữa",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Ống ốc tai chứa nội dịch và cơ quan Corti.",
+   "occurrences": [
+    {
+     "sentence_id": "s56",
+     "surface": "scala media",
+     "vi_surface": "thang giữa"
+    },
+    {
+     "sentence_id": "s58",
+     "surface": "scala media",
+     "vi_surface": "thang giữa"
+    }
+   ]
+  },
+  {
+   "id": "endolymph",
+   "term": "endolymph",
+   "pos": "noun",
+   "ipa": "/ˈɛndoʊlɪmf/",
+   "meaning_vi": "nội dịch",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Dịch giàu kali trong mê nhĩ màng.",
+   "morphology": [
+    {
+     "part": "endo-",
+     "type": "prefix",
+     "meaning_vi": "trong"
+    },
+    {
+     "part": "lymph",
+     "type": "root",
+     "meaning_vi": "dịch"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s56",
+     "surface": "endolymph",
+     "vi_surface": "nội dịch"
+    }
+   ]
+  },
+  {
+   "id": "meniere-s-disease",
+   "term": "Ménière's disease",
+   "pos": "noun phrase",
+   "ipa": "/meɪnˈjɛərz dɪˈziːz/",
+   "meaning_vi": "bệnh Ménière",
+   "category": "disease",
+   "level": 1,
+   "definition_vi": "Bệnh tai trong với cơn chóng mặt, nghe kém dao động, ù tai và đầy tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s58",
+     "surface": "Ménière’s disease",
+     "vi_surface": "bệnh Ménière"
+    }
+   ]
+  },
+  {
+   "id": "cochlear-implant",
+   "term": "cochlear implant",
+   "pos": "noun phrase",
+   "ipa": "/ˈkoʊkliər ˈɪmplænt/",
+   "meaning_vi": "ốc tai điện tử",
+   "category": "instrument",
+   "level": 1,
+   "abbreviation": "CI",
+   "occurrences": [
+    {
+     "sentence_id": "s54",
+     "surface": "cochlear implant"
+    },
+    {
+     "sentence_id": "s61",
+     "surface": "Cochlear implant",
+     "vi_surface": "ốc tai điện tử"
+    },
+    {
+     "sentence_id": "s64",
+     "surface": "cochlear implant"
+    }
+   ]
+  },
+  {
+   "id": "electrode",
+   "term": "electrode",
+   "pos": "noun",
+   "ipa": "/ɪˈlɛktroʊd/",
+   "meaning_vi": "điện cực",
+   "category": "instrument",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s63",
+     "surface": "electrode",
+     "vi_surface": "điện cực"
+    },
+    {
+     "sentence_id": "s64",
+     "surface": "electrode",
+     "vi_surface": "điện cực"
+    }
+   ]
+  }
+ ]
+}

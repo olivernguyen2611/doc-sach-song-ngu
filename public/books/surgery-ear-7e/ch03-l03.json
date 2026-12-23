@@ -1,0 +1,1442 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch03",
+ "lesson_id": "ch03-l03",
+ "title_en": "Anatomy of the Temporal Bone and Skull Base with Surgical Implications (Fig. 3.19–3.29)",
+ "title_vi": "Giải phẫu xương thái dương và nền sọ, ứng dụng trong phẫu thuật (Hình 3.19–3.29)",
+ "specialty": "ent",
+ "source": {
+  "pages": "34-40"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "34"
+  },
+  {
+   "id": "b2",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "page_marker",
+   "page": "35"
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s16",
+    "s17",
+    "s18",
+    "s19"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "page_marker",
+   "page": "36"
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s27",
+    "s28",
+    "s29"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "page_marker",
+   "page": "37"
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "page_marker",
+   "page": "38"
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s36",
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s45",
+    "s46",
+    "s47",
+    "s48",
+    "s49"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "page_marker",
+   "page": "39"
+  },
+  {
+   "id": "b16",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s50",
+    "s51",
+    "s52",
+    "s53"
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "page_marker",
+   "page": "40"
+  },
+  {
+   "id": "b18",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s54",
+    "s55",
+    "s56",
+    "s57",
+    "s58",
+    "s59",
+    "s60",
+    "s61"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "<b>Fig. 3.19</b> The orientation of the stapes superstructure varies and may be upright or tilted inferiorly toward the promontory or even leaning against it.",
+   "vi": "<b>Hình 3.19</b> Hướng của cấu trúc trên đế xương bàn đạp thay đổi, có thể thẳng đứng hoặc nghiêng xuống dưới về phía ụ nhô, thậm chí tựa vào ụ nhô."
+  },
+  {
+   "id": "s2",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  },
+  {
+   "id": "s3",
+   "en": "<b>Fig. 3.20</b> The facial nerve is situated immediately superior to the oval window and stapes.",
+   "vi": "<b>Hình 3.20</b> Dây thần kinh mặt nằm ngay trên cửa sổ bầu dục và xương bàn đạp."
+  },
+  {
+   "id": "s4",
+   "en": "The nerve is usually dehiscent on its lower surface, out of the surgeon’s line of sight.",
+   "vi": "Dây thường bị hở xương ở mặt dưới, ngoài đường nhìn của phẫu thuật viên."
+  },
+  {
+   "id": "s5",
+   "en": "Occasionally, it lies fully dehiscent including its lateral surface.",
+   "vi": "Đôi khi dây bị hở hoàn toàn kể cả mặt ngoài."
+  },
+  {
+   "id": "s6",
+   "en": "Rarely the facial nerve may prolapse from its canal and even impinge on the stapes arch.",
+   "vi": "Hiếm khi dây thần kinh mặt sa ra khỏi ống và thậm chí đè lên vòm xương bàn đạp."
+  },
+  {
+   "id": "s7",
+   "en": "In such cases, the surgeon must determine if a patient’s conductive hearing loss is due to stapes fixation or merely from the facial nerve leaning on the crura.",
+   "vi": "Trong những trường hợp như vậy, phẫu thuật viên phải xác định nghe kém dẫn truyền của người bệnh là do cố định xương bàn đạp hay chỉ do dây thần kinh mặt tựa lên các trụ."
+  },
+  {
+   "id": "s8",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  },
+  {
+   "id": "s9",
+   "en": "<b>Fig. 3.21</b> The anatomy of the posterior tympanic spaces.",
+   "vi": "<b>Hình 3.21</b> Giải phẫu các khoang nhĩ sau."
+  },
+  {
+   "id": "s10",
+   "en": "The facial recess lies laterally between the tympanic membrane and pyramidal ridge containing the facial nerve at its base.",
+   "vi": "Ngách mặt nằm ở phía ngoài, giữa màng nhĩ và gờ tháp có dây thần kinh mặt ở đáy."
+  },
+  {
+   "id": "s11",
+   "en": "The sinus tympani lies deep to the facial nerve and is of variable depth.",
+   "vi": "Xoang nhĩ nằm sâu so với dây thần kinh mặt và có độ sâu thay đổi."
+  },
+  {
+   "id": "s12",
+   "en": "The normal relationship of the utricle and saccule to the footplate is also illustrated.",
+   "vi": "Liên quan bình thường của soan nang và cầu nang với đế xương bàn đạp cũng được minh họa."
+  },
+  {
+   "id": "s13",
+   "en": "The distance from footplate to the utricle is approximately 2 mm while the space to the saccule is about 1.25 mm, measurements which may be substantially reduced in endolymphatic hydrops.",
+   "vi": "Khoảng cách từ đế đến soan nang khoảng 2 mm, còn đến cầu nang khoảng 1,25 mm; các số đo này có thể giảm đáng kể trong phù nội dịch."
+  },
+  {
+   "id": "s14",
+   "en": "M Malleus.",
+   "vi": "M: xương búa."
+  },
+  {
+   "id": "s15",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  },
+  {
+   "id": "s16",
+   "en": "<b>Fig. 3.22</b> The posterior extension, or depth, of the sinus tympani is variable (A).",
+   "vi": "<b>Hình 3.22</b> Phần lan ra sau, hay độ sâu, của xoang nhĩ thay đổi (A)."
+  },
+  {
+   "id": "s17",
+   "en": "Historically, it has been known as a frequent site of residual cholesteatoma.",
+   "vi": "Trước đây, nó được biết đến là vị trí thường gặp của cholesteatoma tồn dư."
+  },
+  {
+   "id": "s18",
+   "en": "With the advent of endoscopic otologic techniques, surgical inspection of the sinus tympani has been improved [1].",
+   "vi": "Với sự ra đời của các kỹ thuật nội soi tai, việc kiểm tra xoang nhĩ trong phẫu thuật đã được cải thiện [1]."
+  },
+  {
+   "id": "s19",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  },
+  {
+   "id": "s20",
+   "en": "<b>Fig. 3.23</b> The cochlea in mid-modiolar section.",
+   "vi": "<b>Hình 3.23</b> Ốc tai trên lát cắt giữa trụ ốc."
+  },
+  {
+   "id": "s21",
+   "en": "The cochlea is divided into the scala vestibuli, scala media, and scala tympani.",
+   "vi": "Ốc tai được chia thành thang tiền đình, thang giữa và thang nhĩ."
+  },
+  {
+   "id": "s22",
+   "en": "The scala vestibuli and tympani contain perilymph, an extracellular-like fluid low in potassium concentration and high in sodium.",
+   "vi": "Thang tiền đình và thang nhĩ chứa ngoại dịch, một dịch giống dịch ngoại bào có nồng độ kali thấp và natri cao."
+  },
+  {
+   "id": "s23",
+   "en": "The scala media, bounded by the basilar and Reissner’s membranes, contains endolymph.",
+   "vi": "Thang giữa, được giới hạn bởi màng đáy và màng Reissner, chứa nội dịch."
+  },
+  {
+   "id": "s24",
+   "en": "Endolymph is an intracellular-like fluid high in potassium and relatively low in sodium.",
+   "vi": "Nội dịch là dịch giống dịch nội bào, giàu kali và tương đối nghèo natri."
+  },
+  {
+   "id": "s25",
+   "en": "Perilymph of the scala vestibuli communicates with that of the scala tympani at the helicotrema, at the apex of the cochlea.",
+   "vi": "Ngoại dịch của thang tiền đình thông với ngoại dịch của thang nhĩ tại lỗ xoắn ốc (helicotrema) ở đỉnh ốc tai."
+  },
+  {
+   "id": "s26",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  },
+  {
+   "id": "s27",
+   "en": "<b>Fig. 3.24</b> The organ of Corti is comprised of sensory outer and inner hair cells, supporting Deiters’, Hensen’s, and Claudius cells, and the tectorial membrane, with which the stereocilia of the hair cells interact [13].",
+   "vi": "<b>Hình 3.24</b> Cơ quan Corti gồm các tế bào lông ngoài và trong (cảm giác), các tế bào nâng đỡ Deiters, Hensen và Claudius, và màng mái – nơi các lông lập thể của tế bào lông tương tác [13]."
+  },
+  {
+   "id": "s28",
+   "en": "The habenula perforata are perforations in the bony spiral lamina which transmit fibers from the hair cells to their corresponding spiral ganglion cell bodies.",
+   "vi": "Habenula perforata là các lỗ trên mảnh xoắn xương, cho các sợi từ tế bào lông đi đến thân tế bào hạch xoắn tương ứng."
+  },
+  {
+   "id": "s29",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  },
+  {
+   "id": "s30",
+   "en": "<b>Fig. 3.25</b> Central auditory afferent pathways.",
+   "vi": "<b>Hình 3.25</b> Đường thính giác hướng tâm trung ương."
+  },
+  {
+   "id": "s31",
+   "en": "The auditory nerve afferent fibers synapse first at the spiral ganglion in the modiolus and then at the cochlear nucleus.",
+   "vi": "Các sợi hướng tâm của dây thần kinh thính giác tiếp hợp đầu tiên tại hạch xoắn trong trụ ốc rồi tại nhân ốc tai."
+  },
+  {
+   "id": "s32",
+   "en": "From the cochlear nucleus, the majority of fibers cross to contralateral superior olivary nuclei, while a minority remain ipsilateral.",
+   "vi": "Từ nhân ốc tai, phần lớn các sợi bắt chéo sang nhân trám trên bên đối diện, trong khi một phần nhỏ đi cùng bên."
+  },
+  {
+   "id": "s33",
+   "en": "From the olivary complex in the pons, the signal ascends to the lateral lemniscus, then inferior colliculus, to the medial geniculate body of the thalamus, finally projecting to the auditory cortex.",
+   "vi": "Từ phức hợp trám ở cầu não, tín hiệu đi lên đến dải cảm giác bên (lateral lemniscus), rồi củ não sinh tư dưới, đến thể gối trong của đồi thị, cuối cùng chiếu lên vỏ não thính giác."
+  },
+  {
+   "id": "s34",
+   "en": "The auditory cortex is located in the transverse temporal gyrus of the temporal lobe, just inferior to the Sylvian fissure.",
+   "vi": "Vỏ não thính giác nằm ở hồi thái dương ngang của thùy thái dương, ngay dưới rãnh Sylvius."
+  },
+  {
+   "id": "s35",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  },
+  {
+   "id": "s36",
+   "en": "<b>Fig. 3.26</b> Otolithic organs: Saccule and utricle.",
+   "vi": "<b>Hình 3.26</b> Các cơ quan sỏi tai: cầu nang và soan nang."
+  },
+  {
+   "id": "s37",
+   "en": "The vestibular apparatus consists of five organs: the three semicircular canals (superior, lateral, and posterior), utricle, and saccule.",
+   "vi": "Bộ máy tiền đình gồm năm cơ quan: ba ống bán khuyên (trên, ngoài và sau), soan nang và cầu nang."
+  },
+  {
+   "id": "s38",
+   "en": "The utricle and saccule are the otolithic organs and are sensitive to linear acceleration.",
+   "vi": "Soan nang và cầu nang là các cơ quan sỏi tai, nhạy với gia tốc thẳng."
+  },
+  {
+   "id": "s39",
+   "en": "The macula of the otolithic organs consists of the organ’s neuroepithelium, supporting cells, and nerve fibers.",
+   "vi": "Vết (macula) của cơ quan sỏi tai gồm biểu mô thần kinh, tế bào nâng đỡ và sợi thần kinh."
+  },
+  {
+   "id": "s40",
+   "en": "The central region of the otolithic membrane is termed the striola.",
+   "vi": "Vùng trung tâm của màng sỏi tai được gọi là đường striola."
+  },
+  {
+   "id": "s41",
+   "en": "In the utricle, the macula is oriented in the horizontal plane, while in the saccule the macula is oriented in the vertical plane.",
+   "vi": "Ở soan nang, vết nằm theo mặt phẳng ngang, còn ở cầu nang vết nằm theo mặt phẳng đứng."
+  },
+  {
+   "id": "s42",
+   "en": "In the utricle, kinocilia point toward the striola, while in the saccule, kinocilia point away.",
+   "vi": "Ở soan nang, các lông động (kinocilia) hướng về phía striola, còn ở cầu nang thì hướng ra xa."
+  },
+  {
+   "id": "s43",
+   "en": "Because of the curvature of the striola, each organ is sensitive to acceleration in multiple linear directions.",
+   "vi": "Do đường striola cong, mỗi cơ quan nhạy với gia tốc theo nhiều hướng thẳng."
+  },
+  {
+   "id": "s44",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  },
+  {
+   "id": "s45",
+   "en": "<b>Fig. 3.27</b> Orientation of semicircular canals.",
+   "vi": "<b>Hình 3.27</b> Hướng của các ống bán khuyên."
+  },
+  {
+   "id": "s46",
+   "en": "(<b>a</b>) The three semicircular canals sense angular acceleration and are mutually perpendicular.",
+   "vi": "(<b>a</b>) Ba ống bán khuyên cảm nhận gia tốc góc và vuông góc với nhau."
+  },
+  {
+   "id": "s47",
+   "en": "(<b>b</b>) The lateral semicircular canals are co-planar, while the posterior and opposite superior canals are co-planar.",
+   "vi": "(<b>b</b>) Hai ống bán khuyên ngoài đồng phẳng, trong khi ống sau và ống trên bên đối diện đồng phẳng."
+  },
+  {
+   "id": "s48",
+   "en": "(<b>c</b>) The lateral semicircular canals are oriented at a 30 _tilt from horizontal.",
+   "vi": "(<b>c</b>) Các ống bán khuyên ngoài nghiêng 30° so với mặt phẳng ngang."
+  },
+  {
+   "id": "s49",
+   "en": "Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use o",
+   "vi": "Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use o"
+  },
+  {
+   "id": "s50",
+   "en": "<b>Fig. 3.28</b> Each semicircular canal has a dilated bulbous end, called the ampulla.",
+   "vi": "<b>Hình 3.28</b> Mỗi ống bán khuyên có một đầu phình gọi là bóng."
+  },
+  {
+   "id": "s51",
+   "en": "The ampulla contains the sensory epithelium and the cupula (a gelatinous mass into which the hair cell stereocilia extend).",
+   "vi": "Bóng chứa biểu mô cảm giác và vòm (cupula – một khối dạng gel mà các lông lập thể của tế bào lông cắm vào)."
+  },
+  {
+   "id": "s52",
+   "en": "As the endolymphatic fluid within the semicircular canals is displaced with head movement, this deforms the cupula, displacing the attached hair bundles.",
+   "vi": "Khi nội dịch trong các ống bán khuyên bị dịch chuyển do cử động đầu, vòm bị biến dạng, làm lệch các bó lông bám vào nó."
+  },
+  {
+   "id": "s53",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  },
+  {
+   "id": "s54",
+   "en": "<b>Fig. 3.29</b> Sagittal (<b>a</b>) and coronal (<b>b</b>) schematic of the central vestibular system.",
+   "vi": "<b>Hình 3.29</b> Sơ đồ hệ tiền đình trung ương theo mặt phẳng đứng dọc (<b>a</b>) và đứng ngang (<b>b</b>)."
+  },
+  {
+   "id": "s55",
+   "en": "Afferent vestibular fibers synapse at the ipsilateral vestibular nucleus.",
+   "vi": "Các sợi tiền đình hướng tâm tiếp hợp tại nhân tiền đình cùng bên."
+  },
+  {
+   "id": "s56",
+   "en": "The vestibular nucleus then projects to the cerebellum, motor nuclei of the extraocular muscles, vestibulospinal tracts, and contralateral vestibular nuclei.",
+   "vi": "Nhân tiền đình sau đó chiếu đến tiểu não, các nhân vận động của cơ vận nhãn ngoài, các bó tiền đình – tủy và các nhân tiền đình bên đối diện."
+  },
+  {
+   "id": "s57",
+   "en": "The vestibulo-ocular reflex is a mechanism by which eye movements counter head movements to maintain gaze fixation.",
+   "vi": "Phản xạ tiền đình – mắt là cơ chế nhờ đó cử động mắt bù trừ cử động đầu để duy trì định thị."
+  },
+  {
+   "id": "s58",
+   "en": "For example, turning the head toward the left causes ampullopetal flow within the left lateral semicircular canal.",
+   "vi": "Ví dụ, quay đầu sang trái gây dòng chảy hướng bóng (ampullopetal) trong ống bán khuyên ngoài bên trái."
+  },
+  {
+   "id": "s59",
+   "en": "This leads to an excitatory signal to the ipsilateral oculomotor nucleus, and after ascending through the medial longitudinal fasciculus, an excitatory signal to the contralateral medial rectus.",
+   "vi": "Điều này dẫn đến tín hiệu kích thích đến nhân vận nhãn cùng bên và, sau khi đi lên qua bó dọc giữa, tín hiệu kích thích đến cơ thẳng trong bên đối diện."
+  },
+  {
+   "id": "s60",
+   "en": "Inhibitory signals are sent to the ipsilateral medial rectus and contralateral lateral rectus, causing the eyes to turn toward the right.",
+   "vi": "Tín hiệu ức chế được gửi đến cơ thẳng trong cùng bên và cơ thẳng ngoài bên đối diện, làm mắt quay sang phải."
+  },
+  {
+   "id": "s61",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "stapes",
+   "term": "stapes",
+   "pos": "noun",
+   "ipa": "/ˈsteɪpiːz/",
+   "meaning_vi": "xương bàn đạp",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    },
+    {
+     "sentence_id": "s3",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    },
+    {
+     "sentence_id": "s6",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    }
+   ]
+  },
+  {
+   "id": "facial-nerve",
+   "term": "facial nerve",
+   "pos": "noun phrase",
+   "ipa": "/ˈfeɪʃəl nɜːrv/",
+   "meaning_vi": "dây thần kinh mặt",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "CN VII",
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "facial nerve",
+     "vi_surface": "Dây thần kinh mặt"
+    },
+    {
+     "sentence_id": "s6",
+     "surface": "facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    },
+    {
+     "sentence_id": "s7",
+     "surface": "facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    }
+   ]
+  },
+  {
+   "id": "oval-window",
+   "term": "oval window",
+   "pos": "noun phrase",
+   "ipa": "/ˈoʊvəl ˈwɪndoʊ/",
+   "meaning_vi": "cửa sổ bầu dục",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Lỗ ở tiền đình được đế xương bàn đạp đậy kín.",
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "oval window",
+     "vi_surface": "cửa sổ bầu dục"
+    }
+   ]
+  },
+  {
+   "id": "conductive-hearing-loss",
+   "term": "conductive hearing loss",
+   "pos": "noun phrase",
+   "ipa": "/kənˈdʌktɪv ˈhɪrɪŋ lɔːs/",
+   "meaning_vi": "nghe kém dẫn truyền",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "conductive hearing loss",
+     "vi_surface": "nghe kém dẫn truyền"
+    }
+   ]
+  },
+  {
+   "id": "tympanic-membrane",
+   "term": "tympanic membrane",
+   "pos": "noun phrase",
+   "ipa": "/tɪmˈpænɪk ˈmɛmbreɪn/",
+   "meaning_vi": "màng nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "TM",
+   "morphology": [
+    {
+     "part": "tympan(o)-",
+     "type": "root",
+     "meaning_vi": "trống, màng nhĩ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s10",
+     "surface": "tympanic membrane",
+     "vi_surface": "màng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "facial-recess",
+   "term": "facial recess",
+   "pos": "noun phrase",
+   "ipa": "/ˈfeɪʃəl ˈriːsɛs/",
+   "meaning_vi": "ngách mặt",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Khoang giữa dây VII đoạn chũm và thừng nhĩ, đường vào hòm nhĩ từ chũm.",
+   "occurrences": [
+    {
+     "sentence_id": "s10",
+     "surface": "facial recess",
+     "vi_surface": "Ngách mặt"
+    }
+   ]
+  },
+  {
+   "id": "sinus-tympani",
+   "term": "sinus tympani",
+   "pos": "noun phrase",
+   "ipa": "/ˈsaɪnəs ˈtɪmpənaɪ/",
+   "meaning_vi": "xoang nhĩ",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Hốc ở thành sau hòm nhĩ, sâu vào trong dây VII, khó quan sát.",
+   "occurrences": [
+    {
+     "sentence_id": "s11",
+     "surface": "sinus tympani",
+     "vi_surface": "Xoang nhĩ"
+    },
+    {
+     "sentence_id": "s16",
+     "surface": "sinus tympani",
+     "vi_surface": "xoang nhĩ"
+    },
+    {
+     "sentence_id": "s18",
+     "surface": "sinus tympani",
+     "vi_surface": "xoang nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "utricle",
+   "term": "utricle",
+   "pos": "noun",
+   "ipa": "/ˈjuːtrɪkəl/",
+   "meaning_vi": "soan nang",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "utricle",
+     "vi_surface": "soan nang"
+    },
+    {
+     "sentence_id": "s13",
+     "surface": "utricle",
+     "vi_surface": "soan nang"
+    },
+    {
+     "sentence_id": "s36",
+     "surface": "utricle",
+     "vi_surface": "soan nang"
+    }
+   ]
+  },
+  {
+   "id": "saccule",
+   "term": "saccule",
+   "pos": "noun",
+   "ipa": "/ˈsækjuːl/",
+   "meaning_vi": "cầu nang",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "sacc-",
+     "type": "root",
+     "meaning_vi": "túi"
+    },
+    {
+     "part": "-ule",
+     "type": "suffix",
+     "meaning_vi": "nhỏ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "saccule",
+     "vi_surface": "cầu nang"
+    },
+    {
+     "sentence_id": "s13",
+     "surface": "saccule",
+     "vi_surface": "cầu nang"
+    },
+    {
+     "sentence_id": "s36",
+     "surface": "Saccule",
+     "vi_surface": "cầu nang"
+    }
+   ]
+  },
+  {
+   "id": "footplate",
+   "term": "footplate",
+   "pos": "noun",
+   "ipa": "/ˈfʊtˌpleɪt/",
+   "meaning_vi": "đế xương bàn đạp",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "footplate",
+     "vi_surface": "đế xương bàn đạp"
+    },
+    {
+     "sentence_id": "s13",
+     "surface": "footplate",
+     "vi_surface": "đế"
+    }
+   ]
+  },
+  {
+   "id": "malleus",
+   "term": "malleus",
+   "pos": "noun",
+   "ipa": "/ˈmæliəs/",
+   "meaning_vi": "xương búa",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s14",
+     "surface": "Malleus",
+     "vi_surface": "xương búa"
+    }
+   ]
+  },
+  {
+   "id": "cholesteatoma",
+   "term": "cholesteatoma",
+   "pos": "noun",
+   "ipa": "/koʊˌlɛstiəˈtoʊmə/",
+   "meaning_vi": "cholesteatoma",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Khối biểu mô sừng hóa phát triển trong tai giữa, phá hủy xương.",
+   "morphology": [
+    {
+     "part": "chole-",
+     "type": "root",
+     "meaning_vi": "mật"
+    },
+    {
+     "part": "steat-",
+     "type": "root",
+     "meaning_vi": "mỡ"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s17",
+     "surface": "cholesteatoma",
+     "vi_surface": "cholesteatoma"
+    }
+   ]
+  },
+  {
+   "id": "cochlea",
+   "term": "cochlea",
+   "pos": "noun",
+   "ipa": "/ˈkoʊkliə/",
+   "meaning_vi": "ốc tai",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần tai trong hình xoắn ốc, chứa cơ quan thính giác.",
+   "occurrences": [
+    {
+     "sentence_id": "s20",
+     "surface": "cochlea",
+     "vi_surface": "Ốc tai"
+    },
+    {
+     "sentence_id": "s21",
+     "surface": "cochlea",
+     "vi_surface": "Ốc tai"
+    },
+    {
+     "sentence_id": "s25",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "scala-vestibuli",
+   "term": "scala vestibuli",
+   "pos": "noun phrase",
+   "ipa": "/ˈskeɪlə vɛˈstɪbjʊlaɪ/",
+   "meaning_vi": "thang tiền đình",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Ngăn trên của ốc tai, chứa ngoại dịch, nối cửa sổ bầu dục.",
+   "occurrences": [
+    {
+     "sentence_id": "s21",
+     "surface": "scala vestibuli",
+     "vi_surface": "thang tiền đình"
+    },
+    {
+     "sentence_id": "s22",
+     "surface": "scala vestibuli",
+     "vi_surface": "Thang tiền đình"
+    },
+    {
+     "sentence_id": "s25",
+     "surface": "scala vestibuli",
+     "vi_surface": "thang tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "scala-tympani",
+   "term": "scala tympani",
+   "pos": "noun phrase",
+   "ipa": "/ˈskeɪlə ˈtɪmpənaɪ/",
+   "meaning_vi": "thang nhĩ",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Ngăn dưới của ốc tai, chứa ngoại dịch, kết thúc ở cửa sổ tròn.",
+   "occurrences": [
+    {
+     "sentence_id": "s21",
+     "surface": "scala tympani",
+     "vi_surface": "thang nhĩ"
+    },
+    {
+     "sentence_id": "s25",
+     "surface": "scala tympani",
+     "vi_surface": "thang nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "scala-media",
+   "term": "scala media",
+   "pos": "noun phrase",
+   "ipa": "/ˈskeɪlə ˈmiːdiə/",
+   "meaning_vi": "thang giữa",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Ống ốc tai chứa nội dịch và cơ quan Corti.",
+   "occurrences": [
+    {
+     "sentence_id": "s21",
+     "surface": "scala media",
+     "vi_surface": "thang giữa"
+    },
+    {
+     "sentence_id": "s23",
+     "surface": "scala media",
+     "vi_surface": "Thang giữa"
+    }
+   ]
+  },
+  {
+   "id": "perilymph",
+   "term": "perilymph",
+   "pos": "noun",
+   "ipa": "/ˈpɛrɪlɪmf/",
+   "meaning_vi": "ngoại dịch",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Dịch giàu natri bao quanh mê nhĩ màng.",
+   "morphology": [
+    {
+     "part": "peri-",
+     "type": "prefix",
+     "meaning_vi": "quanh"
+    },
+    {
+     "part": "lymph",
+     "type": "root",
+     "meaning_vi": "dịch"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s22",
+     "surface": "perilymph",
+     "vi_surface": "ngoại dịch"
+    },
+    {
+     "sentence_id": "s25",
+     "surface": "Perilymph",
+     "vi_surface": "Ngoại dịch"
+    }
+   ]
+  },
+  {
+   "id": "endolymph",
+   "term": "endolymph",
+   "pos": "noun",
+   "ipa": "/ˈɛndoʊlɪmf/",
+   "meaning_vi": "nội dịch",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Dịch giàu kali trong mê nhĩ màng.",
+   "morphology": [
+    {
+     "part": "endo-",
+     "type": "prefix",
+     "meaning_vi": "trong"
+    },
+    {
+     "part": "lymph",
+     "type": "root",
+     "meaning_vi": "dịch"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s23",
+     "surface": "endolymph",
+     "vi_surface": "nội dịch"
+    },
+    {
+     "sentence_id": "s24",
+     "surface": "Endolymph",
+     "vi_surface": "Nội dịch"
+    }
+   ]
+  },
+  {
+   "id": "helicotrema",
+   "term": "helicotrema",
+   "pos": "noun",
+   "ipa": "/ˌhɛlɪkoʊˈtriːmə/",
+   "meaning_vi": "lỗ xoắn ốc",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Chỗ thang tiền đình thông với thang nhĩ ở đỉnh ốc tai.",
+   "morphology": [
+    {
+     "part": "helic-",
+     "type": "root",
+     "meaning_vi": "xoắn"
+    },
+    {
+     "part": "trema",
+     "type": "root",
+     "meaning_vi": "lỗ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s25",
+     "surface": "helicotrema",
+     "vi_surface": "lỗ xoắn ốc"
+    }
+   ]
+  },
+  {
+   "id": "hair-cell",
+   "term": "hair cell",
+   "pos": "noun phrase",
+   "ipa": "/hɛər sɛl/",
+   "meaning_vi": "tế bào lông",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Tế bào cảm giác chuyển dao động cơ học thành tín hiệu điện.",
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "hair cells",
+     "vi_surface": "tế bào lông"
+    },
+    {
+     "sentence_id": "s28",
+     "surface": "hair cells",
+     "vi_surface": "tế bào lông"
+    },
+    {
+     "sentence_id": "s51",
+     "surface": "hair cell",
+     "vi_surface": "tế bào lông"
+    }
+   ]
+  },
+  {
+   "id": "stereocilia",
+   "term": "stereocilia",
+   "pos": "noun",
+   "ipa": "/ˌstɛrioʊˈsɪliə/",
+   "meaning_vi": "lông lập thể",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Bó lông cứng trên đỉnh tế bào lông.",
+   "morphology": [
+    {
+     "part": "stereo-",
+     "type": "prefix",
+     "meaning_vi": "khối"
+    },
+    {
+     "part": "cilia",
+     "type": "root",
+     "meaning_vi": "lông"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "stereocilia",
+     "vi_surface": "lông lập thể"
+    },
+    {
+     "sentence_id": "s51",
+     "surface": "stereocilia",
+     "vi_surface": "lông lập thể"
+    }
+   ]
+  },
+  {
+   "id": "tectorial-membrane",
+   "term": "tectorial membrane",
+   "pos": "noun phrase",
+   "ipa": "/tɛkˈtɔːriəl ˈmɛmbreɪn/",
+   "meaning_vi": "màng mái",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Màng phủ lên các tế bào lông của cơ quan Corti.",
+   "morphology": [
+    {
+     "part": "tect-",
+     "type": "root",
+     "meaning_vi": "mái"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "tectorial membrane",
+     "vi_surface": "màng mái"
+    }
+   ]
+  },
+  {
+   "id": "organ-of-corti",
+   "term": "organ of Corti",
+   "pos": "noun phrase",
+   "ipa": "/ˈɔːrɡən əv ˈkɔːrti/",
+   "meaning_vi": "cơ quan Corti",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Cơ quan cảm thụ âm nằm trên màng đáy.",
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "organ of Corti",
+     "vi_surface": "Cơ quan Corti"
+    }
+   ]
+  },
+  {
+   "id": "perforation",
+   "term": "perforation",
+   "pos": "noun",
+   "ipa": "/ˌpɜːrfəˈreɪʃən/",
+   "meaning_vi": "lỗ thủng",
+   "category": "sign",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "per-",
+     "type": "prefix",
+     "meaning_vi": "xuyên qua"
+    },
+    {
+     "part": "for-",
+     "type": "root",
+     "meaning_vi": "khoan"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "perforations"
+    }
+   ]
+  },
+  {
+   "id": "afferent",
+   "term": "afferent",
+   "pos": "adjective",
+   "ipa": "/ˈæfərənt/",
+   "meaning_vi": "hướng tâm",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Dẫn tín hiệu từ ngoại vi về trung ương.",
+   "morphology": [
+    {
+     "part": "af-",
+     "type": "prefix",
+     "meaning_vi": "về phía"
+    },
+    {
+     "part": "fer-",
+     "type": "root",
+     "meaning_vi": "mang"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s30",
+     "surface": "afferent",
+     "vi_surface": "hướng tâm"
+    },
+    {
+     "sentence_id": "s31",
+     "surface": "afferent",
+     "vi_surface": "hướng tâm"
+    },
+    {
+     "sentence_id": "s55",
+     "surface": "Afferent",
+     "vi_surface": "hướng tâm"
+    }
+   ]
+  },
+  {
+   "id": "cochlear-nucleus",
+   "term": "cochlear nucleus",
+   "pos": "noun phrase",
+   "ipa": "/ˈkɒkliər ˈnjuːkliəs/",
+   "meaning_vi": "nhân ốc tai",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Trạm đầu tiên của đường thính giác ở thân não.",
+   "occurrences": [
+    {
+     "sentence_id": "s31",
+     "surface": "cochlear nucleus",
+     "vi_surface": "nhân ốc tai"
+    },
+    {
+     "sentence_id": "s32",
+     "surface": "cochlear nucleus",
+     "vi_surface": "nhân ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "modiolus",
+   "term": "modiolus",
+   "pos": "noun",
+   "ipa": "/moʊˈdaɪələs/",
+   "meaning_vi": "trụ ốc",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Trục xương xốp trung tâm của ốc tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s31",
+     "surface": "modiolus",
+     "vi_surface": "trụ ốc"
+    }
+   ]
+  },
+  {
+   "id": "auditory-cortex",
+   "term": "auditory cortex",
+   "pos": "noun phrase",
+   "ipa": "/ˈɔːdɪtɔːri ˈkɔːrtɛks/",
+   "meaning_vi": "vỏ não thính giác",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Vùng vỏ não thái dương xử lý âm thanh.",
+   "occurrences": [
+    {
+     "sentence_id": "s33",
+     "surface": "auditory cortex",
+     "vi_surface": "vỏ não thính giác"
+    },
+    {
+     "sentence_id": "s34",
+     "surface": "auditory cortex",
+     "vi_surface": "Vỏ não thính giác"
+    }
+   ]
+  },
+  {
+   "id": "medial-geniculate-body",
+   "term": "medial geniculate body",
+   "pos": "noun phrase",
+   "ipa": "/ˈmiːdiəl dʒɪˈnɪkjʊlət ˈbɒdi/",
+   "meaning_vi": "thể gối trong",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Nhân thính giác ở đồi thị.",
+   "morphology": [
+    {
+     "part": "genicul-",
+     "type": "root",
+     "meaning_vi": "gối"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s33",
+     "surface": "medial geniculate body",
+     "vi_surface": "thể gối trong"
+    }
+   ]
+  },
+  {
+   "id": "inferior-colliculus",
+   "term": "inferior colliculus",
+   "pos": "noun phrase",
+   "ipa": "/ɪnˈfɪəriər kəˈlɪkjʊləs/",
+   "meaning_vi": "lồi não dưới",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Trạm thính giác lớn ở trung não.",
+   "occurrences": [
+    {
+     "sentence_id": "s33",
+     "surface": "inferior colliculus"
+    }
+   ]
+  },
+  {
+   "id": "lateral-lemniscus",
+   "term": "lateral lemniscus",
+   "pos": "noun phrase",
+   "ipa": "/ˈlætərəl lɛmˈnɪskəs/",
+   "meaning_vi": "dải cảm giác bên",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Bó sợi thính giác đi lên từ cầu não tới lồi não dưới.",
+   "occurrences": [
+    {
+     "sentence_id": "s33",
+     "surface": "lateral lemniscus",
+     "vi_surface": "dải cảm giác bên"
+    }
+   ]
+  },
+  {
+   "id": "semicircular-canal",
+   "term": "semicircular canal",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛmiˈsɜːrkjələr kəˈnæl/",
+   "meaning_vi": "ống bán khuyên",
+   "category": "anatomy",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "semi-",
+     "type": "prefix",
+     "meaning_vi": "nửa"
+    },
+    {
+     "part": "circul-",
+     "type": "root",
+     "meaning_vi": "vòng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s37",
+     "surface": "semicircular canals",
+     "vi_surface": "ống bán khuyên"
+    },
+    {
+     "sentence_id": "s45",
+     "surface": "semicircular canals",
+     "vi_surface": "ống bán khuyên"
+    },
+    {
+     "sentence_id": "s46",
+     "surface": "semicircular canals",
+     "vi_surface": "ống bán khuyên"
+    }
+   ]
+  },
+  {
+   "id": "macula",
+   "term": "macula",
+   "pos": "noun",
+   "ipa": "/ˈmækjʊlə/",
+   "meaning_vi": "vết",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Biểu mô cảm giác của soan nang và cầu nang, cảm nhận gia tốc thẳng.",
+   "occurrences": [
+    {
+     "sentence_id": "s39",
+     "surface": "macula",
+     "vi_surface": "Vết"
+    },
+    {
+     "sentence_id": "s41",
+     "surface": "macula",
+     "vi_surface": "vết"
+    }
+   ]
+  },
+  {
+   "id": "otolithic-membrane",
+   "term": "otolithic membrane",
+   "pos": "noun phrase",
+   "ipa": "/ˌoʊtəˈlɪθɪk ˈmɛmbreɪn/",
+   "meaning_vi": "màng sỏi tai",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Lớp gel mang sỏi tai phủ trên vết.",
+   "morphology": [
+    {
+     "part": "oto-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "lith-",
+     "type": "root",
+     "meaning_vi": "đá"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s40",
+     "surface": "otolithic membrane",
+     "vi_surface": "màng sỏi tai"
+    }
+   ]
+  },
+  {
+   "id": "kinocilium",
+   "term": "kinocilium",
+   "pos": "noun",
+   "ipa": "/ˌkaɪnoʊˈsɪliəm/",
+   "meaning_vi": "lông động",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Lông thật duy nhất ở tế bào lông tiền đình.",
+   "morphology": [
+    {
+     "part": "kino-",
+     "type": "prefix",
+     "meaning_vi": "chuyển động"
+    },
+    {
+     "part": "cilium",
+     "type": "root",
+     "meaning_vi": "lông"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s42",
+     "surface": "kinocilia",
+     "vi_surface": "lông động"
+    }
+   ]
+  },
+  {
+   "id": "cupula",
+   "term": "cupula",
+   "pos": "noun",
+   "ipa": "/ˈkjuːpjʊlə/",
+   "meaning_vi": "vòm",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Khối gel trên mào bóng, bị nội dịch đẩy lệch khi quay đầu.",
+   "occurrences": [
+    {
+     "sentence_id": "s51",
+     "surface": "cupula",
+     "vi_surface": "vòm"
+    },
+    {
+     "sentence_id": "s52",
+     "surface": "cupula",
+     "vi_surface": "vòm"
+    }
+   ]
+  },
+  {
+   "id": "vestibulo-ocular-reflex",
+   "term": "vestibulo-ocular reflex",
+   "pos": "noun phrase",
+   "ipa": "/vɛˌstɪbjʊloʊˈɒkjʊlər ˈriːflɛks/",
+   "meaning_vi": "phản xạ tiền đình – mắt",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Phản xạ giữ ảnh ổn định trên võng mạc khi đầu chuyển động.",
+   "abbreviation": "VOR",
+   "occurrences": [
+    {
+     "sentence_id": "s57",
+     "surface": "vestibulo-ocular reflex",
+     "vi_surface": "Phản xạ tiền đình – mắt"
+    }
+   ]
+  },
+  {
+   "id": "ampullopetal",
+   "term": "ampullopetal",
+   "pos": "adjective",
+   "ipa": "/ˌæmpəˈlɒpɪtəl/",
+   "meaning_vi": "hướng về bóng",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Dòng nội dịch chảy về phía bóng.",
+   "morphology": [
+    {
+     "part": "ampull-",
+     "type": "root",
+     "meaning_vi": "bóng"
+    },
+    {
+     "part": "-petal",
+     "type": "suffix",
+     "meaning_vi": "hướng về"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s58",
+     "surface": "ampullopetal"
+    }
+   ]
+  }
+ ]
+}

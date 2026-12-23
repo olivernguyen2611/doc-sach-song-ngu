@@ -1,0 +1,830 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch07",
+ "lesson_id": "ch07-l04",
+ "title_en": "Vestibular Physiology (Fig. 7.8–7.9)",
+ "title_vi": "Sinh lý tiền đình (Hình 7.8–7.9)",
+ "specialty": "ent",
+ "source": {
+  "pages": "95-97"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "95"
+  },
+  {
+   "id": "b2",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "page_marker",
+   "page": "96"
+  },
+  {
+   "id": "b4",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s8"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s23"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s36"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44",
+    "s45",
+    "s46"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s47",
+    "s48",
+    "s49",
+    "s50",
+    "s51",
+    "s52",
+    "s53",
+    "s54",
+    "s55",
+    "s56"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "page_marker",
+   "page": "97"
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s57",
+    "s58",
+    "s59",
+    "s60",
+    "s61",
+    "s62",
+    "s63"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "<b>Fig. 7.8</b> Physiology of the semicircular canals.",
+   "vi": "<b>Hình 7.8</b> Sinh lý của ống bán khuyên."
+  },
+  {
+   "id": "s2",
+   "en": "At rest, vestibular afferents maintain resting discharge activity (<b>a</b>).",
+   "vi": "Lúc nghỉ, sợi hướng tâm tiền đình duy trì hoạt động phóng điện nghỉ ( <b>a</b> )."
+  },
+  {
+   "id": "s3",
+   "en": "In a head frame of reference, during a head angular acceleration (head rotation), the head with the labyrinth and endolymph rotate to either the left (<b>b</b>) or to the right (<b>c</b>).",
+   "vi": "Trong hệ quy chiếu của đầu, khi có gia tốc góc của đầu (xoay đầu), đầu cùng mê nhĩ và nội dịch xoay sang trái ( <b>b</b> ) hoặc sang phải ( <b>c</b> )."
+  },
+  {
+   "id": "s4",
+   "en": "Due to inertia, there is relative endolymph flow in the opposite direction that induces deflection of the lateral semicircular canal cupula.",
+   "vi": "Do quán tính, có dòng nội dịch tương đối theo chiều ngược lại, làm lệch vòm của ống bán khuyên ngoài."
+  },
+  {
+   "id": "s5",
+   "en": "From a cupula frame of reference, the cupula is either deflected in an inhibitory direction (<b>b</b>), resulting in decreased vestibular afferent discharge, or an excitatory direction (<b>c</b>), resulting in increased vestibular afferent discharge.",
+   "vi": "Từ hệ quy chiếu của vòm, vòm bị lệch hoặc theo hướng ức chế ( <b>b</b> ), làm giảm phóng điện hướng tâm tiền đình, hoặc theo hướng kích thích ( <b>c</b> ), làm tăng phóng điện hướng tâm tiền đình."
+  },
+  {
+   "id": "s6",
+   "en": "(©Bryan Ward.",
+   "vi": "(©Bryan Ward."
+  },
+  {
+   "id": "s7",
+   "en": "Used with permission)",
+   "vi": "Used with permission)"
+  },
+  {
+   "id": "s8",
+   "en": "Otolith Physiology",
+   "vi": "Sinh lý sỏi tai"
+  },
+  {
+   "id": "s9",
+   "en": "The presence of otoconia on the surface of the utricular and saccular maculae allow these organs to sense linear accelerations.",
+   "vi": "Sự hiện diện của sỏi tai trên bề mặt vết soan nang và vết cầu nang cho phép các cơ quan này cảm nhận gia tốc thẳng."
+  },
+  {
+   "id": "s10",
+   "en": "Otoconia increase the density of the macula.",
+   "vi": "Sỏi tai làm tăng tỉ trọng của vết."
+  },
+  {
+   "id": "s11",
+   "en": "With head translation the otoconial membrane lags with inertia behind the head movements and with head tilt it falls with gravity like a slab avalanche.",
+   "vi": "Khi đầu tịnh tiến, màng sỏi tai trễ lại do quán tính so với cử động đầu, và khi nghiêng đầu, nó rơi theo trọng lực như một khối tuyết lở."
+  },
+  {
+   "id": "s12",
+   "en": "The hair cells embedded within the gelatinous layer deflect as the otoconial membrane lags with inertia or falls with gravity.",
+   "vi": "Các tế bào lông cắm trong lớp keo bị lệch khi màng sỏi tai trễ lại do quán tính hoặc rơi theo trọng lực."
+  },
+  {
+   "id": "s13",
+   "en": "Unlike hair cells in the semicircular canal cristae, the hair cells of the otoconial organs do not have uniform polarity across their surface.",
+   "vi": "Khác với tế bào lông ở mào ống bán khuyên, tế bào lông của cơ quan sỏi tai không có cực tính đồng nhất trên toàn bề mặt."
+  },
+  {
+   "id": "s14",
+   "en": "The directions of relative movement of the otoconial membrane that preferentially stimulate macular hair cells are represented by sensory force vectors in Fig. 7.7b.",
+   "vi": "Các hướng chuyển động tương đối của màng sỏi tai kích thích ưu tiên tế bào lông của vết được biểu diễn bằng các véc-tơ lực cảm giác ở Hình 7.7b."
+  },
+  {
+   "id": "s15",
+   "en": "Despite the pattern of sensory force vectors, the forces imparted on the otoconial membrane by linear acceleration are uniform, creating a symphony of activation and inhibition in the otoconial organs even within the same macula.",
+   "vi": "Dù kiểu véc-tơ lực cảm giác như vậy, lực do gia tốc thẳng tác động lên màng sỏi tai là đồng nhất, tạo nên một bản giao hưởng của hoạt hóa và ức chế trong các cơ quan sỏi tai, ngay cả trong cùng một vết."
+  },
+  {
+   "id": "s16",
+   "en": "The brain interprets direction and magnitude of the head movement from the patterns of stimulation and inhibition (Fig. 7.9).",
+   "vi": "Não diễn giải hướng và độ lớn của cử động đầu từ các kiểu kích thích và ức chế (Hình 7.9)."
+  },
+  {
+   "id": "s17",
+   "en": "The utricle primarily senses lateral tilt and head translation, while the saccule senses front-to-back tilt and translation in line with gravity.",
+   "vi": "Soan nang chủ yếu cảm nhận nghiêng sang bên và tịnh tiến đầu, còn cầu nang cảm nhận nghiêng trước – sau và tịnh tiến theo phương trọng lực."
+  },
+  {
+   "id": "s18",
+   "en": "Inertial sensors like otoconial organs cannot distinguish a static tilt from a linear translation.",
+   "vi": "Các cảm biến quán tính như cơ quan sỏi tai không thể phân biệt nghiêng tĩnh với tịnh tiến thẳng."
+  },
+  {
+   "id": "s19",
+   "en": "Due to Einstein’s equivalence principle of gravitational and inertial mass, a static tilt to one side provides a force equivalent to a translation to the other side (Fig. 7.9b, c).",
+   "vi": "Do nguyên lý tương đương giữa khối lượng hấp dẫn và khối lượng quán tính của Einstein, nghiêng tĩnh sang một bên tạo ra lực tương đương với tịnh tiến sang bên kia (Hình 7.9b, c)."
+  },
+  {
+   "id": "s20",
+   "en": "This is an important problem because the head movements are completely different and in opposite directions.",
+   "vi": "Đây là một vấn đề quan trọng vì các cử động đầu này hoàn toàn khác nhau và ngược chiều nhau."
+  },
+  {
+   "id": "s21",
+   "en": "We now understand that additional input from the semicircular canals allows us to distinguish a head tilt from a translation [3, 62], and that this information is processed separately in the central nervous system [4].",
+   "vi": "Hiện nay ta hiểu rằng đường vào bổ sung từ ống bán khuyên cho phép phân biệt nghiêng đầu với tịnh tiến [3, 62], và thông tin này được xử lý riêng ở hệ thần kinh trung ương [4]."
+  },
+  {
+   "id": "s22",
+   "en": "This is relevant for patients with vestibular migraine who may have difficulty integrating canal and otolith information [53] and is particularly important for space exploration where microgravity makes the macula a less reliable sensor (see below).",
+   "vi": "Điều này có ý nghĩa với bệnh nhân migraine tiền đình, những người có thể khó tích hợp thông tin từ ống bán khuyên và sỏi tai [53], và đặc biệt quan trọng trong thám hiểm không gian, nơi vi trọng lực làm vết trở thành cảm biến kém tin cậy hơn (xem dưới đây)."
+  },
+  {
+   "id": "s23",
+   "en": "Vestibular Reflexes",
+   "vi": "Các phản xạ tiền đình"
+  },
+  {
+   "id": "s24",
+   "en": "In order for us to see an object clearly, the object of interest must remain steady on the fovea, a central portion of the retina that permits the highest visual acuity.",
+   "vi": "Để nhìn rõ một vật, vật cần quan sát phải ổn định trên hố trung tâm (fovea) – phần trung tâm của võng mạc cho thị lực cao nhất."
+  },
+  {
+   "id": "s25",
+   "en": "Small deviations off the fovea creates a large decrease in visual acuity, so that when an object moves across the retina, it appears blurred.",
+   "vi": "Lệch nhỏ khỏi hố trung tâm đã làm thị lực giảm nhiều, vì vậy khi một vật di chuyển ngang qua võng mạc, nó trông bị nhòe."
+  },
+  {
+   "id": "s26",
+   "en": "There are several types of eye movements that function to get an image to the fovea or to keep it there.",
+   "vi": "Có nhiều loại cử động mắt giúp đưa hình ảnh tới hố trung tâm hoặc giữ nó ở đó."
+  },
+  {
+   "id": "s27",
+   "en": "Saccades (rapid eye movements that take the eyes from one point to another) and quick vergence (rapid movement of both eyes to either a near or far target) are two types of eye movements that bring objects to the fovea.",
+   "vi": "Vận động nhanh của mắt (saccade – cử động mắt nhanh đưa mắt từ điểm này sang điểm khác) và quy tụ nhanh (cử động nhanh của hai mắt tới mục tiêu gần hoặc xa) là hai loại cử động mắt đưa vật tới hố trung tâm."
+  },
+  {
+   "id": "s28",
+   "en": "Smooth pursuit (a visually induced reflex to track a moving object) and the vestibulo-ocular reflex (VOR) keeps an image on the fovea once it is there.",
+   "vi": "Theo dõi đều (smooth pursuit – một phản xạ do thị giác khởi phát để bám theo vật chuyển động) và phản xạ tiền đình – mắt (VOR) giữ hình ảnh trên hố trung tâm khi nó đã ở đó."
+  },
+  {
+   "id": "s29",
+   "en": "For slow-moving objects, smooth pursuit adequately keeps an object steady on the fovea.",
+   "vi": "Với các vật chuyển động chậm, theo dõi đều đủ để giữ vật ổn định trên hố trung tâm."
+  },
+  {
+   "id": "s30",
+   "en": "For faster movements, however, such as the head movements during walking, smooth pursuit fails, and we need a faster reflex.",
+   "vi": "Tuy nhiên, với các chuyển động nhanh hơn, như cử động đầu khi đi bộ, theo dõi đều thất bại và cần một phản xạ nhanh hơn."
+  },
+  {
+   "id": "s31",
+   "en": "The vestibular system primarily drives fast reflexes.",
+   "vi": "Hệ tiền đình chủ yếu điều khiển các phản xạ nhanh."
+  },
+  {
+   "id": "s32",
+   "en": "For quick movements such as those imposed on the head during walking or running, the eyes must move with the appropriate speed and timing in order to compensate for the movement of the head.",
+   "vi": "Với các chuyển động nhanh như khi đầu bị lắc trong lúc đi bộ hay chạy, mắt phải chuyển động với tốc độ và thời điểm phù hợp để bù cho cử động của đầu."
+  },
+  {
+   "id": "s33",
+   "en": "Furthermore, postural reflexes are needed to adjust for sudden changes in head position.",
+   "vi": "Hơn nữa, cần các phản xạ tư thế để điều chỉnh khi vị trí đầu thay đổi đột ngột."
+  },
+  {
+   "id": "s34",
+   "en": "The vestibulo-ocular and vestibulo-spinal reflexes are critical for maintaining both clear vision and stable posture during both planned and unplanned head movements.",
+   "vi": "Phản xạ tiền đình – mắt và tiền đình – tủy sống có vai trò then chốt để duy trì cả thị lực rõ và tư thế ổn định trong các cử động đầu có chủ định lẫn không chủ định."
+  },
+  {
+   "id": "s35",
+   "en": "Increasing evidence also supports that the vestibular system is involved in rapidly sensing changes in posture for blood pressure control.",
+   "vi": "Ngày càng có nhiều bằng chứng cho thấy hệ tiền đình còn tham gia cảm nhận nhanh thay đổi tư thế để kiểm soát huyết áp."
+  },
+  {
+   "id": "s36",
+   "en": "Vestibulo-Ocular Reflexes",
+   "vi": "Phản xạ tiền đình – mắt"
+  },
+  {
+   "id": "s37",
+   "en": "Projections from the vestibular system to oculomotor nuclei serve to keep images steady on the fovea while the head is rotating, tilting, or translating through space.",
+   "vi": "Các đường chiếu từ hệ tiền đình tới các nhân vận nhãn giúp giữ hình ảnh ổn định trên hố trung tâm khi đầu đang xoay, nghiêng hoặc tịnh tiến trong không gian."
+  },
+  {
+   "id": "s38",
+   "en": "The angular VOR is classically recognized as a three-neuron arc that includes the vestibular afferent, an interneuron, and an oculomotor neuron.",
+   "vi": "VOR góc kinh điển được xem là một cung ba nơron gồm sợi hướng tâm tiền đình, một nơron trung gian và một nơron vận nhãn."
+  },
+  {
+   "id": "s39",
+   "en": "Its purpose is to keep an image fixed on the retina during an angular head rotation, and it does so with great accuracy [80].",
+   "vi": "Mục đích của nó là giữ hình ảnh cố định trên võng mạc khi đầu xoay góc, và nó làm điều đó với độ chính xác rất cao [80]."
+  },
+  {
+   "id": "s40",
+   "en": "The extraocular muscles are roughly aligned with the orientations of the semicircular canals (Fig. 7.10).",
+   "vi": "Các cơ vận nhãn ngoài gần như thẳng hàng với định hướng của các ống bán khuyên (Hình 7.10)."
+  },
+  {
+   "id": "s41",
+   "en": "This contributes to any head rotation rapidly translating into an accurate eye rotation.",
+   "vi": "Điều này góp phần giúp mọi cử động xoay đầu được chuyển nhanh thành cử động xoay mắt chính xác."
+  },
+  {
+   "id": "s42",
+   "en": "The angular VOR is among the fastest human reflexes, with a response latency of approximately 8 ms [20].",
+   "vi": "VOR góc nằm trong số các phản xạ nhanh nhất của người, với thời gian tiềm đáp ứng khoảng 8 ms [20]."
+  },
+  {
+   "id": "s43",
+   "en": "The rate limiting step in neural transmission is the synapse.",
+   "vi": "Bước giới hạn tốc độ trong dẫn truyền thần kinh là synap."
+  },
+  {
+   "id": "s44",
+   "en": "There are only three neurons between the end organ’s highly sensitive hair cell mechanoreceptor and the corresponding fast contractions of the extraocular muscles.",
+   "vi": "Chỉ có ba nơron giữa thụ thể cơ học tế bào lông rất nhạy của cơ quan tận và sự co nhanh tương ứng của các cơ vận nhãn ngoài."
+  },
+  {
+   "id": "s45",
+   "en": "For comparison, the latency of smooth pursuit is approximately 100 ms [17].",
+   "vi": "Để so sánh, thời gian tiềm của theo dõi đều khoảng 100 ms [17]."
+  },
+  {
+   "id": "s46",
+   "en": "Visually induced reflexes are too slow to provide compensatory eye movements during quick head movements.",
+   "vi": "Các phản xạ do thị giác khởi phát quá chậm để tạo cử động mắt bù trừ khi cử động đầu nhanh."
+  },
+  {
+   "id": "s47",
+   "en": "The neural pathway for the angular VOR for a horizontal head rotation (the three-neuron arc) and appropriate compensatory eye movement is shown in Fig. 7.11.",
+   "vi": "Đường thần kinh của VOR góc khi xoay đầu theo chiều ngang (cung ba nơron) và cử động mắt bù trừ thích hợp được trình bày ở Hình 7.11."
+  },
+  {
+   "id": "s48",
+   "en": "For a rightward horizontal head rotation, there is relative excitation of the right lateral semicircular canal afferents and an accompanying increase in firing activity at the right medial vestibular nucleus.",
+   "vi": "Khi xoay đầu ngang sang phải, có sự kích thích tương đối các sợi hướng tâm ống bán khuyên ngoài bên phải, kèm tăng hoạt động phóng điện ở nhân tiền đình trong bên phải."
+  },
+  {
+   "id": "s49",
+   "en": "This sends excitatory projections to the contralateral left lateral rectus and the ipsilateral right medial rectus via the medial longitudinal fasciculus, while simultaneously inhibiting the contralateral left medial rectus and the ipsilateral right lateral rectus (not shown).",
+   "vi": "Nhân này gửi các đường chiếu kích thích tới cơ thẳng ngoài bên trái (đối bên) và cơ thẳng trong bên phải (cùng bên) qua bó dọc giữa, đồng thời ức chế cơ thẳng trong bên trái (đối bên) và cơ thẳng ngoài bên phải (cùng bên) (không trình bày trong hình)."
+  },
+  {
+   "id": "s50",
+   "en": "The net result is a vestibular-induced eye movement to the left.",
+   "vi": "Kết quả chung là cử động mắt do tiền đình gây ra sang trái."
+  },
+  {
+   "id": "s51",
+   "en": "For a rightward head rotation, the eyes should drift to the left in order to keep the object stable on the fovea.",
+   "vi": "Khi xoay đầu sang phải, mắt cần trôi sang trái để giữ vật ổn định trên hố trung tâm."
+  },
+  {
+   "id": "s52",
+   "en": "Since the semicircular canals are coplanar, the mirror image occurs on the contralateral side.",
+   "vi": "Vì các ống bán khuyên đồng phẳng, hình ảnh đối xứng xảy ra ở bên đối diện."
+  },
+  {
+   "id": "s53",
+   "en": "The same rightward head rotation leads to inhibition of the left lateral semicircular canal, resulting in inhibition of the left medial rectus and right lateral rectus.",
+   "vi": "Cùng cú xoay đầu sang phải đó dẫn tới ức chế ống bán khuyên ngoài bên trái, gây ức chế cơ thẳng trong bên trái và cơ thẳng ngoài bên phải."
+  },
+  {
+   "id": "s54",
+   "en": "The end physiological outcome is the same when considering one or both sides in this example; nevertheless, it is important to recall that for any head movement one side is being excited, while the other is being inhibited.",
+   "vi": "Kết quả sinh lý cuối cùng là như nhau khi xét một hay cả hai bên trong ví dụ này; tuy nhiên, cần nhớ rằng với mọi cử động đầu, một bên bị kích thích trong khi bên kia bị ức chế."
+  },
+  {
+   "id": "s55",
+   "en": "Although excitation is stronger than inhibition, the inhibitory contribution from the contralateral side accounts for why patients with loss of vestibular function on one side can still generate a VOR response to some slower head rotations ipsilateral to their lesioned side.",
+   "vi": "Dù kích thích mạnh hơn ức chế, phần đóng góp ức chế từ bên đối diện giải thích vì sao bệnh nhân mất chức năng tiền đình một bên vẫn có thể tạo đáp ứng VOR với một số cử động xoay đầu chậm hơn về phía bên tổn thương."
+  },
+  {
+   "id": "s56",
+   "en": "This same push-pull pathway also exists for the vertical canals, with their neural projections ending on extraocular muscles that align with the vertical canals that are being stimulated or inhibited during the head rotation (Fig. 7.10).",
+   "vi": "Đường đẩy – kéo (push-pull) này cũng tồn tại ở các ống đứng, với các đường chiếu thần kinh tận cùng ở các cơ vận nhãn ngoài thẳng hàng với các ống đứng bị kích thích hoặc ức chế khi xoay đầu (Hình 7.10)."
+  },
+  {
+   "id": "s57",
+   "en": "<b>Fig. 7.9</b> Physiology of the otoconial organs (<b>a</b>) At rest there is a baseline firing rate of otolithic afferents of the utricle (shown) and saccule.",
+   "vi": "<b>Hình 7.9</b> Sinh lý của cơ quan sỏi tai. ( <b>a</b> ) Lúc nghỉ có tần số phóng điện nền của các sợi hướng tâm sỏi tai ở soan nang (trong hình) và cầu nang."
+  },
+  {
+   "id": "s58",
+   "en": "With left head tilt (<b>b</b>) the otoconial membrane falls with gravity, resulting in a portion of the hair cells being deflected in an excitatory direction and others deflected in an inhibitory direction.",
+   "vi": "Khi nghiêng đầu sang trái ( <b>b</b> ), màng sỏi tai rơi theo trọng lực, làm một phần tế bào lông bị lệch theo hướng kích thích và các tế bào khác lệch theo hướng ức chế."
+  },
+  {
+   "id": "s59",
+   "en": "This information is synthesized in the vestibular nucleus.",
+   "vi": "Thông tin này được tổng hợp ở nhân tiền đình."
+  },
+  {
+   "id": "s60",
+   "en": "(<b>c</b>) If a person translates to the right, the same net force is transmitted to the otoconial membrane, resulting in the same activity as a head tilt to the left (<b>b</b>).",
+   "vi": "( <b>c</b> ) Nếu một người tịnh tiến sang phải, cùng một lực chung được truyền tới màng sỏi tai, tạo ra cùng hoạt động như khi nghiêng đầu sang trái ( <b>b</b> )."
+  },
+  {
+   "id": "s61",
+   "en": "The brain uses input from the semicircular canals to distinguish a head tilt from a translation.",
+   "vi": "Não dùng đường vào từ ống bán khuyên để phân biệt nghiêng đầu với tịnh tiến."
+  },
+  {
+   "id": "s62",
+   "en": "(©Bryan Ward.",
+   "vi": "(©Bryan Ward."
+  },
+  {
+   "id": "s63",
+   "en": "Used with permission) Inhibition Stimulation Left Anterior/Right Posterior Horizontal",
+   "vi": "Used with permission) Inhibition Stimulation Left Anterior/Right Posterior Horizontal"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "semicircular-canal",
+   "term": "semicircular canal",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛmiˈsɜːrkjələr kəˈnæl/",
+   "meaning_vi": "ống bán khuyên",
+   "category": "anatomy",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "semi-",
+     "type": "prefix",
+     "meaning_vi": "nửa"
+    },
+    {
+     "part": "circul-",
+     "type": "root",
+     "meaning_vi": "vòng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "semicircular canals",
+     "vi_surface": "ống bán khuyên"
+    },
+    {
+     "sentence_id": "s4",
+     "surface": "semicircular canal",
+     "vi_surface": "ống bán khuyên"
+    },
+    {
+     "sentence_id": "s13",
+     "surface": "semicircular canal",
+     "vi_surface": "ống bán khuyên"
+    }
+   ]
+  },
+  {
+   "id": "afferent",
+   "term": "afferent",
+   "pos": "adjective",
+   "ipa": "/ˈæfərənt/",
+   "meaning_vi": "hướng tâm",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Dẫn tín hiệu từ ngoại vi về trung ương.",
+   "morphology": [
+    {
+     "part": "af-",
+     "type": "prefix",
+     "meaning_vi": "về phía"
+    },
+    {
+     "part": "fer-",
+     "type": "root",
+     "meaning_vi": "mang"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "afferents",
+     "vi_surface": "hướng tâm"
+    },
+    {
+     "sentence_id": "s5",
+     "surface": "afferent",
+     "vi_surface": "hướng tâm"
+    },
+    {
+     "sentence_id": "s38",
+     "surface": "afferent",
+     "vi_surface": "hướng tâm"
+    }
+   ]
+  },
+  {
+   "id": "endolymph",
+   "term": "endolymph",
+   "pos": "noun",
+   "ipa": "/ˈɛndoʊlɪmf/",
+   "meaning_vi": "nội dịch",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Dịch giàu kali trong mê nhĩ màng.",
+   "morphology": [
+    {
+     "part": "endo-",
+     "type": "prefix",
+     "meaning_vi": "trong"
+    },
+    {
+     "part": "lymph",
+     "type": "root",
+     "meaning_vi": "dịch"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "endolymph",
+     "vi_surface": "nội dịch"
+    },
+    {
+     "sentence_id": "s4",
+     "surface": "endolymph",
+     "vi_surface": "nội dịch"
+    }
+   ]
+  },
+  {
+   "id": "labyrinth",
+   "term": "labyrinth",
+   "pos": "noun",
+   "ipa": "/ˈlæbərɪnθ/",
+   "meaning_vi": "mê nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Tai trong, gồm ốc tai và hệ tiền đình.",
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "labyrinth",
+     "vi_surface": "mê nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "cupula",
+   "term": "cupula",
+   "pos": "noun",
+   "ipa": "/ˈkjuːpjʊlə/",
+   "meaning_vi": "vòm",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Khối gel trên mào bóng, bị nội dịch đẩy lệch khi quay đầu.",
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "cupula",
+     "vi_surface": "vòm"
+    },
+    {
+     "sentence_id": "s5",
+     "surface": "cupula",
+     "vi_surface": "vòm"
+    }
+   ]
+  },
+  {
+   "id": "macula",
+   "term": "macula",
+   "pos": "noun",
+   "ipa": "/ˈmækjʊlə/",
+   "meaning_vi": "vết",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Biểu mô cảm giác của soan nang và cầu nang, cảm nhận gia tốc thẳng.",
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "maculae",
+     "vi_surface": "vết"
+    },
+    {
+     "sentence_id": "s10",
+     "surface": "macula",
+     "vi_surface": "vết"
+    },
+    {
+     "sentence_id": "s15",
+     "surface": "macula",
+     "vi_surface": "vết"
+    }
+   ]
+  },
+  {
+   "id": "otoconia",
+   "term": "otoconia",
+   "pos": "noun",
+   "ipa": "/ˌoʊtoʊˈkoʊniə/",
+   "meaning_vi": "sỏi tai",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Tinh thể canxi carbonat trên màng sỏi tai.",
+   "morphology": [
+    {
+     "part": "oto-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "conia",
+     "type": "root",
+     "meaning_vi": "bụi"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "otoconia",
+     "vi_surface": "sỏi tai"
+    },
+    {
+     "sentence_id": "s10",
+     "surface": "Otoconia",
+     "vi_surface": "Sỏi tai"
+    }
+   ]
+  },
+  {
+   "id": "hair-cell",
+   "term": "hair cell",
+   "pos": "noun phrase",
+   "ipa": "/hɛər sɛl/",
+   "meaning_vi": "tế bào lông",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Tế bào cảm giác chuyển dao động cơ học thành tín hiệu điện.",
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "hair cells",
+     "vi_surface": "tế bào lông"
+    },
+    {
+     "sentence_id": "s13",
+     "surface": "hair cells",
+     "vi_surface": "tế bào lông"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "hair cells",
+     "vi_surface": "tế bào lông"
+    }
+   ]
+  },
+  {
+   "id": "crista",
+   "term": "crista",
+   "pos": "noun",
+   "ipa": "/ˈkrɪstə/",
+   "meaning_vi": "mào bóng",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Gờ cảm giác trong bóng ống bán khuyên.",
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "cristae",
+     "vi_surface": "mào"
+    }
+   ]
+  },
+  {
+   "id": "utricle",
+   "term": "utricle",
+   "pos": "noun",
+   "ipa": "/ˈjuːtrɪkəl/",
+   "meaning_vi": "soan nang",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s17",
+     "surface": "utricle",
+     "vi_surface": "Soan nang"
+    },
+    {
+     "sentence_id": "s57",
+     "surface": "utricle",
+     "vi_surface": "soan nang"
+    }
+   ]
+  },
+  {
+   "id": "saccule",
+   "term": "saccule",
+   "pos": "noun",
+   "ipa": "/ˈsækjuːl/",
+   "meaning_vi": "cầu nang",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "sacc-",
+     "type": "root",
+     "meaning_vi": "túi"
+    },
+    {
+     "part": "-ule",
+     "type": "suffix",
+     "meaning_vi": "nhỏ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s17",
+     "surface": "saccule",
+     "vi_surface": "cầu nang"
+    },
+    {
+     "sentence_id": "s57",
+     "surface": "saccule",
+     "vi_surface": "cầu nang"
+    }
+   ]
+  },
+  {
+   "id": "saccade",
+   "term": "saccade",
+   "pos": "noun",
+   "ipa": "/səˈkɑːd/",
+   "meaning_vi": "saccade",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Cử động mắt nhanh chuyển điểm nhìn.",
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "Saccades",
+     "vi_surface": "saccade"
+    }
+   ]
+  },
+  {
+   "id": "vestibulo-ocular-reflex",
+   "term": "vestibulo-ocular reflex",
+   "pos": "noun phrase",
+   "ipa": "/vɛˌstɪbjʊloʊˈɒkjʊlər ˈriːflɛks/",
+   "meaning_vi": "phản xạ tiền đình – mắt",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Phản xạ giữ ảnh ổn định trên võng mạc khi đầu chuyển động.",
+   "abbreviation": "VOR",
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "vestibulo-ocular reflex",
+     "vi_surface": "phản xạ tiền đình – mắt"
+    },
+    {
+     "sentence_id": "s36",
+     "surface": "Vestibulo-Ocular Reflexes",
+     "vi_surface": "Phản xạ tiền đình – mắt"
+    }
+   ]
+  }
+ ]
+}

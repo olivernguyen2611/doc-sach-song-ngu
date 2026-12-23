@@ -1,0 +1,1508 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch03",
+ "lesson_id": "ch03-l02",
+ "title_en": "Anatomy of the Temporal Bone and Skull Base with Surgical Implications (Fig. 3.9–3.18)",
+ "title_vi": "Giải phẫu xương thái dương và nền sọ, ứng dụng trong phẫu thuật (Hình 3.9–3.18)",
+ "specialty": "ent",
+ "source": {
+  "pages": "29-34"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "29"
+  },
+  {
+   "id": "b2",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "page_marker",
+   "page": "30"
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s5",
+    "s6"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "page_marker",
+   "page": "31"
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s23",
+    "s24",
+    "s25",
+    "s26"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "page_marker",
+   "page": "32"
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "page_marker",
+   "page": "33"
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s45",
+    "s46"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s47",
+    "s48",
+    "s49",
+    "s50",
+    "s51",
+    "s52"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "page_marker",
+   "page": "34"
+  },
+  {
+   "id": "b16",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s53",
+    "s54",
+    "s55",
+    "s56",
+    "s57",
+    "s58",
+    "s59",
+    "s60",
+    "s61"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "<b>Fig. 3.9</b> The tympanic bone has a different shape at the annular level and at the bony cartilage junction.",
+   "vi": "<b>Hình 3.9</b> Xương nhĩ có hình dạng khác nhau ở mức vòng nhĩ và ở chỗ nối xương – sụn."
+  },
+  {
+   "id": "s2",
+   "en": "The scroll exists only laterally.",
+   "vi": "Gờ cuộn chỉ có ở phía ngoài."
+  },
+  {
+   "id": "s3",
+   "en": "Also of note, the tympanic membrane is tilted such that the anteroinferior canal is longer than the posterosuperior.",
+   "vi": "Cũng cần lưu ý màng nhĩ nghiêng sao cho ống tai trước dưới dài hơn ống tai sau trên."
+  },
+  {
+   "id": "s4",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  },
+  {
+   "id": "s5",
+   "en": "<b>Fig. 3.10</b> The anterior aspect of the ear canal (EAC) abuts the temporomandibular joint (TMJ).",
+   "vi": "<b>Hình 3.10</b> Mặt trước của ống tai (EAC) tiếp giáp khớp thái dương – hàm dưới (TMJ)."
+  },
+  {
+   "id": "s6",
+   "en": "Depending on the bone thickness, an apparent overhang may be present, obscuring the full view of the tym-",
+   "vi": "Tùy theo độ dày xương, có thể có một gờ nhô che khuất, làm không quan sát được toàn bộ màng"
+  },
+  {
+   "id": "s7",
+   "en": "<b>Fig. 3.11</b> Middle and inner ear.",
+   "vi": "<b>Hình 3.11</b> Tai giữa và tai trong."
+  },
+  {
+   "id": "s8",
+   "en": "The middle ear is comprised of the tympanic cavity, and the three ossicles: malleus, incus, and stapes.",
+   "vi": "Tai giữa gồm hòm nhĩ và ba xương con: xương búa, xương đe và xương bàn đạp."
+  },
+  {
+   "id": "s9",
+   "en": "The inner ear includes the cochlea, three semicircular canals, and vestibule.",
+   "vi": "Tai trong gồm ốc tai, ba ống bán khuyên và tiền đình."
+  },
+  {
+   "id": "s10",
+   "en": "The stapes, the smallest bone in the body, couples with the vestibule of the cochlea at the oval window.",
+   "vi": "Xương bàn đạp, xương nhỏ nhất cơ thể, khớp với tiền đình của ốc tai tại cửa sổ bầu dục."
+  },
+  {
+   "id": "s11",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use) panic membrane.",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use) nhĩ."
+  },
+  {
+   "id": "s12",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  },
+  {
+   "id": "s13",
+   "en": "<b>Fig. 3.12</b> Three layers comprise the tympanic membrane: a lateral squamous epithelium, a medial mucosal epithelium, and a middle fibrous layer called the pars propria.",
+   "vi": "<b>Hình 3.12</b> Màng nhĩ gồm ba lớp: lớp biểu mô vảy ở ngoài, lớp biểu mô niêm mạc ở trong và một lớp xơ ở giữa gọi là lớp riêng (pars propria)."
+  },
+  {
+   "id": "s14",
+   "en": "The tympanic membrane is divided into the pars tensa inferiorly and the pars flaccida superiorly.",
+   "vi": "Màng nhĩ được chia thành phần căng ở dưới và phần chùng ở trên."
+  },
+  {
+   "id": "s15",
+   "en": "The tympanic membrane couples with the ossicular chain through its attachment to the manubrium of the malleus.",
+   "vi": "Màng nhĩ liên kết với chuỗi xương con qua chỗ bám vào cán xương búa."
+  },
+  {
+   "id": "s16",
+   "en": "The notch of Rivinus is a gap in the tympanic ring superiorly.",
+   "vi": "Khuyết Rivinus là một khe hở ở phía trên của vòng nhĩ."
+  },
+  {
+   "id": "s17",
+   "en": "The anterior and posterior malleolar folds arise from the lateral process of the malleus and attach to the ends of the bony annulus.",
+   "vi": "Nếp búa trước và nếp búa sau xuất phát từ mỏm ngoài xương búa và bám vào hai đầu của vòng xương."
+  },
+  {
+   "id": "s18",
+   "en": "The epitympnaum, or attic, is the portion of the middle ear superior to the bony annulus, while the hypotympanum is inferior.",
+   "vi": "Thượng nhĩ, hay tầng trên, là phần tai giữa nằm trên vòng xương, trong khi hạ nhĩ nằm ở dưới."
+  },
+  {
+   "id": "s19",
+   "en": "The mesotympanum lies medial to the pars tensa.",
+   "vi": "Trung nhĩ nằm phía trong phần căng."
+  },
+  {
+   "id": "s20",
+   "en": "Within the epitympanum, medial to the pars flaccida and lateral to the neck of the malleus, is Prussak’s space.",
+   "vi": "Trong thượng nhĩ, phía trong phần chùng và phía ngoài cổ xương búa, là khoang Prussak."
+  },
+  {
+   "id": "s21",
+   "en": "This subspace of the epitympanum is notable as the location where pars flaccida acquired cholesteatomas form.",
+   "vi": "Khoang phụ này của thượng nhĩ đáng chú ý vì là nơi hình thành cholesteatoma mắc phải ở phần chùng."
+  },
+  {
+   "id": "s22",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  },
+  {
+   "id": "s23",
+   "en": "<b>Fig. 3.13</b> The protympanum, the portion of the tympanic cavity located anterior to the tympanic membrane, includes the orifice to the Eustachian tube.",
+   "vi": "<b>Hình 3.13</b> Tiền nhĩ (protympanum), phần hòm nhĩ nằm phía trước màng nhĩ, chứa lỗ vòi nhĩ."
+  },
+  {
+   "id": "s24",
+   "en": "The epitympanum contains the head of the malleus and the body and short process of the incus.",
+   "vi": "Thượng nhĩ chứa chỏm xương búa, thân và mỏm ngắn xương đe."
+  },
+  {
+   "id": "s25",
+   "en": "SSCC Superior semicircular canal.",
+   "vi": "SSCC: ống bán khuyên trên."
+  },
+  {
+   "id": "s26",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  },
+  {
+   "id": "s27",
+   "en": "<b>Fig. 3.14</b> The facial nerve arises from the lower lateral pons.",
+   "vi": "<b>Hình 3.14</b> Dây thần kinh mặt xuất phát từ phần dưới – ngoài cầu não."
+  },
+  {
+   "id": "s28",
+   "en": "It is divided into segments: cisternal (brainstem to porus acousticus), meatal (within the internal auditory canal from porus acousticus to fundus), labyrinthine (fundus to geniculate ganglion), horizontal or tympanic (geniculate ganglion to second genu), and vertical or mastoid (second genu to stylomastoid foramen).",
+   "vi": "Dây được chia thành các đoạn: đoạn bể (từ thân não đến lỗ ống tai trong), đoạn ống tai trong (trong ống tai trong, từ lỗ ống tai trong đến đáy ống), đoạn mê nhĩ (từ đáy ống đến hạch gối), đoạn ngang hay đoạn nhĩ (từ hạch gối đến khuỷu thứ hai) và đoạn dọc hay đoạn chũm (từ khuỷu thứ hai đến lỗ trâm chũm)."
+  },
+  {
+   "id": "s29",
+   "en": "The first branch of the facial nerve, the greater superficial petrosal nerve (GSPN), arises from the geniculate ganglion and carries preganglionic parasympathetic fibers from the superior salivary nucleus to the sphenopalatine ganglion.",
+   "vi": "Nhánh đầu tiên của dây thần kinh mặt, dây thần kinh đá nông lớn (GSPN), xuất phát từ hạch gối và mang các sợi phó giao cảm trước hạch từ nhân nước bọt trên đến hạch bướm khẩu cái."
+  },
+  {
+   "id": "s30",
+   "en": "The corresponding postganglionic parasympathetic fibers synapse at the lacrimal gland and mucosa of the nasal cavity and palate.",
+   "vi": "Các sợi phó giao cảm sau hạch tương ứng đến tuyến lệ và niêm mạc hốc mũi và khẩu cái."
+  },
+  {
+   "id": "s31",
+   "en": "Within the cisternal and meatal portions, no perineurium is present, only an arachnoidal covering.",
+   "vi": "Ở đoạn bể và đoạn ống tai trong không có bao ngoài bó sợi thần kinh (perineurium), chỉ có lớp màng nhện bao phủ."
+  },
+  {
+   "id": "s32",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  },
+  {
+   "id": "s33",
+   "en": "<b>Fig. 3.15</b> The intratemporal facial nerve lies within a bony channel called the Fallopian canal.",
+   "vi": "<b>Hình 3.15</b> Dây thần kinh mặt trong xương thái dương nằm trong một ống xương gọi là ống Fallope."
+  },
+  {
+   "id": "s34",
+   "en": "The labyrinthine segment (Lab) is the shortest, narrowest segment.",
+   "vi": "Đoạn mê nhĩ (Lab) là đoạn ngắn nhất, hẹp nhất."
+  },
+  {
+   "id": "s35",
+   "en": "The geniculate ganglion, also known as the first genu, is dehiscent on the middle fossa floor in 25% of ears.",
+   "vi": "Hạch gối, còn gọi là khuỷu thứ nhất, bị hở xương ở sàn hố sọ giữa ở 25% số tai."
+  },
+  {
+   "id": "s36",
+   "en": "The horizontal (Horiz) segment traverses the middle ear floor superior to the cochleariform process and stapes.",
+   "vi": "Đoạn ngang (Horiz) đi trên thành trong hòm nhĩ, phía trên mỏm thìa và xương bàn đạp."
+  },
+  {
+   "id": "s37",
+   "en": "As the horizontal fallopian canal arises from the confluence of Reichert’s cartilage and the otic capsule cartilage in development, it is the segment most commonly dehiscent.",
+   "vi": "Do ống Fallope đoạn ngang hình thành từ chỗ hợp lưu của sụn Reichert và sụn bao tai trong quá trình phát triển, đây là đoạn thường bị hở xương nhất."
+  },
+  {
+   "id": "s38",
+   "en": "The pyramidal eminence is a landmark for the second genu, which marks the beginning of the vertical (Vert) segment.",
+   "vi": "Lồi tháp là mốc của khuỷu thứ hai, đánh dấu chỗ bắt đầu của đoạn dọc (Vert)."
+  },
+  {
+   "id": "s39",
+   "en": "There are three intratemporal branches of the facial nerve: the greater superficial petrosal nerve (GSPN), nerve to stapedius muscle, and chorda tympani.",
+   "vi": "Có ba nhánh trong xương thái dương của dây thần kinh mặt: dây thần kinh đá nông lớn (GSPN), dây thần kinh cơ bàn đạp và dây thừng nhĩ."
+  },
+  {
+   "id": "s40",
+   "en": "GSPN branches off from the geniculate ganglion and contains preganglionic parasympathetic fibers to the lacrimal gland and mucous membranes of the nasal cavity and palate, as well as afferent taste fibers from the soft palate.",
+   "vi": "GSPN tách ra từ hạch gối và chứa các sợi phó giao cảm trước hạch đến tuyến lệ và niêm mạc hốc mũi và khẩu cái, cũng như các sợi vị giác hướng tâm từ khẩu cái mềm."
+  },
+  {
+   "id": "s41",
+   "en": "The nerve to stapedius and chorda tympani arise from the vertical segment.",
+   "vi": "Dây thần kinh cơ bàn đạp và dây thừng nhĩ xuất phát từ đoạn dọc."
+  },
+  {
+   "id": "s42",
+   "en": "Jacobsen’s nerve, the tympanic branch of the glossopharyngeal nerve, enters the middle ear via the inferior tympanic canaliculus and is often visualized overlying the cochlear promontory.",
+   "vi": "Dây Jacobson, nhánh nhĩ của dây thần kinh thiệt hầu, vào tai giữa qua tiểu quản nhĩ dưới và thường thấy nằm trên ụ nhô ốc tai."
+  },
+  {
+   "id": "s43",
+   "en": "HSCC Horizontal semicircular canal, PSCC posterior semicircular canal, RW round window.",
+   "vi": "HSCC: ống bán khuyên ngang; PSCC: ống bán khuyên sau; RW: cửa sổ tròn."
+  },
+  {
+   "id": "s44",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  },
+  {
+   "id": "s45",
+   "en": "<b>Fig. 3.16</b> The facial nerve exits the temporal bone at the stylomastoid foramen and then traverses the parotid gland to provide innervation to the muscles of facial expression in five terminal branches: temporal, zygomatic, buccal, marginal mandibular, and cervical.",
+   "vi": "<b>Hình 3.16</b> Dây thần kinh mặt ra khỏi xương thái dương ở lỗ trâm chũm rồi đi qua tuyến mang tai để chi phối các cơ biểu cảm mặt bằng năm nhánh tận: thái dương, gò má, má, bờ hàm dưới và cổ."
+  },
+  {
+   "id": "s46",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  },
+  {
+   "id": "s47",
+   "en": "<b>Fig. 3.17</b> The anatomical relations of the facial recess (blue shading) include the chorda tympani nerve, which branches from the mastoid segment of the facial nerve.",
+   "vi": "<b>Hình 3.17</b> Các liên quan giải phẫu của ngách mặt (tô xanh) gồm dây thừng nhĩ, tách từ đoạn chũm của dây thần kinh mặt."
+  },
+  {
+   "id": "s48",
+   "en": "It crosses deep to the tympanic annulus, lateral to the incus, and deep to the malleus before exiting the skull via the petrotympanic fissure.",
+   "vi": "Dây này bắt chéo phía sâu vòng nhĩ, phía ngoài xương đe và phía sâu xương búa trước khi ra khỏi sọ qua khe đá – nhĩ."
+  },
+  {
+   "id": "s49",
+   "en": "The chorda tympani nerve provides afferent taste sensation for the anterior two thirds of the tongue and efferent parasympathetic innervation of the submandibular and sublingual salivary glands.",
+   "vi": "Dây thừng nhĩ mang cảm giác vị giác hướng tâm cho hai phần ba trước lưỡi và chi phối phó giao cảm ly tâm cho tuyến nước bọt dưới hàm và dưới lưỡi."
+  },
+  {
+   "id": "s50",
+   "en": "The facial recess provides a surgical path to the middle ear via the mastoid.",
+   "vi": "Ngách mặt là đường phẫu thuật vào tai giữa qua xương chũm."
+  },
+  {
+   "id": "s51",
+   "en": "It is bounded by the facial nerve posteriorly, chorda tympani anteriorly, and incudal buttress superiorly.",
+   "vi": "Ngách được giới hạn bởi dây thần kinh mặt ở phía sau, dây thừng nhĩ ở phía trước và trụ xương đe (incudal buttress) ở phía trên."
+  },
+  {
+   "id": "s52",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  },
+  {
+   "id": "s53",
+   "en": "<b>Fig. 3.18</b> Malleus (<b>a</b>), incus (<b>b</b>), and stapes (<b>c</b>).",
+   "vi": "<b>Hình 3.18</b> Xương búa (<b>a</b>), xương đe (<b>b</b>) và xương bàn đạp (<b>c</b>)."
+  },
+  {
+   "id": "s54",
+   "en": "The three ossicles, or middle ear bones, act as a lever arm to amplify sound as it is conducted from the tympanic membrane to the oval window.",
+   "vi": "Ba xương con, hay các xương tai giữa, hoạt động như một cánh tay đòn để khuếch đại âm thanh khi được dẫn truyền từ màng nhĩ đến cửa sổ bầu dục."
+  },
+  {
+   "id": "s55",
+   "en": "The manubrium and lateral process of the malleus attach to the tympanic membrane.",
+   "vi": "Cán và mỏm ngoài xương búa bám vào màng nhĩ."
+  },
+  {
+   "id": "s56",
+   "en": "The head of the malleus, and the body and short process of the incus are located in the epitympanum, while the remainder of the ossicular components are in the mesotympanum.",
+   "vi": "Chỏm xương búa, thân và mỏm ngắn xương đe nằm trong thượng nhĩ, trong khi phần còn lại của các xương con nằm trong trung nhĩ."
+  },
+  {
+   "id": "s57",
+   "en": "The head of the stapes articulates with the lenticular process of the incus.",
+   "vi": "Chỏm xương bàn đạp khớp với mỏm đậu xương đe."
+  },
+  {
+   "id": "s58",
+   "en": "The footplate of the stapes is held in place by the annular ligament at the oval window.",
+   "vi": "Đế xương bàn đạp được giữ tại chỗ bởi dây chằng vòng ở cửa sổ bầu dục."
+  },
+  {
+   "id": "s59",
+   "en": "The stapedial tendon inserts on the posterior aspect of the stapes head.",
+   "vi": "Gân cơ bàn đạp bám vào mặt sau chỏm xương bàn đạp."
+  },
+  {
+   "id": "s60",
+   "en": "The tensor tympani tendon inserts on the medial aspect of the malleus manubrium.",
+   "vi": "Gân cơ căng màng nhĩ bám vào mặt trong cán xương búa."
+  },
+  {
+   "id": "s61",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "tympanic-membrane",
+   "term": "tympanic membrane",
+   "pos": "noun phrase",
+   "ipa": "/tɪmˈpænɪk ˈmɛmbreɪn/",
+   "meaning_vi": "màng nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "TM",
+   "morphology": [
+    {
+     "part": "tympan(o)-",
+     "type": "root",
+     "meaning_vi": "trống, màng nhĩ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "tympanic membrane",
+     "vi_surface": "màng nhĩ"
+    },
+    {
+     "sentence_id": "s13",
+     "surface": "tympanic membrane",
+     "vi_surface": "Màng nhĩ"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "tympanic membrane",
+     "vi_surface": "Màng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "malleus",
+   "term": "malleus",
+   "pos": "noun",
+   "ipa": "/ˈmæliəs/",
+   "meaning_vi": "xương búa",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "malleus",
+     "vi_surface": "xương búa"
+    },
+    {
+     "sentence_id": "s15",
+     "surface": "malleus",
+     "vi_surface": "xương búa"
+    },
+    {
+     "sentence_id": "s17",
+     "surface": "malleus",
+     "vi_surface": "xương búa"
+    }
+   ]
+  },
+  {
+   "id": "stapes",
+   "term": "stapes",
+   "pos": "noun",
+   "ipa": "/ˈsteɪpiːz/",
+   "meaning_vi": "xương bàn đạp",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    },
+    {
+     "sentence_id": "s10",
+     "surface": "stapes",
+     "vi_surface": "Xương bàn đạp"
+    },
+    {
+     "sentence_id": "s36",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    }
+   ]
+  },
+  {
+   "id": "incus",
+   "term": "incus",
+   "pos": "noun",
+   "ipa": "/ˈɪŋkəs/",
+   "meaning_vi": "xương đe",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "incus",
+     "vi_surface": "xương đe"
+    },
+    {
+     "sentence_id": "s24",
+     "surface": "incus",
+     "vi_surface": "xương đe"
+    },
+    {
+     "sentence_id": "s48",
+     "surface": "incus",
+     "vi_surface": "xương đe"
+    }
+   ]
+  },
+  {
+   "id": "tympanic-cavity",
+   "term": "tympanic cavity",
+   "pos": "noun phrase",
+   "ipa": "/tɪmˈpænɪk ˈkævəti/",
+   "meaning_vi": "hòm nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "tympanic cavity",
+     "vi_surface": "hòm nhĩ"
+    },
+    {
+     "sentence_id": "s23",
+     "surface": "tympanic cavity",
+     "vi_surface": "hòm nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "ossicle",
+   "term": "ossicle",
+   "pos": "noun",
+   "ipa": "/ˈɑːsɪkəl/",
+   "meaning_vi": "xương con",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Ba xương nhỏ của tai giữa: búa, đe, bàn đạp.",
+   "morphology": [
+    {
+     "part": "oss-",
+     "type": "root",
+     "meaning_vi": "xương"
+    },
+    {
+     "part": "-icle",
+     "type": "suffix",
+     "meaning_vi": "nhỏ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "ossicles",
+     "vi_surface": "xương con"
+    },
+    {
+     "sentence_id": "s54",
+     "surface": "ossicles",
+     "vi_surface": "xương con"
+    }
+   ]
+  },
+  {
+   "id": "semicircular-canal",
+   "term": "semicircular canal",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛmiˈsɜːrkjələr kəˈnæl/",
+   "meaning_vi": "ống bán khuyên",
+   "category": "anatomy",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "semi-",
+     "type": "prefix",
+     "meaning_vi": "nửa"
+    },
+    {
+     "part": "circul-",
+     "type": "root",
+     "meaning_vi": "vòng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "semicircular canals",
+     "vi_surface": "ống bán khuyên"
+    },
+    {
+     "sentence_id": "s25",
+     "surface": "semicircular canal",
+     "vi_surface": "ống bán khuyên"
+    },
+    {
+     "sentence_id": "s43",
+     "surface": "semicircular canal",
+     "vi_surface": "ống bán khuyên"
+    }
+   ]
+  },
+  {
+   "id": "vestibule",
+   "term": "vestibule",
+   "pos": "noun",
+   "ipa": "/ˈvɛstɪbjuːl/",
+   "meaning_vi": "tiền đình",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "vestibule",
+     "vi_surface": "tiền đình"
+    },
+    {
+     "sentence_id": "s10",
+     "surface": "vestibule",
+     "vi_surface": "tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "cochlea",
+   "term": "cochlea",
+   "pos": "noun",
+   "ipa": "/ˈkoʊkliə/",
+   "meaning_vi": "ốc tai",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần tai trong hình xoắn ốc, chứa cơ quan thính giác.",
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    },
+    {
+     "sentence_id": "s10",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "oval-window",
+   "term": "oval window",
+   "pos": "noun phrase",
+   "ipa": "/ˈoʊvəl ˈwɪndoʊ/",
+   "meaning_vi": "cửa sổ bầu dục",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Lỗ ở tiền đình được đế xương bàn đạp đậy kín.",
+   "occurrences": [
+    {
+     "sentence_id": "s10",
+     "surface": "oval window",
+     "vi_surface": "cửa sổ bầu dục"
+    },
+    {
+     "sentence_id": "s54",
+     "surface": "oval window",
+     "vi_surface": "cửa sổ bầu dục"
+    },
+    {
+     "sentence_id": "s58",
+     "surface": "oval window",
+     "vi_surface": "cửa sổ bầu dục"
+    }
+   ]
+  },
+  {
+   "id": "squamous",
+   "term": "squamous",
+   "pos": "adjective",
+   "ipa": "/ˈskweɪməs/",
+   "meaning_vi": "trai",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Phần dẹt hình vảy của xương thái dương.",
+   "morphology": [
+    {
+     "part": "squam-",
+     "type": "root",
+     "meaning_vi": "vảy"
+    },
+    {
+     "part": "-ous",
+     "type": "suffix",
+     "meaning_vi": "thuộc về"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "squamous"
+    }
+   ]
+  },
+  {
+   "id": "pars-flaccida",
+   "term": "pars flaccida",
+   "pos": "noun phrase",
+   "ipa": "/pɑːrz ˈflæksɪdə/",
+   "meaning_vi": "phần chùng",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Phần nhỏ phía trên màng nhĩ, mềm, không có lớp sợi.",
+   "occurrences": [
+    {
+     "sentence_id": "s14",
+     "surface": "pars flaccida",
+     "vi_surface": "phần chùng"
+    },
+    {
+     "sentence_id": "s20",
+     "surface": "pars flaccida",
+     "vi_surface": "phần chùng"
+    },
+    {
+     "sentence_id": "s21",
+     "surface": "pars flaccida",
+     "vi_surface": "phần chùng"
+    }
+   ]
+  },
+  {
+   "id": "pars-tensa",
+   "term": "pars tensa",
+   "pos": "noun phrase",
+   "ipa": "/pɑːrz ˈtɛnsə/",
+   "meaning_vi": "phần căng",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Phần lớn của màng nhĩ, căng và có lớp sợi.",
+   "occurrences": [
+    {
+     "sentence_id": "s14",
+     "surface": "pars tensa",
+     "vi_surface": "phần căng"
+    },
+    {
+     "sentence_id": "s19",
+     "surface": "pars tensa",
+     "vi_surface": "phần căng"
+    }
+   ]
+  },
+  {
+   "id": "ossicular-chain",
+   "term": "ossicular chain",
+   "pos": "noun phrase",
+   "ipa": "/ɑˈsɪkjələr tʃeɪn/",
+   "meaning_vi": "chuỗi xương con",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s15",
+     "surface": "ossicular chain",
+     "vi_surface": "chuỗi xương con"
+    }
+   ]
+  },
+  {
+   "id": "tympanic-ring",
+   "term": "tympanic ring",
+   "pos": "noun phrase",
+   "ipa": "/tɪmˈpænɪk rɪŋ/",
+   "meaning_vi": "vòng nhĩ",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s16",
+     "surface": "tympanic ring",
+     "vi_surface": "vòng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "hypotympanum",
+   "term": "hypotympanum",
+   "pos": "noun",
+   "ipa": "/ˌhaɪpoʊˈtɪmpənəm/",
+   "meaning_vi": "hạ nhĩ",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Phần hòm nhĩ nằm dưới mức màng nhĩ.",
+   "morphology": [
+    {
+     "part": "hypo-",
+     "type": "prefix",
+     "meaning_vi": "dưới"
+    },
+    {
+     "part": "tympan-",
+     "type": "root",
+     "meaning_vi": "nhĩ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s18",
+     "surface": "hypotympanum",
+     "vi_surface": "hạ nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "attic",
+   "term": "attic",
+   "pos": "noun",
+   "ipa": "/ˈætɪk/",
+   "meaning_vi": "thượng nhĩ",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Phần trên của hòm nhĩ, chứa chỏm xương búa và thân xương đe.",
+   "occurrences": [
+    {
+     "sentence_id": "s18",
+     "surface": "attic",
+     "vi_surface": "Thượng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "mesotympanum",
+   "term": "mesotympanum",
+   "pos": "noun",
+   "ipa": "/ˌmɛzoʊˈtɪmpənəm/",
+   "meaning_vi": "trung nhĩ",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Phần hòm nhĩ nằm ngang mức màng nhĩ.",
+   "morphology": [
+    {
+     "part": "meso-",
+     "type": "prefix",
+     "meaning_vi": "giữa"
+    },
+    {
+     "part": "tympan-",
+     "type": "root",
+     "meaning_vi": "nhĩ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s19",
+     "surface": "mesotympanum",
+     "vi_surface": "Trung nhĩ"
+    },
+    {
+     "sentence_id": "s56",
+     "surface": "mesotympanum",
+     "vi_surface": "trung nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "epitympanum",
+   "term": "epitympanum",
+   "pos": "noun",
+   "ipa": "/ˌɛpɪˈtɪmpənəm/",
+   "meaning_vi": "thượng nhĩ",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "epi-",
+     "type": "prefix",
+     "meaning_vi": "trên"
+    },
+    {
+     "part": "tympan-",
+     "type": "root",
+     "meaning_vi": "hòm nhĩ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s20",
+     "surface": "epitympanum",
+     "vi_surface": "thượng nhĩ"
+    },
+    {
+     "sentence_id": "s21",
+     "surface": "epitympanum",
+     "vi_surface": "thượng nhĩ"
+    },
+    {
+     "sentence_id": "s24",
+     "surface": "epitympanum",
+     "vi_surface": "Thượng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "cholesteatoma",
+   "term": "cholesteatoma",
+   "pos": "noun",
+   "ipa": "/koʊˌlɛstiəˈtoʊmə/",
+   "meaning_vi": "cholesteatoma",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Khối biểu mô sừng hóa phát triển trong tai giữa, phá hủy xương.",
+   "morphology": [
+    {
+     "part": "chole-",
+     "type": "root",
+     "meaning_vi": "mật"
+    },
+    {
+     "part": "steat-",
+     "type": "root",
+     "meaning_vi": "mỡ"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s21",
+     "surface": "cholesteatomas",
+     "vi_surface": "cholesteatoma"
+    }
+   ]
+  },
+  {
+   "id": "facial-nerve",
+   "term": "facial nerve",
+   "pos": "noun phrase",
+   "ipa": "/ˈfeɪʃəl nɜːrv/",
+   "meaning_vi": "dây thần kinh mặt",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "CN VII",
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "facial nerve",
+     "vi_surface": "Dây thần kinh mặt"
+    },
+    {
+     "sentence_id": "s29",
+     "surface": "facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    },
+    {
+     "sentence_id": "s33",
+     "surface": "facial nerve",
+     "vi_surface": "Dây thần kinh mặt"
+    }
+   ]
+  },
+  {
+   "id": "geniculate-ganglion",
+   "term": "geniculate ganglion",
+   "pos": "noun phrase",
+   "ipa": "/dʒəˈnɪkjələt ˈɡæŋɡliən/",
+   "meaning_vi": "hạch gối",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "genicul-",
+     "type": "root",
+     "meaning_vi": "gối"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "geniculate ganglion",
+     "vi_surface": "hạch gối"
+    },
+    {
+     "sentence_id": "s29",
+     "surface": "geniculate ganglion",
+     "vi_surface": "hạch gối"
+    },
+    {
+     "sentence_id": "s35",
+     "surface": "geniculate ganglion",
+     "vi_surface": "Hạch gối"
+    }
+   ]
+  },
+  {
+   "id": "mastoid",
+   "term": "mastoid",
+   "pos": "noun",
+   "ipa": "/ˈmæstɔɪd/",
+   "meaning_vi": "xương chũm",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần xương thái dương sau tai, chứa các tế bào khí.",
+   "morphology": [
+    {
+     "part": "mast-",
+     "type": "root",
+     "meaning_vi": "vú"
+    },
+    {
+     "part": "-oid",
+     "type": "suffix",
+     "meaning_vi": "giống như"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "mastoid",
+     "vi_surface": "chũm"
+    },
+    {
+     "sentence_id": "s47",
+     "surface": "mastoid",
+     "vi_surface": "chũm"
+    },
+    {
+     "sentence_id": "s50",
+     "surface": "mastoid",
+     "vi_surface": "xương chũm"
+    }
+   ]
+  },
+  {
+   "id": "stylomastoid-foramen",
+   "term": "stylomastoid foramen",
+   "pos": "noun phrase",
+   "ipa": "/ˌstaɪloʊˈmæstɔɪd fəˈreɪmən/",
+   "meaning_vi": "lỗ trâm chũm",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "stylomastoid foramen",
+     "vi_surface": "lỗ trâm chũm"
+    },
+    {
+     "sentence_id": "s45",
+     "surface": "stylomastoid foramen",
+     "vi_surface": "lỗ trâm chũm"
+    }
+   ]
+  },
+  {
+   "id": "internal-auditory-canal",
+   "term": "internal auditory canal",
+   "pos": "noun phrase",
+   "ipa": "/ɪnˈtɜːrnəl ˈɔːdɪtɔːri kəˈnæl/",
+   "meaning_vi": "ống tai trong",
+   "category": "anatomy",
+   "level": 2,
+   "abbreviation": "IAC",
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "internal auditory canal",
+     "vi_surface": "ống tai trong"
+    }
+   ]
+  },
+  {
+   "id": "greater-superficial-petrosal-nerve",
+   "term": "greater superficial petrosal nerve",
+   "pos": "noun phrase",
+   "ipa": "/ˈɡreɪtər ˌsuːpərˈfɪʃəl pəˈtroʊsəl nɜːrv/",
+   "meaning_vi": "dây thần kinh đá nông lớn",
+   "category": "anatomy",
+   "level": 3,
+   "abbreviation": "GSPN",
+   "morphology": [
+    {
+     "part": "petr-",
+     "type": "root",
+     "meaning_vi": "đá"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s29",
+     "surface": "greater superficial petrosal nerve",
+     "vi_surface": "dây thần kinh đá nông lớn"
+    },
+    {
+     "sentence_id": "s39",
+     "surface": "greater superficial petrosal nerve",
+     "vi_surface": "dây thần kinh đá nông lớn"
+    }
+   ]
+  },
+  {
+   "id": "fallopian-canal",
+   "term": "fallopian canal",
+   "pos": "noun phrase",
+   "ipa": "/fəˈloʊpiən kəˈnæl/",
+   "meaning_vi": "ống Fallope",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Ống xương trong xương thái dương mà dây thần kinh mặt đi qua.",
+   "occurrences": [
+    {
+     "sentence_id": "s33",
+     "surface": "Fallopian canal",
+     "vi_surface": "ống Fallope"
+    },
+    {
+     "sentence_id": "s37",
+     "surface": "fallopian canal",
+     "vi_surface": "ống Fallope"
+    }
+   ]
+  },
+  {
+   "id": "cochleariform-process",
+   "term": "cochleariform process",
+   "pos": "noun phrase",
+   "ipa": "/ˌkɒkliˈærɪfɔːrm ˈprɒsɛs/",
+   "meaning_vi": "mỏm thìa",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Mỏm xương hình thìa, nơi gân cơ căng màng nhĩ đổi hướng.",
+   "occurrences": [
+    {
+     "sentence_id": "s36",
+     "surface": "cochleariform process",
+     "vi_surface": "mỏm thìa"
+    }
+   ]
+  },
+  {
+   "id": "otic-capsule",
+   "term": "otic capsule",
+   "pos": "noun phrase",
+   "ipa": "/ˈoʊtɪk ˈkæpsəl/",
+   "meaning_vi": "bao tai",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "ot-",
+     "type": "root",
+     "meaning_vi": "tai"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s37",
+     "surface": "otic capsule",
+     "vi_surface": "bao tai"
+    }
+   ]
+  },
+  {
+   "id": "pyramidal-eminence",
+   "term": "pyramidal eminence",
+   "pos": "noun phrase",
+   "ipa": "/pɪˈræmɪdəl ˈɛmɪnəns/",
+   "meaning_vi": "lồi tháp",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Gò xương ở thành sau hòm nhĩ, nơi gân cơ bàn đạp đi ra.",
+   "occurrences": [
+    {
+     "sentence_id": "s38",
+     "surface": "pyramidal eminence",
+     "vi_surface": "Lồi tháp"
+    }
+   ]
+  },
+  {
+   "id": "chorda-tympani",
+   "term": "chorda tympani",
+   "pos": "noun phrase",
+   "ipa": "/ˈkɔːrdə ˈtɪmpəni/",
+   "meaning_vi": "dây thừng nhĩ",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s39",
+     "surface": "chorda tympani",
+     "vi_surface": "dây thừng nhĩ"
+    },
+    {
+     "sentence_id": "s41",
+     "surface": "chorda tympani",
+     "vi_surface": "dây thừng nhĩ"
+    },
+    {
+     "sentence_id": "s47",
+     "surface": "chorda tympani",
+     "vi_surface": "dây thừng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "stapedius-muscle",
+   "term": "stapedius muscle",
+   "pos": "noun phrase",
+   "ipa": "/stəˈpiːdiəs ˈmʌsəl/",
+   "meaning_vi": "cơ bàn đạp",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s39",
+     "surface": "stapedius muscle",
+     "vi_surface": "cơ bàn đạp"
+    }
+   ]
+  },
+  {
+   "id": "afferent",
+   "term": "afferent",
+   "pos": "adjective",
+   "ipa": "/ˈæfərənt/",
+   "meaning_vi": "hướng tâm",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Dẫn tín hiệu từ ngoại vi về trung ương.",
+   "morphology": [
+    {
+     "part": "af-",
+     "type": "prefix",
+     "meaning_vi": "về phía"
+    },
+    {
+     "part": "fer-",
+     "type": "root",
+     "meaning_vi": "mang"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s40",
+     "surface": "afferent",
+     "vi_surface": "hướng tâm"
+    },
+    {
+     "sentence_id": "s49",
+     "surface": "afferent",
+     "vi_surface": "hướng tâm"
+    }
+   ]
+  },
+  {
+   "id": "glossopharyngeal-nerve",
+   "term": "glossopharyngeal nerve",
+   "pos": "noun phrase",
+   "ipa": "/ˌɡlɑːsoʊfəˈrɪndʒiəl nɜːrv/",
+   "meaning_vi": "dây thần kinh thiệt hầu",
+   "category": "anatomy",
+   "level": 2,
+   "abbreviation": "CN IX",
+   "morphology": [
+    {
+     "part": "gloss(o)-",
+     "type": "root",
+     "meaning_vi": "lưỡi"
+    },
+    {
+     "part": "pharyng-",
+     "type": "root",
+     "meaning_vi": "hầu"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s42",
+     "surface": "glossopharyngeal nerve",
+     "vi_surface": "dây thần kinh thiệt hầu"
+    }
+   ]
+  },
+  {
+   "id": "innervation",
+   "term": "innervation",
+   "pos": "noun",
+   "ipa": "/ˌɪnərˈveɪʃən/",
+   "meaning_vi": "chi phối thần kinh",
+   "category": "physiology",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "in-",
+     "type": "prefix",
+     "meaning_vi": "vào trong"
+    },
+    {
+     "part": "nerv-",
+     "type": "root",
+     "meaning_vi": "thần kinh"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s45",
+     "surface": "innervation",
+     "vi_surface": "chi phối"
+    },
+    {
+     "sentence_id": "s49",
+     "surface": "innervation",
+     "vi_surface": "chi phối"
+    }
+   ]
+  },
+  {
+   "id": "temporal-bone",
+   "term": "temporal bone",
+   "pos": "noun phrase",
+   "ipa": "/ˈtɛmpərəl boʊn/",
+   "meaning_vi": "xương thái dương",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Xương ở hai bên nền sọ, chứa tai giữa và tai trong.",
+   "morphology": [
+    {
+     "part": "tempor-",
+     "type": "root",
+     "meaning_vi": "thái dương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s45",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    }
+   ]
+  },
+  {
+   "id": "facial-recess",
+   "term": "facial recess",
+   "pos": "noun phrase",
+   "ipa": "/ˈfeɪʃəl ˈriːsɛs/",
+   "meaning_vi": "ngách mặt",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Khoang giữa dây VII đoạn chũm và thừng nhĩ, đường vào hòm nhĩ từ chũm.",
+   "occurrences": [
+    {
+     "sentence_id": "s47",
+     "surface": "facial recess",
+     "vi_surface": "ngách mặt"
+    },
+    {
+     "sentence_id": "s50",
+     "surface": "facial recess",
+     "vi_surface": "Ngách mặt"
+    }
+   ]
+  },
+  {
+   "id": "efferent",
+   "term": "efferent",
+   "pos": "adjective",
+   "ipa": "/ˈɛfərənt/",
+   "meaning_vi": "ly tâm",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Dẫn tín hiệu từ trung ương ra ngoại vi.",
+   "morphology": [
+    {
+     "part": "ef-",
+     "type": "prefix",
+     "meaning_vi": "ra khỏi"
+    },
+    {
+     "part": "fer-",
+     "type": "root",
+     "meaning_vi": "mang"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s49",
+     "surface": "efferent",
+     "vi_surface": "ly tâm"
+    }
+   ]
+  },
+  {
+   "id": "annular-ligament",
+   "term": "annular ligament",
+   "pos": "noun phrase",
+   "ipa": "/ˈænjələr ˈlɪɡəmənt/",
+   "meaning_vi": "dây chằng vòng",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "annul-",
+     "type": "root",
+     "meaning_vi": "vòng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s58",
+     "surface": "annular ligament",
+     "vi_surface": "dây chằng vòng"
+    }
+   ]
+  },
+  {
+   "id": "footplate",
+   "term": "footplate",
+   "pos": "noun",
+   "ipa": "/ˈfʊtˌpleɪt/",
+   "meaning_vi": "đế xương bàn đạp",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s58",
+     "surface": "footplate",
+     "vi_surface": "Đế xương bàn đạp"
+    }
+   ]
+  }
+ ]
+}
