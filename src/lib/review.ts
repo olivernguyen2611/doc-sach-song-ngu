@@ -60,12 +60,13 @@ function humanize(ms: number): string {
 export async function exportProgress(): Promise<string> {
   const cards = await db.cards.toArray()
   const progress = await db.progress.toArray()
-  return JSON.stringify({ app: 'doc-sach-song-ngu', version: 1, exported_at: new Date().toISOString(), cards, progress })
+  const words = await db.words.toArray()
+  return JSON.stringify({ app: 'doc-sach-song-ngu', version: 1, exported_at: new Date().toISOString(), cards, progress, words })
 }
 
 export async function importProgress(text: string): Promise<number> {
-  const { cards, progress } = parseBackup(text)
-  return db.transaction('rw', db.cards, db.progress, async () => {
+  const { cards, progress, words } = parseBackup(text)
+  return db.transaction('rw', db.cards, db.progress, db.words, async () => {
     const stored = await db.cards.bulkGet(cards.map(c => c.vocabId))
     const merged = cards.map((card, i) => {
       const local = stored[i]
@@ -81,6 +82,12 @@ export async function importProgress(text: string): Promise<number> {
     await db.progress.bulkPut(progress.filter((p, i) => {
       const local = positions[i]
       return !local || p.readAt > local.readAt
+    }))
+    // Trạng thái từ: giữ bản đánh dấu mới hơn.
+    const marks = await db.words.bulkGet(words.map(w => w.key))
+    await db.words.bulkPut(words.filter((w, i) => {
+      const local = marks[i]
+      return !local || w.updatedAt > local.updatedAt
     }))
     return cards.length
   })
