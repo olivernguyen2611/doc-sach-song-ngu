@@ -721,6 +721,50 @@
    ]
   },
   {
+   "id": "dix-hallpike-maneuver",
+   "term": "Dix-Hallpike maneuver",
+   "pos": "noun phrase",
+   "ipa": "/dɪks ˈhɔːlpaɪk məˈnuːvər/",
+   "meaning_vi": "nghiệm pháp Dix-Hallpike",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Đặt tư thế đầu để gây rung giật nhãn cầu trong chóng mặt tư thế.",
+   "occurrences": [
+    {
+     "sentence_id": "s34",
+     "surface": "Dix-Hallpike maneuver",
+     "vi_surface": "Nghiệm pháp Dix-Hallpike"
+    }
+   ]
+  },
+  {
+   "id": "latency",
+   "term": "latency",
+   "pos": "noun",
+   "ipa": "/ˈleɪtənsi/",
+   "meaning_vi": "thời gian tiềm",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Khoảng thời gian từ kích thích tới khi có đáp ứng.",
+   "occurrences": [
+    {
+     "sentence_id": "s39",
+     "surface": "latency",
+     "vi_surface": "thời gian tiềm"
+    },
+    {
+     "sentence_id": "s40",
+     "surface": "latency",
+     "vi_surface": "thời gian tiềm"
+    },
+    {
+     "sentence_id": "s42",
+     "surface": "latency",
+     "vi_surface": "thời gian tiềm"
+    }
+   ]
+  },
+  {
    "id": "geotropic",
    "term": "geotropic",
    "pos": "adjective",

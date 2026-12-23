@@ -1,0 +1,683 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch15",
+ "lesson_id": "ch15-l01",
+ "title_en": "Introduction",
+ "title_vi": "Mở đầu",
+ "specialty": "ent",
+ "source": {
+  "pages": "209-210"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "209"
+  },
+  {
+   "id": "b2",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s5"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s6"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s12"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s13",
+    "s14",
+    "s15",
+    "s16"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s22"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "page_marker",
+   "page": "210"
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38",
+    "s39",
+    "s40"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s41",
+    "s42",
+    "s43",
+    "s44",
+    "s45",
+    "s46"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Geoffrey C. Casazza, H. Ric Harnsberger, and Richard K. Gurgel The temporal bone is a complex anatomical region of the skull base harboring a diverse range of pathologic processes.",
+   "vi": "Geoffrey C. Casazza, H. Ric Harnsberger, and Richard K. Gurgel Xương thái dương là một vùng giải phẫu phức tạp của nền sọ, nơi có thể gặp rất nhiều loại bệnh lý khác nhau."
+  },
+  {
+   "id": "s2",
+   "en": "Advances in diagnostic equipment and technique have enhanced the role of imaging in the assessment of temporal bone pathology.",
+   "vi": "Những tiến bộ về thiết bị và kỹ thuật chẩn đoán đã làm tăng vai trò của chẩn đoán hình ảnh trong đánh giá bệnh lý xương thái dương."
+  },
+  {
+   "id": "s3",
+   "en": "While computed tomography (CT) and magnetic resonance imaging (MRI) are the most frequently used modalities to assess the temporal bone and central auditory-vestibular pathways, other modalities, including angiography and nuclear imaging, have a role in evaluating temporal bone pathology.",
+   "vi": "Trong khi cắt lớp vi tính (computed tomography – CT) và cộng hưởng từ (magnetic resonance imaging – MRI) là hai kỹ thuật được dùng nhiều nhất để đánh giá xương thái dương và các đường thính giác – tiền đình trung ương, thì các kỹ thuật khác như chụp mạch và y học hạt nhân cũng có vai trò trong đánh giá bệnh lý xương thái dương."
+  },
+  {
+   "id": "s4",
+   "en": "This chapter will address common temporal bone pathology and the role imaging plays in the diagnosis, treatment, and surveillance of these conditions.",
+   "vi": "Chương này trình bày các bệnh lý xương thái dương thường gặp và vai trò của chẩn đoán hình ảnh trong chẩn đoán, điều trị và theo dõi các bệnh lý đó."
+  },
+  {
+   "id": "s5",
+   "en": "Introduction",
+   "vi": "Mở đầu"
+  },
+  {
+   "id": "s6",
+   "en": "Computed Tomography",
+   "vi": "Cắt lớp vi tính"
+  },
+  {
+   "id": "s7",
+   "en": "CT is a radiographic technique that uses ionizing radiation to image patients.",
+   "vi": "CT là kỹ thuật chụp X-quang dùng bức xạ ion hóa để tạo ảnh."
+  },
+  {
+   "id": "s8",
+   "en": "A well-collimated beam of ionizing radiation is passed through the area of interest.",
+   "vi": "Một chùm bức xạ ion hóa được chuẩn trực tốt đi xuyên qua vùng cần khảo sát."
+  },
+  {
+   "id": "s9",
+   "en": "The beam is partially absorbed or scattered as it passes through the patient with tissues of varying thickness and density attenuating the beam to variable degrees.",
+   "vi": "Chùm tia bị hấp thụ hoặc tán xạ một phần khi đi qua cơ thể, trong đó các mô có bề dày và mật độ khác nhau làm suy giảm chùm tia ở những mức khác nhau."
+  },
+  {
+   "id": "s10",
+   "en": "A bank of detectors arranged circumferentially around the patient measures the non-absorbed portion of the radiation and outputs a digital signal by measuring the amount of ionizing radiation absorbed by each pixel, or volumetric imaging unit (voxel), of tissue.",
+   "vi": "Một dãy đầu dò bố trí vòng quanh bệnh nhân đo phần bức xạ không bị hấp thụ và xuất ra tín hiệu số bằng cách đo lượng bức xạ ion hóa mà mỗi điểm ảnh, hay mỗi đơn vị thể tích ảnh (voxel), của mô đã hấp thụ."
+  },
+  {
+   "id": "s11",
+   "en": "Each voxel is assigned a",
+   "vi": "Mỗi voxel được gán một"
+  },
+  {
+   "id": "s12",
+   "en": "G. C. Casazza · R. K. Gurgel (*) Department of Otolaryngology—Head and Neck Surgery, University of Utah School of Medicine, Salt Lake City, UT, USA e-mail: richard.gurgel@hsc.utah.edu",
+   "vi": "G. C. Casazza · R. K. Gurgel ( * ) Department of Otolaryngology—Head and Neck Surgery, University of Utah School of Medicine, Salt Lake City, UT, USA e-mail: richard.gurgel@hsc.utah.edu"
+  },
+  {
+   "id": "s13",
+   "en": "H. R. Harnsberger Department of Radiology, University of Utah, Salt Lake City, UT, USA numeric unit, also called a Hounsfield unit (HU), and displayed in a gray scale matrix resulting in a cross-sectional anatomic image.",
+   "vi": "H. R. Harnsberger Department of Radiology, University of Utah, Salt Lake City, UT, USA đơn vị số, còn gọi là đơn vị Hounsfield (Hounsfield unit – HU), rồi hiển thị trên một ma trận thang xám tạo thành ảnh giải phẫu cắt ngang."
+  },
+  {
+   "id": "s14",
+   "en": "Various algorithms can then be applied to better evaluate different tissue types, and images can be reformatted for viewing the axial, coronal, sagittal, and oblique planes.",
+   "vi": "Sau đó có thể áp dụng nhiều thuật toán khác nhau để đánh giá tốt hơn từng loại mô, và ảnh có thể được dựng lại để xem theo các mặt phẳng ngang, trán, đứng dọc và chếch."
+  },
+  {
+   "id": "s15",
+   "en": "Modern helical or spiral CT allows for continuous image acquisition as the beam and detectors continuously rotate around the patient, improving spatial resolution and allowing for large tissue volumes to be imaged with a reduced scan time.",
+   "vi": "CT xoắn ốc hiện đại cho phép thu ảnh liên tục khi chùm tia và đầu dò quay liên tục quanh bệnh nhân, nhờ đó cải thiện độ phân giải không gian và cho phép chụp những thể tích mô lớn trong thời gian ngắn hơn."
+  },
+  {
+   "id": "s16",
+   "en": "Using this technique, the entirety of the temporal bone can be imaged in ultrathin sections (1 mm) in less than 1 min.",
+   "vi": "Bằng kỹ thuật này, toàn bộ xương thái dương có thể được chụp bằng các lát cắt cực mỏng (≤ 1 mm) trong chưa tới 1 phút."
+  },
+  {
+   "id": "s17",
+   "en": "CT provides excellent bony detail of the temporal bone, and it is the imaging modality of choice when evaluating patients with conductive hearing loss or those who sustained a traumatic injury.",
+   "vi": "CT cho hình ảnh rất chi tiết về cấu trúc xương của xương thái dương và là kỹ thuật được lựa chọn khi đánh giá bệnh nhân nghe kém dẫn truyền hoặc bệnh nhân chấn thương."
+  },
+  {
+   "id": "s18",
+   "en": "CT can also demonstrate variations in soft tissue density within the external auditory canal, middle ear, and air spaces of the mastoid; however, its application is limited to identification of a substance producing an abnormal density.",
+   "vi": "CT cũng cho thấy được các biến đổi về tỉ trọng mô mềm trong ống tai ngoài, tai giữa và các khoang khí của xương chũm; tuy nhiên ứng dụng này chỉ dừng ở mức nhận ra một chất gây ra tỉ trọng bất thường."
+  },
+  {
+   "id": "s19",
+   "en": "Measuring the HUs of an unknown density can aid in its identification (water is assigned a HU value of 0).",
+   "vi": "Đo giá trị HU của một cấu trúc chưa rõ có thể giúp nhận định cấu trúc đó (nước được gán giá trị HU bằng 0)."
+  },
+  {
+   "id": "s20",
+   "en": "An intravenous infusion or bolus of contrast, which increases the density or enhancement of certain anatomic or pathologic processes, is used in CT to highlight specific structures.",
+   "vi": "Thuốc cản quang truyền tĩnh mạch hoặc tiêm nhanh, làm tăng tỉ trọng hay mức ngấm thuốc của một số cấu trúc giải phẫu hoặc tổn thương, được dùng trong CT để làm nổi bật các cấu trúc cần xem."
+  },
+  {
+   "id": "s21",
+   "en": "Contrast is commonly used in the evaluation of vascular anomalies, tumors, or infection.",
+   "vi": "Thuốc cản quang thường được dùng khi đánh giá dị dạng mạch máu, khối u hoặc nhiễm trùng."
+  },
+  {
+   "id": "s22",
+   "en": "MRI",
+   "vi": "MRI"
+  },
+  {
+   "id": "s23",
+   "en": "MRI is a technologically advanced and complex imaging modality that uses the response of hydrogen atoms in biologic tissue to an applied and changing magnetic field to generate images.",
+   "vi": "MRI là kỹ thuật chẩn đoán hình ảnh tiên tiến và phức tạp, dùng đáp ứng của các nguyên tử hydro trong mô sinh học với một từ trường biến thiên được áp vào để tạo ảnh."
+  },
+  {
+   "id": "s24",
+   "en": "Most clinical MRI units use a field strength of 1.5 or 3 tesla (T).",
+   "vi": "Phần lớn máy MRI lâm sàng dùng từ trường cường độ 1,5 hoặc 3 tesla (T)."
+  },
+  {
+   "id": "s25",
+   "en": "In general, the higher the field strength, the better the image quality.",
+   "vi": "Nói chung, từ trường càng mạnh thì chất lượng ảnh càng tốt."
+  },
+  {
+   "id": "s26",
+   "en": "When the patient is placed into a strong magnetic field, protons within the soft tissue align along with the polarity of the field.",
+   "vi": "Khi đặt bệnh nhân vào một từ trường mạnh, các proton trong mô mềm sẽ sắp hàng theo cực của từ trường."
+  },
+  {
+   "id": "s27",
+   "en": "A radiofrequency pulse is applied to the patient, displacing protons from alignment.",
+   "vi": "Một xung tần số vô tuyến được phát vào bệnh nhân làm các proton lệch khỏi trục sắp hàng."
+  },
+  {
+   "id": "s28",
+   "en": "When the pulse is terminated, the displaced protons realign with the magnetic field, and a radiofrequency signal is released that can be detected by an array of receiving coils.",
+   "vi": "Khi ngừng xung, các proton bị lệch sắp hàng trở lại theo từ trường và phát ra một tín hiệu tần số vô tuyến mà dãy cuộn thu có thể ghi nhận được."
+  },
+  {
+   "id": "s29",
+   "en": "The strength of the released radiofrequency signal is dependent on the concentration of hydrogen atoms within the area of interest and two tissue-specific magnet relaxation times, T1 and T2, respectively.",
+   "vi": "Cường độ tín hiệu phát ra phụ thuộc vào nồng độ nguyên tử hydro trong vùng khảo sát và vào hai thời gian hồi giãn đặc hiệu theo mô, lần lượt là T1 và T2."
+  },
+  {
+   "id": "s30",
+   "en": "T1-weighted (T1W) sequences provide excellent soft tissue contrast with high signal-to-noise ratio.",
+   "vi": "Chuỗi xung T1 (T1-weighted – T1W) cho độ tương phản mô mềm rất tốt với tỉ số tín hiệu trên nhiễu cao."
+  },
+  {
+   "id": "s31",
+   "en": "Fat is high signal intensity (bright), while air, bone, rapid blood flow, and other fluid-filled structures including CSF are low signal intensity (dark) on T1W imaging.",
+   "vi": "Trên ảnh T1W, mỡ có tín hiệu cao (sáng), trong khi khí, xương, dòng máu chảy nhanh và các cấu trúc chứa dịch khác kể cả dịch não tủy có tín hiệu thấp (tối)."
+  },
+  {
+   "id": "s32",
+   "en": "The high contrast of fat relative to adjacent structures provides contrast to define planes between muscle, blood vessels, nerves, and mass lesions that abut tissue fat.",
+   "vi": "Độ tương phản cao của mỡ so với các cấu trúc lân cận tạo ra sự phân định ranh giới giữa cơ, mạch máu, thần kinh và các khối choán chỗ tiếp giáp mô mỡ."
+  },
+  {
+   "id": "s33",
+   "en": "Most head and neck lesions will have a comparable signal to muscle on T1W imaging.",
+   "vi": "Phần lớn tổn thương vùng đầu cổ có tín hiệu tương đương cơ trên ảnh T1W."
+  },
+  {
+   "id": "s34",
+   "en": "The combination of T1W and T2-weighted (T2W) imaging is useful for characterizing fluid-containing structures, solid masses, and hemorrhage within the head and neck.",
+   "vi": "Kết hợp ảnh T1W với ảnh T2 (T2-weighted – T2W) rất hữu ích để xác định bản chất các cấu trúc chứa dịch, khối đặc và ổ chảy máu vùng đầu cổ."
+  },
+  {
+   "id": "s35",
+   "en": "In T2W imaging, CSF, inflammatory processes, and mucosal surfaces are high signal intensity (bright) relative to the low or intermediate intensity (dark) of muscle and fat.",
+   "vi": "Trên ảnh T2W, dịch não tủy, các quá trình viêm và bề mặt niêm mạc có tín hiệu cao (sáng) so với tín hiệu thấp hoặc trung gian (tối) của cơ và mỡ."
+  },
+  {
+   "id": "s36",
+   "en": "Most head and neck masses are higher in signal intensity when compared to their low or intermediate signal on T1W imaging.",
+   "vi": "Phần lớn khối vùng đầu cổ có tín hiệu cao hơn so với tín hiệu thấp hoặc trung gian của chúng trên ảnh T1W."
+  },
+  {
+   "id": "s37",
+   "en": "Gadolinium contrast enhancement is often used in combination with T1W imaging to improve identification of pathologic processes relative to the lower signal intensity of surrounding muscle.",
+   "vi": "Thuốc đối quang gadolinium thường được dùng kết hợp với ảnh T1W để nhận ra tổn thương rõ hơn so với tín hiệu thấp của cơ xung quanh."
+  },
+  {
+   "id": "s38",
+   "en": "Because fat is also hyperintense on T1W imaging and can obscure the contrast-enhanced lesion, gadolinium is commonly used with specific fat suppression techniques that turn fat dark.",
+   "vi": "Vì mỡ cũng tăng tín hiệu trên T1W và có thể che lấp tổn thương ngấm thuốc, gadolinium thường được dùng kèm các kỹ thuật xóa mỡ chuyên biệt làm mỡ trở nên tối."
+  },
+  {
+   "id": "s39",
+   "en": "Gadolinium also enhances normal structures, including nasal and pharyngeal mucosa, lymphoid tissue, extraocular muscles, and slow-flowing blood.",
+   "vi": "Gadolinium cũng làm ngấm thuốc các cấu trúc bình thường như niêm mạc mũi và hầu, mô lympho, cơ ngoại nhãn và máu chảy chậm."
+  },
+  {
+   "id": "s40",
+   "en": "Gadolinium contrast should be used with caution in patients with decreased glomerular filtration rates (less than 30 mL/min/body surface area) as it can induce fatal nephrogenic systemic fibrosis.",
+   "vi": "Cần thận trọng khi dùng gadolinium ở bệnh nhân giảm mức lọc cầu thận (dưới 30 mL/phút/diện tích da cơ thể) vì có thể gây xơ hóa hệ thống do thận gây tử vong."
+  },
+  {
+   "id": "s41",
+   "en": "MRI has the distinct advantage over CT in evaluation of fine soft tissue details without exposing the patient to ionizing radiation; however, longer imaging time, patient discomfort, and significant cost can limit its application.",
+   "vi": "MRI có ưu thế rõ rệt hơn CT trong đánh giá chi tiết mô mềm mà không phơi nhiễm bệnh nhân với bức xạ ion hóa; tuy nhiên thời gian chụp lâu, bệnh nhân khó chịu và chi phí cao có thể hạn chế ứng dụng."
+  },
+  {
+   "id": "s42",
+   "en": "MRI is the imaging modality of choice with evaluating patients with sensorineural hearing loss or facial nerve symptoms.",
+   "vi": "MRI là kỹ thuật được lựa chọn khi đánh giá bệnh nhân nghe kém tiếp nhận hoặc có triệu chứng dây thần kinh mặt."
+  },
+  {
+   "id": "s43",
+   "en": "Most temporal bone MRI protocols use a combination of thin-cut pre-contrast T1W and T2W imaging to demonstrate the anatomy and evaluate for high-signal lesions.",
+   "vi": "Phần lớn phác đồ MRI xương thái dương dùng kết hợp ảnh T1W và T2W lát mỏng trước tiêm thuốc để thể hiện giải phẫu và tìm các tổn thương tăng tín hiệu."
+  },
+  {
+   "id": "s44",
+   "en": "Contrast-enhanced T1W imaging with fat suppression can be used to evaluate for meningiomas or schwannomas along the course of the seventh and eighth cranial nerves.",
+   "vi": "Ảnh T1W sau tiêm có xóa mỡ có thể dùng để tìm u màng não hoặc u bao sợi thần kinh dọc đường đi của dây thần kinh sọ VII và VIII."
+  },
+  {
+   "id": "s45",
+   "en": "High-resolution T2W imaging is useful in examining the cranial nerves as they exit the brain stem and extend through the cistern and into the skull base.",
+   "vi": "Ảnh T2W độ phân giải cao hữu ích khi khảo sát các dây thần kinh sọ lúc chúng rời thân não, đi qua bể dịch và vào nền sọ."
+  },
+  {
+   "id": "s46",
+   "en": "Other MRI sequences, including diffusionweighted imaging (DWI) and apparent diffusion coefficient (ADC), can be helpful in identifying various soft tissue lesions of the temporal bone.",
+   "vi": "Các chuỗi xung MRI khác, gồm xung khuếch tán (diffusion-weighted imaging – DWI) và hệ số khuếch tán biểu kiến (apparent diffusion coefficient – ADC), có thể giúp nhận ra nhiều loại tổn thương mô mềm của xương thái dương."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "temporal-bone",
+   "term": "temporal bone",
+   "pos": "noun phrase",
+   "ipa": "/ˈtɛmpərəl boʊn/",
+   "meaning_vi": "xương thái dương",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Xương ở hai bên nền sọ, chứa tai giữa và tai trong.",
+   "morphology": [
+    {
+     "part": "tempor-",
+     "type": "root",
+     "meaning_vi": "thái dương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "temporal bone",
+     "vi_surface": "Xương thái dương"
+    },
+    {
+     "sentence_id": "s2",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    },
+    {
+     "sentence_id": "s3",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    }
+   ]
+  },
+  {
+   "id": "skull-base",
+   "term": "skull base",
+   "pos": "noun phrase",
+   "ipa": "/skʌl beɪs/",
+   "meaning_vi": "nền sọ",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần đáy hộp sọ, nơi các mạch máu và dây thần kinh đi qua.",
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "skull base",
+     "vi_surface": "nền sọ"
+    },
+    {
+     "sentence_id": "s45",
+     "surface": "skull base",
+     "vi_surface": "nền sọ"
+    }
+   ]
+  },
+  {
+   "id": "computed-tomography",
+   "term": "computed tomography",
+   "pos": "noun phrase",
+   "ipa": "/kəmˈpjuːtɪd təˈmɑːɡrəfi/",
+   "meaning_vi": "chụp cắt lớp vi tính",
+   "category": "investigation",
+   "level": 1,
+   "abbreviation": "CT",
+   "morphology": [
+    {
+     "part": "tomo-",
+     "type": "root",
+     "meaning_vi": "lát cắt"
+    },
+    {
+     "part": "-graphy",
+     "type": "suffix",
+     "meaning_vi": "ghi hình"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "computed tomography"
+    },
+    {
+     "sentence_id": "s6",
+     "surface": "Computed Tomography"
+    }
+   ]
+  },
+  {
+   "id": "magnetic-resonance-imaging",
+   "term": "magnetic resonance imaging",
+   "pos": "noun phrase",
+   "ipa": "/mæɡˈnɛtɪk ˈrɛzənəns ˈɪmɪdʒɪŋ/",
+   "meaning_vi": "cộng hưởng từ",
+   "category": "investigation",
+   "level": 1,
+   "definition_vi": "Kỹ thuật tạo ảnh bằng từ trường, rõ mô mềm.",
+   "abbreviation": "MRI",
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "magnetic resonance imaging",
+     "vi_surface": "cộng hưởng từ"
+    }
+   ]
+  },
+  {
+   "id": "angiography",
+   "term": "angiography",
+   "pos": "noun",
+   "ipa": "/ˌændʒiˈɒɡrəfi/",
+   "meaning_vi": "chụp mạch",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Chụp hình mạch máu có thuốc cản quang.",
+   "morphology": [
+    {
+     "part": "angi-",
+     "type": "root",
+     "meaning_vi": "mạch"
+    },
+    {
+     "part": "-graphy",
+     "type": "suffix",
+     "meaning_vi": "ghi"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "angiography",
+     "vi_surface": "chụp mạch"
+    }
+   ]
+  },
+  {
+   "id": "conductive-hearing-loss",
+   "term": "conductive hearing loss",
+   "pos": "noun phrase",
+   "ipa": "/kənˈdʌktɪv ˈhɪrɪŋ lɔːs/",
+   "meaning_vi": "nghe kém dẫn truyền",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s17",
+     "surface": "conductive hearing loss",
+     "vi_surface": "nghe kém dẫn truyền"
+    }
+   ]
+  },
+  {
+   "id": "external-auditory-canal",
+   "term": "external auditory canal",
+   "pos": "noun phrase",
+   "ipa": "/ɪkˈstɜːrnəl ˈɔːdɪtɔːri kəˈnæl/",
+   "meaning_vi": "ống tai ngoài",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "EAC",
+   "occurrences": [
+    {
+     "sentence_id": "s18",
+     "surface": "external auditory canal",
+     "vi_surface": "ống tai ngoài"
+    }
+   ]
+  },
+  {
+   "id": "mastoid",
+   "term": "mastoid",
+   "pos": "noun",
+   "ipa": "/ˈmæstɔɪd/",
+   "meaning_vi": "xương chũm",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần xương thái dương sau tai, chứa các tế bào khí.",
+   "morphology": [
+    {
+     "part": "mast-",
+     "type": "root",
+     "meaning_vi": "vú"
+    },
+    {
+     "part": "-oid",
+     "type": "suffix",
+     "meaning_vi": "giống như"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s18",
+     "surface": "mastoid",
+     "vi_surface": "xương chũm"
+    }
+   ]
+  },
+  {
+   "id": "enhancement",
+   "term": "enhancement",
+   "pos": "noun",
+   "ipa": "/ɪnˈhænsmənt/",
+   "meaning_vi": "ngấm thuốc",
+   "category": "sign",
+   "level": 2,
+   "definition_vi": "Tăng tín hiệu sau tiêm thuốc cản quang.",
+   "occurrences": [
+    {
+     "sentence_id": "s20",
+     "surface": "enhancement",
+     "vi_surface": "ngấm thuốc"
+    },
+    {
+     "sentence_id": "s37",
+     "surface": "enhancement"
+    }
+   ]
+  },
+  {
+   "id": "anomaly",
+   "term": "anomaly",
+   "pos": "noun",
+   "ipa": "/əˈnɑːməli/",
+   "meaning_vi": "dị tật",
+   "category": "disease",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s21",
+     "surface": "anomalies"
+    }
+   ]
+  },
+  {
+   "id": "t2-weighted",
+   "term": "T2-weighted",
+   "pos": "adjective",
+   "ipa": "/tiː tuː ˈweɪtɪd/",
+   "meaning_vi": "ảnh T2",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Chuỗi xung MRI trong đó dịch có tín hiệu cao.",
+   "occurrences": [
+    {
+     "sentence_id": "s34",
+     "surface": "T2-weighted",
+     "vi_surface": "ảnh T2"
+    }
+   ]
+  },
+  {
+   "id": "hyperintense",
+   "term": "hyperintense",
+   "pos": "adjective",
+   "ipa": "/ˌhaɪpərɪnˈtɛns/",
+   "meaning_vi": "tăng tín hiệu",
+   "category": "sign",
+   "level": 2,
+   "definition_vi": "Sáng hơn mô so sánh trên MRI.",
+   "morphology": [
+    {
+     "part": "hyper-",
+     "type": "prefix",
+     "meaning_vi": "tăng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s38",
+     "surface": "hyperintense",
+     "vi_surface": "tăng tín hiệu"
+    }
+   ]
+  },
+  {
+   "id": "sensorineural-hearing-loss",
+   "term": "sensorineural hearing loss",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛnsəriˈnjʊərəl ˈhɪərɪŋ lɒs/",
+   "meaning_vi": "nghe kém tiếp nhận",
+   "category": "disease",
+   "level": 1,
+   "definition_vi": "Nghe kém do tổn thương ốc tai hoặc dây thần kinh thính giác.",
+   "abbreviation": "SNHL",
+   "occurrences": [
+    {
+     "sentence_id": "s42",
+     "surface": "sensorineural hearing loss",
+     "vi_surface": "nghe kém tiếp nhận"
+    }
+   ]
+  },
+  {
+   "id": "facial-nerve",
+   "term": "facial nerve",
+   "pos": "noun phrase",
+   "ipa": "/ˈfeɪʃəl nɜːrv/",
+   "meaning_vi": "dây thần kinh mặt",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "CN VII",
+   "occurrences": [
+    {
+     "sentence_id": "s42",
+     "surface": "facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    }
+   ]
+  }
+ ]
+}

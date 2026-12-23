@@ -1,0 +1,2792 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch10",
+ "lesson_id": "ch10-l07",
+ "title_en": "Advancements in Nonpharmacological Methods",
+ "title_vi": "Tiến bộ trong các phương pháp không dùng thuốc",
+ "specialty": "ent",
+ "source": {
+  "pages": "157-159"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "157"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "page_marker",
+   "page": "158"
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s20",
+    "s21",
+    "s22"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s23",
+    "s24",
+    "s25",
+    "s26"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "page_marker",
+   "page": "159"
+  },
+  {
+   "id": "b10",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s33"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s34",
+    "s35",
+    "s36",
+    "s37"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s44",
+    "s45"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s46"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s47",
+    "s48",
+    "s49"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s50"
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "references",
+   "items": [
+    {
+     "sentence_ids": [
+      "s51"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s52"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s53"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s54"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s55"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s56"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s57"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s58"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s59"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s60"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s61"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s62"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s63"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s64"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s65"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s66"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s67"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s68"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s69"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s70"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s71"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s72"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s73"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s74"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s75"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s76"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s77"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s78"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s79"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s80"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s81"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s82"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s83"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s84"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s85"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s86"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s87"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s88"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s89"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s90"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s91"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s92"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s93"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s94"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s95"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s96"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s97"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s98"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s99"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s100"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s101"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s102"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s103"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s104"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s105"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s106"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s107"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s108"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s109"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s110"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s111"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s112"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s113"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s114"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s115"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s116"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s117"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s118"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s119"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s120"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s121"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s122"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s123"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s124"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s125"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s126"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s127"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s128"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s129"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s130"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s131"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s132"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s133"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s134"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s135"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s136"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s137"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s138"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s139"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s140"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s141"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s142"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s143"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s144"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s145"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s146"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s147"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s148"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s149"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s150"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s151"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s152"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s153"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s154"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s155"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s156"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s157"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s158"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s159"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s160"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s161"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s162"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s163"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s164"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s165"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s166"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s167"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s168"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s169"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s170"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s171"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s172"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s173"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s174"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s175"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s176"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s177"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s178"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s179"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s180"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s181"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s182"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s183"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s184"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s185"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s186"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s187"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s188"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s189"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s190"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s191"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s192"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s193"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s194"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s195"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s196"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s197"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s198"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s199"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s200"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s201"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s202"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s203"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s204"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s205"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s206"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s207"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s208"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s209"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s210"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s211"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s212"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s213"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s214"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s215"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s216"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s217"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s218"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s219"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s220"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s221"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s222"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s223"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s224"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s225"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s226"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s227"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s228"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s229"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s230"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s231"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s232"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s233"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s234"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s235"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s236"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s237"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s238"
+     ]
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Advancements in Nonpharmacological Methods",
+   "vi": "Tiến bộ trong các phương pháp không dùng thuốc"
+  },
+  {
+   "id": "s2",
+   "en": "Gene delivery methods have shown promise in the treatment of various genetic conditions, such as heritable hearing loss and spinal muscular atrophy.",
+   "vi": "Các phương pháp chuyển gen đã cho thấy triển vọng trong điều trị nhiều bệnh di truyền, như nghe kém di truyền và teo cơ tủy sống."
+  },
+  {
+   "id": "s3",
+   "en": "Such methods may provide benefits in NF2 cases with clear molecular targets.",
+   "vi": "Những phương pháp này có thể mang lại lợi ích cho các ca NF2 có đích phân tử rõ ràng."
+  },
+  {
+   "id": "s4",
+   "en": "One approach involves the direct intratumoral injection of viral vectors carrying tumor-lytic agents such as caspases.",
+   "vi": "Một hướng tiếp cận là tiêm trực tiếp vào u các vector virus mang tác nhân tiêu u như caspase."
+  },
+  {
+   "id": "s5",
+   "en": "In a mouse model with subcutaneously implanted immortalized human NF2 schwannoma cells, intratumoral injection of a herpes simplex virus-1 (HSV-1) vector encoding caspase-1 (ICE) under a Schwann cell-specific promoter (P0) led to reduction in tumor size [186].",
+   "vi": "Ở mô hình chuột được cấy dưới da tế bào u bao sợi thần kinh NF2 người bất tử hóa, tiêm vào u một vector virus herpes simplex-1 (HSV-1) mã hóa caspase-1 (ICE) dưới sự điều khiển của một vùng khởi động đặc hiệu tế bào Schwann (P0) làm giảm kích thước u [186]."
+  },
+  {
+   "id": "s6",
+   "en": "A follow-up study demonstrated tumor regression with intratumoral injection of an adeno-associated viral (AAV) vector expressing ICE under P0 in schwannoma cells implanted into the sciatic nerve of mice [187].",
+   "vi": "Một nghiên cứu tiếp theo cho thấy u thoái triển khi tiêm vào u một vector virus liên quan adeno (AAV) biểu hiện ICE dưới P0 ở tế bào u bao sợi thần kinh được cấy vào dây thần kinh hông của chuột [187]."
+  },
+  {
+   "id": "s7",
+   "en": "Additional studies have demonstrated efficacy with AAV vector delivery of other molecular targets, such as speck-like protein, a pro-apoptotic schwannoma tumor suppressor, which led to reduced tumor growth and improved tumor-associated pain in a human xenograft model of NF2 [188].",
+   "vi": "Các nghiên cứu khác đã chứng minh hiệu quả khi dùng vector AAV đưa các đích phân tử khác, như protein dạng speck – một chất ức chế khối u bao sợi thần kinh có tính thúc đẩy chết theo chương trình – giúp giảm tăng trưởng u và cải thiện đau liên quan u trong mô hình ghép dị loài NF2 ở người [188]."
+  },
+  {
+   "id": "s8",
+   "en": "Gene delivery may also involve nonviral vector methods, such as liposomal or peptide-based delivery systems.",
+   "vi": "Chuyển gen cũng có thể dùng các phương pháp vector không virus, như hệ dẫn thuốc bằng liposom hay dựa trên peptid."
+  },
+  {
+   "id": "s9",
+   "en": "Liposomal delivery methods have been used in mouse models of genetic deafness.",
+   "vi": "Các phương pháp dẫn bằng liposom đã được dùng trên mô hình chuột điếc di truyền."
+  },
+  {
+   "id": "s10",
+   "en": "Delivery methods are evolving and may benefit from advancements in surgical technique, such as injection approach through the round window membrane, and studies to assess the safety and efficacy of viral and nonviral gene delivery methods.",
+   "vi": "Các phương pháp dẫn thuốc đang phát triển và có thể hưởng lợi từ tiến bộ kỹ thuật mổ, như đường tiêm qua màng cửa sổ tròn, cùng các nghiên cứu đánh giá tính an toàn và hiệu quả của phương pháp chuyển gen bằng vector virus và không virus."
+  },
+  {
+   "id": "s11",
+   "en": "<b>Fig. 10.5</b> Alternative pathways.",
+   "vi": "<b>Hình 10.5</b> Các con đường thay thế."
+  },
+  {
+   "id": "s12",
+   "en": "In this schematic in a recent review by Dan Scoles, merlin’s interaction with the ErbB2-paxillin complex, PIKE, and elF3c, its effects on cyclin D1 expression, and functional consequences of merlin loss suggest that signaling in the ErbB2-PI3K-mTOR-elF3c-cyclin D1 pathway may contribute to NF2 pathogenesis.",
+   "vi": "Trong sơ đồ này, lấy từ một bài tổng quan gần đây của Dan Scoles, tương tác của merlin với phức hợp ErbB2-paxillin, với PIKE và eIF3c, tác động của nó lên biểu hiện cyclin D1 và hậu quả chức năng của việc mất merlin gợi ý rằng tín hiệu trong con đường ErbB2-PI3K-mTOR-eIF3c-cyclin D1 có thể góp phần vào bệnh sinh NF2."
+  },
+  {
+   "id": "s13",
+   "en": "PIKE-L enhances PI3K, which leads to phosphorylation and activation of PDK1 and PDK2, which in turn activates mitotic machinery.",
+   "vi": "PIKE-L tăng cường PI3K, dẫn tới phosphoryl hóa và hoạt hóa PDK1 và PDK2, từ đó hoạt hóa bộ máy phân bào."
+  },
+  {
+   "id": "s14",
+   "en": "Drugs targeting this pathway therefore may be useful for inhibition of NF2 tumors with overactive mTOR signaling, including trastuzumab (Herceptin, LY294002, AKT inhibitors, UCN-01, Rad-001, CCI-779, and AP23573), small-molecule AKT pathway, and histone deacetylase inhibitors, and HSP90 inhibitor 17-allylamino-17-demethoxygeldanamycin (17AAG) may affect Akt and C-Raf, as well as Cdk4 and Cyclin D-1 (NexGenix).",
+   "vi": "Do đó, các thuốc nhắm vào con đường này có thể hữu ích để ức chế u NF2 có tín hiệu mTOR hoạt động quá mức, gồm trastuzumab (Herceptin, LY294002, các chất ức chế AKT, UCN-01, Rad-001, CCI-779 và AP23573), các chất ức chế con đường AKT phân tử nhỏ và chất ức chế histon deacetylase; chất ức chế HSP90 là 17-allylamino-17-demethoxygeldanamycin (17AAG) có thể tác động lên Akt và C-Raf, cũng như Cdk4 và Cyclin D-1 (NexGenix)."
+  },
+  {
+   "id": "s15",
+   "en": "(Adapted from Surgery of the Ear.",
+   "vi": "(Phỏng theo Surgery of the Ear."
+  },
+  {
+   "id": "s16",
+   "en": "6th Ed.",
+   "vi": "6th Ed."
+  },
+  {
+   "id": "s17",
+   "en": "Eds.",
+   "vi": "Eds."
+  },
+  {
+   "id": "s18",
+   "en": "PMPH.",
+   "vi": "PMPH."
+  },
+  {
+   "id": "s19",
+   "en": "2010)",
+   "vi": "2010)"
+  },
+  {
+   "id": "s20",
+   "en": "Recent clinical studies have explored the use of immunotherapy methods, such as selective activation of cytotoxic T lymphocytes (CTLs), to target NF2 schwannomas.",
+   "vi": "Các nghiên cứu lâm sàng gần đây đã khảo sát việc dùng các phương pháp miễn dịch trị liệu, như hoạt hóa chọn lọc tế bào lympho T gây độc tế bào (CTL), để nhắm vào u bao sợi thần kinh NF2."
+  },
+  {
+   "id": "s21",
+   "en": "In a cohort of seven patients with NF2, Tamura et al. demonstrated that induction of VEGFR-specific CTLs via vaccination was tolerated without severe adverse effects.",
+   "vi": "Trên nhóm bảy người bệnh NF2, Tamura và cs. chứng minh việc tạo CTL đặc hiệu VEGFR bằng vaccin được dung nạp, không có tác dụng bất lợi nặng."
+  },
+  {
+   "id": "s22",
+   "en": "Two patients showed increases in word recognition scores, and tumor size reduction greater than 20% was observed in two patients, suggesting the preliminary efficacy of VEGFR-specific vaccination [189].",
+   "vi": "Hai người bệnh tăng điểm nhận biết từ, và hai người bệnh giảm kích thước u trên 20%, gợi ý hiệu quả bước đầu của vaccin đặc hiệu VEGFR [189]."
+  },
+  {
+   "id": "s23",
+   "en": "The medical treatment of slow-growing benign tumors must maintain efficacy over decades of potential treatment.",
+   "vi": "Điều trị nội khoa các u lành tính phát triển chậm phải duy trì hiệu quả trong hàng chục năm điều trị tiềm tàng."
+  },
+  {
+   "id": "s24",
+   "en": "Perhaps combined modality treatments might be considered.",
+   "vi": "Có lẽ nên cân nhắc điều trị phối hợp nhiều phương thức."
+  },
+  {
+   "id": "s25",
+   "en": "Two agents we are currently studying (a histone deacetylase inhibitor and an AKT pathway inhibitor) have shown the capacity to modulate radiation response in an additive fashion.",
+   "vi": "Hai thuốc chúng tôi đang nghiên cứu (một chất ức chế histon deacetylase và một chất ức chế con đường AKT) đã cho thấy khả năng điều biến đáp ứng với tia xạ theo kiểu cộng hợp."
+  },
+  {
+   "id": "s26",
+   "en": "By sensitizing targeted tissues, radiation doses could be lowered to optimistically promote a killing effect of tumor cells, reduce adverse effects on surrounding structures, preserve physiologic function, and decrease the risk of tumor promotion or malignant transformation.",
+   "vi": "Nhờ làm nhạy mô đích, liều xạ có thể giảm xuống với kỳ vọng vẫn diệt được tế bào u, giảm tác dụng bất lợi lên các cấu trúc xung quanh, bảo tồn chức năng sinh lý và giảm nguy cơ thúc đẩy u hay chuyển dạng ác tính."
+  },
+  {
+   "id": "s27",
+   "en": "Schwannomatosis (OMIM #162091), a distinct form of neurofibromatosis, is characterized by multiple schwannomas, but this condition most often lacks any VS.",
+   "vi": "Bệnh u bao sợi thần kinh nhiều nơi (schwannomatosis, OMIM #162091), một thể riêng biệt của u xơ thần kinh, đặc trưng bởi nhiều u bao sợi thần kinh nhưng thường không có VS."
+  },
+  {
+   "id": "s28",
+   "en": "Patients with schwannomatosis frequently present with intractable pain rather than cranial nerve deficits.",
+   "vi": "Người bệnh schwannomatosis thường đến khám vì đau dai dẳng hơn là vì thiếu hụt dây thần kinh sọ."
+  },
+  {
+   "id": "s29",
+   "en": "They seldom develop other intracranial tumors or malignancies.",
+   "vi": "Họ hiếm khi có u nội sọ khác hay u ác tính. MacCollin và cs."
+  },
+  {
+   "id": "s30",
+   "en": "MacCollin et al. [190] noted that about one-third of patients with schwannomatosis had tumors in an anatomically limited distribution, such as a single limb, several contiguous segments of the spine, or one-half of the body.",
+   "vi": "[190] ghi nhận khoảng một phần ba người bệnh schwannomatosis có u phân bố giới hạn về giải phẫu, như ở một chi, vài đoạn liền kề của cột sống, hay một nửa cơ thể."
+  },
+  {
+   "id": "s31",
+   "en": "Sporadic cases of schwannomatosis are as common as NF2, but few cases of familial schwannomatosis have been identified in contradistinction to NF1 and NF2, which are autosomal dominant and highly penetrant.",
+   "vi": "Các ca schwannomatosis tản phát thường gặp ngang NF2, nhưng rất ít ca schwannomatosis có tính gia đình được xác định, khác với NF1 và NF2 vốn di truyền trội trên nhiễm sắc thể thường và có độ thâm nhập cao."
+  },
+  {
+   "id": "s32",
+   "en": "The underlying molecular disruption in schwannomatosis is a pattern of somatic <i>NF2</i> gene inactivation incompatible with NF1 or NF2, associated with alterations in the SMARCB1 or LZTR1 tumor suppressor genes in familial disease [191, 192].",
+   "vi": "Rối loạn phân tử nền tảng trong schwannomatosis là kiểu bất hoạt gen <i>NF2</i> ở mức tế bào thân không phù hợp với NF1 hay NF2, gắn với các biến đổi ở gen ức chế khối u SMARCB1 hoặc LZTR1 trong bệnh có tính gia đình [191, 192]."
+  },
+  {
+   "id": "s33",
+   "en": "Genetics of Paragangliomas",
+   "vi": "Di truyền học u cận hạch (paraganglioma)"
+  },
+  {
+   "id": "s34",
+   "en": "Paragangliomas of the head and neck are rare, mostly benign tumors.",
+   "vi": "U cận hạch vùng đầu cổ là những u hiếm gặp, phần lớn lành tính."
+  },
+  {
+   "id": "s35",
+   "en": "The hereditary paraganglioma syndromes are autosomal-dominant conditions with increased risk for multifocal tumors of the sympathetic and parasympathetic neuroendocrine systems.",
+   "vi": "Các hội chứng u cận hạch di truyền là bệnh trội trên nhiễm sắc thể thường, làm tăng nguy cơ u đa ổ của hệ thần kinh nội tiết giao cảm và phó giao cảm."
+  },
+  {
+   "id": "s36",
+   "en": "Approximately 30% of paraganglioma patients harbor a germ line mutation, which is carried by all the cells of the body (as opposed to a somatic mutation, which is only found in the tumor tissues).",
+   "vi": "Khoảng 30% người bệnh u cận hạch mang đột biến dòng mầm, có ở mọi tế bào của cơ thể (khác với đột biến thân chỉ có trong mô u)."
+  },
+  {
+   "id": "s37",
+   "en": "In more than a third of these patients, there is no prior family history, thus representing newer mutations.",
+   "vi": "Ở hơn một phần ba số người bệnh này, không có tiền sử gia đình, tức là các đột biến mới."
+  },
+  {
+   "id": "s38",
+   "en": "About 10–15% of paragangliomas are caused by mutations in the succinate dehydrogenase (SDH) gene or its anchoring subunits B (SDHB), C (SDHC), or D (SDHD) [193].",
+   "vi": "Khoảng 10–15% u cận hạch do đột biến gen succinat dehydrogenase (SDH) hoặc các tiểu đơn vị neo của nó là B (SDHB), C (SDHC) hay D (SDHD) [193]."
+  },
+  {
+   "id": "s39",
+   "en": "They may be hormone secreting.",
+   "vi": "Các u này có thể tiết hormon."
+  },
+  {
+   "id": "s40",
+   "en": "Malignant paragangliomas have been partially associated with mutations in SDHB but have also been reported in SDHD [194].",
+   "vi": "U cận hạch ác tính một phần gắn với đột biến SDHB nhưng cũng đã được báo cáo ở SDHD [194]."
+  },
+  {
+   "id": "s41",
+   "en": "The SDH genes provide a protein that is a small part of the cytochrome <i>b</i> complex in the mitochondrial complex H, one of the five protein assemblies or complexes that form the electron transport chain.",
+   "vi": "Các gen SDH tạo ra một protein là một phần nhỏ của phức hợp cytochrom <i>b</i> trong phức hợp H ở ty thể, một trong năm cụm protein hay phức hợp tạo nên chuỗi vận chuyển điện tử."
+  },
+  {
+   "id": "s42",
+   "en": "By production of reactive oxygen molecules, this pathway is considered important in the signaling and detection of oxygen tension.",
+   "vi": "Thông qua việc tạo các phân tử oxy phản ứng, con đường này được xem là quan trọng trong phát tín hiệu và phát hiện phân áp oxy."
+  },
+  {
+   "id": "s43",
+   "en": "The gene encoding SDHD consists of 4 exons and yields 159 amino acid polypeptides [195].",
+   "vi": "Gen mã hóa SDHD gồm 4 exon và tạo ra polypeptid 159 acid amin [195]."
+  },
+  {
+   "id": "s44",
+   "en": "Other mutations found to be associated with paragangliomas include the prolyl hydroxylase domain (PDH) proteins, which play a major role in regulating HIF, which induces expression of genes involved in angiogenesis, erythropoiesis, and cell metabolism, proliferation, and survival.",
+   "vi": "Các đột biến khác được tìm thấy liên quan u cận hạch gồm các protein vùng prolyl hydroxylase (PDH), vốn giữ vai trò chính trong điều hòa HIF – yếu tố cảm ứng biểu hiện các gen tham gia tạo mạch, tạo hồng cầu, chuyển hóa, tăng sinh và sống còn của tế bào."
+  },
+  {
+   "id": "s45",
+   "en": "Mutations in the prolyl hydroxylase domain 2 gene (PHD2) have recently been described in a patient with erythrocytosis and recurrent paragangliomas [196].",
+   "vi": "Đột biến gen vùng prolyl hydroxylase 2 (PHD2) gần đây được mô tả ở một người bệnh có tăng hồng cầu và u cận hạch tái phát [196]."
+  },
+  {
+   "id": "s46",
+   "en": "Summary",
+   "vi": "Tóm tắt"
+  },
+  {
+   "id": "s47",
+   "en": "Our understanding of the molecular mechanisms underlying VS formation is advancing.",
+   "vi": "Hiểu biết của chúng ta về các cơ chế phân tử nền tảng của sự hình thành VS đang tiến bộ."
+  },
+  {
+   "id": "s48",
+   "en": "Elucidating merlin’s function and its interactions with other proteins and signaling pathways and regulation of the <i>NF2</i> gene will accelerate the development of novel treatments for VS, such as drug therapies designed to stop schwannoma progression.",
+   "vi": "Làm rõ chức năng của merlin, các tương tác của nó với những protein và con đường tín hiệu khác, cùng sự điều hòa gen <i>NF2</i> sẽ đẩy nhanh việc phát triển các phương pháp điều trị mới cho VS, như các thuốc được thiết kế để chặn sự tiến triển của u bao sợi thần kinh."
+  },
+  {
+   "id": "s49",
+   "en": "This may offer alternatives to the current options of untreated observation of tumor growth, stereotactic radiation, or surgical removal.",
+   "vi": "Điều này có thể mang lại lựa chọn thay thế cho các phương án hiện nay là theo dõi sự lớn lên của u mà không điều trị, xạ trị định vị hoặc phẫu thuật lấy u."
+  },
+  {
+   "id": "s50",
+   "en": "References",
+   "vi": "Tài liệu tham khảo"
+  },
+  {
+   "id": "s51",
+   "en": "Trofatter JA, MacCollin MM, Rutter JL, et al. A novel moesin-, ezrin-, radixin-like gene is a candidate for the neurofibromatosis 2 tumor-suppressor. Cell. 1993;72:791–800.",
+   "vi": "Trofatter JA, MacCollin MM, Rutter JL, et al. A novel moesin-, ezrin-, radixin-like gene is a candidate for the neurofibromatosis 2 tumor-suppressor. Cell. 1993;72:791–800.",
+   "no_translate": true
+  },
+  {
+   "id": "s52",
+   "en": "Rouleau GA, Merel P, Lutchman M, et al. Alteration in a new gene encoding a putative membrane-organizing protein causes neurofibromatosis type 2. Nature. 1993;363:515–21.",
+   "vi": "Rouleau GA, Merel P, Lutchman M, et al. Alteration in a new gene encoding a putative membrane-organizing protein causes neurofibromatosis type 2. Nature. 1993;363:515–21.",
+   "no_translate": true
+  },
+  {
+   "id": "s53",
+   "en": "Mol Ther Methods Clin Dev. 2002;22(26):169–80. 167. Hansen MR, Roehm PC, Chatterjee P, Green SH. Constitutive neuregulin-1/ErbB signaling contributes to human vestibular schwannoma proliferation. Glia. 2006;53:593–600.",
+   "vi": "Mol Ther Methods Clin Dev. 2002;22(26):169–80. 167. Hansen MR, Roehm PC, Chatterjee P, Green SH. Constitutive neuregulin-1/ErbB signaling contributes to human vestibular schwannoma proliferation. Glia. 2006;53:593–600.",
+   "no_translate": true
+  },
+  {
+   "id": "s54",
+   "en": "Nat Commun. 2019;10:5758. 190. MacCollin MM, Chiocca EA, Evans DGR. Diagnostic criteria for schwannomatosis. Neurology. 2005;18:38–45.",
+   "vi": "Nat Commun. 2019;10:5758. 190. MacCollin MM, Chiocca EA, Evans DGR. Diagnostic criteria for schwannomatosis. Neurology. 2005;18:38–45.",
+   "no_translate": true
+  },
+  {
+   "id": "s55",
+   "en": "Welling DB, Guida M, Goll F, et al. Mutational spectrums in the neurofibromatosis type 2 gene in sporadic and familial schwannomas. Hum Genet. 1996;98:189–93.",
+   "vi": "Welling DB, Guida M, Goll F, et al. Mutational spectrums in the neurofibromatosis type 2 gene in sporadic and familial schwannomas. Hum Genet. 1996;98:189–93.",
+   "no_translate": true
+  },
+  {
+   "id": "s56",
+   "en": "Chen Y, Gutmann DH, Haipek CA, et al. Characterization of chicken Nf2/merlin indicates regulatory roles in cell proliferation and migration. Dev Dyn. 2004;229:541–54.",
+   "vi": "Chen Y, Gutmann DH, Haipek CA, et al. Characterization of chicken Nf2/merlin indicates regulatory roles in cell proliferation and migration. Dev Dyn. 2004;229:541–54.",
+   "no_translate": true
+  },
+  {
+   "id": "s57",
+   "en": "Plotkin SR, Messiaen L, Legius E, et al. Updated diagnostic criteria and nomenclature for neurofibromatosis type 2 and schwannomatosis: an international consensus recommendation. Genet Med. 2022;24(9):1967–97.",
+   "vi": "Plotkin SR, Messiaen L, Legius E, et al. Updated diagnostic criteria and nomenclature for neurofibromatosis type 2 and schwannomatosis: an international consensus recommendation. Genet Med. 2022;24(9):1967–97.",
+   "no_translate": true
+  },
+  {
+   "id": "s58",
+   "en": "Welling DB, Lasak JM, Akhmametyeva E, et al. cDNA microarray analysis of vestibular schwannomas. Otol Neurotol. 2002;23(5):736–48.",
+   "vi": "Welling DB, Lasak JM, Akhmametyeva E, et al. cDNA microarray analysis of vestibular schwannomas. Otol Neurotol. 2002;23(5):736–48.",
+   "no_translate": true
+  },
+  {
+   "id": "s59",
+   "en": "Chang LS, Jacob A, Lorenz M, et al. Growth of benign and malignant schwannoma xenografts in severe combined immunodeficiency mice. Laryngoscope. 2006;116(11):2018–26.",
+   "vi": "Chang LS, Jacob A, Lorenz M, et al. Growth of benign and malignant schwannoma xenografts in severe combined immunodeficiency mice. Laryngoscope. 2006;116(11):2018–26.",
+   "no_translate": true
+  },
+  {
+   "id": "s60",
+   "en": "Tos M, Thomsen J, Charabi S. Incidence of acoustic neuromas. Ear Nose Throat J. 1992;71:391–3.",
+   "vi": "Tos M, Thomsen J, Charabi S. Incidence of acoustic neuromas. Ear Nose Throat J. 1992;71:391–3.",
+   "no_translate": true
+  },
+  {
+   "id": "s61",
+   "en": "Howitz MF, Johansen C, Tos M, et al. Incidence of vestibular schwannoma in Denmark. 1997–95. Am J Otol. 2000;21:690–4.",
+   "vi": "Howitz MF, Johansen C, Tos M, et al. Incidence of vestibular schwannoma in Denmark. 1997–95. Am J Otol. 2000;21:690–4.",
+   "no_translate": true
+  },
+  {
+   "id": "s62",
+   "en": "Anderson TD, Loevner LA, Bigelow DC, Mirza N. Prevalence of unsuspected acoustic neuroma found by magnetic resonance imaging. Otolaryngol Head Neck Surg. 2000;122:643–6.",
+   "vi": "Anderson TD, Loevner LA, Bigelow DC, Mirza N. Prevalence of unsuspected acoustic neuroma found by magnetic resonance imaging. Otolaryngol Head Neck Surg. 2000;122:643–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s63",
+   "en": "World Health Organization. Prevention and control of neurofibromatosis: memorandum from a joint WHO/NNFF meeting. Bull World Health Organ. 1992;70:173–82.",
+   "vi": "World Health Organization. Prevention and control of neurofibromatosis: memorandum from a joint WHO/NNFF meeting. Bull World Health Organ. 1992;70:173–82.",
+   "no_translate": true
+  },
+  {
+   "id": "s64",
+   "en": "Teranishi Y, Miyawaki S, Nakatomi H, et al. Early prediction of functional prognosis in neurofibromatosis type 2 patients based on genotype-phenotype correlation with targeted deep sequencing. Sci Rep. 2022;12:9543.",
+   "vi": "Teranishi Y, Miyawaki S, Nakatomi H, et al. Early prediction of functional prognosis in neurofibromatosis type 2 patients based on genotype-phenotype correlation with targeted deep sequencing. Sci Rep. 2022;12:9543.",
+   "no_translate": true
+  },
+  {
+   "id": "s65",
+   "en": "Fontaine B, Rouleau GA, Seizinger BR, et al. Molecular genetics of neurofibromatosis 2 and related tumors (acoustic neuroma and meningioma). Ann N Y Acad Sci. 1991;615:338–43.",
+   "vi": "Fontaine B, Rouleau GA, Seizinger BR, et al. Molecular genetics of neurofibromatosis 2 and related tumors (acoustic neuroma and meningioma). Ann N Y Acad Sci. 1991;615:338–43.",
+   "no_translate": true
+  },
+  {
+   "id": "s66",
+   "en": "Kaiser-Kupfer M, Freidlin V, Datiles MB, et al. The association of posterior capsular lens opacities with bilateral acoustic neuromas in patients with neurofibromatosis type 2. Arch Ophthalmol. 1989;107:541–4.",
+   "vi": "Kaiser-Kupfer M, Freidlin V, Datiles MB, et al. The association of posterior capsular lens opacities with bilateral acoustic neuromas in patients with neurofibromatosis type 2. Arch Ophthalmol. 1989;107:541–4.",
+   "no_translate": true
+  },
+  {
+   "id": "s67",
+   "en": "Kanter WR, Eldridge R, Fabricant R, et al. Central neurofibromatosis with bilateral acoustic neuroma: genetic, clinical and biochemical distinctions from peripheral neurofibromatosis. Neurology. 1980;30:851–9.",
+   "vi": "Kanter WR, Eldridge R, Fabricant R, et al. Central neurofibromatosis with bilateral acoustic neuroma: genetic, clinical and biochemical distinctions from peripheral neurofibromatosis. Neurology. 1980;30:851–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s68",
+   "en": "Martuza RL, Eldridge R. Neurofibromatosis 2 (bilateral acoustic neurofibromatosis). N Engl J Med. 1988;318:684–8.",
+   "vi": "Martuza RL, Eldridge R. Neurofibromatosis 2 (bilateral acoustic neurofibromatosis). N Engl J Med. 1988;318:684–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s69",
+   "en": "Evans DGR, Huson SM, Donnai D, et al. A clinical study of type 2 neurofibromatosis. Q J Med. 1992;84:603–18.",
+   "vi": "Evans DGR, Huson SM, Donnai D, et al. A clinical study of type 2 neurofibromatosis. Q J Med. 1992;84:603–18.",
+   "no_translate": true
+  },
+  {
+   "id": "s70",
+   "en": "Evans DGR, Huson SM, Donnai D, et al. A genetic study of type 2 neurofibromatosis in the United Kingdom. I: prevalence, mutation rate, fitness, and confirmation of maternal transmission effect on severity. J Med Genet. 1992;29:841–6.",
+   "vi": "Evans DGR, Huson SM, Donnai D, et al. A genetic study of type 2 neurofibromatosis in the United Kingdom. I: prevalence, mutation rate, fitness, and confirmation of maternal transmission effect on severity. J Med Genet. 1992;29:841–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s71",
+   "en": "Wishart JH. Case of tumors in skull, dura mater, and brain. Edinb Med Surg J. 1882;18:393–7.",
+   "vi": "Wishart JH. Case of tumors in skull, dura mater, and brain. Edinb Med Surg J. 1882;18:393–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s72",
+   "en": "Gardner WJ, Frazier CH. Bilateral acoustic neurofibromatosis: a clinical study and field survey of a family of five generations with bilateral deafness in thirty-eight members. Arch Neurol Psychiatr. 1930;23:266–302.",
+   "vi": "Gardner WJ, Frazier CH. Bilateral acoustic neurofibromatosis: a clinical study and field survey of a family of five generations with bilateral deafness in thirty-eight members. Arch Neurol Psychiatr. 1930;23:266–302.",
+   "no_translate": true
+  },
+  {
+   "id": "s73",
+   "en": "Celis-Aquilar E, Lassaletta L, Torres-Martin M, Rodrigues FY, Nistal M, Castresana JS, Gavilan J, Rey JA. The molecular biology of vestibular schwannomas and its association with hearing loss: a review. Genet Res Int. 2012;2012:856157.",
+   "vi": "Celis-Aquilar E, Lassaletta L, Torres-Martin M, Rodrigues FY, Nistal M, Castresana JS, Gavilan J, Rey JA. The molecular biology of vestibular schwannomas and its association with hearing loss: a review. Genet Res Int. 2012;2012:856157.",
+   "no_translate": true
+  },
+  {
+   "id": "s74",
+   "en": "Evans DGR, Wallace AJ, Wu CL, et al. Somatic mosaicism: a common cause of classic disease in tumor-prone syndromes: lessons from type 2 neurofibromatosis. Am J Hum Genet. 1998;63:727–36.",
+   "vi": "Evans DGR, Wallace AJ, Wu CL, et al. Somatic mosaicism: a common cause of classic disease in tumor-prone syndromes: lessons from type 2 neurofibromatosis. Am J Hum Genet. 1998;63:727–36.",
+   "no_translate": true
+  },
+  {
+   "id": "s75",
+   "en": "Ruggieri M, Huson SM. The clinical and diagnostic implications of mosaicism in neurofibromatosis. Neurology. 2001;56:1433–43.",
+   "vi": "Ruggieri M, Huson SM. The clinical and diagnostic implications of mosaicism in neurofibromatosis. Neurology. 2001;56:1433–43.",
+   "no_translate": true
+  },
+  {
+   "id": "s76",
+   "en": "Kluwe L, Mautner VF, Heinrich B, et al. Molecular study of frequency of mosaicism in neurofibromatosis 2 patients with bilateral vestibular schwannomas. J Med Genet. 2003;40:109–14.",
+   "vi": "Kluwe L, Mautner VF, Heinrich B, et al. Molecular study of frequency of mosaicism in neurofibromatosis 2 patients with bilateral vestibular schwannomas. J Med Genet. 2003;40:109–14.",
+   "no_translate": true
+  },
+  {
+   "id": "s77",
+   "en": "Moyhuddin A, Baser ME, Watson C, et al. Somatic mosaicism in neurofibromatosis 2: Prevalence and risk of disease transmission to offspring. J Med Genet. 2003;40:459–63.",
+   "vi": "Moyhuddin A, Baser ME, Watson C, et al. Somatic mosaicism in neurofibromatosis 2: Prevalence and risk of disease transmission to offspring. J Med Genet. 2003;40:459–63.",
+   "no_translate": true
+  },
+  {
+   "id": "s78",
+   "en": "Kameyama S, Tanaka R, Kawaguchi T, et al. Cystic acoustic neurinomas: studies of 14 cases. Acta Neurochir. 1996;138:695–9.",
+   "vi": "Kameyama S, Tanaka R, Kawaguchi T, et al. Cystic acoustic neurinomas: studies of 14 cases. Acta Neurochir. 1996;138:695–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s79",
+   "en": "Charabi S, Tos M, Thomsen J, et al. Cystic vestibular schwannomaclinical and experimental studies. Acta Otolaryngol Suppl. 2000;542:11–3.",
+   "vi": "Charabi S, Tos M, Thomsen J, et al. Cystic vestibular schwannomaclinical and experimental studies. Acta Otolaryngol Suppl. 2000;542:11–3.",
+   "no_translate": true
+  },
+  {
+   "id": "s80",
+   "en": "Charabi S, Tos M, Bordesen SE, Thomsen J. Cystic acoustic neuromas. Results of translabyrinthine surgery. Arch Otolaryngol Head Neck Surg. 1994;120:1333–8.",
+   "vi": "Charabi S, Tos M, Bordesen SE, Thomsen J. Cystic acoustic neuromas. Results of translabyrinthine surgery. Arch Otolaryngol Head Neck Surg. 1994;120:1333–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s81",
+   "en": "Fundova P, Charabi S, Tos M, Thomsen J. Cystic vestibular schwannoma: surgical outcome. J Laryngol Otol. 2000;114:935–9.",
+   "vi": "Fundova P, Charabi S, Tos M, Thomsen J. Cystic vestibular schwannoma: surgical outcome. J Laryngol Otol. 2000;114:935–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s82",
+   "en": "Pendl G, Ganz JC, Kitz K, Eustacchio S. Acoustic neuromas with macrocysts treated with gamma knife radiosurgery. Stereotact Funct Neurosurg. 1995;66(Suppl 1):103–11.",
+   "vi": "Pendl G, Ganz JC, Kitz K, Eustacchio S. Acoustic neuromas with macrocysts treated with gamma knife radiosurgery. Stereotact Funct Neurosurg. 1995;66(Suppl 1):103–11.",
+   "no_translate": true
+  },
+  {
+   "id": "s83",
+   "en": "Shirato H, Sakamoto T, Takeichi N, et al. Fractionated stereotactic radiotherapy for vestibular schwannoma (VS): comparison between cystic-type and solid-type VS. Int J Radiat Oncol Biol Phys. 2000;48:1395–401.",
+   "vi": "Shirato H, Sakamoto T, Takeichi N, et al. Fractionated stereotactic radiotherapy for vestibular schwannoma (VS): comparison between cystic-type and solid-type VS. Int J Radiat Oncol Biol Phys. 2000;48:1395–401.",
+   "no_translate": true
+  },
+  {
+   "id": "s84",
+   "en": "Rouleau GA, Wertelecki W, Haines JL, et al. Genetic linkage of bilateral acoustic neurofibromatosis to a DNA marker on chromosome 22. Nature. 1987;329:246–8.",
+   "vi": "Rouleau GA, Wertelecki W, Haines JL, et al. Genetic linkage of bilateral acoustic neurofibromatosis to a DNA marker on chromosome 22. Nature. 1987;329:246–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s85",
+   "en": "Wertelecki W, Routeau GA, Superneau DW, et al. Neurofibromatosis type 2: clinical and DNA linkage studies of a large kindred. N Engl J Med. 1988. 319(5): 278–283.",
+   "vi": "Wertelecki W, Routeau GA, Superneau DW, et al. Neurofibromatosis type 2: clinical and DNA linkage studies of a large kindred. N Engl J Med. 1988. 319(5): 278–283.",
+   "no_translate": true
+  },
+  {
+   "id": "s86",
+   "en": "Welling DB. Clinical manifestations of mutations in the neurofibromatosis type 2 gene in vestibular schwannomas (acoustic neuromas). Laryngoscope. 1998;108:178–89.",
+   "vi": "Welling DB. Clinical manifestations of mutations in the neurofibromatosis type 2 gene in vestibular schwannomas (acoustic neuromas). Laryngoscope. 1998;108:178–89.",
+   "no_translate": true
+  },
+  {
+   "id": "s87",
+   "en": "Jacoby LB, MacCollin MM, Barone R, et al. Frequency and distribution of NF2 mutations in schwannomas. Genes Chromosomes Cancer. 1996;17:45–55.",
+   "vi": "Jacoby LB, MacCollin MM, Barone R, et al. Frequency and distribution of NF2 mutations in schwannomas. Genes Chromosomes Cancer. 1996;17:45–55.",
+   "no_translate": true
+  },
+  {
+   "id": "s88",
+   "en": "Irving RM, Harada T, Moffat DA, et al. Somatic neurofibromatosis type 2 gene mutations and growth characteristics in vestibular schwannoma. Amer J Otol. 1997;18:754–60.",
+   "vi": "Irving RM, Harada T, Moffat DA, et al. Somatic neurofibromatosis type 2 gene mutations and growth characteristics in vestibular schwannoma. Amer J Otol. 1997;18:754–60.",
+   "no_translate": true
+  },
+  {
+   "id": "s89",
+   "en": "Lekanne Depres RH, Bianchi AB, Groen NA, et al. Frequent NF2 gene transcript mutations in sporadic meningiomas and vestibular schwannomas. Am J Hum Genet. 1994;54:1022–9.",
+   "vi": "Lekanne Depres RH, Bianchi AB, Groen NA, et al. Frequent NF2 gene transcript mutations in sporadic meningiomas and vestibular schwannomas. Am J Hum Genet. 1994;54:1022–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s90",
+   "en": "Merel P, Hoang-Xuan K, Sanson M, et al. Predominant occurrence of somatic mutations of the NF2 gene in meningiomas and schwannomas. Genes Chromosomes Cancer. 1995;13:1211–6.",
+   "vi": "Merel P, Hoang-Xuan K, Sanson M, et al. Predominant occurrence of somatic mutations of the NF2 gene in meningiomas and schwannomas. Genes Chromosomes Cancer. 1995;13:1211–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s91",
+   "en": "Merel P, Khe HX, Sanson M, et al. Screening for germ-line mutations in the NF2 gene. Genes Chromosomes Cancer. 1995;12:117–27.",
+   "vi": "Merel P, Khe HX, Sanson M, et al. Screening for germ-line mutations in the NF2 gene. Genes Chromosomes Cancer. 1995;12:117–27.",
+   "no_translate": true
+  },
+  {
+   "id": "s92",
+   "en": "Lasota J, Fetsch JF, Wozniak A, et al. The neurofibromatosis type 2 gene is mutated in perineurial cell tumors: a molecular genetic study of eight cases. Am J Pathol. 2001;158:1223–9.",
+   "vi": "Lasota J, Fetsch JF, Wozniak A, et al. The neurofibromatosis type 2 gene is mutated in perineurial cell tumors: a molecular genetic study of eight cases. Am J Pathol. 2001;158:1223–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s93",
+   "en": "Bianchi AB, Hara T, Ramesh V, et al. Mutations in transcript isoforms of the neurofibromatosis 2 gene in multiple human tumour types. Nat Genet. 1994;6:185–92.",
+   "vi": "Bianchi AB, Hara T, Ramesh V, et al. Mutations in transcript isoforms of the neurofibromatosis 2 gene in multiple human tumour types. Nat Genet. 1994;6:185–92.",
+   "no_translate": true
+  },
+  {
+   "id": "s94",
+   "en": "Bianchi AB, Mitsunnaga SI, Cheng JQ, et al. High frequency of inactivating mutations in the neurofibromatosis type 2 gene (NF2) in primary malignant mesotheliomas. Proc Natl Acad Sci USA. 1995;92:10854–8.",
+   "vi": "Bianchi AB, Mitsunnaga SI, Cheng JQ, et al. High frequency of inactivating mutations in the neurofibromatosis type 2 gene (NF2) in primary malignant mesotheliomas. Proc Natl Acad Sci USA. 1995;92:10854–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s95",
+   "en": "Ruttledge MH, Sarrazin J, Rangaratnam S, et al. Evidence for the complete inactivation of the NF2 gene in the majority of sporadic meningiomas. Nat Genet. 1994;6:180–4.",
+   "vi": "Ruttledge MH, Sarrazin J, Rangaratnam S, et al. Evidence for the complete inactivation of the NF2 gene in the majority of sporadic meningiomas. Nat Genet. 1994;6:180–4.",
+   "no_translate": true
+  },
+  {
+   "id": "s96",
+   "en": "Sekido Y, Pass HI, Bader S, et al. Neurofibromatosis type 2 (NF2) gene is somatically mutated in mesothelioma but not in lung cancer. Cancer Res. 1995;55:1227–31.",
+   "vi": "Sekido Y, Pass HI, Bader S, et al. Neurofibromatosis type 2 (NF2) gene is somatically mutated in mesothelioma but not in lung cancer. Cancer Res. 1995;55:1227–31.",
+   "no_translate": true
+  },
+  {
+   "id": "s97",
+   "en": "Deguen B, Goutebroze L, Giovannini M, et al. Heterogeneity of mesothelioma cell lines are defined by altered genomic structure and expression of the NF2 gene. Int J Cancer. 1998;77:554–60.",
+   "vi": "Deguen B, Goutebroze L, Giovannini M, et al. Heterogeneity of mesothelioma cell lines are defined by altered genomic structure and expression of the NF2 gene. Int J Cancer. 1998;77:554–60.",
+   "no_translate": true
+  },
+  {
+   "id": "s98",
+   "en": "Sanson M, Marineau C, Desmaze C, et al. Germline detection in a neurofibromatosis type 2 kindred inactivates the NF2 gene and a candidate meningioma locus. Hum Mol Genet. 1993;2:1215–20.",
+   "vi": "Sanson M, Marineau C, Desmaze C, et al. Germline detection in a neurofibromatosis type 2 kindred inactivates the NF2 gene and a candidate meningioma locus. Hum Mol Genet. 1993;2:1215–20.",
+   "no_translate": true
+  },
+  {
+   "id": "s99",
+   "en": "MacCollin M, Mohney T, Trofatter JA, et al. DNA diagnosis of neurofibromatosis 2: altered coding sequence of the merlin tumor suppressor in an extended pedigree. JAMA. 1993;270:2316–20.",
+   "vi": "MacCollin M, Mohney T, Trofatter JA, et al. DNA diagnosis of neurofibromatosis 2: altered coding sequence of the merlin tumor suppressor in an extended pedigree. JAMA. 1993;270:2316–20.",
+   "no_translate": true
+  },
+  {
+   "id": "s100",
+   "en": "MacCollin MM, Ramesh V, Jacoby LB, et al. Mutational analysis of patients with neurofibromatosis 2. Am J Hum Genet. 1994;55:314–20.",
+   "vi": "MacCollin MM, Ramesh V, Jacoby LB, et al. Mutational analysis of patients with neurofibromatosis 2. Am J Hum Genet. 1994;55:314–20.",
+   "no_translate": true
+  },
+  {
+   "id": "s101",
+   "en": "Irving RM, Moffat DA, Hardy DG, et al. Somatic NF2 gene mutations in familial and non-familial vestibular schwannoma. Hum Mol Genet. 1994;3:347–50.",
+   "vi": "Irving RM, Moffat DA, Hardy DG, et al. Somatic NF2 gene mutations in familial and non-familial vestibular schwannoma. Hum Mol Genet. 1994;3:347–50.",
+   "no_translate": true
+  },
+  {
+   "id": "s102",
+   "en": "Jacoby LB, MacCollin MM, Louis DN, et al. Exon scanning for mutation of the NF2 gene in schwannomas. Hum Mol Genet. 1994;3:413–9.",
+   "vi": "Jacoby LB, MacCollin MM, Louis DN, et al. Exon scanning for mutation of the NF2 gene in schwannomas. Hum Mol Genet. 1994;3:413–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s103",
+   "en": "Jacoby LB, Jones D, Davis K, et al. Molecular analysis of the NF2 tumor-suppressor gene in schwannomatosis. Am J Hum Genet. 1997;61:1293–302.",
+   "vi": "Jacoby LB, Jones D, Davis K, et al. Molecular analysis of the NF2 tumor-suppressor gene in schwannomatosis. Am J Hum Genet. 1997;61:1293–302.",
+   "no_translate": true
+  },
+  {
+   "id": "s104",
+   "en": "Sainz J, Figueroa K, Baser ME, et al. High frequency of nonsense mutations in the NF2 gene caused by C to T transitions in five CGA codons. Hum Genet. 1995;4:137–9.",
+   "vi": "Sainz J, Figueroa K, Baser ME, et al. High frequency of nonsense mutations in the NF2 gene caused by C to T transitions in five CGA codons. Hum Genet. 1995;4:137–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s105",
+   "en": "Sainz J, Figueroa K, Baser ME, et al. Identification of three neurofibromatosis type 2 (NF2) gene mutations in vestibular schwannomas. Hum Mol Genet. 1996;97:121–3.",
+   "vi": "Sainz J, Figueroa K, Baser ME, et al. Identification of three neurofibromatosis type 2 (NF2) gene mutations in vestibular schwannomas. Hum Mol Genet. 1996;97:121–3.",
+   "no_translate": true
+  },
+  {
+   "id": "s106",
+   "en": "Sainz J, Huynh DP, Figueroa K, et al. Mutations of the neurofibromatosis type 2 gene and lack of the gene product in vestibular schwannomas. Hum Mol Genet. 1994;3:885–91.",
+   "vi": "Sainz J, Huynh DP, Figueroa K, et al. Mutations of the neurofibromatosis type 2 gene and lack of the gene product in vestibular schwannomas. Hum Mol Genet. 1994;3:885–91.",
+   "no_translate": true
+  },
+  {
+   "id": "s107",
+   "en": "Twist EC, Ruttledge MH, Rousseau M, et al. The neurofibromatosis type 2 gene is inactivated in schwannomas. Hum Mol Genet. 1994;3:147–51.",
+   "vi": "Twist EC, Ruttledge MH, Rousseau M, et al. The neurofibromatosis type 2 gene is inactivated in schwannomas. Hum Mol Genet. 1994;3:147–51.",
+   "no_translate": true
+  },
+  {
+   "id": "s108",
+   "en": "Bourn D, Carter SA, Mason S, et al. Germline mutations in the neurofibromatosis type 2 tumor suppressor gene. Hum Mol Genet. 1994;3:813–6.",
+   "vi": "Bourn D, Carter SA, Mason S, et al. Germline mutations in the neurofibromatosis type 2 tumor suppressor gene. Hum Mol Genet. 1994;3:813–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s109",
+   "en": "Bourn D, Evans DGR, Mason S, et al. Eleven novel mutations in the NF2 tumor suppressor gene. Hum Genet. 1995;95:572–4.",
+   "vi": "Bourn D, Evans DGR, Mason S, et al. Eleven novel mutations in the NF2 tumor suppressor gene. Hum Genet. 1995;95:572–4.",
+   "no_translate": true
+  },
+  {
+   "id": "s110",
+   "en": "Parry DM, MacCollin MM, Kaiser-Kupfer M, et al. Germ-line mutations in the neurofibromatosis 2 gene: Correlation with disease severity and retinal abnormalities. Am J Hum Genet. 1996;59:331–45.",
+   "vi": "Parry DM, MacCollin MM, Kaiser-Kupfer M, et al. Germ-line mutations in the neurofibromatosis 2 gene: Correlation with disease severity and retinal abnormalities. Am J Hum Genet. 1996;59:331–45.",
+   "no_translate": true
+  },
+  {
+   "id": "s111",
+   "en": "Ruttledge MH, Andermann AA, Phelan CM, et al. Type of mutation in the neurofibromatosis type 2 gene (NF2) frequently determines severity of disease. Am J Hum Genet. 1996;59:331–42.",
+   "vi": "Ruttledge MH, Andermann AA, Phelan CM, et al. Type of mutation in the neurofibromatosis type 2 gene (NF2) frequently determines severity of disease. Am J Hum Genet. 1996;59:331–42.",
+   "no_translate": true
+  },
+  {
+   "id": "s112",
+   "en": "Gutmann DH, Geist RT, Xu HM, et al. Defects in neurofibromatosis 2 protein function can arise at multiple levels. Hum Mol Genet. 1998;7:335–45.",
+   "vi": "Gutmann DH, Geist RT, Xu HM, et al. Defects in neurofibromatosis 2 protein function can arise at multiple levels. Hum Mol Genet. 1998;7:335–45.",
+   "no_translate": true
+  },
+  {
+   "id": "s113",
+   "en": "Stokowski RP, Cox D. Functional analysis of the neurofibromatosis type 2 protein by means of disease-causing point mutations. Am J Hum Genet. 2000;66:873–91.",
+   "vi": "Stokowski RP, Cox D. Functional analysis of the neurofibromatosis type 2 protein by means of disease-causing point mutations. Am J Hum Genet. 2000;66:873–91.",
+   "no_translate": true
+  },
+  {
+   "id": "s114",
+   "en": "Ahronowitz I, Xin W, Kiely R, et al. Mutational spectrum of the NF2 gene: a meta-analysis of 12 years of research and diagnostic laboratory findings. Hum Mutat. 2007;28:1–12.",
+   "vi": "Ahronowitz I, Xin W, Kiely R, et al. Mutational spectrum of the NF2 gene: a meta-analysis of 12 years of research and diagnostic laboratory findings. Hum Mutat. 2007;28:1–12.",
+   "no_translate": true
+  },
+  {
+   "id": "s115",
+   "en": "Baser ME, Contributors to the International NF2 Mutation Database. The distribution of constitutional and somatic mutations in the neurofibromatosis 2 gene. Hum Mutat. 2006;27:297–306.",
+   "vi": "Baser ME, Contributors to the International NF2 Mutation Database. The distribution of constitutional and somatic mutations in the neurofibromatosis 2 gene. Hum Mutat. 2006;27:297–306.",
+   "no_translate": true
+  },
+  {
+   "id": "s116",
+   "en": "Gutmann DH, Hirbe AC, Haipek CA. Functional analysis of neurofibromatosis 2 (NF2) missense mutations. Hum Mol Genet. 2001;10:1519–29.",
+   "vi": "Gutmann DH, Hirbe AC, Haipek CA. Functional analysis of neurofibromatosis 2 (NF2) missense mutations. Hum Mol Genet. 2001;10:1519–29.",
+   "no_translate": true
+  },
+  {
+   "id": "s117",
+   "en": "Bruder CE, Hirvela C, Tapia-Paez I, et al. High resolution deletion analysis of constitutional DNA from neurofibromatosis type 2 (NF2) patients using microarray-CGH. Hum Mol Genet. 2001;10:271–82.",
+   "vi": "Bruder CE, Hirvela C, Tapia-Paez I, et al. High resolution deletion analysis of constitutional DNA from neurofibromatosis type 2 (NF2) patients using microarray-CGH. Hum Mol Genet. 2001;10:271–82.",
+   "no_translate": true
+  },
+  {
+   "id": "s118",
+   "en": "Ferner RE, Shaw A, Evans DG, et al. Longitudinal evaluation of quality of life in 288 patients with neurofibromatosis 2. J Neurol. 2014;261(5):963–9.",
+   "vi": "Ferner RE, Shaw A, Evans DG, et al. Longitudinal evaluation of quality of life in 288 patients with neurofibromatosis 2. J Neurol. 2014;261(5):963–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s119",
+   "en": "Bettegowda C, Upadhayaya M, Evans DG, et al. Genotypephenotype correlations in neurofibromatosis and their potential clinical use. Neurology. 2021;97(7 Suppl 1):S91–8.",
+   "vi": "Bettegowda C, Upadhayaya M, Evans DG, et al. Genotypephenotype correlations in neurofibromatosis and their potential clinical use. Neurology. 2021;97(7 Suppl 1):S91–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s120",
+   "en": "Mautner VF, Baser ME, Kluwe L. Phenotypic variability in two families with novel splice-site and frameshift NF2 mutations. Hum Genet. 1996;98:203–6.",
+   "vi": "Mautner VF, Baser ME, Kluwe L. Phenotypic variability in two families with novel splice-site and frameshift NF2 mutations. Hum Genet. 1996;98:203–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s121",
+   "en": "Zhao Y, Kumar RA, Bader S, et al. Intrafamilial correlation of clinical manifestations in neurofibromatosis 2 (NF2). Genet Epidemiol. 2002;23:245–59.",
+   "vi": "Zhao Y, Kumar RA, Bader S, et al. Intrafamilial correlation of clinical manifestations in neurofibromatosis 2 (NF2). Genet Epidemiol. 2002;23:245–59.",
+   "no_translate": true
+  },
+  {
+   "id": "s122",
+   "en": "Bruder CE, Ichimura K, Blennow E, et al. Severe phenotype of neurofibromatosis type 2 in a patient with a 7.4-MC constitutional deletion on chromosome 22: possible localization of a neurofibromatosis type 2 modifier gene? Genes Chromosomes Cancer. 1999;25:184–90.",
+   "vi": "Bruder CE, Ichimura K, Blennow E, et al. Severe phenotype of neurofibromatosis type 2 in a patient with a 7.4-MC constitutional deletion on chromosome 22: possible localization of a neurofibromatosis type 2 modifier gene? Genes Chromosomes Cancer. 1999;25:184–90.",
+   "no_translate": true
+  },
+  {
+   "id": "s123",
+   "en": "Zucman-Rossi J, Legoix P, Der Sarkissian H, et al. NF2 gene in neurofibromatosis type 2 patients. Hum Mol Genet. 1999;7:2095–101.",
+   "vi": "Zucman-Rossi J, Legoix P, Der Sarkissian H, et al. NF2 gene in neurofibromatosis type 2 patients. Hum Mol Genet. 1999;7:2095–101.",
+   "no_translate": true
+  },
+  {
+   "id": "s124",
+   "en": "Kino T, Takeshima H, Nakao M, et al. Identification of the cisacting region in the NF2 gene promoter as a potential target for mutation and methylation-dependent silencing in schwannoma. Genes Cells. 2001;6:441–54.",
+   "vi": "Kino T, Takeshima H, Nakao M, et al. Identification of the cisacting region in the NF2 gene promoter as a potential target for mutation and methylation-dependent silencing in schwannoma. Genes Cells. 2001;6:441–54.",
+   "no_translate": true
+  },
+  {
+   "id": "s125",
+   "en": "Chang LS, Akhmametyeva EM, Wu Y, et al. Multiple transcription initiation sites, alternative splicing, and differential polyadenylation contribute to the complexity of human neurofibromatosis 2 transcripts. Genomics. 2002;79(1):63–76.",
+   "vi": "Chang LS, Akhmametyeva EM, Wu Y, et al. Multiple transcription initiation sites, alternative splicing, and differential polyadenylation contribute to the complexity of human neurofibromatosis 2 transcripts. Genomics. 2002;79(1):63–76.",
+   "no_translate": true
+  },
+  {
+   "id": "s126",
+   "en": "Gonzalez-Gomez P, Bello MJ, Alonso ME, et al. CpG Island methylation in sporadic and neurofibromatosis type 2-associated schwannomas. Clin Cancer Red. 2003;9:5601–6.",
+   "vi": "Gonzalez-Gomez P, Bello MJ, Alonso ME, et al. CpG Island methylation in sporadic and neurofibromatosis type 2-associated schwannomas. Clin Cancer Red. 2003;9:5601–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s127",
+   "en": "Gutmann DH, Sherman L, Seftor L, et al. Increased expression of the NF2 tumor suppressor gene product, merlin, impairs cell motility, adhesion, and spreading. Hum Mol Genet. 1999;8:267–75.",
+   "vi": "Gutmann DH, Sherman L, Seftor L, et al. Increased expression of the NF2 tumor suppressor gene product, merlin, impairs cell motility, adhesion, and spreading. Hum Mol Genet. 1999;8:267–75.",
+   "no_translate": true
+  },
+  {
+   "id": "s128",
+   "en": "Algrain M, Aprin M, Louvard D. Wizardry at the cell cortex. Curr Biol. 1993;3:451–4.",
+   "vi": "Algrain M, Aprin M, Louvard D. Wizardry at the cell cortex. Curr Biol. 1993;3:451–4.",
+   "no_translate": true
+  },
+  {
+   "id": "s129",
+   "en": "Golovnina K, Blinov A, Akhmametyeva EM, et al. Evolution and origin of merlin, the product of the <i>neurofibromatosis type 2</i> (NF2) tumor-suppressor gene. BMC Evol Biol. 2005;5:69–86.",
+   "vi": "Golovnina K, Blinov A, Akhmametyeva EM, et al. Evolution and origin of merlin, the product of the <i>neurofibromatosis type 2</i> (NF2) tumor-suppressor gene. BMC Evol Biol. 2005;5:69–86.",
+   "no_translate": true
+  },
+  {
+   "id": "s130",
+   "en": "Chisthti AH, Kim AC, Marfatia SM, et al. The FERM domain: a unique module involved in the linkage of the cytoplastic proteins to the membrane. TIBS. 1998;23:281–2.",
+   "vi": "Chisthti AH, Kim AC, Marfatia SM, et al. The FERM domain: a unique module involved in the linkage of the cytoplastic proteins to the membrane. TIBS. 1998;23:281–2.",
+   "no_translate": true
+  },
+  {
+   "id": "s131",
+   "en": "Shimizu T, Seto A, Maita N, et al. Structural basis for neurofibromatosis type 2 crystal structure of the merlin FERM domain. J Biol Chem. 2002;277:10332–6.",
+   "vi": "Shimizu T, Seto A, Maita N, et al. Structural basis for neurofibromatosis type 2 crystal structure of the merlin FERM domain. J Biol Chem. 2002;277:10332–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s132",
+   "en": "Bretscher A, Chambers D, Nguyen R, et al. ERM-merlin and EBP50 protein families in plasma membrane organization and function. Ann Rev Cell Dev Biol. 2000;16:113–43.",
+   "vi": "Bretscher A, Chambers D, Nguyen R, et al. ERM-merlin and EBP50 protein families in plasma membrane organization and function. Ann Rev Cell Dev Biol. 2000;16:113–43.",
+   "no_translate": true
+  },
+  {
+   "id": "s133",
+   "en": "Turunen O, Wahlstrom T, Vaheri A. Ezrin has a COOH-terminal actin-binding site that is conserved in the ezrin protein family. J Cell Biol. 1994;126:1445–53.",
+   "vi": "Turunen O, Wahlstrom T, Vaheri A. Ezrin has a COOH-terminal actin-binding site that is conserved in the ezrin protein family. J Cell Biol. 1994;126:1445–53.",
+   "no_translate": true
+  },
+  {
+   "id": "s134",
+   "en": "Gonzalez-Agosti C, Xu L, Pinney D, et al. The merlin tumor suppressor localizes preferentially in membrane ruffles. Oncogene. 1996;13:1239–47.",
+   "vi": "Gonzalez-Agosti C, Xu L, Pinney D, et al. The merlin tumor suppressor localizes preferentially in membrane ruffles. Oncogene. 1996;13:1239–47.",
+   "no_translate": true
+  },
+  {
+   "id": "s135",
+   "en": "Pelton PD, Sherman LS, Rizvi TA, et al. Ruffling membrane, stress fiber, cell spreading and proliferation abnormalities in human schwannoma cells. Oncogene. 1998;17:2195–209.",
+   "vi": "Pelton PD, Sherman LS, Rizvi TA, et al. Ruffling membrane, stress fiber, cell spreading and proliferation abnormalities in human schwannoma cells. Oncogene. 1998;17:2195–209.",
+   "no_translate": true
+  },
+  {
+   "id": "s136",
+   "en": "Deguen B, Merel P, Goutebroze L, et al. Impaired interaction of naturally occurring mutant NF2 protein with actin-based cytoskeleton and membrane. Hum Mol Genet. 1998;7:217–26.",
+   "vi": "Deguen B, Merel P, Goutebroze L, et al. Impaired interaction of naturally occurring mutant NF2 protein with actin-based cytoskeleton and membrane. Hum Mol Genet. 1998;7:217–26.",
+   "no_translate": true
+  },
+  {
+   "id": "s137",
+   "en": "Lutchman M, Rouleau GA. The neurofibromatosis type 2 gene product, schwannomin, suppresses growth of NIH 3T3 cells. Cancer Res. 1995;55:2270–4.",
+   "vi": "Lutchman M, Rouleau GA. The neurofibromatosis type 2 gene product, schwannomin, suppresses growth of NIH 3T3 cells. Cancer Res. 1995;55:2270–4.",
+   "no_translate": true
+  },
+  {
+   "id": "s138",
+   "en": "Sherman L, Xu HM, Geist RT, et al. Interdomain binding mediates tumor growth suppression by the NF2 gene product. Oncogene. 1997;15:2505–9.",
+   "vi": "Sherman L, Xu HM, Geist RT, et al. Interdomain binding mediates tumor growth suppression by the NF2 gene product. Oncogene. 1997;15:2505–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s139",
+   "en": "Tikoo A, Varga M, Ramesh V, et al. An anti-ras function of neurofibromatosis type 2 gene product (NF2/merlin). J Biol Chem. 1994;269:23387–90.",
+   "vi": "Tikoo A, Varga M, Ramesh V, et al. An anti-ras function of neurofibromatosis type 2 gene product (NF2/merlin). J Biol Chem. 1994;269:23387–90.",
+   "no_translate": true
+  },
+  {
+   "id": "s140",
+   "en": "McClatchey AI, Saotome I, Mercer K, et al. Mice heterozygous for a mutation at the NF2 tumor suppressor locus develop a range of highly metastatic tumors. Genes Dev. 1998;12:1121–33.",
+   "vi": "McClatchey AI, Saotome I, Mercer K, et al. Mice heterozygous for a mutation at the NF2 tumor suppressor locus develop a range of highly metastatic tumors. Genes Dev. 1998;12:1121–33.",
+   "no_translate": true
+  },
+  {
+   "id": "s141",
+   "en": "McClatchey AI, Saotome I, Ramesh V, et al. The NF2 tumor suppressor gene product is essential for extraembryonic development immediately prior to gastrulation. Genes Dev. 1997;11:1253–65.",
+   "vi": "McClatchey AI, Saotome I, Ramesh V, et al. The NF2 tumor suppressor gene product is essential for extraembryonic development immediately prior to gastrulation. Genes Dev. 1997;11:1253–65.",
+   "no_translate": true
+  },
+  {
+   "id": "s142",
+   "en": "Akhmametyeva EM, Mihaylova MM, Luo H, et al. Regulation of the neurofibromatosis 2 gene promoter expression during embryonic development. Dev Dyn. 2006;235(10):2771–85.",
+   "vi": "Akhmametyeva EM, Mihaylova MM, Luo H, et al. Regulation of the neurofibromatosis 2 gene promoter expression during embryonic development. Dev Dyn. 2006;235(10):2771–85.",
+   "no_translate": true
+  },
+  {
+   "id": "s143",
+   "en": "Giovannini M, Robanus-Maandag E, van der Walk M, et al. Conditional biallelic <i>Nf2</i> mutation in the mouse promotes manifestations of human neurofibromatosis type 2. Genes Dev. 2000;14:1617–30.",
+   "vi": "Giovannini M, Robanus-Maandag E, van der Walk M, et al. Conditional biallelic <i>Nf2</i> mutation in the mouse promotes manifestations of human neurofibromatosis type 2. Genes Dev. 2000;14:1617–30.",
+   "no_translate": true
+  },
+  {
+   "id": "s144",
+   "en": "Kalamarides M, Miwa-Kawakita M, Leblois H, et al. <i>Nf2</i> gene inactivation in arachnoidal cells is rate-limiting for meningioma development in the mouse. Genes Dev. 2002;16:1060–5.",
+   "vi": "Kalamarides M, Miwa-Kawakita M, Leblois H, et al. <i>Nf2</i> gene inactivation in arachnoidal cells is rate-limiting for meningioma development in the mouse. Genes Dev. 2002;16:1060–5.",
+   "no_translate": true
+  },
+  {
+   "id": "s145",
+   "en": "Shaw RJ, Paez JG, Curto M, et al. The NF2 tumor suppressor, merlin, functions in rac-dependent signaling. Dev Cell. 2001;1:63–72.",
+   "vi": "Shaw RJ, Paez JG, Curto M, et al. The NF2 tumor suppressor, merlin, functions in rac-dependent signaling. Dev Cell. 2001;1:63–72.",
+   "no_translate": true
+  },
+  {
+   "id": "s146",
+   "en": "Sherman L, Sleeman J, Herrlich P, et al. Hyaluronate receptors: key players in growth, differentiation, migration, and tumor progression. Curr Opin Cell Biol. 1994;6:726–33.",
+   "vi": "Sherman L, Sleeman J, Herrlich P, et al. Hyaluronate receptors: key players in growth, differentiation, migration, and tumor progression. Curr Opin Cell Biol. 1994;6:726–33.",
+   "no_translate": true
+  },
+  {
+   "id": "s147",
+   "en": "Takeshima H, Izawa I, Lee PS, et al. Detection of cellular proteins that interact with the NF2 tumor suppressor gene product. Oncogene. 1994;9:2135–44.",
+   "vi": "Takeshima H, Izawa I, Lee PS, et al. Detection of cellular proteins that interact with the NF2 tumor suppressor gene product. Oncogene. 1994;9:2135–44.",
+   "no_translate": true
+  },
+  {
+   "id": "s148",
+   "en": "Sainio M, Zhao F, Heiska L, et al. Neurofibromatosis 2 tumor suppressor protein colocalizes with ezrin and CD44 and associates with actin-containing cytoskeleton. J Cell Sci. 1997;110:2249–60.",
+   "vi": "Sainio M, Zhao F, Heiska L, et al. Neurofibromatosis 2 tumor suppressor protein colocalizes with ezrin and CD44 and associates with actin-containing cytoskeleton. J Cell Sci. 1997;110:2249–60.",
+   "no_translate": true
+  },
+  {
+   "id": "s149",
+   "en": "Herrlich P, Morrison H, Sleeman J, et al. CD44 acts as both a growth and invasiveness-promoting molecule and as a tumorsuppressing cofactor. Ann N Y Acad Sci. 2000;910:106–18.",
+   "vi": "Herrlich P, Morrison H, Sleeman J, et al. CD44 acts as both a growth and invasiveness-promoting molecule and as a tumorsuppressing cofactor. Ann N Y Acad Sci. 2000;910:106–18.",
+   "no_translate": true
+  },
+  {
+   "id": "s150",
+   "en": "Huang L, Ichimaru E, Pestonjamasp K, et al. Merlin differs from moesin in binding to F-actin and in its intra-and intermolecular interactions. Biochem Biophys Res Commun. 1998;248:548–53.",
+   "vi": "Huang L, Ichimaru E, Pestonjamasp K, et al. Merlin differs from moesin in binding to F-actin and in its intra-and intermolecular interactions. Biochem Biophys Res Commun. 1998;248:548–53.",
+   "no_translate": true
+  },
+  {
+   "id": "s151",
+   "en": "Fernandex-Valle C, Tang Y, Ricard J, et al. Paxillin binds schwannomin and regulates its density-dependent localization and effect on cell morphology. Nat Genet. 2000;31:354–62.",
+   "vi": "Fernandex-Valle C, Tang Y, Ricard J, et al. Paxillin binds schwannomin and regulates its density-dependent localization and effect on cell morphology. Nat Genet. 2000;31:354–62.",
+   "no_translate": true
+  },
+  {
+   "id": "s152",
+   "en": "Xu HM, Gutmann DH. Merlin differentially associates with the microtubule and actin cytoskeleton. J Neurosci Res. 1998;51:403–15.",
+   "vi": "Xu HM, Gutmann DH. Merlin differentially associates with the microtubule and actin cytoskeleton. J Neurosci Res. 1998;51:403–15.",
+   "no_translate": true
+  },
+  {
+   "id": "s153",
+   "en": "Scoles DR, Huynh DP, Morcos PA, et al. Neurofibromatosis 2 tumor suppressor schwannomin interacts with bII-spectrin. Nat Genet. 1998;18:354–9.",
+   "vi": "Scoles DR, Huynh DP, Morcos PA, et al. Neurofibromatosis 2 tumor suppressor schwannomin interacts with bII-spectrin. Nat Genet. 1998;18:354–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s154",
+   "en": "Obremski VJ, Hall AM, Fernandez-Valle C. Merlin, the neu-rofibromatosis type 2 gene product, and b1 integrin associate in isolated and differentiating schwann cells. J Neurobiol. 1998;37:487–501.",
+   "vi": "Obremski VJ, Hall AM, Fernandez-Valle C. Merlin, the neu-rofibromatosis type 2 gene product, and b1 integrin associate in isolated and differentiating schwann cells. J Neurobiol. 1998;37:487–501.",
+   "no_translate": true
+  },
+  {
+   "id": "s155",
+   "en": "Gonzalez-Agosti C, Wiederhold T, Herndon ME, et al. Interdomain interaction of merlin isoforms and its influence on intermolecular binding to NHE-RF. J Biol Chem. 1999;274:34438–42.",
+   "vi": "Gonzalez-Agosti C, Wiederhold T, Herndon ME, et al. Interdomain interaction of merlin isoforms and its influence on intermolecular binding to NHE-RF. J Biol Chem. 1999;274:34438–42.",
+   "no_translate": true
+  },
+  {
+   "id": "s156",
+   "en": "Murthy A, Gonzalez-Agosti C, Cordero E, et al. NHE-RF, a regulatory cofactor for Na(+)-H+ exchange, is a common interactor for merlin and ERM (MERM) proteins. J Biol Chem. 1998;273:1273–6.",
+   "vi": "Murthy A, Gonzalez-Agosti C, Cordero E, et al. NHE-RF, a regulatory cofactor for Na(+)-H+ exchange, is a common interactor for merlin and ERM (MERM) proteins. J Biol Chem. 1998;273:1273–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s157",
+   "en": "Goutebroze L, Brault E, Muchardt C, et al. Cloning and charac-terization of SCHIP-1, a novel protein in interacting specifically with spliced isoforms and naturally occurring mutant NF2 proteins. Mol Cell Biol. 2000;20:1699–712.",
+   "vi": "Goutebroze L, Brault E, Muchardt C, et al. Cloning and charac-terization of SCHIP-1, a novel protein in interacting specifically with spliced isoforms and naturally occurring mutant NF2 proteins. Mol Cell Biol. 2000;20:1699–712.",
+   "no_translate": true
+  },
+  {
+   "id": "s158",
+   "en": "Scoles DR, Huynh DP, Chen MS, et al. The neurofibromatosis 2 tumor suppressor protein interacts with hepatocyte growth factor-regulated tyrosine kinase substrate. Hum Mol Genet. 2000;9:1567–74.",
+   "vi": "Scoles DR, Huynh DP, Chen MS, et al. The neurofibromatosis 2 tumor suppressor protein interacts with hepatocyte growth factor-regulated tyrosine kinase substrate. Hum Mol Genet. 2000;9:1567–74.",
+   "no_translate": true
+  },
+  {
+   "id": "s159",
+   "en": "Guttman DH, Haipek CA, Burke SP, et al. The NF2 interac-tor, hepatocyte growth factor-regulated tyrosine kinase substrate (HRS), interacts with merlin in the “open” conformation and suppresses cell growth and motility. Hum Mol Genet. 2001;10(8):825–34.",
+   "vi": "Guttman DH, Haipek CA, Burke SP, et al. The NF2 interac-tor, hepatocyte growth factor-regulated tyrosine kinase substrate (HRS), interacts with merlin in the “open” conformation and suppresses cell growth and motility. Hum Mol Genet. 2001;10(8):825–34.",
+   "no_translate": true
+  },
+  {
+   "id": "s160",
+   "en": "Gronholm M, Vossebein L, Carlson CR, et al. Merlin links to the cAMP neuronal signaling pathway by anchoring the R1 beta subunit of protein kinase A. J Biol Chem. 2003;278:41167–72.",
+   "vi": "Gronholm M, Vossebein L, Carlson CR, et al. Merlin links to the cAMP neuronal signaling pathway by anchoring the R1 beta subunit of protein kinase A. J Biol Chem. 2003;278:41167–72.",
+   "no_translate": true
+  },
+  {
+   "id": "s161",
+   "en": "Kissil JL, Wilker EW, Johnson KC, et al. Merlin, the product of the NF2 tumor suppressor gene, is an inhibitor of the p21-activated kinase, PAK1. Mol Cell. 2003;12:841–9.",
+   "vi": "Kissil JL, Wilker EW, Johnson KC, et al. Merlin, the product of the NF2 tumor suppressor gene, is an inhibitor of the p21-activated kinase, PAK1. Mol Cell. 2003;12:841–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s162",
+   "en": "Lallemand D, Curto M, Santome I, et al. NF2 deficiency promotes tumorigenesis and metastasis by destabilizing adherens junctions. Genes Dev. 2003;17:1090–100.",
+   "vi": "Lallemand D, Curto M, Santome I, et al. NF2 deficiency promotes tumorigenesis and metastasis by destabilizing adherens junctions. Genes Dev. 2003;17:1090–100.",
+   "no_translate": true
+  },
+  {
+   "id": "s163",
+   "en": "Rong R, Tang X, Gutmann DH, et al. Neurofibromatosis 2 (NF2) tumor suppressor merlin inhibits phosphatidylinositol 3-kinase through binding to PIKE-L. Proc Natl Acad Sci USA. 2004;101:18200–5.",
+   "vi": "Rong R, Tang X, Gutmann DH, et al. Neurofibromatosis 2 (NF2) tumor suppressor merlin inhibits phosphatidylinositol 3-kinase through binding to PIKE-L. Proc Natl Acad Sci USA. 2004;101:18200–5.",
+   "no_translate": true
+  },
+  {
+   "id": "s164",
+   "en": "Petrill AM, Fuse MA, Donnan MS, et al. A chemical biology approach identified PI3K as a potential therapeutic target for neurofibromatosis type 2. Am J Transl Res. 2014;6(5):471–93.",
+   "vi": "Petrill AM, Fuse MA, Donnan MS, et al. A chemical biology approach identified PI3K as a potential therapeutic target for neurofibromatosis type 2. Am J Transl Res. 2014;6(5):471–93.",
+   "no_translate": true
+  },
+  {
+   "id": "s165",
+   "en": "Rangwala R, Banine F, Borg IF, Sherman LS. Erbin regulates mitogen-activated protein (MAP) kinase activation and MAP kinase-dependent interactions between merlin and adherens junction protein complexes in schwann cells. J Biol Chem. 1005;280:11790–7.",
+   "vi": "Rangwala R, Banine F, Borg IF, Sherman LS. Erbin regulates mitogen-activated protein (MAP) kinase activation and MAP kinase-dependent interactions between merlin and adherens junction protein complexes in schwann cells. J Biol Chem. 1005;280:11790–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s166",
+   "en": "Wilkes MC, Repellin CE, Hong M, et al. Erbin and the NF2 tumor suppressor Merlin cooperatively regulate cell-type-specific activation of PAK2 by TGF-beta. Dev Cell. 2009;16(3):433–44.",
+   "vi": "Wilkes MC, Repellin CE, Hong M, et al. Erbin and the NF2 tumor suppressor Merlin cooperatively regulate cell-type-specific activation of PAK2 by TGF-beta. Dev Cell. 2009;16(3):433–44.",
+   "no_translate": true
+  },
+  {
+   "id": "s167",
+   "en": "Han Y. Analysis of the role of the Hippo pathway in cancer. J Transl Med. 2019;17:116.",
+   "vi": "Han Y. Analysis of the role of the Hippo pathway in cancer. J Transl Med. 2019;17:116.",
+   "no_translate": true
+  },
+  {
+   "id": "s168",
+   "en": "Su T, Ludwig MZ, Xu J, Fehon RG. Kibra and Merlin activate the Hippo pathway spatially distinct from and independent of expanded. Dev Cell. 2017;40(5):478–90.",
+   "vi": "Su T, Ludwig MZ, Xu J, Fehon RG. Kibra and Merlin activate the Hippo pathway spatially distinct from and independent of expanded. Dev Cell. 2017;40(5):478–90.",
+   "no_translate": true
+  },
+  {
+   "id": "s169",
+   "en": "Kim JY, Kim H, Jeun S, et al. Inhibition of NF-kappaB activation by merlin. Biochem Biophys Res Commun. 2002;296(5):1295–302.",
+   "vi": "Kim JY, Kim H, Jeun S, et al. Inhibition of NF-kappaB activation by merlin. Biochem Biophys Res Commun. 2002;296(5):1295–302.",
+   "no_translate": true
+  },
+  {
+   "id": "s170",
+   "en": "Ren Y, Chari DA, Vasilijic S, et al. New developments in neurofi-bromatosis type 2 and vestibular schwannoma. Neurooncol Adv. 2021;3(2):vdaa153.",
+   "vi": "Ren Y, Chari DA, Vasilijic S, et al. New developments in neurofi-bromatosis type 2 and vestibular schwannoma. Neurooncol Adv. 2021;3(2):vdaa153.",
+   "no_translate": true
+  },
+  {
+   "id": "s171",
+   "en": "Gutmann DH, Haipek CA, Hoang LK. Neurofibromatosis 2 tumor suppressor protein, merlin, forms two functionally-important intramolecular associations. J Neurosci Res. 1999;58:706–16. 120. Pearson MA, Reczek D, Bretscher A, et al. Structure of the ERM protein moesin reveals the FERM domain fold masked by an extended actin binding tail domain. Cell. 2000;101:259–70.",
+   "vi": "Gutmann DH, Haipek CA, Hoang LK. Neurofibromatosis 2 tumor suppressor protein, merlin, forms two functionally-important intramolecular associations. J Neurosci Res. 1999;58:706–16. 120. Pearson MA, Reczek D, Bretscher A, et al. Structure of the ERM protein moesin reveals the FERM domain fold masked by an extended actin binding tail domain. Cell. 2000;101:259–70.",
+   "no_translate": true
+  },
+  {
+   "id": "s172",
+   "en": "Morrison H, Sherman LS, Legg J, et al. The NF2 tumor suppres-sor gene product, merlin, mediates contact inhibition of growth through interactions with CD44. Genes Dev. 2001;15:968–80. 122. Xiao GH, Beeser A, Chernoff J, et al. P21-activated kinase links Rac/Cdc42 signaling to merlin. J Biol Chem. 2002;277:883–6. 123. Kissil JL, Johnson KC, Eckman MS, et al. Merlin phosphoryla-tion by p21-activated kinase 2 and effects of phosphorylation on merlin localization. J Biol Chem. 2002;277:10394–9.",
+   "vi": "Morrison H, Sherman LS, Legg J, et al. The NF2 tumor suppres-sor gene product, merlin, mediates contact inhibition of growth through interactions with CD44. Genes Dev. 2001;15:968–80. 122. Xiao GH, Beeser A, Chernoff J, et al. P21-activated kinase links Rac/Cdc42 signaling to merlin. J Biol Chem. 2002;277:883–6. 123. Kissil JL, Johnson KC, Eckman MS, et al. Merlin phosphoryla-tion by p21-activated kinase 2 and effects of phosphorylation on merlin localization. J Biol Chem. 2002;277:10394–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s173",
+   "en": "Mota M, Shevde LA. Merlin regulates signaling events at the nexus of development and cancer. Cell Commun Signal. 2020;18:63. 125. Jin H, Sperka T, Herrlich P, Morrison H. Tumorigenic transfor-mation by CPI-17 through inhibition of a merlin phosphatase. Nature. 2006;442:576–9.",
+   "vi": "Mota M, Shevde LA. Merlin regulates signaling events at the nexus of development and cancer. Cell Commun Signal. 2020;18:63. 125. Jin H, Sperka T, Herrlich P, Morrison H. Tumorigenic transfor-mation by CPI-17 through inhibition of a merlin phosphatase. Nature. 2006;442:576–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s174",
+   "en": "Bretscher A, Reczek D, Berryman M. Ezrin: a protein requiring conformational activation to link microfilaments to the plasma membrane in the assembly of cell surface structures. J Cell Sci. 1997;110:3011–8.",
+   "vi": "Bretscher A, Reczek D, Berryman M. Ezrin: a protein requiring conformational activation to link microfilaments to the plasma membrane in the assembly of cell surface structures. J Cell Sci. 1997;110:3011–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s175",
+   "en": "Tsukita S, Yonemura S, Tsukita S. ERM proteins: head-to-tail regulation of actin-plasma membrane interaction. TIBS. 1997;22:53–8.",
+   "vi": "Tsukita S, Yonemura S, Tsukita S. ERM proteins: head-to-tail regulation of actin-plasma membrane interaction. TIBS. 1997;22:53–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s176",
+   "en": "Hirao M, Sato N, Kondo T, et al. Regulation mechanism of ERM (ezrin/radixin/moesin) protein/plasma membrane association: possible involvement of phosphatidylinositol turnover and rhodependent signaling pathway. J Cell Biol. 1996;135:37–51.",
+   "vi": "Hirao M, Sato N, Kondo T, et al. Regulation mechanism of ERM (ezrin/radixin/moesin) protein/plasma membrane association: possible involvement of phosphatidylinositol turnover and rhodependent signaling pathway. J Cell Biol. 1996;135:37–51.",
+   "no_translate": true
+  },
+  {
+   "id": "s177",
+   "en": "Jacob A, Lee TX, Neff B, et al. Phosphatidylinositol 3 kinase/ AKT pathway activation in human vestibular schwannoma. Otol Neurotol. 2003;29:58–68.",
+   "vi": "Jacob A, Lee TX, Neff B, et al. Phosphatidylinositol 3 kinase/ AKT pathway activation in human vestibular schwannoma. Otol Neurotol. 2003;29:58–68.",
+   "no_translate": true
+  },
+  {
+   "id": "s178",
+   "en": "Rong R, Tang X, Gutmann DH, Ye K. Neurofibromatosis 2 (NF2) tumor suppressor merlin inhibits phosphatidylinositol 3-kinase through binding to PIKE-L. PNAS. 2004;101(52):18200–5.",
+   "vi": "Rong R, Tang X, Gutmann DH, Ye K. Neurofibromatosis 2 (NF2) tumor suppressor merlin inhibits phosphatidylinositol 3-kinase through binding to PIKE-L. PNAS. 2004;101(52):18200–5.",
+   "no_translate": true
+  },
+  {
+   "id": "s179",
+   "en": "Sabra H, Brunner M, Mandati V, et al. B1 integrin-dependent Rac/group I PAK signaling mediates YAP activation of Yesassociated protein 1 (YAP1) via NF2/merlin. J Biol Chem. 2017;292(47):19179–97.",
+   "vi": "Sabra H, Brunner M, Mandati V, et al. B1 integrin-dependent Rac/group I PAK signaling mediates YAP activation of Yesassociated protein 1 (YAP1) via NF2/merlin. J Biol Chem. 2017;292(47):19179–97.",
+   "no_translate": true
+  },
+  {
+   "id": "s180",
+   "en": "Flaiz C, Utermark T, Parkinson DB, et al. Impaired intercellular adhesion and immature adherens junctions in merlin-deficient human primary schwannoma cells. Glia. 2008;56:506–15.",
+   "vi": "Flaiz C, Utermark T, Parkinson DB, et al. Impaired intercellular adhesion and immature adherens junctions in merlin-deficient human primary schwannoma cells. Glia. 2008;56:506–15.",
+   "no_translate": true
+  },
+  {
+   "id": "s181",
+   "en": "Welling DB, Akhmemetyava EM, Daniels RL, et al. Analysis of the human neurofibromatosis type 2 gene promoter and its expression. Otolaryngol Head Neck Surg. 2000;123(4):413–8.",
+   "vi": "Welling DB, Akhmemetyava EM, Daniels RL, et al. Analysis of the human neurofibromatosis type 2 gene promoter and its expression. Otolaryngol Head Neck Surg. 2000;123(4):413–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s182",
+   "en": "Arakawa H, Hayashi N, Nagase H, et al. Alternative splicing of the NF2 gene and its mutation analysis of breast and colorectal cancers. Hum Mol Genet. 1994;3:565–8.",
+   "vi": "Arakawa H, Hayashi N, Nagase H, et al. Alternative splicing of the NF2 gene and its mutation analysis of breast and colorectal cancers. Hum Mol Genet. 1994;3:565–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s183",
+   "en": "Hitotsumatsu T, Kitamoto T, Iwaki T, et al. An exon 8-spliced out transcript of neurofibromatosis 2 gene is constitutively expressed in various human tissues. J Biochem. 1994;116:1205–7.",
+   "vi": "Hitotsumatsu T, Kitamoto T, Iwaki T, et al. An exon 8-spliced out transcript of neurofibromatosis 2 gene is constitutively expressed in various human tissues. J Biochem. 1994;116:1205–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s184",
+   "en": "Koga H, Araki N, Takeshima H, et al. Impairment of cell adhesion by expression of the mutant neurofibromatosis type 2 (NF2) gene which lacks exons in the ERM-homology domain. Oncogene. 1998;17:801–10.",
+   "vi": "Koga H, Araki N, Takeshima H, et al. Impairment of cell adhesion by expression of the mutant neurofibromatosis type 2 (NF2) gene which lacks exons in the ERM-homology domain. Oncogene. 1998;17:801–10.",
+   "no_translate": true
+  },
+  {
+   "id": "s185",
+   "en": "Nishi T, Takeshima H, Hamada K, et al. Neurofibromatosis 2 gene has novel alternative splicing which controls intracellular protein binding. Int J Oncol. 1997;10:1025–9.",
+   "vi": "Nishi T, Takeshima H, Hamada K, et al. Neurofibromatosis 2 gene has novel alternative splicing which controls intracellular protein binding. Int J Oncol. 1997;10:1025–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s186",
+   "en": "Pykett MJ, Murphy M, Harnish PR, et al. The neurofibromato-sis type 2 tumor suppressor gene encodes multiple alternatively spliced transcripts. Hum Mol Genet. 1994;3:559–64.",
+   "vi": "Pykett MJ, Murphy M, Harnish PR, et al. The neurofibromato-sis type 2 tumor suppressor gene encodes multiple alternatively spliced transcripts. Hum Mol Genet. 1994;3:559–64.",
+   "no_translate": true
+  },
+  {
+   "id": "s187",
+   "en": "Schmucker B, Tang Y, Kressel M. Novel alternatively spliced iso-forms of the neurofibromatosis type 2 tumor suppressor are targeted to the nucleus and cytoplasmic granules. Hum Mol Genet. 1999;8:1561–70.",
+   "vi": "Schmucker B, Tang Y, Kressel M. Novel alternatively spliced iso-forms of the neurofibromatosis type 2 tumor suppressor are targeted to the nucleus and cytoplasmic granules. Hum Mol Genet. 1999;8:1561–70.",
+   "no_translate": true
+  },
+  {
+   "id": "s188",
+   "en": "Giovannini M, Robanus-Maandag E, Niwa-Kawakita M, et al. Schwann cell hyperplasia and tumors in transgenic mice expressing a naturally occurring mutant NF2 protein. Genes Dev. 1999;13:978–86.",
+   "vi": "Giovannini M, Robanus-Maandag E, Niwa-Kawakita M, et al. Schwann cell hyperplasia and tumors in transgenic mice expressing a naturally occurring mutant NF2 protein. Genes Dev. 1999;13:978–86.",
+   "no_translate": true
+  },
+  {
+   "id": "s189",
+   "en": "Light JP, Roland JT Jr, Fishman A, et al. Atypical and low-grade malignant vestibular schwannomas: clinical implications of proliferative activity. Otol Neurotol. 2001;22:922–7.",
+   "vi": "Light JP, Roland JT Jr, Fishman A, et al. Atypical and low-grade malignant vestibular schwannomas: clinical implications of proliferative activity. Otol Neurotol. 2001;22:922–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s190",
+   "en": "Chen JM, Houle S, Ang LC, et al. A study of vestibular schwan-nomas using positron emission tomography and monoclonal antibody ki-67. Am J Otol. 1998;19:840–5.",
+   "vi": "Chen JM, Houle S, Ang LC, et al. A study of vestibular schwan-nomas using positron emission tomography and monoclonal antibody ki-67. Am J Otol. 1998;19:840–5.",
+   "no_translate": true
+  },
+  {
+   "id": "s191",
+   "en": "Kesterson L, Shelton C, Dressler L, et al. Clinical behavior of acoustic tumors. A flow cytometric analysis. Arch Otolaryngol Head Neck Surg. 1993;119:269–71.",
+   "vi": "Kesterson L, Shelton C, Dressler L, et al. Clinical behavior of acoustic tumors. A flow cytometric analysis. Arch Otolaryngol Head Neck Surg. 1993;119:269–71.",
+   "no_translate": true
+  },
+  {
+   "id": "s192",
+   "en": "Cardillo MR, Filipo R, Monini S, et al. Transforming growth factor-b1 expression in human acoustic neuroma. Am J Otol. 1999;20:65–8.",
+   "vi": "Cardillo MR, Filipo R, Monini S, et al. Transforming growth factor-b1 expression in human acoustic neuroma. Am J Otol. 1999;20:65–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s193",
+   "en": "Charabi S, Manotni M, Tos M, et al. Cyclic vestibular schwan-nomas: neuroimaging and growth rate. J Laryngol Otol. 1994;108:375–9.",
+   "vi": "Charabi S, Manotni M, Tos M, et al. Cyclic vestibular schwan-nomas: neuroimaging and growth rate. J Laryngol Otol. 1994;108:375–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s194",
+   "en": "Charabi S, Klinken L, Tos M, Thomsen J. Histopathology and growth pattern of cystic acoustic neuromas. Laryngoscope. 1994;104:1348–52.",
+   "vi": "Charabi S, Klinken L, Tos M, Thomsen J. Histopathology and growth pattern of cystic acoustic neuromas. Laryngoscope. 1994;104:1348–52.",
+   "no_translate": true
+  },
+  {
+   "id": "s195",
+   "en": "Antinheimo J, Haapasalo H, Seppala M, et al. Proliferative poten-tial of sporadic and neurofibromatosis 2-associated schwannomas as studied by MIB-I (ki-67) and PCNA labeling. J Neuropathol Exp Neurol. 1995;54:776–82.",
+   "vi": "Antinheimo J, Haapasalo H, Seppala M, et al. Proliferative poten-tial of sporadic and neurofibromatosis 2-associated schwannomas as studied by MIB-I (ki-67) and PCNA labeling. J Neuropathol Exp Neurol. 1995;54:776–82.",
+   "no_translate": true
+  },
+  {
+   "id": "s196",
+   "en": "Aguiar PH, Tatagiba M, Samii M, et al. The comparison between the growth fraction of bilateral vestibular schwannomas in neurofibromatosis 2 (NF2) and unilateral vestibular schwannomas using the monoclonal antibody MIB1. Acta Neurochir. 1995;134:40–5. 149. Neff BA, Oberstein E, Lorenz M, et al. Cyclin D(1) and D(3) expression in vestibular schwannomas. Laryngoscope. 2006;116(3):423–6.",
+   "vi": "Aguiar PH, Tatagiba M, Samii M, et al. The comparison between the growth fraction of bilateral vestibular schwannomas in neurofibromatosis 2 (NF2) and unilateral vestibular schwannomas using the monoclonal antibody MIB1. Acta Neurochir. 1995;134:40–5. 149. Neff BA, Oberstein E, Lorenz M, et al. Cyclin D(1) and D(3) expression in vestibular schwannomas. Laryngoscope. 2006;116(3):423–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s197",
+   "en": "Jabbour J, Earls P, Biggs N, et al. Role of cyclins D1 and D3 in ves-tibular schwannoma. J Laryngol Otol. 2016;130(Suppl 1):S2–10. 151. Bassett DEJ, Eisen MB, Boguski MS. Gene expression informat-ics—it’s all in your mind. Nat Genet. 1999;21:51–5.",
+   "vi": "Jabbour J, Earls P, Biggs N, et al. Role of cyclins D1 and D3 in ves-tibular schwannoma. J Laryngol Otol. 2016;130(Suppl 1):S2–10. 151. Bassett DEJ, Eisen MB, Boguski MS. Gene expression informat-ics—it’s all in your mind. Nat Genet. 1999;21:51–5.",
+   "no_translate": true
+  },
+  {
+   "id": "s198",
+   "en": "Lockhart DJ, Winzeler EA. Genomics, gene expression, and DNA arrays. Nature. 2000;405:827–36.",
+   "vi": "Lockhart DJ, Winzeler EA. Genomics, gene expression, and DNA arrays. Nature. 2000;405:827–36.",
+   "no_translate": true
+  },
+  {
+   "id": "s199",
+   "en": "Carlson ML, Smadbeck JB, Link MJ, et al. Next generation sequencing of sporadic vestibular schwannoma: necessity of biallelic NF2 inactivation and implications of accessory non-HF2 variants. Otol Neurotol. 2018;39(9):e860–71.",
+   "vi": "Carlson ML, Smadbeck JB, Link MJ, et al. Next generation sequencing of sporadic vestibular schwannoma: necessity of biallelic NF2 inactivation and implications of accessory non-HF2 variants. Otol Neurotol. 2018;39(9):e860–71.",
+   "no_translate": true
+  },
+  {
+   "id": "s200",
+   "en": "Havik AL, Bruland O, Myrseth E, et al. Genetic land-scape of sporadic vestibular schwannoma. J Neurosurg. 2018;128(3):911–22.",
+   "vi": "Havik AL, Bruland O, Myrseth E, et al. Genetic land-scape of sporadic vestibular schwannoma. J Neurosurg. 2018;128(3):911–22.",
+   "no_translate": true
+  },
+  {
+   "id": "s201",
+   "en": "Lasak JM, Welling DB, Akhmametyeva EM, et al. Retinoblastoma-cyclin-dependent kinase pathway deregulation in vestibular schwannomas. Laryngoscope. 2002;112(9):1555–61.",
+   "vi": "Lasak JM, Welling DB, Akhmametyeva EM, et al. Retinoblastoma-cyclin-dependent kinase pathway deregulation in vestibular schwannomas. Laryngoscope. 2002;112(9):1555–61.",
+   "no_translate": true
+  },
+  {
+   "id": "s202",
+   "en": "Evans DGR, Birch JM, Ramsden RT, et al. Malignant transfor-mation and new primary tumours after therapeutic radiation for benign disease: substantial risks in certain tumour prone syndromes. J Med Genet. 2006;43:289–94.",
+   "vi": "Evans DGR, Birch JM, Ramsden RT, et al. Malignant transfor-mation and new primary tumours after therapeutic radiation for benign disease: substantial risks in certain tumour prone syndromes. J Med Genet. 2006;43:289–94.",
+   "no_translate": true
+  },
+  {
+   "id": "s203",
+   "en": "Preston DL, Ron E, Yonehara S, et al. Tumors of the nervous sys-tem and pituitary gland associated with atomic bomb radiation exposure. J Natl Cancer Inst. 2002;94:1555–63.",
+   "vi": "Preston DL, Ron E, Yonehara S, et al. Tumors of the nervous sys-tem and pituitary gland associated with atomic bomb radiation exposure. J Natl Cancer Inst. 2002;94:1555–63.",
+   "no_translate": true
+  },
+  {
+   "id": "s204",
+   "en": "Schneider AB, Ron E, Lubin J, et al. Acoustic neuromas following childhood radiation treatment for benign conditions of the head and neck. Neuro-Oncology. 2008;10:73–8.",
+   "vi": "Schneider AB, Ron E, Lubin J, et al. Acoustic neuromas following childhood radiation treatment for benign conditions of the head and neck. Neuro-Oncology. 2008;10:73–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s205",
+   "en": "Hardell L, Carlberg M, Soderquist F, Mild KH. Meta-analysis of long-term mobile phone use and the association with brain tumors. Int J Oncol. 2008;32:1097–103.",
+   "vi": "Hardell L, Carlberg M, Soderquist F, Mild KH. Meta-analysis of long-term mobile phone use and the association with brain tumors. Int J Oncol. 2008;32:1097–103.",
+   "no_translate": true
+  },
+  {
+   "id": "s206",
+   "en": "Hardell L, Carlberg M, Söderquist F, et al. Long-term use of cel-lular phones and brain tumors: increased risk associated with use for > or = 10 years. Occup Environ Med. 2007;64:626–32.",
+   "vi": "Hardell L, Carlberg M, Söderquist F, et al. Long-term use of cel-lular phones and brain tumors: increased risk associated with use for > or = 10 years. Occup Environ Med. 2007;64:626–32.",
+   "no_translate": true
+  },
+  {
+   "id": "s207",
+   "en": "Shuz J, Steding-Jessen M, Hansen S, et al. Long-term mobile phone use and the risk of vestibular schwannoma: a Danish Nationwide cohort study. Am J Epidemiol. 2011;174(4):416–22. 162. Hepsibah A, Pandey SK, Rupa V, et al. Changes in pattern of pre-sentation of patients with unilateral vestibular schwannoma over two decades: influence of cell phone use in early diagnosis. J Clin Neuro. 2021;94:102–6.",
+   "vi": "Shuz J, Steding-Jessen M, Hansen S, et al. Long-term mobile phone use and the risk of vestibular schwannoma: a Danish Nationwide cohort study. Am J Epidemiol. 2011;174(4):416–22. 162. Hepsibah A, Pandey SK, Rupa V, et al. Changes in pattern of pre-sentation of patients with unilateral vestibular schwannoma over two decades: influence of cell phone use in early diagnosis. J Clin Neuro. 2021;94:102–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s208",
+   "en": "Evans DGR, Sainio M, Me B. Neurofibromatosis type 2. J Med Genet. 2000;37:897–904.",
+   "vi": "Evans DGR, Sainio M, Me B. Neurofibromatosis type 2. J Med Genet. 2000;37:897–904.",
+   "no_translate": true
+  },
+  {
+   "id": "s209",
+   "en": "Neff BA, Welling DB. Current concepts in the evaluation and treatment of neurofibromatosis type II. Otolaryngol Clin N Am. 2005;38(4):671–684, ix.",
+   "vi": "Neff BA, Welling DB. Current concepts in the evaluation and treatment of neurofibromatosis type II. Otolaryngol Clin N Am. 2005;38(4):671–684, ix.",
+   "no_translate": true
+  },
+  {
+   "id": "s210",
+   "en": "Messerli SM, Prabhakar S, Tang Y, et al. Treatment of schwan-nomas with an oncolytic recombinant herpes simplex virus in murine models of neurofibromatosis type 2. Hum Gene Ther. 2006;17:20–30.",
+   "vi": "Messerli SM, Prabhakar S, Tang Y, et al. Treatment of schwan-nomas with an oncolytic recombinant herpes simplex virus in murine models of neurofibromatosis type 2. Hum Gene Ther. 2006;17:20–30.",
+   "no_translate": true
+  },
+  {
+   "id": "s211",
+   "en": "Prabhakar S, Beauchamp RL, Cheah PS, et al. Gene replacement therapy in a schwannoma mouse model of neurofibromatosis type",
+   "vi": "Prabhakar S, Beauchamp RL, Cheah PS, et al. Gene replacement therapy in a schwannoma mouse model of neurofibromatosis type",
+   "no_translate": true
+  },
+  {
+   "id": "s212",
+   "en": "Doherty JK, Ongekeko W, Crawley B, et al. ErbB and nrg poten-tial targets for vestibular schwannoma pharmacotherapy. Otol Neurotol. 2008;29:50–7.",
+   "vi": "Doherty JK, Ongekeko W, Crawley B, et al. ErbB and nrg poten-tial targets for vestibular schwannoma pharmacotherapy. Otol Neurotol. 2008;29:50–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s213",
+   "en": "Nakai Y, Zheng Y, MacCollin MM, Ratner N. Temporal control of rac in schwann cell-axon interaction is disrupted in NF2-mutant schwannoma cells. J Neurosci. 2006;26:3390–5.",
+   "vi": "Nakai Y, Zheng Y, MacCollin MM, Ratner N. Temporal control of rac in schwann cell-axon interaction is disrupted in NF2-mutant schwannoma cells. J Neurosci. 2006;26:3390–5.",
+   "no_translate": true
+  },
+  {
+   "id": "s214",
+   "en": "Jacob A, Lee TX, Neff BA, et al. Phosphatidylinositol 3 kinase/ AKT pathway activation in human vestibular schwannoma. Otol Neurotol. 2008;29:58–68.",
+   "vi": "Jacob A, Lee TX, Neff BA, et al. Phosphatidylinositol 3 kinase/ AKT pathway activation in human vestibular schwannoma. Otol Neurotol. 2008;29:58–68.",
+   "no_translate": true
+  },
+  {
+   "id": "s215",
+   "en": "Zhao F, Chen Y, Li S, et al. Novel patient-derived xenograft and cell line models for therapeutic screening in NF2-associated schwannoma. J Pathol. 2022;257(5):620–34.",
+   "vi": "Zhao F, Chen Y, Li S, et al. Novel patient-derived xenograft and cell line models for therapeutic screening in NF2-associated schwannoma. J Pathol. 2022;257(5):620–34.",
+   "no_translate": true
+  },
+  {
+   "id": "s216",
+   "en": "Goutagny S, Raymond E, Esposito-Farese M, et al. Phase II study of mTORC1 inhibition by everolimus in neurofibromatosis type 2 patients with growing vestibular schwannomas. J Neuro-Oncol. 2015;122(2):313–20.",
+   "vi": "Goutagny S, Raymond E, Esposito-Farese M, et al. Phase II study of mTORC1 inhibition by everolimus in neurofibromatosis type 2 patients with growing vestibular schwannomas. J Neuro-Oncol. 2015;122(2):313–20.",
+   "no_translate": true
+  },
+  {
+   "id": "s217",
+   "en": "Karajannis MA, Legault G, Hagiwara M. Phase II study of everolimus in children and adults with neurofibromatosis type 2 and progressive vestibular schwannomas. Neuro-Oncology. 2014;16(2):292–7.",
+   "vi": "Karajannis MA, Legault G, Hagiwara M. Phase II study of everolimus in children and adults with neurofibromatosis type 2 and progressive vestibular schwannomas. Neuro-Oncology. 2014;16(2):292–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s218",
+   "en": "Karajannis MA, Mauguen A, Maloku E, et al. Phase 0 clinical trial of everolimus in patients with vestibular schwannoma or meningioma. Mol Cancer Ther. 2021;20(9):1584–91.",
+   "vi": "Karajannis MA, Mauguen A, Maloku E, et al. Phase 0 clinical trial of everolimus in patients with vestibular schwannoma or meningioma. Mol Cancer Ther. 2021;20(9):1584–91.",
+   "no_translate": true
+  },
+  {
+   "id": "s219",
+   "en": "Davies M, Saxena A, Kingswood JC. Management of everolimus-associated adverse events in patients with tuberous sclerosis complex: a practical guide. Orphanet J Rare Dis. 2017;12:35.",
+   "vi": "Davies M, Saxena A, Kingswood JC. Management of everolimus-associated adverse events in patients with tuberous sclerosis complex: a practical guide. Orphanet J Rare Dis. 2017;12:35.",
+   "no_translate": true
+  },
+  {
+   "id": "s220",
+   "en": "Pirker R, Filipits M. Targeted therapies in lung cancer. Curr Pharm Des. 2009;15:188–206.",
+   "vi": "Pirker R, Filipits M. Targeted therapies in lung cancer. Curr Pharm Des. 2009;15:188–206.",
+   "no_translate": true
+  },
+  {
+   "id": "s221",
+   "en": "Aragon-Ching JB, Dahut WL. The role of angiogenesis inhibitors in prostate cancer. Cancer J. 2008;14:20–5.",
+   "vi": "Aragon-Ching JB, Dahut WL. The role of angiogenesis inhibitors in prostate cancer. Cancer J. 2008;14:20–5.",
+   "no_translate": true
+  },
+  {
+   "id": "s222",
+   "en": "Ranieri G, Patruno R, Ruggieri E, et al. Vascular endothelial growth factor (VEGF) as a target of bevacizumab in cancer: from the biology to the clinic. Curr Med Chem. 2006;13:1745–57. 179. Chase JL. Clinical use of anti-vascular endothelial growth fac-tor monoclonal antibodies in metastatic colorectal cancer. Pharmacotherapy. 2008;28:235–305.",
+   "vi": "Ranieri G, Patruno R, Ruggieri E, et al. Vascular endothelial growth factor (VEGF) as a target of bevacizumab in cancer: from the biology to the clinic. Curr Med Chem. 2006;13:1745–57. 179. Chase JL. Clinical use of anti-vascular endothelial growth fac-tor monoclonal antibodies in metastatic colorectal cancer. Pharmacotherapy. 2008;28:235–305.",
+   "no_translate": true
+  },
+  {
+   "id": "s223",
+   "en": "Fujii M, Ichikawa M, Iwatate K, et al. Bevacizumab therapy of neurofibromatosis type 2 associated vestibular schwannoma in Japanese patients. Neurol Med Chir (Tokyo). 2020;60(2):75–82.",
+   "vi": "Fujii M, Ichikawa M, Iwatate K, et al. Bevacizumab therapy of neurofibromatosis type 2 associated vestibular schwannoma in Japanese patients. Neurol Med Chir (Tokyo). 2020;60(2):75–82.",
+   "no_translate": true
+  },
+  {
+   "id": "s224",
+   "en": "Goutagny S, Kalamarides M. Medical treatment in neurofibroma-tosis type 2. Review of the literature and presentation of clinical reports. Neurochirurgie. 2018;64(5):370–4.",
+   "vi": "Goutagny S, Kalamarides M. Medical treatment in neurofibroma-tosis type 2. Review of the literature and presentation of clinical reports. Neurochirurgie. 2018;64(5):370–4.",
+   "no_translate": true
+  },
+  {
+   "id": "s225",
+   "en": "Sverak P, Adams ME, Haines SJ, et al. Bevacizumab for hearing preservation in neurofibromatosis type 2: emphasis on patientreported outcomes and toxicities. Otolaryngol Head Neck Surg. 2019;160(3):526–32.",
+   "vi": "Sverak P, Adams ME, Haines SJ, et al. Bevacizumab for hearing preservation in neurofibromatosis type 2: emphasis on patientreported outcomes and toxicities. Otolaryngol Head Neck Surg. 2019;160(3):526–32.",
+   "no_translate": true
+  },
+  {
+   "id": "s226",
+   "en": "Blakeley JO, Ye X, Duda DG, et al. Efficacy and biomarker study of Bevacizumab for hearing loss resulting from neurofibromatosis type 2-associated vestibular schwannomas. J Clin Oncol. 2016;34(14):1669–75.",
+   "vi": "Blakeley JO, Ye X, Duda DG, et al. Efficacy and biomarker study of Bevacizumab for hearing loss resulting from neurofibromatosis type 2-associated vestibular schwannomas. J Clin Oncol. 2016;34(14):1669–75.",
+   "no_translate": true
+  },
+  {
+   "id": "s227",
+   "en": "Slusarz KM, Merker VL, Muzikansky A, et al. Long-term toxicity of bevacizumab therapy in neurofibromatosis 2 patients. Cancer Chemother Pharmacol. 2014;73(6):1197–204.",
+   "vi": "Slusarz KM, Merker VL, Muzikansky A, et al. Long-term toxicity of bevacizumab therapy in neurofibromatosis 2 patients. Cancer Chemother Pharmacol. 2014;73(6):1197–204.",
+   "no_translate": true
+  },
+  {
+   "id": "s228",
+   "en": "Alanin MC, Klausen C, Caye-Thomasen P, et al. The effect of bevacizumab on vestibular schwannoma tumor size and hearing in patients with neurofibromatosis type 2. Eur Arch Otorhinolaryngol. 2015;272(12):3627–33.",
+   "vi": "Alanin MC, Klausen C, Caye-Thomasen P, et al. The effect of bevacizumab on vestibular schwannoma tumor size and hearing in patients with neurofibromatosis type 2. Eur Arch Otorhinolaryngol. 2015;272(12):3627–33.",
+   "no_translate": true
+  },
+  {
+   "id": "s229",
+   "en": "Prabhakar S, Brenner GJ, Sung B, et al. Imaging and therapy of experimental schwannomas using HSV amplicon vector-encoding apoptotic protein under Schwann cell promoter. Cancer Gene Ther. 2010;17(4):266–74.",
+   "vi": "Prabhakar S, Brenner GJ, Sung B, et al. Imaging and therapy of experimental schwannomas using HSV amplicon vector-encoding apoptotic protein under Schwann cell promoter. Cancer Gene Ther. 2010;17(4):266–74.",
+   "no_translate": true
+  },
+  {
+   "id": "s230",
+   "en": "Prabhakar S, Taherian M, Gianni D, et al. Regression of schwan-nomas induced by adeno-associated virus-mediated delivery of caspase-1. Hum Gene Ther. 2013;24(2):152–62.",
+   "vi": "Prabhakar S, Taherian M, Gianni D, et al. Regression of schwan-nomas induced by adeno-associated virus-mediated delivery of caspase-1. Hum Gene Ther. 2013;24(2):152–62.",
+   "no_translate": true
+  },
+  {
+   "id": "s231",
+   "en": "Ahmed SG, Abdelnabi A, Maguire CA, et al. Gene therapy with apoptosis-associated speck-like protein, a newly described schwannoma tumor suppressor, inhibits schwannoma growth in vivo. Neuro-Oncology. 2019;21(7):854–66.",
+   "vi": "Ahmed SG, Abdelnabi A, Maguire CA, et al. Gene therapy with apoptosis-associated speck-like protein, a newly described schwannoma tumor suppressor, inhibits schwannoma growth in vivo. Neuro-Oncology. 2019;21(7):854–66.",
+   "no_translate": true
+  },
+  {
+   "id": "s232",
+   "en": "Tamura R, Fujioka M, Morimoto Y, et al. A VEGF receptor vac-cine demonstrates preliminary efficacy in neurofibromatosis type",
+   "vi": "Tamura R, Fujioka M, Morimoto Y, et al. A VEGF receptor vac-cine demonstrates preliminary efficacy in neurofibromatosis type",
+   "no_translate": true
+  },
+  {
+   "id": "s233",
+   "en": "Boyd C, Smith MJ, Kluwe L, et al. Alterations in the SMARCB1 (IM11) tumor suppressor gene in familiar schwannomatosis. Clin Genet. 2008;74:358–66.",
+   "vi": "Boyd C, Smith MJ, Kluwe L, et al. Alterations in the SMARCB1 (IM11) tumor suppressor gene in familiar schwannomatosis. Clin Genet. 2008;74:358–66.",
+   "no_translate": true
+  },
+  {
+   "id": "s234",
+   "en": "Sestini R, Bacci C, Provenzano A, et al. Evidence of a four-hit mechanism involving SMARCB1 and NF2 in schwannomatosisassociated schwannomas. Hum Mutat. 2008;29:227–31.",
+   "vi": "Sestini R, Bacci C, Provenzano A, et al. Evidence of a four-hit mechanism involving SMARCB1 and NF2 in schwannomatosisassociated schwannomas. Hum Mutat. 2008;29:227–31.",
+   "no_translate": true
+  },
+  {
+   "id": "s235",
+   "en": "Papaspyrou K, Rossman H, Fottner C, et al. Malignant para-ganglioma caused by a novel germline mutation of the suc-cinate dehydrogenase D-gene: a case report. Head Neck. 2008;30:964–9.",
+   "vi": "Papaspyrou K, Rossman H, Fottner C, et al. Malignant para-ganglioma caused by a novel germline mutation of the suc-cinate dehydrogenase D-gene: a case report. Head Neck. 2008;30:964–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s236",
+   "en": "Marvin ML, Bradford CR, Sisson JC, Gruber SB. Diagnosis and management of hereditary paraganglioma syndrome due to the F933>X67 SDHD mutation. Head Neck. 2009;31:689–94.",
+   "vi": "Marvin ML, Bradford CR, Sisson JC, Gruber SB. Diagnosis and management of hereditary paraganglioma syndrome due to the F933>X67 SDHD mutation. Head Neck. 2009;31:689–94.",
+   "no_translate": true
+  },
+  {
+   "id": "s237",
+   "en": "Mhatre AN, Lalwani AK. Molecular genetics in neurotology. In: Jackler RK, Brackmann DE, editors. Neurotology. Philadelphia: Elsevier Mosby; 2005.",
+   "vi": "Mhatre AN, Lalwani AK. Molecular genetics in neurotology. In: Jackler RK, Brackmann DE, editors. Neurotology. Philadelphia: Elsevier Mosby; 2005.",
+   "no_translate": true
+  },
+  {
+   "id": "s238",
+   "en": "Lasroue C, Carcenac R, Leporrier M, et al. PHD2 mutation and congenital erythrocytosis with paraganglioma. N Engl J Med. 2008;359:2685–92.",
+   "vi": "Lasroue C, Carcenac R, Leporrier M, et al. PHD2 mutation and congenital erythrocytosis with paraganglioma. N Engl J Med. 2008;359:2685–92.",
+   "no_translate": true
+  }
+ ],
+ "vocab": [
+  {
+   "id": "promoter",
+   "term": "promoter",
+   "pos": "noun",
+   "ipa": "/prəˈmoʊtər/",
+   "meaning_vi": "vùng khởi động",
+   "category": "academic",
+   "level": 3,
+   "definition_vi": "Đoạn ADN khởi động phiên mã một gen.",
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "promoter",
+     "vi_surface": "vùng khởi động"
+    }
+   ]
+  },
+  {
+   "id": "tumor-suppressor",
+   "term": "tumor suppressor",
+   "pos": "noun phrase",
+   "ipa": "/ˈtjuːmər səˈprɛsər/",
+   "meaning_vi": "ức chế khối u",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Gen/protein kìm hãm tế bào tăng sinh quá mức.",
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "tumor suppressor",
+     "vi_surface": "ức chế khối u"
+    },
+    {
+     "sentence_id": "s32",
+     "surface": "tumor suppressor",
+     "vi_surface": "ức chế khối u"
+    }
+   ]
+  },
+  {
+   "id": "xenograft",
+   "term": "xenograft",
+   "pos": "noun",
+   "ipa": "/ˈzɛnoʊɡræft/",
+   "meaning_vi": "ghép dị loài",
+   "category": "academic",
+   "level": 3,
+   "definition_vi": "Mô u người cấy vào động vật để nghiên cứu.",
+   "morphology": [
+    {
+     "part": "xeno-",
+     "type": "prefix",
+     "meaning_vi": "lạ"
+    },
+    {
+     "part": "graft",
+     "type": "root",
+     "meaning_vi": "mảnh ghép"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "xenograft",
+     "vi_surface": "ghép dị loài"
+    }
+   ]
+  },
+  {
+   "id": "deafness",
+   "term": "deafness",
+   "pos": "noun",
+   "ipa": "/ˈdɛfnəs/",
+   "meaning_vi": "điếc",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "deafness",
+     "vi_surface": "điếc"
+    }
+   ]
+  },
+  {
+   "id": "round-window-membrane",
+   "term": "round window membrane",
+   "pos": "noun phrase",
+   "ipa": "/raʊnd ˈwɪndoʊ ˈmɛmbreɪn/",
+   "meaning_vi": "màng cửa sổ tròn",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Màng ngăn hòm nhĩ với thang nhĩ, đường thuốc thấm vào tai trong.",
+   "abbreviation": "RWM",
+   "occurrences": [
+    {
+     "sentence_id": "s10",
+     "surface": "round window membrane",
+     "vi_surface": "màng cửa sổ tròn"
+    }
+   ]
+  },
+  {
+   "id": "merlin",
+   "term": "merlin",
+   "pos": "noun",
+   "ipa": "/ˈmɜːrlɪn/",
+   "meaning_vi": "merlin",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Protein ức chế khối u do gen NF2 mã hóa.",
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "merlin",
+     "vi_surface": "merlin"
+    },
+    {
+     "sentence_id": "s48",
+     "surface": "merlin",
+     "vi_surface": "merlin"
+    }
+   ]
+  },
+  {
+   "id": "word-recognition-score",
+   "term": "word recognition score",
+   "pos": "noun phrase",
+   "ipa": "/wɜːrd ˌrɛkəɡˈnɪʃən skɔːr/",
+   "meaning_vi": "điểm nhận biết từ",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Tỉ lệ từ đơn âm tiết lặp lại đúng.",
+   "abbreviation": "WRS",
+   "occurrences": [
+    {
+     "sentence_id": "s22",
+     "surface": "word recognition scores",
+     "vi_surface": "điểm nhận biết từ"
+    }
+   ]
+  },
+  {
+   "id": "schwannomatosis",
+   "term": "schwannomatosis",
+   "pos": "noun",
+   "ipa": "/ˌʃwɒnəməˈtoʊsɪs/",
+   "meaning_vi": "bệnh u bao sợi thần kinh nhiều nơi",
+   "category": "disease",
+   "level": 3,
+   "definition_vi": "Bệnh có nhiều u bao sợi thần kinh, ví dụ liên quan NF2.",
+   "morphology": [
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    },
+    {
+     "part": "-osis",
+     "type": "suffix",
+     "meaning_vi": "bệnh"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "Schwannomatosis",
+     "vi_surface": "Bệnh u bao sợi thần kinh nhiều nơi"
+    },
+    {
+     "sentence_id": "s28",
+     "surface": "schwannomatosis"
+    },
+    {
+     "sentence_id": "s30",
+     "surface": "schwannomatosis"
+    }
+   ]
+  },
+  {
+   "id": "autosomal-dominant",
+   "term": "autosomal dominant",
+   "pos": "adjective phrase",
+   "ipa": "/ˌɔːtəˈsoʊməl ˈdɒmɪnənt/",
+   "meaning_vi": "trội nhiễm sắc thể thường",
+   "category": "academic",
+   "level": 2,
+   "definition_vi": "Kiểu di truyền chỉ cần một alen bệnh là biểu hiện.",
+   "occurrences": [
+    {
+     "sentence_id": "s31",
+     "surface": "autosomal dominant"
+    }
+   ]
+  },
+  {
+   "id": "somatic",
+   "term": "somatic",
+   "pos": "adjective",
+   "ipa": "/soʊˈmætɪk/",
+   "meaning_vi": "thân",
+   "category": "academic",
+   "level": 3,
+   "definition_vi": "Biến thể chỉ xuất hiện trong mô u, không di truyền.",
+   "morphology": [
+    {
+     "part": "somat-",
+     "type": "root",
+     "meaning_vi": "cơ thể"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s32",
+     "surface": "somatic",
+     "vi_surface": "thân"
+    },
+    {
+     "sentence_id": "s36",
+     "surface": "somatic",
+     "vi_surface": "thân"
+    }
+   ]
+  },
+  {
+   "id": "paraganglioma",
+   "term": "paraganglioma",
+   "pos": "noun",
+   "ipa": "/ˌpærəˌɡæŋɡliˈoʊmə/",
+   "meaning_vi": "u cận hạch",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "U từ mô cận hạch, ở tai thường là u cuộn cảnh/nhĩ.",
+   "morphology": [
+    {
+     "part": "para-",
+     "type": "prefix",
+     "meaning_vi": "cạnh"
+    },
+    {
+     "part": "gangli-",
+     "type": "root",
+     "meaning_vi": "hạch"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s33",
+     "surface": "Paragangliomas",
+     "vi_surface": "u cận hạch"
+    },
+    {
+     "sentence_id": "s34",
+     "surface": "Paragangliomas",
+     "vi_surface": "U cận hạch"
+    },
+    {
+     "sentence_id": "s35",
+     "surface": "paraganglioma",
+     "vi_surface": "u cận hạch"
+    }
+   ]
+  },
+  {
+   "id": "proliferation",
+   "term": "proliferation",
+   "pos": "noun",
+   "ipa": "/prəˌlɪfəˈreɪʃən/",
+   "meaning_vi": "tăng sinh",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Tế bào phân chia làm tăng số lượng.",
+   "occurrences": [
+    {
+     "sentence_id": "s44",
+     "surface": "proliferation",
+     "vi_surface": "tăng sinh"
+    }
+   ]
+  },
+  {
+   "id": "signaling-pathway",
+   "term": "signaling pathway",
+   "pos": "noun phrase",
+   "ipa": "/ˈsɪɡnəlɪŋ ˈpæθweɪ/",
+   "meaning_vi": "đường tín hiệu",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Chuỗi phân tử truyền tín hiệu trong tế bào.",
+   "occurrences": [
+    {
+     "sentence_id": "s48",
+     "surface": "signaling pathways",
+     "vi_surface": "đường tín hiệu"
+    }
+   ]
+  }
+ ]
+}

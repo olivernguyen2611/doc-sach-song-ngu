@@ -1,0 +1,821 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch15",
+ "lesson_id": "ch15-l06",
+ "title_en": "Hemifacial Spasm",
+ "title_vi": "Co giật nửa mặt",
+ "specialty": "ent",
+ "source": {
+  "pages": "223-224"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "223"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s6"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s13"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "page_marker",
+   "page": "224"
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s21"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s22",
+    "s23",
+    "s24",
+    "s25"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s35"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s36",
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44",
+    "s45"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s46"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s47",
+    "s48",
+    "s49",
+    "s50",
+    "s51"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s52",
+    "s53"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Hemifacial Spasm",
+   "vi": "Co giật nửa mặt"
+  },
+  {
+   "id": "s2",
+   "en": "Radiologic investigation of patients with hemifacial spasm attempts to answer two principal questions: (1) Is there a lesion other than a vascular loop causing this problem?",
+   "vi": "Thăm dò hình ảnh ở bệnh nhân co giật nửa mặt nhằm trả lời hai câu hỏi chính: (1) Có tổn thương nào khác ngoài quai mạch gây ra vấn đề này không?"
+  },
+  {
+   "id": "s3",
+   "en": "(2) Can an offending redundant vascular loop be identified?",
+   "vi": "(2) Có xác định được quai mạch dư thừa gây chèn ép không?"
+  },
+  {
+   "id": "s4",
+   "en": "MRI and MRA are often used for evaluating patients with hemifacial spasm because of the ability both to visualize the relationships between the structures within the CPA cistern and to evaluate the complete course of the facial nerve (from pons to parotid gland).",
+   "vi": "MRI và MRA thường được dùng để đánh giá bệnh nhân co giật nửa mặt vì vừa cho thấy được tương quan giữa các cấu trúc trong bể góc cầu – tiểu não, vừa đánh giá được toàn bộ đường đi của dây thần kinh mặt (từ cầu não tới tuyến mang tai)."
+  },
+  {
+   "id": "s5",
+   "en": "High-resolution T2W MRI images (constructive interference into steady state [CISS] or fast imaging employing steady-state acquisition [FIESTA] sequences) also show excellent neurovascular definition and can identify potential relationships between vascular loops and cranial nerves.",
+   "vi": "Ảnh MRI T2W độ phân giải cao (chuỗi xung CISS hay FIESTA) cũng cho thấy rất rõ tương quan thần kinh – mạch máu và có thể xác định mối liên quan giữa các quai mạch với dây thần kinh sọ."
+  },
+  {
+   "id": "s6",
+   "en": "Retrocochlear Lesions",
+   "vi": "Tổn thương sau ốc tai"
+  },
+  {
+   "id": "s7",
+   "en": "A common indication for temporal bone imaging is evaluation for a suspected retrocochlear lesion.",
+   "vi": "Một chỉ định thường gặp của chụp xương thái dương là đánh giá tổn thương sau ốc tai nghi ngờ."
+  },
+  {
+   "id": "s8",
+   "en": "Patients may present with a variety of unilateral auditory and vestibular symptoms, including progressive or sudden SNHL, tinnitus, and/or dizziness.",
+   "vi": "Bệnh nhân có thể đến khám với nhiều triệu chứng thính giác và tiền đình một bên, gồm nghe kém tiếp nhận tiến triển hoặc đột ngột, ù tai và/hoặc chóng mặt."
+  },
+  {
+   "id": "s9",
+   "en": "Contrast-enhanced MRI is the gold standard for evaluation of these patients due to their high sensitivity.",
+   "vi": "MRI có tiêm thuốc là tiêu chuẩn vàng để đánh giá những bệnh nhân này nhờ độ nhạy cao."
+  },
+  {
+   "id": "s10",
+   "en": "Both non-contrasted and contrasted CT scans have a relatively poor sensitivity for lesions within the IAC and CPA.",
+   "vi": "CT, cả khi có và không tiêm thuốc, đều có độ nhạy tương đối kém với các tổn thương trong ống tai trong và góc cầu – tiểu não."
+  },
+  {
+   "id": "s11",
+   "en": "The pertinent anatomic information regarding an IAC-CPA mass includes whether the lesion is intra-axial or extraaxial and where the lesion is centered relative to the IAC.",
+   "vi": "Thông tin giải phẫu cần biết về một khối vùng ống tai trong – góc cầu tiểu não gồm tổn thương nằm trong trục hay ngoài trục và tâm tổn thương nằm ở đâu so với ống tai trong."
+  },
+  {
+   "id": "s12",
+   "en": "Lesions of the cerebellopontine angle (CPA) have characteristic findings on contrast-enhanced MRI (Table 15.1).",
+   "vi": "Tổn thương góc cầu – tiểu não (cerebellopontine angle – CPA) có những đặc điểm riêng trên MRI có tiêm thuốc (Bảng 15.1 )."
+  },
+  {
+   "id": "s13",
+   "en": "Vestibular Schwannoma",
+   "vi": "U bao sợi thần kinh tiền đình"
+  },
+  {
+   "id": "s14",
+   "en": "Vestibular schwannoma (acoustic neuroma) is the most common extra-axial mass within the CPA.",
+   "vi": "U bao sợi thần kinh tiền đình (u dây thần kinh thính giác) là khối ngoài trục thường gặp nhất trong góc cầu – tiểu não."
+  },
+  {
+   "id": "s15",
+   "en": "The majority of these lesions will arise from the vestibular nerve.",
+   "vi": "Phần lớn các tổn thương này xuất phát từ dây thần kinh tiền đình."
+  },
+  {
+   "id": "s16",
+   "en": "Fine-cut MRI with contrast enhancement is the imaging modality of choice for evaluation of the CPA.",
+   "vi": "MRI lát mỏng có tiêm thuốc là kỹ thuật được lựa chọn để đánh giá góc cầu – tiểu não."
+  },
+  {
+   "id": "s17",
+   "en": "These lesions are characteristically isointense to the brain on pre-contrast T1W MRI and mildly hyperintense on T2W MRI.",
+   "vi": "Các tổn thương này đặc trưng là đồng tín hiệu với não trên MRI T1W trước tiêm và hơi tăng tín hiệu trên MRI T2W."
+  },
+  {
+   "id": "s18",
+   "en": "Enhanced, post-contrast T1W MRI features that define a vestibular schwannoma include a uniformly enhancing mass centered in the CPA over the porus acusticus (Fig. 15.23).",
+   "vi": "Trên MRI T1W sau tiêm , các đặc điểm xác định một u bao sợi thần kinh tiền đình gồm khối ngấm thuốc đồng đều, tâm nằm ở góc cầu – tiểu não ngay trên miệng ống tai (Hình 15.23 )."
+  },
+  {
+   "id": "s19",
+   "en": "The IAC component can often have an “ice cream cone” appearance, or the lesion can be entirely contained within the IAC.",
+   "vi": "Phần trong ống tai trong thường cho hình ảnh “ốc quế”, hoặc tổn thương có thể nằm hoàn toàn trong ống tai trong."
+  },
+  {
+   "id": "s20",
+   "en": "Care should also be taken to evaluate the inner ear on a post-contrasted MRI for an isolated intralabyrinthine or intracochlear schwannoma [15] (Fig. 15.24).",
+   "vi": "Cũng cần chú ý đánh giá tai trong trên MRI sau tiêm để tìm u bao sợi thần kinh đơn độc trong mê nhĩ hoặc trong ốc tai [ 15 ] (Hình 15.24 )."
+  },
+  {
+   "id": "s21",
+   "en": "<b>Table 15.1</b> Retrocochlear lesions: MRI imaging characteristics <sup>*</sup> For vestibular schwannoma and meningioma, comparisons are relative to the brain; for the remainder, comparisons are relative to CSF",
+   "vi": "<b>Bảng 15.1</b> Tổn thương sau ốc tai: đặc điểm hình ảnh trên MRI <sup>*</sup> Với u bao sợi thần kinh tiền đình và u màng não, so sánh là so với nhu mô não; với các tổn thương còn lại, so sánh là so với dịch não tủy"
+  },
+  {
+   "id": "s22",
+   "en": "Fast spin-echo (FSE) MRI can be used for screening vestibular schwannoma growth after initial diagnosis.",
+   "vi": "MRI fast spin-echo (FSE) có thể dùng để theo dõi tăng trưởng của u bao sợi thần kinh tiền đình sau khi đã chẩn đoán."
+  },
+  {
+   "id": "s23",
+   "en": "This technique does avoid contrast administration, can provide submillimeter resolution, and has a relatively low cost that approaches that of an ABR.",
+   "vi": "Kỹ thuật này tránh được việc tiêm thuốc, cho độ phân giải dưới milimét và có chi phí tương đối thấp, gần bằng một lần đo ABR."
+  },
+  {
+   "id": "s24",
+   "en": "It will also provide detailed anatomy of the IAC and CPA but is less sensitive to the variable intra-axial or intratemporal pathology.",
+   "vi": "Kỹ thuật cũng cho hình ảnh giải phẫu chi tiết ống tai trong và góc cầu – tiểu não, nhưng kém nhạy hơn với các bệnh lý trong trục hoặc trong xương thái dương."
+  },
+  {
+   "id": "s25",
+   "en": "If the patient has had previous surgery for removal of a vestibular schwannoma, fat-suppressed images should always be obtained after contrast infusion to avoid enhancement of any residual or recurrent mass from being obscured by the surrounding fat graft.",
+   "vi": "Nếu bệnh nhân đã mổ lấy u bao sợi thần kinh tiền đình thì luôn phải chụp thêm ảnh xóa mỡ sau tiêm thuốc, để tránh việc u còn sót hay tái phát bị mỡ ghép xung quanh che lấp."
+  },
+  {
+   "id": "s26",
+   "en": "A CT should be performed only if MRI is not available or is contraindicated in a patient because of an implanted medical device.",
+   "vi": "Chỉ nên chụp CT khi không có MRI hoặc khi bệnh nhân có chống chỉ định MRI vì mang thiết bị y tế cấy ghép."
+  },
+  {
+   "id": "s27",
+   "en": "CT scanning provides detailed assessment of the internal auditory canals.",
+   "vi": "CT cho phép đánh giá chi tiết các ống tai trong."
+  },
+  {
+   "id": "s28",
+   "en": "Although dimensions of the IAC are variable between patients, within one patient, both sides should be compared for symmetry.",
+   "vi": "Tuy kích thước ống tai trong khác nhau giữa các bệnh nhân, nhưng trên cùng một bệnh nhân thì hai bên phải được so sánh để xét tính đối xứng."
+  },
+  {
+   "id": "s29",
+   "en": "Enlargement of 2 mm or more or shortening of the posterior canal wall by at least 3 mm in comparison to the contralateral IAC is indicative of a space-occupying lesion within the IAC.",
+   "vi": "Giãn rộng từ 2 mm trở lên, hoặc thành sau ống tai ngắn đi ít nhất 3 mm so với ống tai trong bên đối diện, là dấu hiệu của một khối choán chỗ trong ống tai trong."
+  },
+  {
+   "id": "s30",
+   "en": "Contrast infusion can aid in detection of extracanalicular lesions as small as 5 mm in size.",
+   "vi": "Tiêm thuốc cản quang có thể giúp phát hiện tổn thương ngoài ống tai nhỏ tới 5 mm."
+  },
+  {
+   "id": "s31",
+   "en": "If the CT findings are equivocal and clinical suspicion remains elevated, a CT cisternogram can be performed by injecting 3 cc of air into the subarachnoid space through a lumbar puncture.",
+   "vi": "Nếu hình ảnh CT không rõ ràng mà nghi ngờ lâm sàng vẫn cao thì có thể chụp CT bể dịch não tủy bằng cách bơm 3 cc khí vào khoang dưới nhện qua chọc dò thắt lưng."
+  },
+  {
+   "id": "s32",
+   "en": "If a tumor is present, the gas will outline the medial contour of the mass and complete or partial block of the IAC.",
+   "vi": "Nếu có khối u, khí sẽ viền quanh bờ trong của khối và cho thấy ống tai trong bị tắc hoàn toàn hay một phần."
+  },
+  {
+   "id": "s33",
+   "en": "With this technique, intracanalicular tumors as small as 2–3 mm can be identified.",
+   "vi": "Bằng kỹ thuật này, có thể nhận ra u trong ống tai trong nhỏ tới 2–3 mm."
+  },
+  {
+   "id": "s34",
+   "en": "However, this modality is rare in contemporary practice due to the high sensitivity of MRI and the relative risks associated with lumbar puncture.",
+   "vi": "Tuy nhiên kỹ thuật này hiếm khi được dùng trong thực hành hiện nay do MRI có độ nhạy cao và do những nguy cơ liên quan tới chọc dò thắt lưng."
+  },
+  {
+   "id": "s35",
+   "en": "Meningioma",
+   "vi": "U màng não"
+  },
+  {
+   "id": "s36",
+   "en": "Meningiomas are the second most common tumor of the CPA.",
+   "vi": "U màng não là u thường gặp thứ hai ở góc cầu – tiểu não."
+  },
+  {
+   "id": "s37",
+   "en": "Meningiomas can mimic vestibular schwannomas and will also enhance on post-contrasted MRI (Fig. 15.25).",
+   "vi": "U màng não có thể giống u bao sợi thần kinh tiền đình và cũng ngấm thuốc trên MRI sau tiêm (Hình 15.25 )."
+  },
+  {
+   "id": "s38",
+   "en": "Location and shape are the most important criteria for diagnosing a CPA meningioma.",
+   "vi": "Vị trí và hình dạng là tiêu chuẩn quan trọng nhất để chẩn đoán u màng não góc cầu – tiểu não."
+  },
+  {
+   "id": "s39",
+   "en": "Meningiomas are characteristically extra-axial and in a dural-based location off center from the IAC.",
+   "vi": "U màng não đặc trưng là nằm ngoài trục, bám màng cứng và lệch tâm so với ống tai trong."
+  },
+  {
+   "id": "s40",
+   "en": "A characteristic “dural tail” is considered highly suggestive of—although not specific for—meningiomas.",
+   "vi": "Hình ảnh “đuôi màng cứng” đặc trưng được xem là rất gợi ý u màng não, dù không đặc hiệu."
+  },
+  {
+   "id": "s41",
+   "en": "Unlike vestibular schwannomas, meningiomas typically have a sessile growth pattern and will form an obtuse angle with the temporal bone due to hyperostosis or erosion of the bony canal.",
+   "vi": "Khác với u bao sợi thần kinh tiền đình, u màng não thường mọc kiểu bám đáy rộng và tạo một góc tù với xương thái dương do tăng sinh xương hoặc hủy ống xương."
+  },
+  {
+   "id": "s42",
+   "en": "However they rarely extend into the IAC.",
+   "vi": "Tuy nhiên u màng não hiếm khi lan vào ống tai trong."
+  },
+  {
+   "id": "s43",
+   "en": "When present, intralesional calcifications can suggest the diagnosis.",
+   "vi": "Khi có vôi hóa trong tổn thương thì đây là dấu hiệu gợi ý chẩn đoán."
+  },
+  {
+   "id": "s44",
+   "en": "Rarely, a meningioma may arise from the dura of the internal auditory canal; these will present as an intracanalicular mass with associated findings of meningioma.",
+   "vi": "Hiếm gặp hơn, u màng não có thể xuất phát từ màng cứng của ống tai trong; những trường hợp này biểu hiện bằng một khối trong ống tai trong kèm các dấu hiệu của u màng não."
+  },
+  {
+   "id": "s45",
+   "en": "MRI will typically show contrast enhancement, T1 isointensity, and T2 hyperintensity.",
+   "vi": "MRI thường cho thấy ngấm thuốc, đồng tín hiệu trên T1 và tăng tín hiệu trên T2."
+  },
+  {
+   "id": "s46",
+   "en": "Epidermoid Cysts",
+   "vi": "Nang biểu bì"
+  },
+  {
+   "id": "s47",
+   "en": "Epidermoid cysts are the third most common CPA lesions.",
+   "vi": "Nang biểu bì là tổn thương thường gặp thứ ba ở góc cầu – tiểu não."
+  },
+  {
+   "id": "s48",
+   "en": "They arise from epithelial rests of tissue during neural tube closure, and over time, keratin and cholesterol accumulation will lead to slow growth around and encasing the neurovascular structures of the CPA rather than displacing them.",
+   "vi": "Nang xuất phát từ các đám biểu mô sót lại trong quá trình đóng ống thần kinh; theo thời gian, keratin và cholesterol tích tụ làm nang lớn dần, bao quanh và bọc lấy các cấu trúc thần kinh – mạch máu của góc cầu – tiểu não thay vì đẩy chúng ra."
+  },
+  {
+   "id": "s49",
+   "en": "Epidermoid cysts rarely extend into the IAC.",
+   "vi": "Nang biểu bì hiếm khi lan vào ống tai trong."
+  },
+  {
+   "id": "s50",
+   "en": "On CT, epidermoid cysts are hypoattenuating with characteristic lobular and irregular margins.",
+   "vi": "Trên CT, nang biểu bì giảm tỉ trọng với bờ đặc trưng là chia thùy và không đều."
+  },
+  {
+   "id": "s51",
+   "en": "MRI will show low signal on T1W and a high signal on T2W, similar to CSF, with non-enhancement after contrast administration (Fig. 15.26).",
+   "vi": "MRI cho thấy tín hiệu thấp trên T1W và tín hiệu cao trên T2W, giống dịch não tủy, và không ngấm thuốc sau tiêm (Hình 15.26 )."
+  },
+  {
+   "id": "s52",
+   "en": "Although arachnoid cysts will have similar imaging characteristics, including lack of contrast enhancement and similar signal intensity to CSF across all sequences, they can be differentiated from epidermoid cysts using FLAIR or DWI (Fig. 15.26).",
+   "vi": "Tuy nang màng nhện có đặc điểm hình ảnh tương tự, gồm không ngấm thuốc và tín hiệu giống dịch não tủy trên mọi chuỗi xung, vẫn có thể phân biệt với nang biểu bì bằng FLAIR hoặc DWI (Hình 15.26 )."
+  },
+  {
+   "id": "s53",
+   "en": "Epidermoid cysts will show incomplete attenuation on FLAIR and evidence of diffusion restriction (bright) on DWI, whereas arachnoid cysts or surrounding CSF will not diffusion restrict (will be dark).",
+   "vi": "Nang biểu bì không bị triệt tín hiệu hoàn toàn trên FLAIR và có hạn chế khuếch tán (sáng) trên DWI, trong khi nang màng nhện hoặc dịch não tủy xung quanh thì không hạn chế khuếch tán (sẽ tối)."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "hemifacial-spasm",
+   "term": "hemifacial spasm",
+   "pos": "noun phrase",
+   "ipa": "/ˌhɛmiˈfeɪʃəl ˈspæzəm/",
+   "meaning_vi": "co giật nửa mặt",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Co giật không tự chủ các cơ một bên mặt.",
+   "morphology": [
+    {
+     "part": "hemi-",
+     "type": "prefix",
+     "meaning_vi": "nửa"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "Hemifacial Spasm",
+     "vi_surface": "Co giật nửa mặt"
+    },
+    {
+     "sentence_id": "s2",
+     "surface": "hemifacial spasm",
+     "vi_surface": "co giật nửa mặt"
+    },
+    {
+     "sentence_id": "s4",
+     "surface": "hemifacial spasm",
+     "vi_surface": "co giật nửa mặt"
+    }
+   ]
+  },
+  {
+   "id": "facial-nerve",
+   "term": "facial nerve",
+   "pos": "noun phrase",
+   "ipa": "/ˈfeɪʃəl nɜːrv/",
+   "meaning_vi": "dây thần kinh mặt",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "CN VII",
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    }
+   ]
+  },
+  {
+   "id": "retrocochlear",
+   "term": "retrocochlear",
+   "pos": "adjective",
+   "ipa": "/ˌrɛtroʊˈkɒkliər/",
+   "meaning_vi": "sau ốc tai",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Thuộc dây VIII hoặc đường thính giác trung ương.",
+   "morphology": [
+    {
+     "part": "retro-",
+     "type": "prefix",
+     "meaning_vi": "sau"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "Retrocochlear",
+     "vi_surface": "sau ốc tai"
+    },
+    {
+     "sentence_id": "s7",
+     "surface": "retrocochlear",
+     "vi_surface": "sau ốc tai"
+    },
+    {
+     "sentence_id": "s21",
+     "surface": "Retrocochlear",
+     "vi_surface": "sau ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "temporal-bone",
+   "term": "temporal bone",
+   "pos": "noun phrase",
+   "ipa": "/ˈtɛmpərəl boʊn/",
+   "meaning_vi": "xương thái dương",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Xương ở hai bên nền sọ, chứa tai giữa và tai trong.",
+   "morphology": [
+    {
+     "part": "tempor-",
+     "type": "root",
+     "meaning_vi": "thái dương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    },
+    {
+     "sentence_id": "s41",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    }
+   ]
+  },
+  {
+   "id": "indication",
+   "term": "indication",
+   "pos": "noun",
+   "ipa": "/ˌɪndɪˈkeɪʃən/",
+   "meaning_vi": "chỉ định",
+   "category": "academic",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "indication",
+     "vi_surface": "chỉ định"
+    }
+   ]
+  },
+  {
+   "id": "dizziness",
+   "term": "dizziness",
+   "pos": "noun",
+   "ipa": "/ˈdɪzinəs/",
+   "meaning_vi": "chóng mặt",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Cảm giác mất thăng bằng hoặc choáng váng.",
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "dizziness",
+     "vi_surface": "chóng mặt"
+    }
+   ]
+  },
+  {
+   "id": "tinnitus",
+   "term": "tinnitus",
+   "pos": "noun",
+   "ipa": "/ˈtɪnɪtəs/",
+   "meaning_vi": "ù tai",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Nghe tiếng kêu trong tai khi không có nguồn âm bên ngoài.",
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "tinnitus",
+     "vi_surface": "ù tai"
+    }
+   ]
+  },
+  {
+   "id": "cerebellopontine-angle",
+   "term": "cerebellopontine angle",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛrəˌbɛloʊˈpɑːntaɪn ˈæŋɡəl/",
+   "meaning_vi": "góc cầu tiểu não",
+   "category": "anatomy",
+   "level": 2,
+   "abbreviation": "CPA",
+   "morphology": [
+    {
+     "part": "cerebell-",
+     "type": "root",
+     "meaning_vi": "tiểu não"
+    },
+    {
+     "part": "pont-",
+     "type": "root",
+     "meaning_vi": "cầu não"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "cerebellopontine angle"
+    }
+   ]
+  },
+  {
+   "id": "vestibular-schwannoma",
+   "term": "vestibular schwannoma",
+   "pos": "noun phrase",
+   "ipa": "/vɛˈstɪbjələr ʃwɑːˈnoʊmə/",
+   "meaning_vi": "u bao sợi thần kinh tiền đình",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "schwann",
+     "type": "root",
+     "meaning_vi": "tế bào Schwann"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "Vestibular Schwannoma",
+     "vi_surface": "U bao sợi thần kinh tiền đình"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "Vestibular schwannoma",
+     "vi_surface": "U bao sợi thần kinh tiền đình"
+    },
+    {
+     "sentence_id": "s18",
+     "surface": "vestibular schwannoma",
+     "vi_surface": "u bao sợi thần kinh tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "acoustic-neuroma",
+   "term": "acoustic neuroma",
+   "pos": "noun phrase",
+   "ipa": "/əˈkuːstɪk nʊˈroʊmə/",
+   "meaning_vi": "u dây thần kinh thính giác",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "neur-",
+     "type": "root",
+     "meaning_vi": "thần kinh"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s14",
+     "surface": "acoustic neuroma",
+     "vi_surface": "u dây thần kinh thính giác"
+    }
+   ]
+  },
+  {
+   "id": "hyperintense",
+   "term": "hyperintense",
+   "pos": "adjective",
+   "ipa": "/ˌhaɪpərɪnˈtɛns/",
+   "meaning_vi": "tăng tín hiệu",
+   "category": "sign",
+   "level": 2,
+   "definition_vi": "Sáng hơn mô so sánh trên MRI.",
+   "morphology": [
+    {
+     "part": "hyper-",
+     "type": "prefix",
+     "meaning_vi": "tăng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s17",
+     "surface": "hyperintense",
+     "vi_surface": "tăng tín hiệu"
+    }
+   ]
+  },
+  {
+   "id": "graft",
+   "term": "graft",
+   "pos": "noun",
+   "ipa": "/ɡræft/",
+   "meaning_vi": "mảnh ghép",
+   "category": "procedure",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s25",
+     "surface": "graft",
+     "vi_surface": "ghép"
+    }
+   ]
+  },
+  {
+   "id": "internal-auditory-canal",
+   "term": "internal auditory canal",
+   "pos": "noun phrase",
+   "ipa": "/ɪnˈtɜːrnəl ˈɔːdɪtɔːri kəˈnæl/",
+   "meaning_vi": "ống tai trong",
+   "category": "anatomy",
+   "level": 2,
+   "abbreviation": "IAC",
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "internal auditory canals",
+     "vi_surface": "ống tai trong"
+    },
+    {
+     "sentence_id": "s44",
+     "surface": "internal auditory canal",
+     "vi_surface": "ống tai trong"
+    }
+   ]
+  },
+  {
+   "id": "enhancement",
+   "term": "enhancement",
+   "pos": "noun",
+   "ipa": "/ɪnˈhænsmənt/",
+   "meaning_vi": "ngấm thuốc",
+   "category": "sign",
+   "level": 2,
+   "definition_vi": "Tăng tín hiệu sau tiêm thuốc cản quang.",
+   "occurrences": [
+    {
+     "sentence_id": "s16",
+     "surface": "enhancement"
+    },
+    {
+     "sentence_id": "s45",
+     "surface": "enhancement",
+     "vi_surface": "ngấm thuốc"
+    },
+    {
+     "sentence_id": "s52",
+     "surface": "enhancement",
+     "vi_surface": "ngấm thuốc"
+    }
+   ]
+  },
+  {
+   "id": "epidermoid-cyst",
+   "term": "epidermoid cyst",
+   "pos": "noun phrase",
+   "ipa": "/ˌɛpɪˈdɜːrmɔɪd sɪst/",
+   "meaning_vi": "nang biểu bì",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Nang bẩm sinh chứa keratin, hay ở góc cầu tiểu não.",
+   "morphology": [
+    {
+     "part": "epi-",
+     "type": "prefix",
+     "meaning_vi": "trên"
+    },
+    {
+     "part": "derm-",
+     "type": "root",
+     "meaning_vi": "da"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s46",
+     "surface": "Epidermoid Cysts",
+     "vi_surface": "Nang biểu bì"
+    },
+    {
+     "sentence_id": "s47",
+     "surface": "Epidermoid cysts",
+     "vi_surface": "Nang biểu bì"
+    },
+    {
+     "sentence_id": "s49",
+     "surface": "Epidermoid cysts",
+     "vi_surface": "Nang biểu bì"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,672 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch13",
+ "lesson_id": "ch13-l05",
+ "title_en": "The Video Head Impulse Test",
+ "title_vi": "Nghiệm pháp xung đầu có ghi hình",
+ "specialty": "ent",
+ "source": {
+  "pages": "194-195"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "194"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s10"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s11",
+    "s12"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s13"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s14",
+    "s15",
+    "s16",
+    "s17"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s18"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s19",
+    "s20",
+    "s21",
+    "s22"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s23"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s24",
+    "s25",
+    "s26"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s27"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s28",
+    "s29",
+    "s30"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s31"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "page_marker",
+   "page": "195"
+  },
+  {
+   "id": "b17",
+   "type": "figure",
+   "image": "images/ch13-l05-fig1.webp",
+   "alt_vi": "Hình 13.7 Số liệu nghiệm pháp ghế quay ở một người bình thường. Tần số dao động trong ví dụ này là 0,16 Hz, gần giữa dải",
+   "caption_sentence_ids": [
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44",
+    "s45",
+    "s46"
+   ]
+  },
+  {
+   "id": "b18",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s47"
+   ]
+  },
+  {
+   "id": "b19",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s48",
+    "s49",
+    "s50"
+   ]
+  },
+  {
+   "id": "b20",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s51",
+    "s52",
+    "s53",
+    "s54",
+    "s55",
+    "s56"
+   ]
+  },
+  {
+   "id": "b21",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s57"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "The Video Head Impulse Test",
+   "vi": "Nghiệm pháp xung đầu có ghi hình"
+  },
+  {
+   "id": "s2",
+   "en": "The vHIT is a relatively newer test that can measure the function of each of the six semicircular canals individually.",
+   "vi": "vHIT là một nghiệm pháp tương đối mới, có thể đo được chức năng của từng ống bán khuyên trong cả sáu ống."
+  },
+  {
+   "id": "s3",
+   "en": "Essentially, it is a more sophisticated version of the head impulse test using technology that can track eye movements (similar to VNG) and head velocity transducers. The vHIT measures the VOR in response to abrupt head rotation (acceleration and deceleration) in the plane of each semicircular canal.",
+   "vi": "Về bản chất, đây là phiên bản tinh vi hơn của nghiệm pháp xung đầu, sử dụng kỹ thuật theo dõi vận động mắt (tương tự VNG) và đầu dò tốc độ đầu. vHIT đo VOR khi đáp ứng với động tác quay đầu đột ngột (tăng tốc và giảm tốc) trong mặt phẳng của từng ống bán khuyên."
+  },
+  {
+   "id": "s4",
+   "en": "Patients with a vestibular loss will exhibit a catch-up saccade either during or after the head impulse, and the gain of head movement in comparison to eye movement will not be equivalent [11].",
+   "vi": "Bệnh nhân mất chức năng tiền đình sẽ xuất hiện saccade bù trừ trong hoặc sau xung đầu, và độ lợi của vận động đầu so với vận động mắt sẽ không tương đương [ 11 ]."
+  },
+  {
+   "id": "s5",
+   "en": "The head impulse test and the vHIT are most useful in situations such as an acute unilateral vestibular loss where saccades are readily obvious or “overt,” giving information about the VOR in response to stimuli in the high-frequency range.",
+   "vi": "Nghiệm pháp xung đầu và vHIT hữu ích nhất trong các tình huống như mất chức năng tiền đình một bên cấp tính, khi saccade dễ nhận thấy hay “lộ rõ”, cho biết thông tin về VOR khi đáp ứng với kích thích ở dải tần cao."
+  },
+  {
+   "id": "s6",
+   "en": "However, the vHIT is unique in its ability to also detect “covert” saccades [12].",
+   "vi": "Tuy nhiên, vHIT độc đáo ở khả năng phát hiện cả saccade “ẩn” [ 12 ]."
+  },
+  {
+   "id": "s7",
+   "en": "Covert saccades can be present while a patient is compensating from a vestibular loss, e.g., a few weeks after vestibular neuritis, or even while a patient is taking a vestibular suppressant.",
+   "vi": "Saccade ẩn có thể hiện diện khi bệnh nhân đang bù trừ sau mất chức năng tiền đình, ví dụ vài tuần sau viêm thần kinh tiền đình, hoặc ngay cả khi bệnh nhân đang dùng thuốc ức chế tiền đình."
+  },
+  {
+   "id": "s8",
+   "en": "On the other hand, the vHIT is not useful for central disorders such as strokes, brain tumors aside from vestibulocochlear tumors, or cerebellar pathology.",
+   "vi": "Mặt khác, vHIT không hữu ích với các bệnh trung ương như đột quỵ, u não (ngoài u thần kinh ốc tai – tiền đình) hay bệnh lý tiểu não."
+  },
+  {
+   "id": "s9",
+   "en": "Overall, the vHIT is an additional tool in the neurotologist’s arsenal but does not replace the other vestibular tests.",
+   "vi": "Nhìn chung, vHIT là một công cụ bổ sung trong tay bác sĩ thần kinh – tai học nhưng không thay thế các nghiệm pháp tiền đình khác."
+  },
+  {
+   "id": "s10",
+   "en": "Rotational Tests",
+   "vi": "Các nghiệm pháp quay"
+  },
+  {
+   "id": "s11",
+   "en": "Rotational tests provide another method of testing for vestibular disorders that affect the VOR.",
+   "vi": "Các nghiệm pháp quay cung cấp một cách khác để thăm dò những bệnh tiền đình ảnh hưởng tới VOR."
+  },
+  {
+   "id": "s12",
+   "en": "Rotational tests can be classified as either passive rotational tests, in which the patient’s body is rotated without any movement between the head and body, or as active rotational tests, in which the patient rotates his or her own head back and forth while the body remains stationary.",
+   "vi": "Nghiệm pháp quay được phân thành nghiệm pháp quay thụ động, trong đó cơ thể bệnh nhân được quay mà không có chuyển động giữa đầu và thân, và nghiệm pháp quay chủ động, trong đó bệnh nhân tự quay đầu qua lại trong khi thân vẫn bất động."
+  },
+  {
+   "id": "s13",
+   "en": "Rotary Chair Test",
+   "vi": "Nghiệm pháp ghế quay"
+  },
+  {
+   "id": "s14",
+   "en": "The rotary chair test (RCT) is a passive rotational test in which the patient is seated in a chair so that the axis of rotation is vertical and passes through the center of the head, thus stimulating only the lateral semicircular canals [13, 14].",
+   "vi": "Nghiệm pháp ghế quay (rotary chair test – RCT) là nghiệm pháp quay thụ động, trong đó bệnh nhân được ngồi trên một chiếc ghế sao cho trục quay thẳng đứng và đi qua tâm của đầu, nhờ đó chỉ kích thích các ống bán khuyên ngang [ 13 , 14 ]."
+  },
+  {
+   "id": "s15",
+   "en": "The base of the chair is bolted to a computer-controlled servomotor that determines the frequency of chair rotation.",
+   "vi": "Đế ghế được bắt chặt vào một động cơ servo do máy tính điều khiển, quyết định tần số quay của ghế."
+  },
+  {
+   "id": "s16",
+   "en": "The patient’s head is positioned so that the lateral semicircular canals are in the plane of rotation and is firmly restrained so that it exactly follows body and chair motion.",
+   "vi": "Đầu bệnh nhân được đặt sao cho các ống bán khuyên ngang nằm trong mặt phẳng quay và được cố định chắc để đi theo đúng chuyển động của thân và ghế."
+  },
+  {
+   "id": "s17",
+   "en": "Horizontal eye movements are monitored using electrooculography as in ENG testing.",
+   "vi": "Vận động mắt ngang được theo dõi bằng điện nhãn đồ như trong ENG."
+  },
+  {
+   "id": "s18",
+   "en": "Testing Paradigms",
+   "vi": "Các mô hình thăm dò"
+  },
+  {
+   "id": "s19",
+   "en": "Rotary chair testing can be performed using various testing paradigms, but the one typically employed is slow harmonic acceleration.",
+   "vi": "Nghiệm pháp ghế quay có thể thực hiện theo nhiều mô hình khác nhau, nhưng mô hình thường dùng là gia tốc điều hòa chậm."
+  },
+  {
+   "id": "s20",
+   "en": "In this paradigm, the patient is oscillated in a sinusoidal fashion about a vertical axis at various test frequencies (ranging from 0.01 to 1.28 Hz).",
+   "vi": "Trong mô hình này, bệnh nhân được dao động dạng hình sin quanh một trục thẳng đứng ở nhiều tần số khác nhau (từ 0,01 đến 1,28 Hz)."
+  },
+  {
+   "id": "s21",
+   "en": "The exact test protocol varies somewhat among laboratories, but oscillation frequencies of 0.01, 0.02, 0.04, 0.08, 0.16, 0.32, and 0.64 Hz, with peak angular velocities of 50°/s at each frequency, are usually used.",
+   "vi": "Quy trình cụ thể có khác nhau chút ít giữa các phòng thăm dò, nhưng thường dùng các tần số dao động 0,01, 0,02, 0,04, 0,08, 0,16, 0,32 và 0,64 Hz, với tốc độ góc đỉnh 50°/s ở mỗi tần số."
+  },
+  {
+   "id": "s22",
+   "en": "The stimulus level delivered by the rotary chair is much greater than that delivered in caloric testing, which delivers a stimulus equivalent of only 0.002 and 0.004 Hz.",
+   "vi": "Mức kích thích do ghế quay tạo ra lớn hơn nhiều so với nghiệm pháp nhiệt, vốn chỉ tương đương mức kích thích 0,002 và 0,004 Hz."
+  },
+  {
+   "id": "s23",
+   "en": "Components of Rotary Chair Testing",
+   "vi": "Các thành phần của nghiệm pháp ghế quay"
+  },
+  {
+   "id": "s24",
+   "en": "Rotary chair testing stimulation generates right-beating nystagmus when the patient is moving rightward and left-beating nystagmus when moving to the left.",
+   "vi": "Kích thích bằng ghế quay tạo ra động nhãn đập sang phải khi bệnh nhân đang chuyển động sang phải và động nhãn đập sang trái khi chuyển động sang trái."
+  },
+  {
+   "id": "s25",
+   "en": "After testing, the computer differentiates the eye position signal and removes the fast phase of nystagmus, yielding the slow-phase eye velocity (Fig. 13.7).",
+   "vi": "Sau khi làm, máy tính lấy đạo hàm tín hiệu vị trí nhãn cầu và loại bỏ pha nhanh của động nhãn, cho ra tốc độ pha chậm của mắt (Hình 13.7 )."
+  },
+  {
+   "id": "s26",
+   "en": "The computer then compares the head velocity and slow-phase eye velocity and calculates three measurements, gain, phase and symmetry, for each of the test frequencies.",
+   "vi": "Máy tính sau đó so sánh tốc độ đầu với tốc độ pha chậm của mắt và tính ba chỉ số là độ lợi, pha và tính đối xứng cho từng tần số thăm dò."
+  },
+  {
+   "id": "s27",
+   "en": "Gain",
+   "vi": "Độ lợi"
+  },
+  {
+   "id": "s28",
+   "en": "Gain is defined as slow-phase eye velocity divided by the head velocity.",
+   "vi": "Độ lợi được định nghĩa là tốc độ pha chậm của mắt chia cho tốc độ đầu."
+  },
+  {
+   "id": "s29",
+   "en": "It is used as an indicator of overall responsiveness of the system.",
+   "vi": "Nó được dùng làm chỉ số về khả năng đáp ứng chung của hệ thống."
+  },
+  {
+   "id": "s30",
+   "en": "Clinically, a reduction in gain is used to help determine the overall level of decreased function in patients with bilateral vestibular disease.",
+   "vi": "Trên lâm sàng, giảm độ lợi được dùng để giúp xác định mức giảm chức năng chung ở bệnh nhân có bệnh tiền đình hai bên."
+  },
+  {
+   "id": "s31",
+   "en": "Phase",
+   "vi": "Pha"
+  },
+  {
+   "id": "s32",
+   "en": "The phase measures the temporal relationship between eye and head velocities and is measured in degrees.",
+   "vi": "Pha đo mối liên hệ về thời gian giữa tốc độ mắt và tốc độ đầu, được tính bằng độ."
+  },
+  {
+   "id": "s33",
+   "en": "Of the three parameters, phase angle often has the greatest clinical significance.",
+   "vi": "Trong ba thông số, góc pha thường có ý nghĩa lâm sàng lớn nhất."
+  },
+  {
+   "id": "s34",
+   "en": "In normal individuals, through function of the vestibulo-ocular reflex, movement of the head to the right results in deviation of the eyes to the left.",
+   "vi": "Ở người bình thường, nhờ chức năng của phản xạ tiền đình – mắt, chuyển động đầu sang phải làm hai mắt lệch sang trái."
+  },
+  {
+   "id": "s35",
+   "en": "If the patient is rotated at a low frequency for a prolonged period of time, eye movement actually precedes the head movement.",
+   "vi": "Nếu bệnh nhân được quay ở tần số thấp trong thời gian kéo dài, vận động mắt thực ra đi trước vận động đầu."
+  },
+  {
+   "id": "s36",
+   "en": "Increased phase lead implies peripheral vestibular system dysfunction, whereas decreased phase lead may suggest a cerebellar lesion.",
+   "vi": "Tăng sớm pha hàm ý rối loạn chức năng hệ tiền đình ngoại biên, còn giảm sớm pha có thể gợi ý tổn thương tiểu não."
+  },
+  {
+   "id": "s37",
+   "en": "<b>Fig. 13.7</b> Rotary chair test data from a normal individual.",
+   "vi": "<b>Hình 13.7</b> Số liệu nghiệm pháp ghế quay ở một người bình thường."
+  },
+  {
+   "id": "s38",
+   "en": "The oscillation frequency in this example was 0.16 Hz, near the middle of the test frequency range.",
+   "vi": "Tần số dao động trong ví dụ này là 0,16 Hz, gần giữa dải tần thăm dò."
+  },
+  {
+   "id": "s39",
+   "en": "Eye movements are 180° out of phase with head movement.",
+   "vi": "Vận động mắt lệch pha 180° so với vận động đầu."
+  },
+  {
+   "id": "s40",
+   "en": "The patient had nystagmus with leftward slow phases when their head was moving rightward and nystagmus with rightward slow phases when their head was moving leftward.",
+   "vi": "Bệnh nhân có động nhãn với pha chậm sang trái khi đầu chuyển động sang phải và động nhãn với pha chậm sang phải khi đầu chuyển động sang trái."
+  },
+  {
+   "id": "s41",
+   "en": "(Adapted from Surgery of the Ear.",
+   "vi": "(Phỏng theo Surgery of the Ear."
+  },
+  {
+   "id": "s42",
+   "en": "6th Ed.",
+   "vi": "6th Ed."
+  },
+  {
+   "id": "s43",
+   "en": "Eds.",
+   "vi": "Eds."
+  },
+  {
+   "id": "s44",
+   "en": "Gulya, Minor, Poe.",
+   "vi": "Gulya, Minor, Poe."
+  },
+  {
+   "id": "s45",
+   "en": "PMPH.",
+   "vi": "PMPH."
+  },
+  {
+   "id": "s46",
+   "en": "2010)",
+   "vi": "2010)"
+  },
+  {
+   "id": "s47",
+   "en": "Symmetry",
+   "vi": "Tính đối xứng"
+  },
+  {
+   "id": "s48",
+   "en": "Symmetry is the ratio of rightward to leftward slow-phase eye velocity.",
+   "vi": "Tính đối xứng là tỉ số giữa tốc độ pha chậm của mắt sang phải và sang trái."
+  },
+  {
+   "id": "s49",
+   "en": "This parameter gives information as to whether any bias is present in the system, favoring one direction over the other.",
+   "vi": "Thông số này cho biết hệ thống có thiên lệch hay không, tức ưu thế một hướng so với hướng kia."
+  },
+  {
+   "id": "s50",
+   "en": "Asymmetry may result from a peripheral vestibular weakness on the side of the larger slow-phase component or an excitatory lesion of the contralateral labyrinth.",
+   "vi": "Mất đối xứng có thể do giảm chức năng tiền đình ngoại biên ở bên có thành phần pha chậm lớn hơn, hoặc do tổn thương gây kích thích mê nhĩ bên đối diện."
+  },
+  {
+   "id": "s51",
+   "en": "Importantly, phase and gain vary at high and low oscillation frequencies.",
+   "vi": "Quan trọng là pha và độ lợi thay đổi theo tần số dao động cao hay thấp."
+  },
+  {
+   "id": "s52",
+   "en": "When a normal individual is oscillated at low frequencies, slow-phase eye velocities exhibit progressively lower gains and are no longer exactly opposite in phase [15].",
+   "vi": "Khi một người bình thường được dao động ở tần số thấp, tốc độ pha chậm của mắt biểu hiện độ lợi ngày càng thấp và không còn lệch pha chính xác 180° nữa [ 15 ]."
+  },
+  {
+   "id": "s53",
+   "en": "Instead, they display progressively larger phase leads, and changes in slow-phase eye velocity occur in advance of head velocity (Fig. 13.8).",
+   "vi": "Thay vào đó, chúng biểu hiện sớm pha ngày càng lớn, và biến đổi tốc độ pha chậm xuất hiện trước biến đổi tốc độ đầu (Hình 13.8 )."
+  },
+  {
+   "id": "s54",
+   "en": "During rotary testing, abnormalities are often seen at the lowest and highest oscillation frequencies.",
+   "vi": "Trong nghiệm pháp quay, các bất thường thường thấy ở tần số dao động thấp nhất và cao nhất."
+  },
+  {
+   "id": "s55",
+   "en": "Low-frequency oscillations reveal abnormal phase leads and gain reductions.",
+   "vi": "Dao động tần số thấp bộc lộ sớm pha bất thường và giảm độ lợi."
+  },
+  {
+   "id": "s56",
+   "en": "High-frequency oscillations reveal asymmetries.",
+   "vi": "Dao động tần số cao bộc lộ tình trạng mất đối xứng."
+  },
+  {
+   "id": "s57",
+   "en": "Abnormalities seen on RCT can be classified into four categories: (1) vestibular habituation and asymmetry, (2) vestibular habituation, (3) vestibular deficit, and (4) vestibular asymmetry.",
+   "vi": "Các bất thường thấy trên RCT có thể chia thành bốn nhóm: (1) quen tiền đình kèm mất đối xứng, (2) quen tiền đình, (3) thiếu hụt tiền đình, và (4) mất đối xứng tiền đình."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "head-impulse-test",
+   "term": "head impulse test",
+   "pos": "noun phrase",
+   "ipa": "/hɛd ˈɪmpʌls tɛst/",
+   "meaning_vi": "nghiệm pháp lắc đầu nhanh",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Xoay đầu nhanh để phát hiện saccade hồi định thị do giảm phản xạ tiền đình – mắt.",
+   "abbreviation": "HIT",
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "Head Impulse Test"
+    },
+    {
+     "sentence_id": "s3",
+     "surface": "head impulse test"
+    },
+    {
+     "sentence_id": "s5",
+     "surface": "head impulse test"
+    }
+   ]
+  },
+  {
+   "id": "semicircular-canal",
+   "term": "semicircular canal",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛmiˈsɜːrkjələr kəˈnæl/",
+   "meaning_vi": "ống bán khuyên",
+   "category": "anatomy",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "semi-",
+     "type": "prefix",
+     "meaning_vi": "nửa"
+    },
+    {
+     "part": "circul-",
+     "type": "root",
+     "meaning_vi": "vòng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "semicircular canals",
+     "vi_surface": "ống bán khuyên"
+    },
+    {
+     "sentence_id": "s3",
+     "surface": "semicircular canal",
+     "vi_surface": "ống bán khuyên"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "semicircular canals",
+     "vi_surface": "ống bán khuyên"
+    }
+   ]
+  },
+  {
+   "id": "saccade",
+   "term": "saccade",
+   "pos": "noun",
+   "ipa": "/səˈkɑːd/",
+   "meaning_vi": "saccade",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Cử động mắt nhanh chuyển điểm nhìn.",
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "saccade",
+     "vi_surface": "saccade"
+    },
+    {
+     "sentence_id": "s5",
+     "surface": "saccades",
+     "vi_surface": "saccade"
+    },
+    {
+     "sentence_id": "s6",
+     "surface": "saccades",
+     "vi_surface": "saccade"
+    }
+   ]
+  },
+  {
+   "id": "rotary-chair-test",
+   "term": "rotary chair test",
+   "pos": "noun phrase",
+   "ipa": "/ˈroʊtəri tʃɛər tɛst/",
+   "meaning_vi": "nghiệm pháp ghế quay",
+   "category": "investigation",
+   "level": 3,
+   "definition_vi": "Quay người bệnh trên ghế để đo phản xạ tiền đình – mắt.",
+   "abbreviation": "RCT",
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "Rotary Chair Test",
+     "vi_surface": "Nghiệm pháp ghế quay"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "rotary chair test",
+     "vi_surface": "Nghiệm pháp ghế quay"
+    },
+    {
+     "sentence_id": "s37",
+     "surface": "Rotary chair test",
+     "vi_surface": "nghiệm pháp ghế quay"
+    }
+   ]
+  },
+  {
+   "id": "nystagmus",
+   "term": "nystagmus",
+   "pos": "noun",
+   "ipa": "/nɪˈstæɡməs/",
+   "meaning_vi": "rung giật nhãn cầu",
+   "category": "sign",
+   "level": 1,
+   "definition_vi": "Cử động mắt nhịp nhàng, không tự chủ.",
+   "occurrences": [
+    {
+     "sentence_id": "s24",
+     "surface": "nystagmus"
+    },
+    {
+     "sentence_id": "s25",
+     "surface": "nystagmus"
+    },
+    {
+     "sentence_id": "s40",
+     "surface": "nystagmus"
+    }
+   ]
+  },
+  {
+   "id": "vestibulo-ocular-reflex",
+   "term": "vestibulo-ocular reflex",
+   "pos": "noun phrase",
+   "ipa": "/vɛˌstɪbjʊloʊˈɒkjʊlər ˈriːflɛks/",
+   "meaning_vi": "phản xạ tiền đình – mắt",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Phản xạ giữ ảnh ổn định trên võng mạc khi đầu chuyển động.",
+   "abbreviation": "VOR",
+   "occurrences": [
+    {
+     "sentence_id": "s34",
+     "surface": "vestibulo-ocular reflex",
+     "vi_surface": "phản xạ tiền đình – mắt"
+    }
+   ]
+  },
+  {
+   "id": "labyrinth",
+   "term": "labyrinth",
+   "pos": "noun",
+   "ipa": "/ˈlæbərɪnθ/",
+   "meaning_vi": "mê nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Tai trong, gồm ốc tai và hệ tiền đình.",
+   "occurrences": [
+    {
+     "sentence_id": "s50",
+     "surface": "labyrinth",
+     "vi_surface": "mê nhĩ"
+    }
+   ]
+  }
+ ]
+}

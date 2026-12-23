@@ -1,0 +1,836 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch13",
+ "lesson_id": "ch13-l04",
+ "title_en": "Vestibular Testing (Fig. 13.6)",
+ "title_vi": "Thăm dò tiền đình (Hình 13.6)",
+ "specialty": "ent",
+ "source": {
+  "pages": "192-194"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "192"
+  },
+  {
+   "id": "b2",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s8"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s9"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s10",
+    "s11"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s12",
+    "s13",
+    "s14",
+    "s15"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "page_marker",
+   "page": "193"
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s21",
+    "s22"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s23",
+    "s24",
+    "s25"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s26",
+    "s27",
+    "s28",
+    "s29"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s30"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s31",
+    "s32"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s33"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s34",
+    "s35",
+    "s36"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44"
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s45",
+    "s46",
+    "s47"
+   ]
+  },
+  {
+   "id": "b18",
+   "type": "page_marker",
+   "page": "194"
+  },
+  {
+   "id": "b19",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s48"
+   ]
+  },
+  {
+   "id": "b20",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s49",
+    "s50",
+    "s51",
+    "s52"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "<b>Fig. 13.6</b> Caloric testing may be performed with air or water.",
+   "vi": "<b>Hình 13.6</b> Nghiệm pháp nhiệt có thể làm bằng khí hoặc nước."
+  },
+  {
+   "id": "s2",
+   "en": "The correct position places the patient in the reclined position, 30° elevated from the table, which places the horizontal canal in the vertical plane.",
+   "vi": "Tư thế đúng là đặt bệnh nhân nửa nằm, nâng 30° so với mặt bàn, nhờ đó ống bán khuyên ngang nằm trong mặt phẳng thẳng đứng."
+  },
+  {
+   "id": "s3",
+   "en": "(Adapted from Surgery of the Ear. sixth Ed.",
+   "vi": "(Phỏng theo Surgery of the Ear. 6th Ed."
+  },
+  {
+   "id": "s4",
+   "en": "Eds.",
+   "vi": "Eds."
+  },
+  {
+   "id": "s5",
+   "en": "Gulya, Minor, Poe.",
+   "vi": "Gulya, Minor, Poe."
+  },
+  {
+   "id": "s6",
+   "en": "PMPH.",
+   "vi": "PMPH."
+  },
+  {
+   "id": "s7",
+   "en": "2010)",
+   "vi": "2010)"
+  },
+  {
+   "id": "s8",
+   "en": "Tests of Vestibulo-Oculomotor Function",
+   "vi": "Các nghiệm pháp đánh giá chức năng tiền đình – vận nhãn"
+  },
+  {
+   "id": "s9",
+   "en": "Bithermal Caloric Test",
+   "vi": "Nghiệm pháp nhiệt hai nhiệt độ"
+  },
+  {
+   "id": "s10",
+   "en": "The bithermal caloric test has proven to be both highly sensitive and laterality specific to unilateral lesions of the peripheral vestibular system because it allows the examiner to stimulate each ear separately.",
+   "vi": "Nghiệm pháp nhiệt hai nhiệt độ đã được chứng minh có độ nhạy cao và xác định được bên tổn thương trong tổn thương một bên của hệ tiền đình ngoại biên, vì cho phép người khám kích thích riêng từng tai."
+  },
+  {
+   "id": "s11",
+   "en": "Other vestibular test procedures, such as rotation testing and posturography, stimulate both labyrinths simultaneously, thereby permitting the masking of abnormal responses from one labyrinth by normal responses from the opposite ear.",
+   "vi": "Các nghiệm pháp tiền đình khác, như nghiệm pháp quay và ghi thế đứng, kích thích đồng thời cả hai mê nhĩ, do đó đáp ứng bình thường của mê nhĩ bên đối diện có thể che lấp đáp ứng bất thường của mê nhĩ bên bệnh."
+  },
+  {
+   "id": "s12",
+   "en": "Caloric tests are designed to evaluate the integrity of the lateral semicircular canals and their afferent pathways through thermal induction of endolymphatic fluid flow.",
+   "vi": "Nghiệm pháp nhiệt được thiết kế để đánh giá sự toàn vẹn của các ống bán khuyên ngang và đường dẫn truyền hướng tâm của chúng, bằng cách dùng nhiệt để gây dòng chảy nội dịch."
+  },
+  {
+   "id": "s13",
+   "en": "The patient is placed in the supine position with the head elevated 30°, thereby placing the lateral semicircular canal in the vertical plane (Fig. 13.6).",
+   "vi": "Bệnh nhân được đặt nằm ngửa, đầu nâng 30°, nhờ đó ống bán khuyên ngang nằm trong mặt phẳng thẳng đứng (Hình 13.6 )."
+  },
+  {
+   "id": "s14",
+   "en": "Each ear is irrigated twice: once with air (or water) at 7° above body temperature and then with air (or water) at 7° below body temperature.",
+   "vi": "Mỗi tai được bơm hai lần: một lần với khí (hoặc nước) ở nhiệt độ cao hơn nhiệt độ cơ thể 7°, rồi một lần với khí (hoặc nước) ở nhiệt độ thấp hơn nhiệt độ cơ thể 7°."
+  },
+  {
+   "id": "s15",
+   "en": "In a healthy patient, irrigation with a warm stimulus provokes nystagmus with the fast phase directed toward the stimulated ear; irrigation with a cool stimulus evokes nystagmus with the fast phase directed away from the stimulated ear.",
+   "vi": "Ở người khỏe mạnh, bơm kích thích ấm gây động nhãn có pha nhanh hướng về tai được kích thích; bơm kích thích lạnh gây động nhãn có pha nhanh hướng ra xa tai được kích thích."
+  },
+  {
+   "id": "s16",
+   "en": "The caloric data are analyzed, and five characteristics of the nystagmus are calculated: duration, latency, amplitude, frequency, and velocity.",
+   "vi": "Số liệu nghiệm pháp nhiệt được phân tích và năm đặc tính của động nhãn được tính: thời gian kéo dài, thời gian tiềm, biên độ, tần số và tốc độ."
+  },
+  {
+   "id": "s17",
+   "en": "Of these parameters, the most important variable is the peak slow-phase eye velocity.",
+   "vi": "Trong các thông số này, biến số quan trọng nhất là tốc độ đỉnh của pha chậm."
+  },
+  {
+   "id": "s18",
+   "en": "In normal individuals, the slow-phase eye velocity should be equally strong in both directions.",
+   "vi": "Ở người bình thường, tốc độ pha chậm phải mạnh như nhau theo cả hai hướng."
+  },
+  {
+   "id": "s19",
+   "en": "Comparing the peak slowphase eye velocity of the cool and warm caloric responses of the right ear with those of the left ear, using the following formula, allows the examiner to determine whether a unilateral vestibular weakness exists.",
+   "vi": "So sánh tốc độ đỉnh pha chậm của đáp ứng nhiệt lạnh và ấm của tai phải với tai trái, theo công thức sau, cho phép người khám xác định có giảm đáp ứng tiền đình một bên hay không."
+  },
+  {
+   "id": "s20",
+   "en": "(RW + RC − LW + LC)",
+   "vi": "( RW + RC − LW + LC )"
+  },
+  {
+   "id": "s21",
+   "en": ") (× 100% = UW RW + RC + LW + LC where RW, RC, LW, and LC are peak slow-phase eye velocities of the responses to right warm, right cool, left warm, and left cool responses, respectively, and UW is unilateral weakness.",
+   "vi": ") ( × 100% = UW RW + RC + LW + LC trong đó RW, RC, LW và LC lần lượt là tốc độ đỉnh pha chậm của đáp ứng với kích thích ấm bên phải, lạnh bên phải, ấm bên trái và lạnh bên trái; UW là giảm đáp ứng một bên (unilateral weakness)."
+  },
+  {
+   "id": "s22",
+   "en": "In general, a unilateral caloric weakness (CW) of greater than 20% indicates peripheral vestibular dysfunction on the side of the weaker response [9].",
+   "vi": "Nói chung, giảm đáp ứng nhiệt một bên (caloric weakness – CW) trên 20% cho biết có rối loạn chức năng tiền đình ngoại biên ở bên đáp ứng yếu hơn [ 9 ]."
+  },
+  {
+   "id": "s23",
+   "en": "Patients with labyrinthine hypofunction may demonstrate reduced or absent caloric responses to the initial bithermal stimuli.",
+   "vi": "Bệnh nhân giảm chức năng mê nhĩ có thể biểu hiện đáp ứng nhiệt giảm hoặc không có đáp ứng với kích thích hai nhiệt độ ban đầu."
+  },
+  {
+   "id": "s24",
+   "en": "In this case, the test is repeated with ice water (approximately 0 °C) irrigations.",
+   "vi": "Trường hợp này, nghiệm pháp được làm lại với nước đá (khoảng 0 °C)."
+  },
+  {
+   "id": "s25",
+   "en": "However, it should be kept in mind that the absence of a caloric response does not always imply absent peripheral function as the stimulus levels of this test are below the range within which the VOR generally functions [10].",
+   "vi": "Tuy nhiên cần nhớ rằng không có đáp ứng nhiệt không phải luôn luôn đồng nghĩa với mất chức năng ngoại biên, vì mức kích thích của nghiệm pháp này nằm dưới dải tần mà VOR thường hoạt động [ 10 ]."
+  },
+  {
+   "id": "s26",
+   "en": "Whereas the bithermal caloric test is highly sensitive to unilateral peripheral vestibular dysfunction, it is relatively insensitive to bilateral dysfunction.",
+   "vi": "Trong khi nghiệm pháp nhiệt hai nhiệt độ rất nhạy với rối loạn chức năng tiền đình ngoại biên một bên, nó lại khá kém nhạy với rối loạn hai bên."
+  },
+  {
+   "id": "s27",
+   "en": "Even though the stimulus at the entrance to the external ear canal is the same for everyone, the stimulus reaching the inner ear shows great interindividual variability owing to differences in the size and shape of the ear canal and the status of the middle ear.",
+   "vi": "Mặc dù kích thích tại cửa ống tai ngoài là giống nhau ở mọi người, kích thích thực sự tới tai trong lại rất khác nhau giữa các cá thể do khác biệt về kích thước, hình dạng ống tai và tình trạng tai giữa."
+  },
+  {
+   "id": "s28",
+   "en": "Therefore, the range of normal absolute response intensities is extremely wide, and bilateral caloric weaknesses must be severe to fall below them.",
+   "vi": "Vì vậy, khoảng bình thường của cường độ đáp ứng tuyệt đối rất rộng, và giảm đáp ứng nhiệt hai bên phải nặng mới xuống dưới khoảng đó."
+  },
+  {
+   "id": "s29",
+   "en": "The usual rule of thumb is that a bilateral weakness exists if the caloric responses of both ears fall below 12°/s, per side [5].",
+   "vi": "Quy tắc thường dùng là có giảm đáp ứng hai bên nếu đáp ứng nhiệt của cả hai tai đều dưới 12°/s mỗi bên [ 5 ]."
+  },
+  {
+   "id": "s30",
+   "en": "Benefits of ENG",
+   "vi": "Lợi ích của ENG"
+  },
+  {
+   "id": "s31",
+   "en": "Although ENG has correlates with many portions of the physical examination, it is an important part of the evaluation of many patients with complaints of dizziness or balance disturbance.",
+   "vi": "Mặc dù ENG có nhiều điểm tương ứng với các phần của thăm khám thực thể, đây vẫn là một phần quan trọng trong đánh giá nhiều bệnh nhân có than phiền chóng mặt hoặc rối loạn thăng bằng."
+  },
+  {
+   "id": "s32",
+   "en": "Electronystagmographic testing has a number of advantages: (1) the results of the test are quantified, and there are well-defined normal limits; (2) the bithermal caloric test cannot be done as accurately without the precise stimulus control and response quantification provided by ENG; (3) because ENG provides accurate documentation of results, it can be used to follow the patient with known vestibular disease; (4) standardized documentation is helpful in medical-legal and workers’ compensation cases; and (5) it is the only test that assesses each ear separately and can give side-of-lesion localizing information.",
+   "vi": "Thăm dò bằng điện động nhãn đồ có một số ưu điểm: (1) kết quả được định lượng và có giới hạn bình thường được xác định rõ; (2) nghiệm pháp nhiệt hai nhiệt độ không thể làm chính xác bằng nếu không có sự kiểm soát kích thích chặt chẽ và định lượng đáp ứng mà ENG cung cấp; (3) vì ENG cho tư liệu chính xác về kết quả nên có thể dùng để theo dõi bệnh nhân đã biết có bệnh tiền đình; (4) tư liệu được chuẩn hóa rất có ích trong các vụ việc y khoa – pháp lý và đền bù cho người lao động; và (5) đây là nghiệm pháp duy nhất đánh giá riêng từng tai và cho thông tin khu trú bên tổn thương."
+  },
+  {
+   "id": "s33",
+   "en": "Limitations of ENG",
+   "vi": "Hạn chế của ENG"
+  },
+  {
+   "id": "s34",
+   "en": "It is important to recognize that caloric stimulation tests only the lateral semicircular canal and provides little information about the status of the posterior or superior semicircular canals, utricle, or saccule.",
+   "vi": "Cần nhận thức rằng kích thích nhiệt chỉ thăm dò ống bán khuyên ngang và cho rất ít thông tin về tình trạng ống bán khuyên sau, ống bán khuyên trên, soan nang hay cầu nang."
+  },
+  {
+   "id": "s35",
+   "en": "Traditional ENG testing using electrooculography is also relatively insensitive to torsional nystagmus because rotational movement of the eye about the axis of the pupil does not move the cornea with respect to any of the skin electrodes.",
+   "vi": "Thăm dò ENG kinh điển bằng điện nhãn đồ cũng khá kém nhạy với động nhãn xoay, vì vận động quay của nhãn cầu quanh trục đồng tử không làm giác mạc di chuyển so với bất kỳ điện cực da nào."
+  },
+  {
+   "id": "s36",
+   "en": "However, this limitation is easily overcome using VNG.",
+   "vi": "Tuy nhiên, hạn chế này dễ dàng khắc phục được bằng VNG."
+  },
+  {
+   "id": "s37",
+   "en": "The results of ENG testing may fluctuate in concordance with the patient’s disease process.",
+   "vi": "Kết quả ENG có thể dao động theo diễn biến bệnh của bệnh nhân."
+  },
+  {
+   "id": "s38",
+   "en": "Two of the more common illnesses seen in vestibular clinics are BPPV and Ménière’s disease.",
+   "vi": "Hai bệnh thường gặp nhất ở phòng khám tiền đình là BPPV và bệnh Ménière."
+  },
+  {
+   "id": "s39",
+   "en": "Both illnesses can be associated with a normal ENG despite “classic” symptomatology.",
+   "vi": "Cả hai bệnh đều có thể có ENG bình thường dù triệu chứng rất “kinh điển”."
+  },
+  {
+   "id": "s40",
+   "en": "For example, patients with BPPV may present for testing when the response has fatigued or when the disease has gone into remission.",
+   "vi": "Chẳng hạn, bệnh nhân BPPV có thể đến thăm dò khi đáp ứng đã mất dần hoặc khi bệnh đã lui."
+  },
+  {
+   "id": "s41",
+   "en": "For that patient, the test results may be normal or indicate a unilateral vestibular weakness on the suspected side.",
+   "vi": "Với bệnh nhân đó, kết quả có thể bình thường hoặc cho thấy giảm đáp ứng tiền đình một bên ở bên nghi ngờ."
+  },
+  {
+   "id": "s42",
+   "en": "Nevertheless, it is encouraged that testing protocols include a clinical history so that providers can use clinical suspicion of BPPV to facilitate retesting on a particularly “dizzy day.”",
+   "vi": "Dù vậy, nên đưa phần hỏi bệnh sử lâm sàng vào quy trình thăm dò để người thực hiện có thể dựa vào nghi ngờ lâm sàng BPPV mà cho làm lại nghiệm pháp vào một “ngày chóng mặt” điển hình."
+  },
+  {
+   "id": "s43",
+   "en": "Similarly, the patient suspected of having Ménière’s disease may have a normal ENG early in the course of the illness, and only later, on a particularly “dizzy day,” will the caloric evaluation demonstrate a unilateral peripheral weakness, gaze-evoked nystagmus, or even spontaneous nystagmus.",
+   "vi": "Tương tự, bệnh nhân nghi bệnh Ménière có thể có ENG bình thường ở giai đoạn sớm, và chỉ về sau, vào một “ngày chóng mặt” điển hình, nghiệm pháp nhiệt mới cho thấy giảm đáp ứng ngoại biên một bên, động nhãn do nhìn hướng, hoặc thậm chí động nhãn tự phát."
+  },
+  {
+   "id": "s44",
+   "en": "It is best to have patients abstain from vestibular suppressant medications (e.g. diazepam) for at least 48–72 h prior to ENG testing as they can cause a “false-negative” test or show abnormal central vestibular function.",
+   "vi": "Tốt nhất nên cho bệnh nhân ngừng các thuốc ức chế tiền đình (ví dụ diazepam) ít nhất 48–72 giờ trước khi thăm dò ENG, vì các thuốc này có thể gây kết quả “âm tính giả” hoặc làm chức năng tiền đình trung ương trở nên bất thường."
+  },
+  {
+   "id": "s45",
+   "en": "Some patients may present with dizziness not related to vestibular system dysfunction (e.g., syncope or presyncope, vertebral-basilar insufficiency, migraine-associated dizziness, multiple sclerosis, ocular dizziness, motion sickness syndrome, or cardiovascular disease).",
+   "vi": "Một số bệnh nhân có thể đến vì chóng mặt không liên quan rối loạn chức năng hệ tiền đình (ví dụ ngất hoặc tiền ngất, thiểu năng tuần hoàn sống – nền, chóng mặt liên quan migraine, xơ cứng rải rác, chóng mặt do mắt, hội chứng say tàu xe, hoặc bệnh tim mạch)."
+  },
+  {
+   "id": "s46",
+   "en": "In these patients, a unilateral weakness found on ENG does not necessarily implicate vestibular dysfunction as the cause of their symptoms.",
+   "vi": "Ở những bệnh nhân này, giảm đáp ứng một bên trên ENG không hẳn chứng tỏ rối loạn chức năng tiền đình là nguyên nhân của triệu chứng."
+  },
+  {
+   "id": "s47",
+   "en": "The ENG finding may be incidental and must be considered in light of the clinical history and physical examination.",
+   "vi": "Dấu hiệu ENG có thể chỉ là tình cờ và phải được xem xét cùng với bệnh sử lâm sàng và thăm khám thực thể."
+  },
+  {
+   "id": "s48",
+   "en": "Summary",
+   "vi": "Tóm tắt"
+  },
+  {
+   "id": "s49",
+   "en": "Electronystagmography testing is an important tool in the management of the patient with dizziness.",
+   "vi": "Thăm dò bằng điện động nhãn đồ là một công cụ quan trọng trong điều trị bệnh nhân chóng mặt."
+  },
+  {
+   "id": "s50",
+   "en": "It is by no means a substitute for a thorough neurotologic history and physical examination, and the results should be interpreted in light of the clinical evaluation.",
+   "vi": "Nó hoàn toàn không thay thế được việc hỏi bệnh sử và thăm khám thần kinh – tai học đầy đủ, và kết quả phải được lý giải trong bối cảnh đánh giá lâm sàng."
+  },
+  {
+   "id": "s51",
+   "en": "Those who use ENG testing should have a thorough understanding of how the test is performed, what its components are, and the significance of the results.",
+   "vi": "Người sử dụng ENG cần hiểu thấu đáo cách thực hiện nghiệm pháp, các thành phần của nó và ý nghĩa của kết quả."
+  },
+  {
+   "id": "s52",
+   "en": "When used properly, ENG is the single most valuable test currently available in the vestibular laboratory.",
+   "vi": "Khi được dùng đúng, ENG là nghiệm pháp đơn lẻ có giá trị nhất hiện có trong phòng thăm dò tiền đình."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "caloric-test",
+   "term": "caloric test",
+   "pos": "noun phrase",
+   "ipa": "/kəˈlɒrɪk tɛst/",
+   "meaning_vi": "nghiệm pháp nhiệt",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Bơm nước/khí nóng lạnh vào ống tai để kích thích ống bán khuyên ngang.",
+   "morphology": [
+    {
+     "part": "calor-",
+     "type": "root",
+     "meaning_vi": "nhiệt"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "Caloric Test",
+     "vi_surface": "Nghiệm pháp nhiệt"
+    },
+    {
+     "sentence_id": "s10",
+     "surface": "caloric test",
+     "vi_surface": "Nghiệm pháp nhiệt"
+    },
+    {
+     "sentence_id": "s12",
+     "surface": "Caloric tests",
+     "vi_surface": "Nghiệm pháp nhiệt"
+    }
+   ]
+  },
+  {
+   "id": "labyrinth",
+   "term": "labyrinth",
+   "pos": "noun",
+   "ipa": "/ˈlæbərɪnθ/",
+   "meaning_vi": "mê nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Tai trong, gồm ốc tai và hệ tiền đình.",
+   "occurrences": [
+    {
+     "sentence_id": "s11",
+     "surface": "labyrinths",
+     "vi_surface": "mê nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "masking",
+   "term": "masking",
+   "pos": "noun",
+   "ipa": "/ˈmæskɪŋ/",
+   "meaning_vi": "che lấp",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Âm này làm khó nghe âm khác.",
+   "occurrences": [
+    {
+     "sentence_id": "s11",
+     "surface": "masking",
+     "vi_surface": "che lấp"
+    }
+   ]
+  },
+  {
+   "id": "posturography",
+   "term": "posturography",
+   "pos": "noun",
+   "ipa": "/ˌpɒstʃəˈrɒɡrəfi/",
+   "meaning_vi": "ghi thế đứng",
+   "category": "investigation",
+   "level": 3,
+   "definition_vi": "Đo khả năng giữ thăng bằng khi đứng.",
+   "morphology": [
+    {
+     "part": "postur-",
+     "type": "root",
+     "meaning_vi": "tư thế"
+    },
+    {
+     "part": "-graphy",
+     "type": "suffix",
+     "meaning_vi": "ghi"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s11",
+     "surface": "posturography",
+     "vi_surface": "ghi thế đứng"
+    }
+   ]
+  },
+  {
+   "id": "semicircular-canal",
+   "term": "semicircular canal",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛmiˈsɜːrkjələr kəˈnæl/",
+   "meaning_vi": "ống bán khuyên",
+   "category": "anatomy",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "semi-",
+     "type": "prefix",
+     "meaning_vi": "nửa"
+    },
+    {
+     "part": "circul-",
+     "type": "root",
+     "meaning_vi": "vòng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "semicircular canals",
+     "vi_surface": "ống bán khuyên"
+    },
+    {
+     "sentence_id": "s13",
+     "surface": "semicircular canal",
+     "vi_surface": "ống bán khuyên"
+    },
+    {
+     "sentence_id": "s34",
+     "surface": "semicircular canal",
+     "vi_surface": "ống bán khuyên"
+    }
+   ]
+  },
+  {
+   "id": "afferent",
+   "term": "afferent",
+   "pos": "adjective",
+   "ipa": "/ˈæfərənt/",
+   "meaning_vi": "hướng tâm",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Dẫn tín hiệu từ ngoại vi về trung ương.",
+   "morphology": [
+    {
+     "part": "af-",
+     "type": "prefix",
+     "meaning_vi": "về phía"
+    },
+    {
+     "part": "fer-",
+     "type": "root",
+     "meaning_vi": "mang"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "afferent",
+     "vi_surface": "hướng tâm"
+    }
+   ]
+  },
+  {
+   "id": "nystagmus",
+   "term": "nystagmus",
+   "pos": "noun",
+   "ipa": "/nɪˈstæɡməs/",
+   "meaning_vi": "rung giật nhãn cầu",
+   "category": "sign",
+   "level": 1,
+   "definition_vi": "Cử động mắt nhịp nhàng, không tự chủ.",
+   "occurrences": [
+    {
+     "sentence_id": "s15",
+     "surface": "nystagmus"
+    },
+    {
+     "sentence_id": "s16",
+     "surface": "nystagmus"
+    },
+    {
+     "sentence_id": "s35",
+     "surface": "nystagmus"
+    }
+   ]
+  },
+  {
+   "id": "latency",
+   "term": "latency",
+   "pos": "noun",
+   "ipa": "/ˈleɪtənsi/",
+   "meaning_vi": "thời gian tiềm",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Khoảng thời gian từ kích thích tới khi có đáp ứng.",
+   "occurrences": [
+    {
+     "sentence_id": "s16",
+     "surface": "latency",
+     "vi_surface": "thời gian tiềm"
+    }
+   ]
+  },
+  {
+   "id": "unilateral-weakness",
+   "term": "unilateral weakness",
+   "pos": "noun phrase",
+   "ipa": "/ˌjuːnɪˈlætərəl ˈwiːknəs/",
+   "meaning_vi": "giảm đáp ứng một bên",
+   "category": "sign",
+   "level": 2,
+   "definition_vi": "Một bên tai đáp ứng nghiệm pháp nhiệt kém hơn bên kia.",
+   "abbreviation": "UW",
+   "occurrences": [
+    {
+     "sentence_id": "s21",
+     "surface": "unilateral weakness",
+     "vi_surface": "giảm đáp ứng một bên"
+    },
+    {
+     "sentence_id": "s46",
+     "surface": "unilateral weakness",
+     "vi_surface": "giảm đáp ứng một bên"
+    }
+   ]
+  },
+  {
+   "id": "dizziness",
+   "term": "dizziness",
+   "pos": "noun",
+   "ipa": "/ˈdɪzinəs/",
+   "meaning_vi": "chóng mặt",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Cảm giác mất thăng bằng hoặc choáng váng.",
+   "occurrences": [
+    {
+     "sentence_id": "s31",
+     "surface": "dizziness",
+     "vi_surface": "chóng mặt"
+    },
+    {
+     "sentence_id": "s45",
+     "surface": "dizziness",
+     "vi_surface": "chóng mặt"
+    },
+    {
+     "sentence_id": "s49",
+     "surface": "dizziness",
+     "vi_surface": "chóng mặt"
+    }
+   ]
+  },
+  {
+   "id": "compensation",
+   "term": "compensation",
+   "pos": "noun",
+   "ipa": "/ˌkɒmpɛnˈseɪʃən/",
+   "meaning_vi": "bù trừ",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Quá trình não thích nghi sau tổn thương tiền đình.",
+   "occurrences": [
+    {
+     "sentence_id": "s32",
+     "surface": "compensation"
+    }
+   ]
+  },
+  {
+   "id": "utricle",
+   "term": "utricle",
+   "pos": "noun",
+   "ipa": "/ˈjuːtrɪkəl/",
+   "meaning_vi": "soan nang",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s34",
+     "surface": "utricle",
+     "vi_surface": "soan nang"
+    }
+   ]
+  },
+  {
+   "id": "saccule",
+   "term": "saccule",
+   "pos": "noun",
+   "ipa": "/ˈsækjuːl/",
+   "meaning_vi": "cầu nang",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "sacc-",
+     "type": "root",
+     "meaning_vi": "túi"
+    },
+    {
+     "part": "-ule",
+     "type": "suffix",
+     "meaning_vi": "nhỏ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s34",
+     "surface": "saccule",
+     "vi_surface": "cầu nang"
+    }
+   ]
+  },
+  {
+   "id": "electrode",
+   "term": "electrode",
+   "pos": "noun",
+   "ipa": "/ɪˈlɛktroʊd/",
+   "meaning_vi": "điện cực",
+   "category": "instrument",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s35",
+     "surface": "electrodes",
+     "vi_surface": "điện cực"
+    }
+   ]
+  },
+  {
+   "id": "meniere-s-disease",
+   "term": "Ménière's disease",
+   "pos": "noun phrase",
+   "ipa": "/meɪnˈjɛərz dɪˈziːz/",
+   "meaning_vi": "bệnh Ménière",
+   "category": "disease",
+   "level": 1,
+   "definition_vi": "Bệnh tai trong với cơn chóng mặt, nghe kém dao động, ù tai và đầy tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s38",
+     "surface": "Ménière’s disease",
+     "vi_surface": "bệnh Ménière"
+    },
+    {
+     "sentence_id": "s43",
+     "surface": "Ménière’s disease",
+     "vi_surface": "bệnh Ménière"
+    }
+   ]
+  },
+  {
+   "id": "electronystagmography",
+   "term": "electronystagmography",
+   "pos": "noun",
+   "ipa": "/ɪˌlɛktroʊˌnɪstæɡˈmɒɡrəfi/",
+   "meaning_vi": "điện động nhãn đồ",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Ghi rung giật nhãn cầu bằng điện cực quanh mắt.",
+   "abbreviation": "ENG",
+   "morphology": [
+    {
+     "part": "electro-",
+     "type": "prefix",
+     "meaning_vi": "điện"
+    },
+    {
+     "part": "-graphy",
+     "type": "suffix",
+     "meaning_vi": "ghi"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s49",
+     "surface": "Electronystagmography",
+     "vi_surface": "điện động nhãn đồ"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,707 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch13",
+ "lesson_id": "ch13-l02",
+ "title_en": "Routine Components of Electronystagmography",
+ "title_vi": "Các thành phần thường quy của điện động nhãn đồ",
+ "specialty": "ent",
+ "source": {
+  "pages": "188-190"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "188"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s4",
+    "s5",
+    "s6"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s7",
+    "s8",
+    "s9",
+    "s10"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s11",
+    "s12"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s13"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s14",
+    "s15",
+    "s16"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s17"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "page_marker",
+   "page": "189"
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s28"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s29",
+    "s30"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s36",
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42"
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "figure",
+   "image": "images/ch13-l02-fig1.webp",
+   "alt_vi": "Hình 13.3 Trình tự đầy đủ của nghiệm pháp saccade thường gồm 80 lần nhảy đích (40 lần sang phải và 40 lần sang trái), vớ",
+   "caption_sentence_ids": [
+    "s43",
+    "s44",
+    "s45",
+    "s46",
+    "s47",
+    "s48",
+    "s49"
+   ]
+  },
+  {
+   "id": "b18",
+   "type": "page_marker",
+   "page": "190"
+  },
+  {
+   "id": "b19",
+   "type": "figure",
+   "image": "images/ch13-l02-fig2.webp",
+   "alt_vi": "Hình 13.4 ( a ) Nghiệm pháp đuổi theo với đích di chuyển dạng hình sin do máy tính tạo ra. ( b ) Đường ghi biên độ. ( c ",
+   "caption_sentence_ids": [
+    "s50",
+    "s51",
+    "s52",
+    "s53",
+    "s54",
+    "s55",
+    "s56",
+    "s57"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Routine Components of Electronystagmography",
+   "vi": "Các thành phần thường quy của điện động nhãn đồ"
+  },
+  {
+   "id": "s2",
+   "en": "The ENG test battery consists of three groups of tests, performed in a systematic fashion to assess the oculomotor and vestibular systems and their corresponding interaction.",
+   "vi": "Bộ nghiệm pháp ENG gồm ba nhóm, được thực hiện theo trình tự hệ thống để đánh giá hệ vận nhãn, hệ tiền đình và tương tác giữa hai hệ."
+  },
+  {
+   "id": "s3",
+   "en": "Test procedures are designed to test each function and to detect the presence of pathologic (spontaneous, gaze, positional, and positioning) nystagmus.",
+   "vi": "Các quy trình được thiết kế để kiểm tra từng chức năng và phát hiện động nhãn bệnh lý (tự phát, theo hướng nhìn, theo tư thế và do đặt tư thế)."
+  },
+  {
+   "id": "s4",
+   "en": "The first group of tests investigates visual-oculomotor function and evaluates non-vestibular eye movements.",
+   "vi": "Nhóm thứ nhất thăm dò chức năng thị giác – vận nhãn và đánh giá các vận động mắt không có nguồn gốc tiền đình."
+  },
+  {
+   "id": "s5",
+   "en": "The saccade test detects disorders of the saccadic control system.",
+   "vi": "Nghiệm pháp vận động mắt giật (saccade) phát hiện rối loạn của hệ điều khiển saccade."
+  },
+  {
+   "id": "s6",
+   "en": "The tracking test and the optokinetic test both detect disorders of the pursuit control system.",
+   "vi": "Nghiệm pháp đuổi theo và nghiệm pháp thị động đều phát hiện rối loạn của hệ điều khiển đuổi theo."
+  },
+  {
+   "id": "s7",
+   "en": "The second group of tests looks for the presence of abnormal eye movements and whether they change with altered head position.",
+   "vi": "Nhóm thứ hai tìm các vận động mắt bất thường và xem chúng có thay đổi khi đổi tư thế đầu hay không."
+  },
+  {
+   "id": "s8",
+   "en": "The gaze test evaluates limitations of gaze stability, spontaneous nystagmus, and latent nystagmus.",
+   "vi": "Nghiệm pháp nhìn hướng đánh giá giới hạn ổn định hướng nhìn, động nhãn tự phát và động nhãn tiềm tàng."
+  },
+  {
+   "id": "s9",
+   "en": "The positional test determines whether various head positions cause or modify nystagmus.",
+   "vi": "Nghiệm pháp theo tư thế xác định xem các tư thế đầu khác nhau có gây ra hay làm biến đổi động nhãn hay không."
+  },
+  {
+   "id": "s10",
+   "en": "The Dix-Hallpike maneuver looks for positioning nystagmus.",
+   "vi": "Nghiệm pháp Dix-Hallpike tìm động nhãn do đặt tư thế."
+  },
+  {
+   "id": "s11",
+   "en": "The third group assesses vestibulo-oculomotor function.",
+   "vi": "Nhóm thứ ba đánh giá chức năng tiền đình – vận nhãn."
+  },
+  {
+   "id": "s12",
+   "en": "The bithermal caloric test, involving four irrigations, is the most indispensable test of the ENG battery and primarily detects dysfunction of the labyrinth or vestibular nerve.",
+   "vi": "Nghiệm pháp nhiệt hai nhiệt độ, gồm bốn lần bơm, là nghiệm pháp không thể thiếu nhất của bộ ENG và chủ yếu phát hiện rối loạn chức năng mê nhĩ hoặc dây thần kinh tiền đình."
+  },
+  {
+   "id": "s13",
+   "en": "Tests of Visual-Oculomotor Function",
+   "vi": "Các nghiệm pháp đánh giá chức năng thị giác – vận nhãn"
+  },
+  {
+   "id": "s14",
+   "en": "A variety of oculomotor testing paradigms are used to test the central oculomotor control system.",
+   "vi": "Nhiều mô hình thăm dò vận nhãn được dùng để kiểm tra hệ điều khiển vận nhãn trung ương."
+  },
+  {
+   "id": "s15",
+   "en": "The three types of eye movements assessed as part of the ENG are saccades, smooth pursuit, and optokinetic eye movements.",
+   "vi": "Ba loại vận động mắt được đánh giá trong ENG là saccade, đuổi theo êm và vận động mắt thị động."
+  },
+  {
+   "id": "s16",
+   "en": "As noted above, the saccade test assesses disorders of the saccade control system, and the tracking test and the optokinetic test assess disorders of the pursuit control system.",
+   "vi": "Như đã nêu, nghiệm pháp saccade đánh giá rối loạn của hệ điều khiển saccade, còn nghiệm pháp đuổi theo và nghiệm pháp thị động đánh giá rối loạn của hệ điều khiển đuổi theo."
+  },
+  {
+   "id": "s17",
+   "en": "Saccade (Calibration) Test",
+   "vi": "Nghiệm pháp saccade (chuẩn máy)"
+  },
+  {
+   "id": "s18",
+   "en": "The saccade control system is responsible for fast eye movements, voluntary and involuntary.",
+   "vi": "Hệ điều khiển saccade chịu trách nhiệm về các vận động mắt nhanh, cả tự ý và không tự ý."
+  },
+  {
+   "id": "s19",
+   "en": "Thus, this system facilitates rapid capture of—and focus on—visual targets in the periphery of the visual field.",
+   "vi": "Nhờ đó hệ này giúp bắt và tập trung nhanh vào các đích thị giác ở ngoại vi thị trường."
+  },
+  {
+   "id": "s20",
+   "en": "Due to the need to calibrate the vestibular test to a patient’s eye movements, saccade testing is performed at the beginning of the ENG.",
+   "vi": "Do cần chuẩn thiết bị thăm dò tiền đình theo vận động mắt của từng bệnh nhân nên nghiệm pháp saccade được thực hiện ở đầu buổi ENG."
+  },
+  {
+   "id": "s21",
+   "en": "Horizontal and vertical eye movements are calibrated by having the patient capture an image at a known distance of angular visual excursion.",
+   "vi": "Vận động mắt ngang và dọc được chuẩn bằng cách cho bệnh nhân bắt một hình ở khoảng cách góc thị giác đã biết."
+  },
+  {
+   "id": "s22",
+   "en": "Once calibrated, the patient’s saccade function is tested with the patient’s horizontal eye movements monitored during fixation on a computer-controlled visual target that jumps back and forth in the horizontal plane in random sequence (Fig. 13.3).",
+   "vi": "Sau khi chuẩn, chức năng saccade của bệnh nhân được kiểm tra bằng cách theo dõi vận động mắt ngang khi bệnh nhân nhìn cố định vào một đích thị giác do máy tính điều khiển, nhảy qua lại trong mặt phẳng ngang theo trình tự ngẫu nhiên (Hình 13.3 )."
+  },
+  {
+   "id": "s23",
+   "en": "Abnormally slow-velocity saccades are seen in many degenerative and metabolic diseases of the central nervous system (CNS): internuclear ophthalmoplegia, disturbances in the cerebral hemispheres, the superior colliculus, the oculomotor nucleus, or the extraocular muscles; drug intoxication; or drowsy or inattentive patients.",
+   "vi": "Saccade có vận tốc giảm bất thường gặp trong nhiều bệnh thoái hóa và chuyển hóa của hệ thần kinh trung ương (central nervous system – CNS): liệt vận nhãn liên nhân, rối loạn ở bán cầu đại não, củ não sinh tư trên, nhân vận nhãn hoặc các cơ ngoại nhãn; ngộ độc thuốc; hoặc bệnh nhân buồn ngủ, mất tập trung."
+  },
+  {
+   "id": "s24",
+   "en": "Abnormally fast-velocity saccades may occur with orbital tumors and myasthenia gravis [2].",
+   "vi": "Saccade có vận tốc tăng bất thường có thể gặp trong u hốc mắt và bệnh nhược cơ [ 2 ]."
+  },
+  {
+   "id": "s25",
+   "en": "The cerebellum plays an important role in determining the accuracy of saccadic movements.",
+   "vi": "Tiểu não giữ vai trò quan trọng trong việc quyết định độ chính xác của vận động saccade."
+  },
+  {
+   "id": "s26",
+   "en": "Inaccurate saccades, or ocular dysmetria, are classified as hypermetria (overshooting the target) or hypometria (undershooting) and may be seen with cerebellar disease or brain stem disorders.",
+   "vi": "Saccade không chính xác, hay loạn tầm nhãn cầu, được phân thành quá tầm (vượt quá đích) hoặc dưới tầm (chưa tới đích) và có thể gặp trong bệnh tiểu não hoặc rối loạn thân não."
+  },
+  {
+   "id": "s27",
+   "en": "Saccadic latency abnormalities may be seen in patients with abnormal vision, Parkinson’s disease, Huntington’s chorea, Alzheimer’s disease, and focal hemispheric lesions [3].",
+   "vi": "Bất thường thời gian tiềm của saccade có thể gặp ở bệnh nhân giảm thị lực, bệnh Parkinson, múa giật Huntington, bệnh Alzheimer và tổn thương bán cầu khu trú [ 3 ]."
+  },
+  {
+   "id": "s28",
+   "en": "Pursuit and Optokinetic Tests",
+   "vi": "Nghiệm pháp đuổi theo và thị động"
+  },
+  {
+   "id": "s29",
+   "en": "The smooth pursuit system allows continuous tracking of slow-speed moving objects and maintains images on the fovea when a target is moving and the head is still.",
+   "vi": "Hệ đuổi theo êm cho phép theo dõi liên tục các vật di chuyển chậm và giữ hình trên hố võng mạc khi đích di chuyển mà đầu vẫn bất động."
+  },
+  {
+   "id": "s30",
+   "en": "Two tests of pursuit, the tracking test and the optokinetic test, are performed as part of the ENG.",
+   "vi": "Hai nghiệm pháp đánh giá hệ đuổi theo, gồm nghiệm pháp đuổi theo và nghiệm pháp thị động, được thực hiện trong ENG."
+  },
+  {
+   "id": "s31",
+   "en": "The pursuit tracking test can be performed simply with a pendulum swinging back and forth, producing a sinusoidal moving target.",
+   "vi": "Nghiệm pháp đuổi theo có thể thực hiện đơn giản bằng một quả lắc đưa qua lại, tạo ra đích di chuyển dạng hình sin."
+  },
+  {
+   "id": "s32",
+   "en": "In a computer-generated version of the test, the patient’s horizontal eye movements are monitored while following a computer-controlled visual target that moves back and forth (at frequencies from 0.2 to 0.7 Hz) in the horizontal plane.",
+   "vi": "Trong phiên bản do máy tính tạo ra, vận động mắt ngang của bệnh nhân được theo dõi khi họ dõi theo một đích thị giác do máy tính điều khiển, di chuyển qua lại (với tần số từ 0,2 đến 0,7 Hz) trong mặt phẳng ngang."
+  },
+  {
+   "id": "s33",
+   "en": "After testing, the computer differentiates the eye position signal, calculates the gain of eye velocity with respect to target velocity separately for rightward and leftward tracking at each target frequency, and plots these data (Fig. 13.4).",
+   "vi": "Sau khi làm, máy tính lấy đạo hàm tín hiệu vị trí nhãn cầu, tính độ lợi của tốc độ mắt so với tốc độ đích riêng cho hướng sang phải và sang trái ở từng tần số đích, rồi vẽ các số liệu này (Hình 13.4 )."
+  },
+  {
+   "id": "s34",
+   "en": "Normal individuals are able to follow the target smoothly in both directions at all target frequencies.",
+   "vi": "Người bình thường có thể dõi theo đích một cách êm ái theo cả hai hướng ở mọi tần số đích."
+  },
+  {
+   "id": "s35",
+   "en": "Deficits in smooth pursuit may result from age, medication, visual problems, attention deficit, or lesions of the brain stem, cerebellum, and occipitoparietal junction.",
+   "vi": "Thiếu hụt khả năng đuổi theo êm có thể do tuổi, do thuốc, do bệnh lý thị giác, do giảm tập trung, hoặc do tổn thương thân não, tiểu não và chỗ nối chẩm – đỉnh."
+  },
+  {
+   "id": "s36",
+   "en": "The optokinetic system differs in that optokinetic eye movements follow a moving object until the eye position becomes relatively eccentric.",
+   "vi": "Hệ thị động khác ở chỗ vận động mắt thị động dõi theo một vật di chuyển cho tới khi vị trí nhãn cầu trở nên lệch tâm tương đối."
+  },
+  {
+   "id": "s37",
+   "en": "Optokinetic nystagmus consists of an involuntary pursuit of a repetitive image (slow phase) that is followed by a quick saccade that recenters the eyes (fast component).",
+   "vi": "Động nhãn thị động gồm pha đuổi theo không tự ý một hình ảnh lặp lại (pha chậm), tiếp theo là một saccade nhanh đưa nhãn cầu về giữa (thành phần nhanh)."
+  },
+  {
+   "id": "s38",
+   "en": "The specific methods and stimuli used in the optokinetic test vary according to testing laboratory.",
+   "vi": "Phương pháp và kích thích cụ thể dùng trong nghiệm pháp thị động khác nhau giữa các phòng thăm dò."
+  },
+  {
+   "id": "s39",
+   "en": "In one version, the patient’s horizontal eye movements are monitored while following a series of visual targets that move to the right and then to the left.",
+   "vi": "Ở một phiên bản, vận động mắt ngang của bệnh nhân được theo dõi khi họ dõi theo một chuỗi đích thị giác di chuyển sang phải rồi sang trái."
+  },
+  {
+   "id": "s40",
+   "en": "This stimulus evokes a nystagmus with the slow phase in the direction of target motion, periodically interrupted by fast phases in the opposite direction.",
+   "vi": "Kích thích này gây động nhãn có pha chậm theo hướng di chuyển của đích, bị gián đoạn theo chu kỳ bởi các pha nhanh ngược hướng."
+  },
+  {
+   "id": "s41",
+   "en": "The optokinetic test, like the tracking test, is a test of eye pursuit pathways, and the results of the tracking and optokinetic tests show concordance with tasks of similar difficulty.",
+   "vi": "Nghiệm pháp thị động, cũng như nghiệm pháp đuổi theo, là nghiệm pháp đánh giá đường đuổi theo của mắt, và kết quả của hai nghiệm pháp này phù hợp với nhau ở các mức khó tương đương."
+  },
+  {
+   "id": "s42",
+   "en": "In normal individuals, the slow-phase eye velocities approximately match target velocities for both rightward-and leftwardmoving targets.",
+   "vi": "Ở người bình thường, tốc độ pha chậm của mắt xấp xỉ bằng tốc độ đích với cả đích di chuyển sang phải và sang trái."
+  },
+  {
+   "id": "s43",
+   "en": "<b>Fig. 13.3</b> The complete sequence of saccade testing often consists of 80 target jumps (40 to the right and 40 to the left), with amplitudes ranging from 5° to 25°.",
+   "vi": "<b>Hình 13.3</b> Trình tự đầy đủ của nghiệm pháp saccade thường gồm 80 lần nhảy đích (40 lần sang phải và 40 lần sang trái), với biên độ từ 5° đến 25°."
+  },
+  {
+   "id": "s44",
+   "en": "After testing, the computer calculates three values for each saccade: peak velocity, accuracy, and latency.",
+   "vi": "Sau khi làm, máy tính tính ba giá trị cho mỗi saccade: vận tốc đỉnh, độ chính xác và thời gian tiềm."
+  },
+  {
+   "id": "s45",
+   "en": "(Adapted from Diagnosis and Treatment of Vestibular Disorders.",
+   "vi": "(Phỏng theo Diagnosis and Treatment of Vestibular Disorders."
+  },
+  {
+   "id": "s46",
+   "en": "Eds.",
+   "vi": "Eds."
+  },
+  {
+   "id": "s47",
+   "en": "Babu, Schutt, Bojrab.",
+   "vi": "Babu, Schutt, Bojrab."
+  },
+  {
+   "id": "s48",
+   "en": "Springer.",
+   "vi": "Springer."
+  },
+  {
+   "id": "s49",
+   "en": "2019)",
+   "vi": "2019)"
+  },
+  {
+   "id": "s50",
+   "en": "<b>Fig. 13.4</b> (<b>a</b>) Tracking test performed by computer-generated sinusoidal moving target with patients.",
+   "vi": "<b>Hình 13.4</b> ( <b>a</b> ) Nghiệm pháp đuổi theo với đích di chuyển dạng hình sin do máy tính tạo ra."
+  },
+  {
+   "id": "s51",
+   "en": "(<b>b</b>) Amplitude tracing.",
+   "vi": "( <b>b</b> ) Đường ghi biên độ."
+  },
+  {
+   "id": "s52",
+   "en": "(<b>c</b>) Left and right gain plotted.",
+   "vi": "( <b>c</b> ) Độ lợi bên trái và bên phải."
+  },
+  {
+   "id": "s53",
+   "en": "(Adapted from Diagnosis and Treatment of Vestibular Disorders.",
+   "vi": "(Phỏng theo Diagnosis and Treatment of Vestibular Disorders."
+  },
+  {
+   "id": "s54",
+   "en": "Eds.",
+   "vi": "Eds."
+  },
+  {
+   "id": "s55",
+   "en": "Babu, Schutt, Bojrab.",
+   "vi": "Babu, Schutt, Bojrab."
+  },
+  {
+   "id": "s56",
+   "en": "Springer.",
+   "vi": "Springer."
+  },
+  {
+   "id": "s57",
+   "en": "2019)",
+   "vi": "2019)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "electronystagmography",
+   "term": "electronystagmography",
+   "pos": "noun",
+   "ipa": "/ɪˌlɛktroʊˌnɪstæɡˈmɒɡrəfi/",
+   "meaning_vi": "điện động nhãn đồ",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Ghi rung giật nhãn cầu bằng điện cực quanh mắt.",
+   "abbreviation": "ENG",
+   "morphology": [
+    {
+     "part": "electro-",
+     "type": "prefix",
+     "meaning_vi": "điện"
+    },
+    {
+     "part": "-graphy",
+     "type": "suffix",
+     "meaning_vi": "ghi"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "Electronystagmography",
+     "vi_surface": "điện động nhãn đồ"
+    }
+   ]
+  },
+  {
+   "id": "nystagmus",
+   "term": "nystagmus",
+   "pos": "noun",
+   "ipa": "/nɪˈstæɡməs/",
+   "meaning_vi": "rung giật nhãn cầu",
+   "category": "sign",
+   "level": 1,
+   "definition_vi": "Cử động mắt nhịp nhàng, không tự chủ.",
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "nystagmus"
+    },
+    {
+     "sentence_id": "s8",
+     "surface": "nystagmus"
+    },
+    {
+     "sentence_id": "s9",
+     "surface": "nystagmus"
+    }
+   ]
+  },
+  {
+   "id": "saccade",
+   "term": "saccade",
+   "pos": "noun",
+   "ipa": "/səˈkɑːd/",
+   "meaning_vi": "saccade",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Cử động mắt nhanh chuyển điểm nhìn.",
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "saccade",
+     "vi_surface": "saccade"
+    },
+    {
+     "sentence_id": "s15",
+     "surface": "saccades",
+     "vi_surface": "saccade"
+    },
+    {
+     "sentence_id": "s16",
+     "surface": "saccade",
+     "vi_surface": "saccade"
+    }
+   ]
+  },
+  {
+   "id": "optokinetic",
+   "term": "optokinetic",
+   "pos": "adjective",
+   "ipa": "/ˌɒptoʊkɪˈnɛtɪk/",
+   "meaning_vi": "thị động",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Thuộc phản xạ mắt khi cả trường nhìn chuyển động.",
+   "morphology": [
+    {
+     "part": "opto-",
+     "type": "root",
+     "meaning_vi": "nhìn"
+    },
+    {
+     "part": "kinetic",
+     "type": "root",
+     "meaning_vi": "vận động"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "optokinetic",
+     "vi_surface": "thị động"
+    },
+    {
+     "sentence_id": "s15",
+     "surface": "optokinetic",
+     "vi_surface": "thị động"
+    },
+    {
+     "sentence_id": "s16",
+     "surface": "optokinetic",
+     "vi_surface": "thị động"
+    }
+   ]
+  },
+  {
+   "id": "dix-hallpike-maneuver",
+   "term": "Dix-Hallpike maneuver",
+   "pos": "noun phrase",
+   "ipa": "/dɪks ˈhɔːlpaɪk məˈnuːvər/",
+   "meaning_vi": "nghiệm pháp Dix-Hallpike",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Đặt tư thế đầu để gây rung giật nhãn cầu trong chóng mặt tư thế.",
+   "occurrences": [
+    {
+     "sentence_id": "s10",
+     "surface": "Dix-Hallpike maneuver",
+     "vi_surface": "Nghiệm pháp Dix-Hallpike"
+    }
+   ]
+  },
+  {
+   "id": "labyrinth",
+   "term": "labyrinth",
+   "pos": "noun",
+   "ipa": "/ˈlæbərɪnθ/",
+   "meaning_vi": "mê nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Tai trong, gồm ốc tai và hệ tiền đình.",
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "labyrinth",
+     "vi_surface": "mê nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "caloric-test",
+   "term": "caloric test",
+   "pos": "noun phrase",
+   "ipa": "/kəˈlɒrɪk tɛst/",
+   "meaning_vi": "nghiệm pháp nhiệt",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Bơm nước/khí nóng lạnh vào ống tai để kích thích ống bán khuyên ngang.",
+   "morphology": [
+    {
+     "part": "calor-",
+     "type": "root",
+     "meaning_vi": "nhiệt"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "caloric test",
+     "vi_surface": "Nghiệm pháp nhiệt"
+    }
+   ]
+  },
+  {
+   "id": "smooth-pursuit",
+   "term": "smooth pursuit",
+   "pos": "noun phrase",
+   "ipa": "/smuːð pərˈsjuːt/",
+   "meaning_vi": "đuổi theo êm",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Cử động mắt chậm bám theo vật di chuyển.",
+   "occurrences": [
+    {
+     "sentence_id": "s15",
+     "surface": "smooth pursuit",
+     "vi_surface": "đuổi theo êm"
+    },
+    {
+     "sentence_id": "s29",
+     "surface": "smooth pursuit",
+     "vi_surface": "đuổi theo êm"
+    },
+    {
+     "sentence_id": "s35",
+     "surface": "smooth pursuit",
+     "vi_surface": "đuổi theo êm"
+    }
+   ]
+  },
+  {
+   "id": "latency",
+   "term": "latency",
+   "pos": "noun",
+   "ipa": "/ˈleɪtənsi/",
+   "meaning_vi": "thời gian tiềm",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Khoảng thời gian từ kích thích tới khi có đáp ứng.",
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "latency",
+     "vi_surface": "thời gian tiềm"
+    },
+    {
+     "sentence_id": "s44",
+     "surface": "latency",
+     "vi_surface": "thời gian tiềm"
+    }
+   ]
+  }
+ ]
+}

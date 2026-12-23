@@ -1339,31 +1339,20 @@
    ]
   },
   {
-   "id": "vestibular-aqueduct",
-   "term": "vestibular aqueduct",
+   "id": "enlarged-vestibular-aqueduct",
+   "term": "enlarged vestibular aqueduct",
    "pos": "noun phrase",
-   "ipa": "/vɛˈstɪbjʊlər ˈækwɪdʌkt/",
-   "meaning_vi": "cống tiền đình",
-   "category": "anatomy",
+   "ipa": "/ɪnˈlɑːrdʒd vɛˈstɪbjʊlər ˈækwɪdʌkt/",
+   "meaning_vi": "cống tiền đình giãn rộng",
+   "category": "disease",
    "level": 2,
-   "definition_vi": "Ống xương chứa ống nội dịch, từ tiền đình đến mặt sau xương đá.",
-   "morphology": [
-    {
-     "part": "aque-",
-     "type": "root",
-     "meaning_vi": "nước"
-    },
-    {
-     "part": "duct",
-     "type": "root",
-     "meaning_vi": "ống"
-    }
-   ],
+   "definition_vi": "Dị dạng tai trong hay gặp gây nghe kém ở trẻ.",
+   "abbreviation": "EVA",
    "occurrences": [
     {
      "sentence_id": "s41",
-     "surface": "vestibular aqueduct",
-     "vi_surface": "cống tiền đình"
+     "surface": "enlarged vestibular aqueduct",
+     "vi_surface": "cống tiền đình giãn rộng"
     }
    ]
   },

@@ -1,0 +1,561 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch10",
+ "lesson_id": "ch10-l04",
+ "title_en": "Tumor Biology of Vestibular Schwannomas (Fig. 10.3)",
+ "title_vi": "Sinh học khối u của u bao sợi thần kinh tiền đình (Hình 10.3)",
+ "specialty": "ent",
+ "source": {
+  "pages": "152-153"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "152"
+  },
+  {
+   "id": "b2",
+   "type": "figure",
+   "image": "images/ch10-l04-fig1.webp",
+   "alt_vi": "Hình 10.3 Protein NF2 được chia thành ba phần chính. Sau vùng FERM là một vùng xoắn alpha và một đuôi ưa nước. Merlin có",
+   "caption_sentence_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "page_marker",
+   "page": "153"
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s25"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s38"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "<b>Fig. 10.3</b> The NF2 protein is divided into three general sections.",
+   "vi": "<b>Hình 10.3</b> Protein NF2 được chia thành ba phần chính. Sau vùng FERM là một vùng xoắn alpha và một đuôi ưa nước."
+  },
+  {
+   "id": "s2",
+   "en": "The FERM domain is followed by an alphahelical domain and a N-terminus FERM domain -Helical domain C-terminus hydrophilic tail Fig. 10.4 PI3K/AKT PI3 - kinase/AKT pathway signaling.",
+   "vi": "Merlin có thể tự tạo dimer với chính nó và tạo dị dimer với các protein khác thuộc họ ERM. (Phỏng theo [79] và phỏng theo Surgery of the Ear. 6th Ed."
+  },
+  {
+   "id": "s3",
+   "en": "Insulin and other growth factors activate cell surface tyrosine kinase receptors that stimulate PI3K activity.",
+   "vi": "Eds. PMPH. 2010) Đầu tận N vùng FERM Vùng xoắn α Đầu tận C đuôi ưa nước Hình 10.4 Tín hiệu PI3K/AKT."
+  },
+  {
+   "id": "s4",
+   "en": "PI3K converts PIP2 to PIP3.",
+   "vi": "Con đường PI3-kinase/AKT Insulin và các yếu tố tăng trưởng khác hoạt hóa các thụ thể tyrosin kinase bề mặt tế bào, qua đó kích thích hoạt tính PI3K."
+  },
+  {
+   "id": "s5",
+   "en": "PTEN is a negative regulator of the AKT pathway that catalyzes the conversion of PIP3 back to PIP2.",
+   "vi": "PI3K chuyển PIP2 thành PIP3. PTEN là chất điều hòa âm tính của con đường AKT, xúc tác chuyển PIP3 trở lại thành PIP2."
+  },
+  {
+   "id": "s6",
+   "en": "PDK1 and PDK2 maximally activate AKT.",
+   "vi": "PDK1 và PDK2 hoạt hóa AKT tối đa."
+  },
+  {
+   "id": "s7",
+   "en": "Phosphorylation of downstream effectors of the AKT pathway inhibits these proteins.",
+   "vi": "Phosphoryl hóa các chất hiệu ứng hạ nguồn của con đường AKT sẽ ức chế các protein này."
+  },
+  {
+   "id": "s8",
+   "en": "Existing as a complex, TSC1 and TSC2 normally inhibit mTOR activity.",
+   "vi": "Khi tồn tại dưới dạng phức hợp, TSC1 và TSC2 bình thường ức chế hoạt tính mTOR."
+  },
+  {
+   "id": "s9",
+   "en": "However, when TSC2 is phosphorylated by AKT, it dissociates from TSC1, and mTOR becomes active.",
+   "vi": "Tuy nhiên, khi TSC2 bị AKT phosphoryl hóa, nó tách khỏi TSC1 và mTOR trở nên hoạt động."
+  },
+  {
+   "id": "s10",
+   "en": "Active GSK and FOXO function within the nucleus as transcriptional regulators that activate genes promoting apoptosis.",
+   "vi": "GSK và FOXO hoạt động trong nhân như các chất điều hòa phiên mã, hoạt hóa các gen thúc đẩy chết theo chương trình."
+  },
+  {
+   "id": "s11",
+   "en": "Merlin, the NF2 gene product, can bind PIKE-L and inactivate PI3K.",
+   "vi": "Merlin, sản phẩm của gen NF2, có thể gắn PIKE-L và bất hoạt PI3K."
+  },
+  {
+   "id": "s12",
+   "en": "A small-molecule PDK1 inhibitor can inhibit phosphorylation of AKT at the 308 site.",
+   "vi": "Một chất ức chế PDK1 phân tử nhỏ có thể ức chế phosphoryl hóa AKT tại vị trí 308."
+  },
+  {
+   "id": "s13",
+   "en": "(PNAS 2004).",
+   "vi": "(PNAS 2004)."
+  },
+  {
+   "id": "s14",
+   "en": "(Adapted from Surgery of the Ear.",
+   "vi": "(Phỏng theo Surgery of the Ear."
+  },
+  {
+   "id": "s15",
+   "en": "6th Ed.",
+   "vi": "6th Ed."
+  },
+  {
+   "id": "s16",
+   "en": "Eds.",
+   "vi": "Eds."
+  },
+  {
+   "id": "s17",
+   "en": "PMPH.",
+   "vi": "PMPH."
+  },
+  {
+   "id": "s18",
+   "en": "2010)",
+   "vi": "2010)"
+  },
+  {
+   "id": "s19",
+   "en": "In addition, Lallemand et al. [108] showed that in <i>Nf2</i> mouse embryo fibroblasts, <i>Nf2</i> deficiency led to piling up of cells, hyperproliferation, and defective cadherin-mediated cell-cell interactions.",
+   "vi": "Ngoài ra, Lallemand và cs. [108] cho thấy ở nguyên bào sợi phôi chuột <i>Nf2</i><sup>−/−</sup>, thiếu <i>Nf2</i> làm tế bào chồng chất lên nhau, tăng sinh quá mức và khiếm khuyết các tương tác tế bào – tế bào qua trung gian cadherin."
+  },
+  {
+   "id": "s20",
+   "en": "When functioning normally, these interactions terminate proliferation by contact inhibition through adherens junctions.",
+   "vi": "Khi hoạt động bình thường, các tương tác này chấm dứt tăng sinh bằng ức chế tiếp xúc qua liên kết dính."
+  },
+  {
+   "id": "s21",
+   "en": "Furthermore, merlin colocalizes and interacts with and causes maturation of adherens junction components in confluent wild-type cells.",
+   "vi": "Hơn nữa, ở tế bào kiểu hoang dại đã phủ kín (confluent), merlin đồng khu trú, tương tác và làm trưởng thành các thành phần của liên kết dính."
+  },
+  {
+   "id": "s22",
+   "en": "Stated simply, when normal Schwann cells contact each other, special signaling through these junctions stops further growth.",
+   "vi": "Nói đơn giản, khi các tế bào Schwann bình thường tiếp xúc với nhau, tín hiệu đặc biệt qua các liên kết này làm ngừng tăng trưởng tiếp."
+  },
+  {
+   "id": "s23",
+   "en": "In the absence of merlin, the adherens junctions are immature and do not stop the schwannoma cells from terminating their growth when they contact each other.",
+   "vi": "Khi không có merlin, các liên kết dính chưa trưởng thành và không làm tế bào u bao sợi thần kinh ngừng tăng trưởng khi chúng tiếp xúc nhau."
+  },
+  {
+   "id": "s24",
+   "en": "These results indicate that merlin functions as a tumor suppressor at least in part by controlling cadherin-mediated cell-cell contact [132].",
+   "vi": "Các kết quả này cho thấy merlin hoạt động như một chất ức chế khối u ít nhất một phần nhờ kiểm soát tiếp xúc tế bào – tế bào qua trung gian cadherin [132]."
+  },
+  {
+   "id": "s25",
+   "en": "The <i>NF2</i> Gene Promoter",
+   "vi": "Vùng khởi động của gen <i>NF2</i>"
+  },
+  {
+   "id": "s26",
+   "en": "Characterization of the <i>NF2</i> regulatory regions is important for screening for mutations in both spontaneous and familial tumors in which no mutation was found in the <i>NF2</i> -coding region.",
+   "vi": "Việc mô tả đặc điểm các vùng điều hòa <i>NF2</i> rất quan trọng cho sàng lọc đột biến ở cả u tự phát lẫn u có tính gia đình mà không tìm thấy đột biến trong vùng mã hóa <i>NF2</i>."
+  },
+  {
+   "id": "s27",
+   "en": "We have shown that transcription of the <i>NF2</i> gene is initiated at multiple start sites, and multiple regions in the <i>NF2</i> promoter are required for full <i>NF2</i> promoter activity [71, 133].",
+   "vi": "Chúng tôi đã chỉ ra sự phiên mã gen <i>NF2</i> được khởi đầu tại nhiều vị trí, và cần nhiều vùng trong vùng khởi động <i>NF2</i> để vùng khởi động hoạt động đầy đủ [71, 133]."
+  },
+  {
+   "id": "s28",
+   "en": "Both positive and negative regulatory elements required for transcription of the <i>NF2</i> gene have been found in the 5 flanking region of the promoter (Fig. 10.1).",
+   "vi": "Cả yếu tố điều hòa dương tính và âm tính cần cho phiên mã gen <i>NF2</i> đều đã được tìm thấy ở vùng kề 5′ của vùng khởi động (Hình 10.1)."
+  },
+  {
+   "id": "s29",
+   "en": "In particular, a sequence rich in guanine and cytosine nucleotide bases located in the proximal regulatory region, which can be bound by the Sp1 transcription factor, serves as a positive regulatory element [71].",
+   "vi": "Đặc biệt, một trình tự giàu base nucleotid guanin và cytosin nằm ở vùng điều hòa gần, có thể được yếu tố phiên mã Sp1 gắn vào, đóng vai trò yếu tố điều hòa dương tính [71]."
+  },
+  {
+   "id": "s30",
+   "en": "This region is the area of the gene adjacent to the 5 of the coding region which regulates, either positively or negatively, the translation of the DNA into messenger RNA as we have described.",
+   "vi": "Vùng này là phần của gen nằm kề đầu 5′ của vùng mã hóa, điều hòa – theo hướng dương tính hoặc âm tính – việc dịch mã DNA thành RNA thông tin như chúng tôi đã mô tả."
+  },
+  {
+   "id": "s31",
+   "en": "Both the 5 and the 3 ′ flanking regions of the human <i>NF2</i> locus are G/C rich and could serve as a target for gene methylation and inactivation as a form of therapy [70, 71].",
+   "vi": "Cả vùng kề 5′ và 3′ của locus <i>NF2</i> ở người đều giàu G/C và có thể là đích cho methyl hóa và bất hoạt gen như một hình thức điều trị [70, 71]."
+  },
+  {
+   "id": "s32",
+   "en": "We have also shown that a 2.4-kb human <i>NF2</i> promoter could direct where the <i>NF2</i> gene expression would occur as early as embryonic day 5.5 [88].",
+   "vi": "Chúng tôi cũng đã chỉ ra một vùng khởi động <i>NF2</i> người dài 2,4 kb có thể quyết định nơi gen <i>NF2</i> được biểu hiện ngay từ ngày phôi thứ 5,5 [88]."
+  },
+  {
+   "id": "s33",
+   "en": "During early embryonic development, strong <i>NF2</i> promoter activity was detected in the developing brain and in sites containing migrating cells including the neural tube closure and branchial arches.",
+   "vi": "Trong giai đoạn sớm của phát triển phôi, hoạt tính vùng khởi động <i>NF2</i> mạnh được phát hiện ở não đang phát triển và ở những nơi có tế bào đang di chuyển, gồm vùng khép ống thần kinh và các cung mang."
+  },
+  {
+   "id": "s34",
+   "en": "Interestingly a transient change of <i>NF2</i> promoter activity during neural crest cell migration was noted.",
+   "vi": "Điều thú vị là có sự thay đổi thoáng qua hoạt tính vùng khởi động <i>NF2</i> trong quá trình di chuyển của tế bào mào thần kinh."
+  },
+  {
+   "id": "s35",
+   "en": "While little promoter activity was detected in premigratory neural crest cells at the dorsal ridge region of the neural fold, significant activity was seen in the neural crest cells already migrating away from the dorsal neural tube.",
+   "vi": "Trong khi hầu như không phát hiện hoạt tính vùng khởi động ở tế bào mào thần kinh trước di chuyển tại vùng gờ lưng của nếp thần kinh, hoạt tính đáng kể lại thấy ở các tế bào mào thần kinh đã di chuyển khỏi ống thần kinh mặt lưng."
+  },
+  {
+   "id": "s36",
+   "en": "In addition, we detected considerable <i>NF2</i> promoter activity in various <i>NF2</i> -affected tissues such as the acoustic and trigeminal ganglia, spinal ganglia, optic chiasm, the ependymal cell-containing tela choroidea, and the pigmented epithelium of the retina.",
+   "vi": "Ngoài ra, chúng tôi phát hiện hoạt tính vùng khởi động <i>NF2</i> đáng kể ở nhiều mô bị ảnh hưởng trong NF2 như hạch thính giác và hạch sinh ba, hạch gai sống, giao thoa thị giác, tấm mạch mạc chứa tế bào màng não thất và biểu mô sắc tố võng mạc."
+  },
+  {
+   "id": "s37",
+   "en": "The <i>NF2</i> promoter expression pattern during embryogenesis suggests a specific regulation of the <i>NF2</i> gene during neural crest cell migration and further supports the role of merlin in cell adhesion, motility, and proliferation during development [88].",
+   "vi": "Kiểu biểu hiện của vùng khởi động <i>NF2</i> trong quá trình phát triển phôi gợi ý có sự điều hòa đặc hiệu gen <i>NF2</i> khi tế bào mào thần kinh di chuyển và củng cố thêm vai trò của merlin trong kết dính, vận động và tăng sinh tế bào trong quá trình phát triển [88]."
+  },
+  {
+   "id": "s38",
+   "en": "Alternatively Spliced <i>NF2</i> mRNA Isoforms in Vestibular Schwannomas and Other Cell Types",
+   "vi": "Các đồng dạng mRNA <i>NF2</i> do cắt nối thay thế trong u bao sợi thần kinh tiền đình và các loại tế bào khác"
+  },
+  {
+   "id": "s39",
+   "en": "The <i>NF2</i> gene undergoes alternative splicing in the coding exons [42, 51, 71, 134–139].",
+   "vi": "Gen <i>NF2</i> trải qua cắt nối thay thế ở các exon mã hóa [42, 51, 71, 134–139]."
+  },
+  {
+   "id": "s40",
+   "en": "Multiple alternatively spliced <i>NF2</i> transcripts have been identified in various human cells.",
+   "vi": "Nhiều bản phiên mã <i>NF2</i> do cắt nối thay thế đã được xác định ở nhiều loại tế bào người."
+  },
+  {
+   "id": "s41",
+   "en": "The most common isoforms in these cells were isoforms II (containing all 17 exons) and isoform I (without exon 16).",
+   "vi": "Các đồng dạng thường gặp nhất ở các tế bào này là đồng dạng II (chứa cả 17 exon) và đồng dạng I (không có exon 16)."
+  },
+  {
+   "id": "s42",
+   "en": "Presently, the role of alternative splicing of <i>NF2</i> mRNA is not well understood.",
+   "vi": "Hiện nay, vai trò của cắt nối thay thế mRNA <i>NF2</i> chưa được hiểu rõ."
+  },
+  {
+   "id": "s43",
+   "en": "It is possible that the functional contribution of the <i>NF2</i> tumor suppressor may require a balanced expression of various isoform proteins in Schwann cells and/ or other cell lineages [71, 140].",
+   "vi": "Có thể đóng góp chức năng của gen ức chế khối u <i>NF2</i> đòi hỏi sự biểu hiện cân bằng của các protein đồng dạng khác nhau trong tế bào Schwann và/hoặc các dòng tế bào khác [71, 140]."
+  },
+  {
+   "id": "s44",
+   "en": "Alternative splicing may be another mechanism for Schwann cells to inactivate merlin function and/or to generate isoforms that have additional properties conducive to tumor formation.",
+   "vi": "Cắt nối thay thế có thể là một cơ chế khác để tế bào Schwann bất hoạt chức năng merlin và/hoặc tạo ra các đồng dạng có thêm đặc tính thuận lợi cho hình thành khối u."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "apoptosis",
+   "term": "apoptosis",
+   "pos": "noun",
+   "ipa": "/ˌæpəpˈtoʊsɪs/",
+   "meaning_vi": "chết theo chương trình",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Quá trình tế bào tự hủy có kiểm soát.",
+   "morphology": [
+    {
+     "part": "apo-",
+     "type": "prefix",
+     "meaning_vi": "rời"
+    },
+    {
+     "part": "ptosis",
+     "type": "root",
+     "meaning_vi": "rơi"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s10",
+     "surface": "apoptosis",
+     "vi_surface": "chết theo chương trình"
+    }
+   ]
+  },
+  {
+   "id": "merlin",
+   "term": "merlin",
+   "pos": "noun",
+   "ipa": "/ˈmɜːrlɪn/",
+   "meaning_vi": "merlin",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Protein ức chế khối u do gen NF2 mã hóa.",
+   "occurrences": [
+    {
+     "sentence_id": "s11",
+     "surface": "Merlin",
+     "vi_surface": "Merlin"
+    },
+    {
+     "sentence_id": "s21",
+     "surface": "merlin",
+     "vi_surface": "merlin"
+    },
+    {
+     "sentence_id": "s23",
+     "surface": "merlin",
+     "vi_surface": "merlin"
+    }
+   ]
+  },
+  {
+   "id": "proliferation",
+   "term": "proliferation",
+   "pos": "noun",
+   "ipa": "/prəˌlɪfəˈreɪʃən/",
+   "meaning_vi": "tăng sinh",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Tế bào phân chia làm tăng số lượng.",
+   "occurrences": [
+    {
+     "sentence_id": "s20",
+     "surface": "proliferation",
+     "vi_surface": "tăng sinh"
+    },
+    {
+     "sentence_id": "s37",
+     "surface": "proliferation",
+     "vi_surface": "tăng sinh"
+    }
+   ]
+  },
+  {
+   "id": "contact-inhibition",
+   "term": "contact inhibition",
+   "pos": "noun phrase",
+   "ipa": "/ˈkɒntækt ˌɪnhɪˈbɪʃən/",
+   "meaning_vi": "ức chế tiếp xúc",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Tế bào ngừng phân chia khi chạm nhau.",
+   "occurrences": [
+    {
+     "sentence_id": "s20",
+     "surface": "contact inhibition",
+     "vi_surface": "ức chế tiếp xúc"
+    }
+   ]
+  },
+  {
+   "id": "tumor-suppressor",
+   "term": "tumor suppressor",
+   "pos": "noun phrase",
+   "ipa": "/ˈtjuːmər səˈprɛsər/",
+   "meaning_vi": "ức chế khối u",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Gen/protein kìm hãm tế bào tăng sinh quá mức.",
+   "occurrences": [
+    {
+     "sentence_id": "s24",
+     "surface": "tumor suppressor",
+     "vi_surface": "ức chế khối u"
+    },
+    {
+     "sentence_id": "s43",
+     "surface": "tumor suppressor",
+     "vi_surface": "ức chế khối u"
+    }
+   ]
+  },
+  {
+   "id": "promoter",
+   "term": "promoter",
+   "pos": "noun",
+   "ipa": "/prəˈmoʊtər/",
+   "meaning_vi": "vùng khởi động",
+   "category": "academic",
+   "level": 3,
+   "definition_vi": "Đoạn ADN khởi động phiên mã một gen.",
+   "occurrences": [
+    {
+     "sentence_id": "s25",
+     "surface": "Promoter",
+     "vi_surface": "Vùng khởi động"
+    },
+    {
+     "sentence_id": "s27",
+     "surface": "promoter",
+     "vi_surface": "vùng khởi động"
+    },
+    {
+     "sentence_id": "s28",
+     "surface": "promoter",
+     "vi_surface": "vùng khởi động"
+    }
+   ]
+  },
+  {
+   "id": "branchial-arch",
+   "term": "branchial arch",
+   "pos": "noun phrase",
+   "ipa": "/ˈbræŋkiəl ɑːrtʃ/",
+   "meaning_vi": "cung mang",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Các cung trung mô ở vùng cổ phôi, tạo nên nhiều cấu trúc đầu cổ.",
+   "morphology": [
+    {
+     "part": "branchi-",
+     "type": "root",
+     "meaning_vi": "mang (cá)"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s33",
+     "surface": "branchial arches",
+     "vi_surface": "cung mang"
+    }
+   ]
+  },
+  {
+   "id": "neural-crest",
+   "term": "neural crest",
+   "pos": "noun phrase",
+   "ipa": "/ˈnʊrəl krɛst/",
+   "meaning_vi": "mào thần kinh",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s34",
+     "surface": "neural crest",
+     "vi_surface": "mào thần kinh"
+    },
+    {
+     "sentence_id": "s35",
+     "surface": "neural crest",
+     "vi_surface": "mào thần kinh"
+    },
+    {
+     "sentence_id": "s37",
+     "surface": "neural crest",
+     "vi_surface": "mào thần kinh"
+    }
+   ]
+  },
+  {
+   "id": "vestibular-schwannoma",
+   "term": "vestibular schwannoma",
+   "pos": "noun phrase",
+   "ipa": "/vɛˈstɪbjələr ʃwɑːˈnoʊmə/",
+   "meaning_vi": "u bao sợi thần kinh tiền đình",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "schwann",
+     "type": "root",
+     "meaning_vi": "tế bào Schwann"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s38",
+     "surface": "Vestibular Schwannomas",
+     "vi_surface": "u bao sợi thần kinh tiền đình"
+    }
+   ]
+  }
+ ]
+}

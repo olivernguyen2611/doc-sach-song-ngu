@@ -1,0 +1,750 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch13",
+ "lesson_id": "ch13-l01",
+ "title_en": "Introduction",
+ "title_vi": "Mở đầu",
+ "specialty": "ent",
+ "source": {
+  "pages": "186-188"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "186"
+  },
+  {
+   "id": "b2",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s6"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s7"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s8",
+    "s9",
+    "s10"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s11"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s12"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s13"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s14"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s15"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s25"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s26",
+    "s27"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "page_marker",
+   "page": "187"
+  },
+  {
+   "id": "b16",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s35",
+    "s36",
+    "s37"
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43"
+   ]
+  },
+  {
+   "id": "b18",
+   "type": "page_marker",
+   "page": "188"
+  },
+  {
+   "id": "b19",
+   "type": "figure",
+   "image": "images/ch13-l01-fig1.webp",
+   "alt_vi": "Hình 13.2 Điện nhãn đồ (electrooculography – EOG) và động nhãn đồ ghi hình (VNG). ( a ) EOG. Giác mạc mang điện tích dươ",
+   "caption_sentence_ids": [
+    "s44",
+    "s45",
+    "s46",
+    "s47",
+    "s48",
+    "s49",
+    "s50",
+    "s51",
+    "s52",
+    "s53",
+    "s54",
+    "s55",
+    "s56",
+    "s57",
+    "s58"
+   ]
+  },
+  {
+   "id": "b20",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s59"
+   ]
+  },
+  {
+   "id": "b21",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s60",
+    "s61",
+    "s62",
+    "s63"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Christopher A. Schutt, Caleb J. Fan, Wanda Fussell, and Dennis I. Bojrab Current technologies available for assessing the vestibular system include electronystagmography (ENG), the video head impulse test (vHIT), rotation testing, computerized dynamic posturography (CDP), and vestibular-evoked myogenic potential (VEMP) testing.",
+   "vi": "Christopher A. Schutt, Caleb J. Fan, Wanda Fussell, and Dennis I. Bojrab Các kỹ thuật hiện có để đánh giá hệ tiền đình gồm điện động nhãn đồ (electronystagmography – ENG), nghiệm pháp xung đầu có ghi hình (video head impulse test – vHIT), nghiệm pháp quay, ghi thế đứng động vi tính hóa (computerized dynamic posturography – CDP) và ghi điện thế cơ gợi bởi kích thích tiền đình (vestibular-evoked myogenic potential – VEMP)."
+  },
+  {
+   "id": "s2",
+   "en": "The first three modalities evaluate the vestibular system by testing vestibulo-ocular interactions or the vestibulo-ocular reflex (VOR).",
+   "vi": "Ba kỹ thuật đầu đánh giá hệ tiền đình thông qua tương tác tiền đình – mắt, tức phản xạ tiền đình – mắt (vestibulo-ocular reflex – VOR)."
+  },
+  {
+   "id": "s3",
+   "en": "Dynamic posturography is a test of postural stability and reveals information about the vestibulospinal reflex (VSR).",
+   "vi": "Ghi thế đứng động là nghiệm pháp đánh giá sự ổn định tư thế và cho biết thông tin về phản xạ tiền đình – tủy sống (vestibulospinal reflex – VSR)."
+  },
+  {
+   "id": "s4",
+   "en": "VEMP testing evaluates inner ear vestibular function through the VSR or vestibulo-ocular pathway using auditory stimulation.",
+   "vi": "VEMP đánh giá chức năng tiền đình của tai trong qua đường VSR hoặc đường tiền đình – mắt bằng kích thích âm."
+  },
+  {
+   "id": "s5",
+   "en": "We discuss how each of these tests is performed and what information each test provides and offer guidelines for their use in various clinical situations.",
+   "vi": "Dưới đây chúng tôi trình bày cách thực hiện từng nghiệm pháp, thông tin mà mỗi nghiệm pháp cung cấp và hướng dẫn chỉ định trong các tình huống lâm sàng khác nhau."
+  },
+  {
+   "id": "s6",
+   "en": "Introduction",
+   "vi": "Mở đầu"
+  },
+  {
+   "id": "s7",
+   "en": "Electronystagmography",
+   "vi": "Điện động nhãn đồ"
+  },
+  {
+   "id": "s8",
+   "en": "Electronystagmography is the most commonly employed method of laboratory evaluation of the vestibular system and consists of a battery of tests.",
+   "vi": "Điện động nhãn đồ là phương pháp thăm dò hệ tiền đình tại phòng xét nghiệm được dùng phổ biến nhất và bao gồm một bộ nhiều nghiệm pháp."
+  },
+  {
+   "id": "s9",
+   "en": "The vestibular and ocular systems are connected through the VOR; thus, patients with peripheral and/or central vestibular disorders often exhibit abnormal eye movements that can be measured and recorded (Fig. 13.1).",
+   "vi": "Hệ tiền đình và hệ vận nhãn nối với nhau qua VOR; vì vậy, bệnh nhân có bệnh lý tiền đình ngoại biên và/hoặc trung ương thường biểu hiện các vận động mắt bất thường có thể đo và ghi lại được (Hình 13.1 )."
+  },
+  {
+   "id": "s10",
+   "en": "Electronystagmography assesses whether labyrinthine dysfunction is present and the degree of dysfunction and provides specific information about each ear separately allowing for the lateralization of dysfunction.",
+   "vi": "Điện động nhãn đồ cho biết có rối loạn chức năng tiền đình (mê nhĩ) hay không, mức độ rối loạn, đồng thời cung cấp thông tin riêng cho từng tai nên xác định được bên tổn thương."
+  },
+  {
+   "id": "s11",
+   "en": "A variety of methods are available for recording eye movement and include electric potentials (ENG or electro-",
+   "vi": "Có nhiều phương pháp ghi vận động mắt, gồm điện thế sinh học (ENG hay điện nhãn"
+  },
+  {
+   "id": "s12",
+   "en": "C. A. Schutt Department of Neurotology, Michigan Ear Institute, Henry Ford Health System, Novi, MI, USA",
+   "vi": "C. A. Schutt Department of Neurotology, Michigan Ear Institute, Henry Ford Health System, Novi, MI, USA"
+  },
+  {
+   "id": "s13",
+   "en": "C. J. Fan · W. Fussell · D. I. Bojrab () Department of Neurotology, Michigan Ear Institute, St. John Providence Hospital and Medical Centers, Novi, MI, USA",
+   "vi": "C. J. Fan · W. Fussell · D. I. Bojrab ( ) Department of Neurotology, Michigan Ear Institute, St. John Providence Hospital and Medical Centers, Novi, MI, USA"
+  },
+  {
+   "id": "s14",
+   "en": "* oculography), magnetic potentials (search coils), video cameras (video ENG or VNG), and infrared technology.",
+   "vi": "* đồ – electrooculography), từ thế (cuộn dò – search coil), camera (ENG ghi hình hay VNG) và kỹ thuật hồng ngoại."
+  },
+  {
+   "id": "s15",
+   "en": "Corneoretinal Potential",
+   "vi": "Điện thế giác mạc – võng mạc"
+  },
+  {
+   "id": "s16",
+   "en": "Electrooculography is based on the steady direct current (DC) potential between the cornea and the retina, termed the corneoretinal potential.",
+   "vi": "Điện nhãn đồ dựa trên điện thế một chiều (direct current – DC) hằng định giữa giác mạc và võng mạc, gọi là điện thế giác mạc – võng mạc."
+  },
+  {
+   "id": "s17",
+   "en": "The retina possesses a negative charge relative to the cornea, due to its high metabolic requirements.",
+   "vi": "Võng mạc mang điện tích âm tương đối so với giác mạc do nhu cầu chuyển hóa cao."
+  },
+  {
+   "id": "s18",
+   "en": "This creates an electric field at the front of the head that rotates as the eyes rotate.",
+   "vi": "Điều này tạo nên một điện trường ở phía trước đầu, điện trường này quay theo nhãn cầu khi mắt quay."
+  },
+  {
+   "id": "s19",
+   "en": "The electrical potential can be measured by means of skin surface electrodes.",
+   "vi": "Có thể đo điện thế đó bằng các điện cực dán trên da."
+  },
+  {
+   "id": "s20",
+   "en": "When the eyes are looking straight ahead (primary gaze), the average potential measured at the cornea is about 1 mV.",
+   "vi": "Khi mắt nhìn thẳng về phía trước (hướng nhìn nguyên phát), điện thế trung bình đo được ở giác mạc khoảng 1 mV."
+  },
+  {
+   "id": "s21",
+   "en": "The potential changes as the eyes move relative to the skin electrodes.",
+   "vi": "Điện thế thay đổi khi mắt di chuyển so với các điện cực da."
+  },
+  {
+   "id": "s22",
+   "en": "Rotation of this electric field produces a roughly linear change in the voltage between electrodes attached to the skin on either side of the eyes (Fig. 13.2a, b).",
+   "vi": "Sự quay của điện trường này tạo ra biến thiên gần như tuyến tính của hiệu điện thế giữa các điện cực dán trên da ở hai bên mắt (Hình 13.2a, b )."
+  },
+  {
+   "id": "s23",
+   "en": "Of note, it is difficult to detect torsional nystagmus with traditional electrooculography because rotation of the eye about the axis of the pupil does not effect a change in the corneoretinal potential.",
+   "vi": "Cần lưu ý rằng rất khó phát hiện động nhãn xoay bằng điện nhãn đồ kinh điển, vì sự quay của nhãn cầu quanh trục đồng tử không làm thay đổi điện thế giác mạc – võng mạc."
+  },
+  {
+   "id": "s24",
+   "en": "The best methods for recording torsional eye movements are search coils or video/infrared methods.",
+   "vi": "Phương pháp tốt nhất để ghi vận động mắt xoay là cuộn dò hoặc kỹ thuật ghi hình/hồng ngoại."
+  },
+  {
+   "id": "s25",
+   "en": "Video-Oculography and Other Methods",
+   "vi": "Động nhãn đồ ghi hình và các phương pháp khác"
+  },
+  {
+   "id": "s26",
+   "en": "Other techniques have been developed to record eye motion but are not available in all ENG laboratories.",
+   "vi": "Nhiều kỹ thuật khác đã được phát triển để ghi vận động mắt nhưng không sẵn có ở mọi phòng ENG."
+  },
+  {
+   "id": "s27",
+   "en": "These alternative methods of evaluating eye movement include videonystagmography (VNG), magnetic scleral search coil devices, and infrared recording devices.",
+   "vi": "Các phương pháp thay thế này gồm động nhãn đồ ghi hình (videonystagmography – VNG), thiết bị cuộn dò củng mạc từ tính và thiết bị ghi hồng ngoại."
+  },
+  {
+   "id": "s28",
+   "en": "Many vestibular laboratories have started to use VNG, which is computer based (Fig. 13.2c).",
+   "vi": "Nhiều phòng thăm dò tiền đình đã bắt đầu dùng VNG, kỹ thuật dựa trên máy tính (Hình 13.2c )."
+  },
+  {
+   "id": "s29",
+   "en": "Using this technique allows a computer to determine eye position by locating the pupil and tracking its center.",
+   "vi": "Kỹ thuật này cho phép máy tính xác định vị trí nhãn cầu bằng cách định vị đồng tử và theo dõi tâm đồng tử."
+  },
+  {
+   "id": "s30",
+   "en": "Then, eye movement is tracked, measured, and analyzed similar to traditional ENG.",
+   "vi": "Sau đó vận động mắt được theo dõi, đo lường và phân tích tương tự ENG kinh điển."
+  },
+  {
+   "id": "s31",
+   "en": "An additional benefit of the technique is the ability to record eye images, which can facilitate educational efforts and recall.",
+   "vi": "Một lợi điểm nữa của kỹ thuật là khả năng ghi lại hình ảnh mắt, giúp ích cho việc giảng dạy và xem lại."
+  },
+  {
+   "id": "s32",
+   "en": "VNG advocates would also suggest that tracings are clean with no drift, which improves accuracy.",
+   "vi": "Người ủng hộ VNG cũng cho rằng đường ghi sạch, không bị trôi đường nền, nhờ đó tăng độ chính xác."
+  },
+  {
+   "id": "s33",
+   "en": "Without the need for traditional electrodes and frequent calibration, ease of use is also augmented.",
+   "vi": "Do không cần điện cực kinh điển và không phải chuẩn máy thường xuyên nên cũng dễ sử dụng hơn."
+  },
+  {
+   "id": "s34",
+   "en": "However, negatives of VNG use include the expense of the necessary equipment, intolerance of the equipment by patients with claustrophobia, and difficulty testing patients with eye and periocular abnormalities such as ptosis [1].",
+   "vi": "Tuy nhiên, nhược điểm của VNG gồm giá thiết bị cao, bệnh nhân sợ không gian kín không chịu được thiết bị, và khó thăm dò ở bệnh nhân có bất thường mắt hoặc quanh mắt như sụp mi [ 1 ]."
+  },
+  {
+   "id": "s35",
+   "en": "<b>Fig. 13.1</b> Physiologic and spontaneous nystagmus are products of the vestibulo-ocular reflex.",
+   "vi": "<b>Hình 13.1</b> Động nhãn sinh lý và động nhãn tự phát là sản phẩm của phản xạ tiền đình – mắt."
+  },
+  {
+   "id": "s36",
+   "en": "They are observed in clinical examination and recorded during vestibular testing.",
+   "vi": "Chúng được quan sát khi thăm khám lâm sàng và được ghi lại khi thăm dò tiền đình."
+  },
+  {
+   "id": "s37",
+   "en": "(Illustration courtesy of Wanda Fussell, MD)",
+   "vi": "(Illustration courtesy of Wanda Fussell, MD)"
+  },
+  {
+   "id": "s38",
+   "en": "The magnetic search coil technique involves the patient sitting in a low-strength, alternating magnetic field.",
+   "vi": "Kỹ thuật cuộn dò từ tính đòi hỏi bệnh nhân ngồi trong một từ trường xoay chiều cường độ thấp."
+  },
+  {
+   "id": "s39",
+   "en": "The patient wears a soft contact lens in which a wire coil is embedded.",
+   "vi": "Bệnh nhân đeo kính áp tròng mềm có gắn một cuộn dây bên trong."
+  },
+  {
+   "id": "s40",
+   "en": "Motion of the coil in the alternating magnetic field induces a very small current in the wire, and this signal can be used to obtain a measurement of eye position.",
+   "vi": "Chuyển động của cuộn dây trong từ trường xoay chiều cảm ứng một dòng điện rất nhỏ trong dây, và tín hiệu này được dùng để đo vị trí nhãn cầu."
+  },
+  {
+   "id": "s41",
+   "en": "There are two major advantages of this method: it provides very precise determination of eye position in three dimensions, and it allows eye position to be sampled and recorded very rapidly (500–1000 times per second).",
+   "vi": "Phương pháp này có hai ưu điểm lớn: xác định rất chính xác vị trí nhãn cầu trong không gian ba chiều, và cho phép lấy mẫu, ghi vị trí nhãn cầu với tần số rất cao (500–1000 lần mỗi giây)."
+  },
+  {
+   "id": "s42",
+   "en": "These features are responsible for the search coil technique providing the most accurate measurement of eye movements.",
+   "vi": "Chính các đặc điểm này làm cho kỹ thuật cuộn dò trở thành phương pháp đo vận động mắt chính xác nhất."
+  },
+  {
+   "id": "s43",
+   "en": "The major disadvantage of the search coil technique is that it requires a sophisticated laboratory and highly experienced personnel.",
+   "vi": "Nhược điểm chủ yếu của kỹ thuật cuộn dò là cần một phòng thăm dò hiện đại và nhân sự rất nhiều kinh nghiệm."
+  },
+  {
+   "id": "s44",
+   "en": "<b>Fig. 13.2</b> Electrooculography (EOG) and videonystagmography (VNG).",
+   "vi": "<b>Hình 13.2</b> Điện nhãn đồ (electrooculography – EOG) và động nhãn đồ ghi hình (VNG)."
+  },
+  {
+   "id": "s45",
+   "en": "(<b>a</b>) EOG.",
+   "vi": "( <b>a</b> ) EOG."
+  },
+  {
+   "id": "s46",
+   "en": "The cornea is relatively positively charged in comparison to the retina; thus, an electric potential exists between the two.",
+   "vi": "Giác mạc mang điện tích dương tương đối so với võng mạc, do đó tồn tại một điện thế giữa hai cấu trúc này."
+  },
+  {
+   "id": "s47",
+   "en": "Electrodes are placed around the eyes, and rotation of the eye brings the cornea closer to one electrode and the negatively charged retina closer to the other.",
+   "vi": "Điện cực được đặt quanh mắt; khi nhãn cầu quay, giác mạc tiến gần một điện cực còn võng mạc mang điện tích âm tiến gần điện cực kia."
+  },
+  {
+   "id": "s48",
+   "en": "The relative voltage difference provides the basis for EOG.",
+   "vi": "Hiệu điện thế tương đối đó là cơ sở của EOG."
+  },
+  {
+   "id": "s49",
+   "en": "(<b>b</b>) Results are charted digitally with time plotted on the horizontal axis and eye movements recorded on the vertical axis.",
+   "vi": "( <b>b</b> ) Kết quả được biểu diễn số hóa với trục ngang là thời gian và trục dọc là vận động mắt."
+  },
+  {
+   "id": "s50",
+   "en": "By convention, rightward eye movement is recorded as an upward deflection, and leftward eye motion is shown as a downward deflection.",
+   "vi": "Theo quy ước, vận động mắt sang phải được ghi là độ lệch lên trên, còn vận động mắt sang trái là độ lệch xuống dưới."
+  },
+  {
+   "id": "s51",
+   "en": "(<b>c</b>) VNG.",
+   "vi": "( <b>c</b> ) VNG."
+  },
+  {
+   "id": "s52",
+   "en": "VNG goggles contain video cameras that allow the patient’s eye movements to be recorded for later viewing and analysis.",
+   "vi": "Kính VNG có camera cho phép ghi lại vận động mắt của bệnh nhân để xem và phân tích về sau."
+  },
+  {
+   "id": "s53",
+   "en": "Direct visualization of the eyes allows for superior documentation of torsional nystagmus, when compared with traditional EOG-based systems.",
+   "vi": "Việc quan sát trực tiếp nhãn cầu giúp ghi nhận động nhãn xoay tốt hơn so với các hệ thống dựa trên EOG kinh điển."
+  },
+  {
+   "id": "s54",
+   "en": "(Adapted from Diagnosis and Treatment of Vestibular Disorders.",
+   "vi": "(Phỏng theo Diagnosis and Treatment of Vestibular Disorders."
+  },
+  {
+   "id": "s55",
+   "en": "Eds.",
+   "vi": "Eds."
+  },
+  {
+   "id": "s56",
+   "en": "Babu, Schutt, Bojrab.",
+   "vi": "Babu, Schutt, Bojrab."
+  },
+  {
+   "id": "s57",
+   "en": "Springer.",
+   "vi": "Springer."
+  },
+  {
+   "id": "s58",
+   "en": "2019)",
+   "vi": "2019)"
+  },
+  {
+   "id": "s59",
+   "en": "For these reasons, the search coil technique is usually limited to research endeavors.",
+   "vi": "Vì những lý do đó, kỹ thuật cuộn dò thường chỉ dùng trong nghiên cứu."
+  },
+  {
+   "id": "s60",
+   "en": "Infrared oculography is based on the differing reflectance properties of the iris compared to the sclera and the fact that the photocells of the eye remain stationary while the edge of the iris moves with the eye.",
+   "vi": "Ghi nhãn cầu bằng hồng ngoại dựa trên tính phản xạ ánh sáng khác nhau của mống mắt so với củng mạc, và dựa trên việc các tế bào quang điện đặt cố định trong khi bờ mống mắt di chuyển cùng nhãn cầu."
+  },
+  {
+   "id": "s61",
+   "en": "As a result, the light sensed by the photocells differs according to eye position.",
+   "vi": "Nhờ vậy, lượng ánh sáng mà tế bào quang điện cảm nhận thay đổi theo vị trí nhãn cầu."
+  },
+  {
+   "id": "s62",
+   "en": "The advantage of this technique is that a direct estimate of the eye position as a function of time can be calculated.",
+   "vi": "Ưu điểm của kỹ thuật này là tính được trực tiếp vị trí nhãn cầu theo thời gian."
+  },
+  {
+   "id": "s63",
+   "en": "The disadvantages of this technique include the physical bulk of the equipment, which limits visual stimulation, and the interference with eyelid motion, which makes vertical recording difficult at times [1].",
+   "vi": "Nhược điểm gồm thiết bị khá to, làm hạn chế kích thích thị giác, và gây cản trở vận động mi mắt khiến đôi khi khó ghi thành phần dọc [ 1 ]."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "electronystagmography",
+   "term": "electronystagmography",
+   "pos": "noun",
+   "ipa": "/ɪˌlɛktroʊˌnɪstæɡˈmɒɡrəfi/",
+   "meaning_vi": "điện động nhãn đồ",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Ghi rung giật nhãn cầu bằng điện cực quanh mắt.",
+   "abbreviation": "ENG",
+   "morphology": [
+    {
+     "part": "electro-",
+     "type": "prefix",
+     "meaning_vi": "điện"
+    },
+    {
+     "part": "-graphy",
+     "type": "suffix",
+     "meaning_vi": "ghi"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "electronystagmography",
+     "vi_surface": "điện động nhãn đồ"
+    },
+    {
+     "sentence_id": "s7",
+     "surface": "Electronystagmography",
+     "vi_surface": "Điện động nhãn đồ"
+    },
+    {
+     "sentence_id": "s8",
+     "surface": "Electronystagmography",
+     "vi_surface": "Điện động nhãn đồ"
+    }
+   ]
+  },
+  {
+   "id": "posturography",
+   "term": "posturography",
+   "pos": "noun",
+   "ipa": "/ˌpɒstʃəˈrɒɡrəfi/",
+   "meaning_vi": "ghi thế đứng",
+   "category": "investigation",
+   "level": 3,
+   "definition_vi": "Đo khả năng giữ thăng bằng khi đứng.",
+   "morphology": [
+    {
+     "part": "postur-",
+     "type": "root",
+     "meaning_vi": "tư thế"
+    },
+    {
+     "part": "-graphy",
+     "type": "suffix",
+     "meaning_vi": "ghi"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "posturography",
+     "vi_surface": "ghi thế đứng"
+    },
+    {
+     "sentence_id": "s3",
+     "surface": "posturography",
+     "vi_surface": "Ghi thế đứng"
+    }
+   ]
+  },
+  {
+   "id": "head-impulse-test",
+   "term": "head impulse test",
+   "pos": "noun phrase",
+   "ipa": "/hɛd ˈɪmpʌls tɛst/",
+   "meaning_vi": "nghiệm pháp lắc đầu nhanh",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Xoay đầu nhanh để phát hiện saccade hồi định thị do giảm phản xạ tiền đình – mắt.",
+   "abbreviation": "HIT",
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "head impulse test"
+    }
+   ]
+  },
+  {
+   "id": "vestibulo-ocular-reflex",
+   "term": "vestibulo-ocular reflex",
+   "pos": "noun phrase",
+   "ipa": "/vɛˌstɪbjʊloʊˈɒkjʊlər ˈriːflɛks/",
+   "meaning_vi": "phản xạ tiền đình – mắt",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Phản xạ giữ ảnh ổn định trên võng mạc khi đầu chuyển động.",
+   "abbreviation": "VOR",
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "vestibulo-ocular reflex",
+     "vi_surface": "phản xạ tiền đình – mắt"
+    },
+    {
+     "sentence_id": "s35",
+     "surface": "vestibulo-ocular reflex",
+     "vi_surface": "phản xạ tiền đình – mắt"
+    }
+   ]
+  },
+  {
+   "id": "neurotology",
+   "term": "neurotology",
+   "pos": "noun",
+   "ipa": "/ˌnʊroʊˈtɑːlədʒi/",
+   "meaning_vi": "thần kinh tai",
+   "category": "academic",
+   "level": 2,
+   "definition_vi": "Chuyên ngành về bệnh tai trong, dây VIII và nền sọ bên.",
+   "morphology": [
+    {
+     "part": "neur(o)-",
+     "type": "root",
+     "meaning_vi": "thần kinh"
+    },
+    {
+     "part": "ot(o)-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-logy",
+     "type": "suffix",
+     "meaning_vi": "môn học"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "Neurotology"
+    },
+    {
+     "sentence_id": "s13",
+     "surface": "Neurotology"
+    }
+   ]
+  },
+  {
+   "id": "electrode",
+   "term": "electrode",
+   "pos": "noun",
+   "ipa": "/ɪˈlɛktroʊd/",
+   "meaning_vi": "điện cực",
+   "category": "instrument",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s19",
+     "surface": "electrodes",
+     "vi_surface": "điện cực"
+    },
+    {
+     "sentence_id": "s21",
+     "surface": "electrodes",
+     "vi_surface": "điện cực"
+    },
+    {
+     "sentence_id": "s22",
+     "surface": "electrodes",
+     "vi_surface": "điện cực"
+    }
+   ]
+  },
+  {
+   "id": "nystagmus",
+   "term": "nystagmus",
+   "pos": "noun",
+   "ipa": "/nɪˈstæɡməs/",
+   "meaning_vi": "rung giật nhãn cầu",
+   "category": "sign",
+   "level": 1,
+   "definition_vi": "Cử động mắt nhịp nhàng, không tự chủ.",
+   "occurrences": [
+    {
+     "sentence_id": "s23",
+     "surface": "nystagmus"
+    },
+    {
+     "sentence_id": "s35",
+     "surface": "nystagmus"
+    },
+    {
+     "sentence_id": "s53",
+     "surface": "nystagmus"
+    }
+   ]
+  },
+  {
+   "id": "videonystagmography",
+   "term": "videonystagmography",
+   "pos": "noun",
+   "ipa": "/ˌvɪdioʊˌnɪstæɡˈmɒɡrəfi/",
+   "meaning_vi": "động nhãn đồ ghi hình",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Ghi cử động mắt bằng camera hồng ngoại.",
+   "abbreviation": "VNG",
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "videonystagmography",
+     "vi_surface": "động nhãn đồ ghi hình"
+    },
+    {
+     "sentence_id": "s44",
+     "surface": "videonystagmography",
+     "vi_surface": "động nhãn đồ ghi hình"
+    }
+   ]
+  }
+ ]
+}

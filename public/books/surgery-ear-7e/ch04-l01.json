@@ -559,6 +559,23 @@
    ]
   },
   {
+   "id": "scutum",
+   "term": "scutum",
+   "pos": "noun",
+   "ipa": "/ˈskjuːtəm/",
+   "meaning_vi": "tường thượng nhĩ",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Bờ xương nhọn ở thành ngoài thượng nhĩ.",
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "scutum",
+     "vi_surface": "tường thượng nhĩ"
+    }
+   ]
+  },
+  {
    "id": "otology",
    "term": "otology",
    "pos": "noun",
@@ -584,6 +601,35 @@
      "sentence_id": "s16",
      "surface": "otology",
      "vi_surface": "tai học"
+    }
+   ]
+  },
+  {
+   "id": "audiogram",
+   "term": "audiogram",
+   "pos": "noun",
+   "ipa": "/ˈɔːdioʊɡræm/",
+   "meaning_vi": "thính lực đồ",
+   "category": "investigation",
+   "level": 1,
+   "definition_vi": "Biểu đồ ngưỡng nghe theo tần số.",
+   "morphology": [
+    {
+     "part": "audio-",
+     "type": "root",
+     "meaning_vi": "nghe"
+    },
+    {
+     "part": "-gram",
+     "type": "suffix",
+     "meaning_vi": "bản ghi"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s19",
+     "surface": "audiograms",
+     "vi_surface": "thính lực đồ"
     }
    ]
   },

@@ -1,0 +1,890 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch12",
+ "lesson_id": "ch12-l02",
+ "title_en": "The Audiological Evaluation of Otologic and Neurotologic Disease (Fig. 12.1–12.3)",
+ "title_vi": "Đánh giá thính học trong bệnh lý tai và thần kinh tai (Hình 12.1–12.3)",
+ "specialty": "ent",
+ "source": {
+  "pages": "178-180"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "178"
+  },
+  {
+   "id": "b2",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "page_marker",
+   "page": "179"
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "figure",
+   "image": "images/ch12-l02-fig1.webp",
+   "alt_vi": "Hình 12.2 Các cấu hình thính lực đồ. (a) Dốc thoải, (b) có khuyết, (c) dốc đứng, (d) nằm ngang, (e) đi lên, (f) hình lòn",
+   "caption_sentence_ids": [
+    "s26",
+    "s27"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s34"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s35",
+    "s36",
+    "s37",
+    "s38",
+    "s39"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s45"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s46",
+    "s47",
+    "s48",
+    "s49",
+    "s50"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "page_marker",
+   "page": "180"
+  },
+  {
+   "id": "b14",
+   "type": "figure",
+   "image": "images/ch12-l02-fig2.webp",
+   "alt_vi": "Hình 12.3 Thính lực đồ không che lấp cho thấy đường bóng ở người bệnh nghe kém dẫn truyền tai trái. Ngưỡng đường xương t",
+   "caption_sentence_ids": [
+    "s51",
+    "s52",
+    "s53"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s54",
+    "s55",
+    "s56",
+    "s57",
+    "s58",
+    "s59",
+    "s60",
+    "s61",
+    "s62",
+    "s63"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "<b>Fig. 12.1</b> Audiograms.",
+   "vi": "<b>Hình 12.1</b> Thính lực đồ."
+  },
+  {
+   "id": "s2",
+   "en": "(<b>a</b>) Normal hearing audiogram with thresholds below 25 dB hearing level (HL) and no air-bone gap.",
+   "vi": "(<b>a</b>) Thính lực đồ nghe bình thường với ngưỡng dưới 25 dB mức nghe (HL) và không có khoảng cách khí – xương."
+  },
+  {
+   "id": "s3",
+   "en": "(<b>b</b>) Conductive hearing loss with air-bone gap, air thresholds >25 dB HL, and bone thresholds <25 dB HL.",
+   "vi": "(<b>b</b>) Nghe kém dẫn truyền có khoảng cách khí – xương, ngưỡng đường khí >25 dB HL và ngưỡng đường xương <25 dB HL."
+  },
+  {
+   "id": "s4",
+   "en": "(<b>c</b>) Sensorineural hearing loss with no air-bone gap and both air and bone thresholds >25 dB HL.",
+   "vi": "(<b>c</b>) Nghe kém tiếp nhận, không có khoảng cách khí – xương, cả ngưỡng đường khí và đường xương đều >25 dB HL."
+  },
+  {
+   "id": "s5",
+   "en": "(<b>d</b>) Mixed hearing loss with air-bone gap present and both air and bone thresholds >25 dB HL.",
+   "vi": "(<b>d</b>) Nghe kém hỗn hợp, có khoảng cách khí – xương và cả ngưỡng đường khí lẫn đường xương đều >25 dB HL."
+  },
+  {
+   "id": "s6",
+   "en": "(Courtesy of Alex D. Sweeney, MD)",
+   "vi": "(Courtesy of Alex D. Sweeney, MD)"
+  },
+  {
+   "id": "s7",
+   "en": "On audiogram, a CHL is characterized by an air-bone gap (>10 dB) [13].",
+   "vi": "Trên thính lực đồ, CHL đặc trưng bởi khoảng cách khí – xương (>10 dB) [13]."
+  },
+  {
+   "id": "s8",
+   "en": "Generally, pathologies that add mass to the system limit higher frequencies, while pathologies that add stiffness limit lower frequencies [14].",
+   "vi": "Nhìn chung, các bệnh lý làm tăng khối lượng của hệ thống sẽ hạn chế tần số cao, trong khi các bệnh lý làm tăng độ cứng sẽ hạn chế tần số thấp [14]."
+  },
+  {
+   "id": "s9",
+   "en": "For example, hearing loss in otosclerosis initially affects the lower frequencies and then progressively affects high-frequency thresholds as mass is added [14, 15].",
+   "vi": "Ví dụ, nghe kém trong xốp xơ tai ban đầu ảnh hưởng tần số thấp, sau đó dần ảnh hưởng ngưỡng tần số cao khi khối lượng tăng thêm [14, 15]."
+  },
+  {
+   "id": "s10",
+   "en": "Overall, the majority of CHL affects the low frequencies and rarely affects solely the high frequencies; however, cerumen impaction, collapsing ear canals, and partial ossicular disruption have been described as predominately affecting high frequencies [16].",
+   "vi": "Nhìn chung, phần lớn CHL ảnh hưởng tần số thấp và hiếm khi chỉ ảnh hưởng tần số cao; tuy nhiên, nút ráy tai, xẹp ống tai và gián đoạn một phần chuỗi xương con đã được mô tả là chủ yếu ảnh hưởng tần số cao [16]."
+  },
+  {
+   "id": "s11",
+   "en": "SNHL is characterized by abnormal AC and BC thresholds with no significant air-bone gap (<10 dB).",
+   "vi": "SNHL đặc trưng bởi ngưỡng AC và BC đều bất thường mà không có khoảng cách khí – xương đáng kể (<10 dB)."
+  },
+  {
+   "id": "s12",
+   "en": "Common causes include presbycusis, noise-induced hearing loss, Ménière’s disease, congenital hearing loss, and vestibular schwannomas.",
+   "vi": "Các nguyên nhân thường gặp gồm lão thính, nghe kém do tiếng ồn, bệnh Ménière, nghe kém bẩm sinh và u bao sợi thần kinh tiền đình."
+  },
+  {
+   "id": "s13",
+   "en": "Mixed hearing loss incorporates audiometric findings of both conductive and SNHL.",
+   "vi": "Nghe kém hỗn hợp kết hợp các dấu hiệu thính lực của cả nghe kém dẫn truyền và tiếp nhận."
+  },
+  {
+   "id": "s14",
+   "en": "The audiogram will show both BC and AC thresholds in the abnormal range with AC thresholds worse than BC giving an air-bone gap.",
+   "vi": "Thính lực đồ sẽ cho thấy cả ngưỡng BC lẫn AC đều ở mức bất thường, với ngưỡng AC xấu hơn BC tạo thành khoảng cách khí – xương."
+  },
+  {
+   "id": "s15",
+   "en": "Hearing losses may be categorized according to the audiometric configuration (Fig. 12.2).",
+   "vi": "Nghe kém có thể được phân nhóm theo cấu hình thính lực đồ (Hình 12.2)."
+  },
+  {
+   "id": "s16",
+   "en": "In addition to recognizing an air-bone gap, the configuration may help guide the diagnosis.",
+   "vi": "Ngoài việc nhận ra khoảng cách khí – xương, cấu hình còn có thể giúp định hướng chẩn đoán."
+  },
+  {
+   "id": "s17",
+   "en": "The most common pattern associated with SNHL is a deficit in the higher frequencies.",
+   "vi": "Kiểu thường gặp nhất đi kèm SNHL là khiếm khuyết ở các tần số cao."
+  },
+  {
+   "id": "s18",
+   "en": "This configuration can be sloping, noise notched, or falling (high frequency).",
+   "vi": "Cấu hình này có thể là dốc thoải, có khuyết, hoặc dốc đứng (tần số cao)."
+  },
+  {
+   "id": "s19",
+   "en": "A sloping configuration has a gentle slope from low to high frequencies.",
+   "vi": "Cấu hình dốc thoải đi xuống nhẹ từ tần số thấp đến cao."
+  },
+  {
+   "id": "s20",
+   "en": "Presbycusis often shows a symmetrical downsloping configuration.",
+   "vi": "Lão thính thường có cấu hình dốc xuống đối xứng."
+  },
+  {
+   "id": "s21",
+   "en": "NIHL will have “notches” of highfrequency losses most commonly seen from 3 to 6 kHz, often with a nadir around 4 kHz [17].",
+   "vi": "Nghe kém do tiếng ồn có “khuyết” ở tần số cao, thường thấy nhất từ 3 đến 6 kHz, với đáy quanh 4 kHz [17]."
+  },
+  {
+   "id": "s22",
+   "en": "High-frequency configuration would show good hearing in the low to mid frequencies with precipitously decreasing thresholds thereafter.",
+   "vi": "Cấu hình tần số cao cho thấy nghe tốt ở tần số thấp và trung bình, rồi ngưỡng giảm đột ngột sau đó."
+  },
+  {
+   "id": "s23",
+   "en": "Although most audiometric configurations for SNHL are down sloping, notched, or flat, an exception to this typical association is Ménière’s disease, which can be rising or flat [18].",
+   "vi": "Dù phần lớn cấu hình thính lực đồ của SNHL là dốc xuống, có khuyết hay nằm ngang, một ngoại lệ với liên hệ điển hình này là bệnh Ménière, có thể đi lên hoặc nằm ngang [18]."
+  },
+  {
+   "id": "s24",
+   "en": "A rising audiogram configuration, with low frequencies primarily affected, is typically due to conductive hearing losses, but CHL also commonly presents with a flat configuration.",
+   "vi": "Cấu hình đi lên, với tần số thấp bị ảnh hưởng chủ yếu, thường do nghe kém dẫn truyền, nhưng CHL cũng thường biểu hiện với cấu hình nằm ngang."
+  },
+  {
+   "id": "s25",
+   "en": "A cookie bite configuration (U shaped, basin shaped) shows a predominantly mid-frequency hearing loss and is most commonly secondary to a genetic hearing loss.",
+   "vi": "Cấu hình hình lòng chảo (chữ U, dạng chậu) cho thấy nghe kém chủ yếu ở tần số trung bình và thường gặp nhất là thứ phát sau nghe kém do di truyền."
+  },
+  {
+   "id": "s26",
+   "en": "<b>Fig. 12.2</b> Audiogram configurations.",
+   "vi": "<b>Hình 12.2</b> Các cấu hình thính lực đồ."
+  },
+  {
+   "id": "s27",
+   "en": "(<b>a</b>) Sloping, (<b>b</b>) notched, (<b>c</b>) falling, (<b>d</b>) flat, (<b>e</b>) rising, (<b>f</b>) cookie bite",
+   "vi": "(<b>a</b>) Dốc thoải, (<b>b</b>) có khuyết, (<b>c</b>) dốc đứng, (<b>d</b>) nằm ngang, (<b>e</b>) đi lên, (<b>f</b>) hình lòng chảo"
+  },
+  {
+   "id": "s28",
+   "en": "The clinician must remember that pure-tone audiometry is one part of a test battery and should not be used as the sole test to diagnose hearing loss, as there are common pitfalls.",
+   "vi": "Bác sĩ lâm sàng phải nhớ rằng đo thính lực đơn âm chỉ là một phần của bộ thăm dò và không nên dùng làm thăm dò duy nhất để chẩn đoán nghe kém, vì có những cạm bẫy thường gặp."
+  },
+  {
+   "id": "s29",
+   "en": "For example, if tones are presented at high intensity levels, they may evoke vibrotactile sensations.",
+   "vi": "Ví dụ, nếu âm được phát ở mức cường độ cao, chúng có thể gây cảm giác rung xúc giác."
+  },
+  {
+   "id": "s30",
+   "en": "Consequently, if the tester cannot discern between hearing and feeling, patients with severe hearing loss may seem to respond to lower dB stimuli.",
+   "vi": "Do đó, nếu người đo không phân biệt được giữa nghe thấy và cảm thấy, người bệnh nghe kém nặng có thể như thể đáp ứng với kích thích ở mức dB thấp hơn."
+  },
+  {
+   "id": "s31",
+   "en": "Furthermore, BC greater than approximately 50–60 dB HL in the lower frequencies and 70–75 dB HL in the higher frequencies cannot be accurately measured.",
+   "vi": "Hơn nữa, BC lớn hơn khoảng 50–60 dB HL ở tần số thấp và 70–75 dB HL ở tần số cao không đo chính xác được."
+  },
+  {
+   "id": "s32",
+   "en": "Thus, patients with severe losses may have real, but unmeasurable, air-bone gaps, and the clinician must not automatically assume that a profound hearing loss is exclusively sensorineural.",
+   "vi": "Vì vậy, người bệnh nghe kém nặng có thể có khoảng cách khí – xương thật nhưng không đo được, và bác sĩ lâm sàng không được mặc nhiên cho rằng nghe kém sâu luôn là nghe kém tiếp nhận đơn thuần."
+  },
+  {
+   "id": "s33",
+   "en": "There is also test-retest variability with a standard deviation of ±5 dB [19].",
+   "vi": "Cũng có dao động giữa các lần đo với độ lệch chuẩn ±5 dB [19]."
+  },
+  {
+   "id": "s34",
+   "en": "Masking",
+   "vi": "Che lấp (masking)"
+  },
+  {
+   "id": "s35",
+   "en": "A signal of significant magnitude presented to the test ear may cross the skull to stimulate the contralateral cochlea resulting in invalid results.",
+   "vi": "Một tín hiệu có cường độ đủ lớn phát vào tai được đo có thể truyền qua hộp sọ kích thích ốc tai đối bên, dẫn tới kết quả không hợp lệ."
+  },
+  {
+   "id": "s36",
+   "en": "This crossover may necessitate that masking is performed if hearing thresholds are different between ears.",
+   "vi": "Hiện tượng truyền chéo này có thể đòi hỏi phải che lấp nếu ngưỡng nghe hai tai khác nhau."
+  },
+  {
+   "id": "s37",
+   "en": "The amount of sound intensity required before crossover occurs is based on interaural attenuation (IAA).",
+   "vi": "Cường độ âm cần thiết để xảy ra truyền chéo dựa trên suy giảm liên tai (interaural attenuation – IAA)."
+  },
+  {
+   "id": "s38",
+   "en": "IAA relates to the energy lost as sound travels from one ear to the other and results in the reduction of sound as it crosses.",
+   "vi": "IAA liên quan đến năng lượng mất đi khi âm truyền từ tai này sang tai kia, làm âm giảm đi khi đi qua."
+  },
+  {
+   "id": "s39",
+   "en": "When unmasked BC and AC signals cross over from the poorer tested ear to the better non-tested ear, it results in a “shadow curve” on the tested side that reflects the better ear’s thresholds plus the amount of interaural attenuation (Fig. 12.3).",
+   "vi": "Khi tín hiệu BC và AC không che lấp truyền chéo từ tai được đo kém hơn sang tai không được đo tốt hơn, sẽ tạo ra “đường bóng” ở bên được đo, phản ánh ngưỡng của tai tốt cộng với mức suy giảm liên tai (Hình 12.3)."
+  },
+  {
+   "id": "s40",
+   "en": "With BC stimulation, IAA can be assumed in clinical circumstances to be essentially 0 dB [20].",
+   "vi": "Với kích thích BC, trên lâm sàng có thể coi IAA gần như bằng 0 dB [20]."
+  },
+  {
+   "id": "s41",
+   "en": "Thus, masking should be used routinely with BC testing when threshold levels between ears are asymmetric and there is an air-bone gap in the test ear.",
+   "vi": "Do đó, nên che lấp thường quy khi đo BC nếu ngưỡng hai tai không đối xứng và tai được đo có khoảng cách khí – xương."
+  },
+  {
+   "id": "s42",
+   "en": "With air conduction stimulation, IAA is larger and varies depending on the type of equipment used and frequency of test signal.",
+   "vi": "Với kích thích đường khí, IAA lớn hơn và thay đổi tùy loại thiết bị và tần số tín hiệu."
+  },
+  {
+   "id": "s43",
+   "en": "Masking is the process by which the detection threshold of a sound is increased by the presence of another “masking” sound.",
+   "vi": "Che lấp là quá trình làm tăng ngưỡng phát hiện của một âm nhờ sự hiện diện của một âm “che lấp” khác."
+  },
+  {
+   "id": "s44",
+   "en": "Masking is useful because it shifts the sensitivity of the cochlea of the non-test ear.",
+   "vi": "Che lấp hữu ích vì nó làm thay đổi độ nhạy của ốc tai ở tai không được đo."
+  },
+  {
+   "id": "s45",
+   "en": "Speech Audiometry",
+   "vi": "Đo thính lực lời"
+  },
+  {
+   "id": "s46",
+   "en": "Speech audiometry can be used to corroborate pure-tone thresholds, measure thresholds for speech, quantify ability to understand speech, and further assist in differential diagnosis.",
+   "vi": "Đo thính lực lời có thể dùng để củng cố ngưỡng đơn âm, đo ngưỡng với lời nói, định lượng khả năng hiểu lời nói và hỗ trợ thêm cho chẩn đoán phân biệt."
+  },
+  {
+   "id": "s47",
+   "en": "Speech detection threshold (SDT) is the softest level at which speech is sensed 50% of the time, whereas speech recognition threshold (SRT) is the level at which one can reliably repeat 50% of the spondee words presented.",
+   "vi": "Ngưỡng phát hiện lời (speech detection threshold – SDT) là mức nhỏ nhất mà lời nói được cảm nhận 50% số lần, còn ngưỡng nhận biết lời (speech recognition threshold – SRT) là mức mà người bệnh nhắc lại đúng 50% số từ spondee được phát."
+  },
+  {
+   "id": "s48",
+   "en": "The main purpose of obtaining a SRT is for comparison with the pure-tone average (PTA), which is the average of 500, 1000, 2000 Hz thresholds and should also include 3000 Hz, as required by most hearing outcome reporting guidelines [21].",
+   "vi": "Mục đích chính của việc đo SRT là để so sánh với ngưỡng nghe đơn âm trung bình (pure-tone average – PTA), là trung bình ngưỡng ở 500, 1000, 2000 Hz và cũng nên gồm 3000 Hz theo yêu cầu của hầu hết các hướng dẫn báo cáo kết quả nghe [21]."
+  },
+  {
+   "id": "s49",
+   "en": "PTA and SRT should differ by no more than ±6 dB.",
+   "vi": "PTA và SRT không nên chênh nhau quá ±6 dB."
+  },
+  {
+   "id": "s50",
+   "en": "Differences of 10 dB or more should raise suspicion of pseudohypacusis or inaccurate PTA results but can be seen when hearing loss differs drastically at various frequencies.",
+   "vi": "Chênh lệch từ 10 dB trở lên cần làm nghi ngờ giả nghe kém hoặc kết quả PTA không chính xác, nhưng cũng có thể gặp khi mức nghe kém khác nhau nhiều ở các tần số khác nhau."
+  },
+  {
+   "id": "s51",
+   "en": "<b>Fig. 12.3</b> Unmasked audiogram showing a shadow curve in a patient with left conductive hearing loss.",
+   "vi": "<b>Hình 12.3</b> Thính lực đồ không che lấp cho thấy đường bóng ở người bệnh nghe kém dẫn truyền tai trái."
+  },
+  {
+   "id": "s52",
+   "en": "The left bone conduction thresholds approximate the right because interaural attenuation is roughly zero.",
+   "vi": "Ngưỡng đường xương tai trái xấp xỉ tai phải vì suy giảm liên tai gần như bằng không."
+  },
+  {
+   "id": "s53",
+   "en": "The right air conduction thresholds approximate the right thresholds plus the interaural attenuation amount (roughly 40 dB here) Intensity Level in dB",
+   "vi": "Ngưỡng đường khí bên phải xấp xỉ ngưỡng bên phải cộng với mức suy giảm liên tai (ở đây khoảng 40 dB) Mức cường độ (dB)"
+  },
+  {
+   "id": "s54",
+   "en": "Most listening is actually done at suprathreshold levels.",
+   "vi": "Trên thực tế, phần lớn việc nghe diễn ra ở mức trên ngưỡng."
+  },
+  {
+   "id": "s55",
+   "en": "Word recognition score (WRS) quantitatively measures the ability to understand a list of phonetically balanced, single-syllable words presented at some suprathreshold level.",
+   "vi": "Điểm nhận biết từ (word recognition score – WRS) định lượng khả năng hiểu một danh sách từ đơn âm tiết cân bằng ngữ âm được phát ở một mức trên ngưỡng nào đó."
+  },
+  {
+   "id": "s56",
+   "en": "WRS is expressed as a percentage of correct identification of presented words, with 90% being accepted as normal.",
+   "vi": "WRS được biểu thị bằng tỉ lệ phần trăm từ được nhận biết đúng, với mức 90% được coi là bình thường."
+  },
+  {
+   "id": "s57",
+   "en": "WRS can be presented as a performance-intensity (PI) function (Fig. 12.4).",
+   "vi": "WRS có thể được biểu diễn dưới dạng hàm hiệu năng – cường độ (performance-intensity – PI) (Hình 12.4)."
+  },
+  {
+   "id": "s58",
+   "en": "A maximum WRS (WRSmax) is normally reached at approximately 30–40 dB SL and then remains persistent with increasing intensities [22].",
+   "vi": "WRS tối đa (WRSmax) thường đạt được ở khoảng 30–40 dB SL rồi giữ nguyên khi tăng cường độ [22]."
+  },
+  {
+   "id": "s59",
+   "en": "For CHL, WRSmax will usually be normal (just achieved at higher presentation levels), and the PI function pattern will be similar to normal hearing but shifted right.",
+   "vi": "Với CHL, WRSmax thường bình thường (chỉ đạt được ở mức phát cao hơn), và dạng hàm PI tương tự người nghe bình thường nhưng dịch sang phải."
+  },
+  {
+   "id": "s60",
+   "en": "For cochlear SNHL, the WRSmax can be 100%, but is often decreased, and will be predictable based on the degree of hearing loss [23, 24].",
+   "vi": "Với SNHL tại ốc tai, WRSmax có thể đạt 100% nhưng thường giảm, và có thể dự đoán được dựa trên mức độ nghe kém [23, 24]."
+  },
+  {
+   "id": "s61",
+   "en": "The PI function of a cochlear SNHL will usually show a “plateau effect” at a WRSmax less than 100% with no significant improvement in the score despite rising intensity.",
+   "vi": "Hàm PI của SNHL tại ốc tai thường cho thấy “hiệu ứng bình nguyên” ở WRSmax dưới 100%, với điểm số không cải thiện đáng kể dù cường độ tăng."
+  },
+  {
+   "id": "s62",
+   "en": "With retrocochlear SNHL, the WRS is frequently worse than predicted, and the PI function often shows a WRSmax of <100% with a significant decline (rollover) in percent correct scores at presentation levels above PB max.",
+   "vi": "Với SNHL sau ốc tai, WRS thường xấu hơn dự đoán, và hàm PI thường cho thấy WRSmax <100% kèm giảm rõ rệt (rollover) điểm số đúng ở các mức phát cao hơn PB max."
+  },
+  {
+   "id": "s63",
+   "en": "To define significant decline, the rollover index (RI) can be calculated using (WRSmax—WRSmin)/WRSmax and compared to norms [25, 26].",
+   "vi": "Để xác định mức giảm có ý nghĩa, có thể tính chỉ số rollover (RI) bằng công thức (WRSmax − WRSmin)/WRSmax rồi so với giá trị chuẩn [25, 26]."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "audiogram",
+   "term": "audiogram",
+   "pos": "noun",
+   "ipa": "/ˈɔːdioʊɡræm/",
+   "meaning_vi": "thính lực đồ",
+   "category": "investigation",
+   "level": 1,
+   "definition_vi": "Biểu đồ ngưỡng nghe theo tần số.",
+   "morphology": [
+    {
+     "part": "audio-",
+     "type": "root",
+     "meaning_vi": "nghe"
+    },
+    {
+     "part": "-gram",
+     "type": "suffix",
+     "meaning_vi": "bản ghi"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "Audiograms",
+     "vi_surface": "Thính lực đồ"
+    },
+    {
+     "sentence_id": "s2",
+     "surface": "audiogram",
+     "vi_surface": "Thính lực đồ"
+    },
+    {
+     "sentence_id": "s7",
+     "surface": "audiogram",
+     "vi_surface": "thính lực đồ"
+    }
+   ]
+  },
+  {
+   "id": "conductive-hearing-loss",
+   "term": "conductive hearing loss",
+   "pos": "noun phrase",
+   "ipa": "/kənˈdʌktɪv ˈhɪrɪŋ lɔːs/",
+   "meaning_vi": "nghe kém dẫn truyền",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "Conductive hearing loss",
+     "vi_surface": "Nghe kém dẫn truyền"
+    },
+    {
+     "sentence_id": "s24",
+     "surface": "conductive hearing losses",
+     "vi_surface": "nghe kém dẫn truyền"
+    },
+    {
+     "sentence_id": "s51",
+     "surface": "conductive hearing loss",
+     "vi_surface": "nghe kém dẫn truyền"
+    }
+   ]
+  },
+  {
+   "id": "sensorineural-hearing-loss",
+   "term": "sensorineural hearing loss",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛnsəriˈnjʊərəl ˈhɪərɪŋ lɒs/",
+   "meaning_vi": "nghe kém tiếp nhận",
+   "category": "disease",
+   "level": 1,
+   "definition_vi": "Nghe kém do tổn thương ốc tai hoặc dây thần kinh thính giác.",
+   "abbreviation": "SNHL",
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "Sensorineural hearing loss",
+     "vi_surface": "Nghe kém tiếp nhận"
+    }
+   ]
+  },
+  {
+   "id": "stiffness",
+   "term": "stiffness",
+   "pos": "noun",
+   "ipa": "/ˈstɪfnəs/",
+   "meaning_vi": "độ cứng",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Tính chống biến dạng; chi phối đáp ứng ở tần số thấp.",
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "stiffness",
+     "vi_surface": "độ cứng"
+    }
+   ]
+  },
+  {
+   "id": "otosclerosis",
+   "term": "otosclerosis",
+   "pos": "noun",
+   "ipa": "/ˌoʊtoʊskləˈroʊsɪs/",
+   "meaning_vi": "xốp xơ tai",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Bệnh loạn sản xương bao tai, thường gây cố định xương bàn đạp.",
+   "morphology": [
+    {
+     "part": "ot(o)-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "scler-",
+     "type": "root",
+     "meaning_vi": "cứng"
+    },
+    {
+     "part": "-osis",
+     "type": "suffix",
+     "meaning_vi": "tình trạng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "otosclerosis",
+     "vi_surface": "xốp xơ tai"
+    }
+   ]
+  },
+  {
+   "id": "meniere-s-disease",
+   "term": "Ménière's disease",
+   "pos": "noun phrase",
+   "ipa": "/meɪnˈjɛərz dɪˈziːz/",
+   "meaning_vi": "bệnh Ménière",
+   "category": "disease",
+   "level": 1,
+   "definition_vi": "Bệnh tai trong với cơn chóng mặt, nghe kém dao động, ù tai và đầy tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "Ménière’s disease",
+     "vi_surface": "bệnh Ménière"
+    },
+    {
+     "sentence_id": "s23",
+     "surface": "Ménière’s disease",
+     "vi_surface": "bệnh Ménière"
+    }
+   ]
+  },
+  {
+   "id": "congenital",
+   "term": "congenital",
+   "pos": "adjective",
+   "ipa": "/kənˈdʒɛnɪtəl/",
+   "meaning_vi": "bẩm sinh",
+   "category": "academic",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "con-",
+     "type": "prefix",
+     "meaning_vi": "cùng"
+    },
+    {
+     "part": "genit-",
+     "type": "root",
+     "meaning_vi": "sinh ra"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "congenital",
+     "vi_surface": "bẩm sinh"
+    }
+   ]
+  },
+  {
+   "id": "vestibular-schwannoma",
+   "term": "vestibular schwannoma",
+   "pos": "noun phrase",
+   "ipa": "/vɛˈstɪbjələr ʃwɑːˈnoʊmə/",
+   "meaning_vi": "u bao sợi thần kinh tiền đình",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "schwann",
+     "type": "root",
+     "meaning_vi": "tế bào Schwann"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "vestibular schwannomas",
+     "vi_surface": "u bao sợi thần kinh tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "masking",
+   "term": "masking",
+   "pos": "noun",
+   "ipa": "/ˈmæskɪŋ/",
+   "meaning_vi": "che lấp",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Âm này làm khó nghe âm khác.",
+   "occurrences": [
+    {
+     "sentence_id": "s34",
+     "surface": "Masking",
+     "vi_surface": "Che lấp"
+    },
+    {
+     "sentence_id": "s36",
+     "surface": "masking",
+     "vi_surface": "che lấp"
+    },
+    {
+     "sentence_id": "s41",
+     "surface": "masking",
+     "vi_surface": "che lấp"
+    }
+   ]
+  },
+  {
+   "id": "cochlea",
+   "term": "cochlea",
+   "pos": "noun",
+   "ipa": "/ˈkoʊkliə/",
+   "meaning_vi": "ốc tai",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần tai trong hình xoắn ốc, chứa cơ quan thính giác.",
+   "occurrences": [
+    {
+     "sentence_id": "s35",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    },
+    {
+     "sentence_id": "s44",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "interaural-attenuation",
+   "term": "interaural attenuation",
+   "pos": "noun phrase",
+   "ipa": "/ˌɪntərˈɔːrəl əˌtɛnjuˈeɪʃən/",
+   "meaning_vi": "suy giảm liên tai",
+   "category": "investigation",
+   "level": 3,
+   "definition_vi": "Mức âm giảm khi truyền từ tai này sang tai kia qua hộp sọ.",
+   "occurrences": [
+    {
+     "sentence_id": "s37",
+     "surface": "interaural attenuation",
+     "vi_surface": "suy giảm liên tai"
+    },
+    {
+     "sentence_id": "s39",
+     "surface": "interaural attenuation",
+     "vi_surface": "suy giảm liên tai"
+    },
+    {
+     "sentence_id": "s52",
+     "surface": "interaural attenuation",
+     "vi_surface": "suy giảm liên tai"
+    }
+   ]
+  },
+  {
+   "id": "speech-recognition-threshold",
+   "term": "speech recognition threshold",
+   "pos": "noun phrase",
+   "ipa": "/spiːtʃ ˌrɛkəɡˈnɪʃən ˈθrɛʃhoʊld/",
+   "meaning_vi": "ngưỡng nhận biết lời",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Mức âm thấp nhất nhận đúng 50% từ hai âm tiết.",
+   "abbreviation": "SRT",
+   "occurrences": [
+    {
+     "sentence_id": "s47",
+     "surface": "speech recognition threshold",
+     "vi_surface": "ngưỡng nhận biết lời"
+    }
+   ]
+  },
+  {
+   "id": "pure-tone-average",
+   "term": "pure-tone average",
+   "pos": "noun phrase",
+   "ipa": "/pjʊər toʊn ˈævərɪdʒ/",
+   "meaning_vi": "ngưỡng nghe đơn âm trung bình",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Trung bình ngưỡng nghe ở các tần số lời nói.",
+   "abbreviation": "PTA",
+   "occurrences": [
+    {
+     "sentence_id": "s48",
+     "surface": "pure-tone average",
+     "vi_surface": "ngưỡng nghe đơn âm trung bình"
+    }
+   ]
+  },
+  {
+   "id": "pseudohypacusis",
+   "term": "pseudohypacusis",
+   "pos": "noun",
+   "ipa": "/ˌsjuːdoʊˌhaɪpəˈkjuːsɪs/",
+   "meaning_vi": "giả nghe kém",
+   "category": "disease",
+   "level": 3,
+   "definition_vi": "Ngưỡng nghe đo được kém hơn thực tế.",
+   "morphology": [
+    {
+     "part": "pseudo-",
+     "type": "prefix",
+     "meaning_vi": "giả"
+    },
+    {
+     "part": "hyp-",
+     "type": "prefix",
+     "meaning_vi": "giảm"
+    },
+    {
+     "part": "acus-",
+     "type": "root",
+     "meaning_vi": "nghe"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s50",
+     "surface": "pseudohypacusis",
+     "vi_surface": "giả nghe kém"
+    }
+   ]
+  },
+  {
+   "id": "word-recognition-score",
+   "term": "word recognition score",
+   "pos": "noun phrase",
+   "ipa": "/wɜːrd ˌrɛkəɡˈnɪʃən skɔːr/",
+   "meaning_vi": "điểm nhận biết từ",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Tỉ lệ từ đơn âm tiết lặp lại đúng.",
+   "abbreviation": "WRS",
+   "occurrences": [
+    {
+     "sentence_id": "s55",
+     "surface": "Word recognition score",
+     "vi_surface": "Điểm nhận biết từ"
+    }
+   ]
+  },
+  {
+   "id": "retrocochlear",
+   "term": "retrocochlear",
+   "pos": "adjective",
+   "ipa": "/ˌrɛtroʊˈkɒkliər/",
+   "meaning_vi": "sau ốc tai",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Thuộc dây VIII hoặc đường thính giác trung ương.",
+   "morphology": [
+    {
+     "part": "retro-",
+     "type": "prefix",
+     "meaning_vi": "sau"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s62",
+     "surface": "retrocochlear",
+     "vi_surface": "sau ốc tai"
+    }
+   ]
+  }
+ ]
+}

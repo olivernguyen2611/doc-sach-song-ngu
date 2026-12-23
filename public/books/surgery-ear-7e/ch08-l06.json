@@ -706,6 +706,24 @@
    ]
   },
   {
+   "id": "sensorineural-hearing-loss",
+   "term": "sensorineural hearing loss",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛnsəriˈnjʊərəl ˈhɪərɪŋ lɒs/",
+   "meaning_vi": "nghe kém tiếp nhận",
+   "category": "disease",
+   "level": 1,
+   "definition_vi": "Nghe kém do tổn thương ốc tai hoặc dây thần kinh thính giác.",
+   "abbreviation": "SNHL",
+   "occurrences": [
+    {
+     "sentence_id": "s10",
+     "surface": "sensorineural hearing loss",
+     "vi_surface": "nghe kém tiếp nhận"
+    }
+   ]
+  },
+  {
    "id": "missense",
    "term": "missense",
    "pos": "adjective",
@@ -786,6 +804,23 @@
    ]
   },
   {
+   "id": "merlin",
+   "term": "merlin",
+   "pos": "noun",
+   "ipa": "/ˈmɜːrlɪn/",
+   "meaning_vi": "merlin",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Protein ức chế khối u do gen NF2 mã hóa.",
+   "occurrences": [
+    {
+     "sentence_id": "s38",
+     "surface": "Merlin",
+     "vi_surface": "Merlin"
+    }
+   ]
+  },
+  {
    "id": "tinnitus",
    "term": "tinnitus",
    "pos": "noun",
@@ -854,6 +889,33 @@
      "sentence_id": "s64",
      "surface": "vestibular schwannomas",
      "vi_surface": "u bao sợi thần kinh tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "germline",
+   "term": "germline",
+   "pos": "adjective",
+   "ipa": "/ˈdʒɜːrmlaɪn/",
+   "meaning_vi": "dòng mầm",
+   "category": "academic",
+   "level": 3,
+   "definition_vi": "Biến thể có ở mọi tế bào, truyền được cho con.",
+   "occurrences": [
+    {
+     "sentence_id": "s61",
+     "surface": "germline",
+     "vi_surface": "dòng mầm"
+    },
+    {
+     "sentence_id": "s66",
+     "surface": "germline",
+     "vi_surface": "dòng mầm"
+    },
+    {
+     "sentence_id": "s70",
+     "surface": "germline",
+     "vi_surface": "dòng mầm"
     }
    ]
   },

@@ -1,0 +1,1426 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch15",
+ "lesson_id": "ch15-l03",
+ "title_en": "Arachnoid Granulations",
+ "title_vi": "Hạt màng nhện",
+ "specialty": "ent",
+ "source": {
+  "pages": "212-215"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "212"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s8"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s9"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s10"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s17"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s18",
+    "s19"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "page_marker",
+   "page": "213"
+  },
+  {
+   "id": "b12",
+   "type": "figure",
+   "image": "images/ch15-l03-fig1.webp",
+   "alt_vi": "Hình 15.4 CT xương thái dương tai trái cắt ngang ( a ) cho thấy đoạn xa động mạch cảnh trong đoạn cổ không có vỏ xương c",
+   "caption_sentence_ids": [
+    "s25",
+    "s26",
+    "s27"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "figure",
+   "image": "images/ch15-l03-fig2.webp",
+   "alt_vi": "Hình 15.5 CT xương thái dương trái cắt ngang ( a ) cho thấy xương chũm mờ với hủy vỏ xương chũm (mũi tên trắng nhỏ) và ổ",
+   "caption_sentence_ids": [
+    "s28",
+    "s29",
+    "s30"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "page_marker",
+   "page": "214"
+  },
+  {
+   "id": "b15",
+   "type": "figure",
+   "image": "images/ch15-l03-fig3.webp",
+   "alt_vi": "Hình 15.6 MRI T2W cắt ngang cho thấy áp xe trong nhu mô (mũi tên đen) kèm phù não xung quanh (mũi tên trắng) và phù nề, ",
+   "caption_sentence_ids": [
+    "s31"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38",
+    "s39",
+    "s40"
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "figure",
+   "image": "images/ch15-l03-fig4.webp",
+   "alt_vi": "Hình 15.7 CT xương cắt ngang ( a ) qua xương thái dương phải cho thấy xương chũm phải thu nhỏ kèm dấu hiệu tái cấu trúc ",
+   "caption_sentence_ids": [
+    "s41",
+    "s42",
+    "s43"
+   ]
+  },
+  {
+   "id": "b18",
+   "type": "page_marker",
+   "page": "215"
+  },
+  {
+   "id": "b19",
+   "type": "figure",
+   "image": "images/ch15-l03-fig5.webp",
+   "alt_vi": "Hình 15.8 CT xương thái dương phải cắt ngang cho thấy khối mô mềm lấp đầy tai giữa. Đã có hủy toàn bộ chuỗi xương con và",
+   "caption_sentence_ids": [
+    "s44",
+    "s45",
+    "s46"
+   ]
+  },
+  {
+   "id": "b20",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s47",
+    "s48",
+    "s49",
+    "s50"
+   ]
+  },
+  {
+   "id": "b21",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s51"
+   ]
+  },
+  {
+   "id": "b22",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s52",
+    "s53",
+    "s54",
+    "s55"
+   ]
+  },
+  {
+   "id": "b23",
+   "type": "figure",
+   "image": "images/ch15-l03-fig6.webp",
+   "alt_vi": "Hình 15.9 MRI xung khuếch tán (DWI) cắt trán cho thấy tăng tín hiệu rõ (mũi tên trắng), phù hợp với cholesteatoma",
+   "caption_sentence_ids": [
+    "s56"
+   ]
+  },
+  {
+   "id": "b24",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s57",
+    "s58",
+    "s59",
+    "s60",
+    "s61"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Arachnoid Granulations",
+   "vi": "Hạt màng nhện"
+  },
+  {
+   "id": "s2",
+   "en": "Arachnoid granulations are projections of arachnoid membrane (villi) into the dural sinuses that allow for arachnoid space CSF to enter into the venous system.",
+   "vi": "Hạt màng nhện là các nhú của màng nhện (nhung mao) lồi vào xoang màng cứng, cho phép dịch não tủy trong khoang dưới nhện vào hệ tĩnh mạch."
+  },
+  {
+   "id": "s3",
+   "en": "On CT, granulations are typically of CSF density and will appear as a filling defect within a dural sinus.",
+   "vi": "Trên CT, các hạt này thường có tỉ trọng như dịch não tủy và biểu hiện dưới dạng khuyết thuốc trong một xoang màng cứng."
+  },
+  {
+   "id": "s4",
+   "en": "MRI signal characteristics are similar to CSF.",
+   "vi": "Đặc điểm tín hiệu trên MRI cũng giống dịch não tủy."
+  },
+  {
+   "id": "s5",
+   "en": "Occasionally, arachnoid granulations may contact the intracranial surface of the middle ear or posterior portion of the temporal bone.",
+   "vi": "Đôi khi hạt màng nhện có thể tiếp xúc với mặt trong sọ của tai giữa hoặc phần sau xương thái dương."
+  },
+  {
+   "id": "s6",
+   "en": "Over time, small pulsations within the granulations can lead to small areas of bony erosion.",
+   "vi": "Theo thời gian, những nhịp đập nhỏ trong hạt có thể gây các ổ hủy xương nhỏ."
+  },
+  {
+   "id": "s7",
+   "en": "Although typically asymptomatic, these can become clinically significant when erosion opens a channel into adjacent air spaces (i.e., the epitympanum or mastoid air cells), which leads to spontaneous CSF otorrhea or serious intracranial complications, including meningitis or brain abscess, if the mastoid or middle ear cavity becomes infected.",
+   "vi": "Tuy thường không có triệu chứng, các hạt này có thể trở nên có ý nghĩa lâm sàng khi sự hủy xương mở ra một đường thông vào các khoang khí kế cận (tức thượng nhĩ hoặc tế bào chũm), dẫn tới chảy dịch não tủy qua tai tự phát hoặc các biến chứng nội sọ nghiêm trọng như viêm màng não hay áp xe não nếu xương chũm hoặc hòm nhĩ bị nhiễm trùng."
+  },
+  {
+   "id": "s8",
+   "en": "Pathologic Conditions",
+   "vi": "Các bệnh lý"
+  },
+  {
+   "id": "s9",
+   "en": "Inflammatory and Infectious",
+   "vi": "Viêm nhiễm"
+  },
+  {
+   "id": "s10",
+   "en": "Acute Otomastoiditis",
+   "vi": "Viêm tai – xương chũm cấp"
+  },
+  {
+   "id": "s11",
+   "en": "Acute otitis media with mastoiditis is a clinical diagnosis.",
+   "vi": "Viêm tai giữa cấp kèm viêm xương chũm là một chẩn đoán lâm sàng."
+  },
+  {
+   "id": "s12",
+   "en": "Initially, otomastoiditis is characterized by nonspecific opacification of the middle ear and mastoid air cells on CT.",
+   "vi": "Ban đầu, viêm tai – xương chũm biểu hiện trên CT bằng mờ không đặc hiệu tai giữa và các tế bào chũm."
+  },
+  {
+   "id": "s13",
+   "en": "If the infection progresses, necrotic changes will lead to trabecular coalescence and abscess formation (Fig. 15.5).",
+   "vi": "Nếu nhiễm trùng tiến triển, các biến đổi hoại tử sẽ dẫn tới tiêu vách xương và tạo áp xe (Hình 15.5 )."
+  },
+  {
+   "id": "s14",
+   "en": "Erosion of the mastoid cortex can lead to subperiosteal abscess.",
+   "vi": "Hủy vỏ xương chũm có thể dẫn tới áp xe dưới màng xương."
+  },
+  {
+   "id": "s15",
+   "en": "If the infection erodes through the tegmen or sigmoid plate, intracranial complications including meningitis, epidural and intraparenchymal abscess (Fig. 15.6), and sigmoid sinus thrombosis can develop.",
+   "vi": "Nếu nhiễm trùng ăn thủng trần hòm nhĩ hoặc lá xương sigma thì có thể xuất hiện các biến chứng nội sọ gồm viêm màng não, áp xe ngoài màng cứng và áp xe trong nhu mô (Hình 15.6 ), cùng huyết khối xoang sigma."
+  },
+  {
+   "id": "s16",
+   "en": "While imaging is not required for the initial diagnosis, whenever an intracranial complication is suspected, MRI with contrast should be performed.",
+   "vi": "Tuy chẩn đoán ban đầu không cần chẩn đoán hình ảnh, nhưng bất cứ khi nào nghi ngờ biến chứng nội sọ thì nên chụp MRI có tiêm thuốc."
+  },
+  {
+   "id": "s17",
+   "en": "Chronic Otomastoiditis",
+   "vi": "Viêm tai – xương chũm mạn"
+  },
+  {
+   "id": "s18",
+   "en": "Chronic otomastoiditis can be divided into two types based on the presence or absence of cholesteatoma.",
+   "vi": "Viêm tai – xương chũm mạn có thể chia thành hai thể dựa trên có hay không có cholesteatoma."
+  },
+  {
+   "id": "s19",
+   "en": "The role of imaging has been debated among those who treat chronic otomastoiditis, with some clinicians advocating for the routine use of CT in all operative cases [1], while others feel that imaging should be reserved for those undergoing surgery in an only hearing ear or in those patients with a suspected complication of chronic otitis media (i.e., lateral canal fistula).",
+   "vi": "Vai trò của chẩn đoán hình ảnh còn được tranh luận giữa những người điều trị viêm tai – xương chũm mạn: một số tác giả ủng hộ dùng CT thường quy cho mọi ca mổ [ 1 ], trong khi số khác cho rằng chỉ nên chụp cho những bệnh nhân mổ trên tai nghe duy nhất hoặc những bệnh nhân nghi có biến chứng của viêm tai giữa mạn (tức rò ống bán khuyên ngang)."
+  },
+  {
+   "id": "s20",
+   "en": "<i>Chronic otomastoiditis without cholesteatoma</i> is usually the result of an infection of a low-virulence organism or of an acute infection with incomplete resolution.",
+   "vi": "<i>Viêm tai – xương chũm mạn không có cholesteatoma</i> thường là hậu quả của nhiễm trùng do vi khuẩn độc lực thấp hoặc của một đợt nhiễm trùng cấp không khỏi hoàn toàn."
+  },
+  {
+   "id": "s21",
+   "en": "Changes associated with chronic infection are best evaluated on CT and may demonstrate thickening of the mastoid trabeculae, inhomogeneous air cell opacification, and, if no perforation is present, opacification of the middle ear.",
+   "vi": "Các biến đổi của nhiễm trùng mạn được đánh giá tốt nhất trên CT và có thể cho thấy dày các vách xương chũm, các tế bào khí mờ không đều, và nếu không có thủng màng nhĩ thì mờ cả tai giữa."
+  },
+  {
+   "id": "s22",
+   "en": "Over time, the involved air cells will be evident on temporal bone CT as a contracted mastoid with concomitant obliteration.",
+   "vi": "Theo thời gian, các tế bào khí bị tổn thương sẽ biểu hiện trên CT xương thái dương bằng hình ảnh xương chũm thu nhỏ kèm xơ bít."
+  },
+  {
+   "id": "s23",
+   "en": "Fluid or soft tissue density may fill the residual air cells, antrum, and middle ear.",
+   "vi": "Dịch hoặc mô mềm có thể lấp đầy các tế bào khí còn lại, sào bào và tai giữa."
+  },
+  {
+   "id": "s24",
+   "en": "Ossicular erosion may be evident.",
+   "vi": "Có thể thấy hủy xương con."
+  },
+  {
+   "id": "s25",
+   "en": "<b>Fig. 15.4</b> Axial left ear temporal bone CT (<b>a</b>) shows a distal cervical ICA with no bony covering along its lateral margin (white arrow).",
+   "vi": "<b>Hình 15.4</b> CT xương thái dương tai trái cắt ngang ( <b>a</b> ) cho thấy đoạn xa động mạch cảnh trong đoạn cổ không có vỏ xương che ở bờ ngoài (mũi tên trắng)."
+  },
+  {
+   "id": "s26",
+   "en": "The artery is protruding into the anteroinferior middle ear cavity.",
+   "vi": "Động mạch lồi vào phần trước dưới hòm nhĩ."
+  },
+  {
+   "id": "s27",
+   "en": "On a coronal bone CT (<b>b</b>), the left ICA extends more laterally into the middle ear and then the cochlea (black arrow)",
+   "vi": "Trên CT xương cắt trán ( <b>b</b> ), động mạch cảnh trong bên trái lan xa hơn ra ngoài vào tai giữa rồi tới ốc tai (mũi tên đen)"
+  },
+  {
+   "id": "s28",
+   "en": "<b>Fig. 15.5</b> Axial left temporal bone CT (<b>a</b>) showing an opacified mastoid with erosion of the mastoid cortex (small white arrow) and a rim enhancing fluid collection (large white arrow).",
+   "vi": "<b>Hình 15.5</b> CT xương thái dương trái cắt ngang ( <b>a</b> ) cho thấy xương chũm mờ với hủy vỏ xương chũm (mũi tên trắng nhỏ) và ổ dịch ngấm thuốc viền (mũi tên trắng lớn)."
+  },
+  {
+   "id": "s29",
+   "en": "In a different patient a soft tissue CT (<b>b</b>) demonstrates a rim-enhancing fluid (black arrow), consistent with a subperiosteal abscess.",
+   "vi": "Ở một bệnh nhân khác, CT mô mềm ( <b>b</b> ) cho thấy ổ dịch ngấm thuốc viền (mũi tên đen), phù hợp với áp xe dưới màng xương."
+  },
+  {
+   "id": "s30",
+   "en": "There is edema of the surrounding soft tissues",
+   "vi": "Có phù nề mô mềm xung quanh"
+  },
+  {
+   "id": "s31",
+   "en": "<b>Fig. 15.6</b> Axial T2W axial MRI demonstrates an intraparenchymal abscess (black arrow) with surrounding brain edema (white arrow) and extensive overlying edema and inflammation in a patient presenting with acute otomastoiditis, seizures, and mental status changes",
+   "vi": "<b>Hình 15.6</b> MRI T2W cắt ngang cho thấy áp xe trong nhu mô (mũi tên đen) kèm phù não xung quanh (mũi tên trắng) và phù nề, viêm lan rộng ở phía trên, trên một bệnh nhân vào viện vì viêm tai – xương chũm cấp, co giật và thay đổi tri giác"
+  },
+  {
+   "id": "s32",
+   "en": "<i>Chronic otomastoiditis with cholesteatoma</i> is characterized by the presence of a cholesteatoma, which is an expansile and erosive lesion usually appearing as a soft tissue mass in the mesotympanum or hypotympanum.",
+   "vi": "<i>Viêm tai – xương chũm mạn có cholesteatoma</i> được đặc trưng bởi sự hiện diện của cholesteatoma, một tổn thương giãn nở và ăn mòn, thường biểu hiện dưới dạng khối mô mềm ở trung nhĩ hoặc hạ nhĩ."
+  },
+  {
+   "id": "s33",
+   "en": "CT demonstrates an expansile soft tissue mass with surrounding erosive bony changes.",
+   "vi": "CT cho thấy khối mô mềm giãn nở kèm các biến đổi hủy xương xung quanh."
+  },
+  {
+   "id": "s34",
+   "en": "Erosion of the lenticular process of the incus and stapes superstructure as well as enlargement of the attic, aditus, and mastoid antrum are common.",
+   "vi": "Hủy ngành xuống xương đe và cấu trúc trên của xương bàn đạp, cùng với giãn rộng thượng nhĩ, sào đạo và sào bào, là hình ảnh thường gặp."
+  },
+  {
+   "id": "s35",
+   "en": "Extension into the mastoid air cells leads to erosion of the bony trabeculae and similar findings of chronic otomastoiditis without cholesteatoma, including mastoid contraction and obliteration (Fig. 15.7).",
+   "vi": "Khi tổn thương lan vào tế bào chũm sẽ gây hủy các vách xương và cho hình ảnh tương tự viêm tai – xương chũm mạn không cholesteatoma, gồm xương chũm thu nhỏ và xơ bít (Hình 15.7 )."
+  },
+  {
+   "id": "s36",
+   "en": "A labyrinthine fistula can result from involvement of the medial wall (Fig. 15.8).",
+   "vi": "Rò mê nhĩ có thể xảy ra khi thành trong bị tổn thương (Hình 15.8 )."
+  },
+  {
+   "id": "s37",
+   "en": "The ampullated limb of the lateral semicircular canal is the most common site of fistula formation.",
+   "vi": "Ngành có bóng phình của ống bán khuyên ngang là vị trí hay tạo đường rò nhất."
+  },
+  {
+   "id": "s38",
+   "en": "Axial and coronal oblique sections through the middle ear will demonstrate thinning or absence of the bone covering the lateral canal and flattening of the medial wall of the epitympanic recess due to erosion of the normal protuberance of the lateral canal.",
+   "vi": "Các lát cắt ngang và cắt trán chếch qua tai giữa sẽ cho thấy lớp xương phủ ống bán khuyên ngang mỏng đi hoặc mất hẳn, và thành trong của ngách thượng nhĩ bị dẹt do hủy chỗ lồi bình thường của ống bán khuyên ngang."
+  },
+  {
+   "id": "s39",
+   "en": "When fluid or inflammatory tissue fills the middle ear, the contour of the cholesteatoma can be obscured, limiting the use of CT.",
+   "vi": "Khi dịch hoặc mô viêm lấp đầy tai giữa thì đường viền của cholesteatoma có thể bị che khuất, làm hạn chế giá trị của CT."
+  },
+  {
+   "id": "s40",
+   "en": "In these patients, MRI may be beneficial if clinical suspicion remains high.",
+   "vi": "Ở những bệnh nhân này, MRI có thể hữu ích nếu nghi ngờ lâm sàng vẫn cao."
+  },
+  {
+   "id": "s41",
+   "en": "<b>Fig. 15.7</b> Axial bone CT (<b>a</b>) through the right temporal bone demonstrating a contracted right mastoid with evidence of bony remodeling and thickening (single white arrow).",
+   "vi": "<b>Hình 15.7</b> CT xương cắt ngang ( <b>a</b> ) qua xương thái dương phải cho thấy xương chũm phải thu nhỏ kèm dấu hiệu tái cấu trúc và dày xương (một mũi tên trắng)."
+  },
+  {
+   "id": "s42",
+   "en": "There is a fluid density extending from the middle ear and into the mastoid with ossicular erosion (black arrow).",
+   "vi": "Có một ổ tỉ trọng dịch đi từ tai giữa vào xương chũm kèm hủy xương con (mũi tên đen)."
+  },
+  {
+   "id": "s43",
+   "en": "In a different patient, an axial CT (<b>b</b>) demonstrates lateral displacement of the left ossicular chain (double white arrow) consistent with epitympanic cholesteatoma",
+   "vi": "Ở một bệnh nhân khác, CT cắt ngang ( <b>b</b> ) cho thấy chuỗi xương con bên trái bị đẩy lệch ra ngoài (hai mũi tên trắng), phù hợp với cholesteatoma thượng nhĩ"
+  },
+  {
+   "id": "s44",
+   "en": "<b>Fig. 15.8</b> Axial right temporal bone CT demonstrates a soft tissue mass filling the middle ear.",
+   "vi": "<b>Hình 15.8</b> CT xương thái dương phải cắt ngang cho thấy khối mô mềm lấp đầy tai giữa."
+  },
+  {
+   "id": "s45",
+   "en": "Erosion of the entire ossicular chain and dehiscence of lateral semicircular canal have occurred (white arrow).",
+   "vi": "Đã có hủy toàn bộ chuỗi xương con và hở ống bán khuyên ngang (mũi tên trắng)."
+  },
+  {
+   "id": "s46",
+   "en": "Diagnosis of cholesteatoma was confirmed, and the patient underwent a canal wall down mastoidectomy",
+   "vi": "Chẩn đoán cholesteatoma đã được xác nhận và bệnh nhân được khoét chũm hạ thành ống tai"
+  },
+  {
+   "id": "s47",
+   "en": "Some clinicians have advocated for routine imaging instead of performing “second-look” procedures for residual or recurrent cholesteatoma [2], especially after canal wall up surgeries.",
+   "vi": "Một số tác giả ủng hộ chụp phim thường quy thay cho mổ “thì hai” để tìm cholesteatoma còn sót hay tái phát [ 2 ], nhất là sau các phẫu thuật giữ thành ống tai."
+  },
+  {
+   "id": "s48",
+   "en": "Until recently, traditional CT and MRI were unreliable to monitor for cholesteatoma given the inability to differentiate between cholesteatoma and the normal mucosal lining.",
+   "vi": "Cho tới gần đây, CT và MRI kinh điển vẫn không đáng tin cậy để theo dõi cholesteatoma vì không phân biệt được cholesteatoma với lớp niêm mạc bình thường."
+  },
+  {
+   "id": "s49",
+   "en": "Improved techniques, including non-echo-planar diffusion-weighted MRI (DWI), are highly sensitive to identify cholesteatoma down to 3 mm in size (Fig. 15.9).",
+   "vi": "Các kỹ thuật cải tiến, trong đó có MRI xung khuếch tán không dùng echo-planar (DWI), rất nhạy trong việc phát hiện cholesteatoma nhỏ tới 3 mm (Hình 15.9 )."
+  },
+  {
+   "id": "s50",
+   "en": "While some cholesteatoma recurrence can be clinically evident, MRI can be particularly useful in the setting of an equivocal exam, such as a case when cartilage tympanoplasty has been previously performed and obscures examination of the middle ear and middle ear structures.",
+   "vi": "Tuy một số trường hợp cholesteatoma tái phát có thể thấy rõ trên lâm sàng, MRI đặc biệt hữu ích khi thăm khám không rõ ràng, chẳng hạn khi bệnh nhân đã được chỉnh hình màng nhĩ bằng sụn khiến khó thăm khám tai giữa và các cấu trúc trong tai giữa."
+  },
+  {
+   "id": "s51",
+   "en": "Skull Base Osteomyelitis",
+   "vi": "Viêm xương nền sọ"
+  },
+  {
+   "id": "s52",
+   "en": "Skull base osteomyelitis, or necrotizing otitis externa, is a rare but often fatal infection of the temporal bone.",
+   "vi": "Viêm xương nền sọ, hay viêm tai ngoài hoại tử, là một nhiễm trùng hiếm gặp nhưng thường gây tử vong của xương thái dương."
+  },
+  {
+   "id": "s53",
+   "en": "The disease most commonly develops in diabetic or immunocompromised patients and is typically caused by <i>Pseudomonas aeruginosa</i>.",
+   "vi": "Bệnh hay gặp nhất ở bệnh nhân đái tháo đường hoặc suy giảm miễn dịch và thường do <i>Pseudomonas aeruginosa</i> ."
+  },
+  {
+   "id": "s54",
+   "en": "The condition leads to severe otalgia and granulation tissue at the bony-cartilaginous junction of the external auditory canal.",
+   "vi": "Bệnh gây đau tai dữ dội và mô hạt ở chỗ nối xương – sụn của ống tai ngoài."
+  },
+  {
+   "id": "s55",
+   "en": "Eventually the infection will break through the floor of the external auditory canal at the bonycartilaginous junction and spread along the floor of the temporal bone to involve the facial nerve at the stylomastoid foramen and lower cranial nerves at the jugular foramen.",
+   "vi": "Về sau nhiễm trùng sẽ ăn thủng sàn ống tai ngoài tại chỗ nối xương – sụn và lan dọc sàn xương thái dương, xâm phạm dây thần kinh mặt ở lỗ trâm chũm và các dây thần kinh sọ thấp ở lỗ tĩnh mạch cảnh."
+  },
+  {
+   "id": "s56",
+   "en": "<b>Fig. 15.9</b> Coronal MRI diffusion-weighted sequence (DWI) demonstrates marked hyperintensity (white arrow), consistent with cholesteatoma",
+   "vi": "<b>Hình 15.9</b> MRI xung khuếch tán (DWI) cắt trán cho thấy tăng tín hiệu rõ (mũi tên trắng), phù hợp với cholesteatoma"
+  },
+  {
+   "id": "s57",
+   "en": "Early in the clinical course, CT and MRI may be normal or show nonspecific deep nasopharyngeal and skull base enhancement (Fig. 15.10).",
+   "vi": "Ở giai đoạn sớm, CT và MRI có thể bình thường hoặc chỉ cho thấy ngấm thuốc không đặc hiệu ở vùng vòm họng sâu và nền sọ (Hình 15.10 )."
+  },
+  {
+   "id": "s58",
+   "en": "If the clinical suspicion for skull base osteomyelitis is high, a technetium-99 m (Tc99m) bone scintigraphy will establish the diagnosis.",
+   "vi": "Nếu nghi ngờ lâm sàng viêm xương nền sọ cao thì xạ hình xương với technetium-99 m (Tc99m) sẽ xác định chẩn đoán."
+  },
+  {
+   "id": "s59",
+   "en": "Enhancement on Tc99m will lag behind clinical resolution of the infection, so serial gallium scintigraphy (Fig. 15.11) or indium-tagged white blood cell scans (Fig. 15.12) are used to follow patient recovery and are obtained until radiographic resolution of the infection.",
+   "vi": "Hình ảnh bắt xạ trên Tc99m thay đổi chậm hơn so với diễn biến khỏi bệnh trên lâm sàng, nên người ta dùng xạ hình gallium lặp lại (Hình 15.11 ) hoặc xạ hình bạch cầu đánh dấu indium (Hình 15.12 ) để theo dõi hồi phục, làm cho tới khi hình ảnh cho thấy nhiễm trùng đã khỏi."
+  },
+  {
+   "id": "s60",
+   "en": "Positron emission tomography (PET) scan with co-registered CT scan has been reported for use in evaluating skull base osteomyelitis.",
+   "vi": "Đã có báo cáo dùng chụp PET kết hợp CT để đánh giá viêm xương nền sọ."
+  },
+  {
+   "id": "s61",
+   "en": "Post-contrasted T1W MRI, while not preferred, is useful to determine the extent of comorbid soft tissue involvement, while pre-contrasted T1W MRI can also be useful in determining if the infection has involved the marrow spaces of the clivus and skull base.",
+   "vi": "MRI T1W sau tiêm thuốc, tuy không phải lựa chọn ưu tiên, vẫn hữu ích để xác định mức độ tổn thương mô mềm kèm theo, trong khi MRI T1W trước tiêm cũng giúp xác định nhiễm trùng đã lan vào khoang tủy của xương dốc nền và nền sọ hay chưa."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "arachnoid-granulation",
+   "term": "arachnoid granulation",
+   "pos": "noun phrase",
+   "ipa": "/əˈræknɔɪd ˌɡrænjʊˈleɪʃən/",
+   "meaning_vi": "hạt màng nhện",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Nhú màng nhện lồi vào xoang tĩnh mạch hoặc xương.",
+   "morphology": [
+    {
+     "part": "arachn-",
+     "type": "root",
+     "meaning_vi": "nhện"
+    },
+    {
+     "part": "-oid",
+     "type": "suffix",
+     "meaning_vi": "giống"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "Arachnoid Granulations",
+     "vi_surface": "Hạt màng nhện"
+    },
+    {
+     "sentence_id": "s2",
+     "surface": "Arachnoid granulations",
+     "vi_surface": "Hạt màng nhện"
+    },
+    {
+     "sentence_id": "s5",
+     "surface": "arachnoid granulations",
+     "vi_surface": "hạt màng nhện"
+    }
+   ]
+  },
+  {
+   "id": "temporal-bone",
+   "term": "temporal bone",
+   "pos": "noun phrase",
+   "ipa": "/ˈtɛmpərəl boʊn/",
+   "meaning_vi": "xương thái dương",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Xương ở hai bên nền sọ, chứa tai giữa và tai trong.",
+   "morphology": [
+    {
+     "part": "tempor-",
+     "type": "root",
+     "meaning_vi": "thái dương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    },
+    {
+     "sentence_id": "s22",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    },
+    {
+     "sentence_id": "s25",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    }
+   ]
+  },
+  {
+   "id": "mastoid",
+   "term": "mastoid",
+   "pos": "noun",
+   "ipa": "/ˈmæstɔɪd/",
+   "meaning_vi": "xương chũm",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần xương thái dương sau tai, chứa các tế bào khí.",
+   "morphology": [
+    {
+     "part": "mast-",
+     "type": "root",
+     "meaning_vi": "vú"
+    },
+    {
+     "part": "-oid",
+     "type": "suffix",
+     "meaning_vi": "giống như"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "mastoid",
+     "vi_surface": "xương chũm"
+    },
+    {
+     "sentence_id": "s12",
+     "surface": "mastoid",
+     "vi_surface": "xương chũm"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "mastoid",
+     "vi_surface": "xương chũm"
+    }
+   ]
+  },
+  {
+   "id": "meningitis",
+   "term": "meningitis",
+   "pos": "noun",
+   "ipa": "/ˌmɛnɪnˈdʒaɪtɪs/",
+   "meaning_vi": "viêm màng não",
+   "category": "disease",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "mening-",
+     "type": "root",
+     "meaning_vi": "màng não"
+    },
+    {
+     "part": "-itis",
+     "type": "suffix",
+     "meaning_vi": "viêm"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "meningitis",
+     "vi_surface": "viêm màng não"
+    },
+    {
+     "sentence_id": "s15",
+     "surface": "meningitis",
+     "vi_surface": "viêm màng não"
+    }
+   ]
+  },
+  {
+   "id": "brain-abscess",
+   "term": "brain abscess",
+   "pos": "noun phrase",
+   "ipa": "/breɪn ˈæbsɛs/",
+   "meaning_vi": "áp xe não",
+   "category": "disease",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "brain abscess",
+     "vi_surface": "áp xe não"
+    }
+   ]
+  },
+  {
+   "id": "otorrhea",
+   "term": "otorrhea",
+   "pos": "noun",
+   "ipa": "/ˌoʊtəˈriːə/",
+   "meaning_vi": "chảy mủ tai",
+   "category": "symptom",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "ot(o)-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-rrhea",
+     "type": "suffix",
+     "meaning_vi": "chảy"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "otorrhea"
+    }
+   ]
+  },
+  {
+   "id": "epitympanum",
+   "term": "epitympanum",
+   "pos": "noun",
+   "ipa": "/ˌɛpɪˈtɪmpənəm/",
+   "meaning_vi": "thượng nhĩ",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "epi-",
+     "type": "prefix",
+     "meaning_vi": "trên"
+    },
+    {
+     "part": "tympan-",
+     "type": "root",
+     "meaning_vi": "hòm nhĩ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "epitympanum",
+     "vi_surface": "thượng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "mastoiditis",
+   "term": "mastoiditis",
+   "pos": "noun",
+   "ipa": "/ˌmæstɔɪˈdaɪtɪs/",
+   "meaning_vi": "viêm xương chũm",
+   "category": "disease",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "mastoid",
+     "type": "root",
+     "meaning_vi": "xương chũm"
+    },
+    {
+     "part": "-itis",
+     "type": "suffix",
+     "meaning_vi": "viêm"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s11",
+     "surface": "mastoiditis",
+     "vi_surface": "viêm xương chũm"
+    }
+   ]
+  },
+  {
+   "id": "abscess",
+   "term": "abscess",
+   "pos": "noun",
+   "ipa": "/ˈæbsɛs/",
+   "meaning_vi": "áp xe",
+   "category": "disease",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "abscess",
+     "vi_surface": "áp xe"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "abscess",
+     "vi_surface": "áp xe"
+    },
+    {
+     "sentence_id": "s15",
+     "surface": "abscess",
+     "vi_surface": "áp xe"
+    }
+   ]
+  },
+  {
+   "id": "sinus-thrombosis",
+   "term": "sinus thrombosis",
+   "pos": "noun phrase",
+   "ipa": "/ˈsaɪnəs θrɑːmˈboʊsɪs/",
+   "meaning_vi": "huyết khối xoang",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "thromb-",
+     "type": "root",
+     "meaning_vi": "cục máu đông"
+    },
+    {
+     "part": "-osis",
+     "type": "suffix",
+     "meaning_vi": "tình trạng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s15",
+     "surface": "sinus thrombosis",
+     "vi_surface": "huyết khối xoang"
+    }
+   ]
+  },
+  {
+   "id": "tegmen",
+   "term": "tegmen",
+   "pos": "noun",
+   "ipa": "/ˈtɛɡmən/",
+   "meaning_vi": "trần",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Lá xương mỏng ngăn tai giữa/chũm với hố sọ giữa.",
+   "occurrences": [
+    {
+     "sentence_id": "s15",
+     "surface": "tegmen",
+     "vi_surface": "trần"
+    }
+   ]
+  },
+  {
+   "id": "cholesteatoma",
+   "term": "cholesteatoma",
+   "pos": "noun",
+   "ipa": "/koʊˌlɛstiəˈtoʊmə/",
+   "meaning_vi": "cholesteatoma",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Khối biểu mô sừng hóa phát triển trong tai giữa, phá hủy xương.",
+   "morphology": [
+    {
+     "part": "chole-",
+     "type": "root",
+     "meaning_vi": "mật"
+    },
+    {
+     "part": "steat-",
+     "type": "root",
+     "meaning_vi": "mỡ"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s18",
+     "surface": "cholesteatoma",
+     "vi_surface": "cholesteatoma"
+    },
+    {
+     "sentence_id": "s20",
+     "surface": "cholesteatoma",
+     "vi_surface": "cholesteatoma"
+    },
+    {
+     "sentence_id": "s32",
+     "surface": "cholesteatoma",
+     "vi_surface": "cholesteatoma"
+    }
+   ]
+  },
+  {
+   "id": "chronic-otitis-media",
+   "term": "chronic otitis media",
+   "pos": "noun phrase",
+   "ipa": "/ˈkrɑːnɪk oʊˈtaɪtɪs ˈmiːdiə/",
+   "meaning_vi": "viêm tai giữa mạn tính",
+   "category": "disease",
+   "level": 1,
+   "abbreviation": "COM",
+   "morphology": [
+    {
+     "part": "ot-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-itis",
+     "type": "suffix",
+     "meaning_vi": "viêm"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s19",
+     "surface": "chronic otitis media"
+    }
+   ]
+  },
+  {
+   "id": "perforation",
+   "term": "perforation",
+   "pos": "noun",
+   "ipa": "/ˌpɜːrfəˈreɪʃən/",
+   "meaning_vi": "lỗ thủng",
+   "category": "sign",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "per-",
+     "type": "prefix",
+     "meaning_vi": "xuyên qua"
+    },
+    {
+     "part": "for-",
+     "type": "root",
+     "meaning_vi": "khoan"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s21",
+     "surface": "perforation",
+     "vi_surface": "thủng"
+    }
+   ]
+  },
+  {
+   "id": "cochlea",
+   "term": "cochlea",
+   "pos": "noun",
+   "ipa": "/ˈkoʊkliə/",
+   "meaning_vi": "ốc tai",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần tai trong hình xoắn ốc, chứa cơ quan thính giác.",
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "mesotympanum",
+   "term": "mesotympanum",
+   "pos": "noun",
+   "ipa": "/ˌmɛzoʊˈtɪmpənəm/",
+   "meaning_vi": "trung nhĩ",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Phần hòm nhĩ nằm ngang mức màng nhĩ.",
+   "morphology": [
+    {
+     "part": "meso-",
+     "type": "prefix",
+     "meaning_vi": "giữa"
+    },
+    {
+     "part": "tympan-",
+     "type": "root",
+     "meaning_vi": "nhĩ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s32",
+     "surface": "mesotympanum",
+     "vi_surface": "trung nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "hypotympanum",
+   "term": "hypotympanum",
+   "pos": "noun",
+   "ipa": "/ˌhaɪpoʊˈtɪmpənəm/",
+   "meaning_vi": "hạ nhĩ",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Phần hòm nhĩ nằm dưới mức màng nhĩ.",
+   "morphology": [
+    {
+     "part": "hypo-",
+     "type": "prefix",
+     "meaning_vi": "dưới"
+    },
+    {
+     "part": "tympan-",
+     "type": "root",
+     "meaning_vi": "nhĩ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s32",
+     "surface": "hypotympanum",
+     "vi_surface": "hạ nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "stapes",
+   "term": "stapes",
+   "pos": "noun",
+   "ipa": "/ˈsteɪpiːz/",
+   "meaning_vi": "xương bàn đạp",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s34",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    }
+   ]
+  },
+  {
+   "id": "incus",
+   "term": "incus",
+   "pos": "noun",
+   "ipa": "/ˈɪŋkəs/",
+   "meaning_vi": "xương đe",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s34",
+     "surface": "incus",
+     "vi_surface": "xương đe"
+    }
+   ]
+  },
+  {
+   "id": "mastoid-antrum",
+   "term": "mastoid antrum",
+   "pos": "noun phrase",
+   "ipa": "/ˈmæstɔɪd ˈæntrəm/",
+   "meaning_vi": "sào bào chũm",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Tế bào khí lớn nhất của xương chũm, thông với thượng nhĩ.",
+   "occurrences": [
+    {
+     "sentence_id": "s34",
+     "surface": "mastoid antrum",
+     "vi_surface": "sào bào"
+    }
+   ]
+  },
+  {
+   "id": "attic",
+   "term": "attic",
+   "pos": "noun",
+   "ipa": "/ˈætɪk/",
+   "meaning_vi": "thượng nhĩ",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Phần trên của hòm nhĩ, chứa chỏm xương búa và thân xương đe.",
+   "occurrences": [
+    {
+     "sentence_id": "s34",
+     "surface": "attic",
+     "vi_surface": "thượng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "fistula",
+   "term": "fistula",
+   "pos": "noun",
+   "ipa": "/ˈfɪstʃələ/",
+   "meaning_vi": "lỗ rò",
+   "category": "sign",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s19",
+     "surface": "fistula"
+    },
+    {
+     "sentence_id": "s36",
+     "surface": "fistula"
+    },
+    {
+     "sentence_id": "s37",
+     "surface": "fistula",
+     "vi_surface": "đường rò"
+    }
+   ]
+  },
+  {
+   "id": "semicircular-canal",
+   "term": "semicircular canal",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛmiˈsɜːrkjələr kəˈnæl/",
+   "meaning_vi": "ống bán khuyên",
+   "category": "anatomy",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "semi-",
+     "type": "prefix",
+     "meaning_vi": "nửa"
+    },
+    {
+     "part": "circul-",
+     "type": "root",
+     "meaning_vi": "vòng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s37",
+     "surface": "semicircular canal",
+     "vi_surface": "ống bán khuyên"
+    },
+    {
+     "sentence_id": "s45",
+     "surface": "semicircular canal",
+     "vi_surface": "ống bán khuyên"
+    }
+   ]
+  },
+  {
+   "id": "ossicular-chain",
+   "term": "ossicular chain",
+   "pos": "noun phrase",
+   "ipa": "/ɑˈsɪkjələr tʃeɪn/",
+   "meaning_vi": "chuỗi xương con",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s43",
+     "surface": "ossicular chain",
+     "vi_surface": "chuỗi xương con"
+    },
+    {
+     "sentence_id": "s45",
+     "surface": "ossicular chain",
+     "vi_surface": "chuỗi xương con"
+    }
+   ]
+  },
+  {
+   "id": "dehiscence",
+   "term": "dehiscence",
+   "pos": "noun",
+   "ipa": "/dɪˈhɪsəns/",
+   "meaning_vi": "hở (vỏ xương)",
+   "category": "sign",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s45",
+     "surface": "dehiscence"
+    }
+   ]
+  },
+  {
+   "id": "mastoidectomy",
+   "term": "mastoidectomy",
+   "pos": "noun",
+   "ipa": "/ˌmæstɔɪˈdɛktəmi/",
+   "meaning_vi": "khoét chũm",
+   "category": "procedure",
+   "level": 2,
+   "definition_vi": "Phẫu thuật khoan mở các tế bào khí xương chũm.",
+   "morphology": [
+    {
+     "part": "mastoid",
+     "type": "root",
+     "meaning_vi": "xương chũm"
+    },
+    {
+     "part": "-ectomy",
+     "type": "suffix",
+     "meaning_vi": "cắt bỏ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s46",
+     "surface": "mastoidectomy",
+     "vi_surface": "khoét chũm"
+    }
+   ]
+  },
+  {
+   "id": "tympanoplasty",
+   "term": "tympanoplasty",
+   "pos": "noun",
+   "ipa": "/ˈtɪmpənoʊˌplæsti/",
+   "meaning_vi": "chỉnh hình tai giữa",
+   "category": "procedure",
+   "level": 2,
+   "definition_vi": "Phẫu thuật tái tạo màng nhĩ và hệ truyền âm tai giữa.",
+   "morphology": [
+    {
+     "part": "tympan(o)-",
+     "type": "root",
+     "meaning_vi": "màng nhĩ, hòm nhĩ"
+    },
+    {
+     "part": "-plasty",
+     "type": "suffix",
+     "meaning_vi": "tạo hình"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s50",
+     "surface": "tympanoplasty"
+    }
+   ]
+  },
+  {
+   "id": "skull-base",
+   "term": "skull base",
+   "pos": "noun phrase",
+   "ipa": "/skʌl beɪs/",
+   "meaning_vi": "nền sọ",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần đáy hộp sọ, nơi các mạch máu và dây thần kinh đi qua.",
+   "occurrences": [
+    {
+     "sentence_id": "s51",
+     "surface": "Skull Base",
+     "vi_surface": "nền sọ"
+    },
+    {
+     "sentence_id": "s52",
+     "surface": "Skull base",
+     "vi_surface": "nền sọ"
+    },
+    {
+     "sentence_id": "s57",
+     "surface": "skull base",
+     "vi_surface": "nền sọ"
+    }
+   ]
+  },
+  {
+   "id": "necrotizing-otitis-externa",
+   "term": "necrotizing otitis externa",
+   "pos": "noun phrase",
+   "ipa": "/ˈnɛkrətaɪzɪŋ oʊˈtaɪtɪs ɛkˈstɜːrnə/",
+   "meaning_vi": "viêm ống tai ngoài hoại tử",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Nhiễm trùng ống tai lan vào xương nền sọ, hay gặp ở người đái tháo đường.",
+   "morphology": [
+    {
+     "part": "necr-",
+     "type": "root",
+     "meaning_vi": "chết"
+    },
+    {
+     "part": "-itis",
+     "type": "suffix",
+     "meaning_vi": "viêm"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s52",
+     "surface": "necrotizing otitis externa"
+    }
+   ]
+  },
+  {
+   "id": "external-auditory-canal",
+   "term": "external auditory canal",
+   "pos": "noun phrase",
+   "ipa": "/ɪkˈstɜːrnəl ˈɔːdɪtɔːri kəˈnæl/",
+   "meaning_vi": "ống tai ngoài",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "EAC",
+   "occurrences": [
+    {
+     "sentence_id": "s54",
+     "surface": "external auditory canal",
+     "vi_surface": "ống tai ngoài"
+    },
+    {
+     "sentence_id": "s55",
+     "surface": "external auditory canal",
+     "vi_surface": "ống tai ngoài"
+    }
+   ]
+  },
+  {
+   "id": "otalgia",
+   "term": "otalgia",
+   "pos": "noun",
+   "ipa": "/oʊˈtældʒiə/",
+   "meaning_vi": "đau tai",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Cảm giác đau ở tai.",
+   "morphology": [
+    {
+     "part": "ot-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-algia",
+     "type": "suffix",
+     "meaning_vi": "đau"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s54",
+     "surface": "otalgia",
+     "vi_surface": "đau tai"
+    }
+   ]
+  },
+  {
+   "id": "facial-nerve",
+   "term": "facial nerve",
+   "pos": "noun phrase",
+   "ipa": "/ˈfeɪʃəl nɜːrv/",
+   "meaning_vi": "dây thần kinh mặt",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "CN VII",
+   "occurrences": [
+    {
+     "sentence_id": "s55",
+     "surface": "facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    }
+   ]
+  },
+  {
+   "id": "stylomastoid-foramen",
+   "term": "stylomastoid foramen",
+   "pos": "noun phrase",
+   "ipa": "/ˌstaɪloʊˈmæstɔɪd fəˈreɪmən/",
+   "meaning_vi": "lỗ trâm chũm",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s55",
+     "surface": "stylomastoid foramen",
+     "vi_surface": "lỗ trâm chũm"
+    }
+   ]
+  },
+  {
+   "id": "jugular-foramen",
+   "term": "jugular foramen",
+   "pos": "noun phrase",
+   "ipa": "/ˈdʒʌɡjʊlər fəˈreɪmən/",
+   "meaning_vi": "lỗ tĩnh mạch cảnh",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Lỗ ở nền sọ cho tĩnh mạch cảnh trong và dây IX, X, XI đi qua.",
+   "occurrences": [
+    {
+     "sentence_id": "s55",
+     "surface": "jugular foramen",
+     "vi_surface": "lỗ tĩnh mạch cảnh"
+    }
+   ]
+  },
+  {
+   "id": "enhancement",
+   "term": "enhancement",
+   "pos": "noun",
+   "ipa": "/ɪnˈhænsmənt/",
+   "meaning_vi": "ngấm thuốc",
+   "category": "sign",
+   "level": 2,
+   "definition_vi": "Tăng tín hiệu sau tiêm thuốc cản quang.",
+   "occurrences": [
+    {
+     "sentence_id": "s57",
+     "surface": "enhancement",
+     "vi_surface": "ngấm thuốc"
+    },
+    {
+     "sentence_id": "s59",
+     "surface": "Enhancement"
+    }
+   ]
+  }
+ ]
+}

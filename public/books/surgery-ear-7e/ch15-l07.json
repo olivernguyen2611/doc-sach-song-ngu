@@ -1,0 +1,1149 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch15",
+ "lesson_id": "ch15-l07",
+ "title_en": "Lipomas",
+ "title_vi": "U mỡ",
+ "specialty": "ent",
+ "source": {
+  "pages": "224-227"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "224"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "page_marker",
+   "page": "225"
+  },
+  {
+   "id": "b5",
+   "type": "figure",
+   "image": "images/ch15-l07-fig1.webp",
+   "alt_vi": "Hình 15.23 Một u bao sợi thần kinh tiền đình bên trái (mũi tên trắng) ở bệnh nhân đến khám vì nghe kém không đối xứng bê",
+   "caption_sentence_ids": [
+    "s6",
+    "s7",
+    "s8"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "figure",
+   "image": "images/ch15-l07-fig2.webp",
+   "alt_vi": "Hình 15.24 Phổ hình ảnh đối lập của u bao sợi thần kinh tiền đình. MRI T1W sau tiêm cắt trán bên phải ( a ) cho thấy một",
+   "caption_sentence_ids": [
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "page_marker",
+   "page": "226"
+  },
+  {
+   "id": "b8",
+   "type": "figure",
+   "image": "images/ch15-l07-fig3.webp",
+   "alt_vi": "Hình 15.25 Một u màng não góc cầu – tiểu não (CPA) bên phải (mũi tên trắng) ở bệnh nhân đến khám vì nghe kém không đối x",
+   "caption_sentence_ids": [
+    "s14",
+    "s15",
+    "s16"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "figure",
+   "image": "images/ch15-l07-fig4.webp",
+   "alt_vi": "Hình 15.26 Loạt ảnh đối chiếu giữa một nang biểu bì (một mũi tên trắng) và một nang màng nhện (hai mũi tên trắng). MRI T",
+   "caption_sentence_ids": [
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "page_marker",
+   "page": "227"
+  },
+  {
+   "id": "b11",
+   "type": "figure",
+   "image": "images/ch15-l07-fig5.webp",
+   "alt_vi": "Hình 15.27 MRI T1W sau tiêm cắt ngang ( a ) cho thấy một u mỡ góc cầu – tiểu não tăng tín hiệu (mũi tên trắng lớn) tiếp ",
+   "caption_sentence_ids": [
+    "s24",
+    "s25",
+    "s26",
+    "s27"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s28"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s29",
+    "s30",
+    "s31",
+    "s32"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s33"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s39"
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44"
+   ]
+  },
+  {
+   "id": "b18",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s45"
+   ]
+  },
+  {
+   "id": "b19",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s46",
+    "s47",
+    "s48",
+    "s49",
+    "s50",
+    "s51",
+    "s52"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Lipomas",
+   "vi": "U mỡ"
+  },
+  {
+   "id": "s2",
+   "en": "Lipomas occur less frequently in the CPA cistern than epidermoid and arachnoid cysts.",
+   "vi": "U mỡ ít gặp ở bể góc cầu – tiểu não hơn nang biểu bì và nang màng nhện."
+  },
+  {
+   "id": "s3",
+   "en": "Rarely they may be found within the IAC or the membranous labyrinth or vestibule.",
+   "vi": "Hiếm khi u mỡ nằm trong ống tai trong, trong mê nhĩ màng hoặc trong tiền đình."
+  },
+  {
+   "id": "s4",
+   "en": "On MRI these lesions will appear bright on T1W but will lose signal on T2W MRI or fat-suppressed sequences (Fig. 15.27).",
+   "vi": "Trên MRI, các tổn thương này sáng trên T1W nhưng mất tín hiệu trên MRI T2W hoặc trên chuỗi xung xóa mỡ (Hình 15.27 )."
+  },
+  {
+   "id": "s5",
+   "en": "Lipomas will typically surround the neurovascular structures of the IAC.",
+   "vi": "U mỡ thường bao quanh các cấu trúc thần kinh – mạch máu của ống tai trong."
+  },
+  {
+   "id": "s6",
+   "en": "<b>Fig. 15.23</b> A left vestibular schwannoma (white arrow) is seen in a patient who presented with left asymmetric hearing loss and tinnitus.",
+   "vi": "<b>Hình 15.23</b> Một u bao sợi thần kinh tiền đình bên trái (mũi tên trắng) ở bệnh nhân đến khám vì nghe kém không đối xứng bên trái và ù tai."
+  },
+  {
+   "id": "s7",
+   "en": "Axial MRI demonstrates an isointense cerebellopontine angle (CPA) lesion on T1W MRI (<b>a</b>) that is hyperintense on T2W MRI (<b>b</b>) and enhances on T1W C+ MRI (<b>c</b>).",
+   "vi": "MRI cắt ngang cho thấy một tổn thương góc cầu – tiểu não (CPA) đồng tín hiệu trên MRI T1W ( <b>a</b> ), tăng tín hiệu trên MRI T2W ( <b>b</b> ) và ngấm thuốc trên MRI T1W sau tiêm ( <b>c</b> )."
+  },
+  {
+   "id": "s8",
+   "en": "The characteristic “ice cream cone” appearance is seen as a portion of the lesion extends into the internal auditory canal (IAC)",
+   "vi": "Hình ảnh “ốc quế” đặc trưng thấy được khi một phần tổn thương lan vào ống tai trong (IAC)"
+  },
+  {
+   "id": "s9",
+   "en": "<b>Fig. 15.24</b> Contrasting spectrum of vestibular schwannomas.",
+   "vi": "<b>Hình 15.24</b> Phổ hình ảnh đối lập của u bao sợi thần kinh tiền đình."
+  },
+  {
+   "id": "s10",
+   "en": "Right coronal T1W MRI C+ (<b>a</b>) demonstrating an intracochlear vestibular schwannoma following the basal turn of the cochlea (single white arrow).",
+   "vi": "MRI T1W sau tiêm cắt trán bên phải ( <b>a</b> ) cho thấy một u bao sợi thần kinh tiền đình trong ốc tai đi theo vòng đáy của ốc tai (một mũi tên trắng)."
+  },
+  {
+   "id": "s11",
+   "en": "This patient presented with profound sensorineural hearing loss.",
+   "vi": "Bệnh nhân này đến khám vì nghe kém tiếp nhận mức sâu."
+  },
+  {
+   "id": "s12",
+   "en": "In contrast, a left axial T1W C+ MRI (<b>b</b>) demonstrates a large left vestibular schwannoma extending into the CPA with a “fundal cap” (double white arrow).",
+   "vi": "Ngược lại, MRI T1W sau tiêm cắt ngang bên trái ( <b>b</b> ) cho thấy một u bao sợi thần kinh tiền đình lớn bên trái lan vào góc cầu – tiểu não kèm “chóp đáy ống tai” (hai mũi tên trắng)."
+  },
+  {
+   "id": "s13",
+   "en": "This patient underwent a retrosigmoid approach for removal of the lesion",
+   "vi": "Bệnh nhân này được mổ lấy u theo đường sau xoang sigma"
+  },
+  {
+   "id": "s14",
+   "en": "<b>Fig. 15.25</b> A right cerebellopontine angle (CPA) meningioma (white arrow) is seen in a patient who presented with right asymmetric hearing loss.",
+   "vi": "<b>Hình 15.25</b> Một u màng não góc cầu – tiểu não (CPA) bên phải (mũi tên trắng) ở bệnh nhân đến khám vì nghe kém không đối xứng bên phải."
+  },
+  {
+   "id": "s15",
+   "en": "Axial MRI demonstrates an isointense cerebellopontine angle (CPA) lesion on T1W MRI (<b>a</b>) that is slightly hyperintense on T2W MRI (<b>b</b>) and enhances on T1W C+ MRI (<b>c</b>).",
+   "vi": "MRI cắt ngang cho thấy một tổn thương góc cầu – tiểu não (CPA) đồng tín hiệu trên MRI T1W ( <b>a</b> ), hơi tăng tín hiệu trên MRI T2W ( <b>b</b> ) và ngấm thuốc trên MRI T1W sau tiêm ( <b>c</b> )."
+  },
+  {
+   "id": "s16",
+   "en": "A small “dural tail” can be seen extending into the internal auditory canal (IAC)",
+   "vi": "Có thể thấy một “đuôi màng cứng” nhỏ lan vào ống tai trong (IAC)"
+  },
+  {
+   "id": "s17",
+   "en": "<b>Fig. 15.26</b> Contrasting image series of an epidermoid cyst (single white arrow) and an arachnoid cyst (double white arrow).",
+   "vi": "<b>Hình 15.26</b> Loạt ảnh đối chiếu giữa một nang biểu bì (một mũi tên trắng) và một nang màng nhện (hai mũi tên trắng)."
+  },
+  {
+   "id": "s18",
+   "en": "Axial T2W MRI (<b>a</b>) shows a high signal lesion within the left CPA cistern (white arrow).",
+   "vi": "MRI T2W cắt ngang ( <b>a</b> ) cho thấy một tổn thương tăng tín hiệu trong bể góc cầu – tiểu não bên trái (mũi tên trắng)."
+  },
+  {
+   "id": "s19",
+   "en": "The lesion does not enhance on axial T1W C+ MRI (<b>b</b>).",
+   "vi": "Tổn thương không ngấm thuốc trên MRI T1W sau tiêm cắt ngang ( <b>b</b> )."
+  },
+  {
+   "id": "s20",
+   "en": "Axial DWI MRI (<b>c</b>) in the same patient demonstrates the characteristic restricted diffusion of the epidermoid cyst in the left CPA cistern.",
+   "vi": "MRI DWI cắt ngang ( <b>c</b> ) ở cùng bệnh nhân cho thấy hình ảnh hạn chế khuếch tán đặc trưng của nang biểu bì trong bể góc cầu – tiểu não bên trái."
+  },
+  {
+   "id": "s21",
+   "en": "Without DWI information, the lesion could have been missed altogether.",
+   "vi": "Nếu không có thông tin từ DWI, tổn thương có thể đã bị bỏ sót hoàn toàn."
+  },
+  {
+   "id": "s22",
+   "en": "In comparison, an arachnoid cyst demonstrates similar patterns to an epidermoid cyst, high signal intensity on T2W MRI (<b>d</b>), and non-enhancement on T1W C+ (<b>e</b>); however, axial DWI MRI (<b>f</b>) (in the same patient) reveals that the arachnoid cyst has no associated signal (no restricted diffusion).",
+   "vi": "Để so sánh, một nang màng nhện cho hình ảnh tương tự nang biểu bì, tăng tín hiệu trên MRI T2W ( <b>d</b> ) và không ngấm thuốc trên T1W sau tiêm ( <b>e</b> ); tuy nhiên MRI DWI cắt ngang ( <b>f</b> ) (ở cùng bệnh nhân) cho thấy nang màng nhện không có tín hiệu kèm theo (không hạn chế khuếch tán)."
+  },
+  {
+   "id": "s23",
+   "en": "DWI is the best way to differentiate an arachnoid cyst from an epidermoid cyst",
+   "vi": "DWI là cách tốt nhất để phân biệt nang màng nhện với nang biểu bì"
+  },
+  {
+   "id": "s24",
+   "en": "<b>Fig. 15.27</b> Axial T1W MRI C+ (<b>a</b>) demonstrates a hyperintense CPA lipoma (large white arrow) abutting the lateral pons.",
+   "vi": "<b>Hình 15.27</b> MRI T1W sau tiêm cắt ngang ( <b>a</b> ) cho thấy một u mỡ góc cầu – tiểu não tăng tín hiệu (mũi tên trắng lớn) tiếp giáp mặt ngoài cầu não."
+  },
+  {
+   "id": "s25",
+   "en": "A second (small white arrow) focus of hyperintensity represents a small intravestibular lipoma.",
+   "vi": "Một ổ tăng tín hiệu thứ hai (mũi tên trắng nhỏ) là một u mỡ nhỏ trong tiền đình."
+  },
+  {
+   "id": "s26",
+   "en": "Such intralabyrinthine lipomas are rare and may exist with or without CPA lipoma.",
+   "vi": "U mỡ trong mê nhĩ như vậy rất hiếm và có thể có hoặc không kèm u mỡ góc cầu – tiểu não."
+  },
+  {
+   "id": "s27",
+   "en": "The lesions become isointense to the surrounding tissue with fat suppression (<b>b</b>) confirming the diagnosis of a lipoma",
+   "vi": "Tổn thương trở nên đồng tín hiệu với mô xung quanh khi xóa mỡ ( <b>b</b> ), xác nhận chẩn đoán u mỡ"
+  },
+  {
+   "id": "s28",
+   "en": "Superficial Siderosis",
+   "vi": "Nhiễm sắt bề mặt"
+  },
+  {
+   "id": "s29",
+   "en": "Chronic bleeding into the subarachnoid space can cause superficial siderosis.",
+   "vi": "Chảy máu mạn tính vào khoang dưới nhện có thể gây nhiễm sắt bề mặt."
+  },
+  {
+   "id": "s30",
+   "en": "The bleeding can be associated with arteriovenous or cavernous malformations, intracranial tumors, history of trauma, aneurysms, or past CNS surgery, though often, the source of bleeding is unknown.",
+   "vi": "Chảy máu có thể liên quan tới dị dạng động – tĩnh mạch hoặc dị dạng thể hang, u nội sọ, tiền sử chấn thương, phình mạch hoặc phẫu thuật thần kinh trước đó, dù nhiều khi không rõ nguồn chảy máu."
+  },
+  {
+   "id": "s31",
+   "en": "Superficial siderosis is a rare cause of progressive bilateral SNHL.",
+   "vi": "Nhiễm sắt bề mặt là một nguyên nhân hiếm gặp của nghe kém tiếp nhận hai bên tiến triển."
+  },
+  {
+   "id": "s32",
+   "en": "On T2W MRI, hemosiderosis will appear as a dark lining of the arachnoid membranes on the surface of the brain stem and cerebellum [16] (Fig. 15.28).",
+   "vi": "Trên MRI T2W, nhiễm sắt biểu hiện bằng một viền tối của màng nhện trên bề mặt thân não và tiểu não [ 16 ] (Hình 15.28 )."
+  },
+  {
+   "id": "s33",
+   "en": "Petrous Apex Lesions",
+   "vi": "Tổn thương mỏm đá"
+  },
+  {
+   "id": "s34",
+   "en": "The petrous apex is the pyramidal-shaped portion of the temporal bone anteromedial to the inner ear.",
+   "vi": "Mỏm đá là phần hình tháp của xương thái dương nằm phía trước trong so với tai trong."
+  },
+  {
+   "id": "s35",
+   "en": "It is pneumatized in approximately 33% of individuals.",
+   "vi": "Mỏm đá thông bào ở khoảng 33% số người."
+  },
+  {
+   "id": "s36",
+   "en": "The petrous portion of the temporal bone lies within a complex anatomic region containing a number of critical neurologic and vascular structures often involved in the various pathologies developing in the region.",
+   "vi": "Phần đá của xương thái dương nằm trong một vùng giải phẫu phức tạp, chứa nhiều cấu trúc thần kinh và mạch máu quan trọng thường bị ảnh hưởng trong các bệnh lý phát sinh tại vùng này."
+  },
+  {
+   "id": "s37",
+   "en": "The differential diagnosis of petrous apex lesions includes cholesterol granuloma, congenital cholesteatoma, and mucocele.",
+   "vi": "Chẩn đoán phân biệt tổn thương mỏm đá gồm u hạt cholesterol, cholesteatoma bẩm sinh và u nhầy."
+  },
+  {
+   "id": "s38",
+   "en": "The signal characteristics of these lesions are detailed in Table 15.2.",
+   "vi": "Đặc điểm tín hiệu của các tổn thương này được trình bày chi tiết ở Bảng 15.2 ."
+  },
+  {
+   "id": "s39",
+   "en": "Cholesterol Granuloma",
+   "vi": "U hạt cholesterol"
+  },
+  {
+   "id": "s40",
+   "en": "Cholesterol granuloma is the most common surgically managed lesion of the petrous apex.",
+   "vi": "U hạt cholesterol là tổn thương mỏm đá hay được xử trí bằng phẫu thuật nhất."
+  },
+  {
+   "id": "s41",
+   "en": "CT will demonstrate a soft tissue density in the petrous apex with loss of bony septations and smooth, pushing margins.",
+   "vi": "CT cho thấy một khối tỉ trọng mô mềm ở mỏm đá kèm mất các vách xương và bờ nhẵn, đẩy đều."
+  },
+  {
+   "id": "s42",
+   "en": "Cholesterol granulomas have characteristic findings on MRI and are hyperintense on both T1W and T2W sequences, with signal remaining high on fat suppression imaging.",
+   "vi": "U hạt cholesterol có đặc điểm riêng trên MRI, tăng tín hiệu trên cả chuỗi T1W và T2W, và tín hiệu vẫn cao trên ảnh xóa mỡ."
+  },
+  {
+   "id": "s43",
+   "en": "Cholesterol granulomas will not usually enhance post-contrast (Fig. 15.29).",
+   "vi": "U hạt cholesterol thường không ngấm thuốc sau tiêm (Hình 15.29 )."
+  },
+  {
+   "id": "s44",
+   "en": "The opposite petrous apex may be well pneumatized.",
+   "vi": "Mỏm đá bên đối diện có thể thông bào tốt."
+  },
+  {
+   "id": "s45",
+   "en": "Petrous Apex Cholesteatoma",
+   "vi": "Cholesteatoma mỏm đá"
+  },
+  {
+   "id": "s46",
+   "en": "Patients with petrous apex cholesteatoma may present with chronic otomastoiditis; however, the etiology for many of these lesions is usually congenital.",
+   "vi": "Bệnh nhân cholesteatoma mỏm đá có thể biểu hiện như viêm tai – xương chũm mạn; tuy nhiên nguyên nhân của nhiều tổn thương loại này thường là bẩm sinh."
+  },
+  {
+   "id": "s47",
+   "en": "An expansile mass with bony destruction and irregular margins, different from cholesterol granuloma, can be seen on CT.",
+   "vi": "Trên CT có thể thấy một khối giãn nở kèm phá hủy xương và bờ không đều, khác với u hạt cholesterol."
+  },
+  {
+   "id": "s48",
+   "en": "Additionally, CT can be useful to evaluate the ossicles, otic capsule, and facial nerve in patients presenting with hearing loss or facial paralysis.",
+   "vi": "Ngoài ra, CT còn hữu ích để đánh giá xương con, bao mê nhĩ và dây thần kinh mặt ở bệnh nhân có nghe kém hoặc liệt mặt."
+  },
+  {
+   "id": "s49",
+   "en": "MRI can be key to differentiating cholesteatoma from cholesterol granuloma.",
+   "vi": "MRI là chìa khóa để phân biệt cholesteatoma với u hạt cholesterol."
+  },
+  {
+   "id": "s50",
+   "en": "Cholesteatomas are isointense or hypointense to surrounding CSF on T1W imaging and hyperintense on T2W imaging.",
+   "vi": "Cholesteatoma đồng hoặc giảm tín hiệu so với dịch não tủy xung quanh trên ảnh T1W và tăng tín hiệu trên ảnh T2W."
+  },
+  {
+   "id": "s51",
+   "en": "These lesions do not enhance on contrasted T1W imaging.",
+   "vi": "Các tổn thương này không ngấm thuốc trên ảnh T1W có tiêm."
+  },
+  {
+   "id": "s52",
+   "en": "Diffusion-weighted imaging is diagnostic of this lesion as it is hyperintense from diffusion restriction (Fig. 15.30).",
+   "vi": "Xung khuếch tán có giá trị chẩn đoán tổn thương này vì cholesteatoma tăng tín hiệu do hạn chế khuếch tán (Hình 15.30 )."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "lipoma",
+   "term": "lipoma",
+   "pos": "noun",
+   "ipa": "/lɪˈpoʊmə/",
+   "meaning_vi": "u mỡ",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "U lành tính từ mô mỡ.",
+   "morphology": [
+    {
+     "part": "lip-",
+     "type": "root",
+     "meaning_vi": "mỡ"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "Lipomas",
+     "vi_surface": "U mỡ"
+    },
+    {
+     "sentence_id": "s2",
+     "surface": "Lipomas",
+     "vi_surface": "U mỡ"
+    },
+    {
+     "sentence_id": "s5",
+     "surface": "Lipomas",
+     "vi_surface": "U mỡ"
+    }
+   ]
+  },
+  {
+   "id": "vestibule",
+   "term": "vestibule",
+   "pos": "noun",
+   "ipa": "/ˈvɛstɪbjuːl/",
+   "meaning_vi": "tiền đình",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "vestibule",
+     "vi_surface": "tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "membranous-labyrinth",
+   "term": "membranous labyrinth",
+   "pos": "noun phrase",
+   "ipa": "/ˈmɛmbrənəs ˈlæbərɪnθ/",
+   "meaning_vi": "mê nhĩ màng",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "membranous labyrinth",
+     "vi_surface": "mê nhĩ màng"
+    }
+   ]
+  },
+  {
+   "id": "vestibular-schwannoma",
+   "term": "vestibular schwannoma",
+   "pos": "noun phrase",
+   "ipa": "/vɛˈstɪbjələr ʃwɑːˈnoʊmə/",
+   "meaning_vi": "u bao sợi thần kinh tiền đình",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "schwann",
+     "type": "root",
+     "meaning_vi": "tế bào Schwann"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "vestibular schwannoma",
+     "vi_surface": "u bao sợi thần kinh tiền đình"
+    },
+    {
+     "sentence_id": "s9",
+     "surface": "vestibular schwannomas",
+     "vi_surface": "u bao sợi thần kinh tiền đình"
+    },
+    {
+     "sentence_id": "s10",
+     "surface": "vestibular schwannoma",
+     "vi_surface": "u bao sợi thần kinh tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "tinnitus",
+   "term": "tinnitus",
+   "pos": "noun",
+   "ipa": "/ˈtɪnɪtəs/",
+   "meaning_vi": "ù tai",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Nghe tiếng kêu trong tai khi không có nguồn âm bên ngoài.",
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "tinnitus",
+     "vi_surface": "ù tai"
+    }
+   ]
+  },
+  {
+   "id": "hyperintense",
+   "term": "hyperintense",
+   "pos": "adjective",
+   "ipa": "/ˌhaɪpərɪnˈtɛns/",
+   "meaning_vi": "tăng tín hiệu",
+   "category": "sign",
+   "level": 2,
+   "definition_vi": "Sáng hơn mô so sánh trên MRI.",
+   "morphology": [
+    {
+     "part": "hyper-",
+     "type": "prefix",
+     "meaning_vi": "tăng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "hyperintense",
+     "vi_surface": "tăng tín hiệu"
+    },
+    {
+     "sentence_id": "s15",
+     "surface": "hyperintense",
+     "vi_surface": "tăng tín hiệu"
+    },
+    {
+     "sentence_id": "s24",
+     "surface": "hyperintense",
+     "vi_surface": "tăng tín hiệu"
+    }
+   ]
+  },
+  {
+   "id": "cerebellopontine-angle",
+   "term": "cerebellopontine angle",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛrəˌbɛloʊˈpɑːntaɪn ˈæŋɡəl/",
+   "meaning_vi": "góc cầu tiểu não",
+   "category": "anatomy",
+   "level": 2,
+   "abbreviation": "CPA",
+   "morphology": [
+    {
+     "part": "cerebell-",
+     "type": "root",
+     "meaning_vi": "tiểu não"
+    },
+    {
+     "part": "pont-",
+     "type": "root",
+     "meaning_vi": "cầu não"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "cerebellopontine angle"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "cerebellopontine angle"
+    },
+    {
+     "sentence_id": "s15",
+     "surface": "cerebellopontine angle"
+    }
+   ]
+  },
+  {
+   "id": "internal-auditory-canal",
+   "term": "internal auditory canal",
+   "pos": "noun phrase",
+   "ipa": "/ɪnˈtɜːrnəl ˈɔːdɪtɔːri kəˈnæl/",
+   "meaning_vi": "ống tai trong",
+   "category": "anatomy",
+   "level": 2,
+   "abbreviation": "IAC",
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "internal auditory canal",
+     "vi_surface": "ống tai trong"
+    },
+    {
+     "sentence_id": "s16",
+     "surface": "internal auditory canal",
+     "vi_surface": "ống tai trong"
+    }
+   ]
+  },
+  {
+   "id": "cochlea",
+   "term": "cochlea",
+   "pos": "noun",
+   "ipa": "/ˈkoʊkliə/",
+   "meaning_vi": "ốc tai",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần tai trong hình xoắn ốc, chứa cơ quan thính giác.",
+   "occurrences": [
+    {
+     "sentence_id": "s10",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "sensorineural-hearing-loss",
+   "term": "sensorineural hearing loss",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛnsəriˈnjʊərəl ˈhɪərɪŋ lɒs/",
+   "meaning_vi": "nghe kém tiếp nhận",
+   "category": "disease",
+   "level": 1,
+   "definition_vi": "Nghe kém do tổn thương ốc tai hoặc dây thần kinh thính giác.",
+   "abbreviation": "SNHL",
+   "occurrences": [
+    {
+     "sentence_id": "s11",
+     "surface": "sensorineural hearing loss",
+     "vi_surface": "nghe kém tiếp nhận"
+    }
+   ]
+  },
+  {
+   "id": "retrosigmoid-approach",
+   "term": "retrosigmoid approach",
+   "pos": "noun phrase",
+   "ipa": "/ˌrɛtroʊˈsɪɡmɔɪd əˈproʊtʃ/",
+   "meaning_vi": "đường sau xoang sigma",
+   "category": "procedure",
+   "level": 3,
+   "definition_vi": "Đường mổ vào góc cầu tiểu não từ sau xoang sigma.",
+   "morphology": [
+    {
+     "part": "retro-",
+     "type": "prefix",
+     "meaning_vi": "sau"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "retrosigmoid approach",
+     "vi_surface": "đường sau xoang sigma"
+    }
+   ]
+  },
+  {
+   "id": "epidermoid-cyst",
+   "term": "epidermoid cyst",
+   "pos": "noun phrase",
+   "ipa": "/ˌɛpɪˈdɜːrmɔɪd sɪst/",
+   "meaning_vi": "nang biểu bì",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Nang bẩm sinh chứa keratin, hay ở góc cầu tiểu não.",
+   "morphology": [
+    {
+     "part": "epi-",
+     "type": "prefix",
+     "meaning_vi": "trên"
+    },
+    {
+     "part": "derm-",
+     "type": "root",
+     "meaning_vi": "da"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s17",
+     "surface": "epidermoid cyst",
+     "vi_surface": "nang biểu bì"
+    },
+    {
+     "sentence_id": "s20",
+     "surface": "epidermoid cyst",
+     "vi_surface": "nang biểu bì"
+    },
+    {
+     "sentence_id": "s22",
+     "surface": "epidermoid cyst",
+     "vi_surface": "nang biểu bì"
+    }
+   ]
+  },
+  {
+   "id": "superficial-siderosis",
+   "term": "superficial siderosis",
+   "pos": "noun phrase",
+   "ipa": "/ˌsuːpərˈfɪʃəl ˌsɪdəˈroʊsɪs/",
+   "meaning_vi": "nhiễm sắt bề mặt",
+   "category": "disease",
+   "level": 3,
+   "definition_vi": "Hemosiderin lắng đọng trên bề mặt não do chảy máu dưới nhện mạn.",
+   "morphology": [
+    {
+     "part": "sider-",
+     "type": "root",
+     "meaning_vi": "sắt"
+    },
+    {
+     "part": "-osis",
+     "type": "suffix",
+     "meaning_vi": "tình trạng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "Superficial Siderosis",
+     "vi_surface": "Nhiễm sắt bề mặt"
+    },
+    {
+     "sentence_id": "s29",
+     "surface": "superficial siderosis",
+     "vi_surface": "nhiễm sắt bề mặt"
+    },
+    {
+     "sentence_id": "s31",
+     "surface": "Superficial siderosis",
+     "vi_surface": "Nhiễm sắt bề mặt"
+    }
+   ]
+  },
+  {
+   "id": "malformation",
+   "term": "malformation",
+   "pos": "noun",
+   "ipa": "/ˌmælfɔːrˈmeɪʃən/",
+   "meaning_vi": "dị dạng",
+   "category": "disease",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "mal-",
+     "type": "prefix",
+     "meaning_vi": "xấu, sai"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s30",
+     "surface": "malformations",
+     "vi_surface": "dị dạng"
+    }
+   ]
+  },
+  {
+   "id": "petrous-apex",
+   "term": "petrous apex",
+   "pos": "noun phrase",
+   "ipa": "/ˈpɛtrəs ˈeɪpɛks/",
+   "meaning_vi": "đỉnh xương đá",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Đầu trong của phần đá xương thái dương.",
+   "morphology": [
+    {
+     "part": "petr-",
+     "type": "root",
+     "meaning_vi": "đá"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s33",
+     "surface": "Petrous Apex"
+    },
+    {
+     "sentence_id": "s34",
+     "surface": "petrous apex"
+    },
+    {
+     "sentence_id": "s37",
+     "surface": "petrous apex"
+    }
+   ]
+  },
+  {
+   "id": "temporal-bone",
+   "term": "temporal bone",
+   "pos": "noun phrase",
+   "ipa": "/ˈtɛmpərəl boʊn/",
+   "meaning_vi": "xương thái dương",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Xương ở hai bên nền sọ, chứa tai giữa và tai trong.",
+   "morphology": [
+    {
+     "part": "tempor-",
+     "type": "root",
+     "meaning_vi": "thái dương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s34",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    },
+    {
+     "sentence_id": "s36",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    }
+   ]
+  },
+  {
+   "id": "cholesterol-granuloma",
+   "term": "cholesterol granuloma",
+   "pos": "noun phrase",
+   "ipa": "/kəˈlɛstərɒl ˌɡrænjʊˈloʊmə/",
+   "meaning_vi": "u hạt cholesterol",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Tổn thương nang chứa tinh thể cholesterol, hay ở đỉnh xương đá.",
+   "morphology": [
+    {
+     "part": "granul-",
+     "type": "root",
+     "meaning_vi": "hạt"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s37",
+     "surface": "cholesterol granuloma",
+     "vi_surface": "u hạt cholesterol"
+    },
+    {
+     "sentence_id": "s39",
+     "surface": "Cholesterol Granuloma",
+     "vi_surface": "U hạt cholesterol"
+    },
+    {
+     "sentence_id": "s40",
+     "surface": "Cholesterol granuloma",
+     "vi_surface": "U hạt cholesterol"
+    }
+   ]
+  },
+  {
+   "id": "cholesteatoma",
+   "term": "cholesteatoma",
+   "pos": "noun",
+   "ipa": "/koʊˌlɛstiəˈtoʊmə/",
+   "meaning_vi": "cholesteatoma",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Khối biểu mô sừng hóa phát triển trong tai giữa, phá hủy xương.",
+   "morphology": [
+    {
+     "part": "chole-",
+     "type": "root",
+     "meaning_vi": "mật"
+    },
+    {
+     "part": "steat-",
+     "type": "root",
+     "meaning_vi": "mỡ"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s37",
+     "surface": "cholesteatoma",
+     "vi_surface": "cholesteatoma"
+    },
+    {
+     "sentence_id": "s45",
+     "surface": "Cholesteatoma",
+     "vi_surface": "Cholesteatoma"
+    },
+    {
+     "sentence_id": "s46",
+     "surface": "cholesteatoma",
+     "vi_surface": "cholesteatoma"
+    }
+   ]
+  },
+  {
+   "id": "congenital",
+   "term": "congenital",
+   "pos": "adjective",
+   "ipa": "/kənˈdʒɛnɪtəl/",
+   "meaning_vi": "bẩm sinh",
+   "category": "academic",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "con-",
+     "type": "prefix",
+     "meaning_vi": "cùng"
+    },
+    {
+     "part": "genit-",
+     "type": "root",
+     "meaning_vi": "sinh ra"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s37",
+     "surface": "congenital",
+     "vi_surface": "bẩm sinh"
+    },
+    {
+     "sentence_id": "s46",
+     "surface": "congenital",
+     "vi_surface": "bẩm sinh"
+    }
+   ]
+  },
+  {
+   "id": "mucocele",
+   "term": "mucocele",
+   "pos": "noun",
+   "ipa": "/ˈmjuːkoʊsiːl/",
+   "meaning_vi": "u nhầy",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Nang chứa chất nhầy làm giãn xương.",
+   "morphology": [
+    {
+     "part": "muc-",
+     "type": "root",
+     "meaning_vi": "nhầy"
+    },
+    {
+     "part": "-cele",
+     "type": "suffix",
+     "meaning_vi": "túi"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s37",
+     "surface": "mucocele",
+     "vi_surface": "u nhầy"
+    }
+   ]
+  },
+  {
+   "id": "facial-nerve",
+   "term": "facial nerve",
+   "pos": "noun phrase",
+   "ipa": "/ˈfeɪʃəl nɜːrv/",
+   "meaning_vi": "dây thần kinh mặt",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "CN VII",
+   "occurrences": [
+    {
+     "sentence_id": "s48",
+     "surface": "facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    }
+   ]
+  },
+  {
+   "id": "ossicle",
+   "term": "ossicle",
+   "pos": "noun",
+   "ipa": "/ˈɑːsɪkəl/",
+   "meaning_vi": "xương con",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Ba xương nhỏ của tai giữa: búa, đe, bàn đạp.",
+   "morphology": [
+    {
+     "part": "oss-",
+     "type": "root",
+     "meaning_vi": "xương"
+    },
+    {
+     "part": "-icle",
+     "type": "suffix",
+     "meaning_vi": "nhỏ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s48",
+     "surface": "ossicles",
+     "vi_surface": "xương con"
+    }
+   ]
+  },
+  {
+   "id": "otic-capsule",
+   "term": "otic capsule",
+   "pos": "noun phrase",
+   "ipa": "/ˈoʊtɪk ˈkæpsəl/",
+   "meaning_vi": "bao tai",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "ot-",
+     "type": "root",
+     "meaning_vi": "tai"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s48",
+     "surface": "otic capsule"
+    }
+   ]
+  },
+  {
+   "id": "hypointense",
+   "term": "hypointense",
+   "pos": "adjective",
+   "ipa": "/ˌhaɪpoʊɪnˈtɛns/",
+   "meaning_vi": "giảm tín hiệu",
+   "category": "sign",
+   "level": 2,
+   "definition_vi": "Tối hơn mô so sánh trên MRI.",
+   "morphology": [
+    {
+     "part": "hypo-",
+     "type": "prefix",
+     "meaning_vi": "giảm"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s50",
+     "surface": "hypointense",
+     "vi_surface": "giảm tín hiệu"
+    }
+   ]
+  },
+  {
+   "id": "diffusion-weighted-imaging",
+   "term": "diffusion-weighted imaging",
+   "pos": "noun phrase",
+   "ipa": "/dɪˈfjuːʒən ˈweɪtɪd ˈɪmɪdʒɪŋ/",
+   "meaning_vi": "xung khuếch tán",
+   "category": "investigation",
+   "level": 3,
+   "definition_vi": "Chuỗi xung MRI phát hiện cholesteatoma và nhồi máu.",
+   "abbreviation": "DWI",
+   "occurrences": [
+    {
+     "sentence_id": "s52",
+     "surface": "Diffusion-weighted imaging",
+     "vi_surface": "Xung khuếch tán"
+    }
+   ]
+  }
+ ]
+}

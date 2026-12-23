@@ -1,0 +1,944 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch10",
+ "lesson_id": "ch10-l05",
+ "title_en": "Immunohistochemical Markers of Growth in Vestibular Schwannomas: Clinical",
+ "title_vi": "Các dấu ấn hóa mô miễn dịch về tăng trưởng trong u bao sợi thần kinh tiền đình: tương quan",
+ "specialty": "ent",
+ "source": {
+  "pages": "153-155"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "153"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s2"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "page_marker",
+   "page": "154"
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s16",
+    "s17",
+    "s18",
+    "s19"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s20",
+    "s21",
+    "s22"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s23"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38",
+    "s39",
+    "s40"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s41"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s42",
+    "s43"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "page_marker",
+   "page": "155"
+  },
+  {
+   "id": "b16",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s44",
+    "s45",
+    "s46"
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s47",
+    "s48",
+    "s49",
+    "s50",
+    "s51"
+   ]
+  },
+  {
+   "id": "b18",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s52"
+   ]
+  },
+  {
+   "id": "b19",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s53",
+    "s54",
+    "s55",
+    "s56",
+    "s57"
+   ]
+  },
+  {
+   "id": "b20",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s58",
+    "s59",
+    "s60",
+    "s61"
+   ]
+  },
+  {
+   "id": "b21",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s62",
+    "s63",
+    "s64",
+    "s65",
+    "s66"
+   ]
+  },
+  {
+   "id": "b22",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s67",
+    "s68",
+    "s69",
+    "s70",
+    "s71",
+    "s72",
+    "s73"
+   ]
+  },
+  {
+   "id": "b23",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s74",
+    "s75",
+    "s76",
+    "s77",
+    "s78",
+    "s79"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Immunohistochemical Markers of Growth in Vestibular Schwannomas: Clinical",
+   "vi": "Các dấu ấn hóa mô miễn dịch về tăng trưởng trong u bao sợi thần kinh tiền đình: tương quan"
+  },
+  {
+   "id": "s2",
+   "en": "Correlation",
+   "vi": "lâm sàng"
+  },
+  {
+   "id": "s3",
+   "en": "Attempts to correlate clinical parameters with immunohistologic evaluation of protein expression in VS have been performed.",
+   "vi": "Đã có những nỗ lực tìm tương quan giữa các thông số lâm sàng với đánh giá hóa mô miễn dịch về biểu hiện protein trong VS."
+  },
+  {
+   "id": "s4",
+   "en": "An increase in Ki-67, a protein, which is an index of nuclear proliferation, was shown to correlate with the growth of solid schwannomas on MRI [130, 131].",
+   "vi": "Sự gia tăng Ki-67, một protein là chỉ số tăng sinh nhân, được chứng minh có tương quan với sự lớn lên của u bao sợi thần kinh đặc trên MRI [130, 131]."
+  },
+  {
+   "id": "s5",
+   "en": "Higher rates of tumor recurrence have also been suggested in tumors with an increased rate of nuclear proliferation and mitotic indices, although the supporting data for this claim was not conclusive [141].",
+   "vi": "Tỉ lệ tái phát u cao hơn cũng được gợi ý ở các u có tốc độ tăng sinh nhân và chỉ số nhân chia cao hơn, dù dữ liệu ủng hộ nhận định này chưa có tính kết luận [141]."
+  },
+  {
+   "id": "s6",
+   "en": "Positron emission tomography (PET) scanning has been conducted to assess the metabolic activity of VS preoperatively and to assess the metabolic activity within the proliferation index, Ki-67.",
+   "vi": "Chụp cắt lớp phát xạ positron (PET) đã được thực hiện để đánh giá hoạt động chuyển hóa của VS trước mổ và đánh giá hoạt động chuyển hóa trong mối liên hệ với chỉ số tăng sinh Ki-67."
+  },
+  {
+   "id": "s7",
+   "en": "However, no correlation was found.",
+   "vi": "Tuy nhiên, không tìm thấy tương quan nào."
+  },
+  {
+   "id": "s8",
+   "en": "Additionally, there was no correlation between 18-fluorodeoxyglucose (FDG) uptake (indicator of metabolic activity in tissues) and Ki-67 expression measured by immunostaining [142].",
+   "vi": "Ngoài ra, cũng không có tương quan giữa mức hấp thu 18-fluorodeoxyglucose (FDG) (chỉ điểm hoạt động chuyển hóa của mô) với biểu hiện Ki-67 đo bằng nhuộm hóa mô miễn dịch [142]."
+  },
+  {
+   "id": "s9",
+   "en": "This is most likely because VS are slow-growing tumors with less than 5% of tumor cells being in S-phase or active division [143].",
+   "vi": "Điều này nhiều khả năng do VS là u phát triển chậm, với dưới 5% tế bào u ở pha S hay đang phân chia [143]."
+  },
+  {
+   "id": "s10",
+   "en": "Another possible marker for tumor growth is the transforming growth factor 1 (TGF-1).",
+   "vi": "Một dấu ấn khả dĩ khác cho sự tăng trưởng u là yếu tố tăng trưởng chuyển dạng β1 (TGF-β1)."
+  },
+  {
+   "id": "s11",
+   "en": "Immunostaining for TGF-1 was positive in 96% of blood vessels within schwannomas and in 84% of schwannoma tissue samples; however, no direct correlation with tumor growth was found [144].",
+   "vi": "Nhuộm miễn dịch TGF-β1 dương tính ở 96% mạch máu trong u bao sợi thần kinh và ở 84% mẫu mô u bao sợi thần kinh; tuy nhiên, không tìm thấy tương quan trực tiếp với sự tăng trưởng của u [144]."
+  },
+  {
+   "id": "s12",
+   "en": "Immunohistochemical association of 1-integrin with merlin has been demonstrated but has not been related directly to tumor phenotypes [97].",
+   "vi": "Liên quan hóa mô miễn dịch giữa β1-integrin với merlin đã được chứng minh nhưng chưa liên hệ trực tiếp với kiểu hình u [97]."
+  },
+  {
+   "id": "s13",
+   "en": "Cystic schwannomas are associated with a 36-fold decrease in nuclear proliferation as measured with Ki-67 staining when compared to solid tumors, suggesting that the rapid clinical growth seen in cystic schwannomas is related to the accumulation of cyst formation but not by an actual increase in the growth rate of tumor cells [145, 146].",
+   "vi": "U bao sợi thần kinh dạng nang có mức tăng sinh nhân đo bằng nhuộm Ki-67 giảm 36 lần so với u đặc, gợi ý sự lớn nhanh trên lâm sàng của u dạng nang liên quan tới sự tích tụ nang chứ không do tốc độ tăng trưởng thực sự của tế bào u tăng lên [145, 146]."
+  },
+  {
+   "id": "s14",
+   "en": "Also, NF2-associated schwannomas have been shown to have an increased proliferation index by Ki-67 and proliferating cell nuclear antigen (PCNA) immunostaining, when compared to unilateral solid schwannomas [147, 148].",
+   "vi": "Ngoài ra, u bao sợi thần kinh liên quan NF2 được chứng minh có chỉ số tăng sinh cao hơn khi nhuộm miễn dịch Ki-67 và kháng nguyên nhân tế bào tăng sinh (PCNA) so với u bao sợi thần kinh đặc một bên [147, 148]."
+  },
+  {
+   "id": "s15",
+   "en": "PCNA is a proliferation index marker and is important in cell division.",
+   "vi": "PCNA là dấu ấn chỉ số tăng sinh và quan trọng trong phân chia tế bào."
+  },
+  {
+   "id": "s16",
+   "en": "Recently, we detected higher levels of cyclin D expression, which is associated with G 1 cell cycle progression, in five of ten VS, compared to Schwann cells in adjacent normal vestibular nerve [46].",
+   "vi": "Gần đây, chúng tôi phát hiện mức biểu hiện cyclin D<sub>3</sub> cao hơn – vốn gắn với tiến trình chu kỳ tế bào pha G<sub>1</sub> – ở năm trong mười VS, so với tế bào Schwann trong dây thần kinh tiền đình bình thường kế cận [46]."
+  },
+  {
+   "id": "s17",
+   "en": "In contrast, expression of the cyclin D protein, which controls Schwann cell differentiation, was not detected in any of the schwannomas examined [149].",
+   "vi": "Ngược lại, biểu hiện protein cyclin D<sub>1</sub>, vốn kiểm soát sự biệt hóa tế bào Schwann, không được phát hiện ở bất kỳ u bao sợi thần kinh nào được khảo sát [149]."
+  },
+  {
+   "id": "s18",
+   "en": "Another study of 180 patients with previously untreated VS, including sporadic cases, who underwent surgical resection found that cyclin D was overexpressed in 44% of tumors and cyclin D 1 in 68% of tumors [150].",
+   "vi": "Một nghiên cứu khác trên 180 người bệnh VS chưa từng điều trị, gồm cả ca tản phát, đã được phẫu thuật cắt u, cho thấy cyclin D<sub>3</sub> biểu hiện quá mức ở 44% số u và cyclin D<sub>1</sub> ở 68% số u [150]."
+  },
+  {
+   "id": "s19",
+   "en": "These results suggest a possible role for cyclin D, and potentially cyclin D 1, in the growth of some VS cells.",
+   "vi": "Các kết quả này gợi ý một vai trò khả dĩ của cyclin D<sub>3</sub>, và có thể cả cyclin D<sub>1</sub>, trong sự tăng trưởng của một số tế bào VS."
+  },
+  {
+   "id": "s20",
+   "en": "Taken together, these studies demonstrate relatively little correlation between clinical growth as assessed by MRI scans, historical data, and nuclear growth indexes in solid unilateral and <i>NF2-</i> associated schwannomas.",
+   "vi": "Tổng hợp lại, các nghiên cứu này cho thấy tương quan khá ít giữa sự tăng trưởng trên lâm sàng – đánh giá qua phim MRI, dữ liệu bệnh sử – với các chỉ số tăng trưởng nhân ở u bao sợi thần kinh đặc một bên và u liên quan <i>NF2</i>."
+  },
+  {
+   "id": "s21",
+   "en": "Cyclic tumor growth appears to occur via a different mechanism.",
+   "vi": "Sự lớn lên của u dạng nang dường như xảy ra qua một cơ chế khác."
+  },
+  {
+   "id": "s22",
+   "en": "Although the defective <i>NF2</i> gene is the underlying common denominator in tumor formation of all three tumor types, other differences at the molecular level likely account for the variable clinical presentations of these tumors.",
+   "vi": "Dù gen <i>NF2</i> khiếm khuyết là mẫu số chung nền tảng trong hình thành cả ba loại u, các khác biệt khác ở mức phân tử nhiều khả năng giải thích sự đa dạng về biểu hiện lâm sàng của các u này."
+  },
+  {
+   "id": "s23",
+   "en": "Identifying Deregulated Genes in Vestibular Schwannomas",
+   "vi": "Xác định các gen rối loạn điều hòa trong u bao sợi thần kinh tiền đình"
+  },
+  {
+   "id": "s24",
+   "en": "To further elucidate the growth pathways in VS, the gene expression profiles have been studied.",
+   "vi": "Để làm rõ thêm các con đường tăng trưởng trong VS, người ta đã nghiên cứu hồ sơ biểu hiện gen."
+  },
+  {
+   "id": "s25",
+   "en": "The study of largescale gene expression profiles utilizing the cDNA microarrays allows examination of the transcriptome of tissue and gives a means of exploring a broad view of the basic biology of tumors [151].",
+   "vi": "Nghiên cứu hồ sơ biểu hiện gen quy mô lớn bằng vi mảng cDNA (cDNA microarray) cho phép khảo sát hệ phiên mã (transcriptome) của mô và tạo phương tiện tiếp cận toàn cảnh sinh học cơ bản của khối u [151]."
+  },
+  {
+   "id": "s26",
+   "en": "We studied gene regulation in VS using cDNA microarray analysis and found 42 genes, which were significantly upregulated including osteonectin, endoglin, and Rho B, when compared to normal vestibular nerve tissues [5, 152].",
+   "vi": "Chúng tôi nghiên cứu điều hòa gen trong VS bằng phân tích vi mảng cDNA và tìm thấy 42 gen tăng điều hòa có ý nghĩa, gồm osteonectin, endoglin và Rho B, so với mô thần kinh tiền đình bình thường [5, 152]."
+  },
+  {
+   "id": "s27",
+   "en": "Additionally, multiple genes were found to be significantly downregulated in the majority of VS examined.",
+   "vi": "Ngoài ra, nhiều gen giảm điều hòa có ý nghĩa ở phần lớn VS được khảo sát."
+  },
+  {
+   "id": "s28",
+   "en": "Of these genes, a putative tumor suppressor gene LUCA-15 was downregulated in seven of eight schwannomas studied.",
+   "vi": "Trong số này, một gen được cho là ức chế khối u, LUCA-15, giảm điều hòa ở bảy trong tám u bao sợi thần kinh được nghiên cứu."
+  },
+  {
+   "id": "s29",
+   "en": "More recently, next-generation sequencing of sporadic VS has provided additional information about genetic alterations underlying tumorigenesis.",
+   "vi": "Gần đây hơn, giải trình tự thế hệ mới ở VS tản phát đã cung cấp thêm thông tin về các biến đổi di truyền nền tảng của quá trình sinh u."
+  },
+  {
+   "id": "s30",
+   "en": "In an analysis of fresh frozen tumor samples from 23 patients with sporadic VS, 31 unique variants in the <i>NF2</i> gene were identified, of which 10 were splice site, 2 were missense, 7 were premature stop, and 11 were frameshift mutations.",
+   "vi": "Trong một phân tích mẫu u đông lạnh tươi của 23 người bệnh VS tản phát, đã xác định 31 biến thể riêng biệt ở gen <i>NF2</i>, trong đó 10 biến thể vị trí cắt nối, 2 sai nghĩa, 7 kết thúc sớm và 11 đột biến lệch khung."
+  },
+  {
+   "id": "s31",
+   "en": "Several major chromosomal anomalies were also observed, including loss of a chromosome 15, 18p, 16q, or an X or Y chromosome, which were noted only in tumors with an aggressive phenotype [153].",
+   "vi": "Một số bất thường nhiễm sắc thể lớn cũng được ghi nhận, gồm mất một nhiễm sắc thể 15, 18p, 16q, hoặc một nhiễm sắc thể X hay Y, chỉ thấy ở u có kiểu hình hung hãn [153]."
+  },
+  {
+   "id": "s32",
+   "en": "A second study of 46 sporadic vestibular schwannomas found mutations in a number of genes, including 25 patients who expressed mutations in axonal guidance pathways, 5 patients with CDC27 mutations, 2 patients with USP8 mutations, and 35 patients with at least one NF2 mutation.",
+   "vi": "Một nghiên cứu thứ hai trên 46 u bao sợi thần kinh tiền đình tản phát tìm thấy đột biến ở nhiều gen, gồm 25 người bệnh có đột biến ở các con đường dẫn hướng sợi trục, 5 người bệnh có đột biến CDC27, 2 người bệnh có đột biến USP8 và 35 người bệnh có ít nhất một đột biến NF2."
+  },
+  {
+   "id": "s33",
+   "en": "Of the tumors analyzed, none showed microsatellite instability [154].",
+   "vi": "Không u nào được phân tích có mất ổn định vi vệ tinh [154]."
+  },
+  {
+   "id": "s34",
+   "en": "Osteonectin is a secreted glycoprotein that interacts with extracellular matrix proteins to decrease adhesion of cells from the matrix, thereby inducing a biological state conducive to cell migration.",
+   "vi": "Osteonectin là một glycoprotein được tiết ra, tương tác với các protein chất nền ngoại bào làm giảm sự kết dính của tế bào với chất nền, qua đó tạo trạng thái sinh học thuận lợi cho di chuyển tế bào."
+  },
+  {
+   "id": "s35",
+   "en": "Endoglin, a TGF-receptor-binding protein, was found to be significantly upregulated in all the solid tumors but not in any of the cystic tumors examined.",
+   "vi": "Endoglin, một protein gắn thụ thể TGF-β, tăng điều hòa có ý nghĩa ở mọi u đặc nhưng không ở u dạng nang nào được khảo sát."
+  },
+  {
+   "id": "s36",
+   "en": "It is likely that increased endoglin expression may induce downstream signaling proteins, somehow leading to an aggressive cystic phenotype [5].",
+   "vi": "Có thể tăng biểu hiện endoglin cảm ứng các protein tín hiệu hạ nguồn, bằng cách nào đó dẫn tới kiểu hình nang hung hãn [5]."
+  },
+  {
+   "id": "s37",
+   "en": "An example of a deregulated signaling pathway suggested by the microarray data is the retinoblastoma protein (pRB)-cyclin-dependent kinase (CDK) pathway [155].",
+   "vi": "Một ví dụ về con đường tín hiệu rối loạn điều hòa được dữ liệu vi mảng gợi ý là con đường protein retinoblastoma (pRB) – kinase phụ thuộc cyclin (CDK) [155]."
+  },
+  {
+   "id": "s38",
+   "en": "Among genes involved in G 1 -S phase progression, CDK2 was found to be downregulated in seven of eight tumors.",
+   "vi": "Trong các gen tham gia tiến trình pha G<sub>1</sub>–S, CDK2 giảm điều hòa ở bảy trong tám u."
+  },
+  {
+   "id": "s39",
+   "en": "In addition, upregulation of transforming factor RhoB was found in all the schwannomas examined.",
+   "vi": "Ngoài ra, yếu tố chuyển dạng RhoB tăng điều hòa ở mọi u bao sợi thần kinh được khảo sát."
+  },
+  {
+   "id": "s40",
+   "en": "Further examination of these deregulated genes as potential downstream targets of the <i>NF2</i> tumor suppressor should provide us with targets for pharmacotherapeutic interventions.",
+   "vi": "Khảo sát thêm các gen rối loạn điều hòa này như những đích hạ nguồn tiềm năng của gen ức chế khối u <i>NF2</i> sẽ cung cấp các đích cho can thiệp dược lý."
+  },
+  {
+   "id": "s41",
+   "en": "Environmental Exposures",
+   "vi": "Phơi nhiễm môi trường"
+  },
+  {
+   "id": "s42",
+   "en": "There is evidence that radiation may be associated with the induction of vestibular schwannoma growth.",
+   "vi": "Có bằng chứng cho thấy bức xạ có thể liên quan đến cảm ứng sự tăng trưởng của u bao sợi thần kinh tiền đình."
+  },
+  {
+   "id": "s43",
+   "en": "While other sites and tumors also show a propensity for growth in response to environmental exposure, the vestibular nerve appears to contain an increased sensitivity for tumor growth as compared to other regions within the central nervous system or elsewhere.",
+   "vi": "Dù các vị trí và loại u khác cũng có xu hướng tăng trưởng khi phơi nhiễm môi trường, dây thần kinh tiền đình dường như nhạy cảm hơn với sự phát triển u so với các vùng khác trong hệ thần kinh trung ương hay nơi khác."
+  },
+  {
+   "id": "s44",
+   "en": "Evans and colleagues note an 18.8-fold increased relative risk of schwannoma induction and a 9.5-fold increased relative rate of meningioma induction following radiation doses of 2.5 Gy from the treatment of tinea capitis, adeno-tonsillar disease, and capillary hemangiomas [156].",
+   "vi": "Evans và cs. ghi nhận nguy cơ tương đối cảm ứng u bao sợi thần kinh tăng 18,8 lần và tỉ suất tương đối cảm ứng u màng não tăng 9,5 lần sau liều xạ 2,5 Gy khi điều trị nấm da đầu, bệnh lý VA – amidan và u máu mao mạch [156]."
+  },
+  {
+   "id": "s45",
+   "en": "The radiobiologic effect was dose dependent similar to the tissue effect and tumor growth response observed in post-WWII Japan.",
+   "vi": "Hiệu ứng sinh học phóng xạ phụ thuộc liều, tương tự hiệu ứng trên mô và đáp ứng tăng trưởng u quan sát được ở Nhật Bản sau Chiến tranh thế giới thứ hai."
+  },
+  {
+   "id": "s46",
+   "en": "Preston and colleagues [157] showed that VS were the most abundant intracranial tumors encountered, with a high propensity for Schwann cell mutation in response to radiation damage.",
+   "vi": "Preston và cs. [157] cho thấy VS là u nội sọ gặp nhiều nhất, với xu hướng cao đột biến tế bào Schwann khi bị tổn thương do bức xạ."
+  },
+  {
+   "id": "s47",
+   "en": "Overall, the risk of tumors induced by therapeutic radiation appears to be approximately 0.1–3% after 30 years [146, 158].",
+   "vi": "Nhìn chung, nguy cơ u do xạ trị dường như vào khoảng 0,1–3% sau 30 năm [146, 158]."
+  },
+  {
+   "id": "s48",
+   "en": "In light of the 33–40% lifetime risk of malignancy in the general population, Evans [146] argues that the benefits of single-dose radiation treatment for VS may be justified for those with documented tumor growth that refuse surgery or for the elderly or infirm.",
+   "vi": "Xét nguy cơ ung thư suốt đời 33–40% ở dân số chung, Evans [146] cho rằng lợi ích của xạ trị liều đơn cho VS có thể chấp nhận được ở những người có bằng chứng u lớn lên nhưng từ chối phẫu thuật, hoặc ở người cao tuổi hay suy yếu."
+  },
+  {
+   "id": "s49",
+   "en": "However, patients with NF2 are disproportionate recipients of radiation-induced malignant tumors.",
+   "vi": "Tuy nhiên, người bệnh NF2 chiếm tỉ lệ không tương xứng trong số người mắc u ác tính do xạ trị."
+  },
+  {
+   "id": "s50",
+   "en": "Although only 7% of patients with VS have NF2, 50% of malignant changes induced by stereotactic irradiation of VS occur in NF2 patients.",
+   "vi": "Dù chỉ 7% người bệnh VS mắc NF2, 50% các biến đổi ác tính do xạ trị định vị VS xảy ra ở người bệnh NF2."
+  },
+  {
+   "id": "s51",
+   "en": "We strongly caution against the use of radiation treatment for benign tumors in childhood and in tumor-prone conditions such as neurofibromatosis.",
+   "vi": "Chúng tôi đặc biệt khuyến cáo thận trọng với việc xạ trị u lành tính ở trẻ em và trong các tình trạng dễ sinh u như u xơ thần kinh."
+  },
+  {
+   "id": "s52",
+   "en": "Cellular Telephone Risk",
+   "vi": "Nguy cơ từ điện thoại di động"
+  },
+  {
+   "id": "s53",
+   "en": "Several studies addressed the risk of cellular telephone use and the formation of VS presumably secondary to electromagnetic radiation over a long exposure period.",
+   "vi": "Một số nghiên cứu đã đề cập nguy cơ của việc dùng điện thoại di động đối với sự hình thành VS, được cho là thứ phát sau phơi nhiễm bức xạ điện từ trong thời gian dài."
+  },
+  {
+   "id": "s54",
+   "en": "Hardell et al. [159] reviewed 13 case-controlled studies and found 9 case-control studies to have reported patients with over 10 years of cellular telephone use.",
+   "vi": "Hardell và cs. [159] tổng quan 13 nghiên cứu bệnh – chứng và thấy 9 nghiên cứu bệnh – chứng có báo cáo người bệnh dùng điện thoại di động trên 10 năm."
+  },
+  {
+   "id": "s55",
+   "en": "They concluded that the odds ratio for ipsilateral cellphone use and the development of VS was 2.4 (95% confidence interval 1.1–5.3).",
+   "vi": "Các tác giả kết luận tỉ suất chênh giữa dùng điện thoại di động cùng bên và xuất hiện VS là 2,4 (khoảng tin cậy 95% 1,1–5,3)."
+  },
+  {
+   "id": "s56",
+   "en": "Additional case-control studies suggest increased risk for vestibular schwannoma and glioma with risk elevation greatest for high-grade gliomas associated with unilateral long-term exposure [155, 160].",
+   "vi": "Các nghiên cứu bệnh – chứng khác gợi ý tăng nguy cơ u bao sợi thần kinh tiền đình và u thần kinh đệm, với nguy cơ tăng cao nhất đối với u thần kinh đệm độ cao gắn với phơi nhiễm một bên kéo dài [155, 160]."
+  },
+  {
+   "id": "s57",
+   "en": "However, other studies have found no difference in VS size or incidence with long-term exposure and instead suggest that cell phone use may be correlated with earlier diagnosis of VS [161, 162].",
+   "vi": "Tuy nhiên, các nghiên cứu khác không thấy khác biệt về kích thước hay tỉ lệ mới mắc VS khi phơi nhiễm kéo dài, mà gợi ý việc dùng điện thoại di động có thể liên quan tới chẩn đoán VS sớm hơn [161, 162]."
+  },
+  {
+   "id": "s58",
+   "en": "Genetic Screening for NF2 A patient with NF2 has a 50% chance of passing the affected <i>NF2</i> allele along to their offspring if (1) their spouse does not have NF2 and if (2) they do not have a mosaic form of NF2.",
+   "vi": "Sàng lọc di truyền NF2 Người bệnh NF2 có 50% khả năng truyền alen <i>NF2</i> bệnh cho con nếu (1) vợ/chồng không mắc NF2 và (2) bản thân không mắc NF2 thể khảm."
+  },
+  {
+   "id": "s59",
+   "en": "(Mosaicism occurs when a mutation in the <i>NF2</i> gene occurs after an embryo has undergone several sets of cell division.",
+   "vi": "(Khảm xảy ra khi đột biến gen <i>NF2</i> xuất hiện sau khi phôi đã trải qua vài lượt phân chia tế bào."
+  },
+  {
+   "id": "s60",
+   "en": "Therefore, only a portion of the child’s cells carry a mutation in the <i>NF2</i> gene.)",
+   "vi": "Do đó chỉ một phần tế bào của trẻ mang đột biến gen <i>NF2</i>.)"
+  },
+  {
+   "id": "s61",
+   "en": "A child who inherits an abnormal copy of the <i>NF2</i> tumor suppressor gene has a 95% chance of developing bilateral VS.",
+   "vi": "Trẻ thừa hưởng một bản sao bất thường của gen ức chế khối u <i>NF2</i> có 95% khả năng xuất hiện VS hai bên."
+  },
+  {
+   "id": "s62",
+   "en": "Because early intervention is very important for clinical outcomes, genetic and clinical screening for at-risk patients is strongly advocated for those at risk to develop NF2.",
+   "vi": "Vì can thiệp sớm rất quan trọng đối với kết cục lâm sàng, sàng lọc di truyền và lâm sàng được khuyến cáo mạnh cho những người có nguy cơ mắc NF2."
+  },
+  {
+   "id": "s63",
+   "en": "This includes anyone with a first-degree relative with NF2, patients under 30 years old with a unilateral VS, or any patient with multiple intracranial, spinal, or peripheral skin tumors that are associated with NF2.",
+   "vi": "Nhóm này gồm bất kỳ ai có người thân bậc một mắc NF2, người bệnh dưới 30 tuổi có VS một bên, hoặc bất kỳ người bệnh nào có nhiều u nội sọ, u tủy sống hay u da ngoại biên liên quan NF2."
+  },
+  {
+   "id": "s64",
+   "en": "Any offspring of patients with NF2 should have annual ophthalmology examinations starting soon after birth since cataracts can begin at a very early age.",
+   "vi": "Con của người bệnh NF2 nên được khám mắt hằng năm ngay sau sinh vì đục thủy tinh thể có thể xuất hiện từ rất sớm."
+  },
+  {
+   "id": "s65",
+   "en": "Annual neurology examinations should be started at 7 years of age or earlier if neurologic deficits are noted.",
+   "vi": "Khám thần kinh hằng năm nên bắt đầu từ 7 tuổi, hoặc sớm hơn nếu có thiếu hụt thần kinh."
+  },
+  {
+   "id": "s66",
+   "en": "We recommend biannual audiograms and annual MRI evaluations beginning at age 7. Others have recommended starting a similar screening process at 10 years of age with an MRI every other year and annually once a tumor is found [163].",
+   "vi": "Chúng tôi khuyến cáo đo thính lực hai lần mỗi năm và chụp MRI hằng năm bắt đầu từ 7 tuổi. Một số tác giả khác khuyến cáo bắt đầu quy trình sàng lọc tương tự từ 10 tuổi với MRI hai năm một lần, và hằng năm khi đã phát hiện u [163]."
+  },
+  {
+   "id": "s67",
+   "en": "Mutation screening for the first-degree relatives of NF2 patients is recommended when the probands’ mutation has been identified either from a schwannoma or from leukocyte screening [157, 164].",
+   "vi": "Sàng lọc đột biến cho người thân bậc một của người bệnh NF2 được khuyến cáo khi đã xác định được đột biến của người bệnh đầu tiên (proband), từ u bao sợi thần kinh hoặc từ sàng lọc bạch cầu [157, 164]."
+  },
+  {
+   "id": "s68",
+   "en": "Other family members at risk can be identified and screened for developing NF2 or receive appropriate genetic counseling.",
+   "vi": "Các thành viên khác trong gia đình có nguy cơ có thể được xác định và sàng lọc NF2 hoặc được tư vấn di truyền thích hợp."
+  },
+  {
+   "id": "s69",
+   "en": "Patients who are first-degree relatives of NF2 patients where the mutation in the <i>NF2</i> gene has not been identified may have more ambiguity regarding the screening of their <i>NF2</i> gene for mutations if no mutation is localized.",
+   "vi": "Với người thân bậc một của người bệnh NF2 chưa xác định được đột biến gen <i>NF2</i>, việc sàng lọc đột biến gen <i>NF2</i> có thể kém rõ ràng hơn nếu không định vị được đột biến."
+  },
+  {
+   "id": "s70",
+   "en": "Appropriate audiometric testing and neural imaging methods need to be carried out as false negatives in mutation screening can occur in up to 25% of patients.",
+   "vi": "Cần thực hiện đo thính lực và chẩn đoán hình ảnh thần kinh thích hợp vì sàng lọc đột biến có thể âm tính giả ở tới 25% người bệnh."
+  },
+  {
+   "id": "s71",
+   "en": "Annual MRI screening and biannual audiometric testing would still be recommended for children older than 7 years of age who had a negative test.",
+   "vi": "Vẫn nên chụp MRI hằng năm và đo thính lực hai lần mỗi năm ở trẻ trên 7 tuổi có xét nghiệm âm tính."
+  },
+  {
+   "id": "s72",
+   "en": "Additionally, if a mutation was detected during DNA sequencing, we recommend annual MRIs and biannual audiometric testing in order to detect the development of VS at the earliest possible stage.",
+   "vi": "Ngoài ra, nếu phát hiện đột biến khi giải trình tự DNA, chúng tôi khuyến cáo chụp MRI hằng năm và đo thính lực hai lần mỗi năm để phát hiện VS ở giai đoạn sớm nhất có thể."
+  },
+  {
+   "id": "s73",
+   "en": "Early detection in NF2 does make a significant difference in the ability to successfully preserve hearing and facial nerve function.",
+   "vi": "Phát hiện sớm NF2 thực sự tạo khác biệt đáng kể đối với khả năng bảo tồn thành công sức nghe và chức năng thần kinh mặt."
+  },
+  {
+   "id": "s74",
+   "en": "When an <i>NF2</i> mutation has already been identified in an affected family member, screening additional first-degree family members for the same mutation is considerably less costly and is recommended.",
+   "vi": "Khi đã xác định được đột biến <i>NF2</i> ở một thành viên mắc bệnh trong gia đình, việc sàng lọc cùng đột biến đó cho các thành viên bậc một khác ít tốn kém hơn nhiều và được khuyến cáo."
+  },
+  {
+   "id": "s75",
+   "en": "The sensitivity of genetic testing in this circumstance is extremely high since the DNA being screened can be directly compared to the known mutation in the affected family member.",
+   "vi": "Độ nhạy của xét nghiệm di truyền trong tình huống này rất cao vì DNA được sàng lọc có thể so sánh trực tiếp với đột biến đã biết ở thành viên mắc bệnh."
+  },
+  {
+   "id": "s76",
+   "en": "In this case, knowing with near certainty that a child does not carry an <i>NF2</i> mutation can avoid the frequent MRI examinations that would otherwise be required [48, 158].",
+   "vi": "Khi đó, biết gần như chắc chắn một trẻ không mang đột biến <i>NF2</i> có thể tránh được việc chụp MRI thường xuyên mà lẽ ra phải làm [48, 158]."
+  },
+  {
+   "id": "s77",
+   "en": "Therefore, if a family has multiple members diagnosed with NF2 and mutation testing has not been performed, it is worthwhile to identify the mutation in at least one family member so that future family members can be screened.",
+   "vi": "Vì vậy, nếu một gia đình có nhiều thành viên được chẩn đoán NF2 mà chưa làm xét nghiệm đột biến, nên xác định đột biến ở ít nhất một thành viên để có thể sàng lọc các thành viên khác sau này."
+  },
+  {
+   "id": "s78",
+   "en": "This is most effectively done when tumor tissues are available for mutation screening.",
+   "vi": "Điều này hiệu quả nhất khi có mô u để sàng lọc đột biến."
+  },
+  {
+   "id": "s79",
+   "en": "However, biopsy for genetic diagnosis alone is not suggested if tumor removal is otherwise not indicated as clinical screening protocols are also effective.",
+   "vi": "Tuy nhiên, không khuyến cáo sinh thiết chỉ để chẩn đoán di truyền nếu không có chỉ định lấy u, vì các quy trình sàng lọc lâm sàng cũng hiệu quả."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "vestibular-schwannoma",
+   "term": "vestibular schwannoma",
+   "pos": "noun phrase",
+   "ipa": "/vɛˈstɪbjələr ʃwɑːˈnoʊmə/",
+   "meaning_vi": "u bao sợi thần kinh tiền đình",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "schwann",
+     "type": "root",
+     "meaning_vi": "tế bào Schwann"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "Vestibular Schwannomas",
+     "vi_surface": "u bao sợi thần kinh tiền đình"
+    },
+    {
+     "sentence_id": "s23",
+     "surface": "Vestibular Schwannomas",
+     "vi_surface": "u bao sợi thần kinh tiền đình"
+    },
+    {
+     "sentence_id": "s32",
+     "surface": "vestibular schwannomas",
+     "vi_surface": "u bao sợi thần kinh tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "proliferation",
+   "term": "proliferation",
+   "pos": "noun",
+   "ipa": "/prəˌlɪfəˈreɪʃən/",
+   "meaning_vi": "tăng sinh",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Tế bào phân chia làm tăng số lượng.",
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "proliferation",
+     "vi_surface": "tăng sinh"
+    },
+    {
+     "sentence_id": "s5",
+     "surface": "proliferation",
+     "vi_surface": "tăng sinh"
+    },
+    {
+     "sentence_id": "s6",
+     "surface": "proliferation",
+     "vi_surface": "tăng sinh"
+    }
+   ]
+  },
+  {
+   "id": "merlin",
+   "term": "merlin",
+   "pos": "noun",
+   "ipa": "/ˈmɜːrlɪn/",
+   "meaning_vi": "merlin",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Protein ức chế khối u do gen NF2 mã hóa.",
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "merlin",
+     "vi_surface": "merlin"
+    }
+   ]
+  },
+  {
+   "id": "tumor-suppressor",
+   "term": "tumor suppressor",
+   "pos": "noun phrase",
+   "ipa": "/ˈtjuːmər səˈprɛsər/",
+   "meaning_vi": "ức chế khối u",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Gen/protein kìm hãm tế bào tăng sinh quá mức.",
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "tumor suppressor",
+     "vi_surface": "ức chế khối u"
+    },
+    {
+     "sentence_id": "s40",
+     "surface": "tumor suppressor",
+     "vi_surface": "ức chế khối u"
+    },
+    {
+     "sentence_id": "s61",
+     "surface": "tumor suppressor",
+     "vi_surface": "ức chế khối u"
+    }
+   ]
+  },
+  {
+   "id": "next-generation-sequencing",
+   "term": "next-generation sequencing",
+   "pos": "noun phrase",
+   "ipa": "/nɛkst ˌdʒɛnəˈreɪʃən ˈsiːkwənsɪŋ/",
+   "meaning_vi": "giải trình tự thế hệ mới",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Giải trình tự song song nhiều gen cùng lúc.",
+   "abbreviation": "NGS",
+   "occurrences": [
+    {
+     "sentence_id": "s29",
+     "surface": "next-generation sequencing",
+     "vi_surface": "giải trình tự thế hệ mới"
+    }
+   ]
+  },
+  {
+   "id": "variant",
+   "term": "variant",
+   "pos": "noun",
+   "ipa": "/ˈvɛəriənt/",
+   "meaning_vi": "biến thể",
+   "category": "academic",
+   "level": 1,
+   "definition_vi": "Thay đổi trong trình tự ADN so với trình tự tham chiếu.",
+   "occurrences": [
+    {
+     "sentence_id": "s30",
+     "surface": "variants",
+     "vi_surface": "biến thể"
+    }
+   ]
+  },
+  {
+   "id": "splice-site",
+   "term": "splice site",
+   "pos": "noun phrase",
+   "ipa": "/splaɪs saɪt/",
+   "meaning_vi": "vị trí cắt nối",
+   "category": "academic",
+   "level": 3,
+   "definition_vi": "Chỗ nối exon – intron, nơi ARN được cắt nối.",
+   "occurrences": [
+    {
+     "sentence_id": "s30",
+     "surface": "splice site",
+     "vi_surface": "vị trí cắt nối"
+    }
+   ]
+  },
+  {
+   "id": "frameshift",
+   "term": "frameshift",
+   "pos": "adjective",
+   "ipa": "/ˈfreɪmʃɪft/",
+   "meaning_vi": "lệch khung",
+   "category": "academic",
+   "level": 3,
+   "definition_vi": "Biến thể thêm/mất nucleotid làm lệch khung đọc.",
+   "occurrences": [
+    {
+     "sentence_id": "s30",
+     "surface": "frameshift",
+     "vi_surface": "lệch khung"
+    }
+   ]
+  },
+  {
+   "id": "missense",
+   "term": "missense",
+   "pos": "adjective",
+   "ipa": "/ˈmɪsˌsɛns/",
+   "meaning_vi": "sai nghĩa",
+   "category": "academic",
+   "level": 3,
+   "definition_vi": "Biến thể đổi một axit amin.",
+   "morphology": [
+    {
+     "part": "mis-",
+     "type": "prefix",
+     "meaning_vi": "sai"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s30",
+     "surface": "missense",
+     "vi_surface": "sai nghĩa"
+    }
+   ]
+  },
+  {
+   "id": "anomaly",
+   "term": "anomaly",
+   "pos": "noun",
+   "ipa": "/əˈnɑːməli/",
+   "meaning_vi": "dị tật",
+   "category": "disease",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s31",
+     "surface": "anomalies",
+     "vi_surface": "bất thường"
+    }
+   ]
+  },
+  {
+   "id": "signaling-pathway",
+   "term": "signaling pathway",
+   "pos": "noun phrase",
+   "ipa": "/ˈsɪɡnəlɪŋ ˈpæθweɪ/",
+   "meaning_vi": "đường tín hiệu",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Chuỗi phân tử truyền tín hiệu trong tế bào.",
+   "occurrences": [
+    {
+     "sentence_id": "s37",
+     "surface": "signaling pathway",
+     "vi_surface": "đường tín hiệu"
+    }
+   ]
+  },
+  {
+   "id": "mosaicism",
+   "term": "mosaicism",
+   "pos": "noun",
+   "ipa": "/moʊˈzeɪɪsɪzəm/",
+   "meaning_vi": "thể khảm",
+   "category": "academic",
+   "level": 3,
+   "definition_vi": "Cơ thể có hai dòng tế bào khác nhau về di truyền.",
+   "occurrences": [
+    {
+     "sentence_id": "s59",
+     "surface": "Mosaicism"
+    }
+   ]
+  },
+  {
+   "id": "audiogram",
+   "term": "audiogram",
+   "pos": "noun",
+   "ipa": "/ˈɔːdioʊɡræm/",
+   "meaning_vi": "thính lực đồ",
+   "category": "investigation",
+   "level": 1,
+   "definition_vi": "Biểu đồ ngưỡng nghe theo tần số.",
+   "morphology": [
+    {
+     "part": "audio-",
+     "type": "root",
+     "meaning_vi": "nghe"
+    },
+    {
+     "part": "-gram",
+     "type": "suffix",
+     "meaning_vi": "bản ghi"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s66",
+     "surface": "audiograms"
+    }
+   ]
+  },
+  {
+   "id": "proband",
+   "term": "proband",
+   "pos": "noun",
+   "ipa": "/ˈproʊbænd/",
+   "meaning_vi": "người đầu dòng",
+   "category": "academic",
+   "level": 3,
+   "definition_vi": "Người bệnh đầu tiên được phát hiện trong gia đình.",
+   "occurrences": [
+    {
+     "sentence_id": "s67",
+     "surface": "probands"
+    }
+   ]
+  },
+  {
+   "id": "facial-nerve",
+   "term": "facial nerve",
+   "pos": "noun phrase",
+   "ipa": "/ˈfeɪʃəl nɜːrv/",
+   "meaning_vi": "dây thần kinh mặt",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "CN VII",
+   "occurrences": [
+    {
+     "sentence_id": "s73",
+     "surface": "facial nerve"
+    }
+   ]
+  }
+ ]
+}

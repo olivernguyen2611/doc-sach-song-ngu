@@ -1,0 +1,1154 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch11",
+ "lesson_id": "ch11-l05",
+ "title_en": "Dix-Hallpike Maneuver",
+ "title_vi": "Nghiệm pháp Dix-Hallpike",
+ "specialty": "ent",
+ "source": {
+  "pages": "173-174"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "173"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s8",
+    "s9",
+    "s10"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s11"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s12",
+    "s13",
+    "s14",
+    "s15"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "page_marker",
+   "page": "174"
+  },
+  {
+   "id": "b8",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s16"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s17",
+    "s18",
+    "s19",
+    "s20"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s28",
+    "s29"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s30"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s39"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s40",
+    "s41",
+    "s42"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s43"
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "references",
+   "items": [
+    {
+     "sentence_ids": [
+      "s44"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s45"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s46"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s47"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s48"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s49"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s50"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s51"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s52"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s53"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s54"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s55"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s56"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s57"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s58"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s59"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s60"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s61"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s62"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s63"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s64"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s65"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s66"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s67"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s68"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s69"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s70"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s71"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s72"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s73"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s74"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s75"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s76"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s77"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s78"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s79"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s80"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s81"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s82"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s83"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s84"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s85"
+     ]
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Dix-Hallpike Maneuver",
+   "vi": "Nghiệm pháp Dix-Hallpike"
+  },
+  {
+   "id": "s2",
+   "en": "The Dix-Hallpike maneuver is the classic maneuver utilized to detect benign positional paroxysmal vertigo, specifically involving the posterior semicircular canals, which is the most common variant of benign positional paroxysmal vertigo [39].",
+   "vi": "Nghiệm pháp Dix-Hallpike là nghiệm pháp kinh điển dùng để phát hiện chóng mặt tư thế kịch phát lành tính, cụ thể là thể liên quan ống bán khuyên sau – thể thường gặp nhất [39]."
+  },
+  {
+   "id": "s3",
+   "en": "The maneuver is performed by turning the patient’s head 45° in the direction of the side being tested with patient started in a seated position [39].",
+   "vi": "Nghiệm pháp được thực hiện bằng cách xoay đầu người bệnh 45° về phía bên cần khám khi người bệnh đang ngồi [39]."
+  },
+  {
+   "id": "s4",
+   "en": "The patient is then rapidly laid supine while the head is kept turned [39].",
+   "vi": "Sau đó nhanh chóng cho người bệnh nằm ngửa trong khi vẫn giữ đầu xoay [39]."
+  },
+  {
+   "id": "s5",
+   "en": "The neck is then slightly extended [39].",
+   "vi": "Cổ được ngửa nhẹ [39]."
+  },
+  {
+   "id": "s6",
+   "en": "Subjective vertigo is considered subjectively positive [39].",
+   "vi": "Có chóng mặt chủ quan được coi là dương tính chủ quan [39]."
+  },
+  {
+   "id": "s7",
+   "en": "Torsional nystagmus in the direction of the affected ear is considered an objective positive result [39].",
+   "vi": "Rung giật nhãn cầu xoay theo hướng tai bệnh được coi là kết quả dương tính khách quan [39]."
+  },
+  {
+   "id": "s8",
+   "en": "Lateral canal benign positional paroxysmal vertigo can be assessed with a supine roll test [40].",
+   "vi": "Chóng mặt tư thế kịch phát lành tính ống bán khuyên ngoài được đánh giá bằng nghiệm pháp lăn ở tư thế nằm ngửa [40]."
+  },
+  {
+   "id": "s9",
+   "en": "The patient is laid supine, and the head is then rotated to right ear down and left ear down positions (the test ear is whichever ear is closest to the ground) [40].",
+   "vi": "Người bệnh nằm ngửa, sau đó xoay đầu sang tư thế tai phải xuống dưới rồi tai trái xuống dưới (tai được khám là tai gần mặt đất hơn) [40]."
+  },
+  {
+   "id": "s10",
+   "en": "Geotropic nystagmus is considered a positive result concerning for lateral canal benign positional paroxysmal vertigo of the lateral canal of the test ear [40].",
+   "vi": "Rung giật nhãn cầu hướng đất được coi là kết quả dương tính, gợi ý chóng mặt tư thế kịch phát lành tính ống bán khuyên ngoài của tai được khám [40]."
+  },
+  {
+   "id": "s11",
+   "en": "Head Thrust Test",
+   "vi": "Nghiệm pháp đẩy đầu"
+  },
+  {
+   "id": "s12",
+   "en": "The head thrust test evaluates for unilateral vestibular weakness.",
+   "vi": "Nghiệm pháp đẩy đầu đánh giá tình trạng giảm chức năng tiền đình một bên."
+  },
+  {
+   "id": "s13",
+   "en": "The test is performed by rapidly rotating the head to the left or right with the chin inclined 30° downward.",
+   "vi": "Nghiệm pháp được thực hiện bằng cách xoay nhanh đầu sang trái hoặc phải với cằm cúi xuống 30°."
+  },
+  {
+   "id": "s14",
+   "en": "Normal response is no nystagmus or 1–2 beats of catch-up saccades [41].",
+   "vi": "Đáp ứng bình thường là không có rung giật nhãn cầu hoặc chỉ 1–2 nhịp sóng giật bù trừ [41]."
+  },
+  {
+   "id": "s15",
+   "en": "A notable contralateral catch-up saccade will appear immediately following the rapid head turn in the direction of the weak ear, which would be concerning for a unilateral vestibular weakness [41].",
+   "vi": "Một sóng giật bù trừ rõ hướng về bên đối diện xuất hiện ngay sau động tác xoay đầu nhanh về phía tai yếu, gợi ý giảm chức năng tiền đình một bên [41]."
+  },
+  {
+   "id": "s16",
+   "en": "Cranial Nerve Exam",
+   "vi": "Khám dây thần kinh sọ"
+  },
+  {
+   "id": "s17",
+   "en": "A thorough cranial nerve examination is indicated in all otologic patients.",
+   "vi": "Khám đầy đủ các dây thần kinh sọ được chỉ định cho mọi người bệnh tai học."
+  },
+  {
+   "id": "s18",
+   "en": "Cranial nerves 1 and 9 are not routinely tested except with evaluation for a gag reflex in the latter. Examination begins with assessment of visual fields for cranial nerve 2. Cranial nerves 3, 4, and 6 are then assessed with gaze testing to evaluate extraocular motion.",
+   "vi": "Dây thần kinh sọ 1 và 9 thường không được khám thường quy, trừ việc đánh giá phản xạ nôn với dây 9. Khám bắt đầu bằng đánh giá thị trường cho dây thần kinh sọ 2. Các dây 3, 4 và 6 được đánh giá bằng nghiệm pháp nhìn theo hướng để khảo sát vận nhãn ngoài."
+  },
+  {
+   "id": "s19",
+   "en": "Cranial nerve 5 is then assessed by light touch or pinprick of the skin along the forehead, cheek, chin, and preauricular areas corresponding to V1, V2, and V3, respectively.",
+   "vi": "Dây 5 được đánh giá bằng sờ nhẹ hay châm kim trên da vùng trán, má, cằm và trước tai, tương ứng với V1, V2 và V3."
+  },
+  {
+   "id": "s20",
+   "en": "Comparing contraction of the masseter and temporalis muscles bilaterally provides an assessment of the motor division of cranial nerve 5.",
+   "vi": "So sánh sự co cơ cắn và cơ thái dương hai bên cho phép đánh giá nhánh vận động của dây thần kinh sọ 5."
+  },
+  {
+   "id": "s21",
+   "en": "Cranial nerve 7 is assessed by evaluating facial function in all distal branch muscle groups (frontalis, zygomaticus major, nasalis, depressor labii, mentalis, orbicularis oculi and oris).",
+   "vi": "Dây thần kinh sọ 7 được đánh giá bằng cách khám chức năng mặt ở tất cả các nhóm cơ của nhánh tận (cơ trán, cơ gò má lớn, cơ mũi, cơ hạ môi dưới, cơ cằm, cơ vòng mắt và cơ vòng miệng)."
+  },
+  {
+   "id": "s22",
+   "en": "Facial nerve deficits are commonly graded with the House-Brackmann scale (Table 11.4) [42].",
+   "vi": "Thiếu hụt dây thần kinh mặt thường được phân độ theo thang House-Brackmann (Bảng 11.4) [42]."
+  },
+  {
+   "id": "s23",
+   "en": "Cranial nerve 8 has already been examined with the tuning fork exam as described above.",
+   "vi": "Dây thần kinh sọ 8 đã được khám bằng âm thoa như mô tả ở trên."
+  },
+  {
+   "id": "s24",
+   "en": "Cranial nerve 10 can be assessed by palate elevation or by flexible laryngoscopy and examination for vocal cord mobility.",
+   "vi": "Dây 10 được đánh giá bằng cách quan sát màn hầu nâng lên hoặc nội soi thanh quản ống mềm khảo sát di động dây thanh."
+  },
+  {
+   "id": "s25",
+   "en": "Cranial nerve 11 is examined by abduction of arms above head, shoulder shrug, and head turn.",
+   "vi": "Dây 11 được khám bằng động tác dang tay lên quá đầu, nhún vai và quay đầu."
+  },
+  {
+   "id": "s26",
+   "en": "Cranial nerve 12 is assessed by asking the patient to protrude their tongue out of the mouth and move it from side to side.",
+   "vi": "Dây 12 được đánh giá bằng cách yêu cầu người bệnh thè lưỡi ra khỏi miệng và đưa lưỡi sang hai bên."
+  },
+  {
+   "id": "s27",
+   "en": "Hypoglossal deficits show deviation of the mobile tongue toward the side of the deficit with protrusion and inability to lateralize the tongue toward the contralateral side.",
+   "vi": "Thiếu hụt dây hạ thiệt biểu hiện bằng lưỡi lệch về bên tổn thương khi thè ra và không đưa được lưỡi sang bên đối diện."
+  },
+  {
+   "id": "s28",
+   "en": "<b>Table 11.4</b> House-Brackmann facial nerve grading scale Grade Description I Normal facial function in all areas II <i>Gross:</i> slight weakness noticeable on close inspection; may have very slight synkinesis <i>At rest:</i> normal symmetry and tone <i>Motion</i> <i>Forehead:</i> moderate to good function <i>Eye:</i> complete closure with minimum effort <i>Mouth:</i> slight asymmetry III <i>Gross:</i> obvious but not disfiguring difference between two sides; noticeable but not severe synkinesis.",
+   "vi": "<b>Bảng 11.4</b> Thang phân độ chức năng thần kinh mặt House-Brackmann Độ Mô tả I Chức năng mặt bình thường ở mọi vùng II <i>Tổng quát:</i> yếu nhẹ chỉ thấy khi quan sát kỹ; có thể có đồng vận rất nhẹ <i>Khi nghỉ:</i> cân xứng và trương lực bình thường <i>Khi vận động</i> <i>Trán:</i> chức năng từ trung bình đến tốt <i>Mắt:</i> nhắm kín với gắng sức tối thiểu <i>Miệng:</i> mất cân xứng nhẹ III <i>Tổng quát:</i> khác biệt rõ giữa hai bên nhưng chưa biến dạng; đồng vận thấy rõ nhưng không nặng."
+  },
+  {
+   "id": "s29",
+   "en": "Contracture and/ or hemifacial spasm <i>At rest:</i> normal symmetry and tone <i>Motion</i> <i>Forehead:</i> slight to moderate movement <i>Eye:</i> complete closure with effort <i>Mouth:</i> slightly weak with maximum effort IV <i>Gross:</i> obvious weakness and/or disfiguring asymmetry <i>At rest:</i> normal symmetry and tone <i>Motion</i> Forehead: none <i>Eye:</i> incomplete closure <i>Mouth:</i> asymmetric with maximum effort V <i>Gross:</i> only barely perceptible motion At rest: asymmetry Motion Forehead: none <i>Eye:</i> incomplete closure <i>Mouth:</i> slight movement VI No movement Adapted from [42]",
+   "vi": "Có co rút và/hoặc co thắt nửa mặt <i>Khi nghỉ:</i> cân xứng và trương lực bình thường <i>Khi vận động</i> <i>Trán:</i> vận động từ nhẹ đến trung bình <i>Mắt:</i> nhắm kín khi gắng sức <i>Miệng:</i> hơi yếu khi gắng sức tối đa IV <i>Tổng quát:</i> yếu rõ và/hoặc mất cân xứng gây biến dạng <i>Khi nghỉ:</i> cân xứng và trương lực bình thường <i>Khi vận động</i> Trán: không vận động <i>Mắt:</i> nhắm không kín <i>Miệng:</i> mất cân xứng khi gắng sức tối đa V <i>Tổng quát:</i> chỉ còn vận động rất khó nhận thấy Khi nghỉ: mất cân xứng Khi vận động Trán: không vận động <i>Mắt:</i> nhắm không kín <i>Miệng:</i> vận động nhẹ VI Không vận động Phỏng theo [42]"
+  },
+  {
+   "id": "s30",
+   "en": "Cerebellar Testing",
+   "vi": "Khám tiểu não"
+  },
+  {
+   "id": "s31",
+   "en": "Cerebellar testing is recommended in evaluation of patients with vertigo or disequilibrium to better assess for central causes of dizziness.",
+   "vi": "Khám tiểu não được khuyến cáo khi đánh giá người bệnh chóng mặt hay mất thăng bằng để đánh giá tốt hơn các nguyên nhân trung ương."
+  },
+  {
+   "id": "s32",
+   "en": "Examination usually involves fingernose-finger, heel-to-toe testing, rapid alternating movements, and tandem gait.",
+   "vi": "Thăm khám thường gồm nghiệm pháp ngón tay – mũi – ngón tay, đi gót chạm mũi bàn chân, các động tác luân phiên nhanh và đi theo đường thẳng."
+  },
+  {
+   "id": "s33",
+   "en": "Poor coordination on these exercises may point to cerebellar dysfunction [7].",
+   "vi": "Phối hợp kém trong các động tác này có thể chỉ điểm rối loạn chức năng tiểu não [7]."
+  },
+  {
+   "id": "s34",
+   "en": "Consistently falling to one side on gait testing can also be a sign of an uncompensated vestibular lesion [7].",
+   "vi": "Luôn ngã về một bên khi khám dáng đi cũng có thể là dấu hiệu tổn thương tiền đình chưa bù trừ [7]."
+  },
+  {
+   "id": "s35",
+   "en": "The Romberg test consists of having a patient stand still with eyes closed.",
+   "vi": "Nghiệm pháp Romberg là cho người bệnh đứng yên và nhắm mắt."
+  },
+  {
+   "id": "s36",
+   "en": "Falling to one side can be caused by cerebellar disease or by uncompensated unilateral vestibular loss [7].",
+   "vi": "Ngã về một bên có thể do bệnh lý tiểu não hoặc do mất chức năng tiền đình một bên chưa bù trừ [7]."
+  },
+  {
+   "id": "s37",
+   "en": "The Fukuda test consists of marching in place with eyes closed and arms extended anteriorly.",
+   "vi": "Nghiệm pháp Fukuda là giậm chân tại chỗ với mắt nhắm và hai tay duỗi thẳng ra trước."
+  },
+  {
+   "id": "s38",
+   "en": "If there is a vestibular lesion, the arms may deviate toward the side of the lesion [7].",
+   "vi": "Nếu có tổn thương tiền đình, hai tay có thể lệch về phía bên tổn thương [7]."
+  },
+  {
+   "id": "s39",
+   "en": "Conclusion",
+   "vi": "Kết luận"
+  },
+  {
+   "id": "s40",
+   "en": "A thorough and focused history and physical examination can significantly narrow the differential diagnosis when evaluating a patient’s chief complaint.",
+   "vi": "Hỏi bệnh và thăm khám kỹ lưỡng, có trọng tâm có thể thu hẹp đáng kể chẩn đoán phân biệt khi đánh giá lý do đến khám của người bệnh."
+  },
+  {
+   "id": "s41",
+   "en": "With a preliminary or presumptive diagnosis, the clinician can then pursue appropriate confirmatory studies, including audiological, vestibular, radiological, and laboratory tests which are dealt with in depth in later chapters.",
+   "vi": "Với một chẩn đoán sơ bộ hay chẩn đoán giả định, bác sĩ lâm sàng có thể tiến hành các thăm dò khẳng định phù hợp, gồm thăm dò thính học, tiền đình, chẩn đoán hình ảnh và xét nghiệm, được trình bày chi tiết ở các chương sau."
+  },
+  {
+   "id": "s42",
+   "en": "A more focused and efficacious use of ancillary testing can thereby allow one to work through a differential diagnosis in both a time-efficient and a costeffective manner.",
+   "vi": "Việc sử dụng các thăm dò bổ trợ một cách có trọng tâm và hiệu quả hơn nhờ đó cho phép đi qua chẩn đoán phân biệt một cách vừa tiết kiệm thời gian vừa hiệu quả về chi phí."
+  },
+  {
+   "id": "s43",
+   "en": "References",
+   "vi": "Tài liệu tham khảo"
+  },
+  {
+   "id": "s44",
+   "en": "Nadol JB, Merchant SN. Otologic manifestations of systemic disease. In: Flint PW, Haughey BH, Lund VJ, et al., editors. Cummings otolaryngology - head & neck surgery. 6th ed. Philadelphia, PA: Saunders; 2015. p. 2301–18.",
+   "vi": "Nadol JB, Merchant SN. Otologic manifestations of systemic disease. In: Flint PW, Haughey BH, Lund VJ, et al., editors. Cummings otolaryngology - head & neck surgery. 6th ed. Philadelphia, PA: Saunders; 2015. p. 2301–18.",
+   "no_translate": true
+  },
+  {
+   "id": "s45",
+   "en": "Bachman J. Improving care with an automated patient history. Fam Pract Manag. 2007;14(7):39–43.",
+   "vi": "Bachman J. Improving care with an automated patient history. Fam Pract Manag. 2007;14(7):39–43.",
+   "no_translate": true
+  },
+  {
+   "id": "s46",
+   "en": "Wong BY, Capper R. Incidence of vestibular schwannoma and incidental findings on the magnetic resonance imaging and computed tomography scans of patients from a direct referral audiology clinic. J Laryngol Otol. 2012;126(7):658–62.",
+   "vi": "Wong BY, Capper R. Incidence of vestibular schwannoma and incidental findings on the magnetic resonance imaging and computed tomography scans of patients from a direct referral audiology clinic. J Laryngol Otol. 2012;126(7):658–62.",
+   "no_translate": true
+  },
+  {
+   "id": "s47",
+   "en": "Stachler RJ, Chandrasekhar SS, Archer SM, et al. Clinical Practice Guideline. Otolaryngol Head Neck Surg. 2012;146(3_suppl):S1–S35.",
+   "vi": "Stachler RJ, Chandrasekhar SS, Archer SM, et al. Clinical Practice Guideline. Otolaryngol Head Neck Surg. 2012;146(3_suppl):S1–S35.",
+   "no_translate": true
+  },
+  {
+   "id": "s48",
+   "en": "Bauer CA, Jenkins HA. Otologic symptoms and syndromes. In: Flint PW, Haughey BH, Lund VJ, et al., editors. Cummings oto-laryngology - head & neck surgery. 6th ed. Philadelphia, PA: Saunders; 2015. p. 2401–10.",
+   "vi": "Bauer CA, Jenkins HA. Otologic symptoms and syndromes. In: Flint PW, Haughey BH, Lund VJ, et al., editors. Cummings oto-laryngology - head & neck surgery. 6th ed. Philadelphia, PA: Saunders; 2015. p. 2401–10.",
+   "no_translate": true
+  },
+  {
+   "id": "s49",
+   "en": "Rudic M, Keogh I, Wagner R, et al. The pathophysiology of otosclerosis: review of current research. Hear Res. 2015;330(Pt A):51–6.",
+   "vi": "Rudic M, Keogh I, Wagner R, et al. The pathophysiology of otosclerosis: review of current research. Hear Res. 2015;330(Pt A):51–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s50",
+   "en": "O’Malley MR, Haynes DS. Clinical Diagnosis. In: Gulya AJ, Minor LB, Poe D, editors. Glasscock-Shambaugh Surgery of the Ear. 6th ed. Shelton, CT: PMPH-USA; 2010. p. 171–88.",
+   "vi": "O’Malley MR, Haynes DS. Clinical Diagnosis. In: Gulya AJ, Minor LB, Poe D, editors. Glasscock-Shambaugh Surgery of the Ear. 6th ed. Shelton, CT: PMPH-USA; 2010. p. 171–88.",
+   "no_translate": true
+  },
+  {
+   "id": "s51",
+   "en": "van der Hulst RJ, Dreschler WA, Urbanus NA. High frequency audiometry in prospective clinical research of ototoxicity due to platinum derivatives. Ann Otol Rhinol Laryngol. 1988;97(2 Pt 1):133–7.",
+   "vi": "van der Hulst RJ, Dreschler WA, Urbanus NA. High frequency audiometry in prospective clinical research of ototoxicity due to platinum derivatives. Ann Otol Rhinol Laryngol. 1988;97(2 Pt 1):133–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s52",
+   "en": "Rybak LP. Ototoxicity of loop diuretics. Otolaryngol Clin N Am. 1993;26(5):829–44.",
+   "vi": "Rybak LP. Ototoxicity of loop diuretics. Otolaryngol Clin N Am. 1993;26(5):829–44.",
+   "no_translate": true
+  },
+  {
+   "id": "s53",
+   "en": "Jung TT, Rhee CK, Lee CS, Park YS, Choi DC. Ototoxicity of salicylate, nonsteroidal antiinflammatory drugs, and quinine. Otolaryngol Clin N Am. 1993;26(5):791–810.",
+   "vi": "Jung TT, Rhee CK, Lee CS, Park YS, Choi DC. Ototoxicity of salicylate, nonsteroidal antiinflammatory drugs, and quinine. Otolaryngol Clin N Am. 1993;26(5):791–810.",
+   "no_translate": true
+  },
+  {
+   "id": "s54",
+   "en": "Rybak LP, Brenner MJ. Vestibular and auditory ototoxicity. In: Flint PW, Haughey BH, Lund VJ, et al., editors. Cummings otolaryngology - head & neck surgery. 6th ed. Philadelphia, PA: Saunders; 2015. p. 2369–82.",
+   "vi": "Rybak LP, Brenner MJ. Vestibular and auditory ototoxicity. In: Flint PW, Haughey BH, Lund VJ, et al., editors. Cummings otolaryngology - head & neck surgery. 6th ed. Philadelphia, PA: Saunders; 2015. p. 2369–82.",
+   "no_translate": true
+  },
+  {
+   "id": "s55",
+   "en": "Kentala E, Rauch SD. A practical assessment algorithm for diagnosis of dizziness. Otolaryngol Head Neck Surg. 2003;128(1):54–9.",
+   "vi": "Kentala E, Rauch SD. A practical assessment algorithm for diagnosis of dizziness. Otolaryngol Head Neck Surg. 2003;128(1):54–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s56",
+   "en": "Hullar TE, Zee DS, Minor LB. Evaluation of the patient with dizziness. In: Flint PW, Haughey BH, Lund VJ, et al., editors. Cummings otolaryngology - head & neck surgery. 6th ed. Philadelphia, PA: Saunders; 2015. p. 2301–18.",
+   "vi": "Hullar TE, Zee DS, Minor LB. Evaluation of the patient with dizziness. In: Flint PW, Haughey BH, Lund VJ, et al., editors. Cummings otolaryngology - head & neck surgery. 6th ed. Philadelphia, PA: Saunders; 2015. p. 2301–18.",
+   "no_translate": true
+  },
+  {
+   "id": "s57",
+   "en": "DeFlorio PT, Silbergleit R. Mal de debarquement presenting in the Emergency Department. J Emerg Med. 2006;31(4):377–9.",
+   "vi": "DeFlorio PT, Silbergleit R. Mal de debarquement presenting in the Emergency Department. J Emerg Med. 2006;31(4):377–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s58",
+   "en": "Kutz JW Jr. The dizzy patient. Med Clin North Am. 2010;94(5):989–1002.",
+   "vi": "Kutz JW Jr. The dizzy patient. Med Clin North Am. 2010;94(5):989–1002.",
+   "no_translate": true
+  },
+  {
+   "id": "s59",
+   "en": "O'Connell Ferster AP, Priesol AJ, Isildak H. The clinical manifestations of vestibular migraine: a review. Auris Nasus Larynx. 2017;44(3):249–52.",
+   "vi": "O'Connell Ferster AP, Priesol AJ, Isildak H. The clinical manifestations of vestibular migraine: a review. Auris Nasus Larynx. 2017;44(3):249–52.",
+   "no_translate": true
+  },
+  {
+   "id": "s60",
+   "en": "Meyer A, Bouchetemble P, Costentin B, Dehesdin D, Lerosey Y, Marie JP. Lateral semicircular canal fistula in cholesteatoma: diagnosis and management. Eur Arch Otorrinolaringol. 2016;273(8):2055–63.",
+   "vi": "Meyer A, Bouchetemble P, Costentin B, Dehesdin D, Lerosey Y, Marie JP. Lateral semicircular canal fistula in cholesteatoma: diagnosis and management. Eur Arch Otorrinolaringol. 2016;273(8):2055–63.",
+   "no_translate": true
+  },
+  {
+   "id": "s61",
+   "en": "Gadre AK, Chole RA. The changing face of petrous apicitis-a 40-year experience. Laryngoscope. 2017.",
+   "vi": "Gadre AK, Chole RA. The changing face of petrous apicitis-a 40-year experience. Laryngoscope. 2017.",
+   "no_translate": true
+  },
+  {
+   "id": "s62",
+   "en": "Hertzano R, Teplitzky TB, Eisenman DJ. Clinical evaluation of tinnitus. Neuroimaging Clin N Am. 2016;26(2):197–205.",
+   "vi": "Hertzano R, Teplitzky TB, Eisenman DJ. Clinical evaluation of tinnitus. Neuroimaging Clin N Am. 2016;26(2):197–205.",
+   "no_translate": true
+  },
+  {
+   "id": "s63",
+   "en": "Mattox DE, Hudgins P. Algorithm for evaluation of pulsatile tinnitus. Acta Otolaryngol. 2008;128(4):427–31.",
+   "vi": "Mattox DE, Hudgins P. Algorithm for evaluation of pulsatile tinnitus. Acta Otolaryngol. 2008;128(4):427–31.",
+   "no_translate": true
+  },
+  {
+   "id": "s64",
+   "en": "Siddiq MA, Samra MJ. Otalgia. BMJ. 2008;336(7638):276–7.",
+   "vi": "Siddiq MA, Samra MJ. Otalgia. BMJ. 2008;336(7638):276–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s65",
+   "en": "Brant JA, Ruckenstein MJ. Infections of the external ear. In: Flint PW, Haughey BH, Lund VJ, et al., editors. Cummings otolaryngology - head & neck surgery. 6th ed. Philadelphia, PA: Saunders; 2015. p. 2115–22.",
+   "vi": "Brant JA, Ruckenstein MJ. Infections of the external ear. In: Flint PW, Haughey BH, Lund VJ, et al., editors. Cummings otolaryngology - head & neck surgery. 6th ed. Philadelphia, PA: Saunders; 2015. p. 2115–22.",
+   "no_translate": true
+  },
+  {
+   "id": "s66",
+   "en": "Kemink JL, Graham MD. Osteomas and exostoses of the external auditory canal - medical and surgical management. J Otolaryngol. 1982;11(2):101–6.",
+   "vi": "Kemink JL, Graham MD. Osteomas and exostoses of the external auditory canal - medical and surgical management. J Otolaryngol. 1982;11(2):101–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s67",
+   "en": "Persaud RA, Hajioff D, Thevasagayam MS, Wareing MJ, Wright A. Keratosis obturans and external ear canal cholesteatoma: how and why we should distinguish between these conditions. Clin Otolaryngol Allied Sci. 2004;29(6):577–81.",
+   "vi": "Persaud RA, Hajioff D, Thevasagayam MS, Wareing MJ, Wright A. Keratosis obturans and external ear canal cholesteatoma: how and why we should distinguish between these conditions. Clin Otolaryngol Allied Sci. 2004;29(6):577–81.",
+   "no_translate": true
+  },
+  {
+   "id": "s68",
+   "en": "Ruggles RL, Koconis CA. Tympanic perforations: safe or not? Laryngoscope. 1967;77(3):337–40.",
+   "vi": "Ruggles RL, Koconis CA. Tympanic perforations: safe or not? Laryngoscope. 1967;77(3):337–40.",
+   "no_translate": true
+  },
+  {
+   "id": "s69",
+   "en": "Chole RA. Chronic otitis media, mastoiditis, and petrositis. In: Flint PW, Haughey BH, Lund VJ, et al., editors. Cummings otolaryngology - head & neck surgery. 6th ed. Philadelphia, PA: Saunders; 2015. p. 2139–55.",
+   "vi": "Chole RA. Chronic otitis media, mastoiditis, and petrositis. In: Flint PW, Haughey BH, Lund VJ, et al., editors. Cummings otolaryngology - head & neck surgery. 6th ed. Philadelphia, PA: Saunders; 2015. p. 2139–55.",
+   "no_translate": true
+  },
+  {
+   "id": "s70",
+   "en": "Schilder AG, Chonmaitree T, Cripps AW, et al. Otitis media. Nat Rev Dis Primers. 2016;2:16063.",
+   "vi": "Schilder AG, Chonmaitree T, Cripps AW, et al. Otitis media. Nat Rev Dis Primers. 2016;2:16063.",
+   "no_translate": true
+  },
+  {
+   "id": "s71",
+   "en": "Neilson LJ, Hussain SS. Management of granular myringitis: a systematic review. J Laryngol Otol. 2008;122(1):3–10.",
+   "vi": "Neilson LJ, Hussain SS. Management of granular myringitis: a systematic review. J Laryngol Otol. 2008;122(1):3–10.",
+   "no_translate": true
+  },
+  {
+   "id": "s72",
+   "en": "May M. Red chorda tympani nerve and Bell’s palsy. Laryngoscope. 1974;84(9):1507–13.",
+   "vi": "May M. Red chorda tympani nerve and Bell’s palsy. Laryngoscope. 1974;84(9):1507–13.",
+   "no_translate": true
+  },
+  {
+   "id": "s73",
+   "en": "May M. Red chorda tympani nerve in Herpes Zoster oticus. Laryngoscope. 1976;86(10):1572.",
+   "vi": "May M. Red chorda tympani nerve in Herpes Zoster oticus. Laryngoscope. 1976;86(10):1572.",
+   "no_translate": true
+  },
+  {
+   "id": "s74",
+   "en": "Sweeney AD, Carlson ML, Wanna GB, Bennett ML. Glomus tympanicum tumors. Otolaryngol Clin N Am. 2015;48(2):293–304.",
+   "vi": "Sweeney AD, Carlson ML, Wanna GB, Bennett ML. Glomus tympanicum tumors. Otolaryngol Clin N Am. 2015;48(2):293–304.",
+   "no_translate": true
+  },
+  {
+   "id": "s75",
+   "en": "Carlson ML, Sweeney AD, Pelosi S, Wanna GB, Glasscock ME 3rd, Haynes DS. Glomus tympanicum: a review of 115 cases over 4 decades. Otolaryngol Head Neck Surg. 2015;152(1):136–42.",
+   "vi": "Carlson ML, Sweeney AD, Pelosi S, Wanna GB, Glasscock ME 3rd, Haynes DS. Glomus tympanicum: a review of 115 cases over 4 decades. Otolaryngol Head Neck Surg. 2015;152(1):136–42.",
+   "no_translate": true
+  },
+  {
+   "id": "s76",
+   "en": "House JW, Cunningham CD. Otosclerosis. In: Flint PW, Haughey BH, Lund VJ, et al., editors. Cummings otolaryngology - head & neck surgery. 6th ed. Philadelphia, PA: Saunders; 2015. p. 2211–9.",
+   "vi": "House JW, Cunningham CD. Otosclerosis. In: Flint PW, Haughey BH, Lund VJ, et al., editors. Cummings otolaryngology - head & neck surgery. 6th ed. Philadelphia, PA: Saunders; 2015. p. 2211–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s77",
+   "en": "Teasley RA, Backous DB. Clinical assessment and surgical treatment of conductive hearing loss. In: Flint PW, Haughey BH, Lund VJ, et al., editors. Cummings otolaryngology - head & neck surgery. 6th ed. Philadelphia, PA: Saunders; 2015. p. 2200–10.",
+   "vi": "Teasley RA, Backous DB. Clinical assessment and surgical treatment of conductive hearing loss. In: Flint PW, Haughey BH, Lund VJ, et al., editors. Cummings otolaryngology - head & neck surgery. 6th ed. Philadelphia, PA: Saunders; 2015. p. 2200–10.",
+   "no_translate": true
+  },
+  {
+   "id": "s78",
+   "en": "Hennebert C. A new syndrome in hereditary syphilis of the labyrinth. Presse Med Belg Brux. 1911;63:467.",
+   "vi": "Hennebert C. A new syndrome in hereditary syphilis of the labyrinth. Presse Med Belg Brux. 1911;63:467.",
+   "no_translate": true
+  },
+  {
+   "id": "s79",
+   "en": "Nadol JB Jr. Positive Hennebert’s sign in Meniere’s disease. Arch Otolaryngol. 1977;103(9):524–30.",
+   "vi": "Nadol JB Jr. Positive Hennebert’s sign in Meniere’s disease. Arch Otolaryngol. 1977;103(9):524–30.",
+   "no_translate": true
+  },
+  {
+   "id": "s80",
+   "en": "Minor LB, Solomon D, Zinreich JS, Zee DS. Sound-and/or pressureinduced vertigo due to bone dehiscence of the superior semicircular canal. Arch Otolaryngol Head Neck Surg. 1998;124(3):249–58.",
+   "vi": "Minor LB, Solomon D, Zinreich JS, Zee DS. Sound-and/or pressureinduced vertigo due to bone dehiscence of the superior semicircular canal. Arch Otolaryngol Head Neck Surg. 1998;124(3):249–58.",
+   "no_translate": true
+  },
+  {
+   "id": "s81",
+   "en": "Minor LB. Superior canal dehiscence syndrome. Am J Otol. 2000;21(1):9–19.",
+   "vi": "Minor LB. Superior canal dehiscence syndrome. Am J Otol. 2000;21(1):9–19.",
+   "no_translate": true
+  },
+  {
+   "id": "s82",
+   "en": "Dix MR, Hallpike CS. The pathology symptomatology and diagnosis of certain common disorders of the vestibular system. Proc R Soc Med. 1952;45(6):341–54.",
+   "vi": "Dix MR, Hallpike CS. The pathology symptomatology and diagnosis of certain common disorders of the vestibular system. Proc R Soc Med. 1952;45(6):341–54.",
+   "no_translate": true
+  },
+  {
+   "id": "s83",
+   "en": "Imai T, Takeda N, Ikezono T, et al. Classification, diagnostic criteria and management of benign paroxysmal positional vertigo. Auris Nasus Larynx. 2017;44(1):1–6.",
+   "vi": "Imai T, Takeda N, Ikezono T, et al. Classification, diagnostic criteria and management of benign paroxysmal positional vertigo. Auris Nasus Larynx. 2017;44(1):1–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s84",
+   "en": "Hain TC, Fetter M, Zee DS. Head-shaking nystagmus in patients with unilateral peripheral vestibular lesions. Am J Otolaryngol. 1987;8(1):36–47.",
+   "vi": "Hain TC, Fetter M, Zee DS. Head-shaking nystagmus in patients with unilateral peripheral vestibular lesions. Am J Otolaryngol. 1987;8(1):36–47.",
+   "no_translate": true
+  },
+  {
+   "id": "s85",
+   "en": "House JW, Brackmann DE. Facial nerve grading system. Otolaryngol Head Neck Surg. 1985;93(2):146–7.",
+   "vi": "House JW, Brackmann DE. Facial nerve grading system. Otolaryngol Head Neck Surg. 1985;93(2):146–7.",
+   "no_translate": true
+  }
+ ],
+ "vocab": [
+  {
+   "id": "dix-hallpike-maneuver",
+   "term": "Dix-Hallpike maneuver",
+   "pos": "noun phrase",
+   "ipa": "/dɪks ˈhɔːlpaɪk məˈnuːvər/",
+   "meaning_vi": "nghiệm pháp Dix-Hallpike",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Đặt tư thế đầu để gây rung giật nhãn cầu trong chóng mặt tư thế.",
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "Dix-Hallpike Maneuver",
+     "vi_surface": "Nghiệm pháp Dix-Hallpike"
+    },
+    {
+     "sentence_id": "s2",
+     "surface": "Dix-Hallpike maneuver",
+     "vi_surface": "Nghiệm pháp Dix-Hallpike"
+    }
+   ]
+  },
+  {
+   "id": "vertigo",
+   "term": "vertigo",
+   "pos": "noun",
+   "ipa": "/ˈvɜːrtɪɡoʊ/",
+   "meaning_vi": "chóng mặt",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "vertigo",
+     "vi_surface": "chóng mặt"
+    },
+    {
+     "sentence_id": "s6",
+     "surface": "vertigo",
+     "vi_surface": "chóng mặt"
+    },
+    {
+     "sentence_id": "s8",
+     "surface": "vertigo",
+     "vi_surface": "Chóng mặt"
+    }
+   ]
+  },
+  {
+   "id": "semicircular-canal",
+   "term": "semicircular canal",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛmiˈsɜːrkjələr kəˈnæl/",
+   "meaning_vi": "ống bán khuyên",
+   "category": "anatomy",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "semi-",
+     "type": "prefix",
+     "meaning_vi": "nửa"
+    },
+    {
+     "part": "circul-",
+     "type": "root",
+     "meaning_vi": "vòng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "semicircular canals",
+     "vi_surface": "ống bán khuyên"
+    }
+   ]
+  },
+  {
+   "id": "variant",
+   "term": "variant",
+   "pos": "noun",
+   "ipa": "/ˈvɛəriənt/",
+   "meaning_vi": "biến thể",
+   "category": "academic",
+   "level": 1,
+   "definition_vi": "Thay đổi trong trình tự ADN so với trình tự tham chiếu.",
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "variant"
+    }
+   ]
+  },
+  {
+   "id": "nystagmus",
+   "term": "nystagmus",
+   "pos": "noun",
+   "ipa": "/nɪˈstæɡməs/",
+   "meaning_vi": "rung giật nhãn cầu",
+   "category": "sign",
+   "level": 1,
+   "definition_vi": "Cử động mắt nhịp nhàng, không tự chủ.",
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "nystagmus",
+     "vi_surface": "Rung giật nhãn cầu"
+    },
+    {
+     "sentence_id": "s10",
+     "surface": "nystagmus",
+     "vi_surface": "Rung giật nhãn cầu"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "nystagmus",
+     "vi_surface": "rung giật nhãn cầu"
+    }
+   ]
+  },
+  {
+   "id": "geotropic",
+   "term": "geotropic",
+   "pos": "adjective",
+   "ipa": "/ˌdʒiːoʊˈtrɒpɪk/",
+   "meaning_vi": "hướng đất",
+   "category": "sign",
+   "level": 3,
+   "definition_vi": "Rung giật nhãn cầu đập về phía mặt đất.",
+   "morphology": [
+    {
+     "part": "geo-",
+     "type": "root",
+     "meaning_vi": "đất"
+    },
+    {
+     "part": "-tropic",
+     "type": "suffix",
+     "meaning_vi": "hướng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s10",
+     "surface": "Geotropic",
+     "vi_surface": "hướng đất"
+    }
+   ]
+  },
+  {
+   "id": "saccade",
+   "term": "saccade",
+   "pos": "noun",
+   "ipa": "/səˈkɑːd/",
+   "meaning_vi": "saccade",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Cử động mắt nhanh chuyển điểm nhìn.",
+   "occurrences": [
+    {
+     "sentence_id": "s14",
+     "surface": "saccades"
+    },
+    {
+     "sentence_id": "s15",
+     "surface": "saccade"
+    }
+   ]
+  },
+  {
+   "id": "facial-nerve",
+   "term": "facial nerve",
+   "pos": "noun phrase",
+   "ipa": "/ˈfeɪʃəl nɜːrv/",
+   "meaning_vi": "dây thần kinh mặt",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "CN VII",
+   "occurrences": [
+    {
+     "sentence_id": "s22",
+     "surface": "Facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    },
+    {
+     "sentence_id": "s28",
+     "surface": "facial nerve"
+    }
+   ]
+  },
+  {
+   "id": "house-brackmann-scale",
+   "term": "House-Brackmann scale",
+   "pos": "noun phrase",
+   "ipa": "/haʊs ˈbrækmən skeɪl/",
+   "meaning_vi": "thang House-Brackmann",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Thang 6 độ đánh giá liệt mặt.",
+   "occurrences": [
+    {
+     "sentence_id": "s22",
+     "surface": "House-Brackmann scale",
+     "vi_surface": "thang House-Brackmann"
+    }
+   ]
+  },
+  {
+   "id": "tuning-fork",
+   "term": "tuning fork",
+   "pos": "noun phrase",
+   "ipa": "/ˈtjuːnɪŋ fɔːrk/",
+   "meaning_vi": "âm thoa",
+   "category": "instrument",
+   "level": 1,
+   "definition_vi": "Dụng cụ phát âm chuẩn dùng trong nghiệm pháp Weber, Rinne.",
+   "occurrences": [
+    {
+     "sentence_id": "s23",
+     "surface": "tuning fork",
+     "vi_surface": "âm thoa"
+    }
+   ]
+  },
+  {
+   "id": "synkinesis",
+   "term": "synkinesis",
+   "pos": "noun",
+   "ipa": "/ˌsɪnkɪˈniːsɪs/",
+   "meaning_vi": "đồng vận",
+   "category": "sign",
+   "level": 3,
+   "definition_vi": "Cử động không chủ ý của một vùng mặt khi cử động vùng khác.",
+   "morphology": [
+    {
+     "part": "syn-",
+     "type": "prefix",
+     "meaning_vi": "cùng"
+    },
+    {
+     "part": "kinesis",
+     "type": "root",
+     "meaning_vi": "vận động"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "synkinesis",
+     "vi_surface": "đồng vận"
+    }
+   ]
+  },
+  {
+   "id": "hemifacial-spasm",
+   "term": "hemifacial spasm",
+   "pos": "noun phrase",
+   "ipa": "/ˌhɛmiˈfeɪʃəl ˈspæzəm/",
+   "meaning_vi": "co giật nửa mặt",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Co giật không tự chủ các cơ một bên mặt.",
+   "morphology": [
+    {
+     "part": "hemi-",
+     "type": "prefix",
+     "meaning_vi": "nửa"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s29",
+     "surface": "hemifacial spasm"
+    }
+   ]
+  },
+  {
+   "id": "dizziness",
+   "term": "dizziness",
+   "pos": "noun",
+   "ipa": "/ˈdɪzinəs/",
+   "meaning_vi": "chóng mặt",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Cảm giác mất thăng bằng hoặc choáng váng.",
+   "occurrences": [
+    {
+     "sentence_id": "s31",
+     "surface": "dizziness",
+     "vi_surface": "chóng mặt"
+    }
+   ]
+  },
+  {
+   "id": "chief-complaint",
+   "term": "chief complaint",
+   "pos": "noun phrase",
+   "ipa": "/tʃiːf kəmˈpleɪnt/",
+   "meaning_vi": "lý do đến khám",
+   "category": "academic",
+   "level": 1,
+   "definition_vi": "Triệu chứng chính khiến người bệnh đi khám.",
+   "occurrences": [
+    {
+     "sentence_id": "s40",
+     "surface": "chief complaint",
+     "vi_surface": "lý do đến khám"
+    }
+   ]
+  }
+ ]
+}

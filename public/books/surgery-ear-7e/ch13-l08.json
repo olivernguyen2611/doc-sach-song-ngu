@@ -1,0 +1,927 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch13",
+ "lesson_id": "ch13-l08",
+ "title_en": "Vestibular Evoked Myogenic Potential Testing",
+ "title_vi": "Ghi điện thế cơ gợi bởi kích thích tiền đình",
+ "specialty": "ent",
+ "source": {
+  "pages": "199-201"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "199"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s7",
+    "s8",
+    "s9"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "page_marker",
+   "page": "200"
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s19",
+    "s20"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "page_marker",
+   "page": "201"
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s30",
+    "s31"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s32"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s33",
+    "s34",
+    "s35"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s36"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "references",
+   "items": [
+    {
+     "sentence_ids": [
+      "s37"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s38"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s39"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s40"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s41"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s42"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s43"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s44"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s45"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s46"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s47"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s48"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s49"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s50"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s51"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s52"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s53"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s54"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s55"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s56"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s57"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s58"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s59"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s60"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s61"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s62"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s63"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s64"
+     ]
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Vestibular Evoked Myogenic Potential Testing",
+   "vi": "Ghi điện thế cơ gợi bởi kích thích tiền đình"
+  },
+  {
+   "id": "s2",
+   "en": "Vestibular evoked myogenic potentials (VEMP) are useful in evaluating portions of the inner ear not directly or individually assessed with other testing modalities.",
+   "vi": "Điện thế cơ gợi bởi kích thích tiền đình (VEMP) hữu ích trong đánh giá những phần của tai trong mà các kỹ thuật khác không đánh giá được trực tiếp hoặc riêng rẽ."
+  },
+  {
+   "id": "s3",
+   "en": "In particular, the cervical VEMP (cVEMP) is used to assess saccular and inferior vestibular nerve function, while the ocular VEMP (oVEMP) is used to evaluate the utricle and superior vestibular nerve.",
+   "vi": "Cụ thể, VEMP cổ (cVEMP) được dùng để đánh giá chức năng cầu nang và nhánh tiền đình dưới, còn VEMP mắt (oVEMP) được dùng để đánh giá soan nang và nhánh tiền đình trên."
+  },
+  {
+   "id": "s4",
+   "en": "In addition, both oVEMP and cVEMP may show abnormalities in certain conditions including third window phenomenon. cVEMP testing uses an intense sound to stimulate the saccule, which evokes a response via the inferior vestibular nerve.",
+   "vi": "Ngoài ra, cả oVEMP và cVEMP đều có thể biểu hiện bất thường trong một số bệnh, kể cả hiện tượng cửa sổ thứ ba. cVEMP dùng một âm thanh cường độ lớn để kích thích cầu nang, qua đó gây đáp ứng theo nhánh tiền đình dưới."
+  },
+  {
+   "id": "s5",
+   "en": "A vestibulospinal response with relaxation in the ipsilateral sternocleidomastoid muscle is measured as a change in activity recorded on the electromyogram (EMG).",
+   "vi": "Một đáp ứng tiền đình – tủy sống với sự giãn của cơ ức đòn chũm cùng bên được đo dưới dạng biến đổi hoạt động ghi trên điện cơ đồ (electromyogram – EMG)."
+  },
+  {
+   "id": "s6",
+   "en": "The VEMP response provides information by comparing the left side to the right side or by a change in certain parameters of the response including latency and stimulus threshold (Fig. 13.14).",
+   "vi": "Đáp ứng VEMP cung cấp thông tin bằng cách so sánh bên trái với bên phải, hoặc qua biến đổi một số thông số của đáp ứng như thời gian tiềm và ngưỡng kích thích (Hình 13.14 )."
+  },
+  {
+   "id": "s7",
+   "en": "The presence of the VEMP recording is dependent on the contraction of the muscle being monitored, so the test is performed by having the patient contract the muscle first, and then a loud (90–100 dB) repeating click or tone burst is delivered for 30 s to the ear being tested.",
+   "vi": "Sự hiện diện của bản ghi VEMP phụ thuộc vào sự co của cơ đang được theo dõi, nên nghiệm pháp được thực hiện bằng cách cho bệnh nhân co cơ trước, sau đó phát một chuỗi click hoặc tone burst lớn (90–100 dB) trong 30 s vào tai được thăm dò."
+  },
+  {
+   "id": "s8",
+   "en": "In our laboratory in the supine position, lying flat, patients are instructed to lift the head 2 inches off the examination table thereby activating the SCM muscles bilaterally.",
+   "vi": "Tại phòng thăm dò của chúng tôi, bệnh nhân nằm ngửa thẳng và được hướng dẫn nâng đầu khỏi mặt bàn khám khoảng 2 inch, nhờ đó hoạt hóa cơ ức đòn chũm hai bên."
+  },
+  {
+   "id": "s9",
+   "en": "If a patient is unable to perform a head lift maneuver, a head turn protocol is used. In this case, the patient is seated and instructed to turn the head sharply to the one side thereby activating the SCM muscle on the opposite side to the direction of the head turn.",
+   "vi": "Nếu bệnh nhân không thực hiện được động tác nâng đầu, chúng tôi dùng quy trình quay đầu: bệnh nhân ngồi và được hướng dẫn quay đầu mạnh về một bên, nhờ đó hoạt hóa cơ ức đòn chũm bên đối diện với hướng quay đầu."
+  },
+  {
+   "id": "s10",
+   "en": "After the sound is presented, the EMG tracing shows a sharp biphasic deflection in its baseline tracing.",
+   "vi": "Sau khi phát âm thanh, đường ghi EMG xuất hiện một độ lệch hai pha rõ trên đường nền."
+  },
+  {
+   "id": "s11",
+   "en": "The first peak created by this wave is labeled P 1 (positive deflection), and the next peak is called N (negative deflection).",
+   "vi": "Đỉnh thứ nhất của sóng này được gọi là P<sub>1</sub> (độ lệch dương), đỉnh tiếp theo gọi là N (độ lệch âm)."
+  },
+  {
+   "id": "s12",
+   "en": "The peaks occur at predictable latencies in the normal patient: P at 12–16 ms and N at 22–24 ms.",
+   "vi": "Các đỉnh xuất hiện ở thời gian tiềm dự đoán được ở người bình thường: P ở 12–16 ms và N ở 22–24 ms."
+  },
+  {
+   "id": "s13",
+   "en": "The amplitude of the wave (P 1 to N 1) generated by left ear stimulation is compared to the amplitude generated by right ear stimulation because the absolute amplitude varies significantly between individuals, but within-subject asymmetry is minimal in the normal condition.",
+   "vi": "Biên độ của sóng (từ P<sub>1</sub> tới N<sub>1</sub> ) khi kích thích tai trái được so với biên độ khi kích thích tai phải vì biên độ tuyệt đối khác nhau rất nhiều giữa các cá thể, trong khi mức mất đối xứng trong cùng một người lại rất nhỏ ở điều kiện bình thường."
+  },
+  {
+   "id": "s14",
+   "en": "An interaural asymmetry ratio (AR) is calculated and determines whether one side is abnormally weak.",
+   "vi": "Tỉ số mất đối xứng giữa hai tai (asymmetry ratio – AR) được tính và cho biết một bên có yếu bất thường hay không."
+  },
+  {
+   "id": "s15",
+   "en": "The ratio is calculated by dividing the difference of the averages of each side by the sum of the averages from both sides: AR = (<i>A</i> – <i>A</i>)/(<i>A</i> + <i>A</i>) × 100.",
+   "vi": "Tỉ số này được tính bằng cách lấy hiệu của trung bình hai bên chia cho tổng trung bình của cả hai bên: AR = (A<sub>L</sub> – A<sub>R</sub>)/(A<sub>L</sub> + A<sub>R</sub>) × 100."
+  },
+  {
+   "id": "s16",
+   "en": "This formula is analogous to Jongkee’s formula, which is used to calculate unilateral weakness in ENG caloric testing.",
+   "vi": "Công thức này tương tự công thức Jongkees dùng để tính giảm đáp ứng một bên trong nghiệm pháp nhiệt của ENG."
+  },
+  {
+   "id": "s17",
+   "en": "Since there is no standard AR that establishes abnormal, laboratories should establish normative data and consider using two standard deviations above and below as abnormal.",
+   "vi": "Vì chưa có AR chuẩn nào xác định mức bất thường, các phòng thăm dò nên thiết lập số liệu chuẩn riêng và xem xét lấy mức hai độ lệch chuẩn trên và dưới làm ngưỡng bất thường."
+  },
+  {
+   "id": "s18",
+   "en": "In our laboratory, we consider a 30% difference significant.",
+   "vi": "Tại phòng thăm dò của chúng tôi, chúng tôi xem chênh lệch 30% là có ý nghĩa."
+  },
+  {
+   "id": "s19",
+   "en": "<b>Fig. 13.14</b> cVEMP testing results in activation of the vestibulospinal response with relaxation in the ipsilateral sternocleidomastoid muscle after sound stimulation.",
+   "vi": "<b>Hình 13.14</b> Thăm dò cVEMP làm hoạt hóa đáp ứng tiền đình – tủy sống với sự giãn của cơ ức đòn chũm cùng bên sau kích thích âm."
+  },
+  {
+   "id": "s20",
+   "en": "(Illustration courtesy of Wanda Fussell, MD)",
+   "vi": "(Illustration courtesy of Wanda Fussell, MD)"
+  },
+  {
+   "id": "s21",
+   "en": "A significantly decreased amplitude on one side (AR > Amplitude ±2SD) has been correlated with peripheral vestibular dysfunction from paretic lesions such as vestibular neuronitis, Ménière’s disease, vestibular schwannoma, and intratympanic gentamicin therapy [26].",
+   "vi": "Biên độ giảm đáng kể ở một bên (AR > biên độ ± 2SD) có tương quan với rối loạn chức năng tiền đình ngoại biên do các tổn thương gây liệt như viêm nơron tiền đình, bệnh Ménière, u bao sợi thần kinh tiền đình và điều trị gentamicin qua màng nhĩ [ 26 ]."
+  },
+  {
+   "id": "s22",
+   "en": "An increased amplitude is seen in peripheral vestibular dysfunction from irritative lesions such as Ménière’s disease (recovery phase) and superior canal dehiscence syndrome (SCDS) [27].",
+   "vi": "Biên độ tăng gặp trong rối loạn chức năng tiền đình ngoại biên do các tổn thương gây kích thích như bệnh Ménière (giai đoạn hồi phục) và hội chứng hở ống bán khuyên trên (superior canal dehiscence syndrome – SCDS) [ 27 ]."
+  },
+  {
+   "id": "s23",
+   "en": "The VEMP test is particularly useful in the diagnosis of SCDS.",
+   "vi": "Nghiệm pháp VEMP đặc biệt hữu ích trong chẩn đoán SCDS."
+  },
+  {
+   "id": "s24",
+   "en": "Patients with SCDS typically have a lower-than-normal VEMP threshold and elevated amplitude of VEMP responses in the affected ear.",
+   "vi": "Bệnh nhân SCDS thường có ngưỡng VEMP thấp hơn bình thường và biên độ đáp ứng VEMP tăng ở tai bệnh."
+  },
+  {
+   "id": "s25",
+   "en": "Increased latency of P and N has been associated with central vestibular dysfunction.",
+   "vi": "Thời gian tiềm của P và N tăng có liên quan tới rối loạn chức năng tiền đình trung ương."
+  },
+  {
+   "id": "s26",
+   "en": "In our laboratory, we consider a latency of P greater than 17 ms abnormal. oVEMPs are similar in nature to cVEMPs; however, they test the superior vestibular nerve and utricular function through monitoring inferior oblique muscle potential.",
+   "vi": "Tại phòng thăm dò của chúng tôi, chúng tôi xem thời gian tiềm của P trên 17 ms là bất thường. oVEMP về bản chất tương tự cVEMP; tuy nhiên, oVEMP thăm dò nhánh tiền đình trên và chức năng soan nang thông qua việc theo dõi điện thế cơ chéo dưới."
+  },
+  {
+   "id": "s27",
+   "en": "Electrodes are placed under both eyes, the cheeks, and the forehead.",
+   "vi": "Điện cực được đặt dưới hai mắt, ở hai gò má và ở trán."
+  },
+  {
+   "id": "s28",
+   "en": "The patient’s head is then tilted forward 30° and instructed to look up and fixate on an object while repeating clicks or tone bursts are delivered (Fig. 13.15).",
+   "vi": "Đầu bệnh nhân sau đó được nghiêng ra trước 30° và bệnh nhân được hướng dẫn nhìn lên, tập trung vào một vật trong khi các click hoặc tone burst lặp lại được phát ra (Hình 13.15 )."
+  },
+  {
+   "id": "s29",
+   "en": "In the evaluation of efficacy of cVEMPs and oVEMPs in diagnosing SCDS, oVEMPs show superiority with improved sensitivity and specificity [28].",
+   "vi": "Trong đánh giá hiệu quả của cVEMP và oVEMP trong chẩn đoán SCDS, oVEMP tỏ ra ưu thế hơn với độ nhạy và độ đặc hiệu tốt hơn [ 28 ]."
+  },
+  {
+   "id": "s30",
+   "en": "<b>Fig. 13.15</b> oVEMP testing results in activation of the vestibulo-ocular pathway relaxation of the inferior oblique muscle after sound stimulation.",
+   "vi": "<b>Hình 13.15</b> Thăm dò oVEMP làm hoạt hóa đường tiền đình – mắt với sự giãn của cơ chéo dưới sau kích thích âm."
+  },
+  {
+   "id": "s31",
+   "en": "(Illustration courtesy of Wanda Fussell, MD)",
+   "vi": "(Illustration courtesy of Wanda Fussell, MD)"
+  },
+  {
+   "id": "s32",
+   "en": "Conclusions",
+   "vi": "Kết luận"
+  },
+  {
+   "id": "s33",
+   "en": "Objective vestibular tests are important diagnostic tools for any doctor who sees dizzy patients.",
+   "vi": "Các nghiệm pháp tiền đình khách quan là công cụ chẩn đoán quan trọng đối với mọi bác sĩ khám bệnh nhân chóng mặt."
+  },
+  {
+   "id": "s34",
+   "en": "While dizziness can arise from multiple etiologies, the vestibular system can cause debilitating symptoms and can also be affected by systemic and neurologic conditions in a measurable fashion.",
+   "vi": "Chóng mặt có thể do nhiều nguyên nhân, nhưng hệ tiền đình có thể gây ra những triệu chứng gây tàn phế và cũng có thể bị ảnh hưởng một cách đo lường được bởi các bệnh toàn thân và bệnh thần kinh."
+  },
+  {
+   "id": "s35",
+   "en": "It is important for providers to understand indications and results from these tests in order to distinguish potentially treatable vestibular symptoms from those arising from other conditions.",
+   "vi": "Người thầy thuốc cần hiểu rõ chỉ định và kết quả của các nghiệm pháp này để phân biệt được những triệu chứng tiền đình có thể điều trị được với những triệu chứng do bệnh khác gây ra."
+  },
+  {
+   "id": "s36",
+   "en": "References",
+   "vi": "Tài liệu tham khảo"
+  },
+  {
+   "id": "s37",
+   "en": "Stockwell CW. Vestibular testing: past, present, future. Br J Audiol. 1997;31:387–98.",
+   "vi": "Stockwell CW. Vestibular testing: past, present, future. Br J Audiol. 1997;31:387–98.",
+   "no_translate": true
+  },
+  {
+   "id": "s38",
+   "en": "Bhansali SA, Honrubia V. Current status of electronystagmography testing. Otolaryngol Head Neck Surg. 1999;120:419–26.",
+   "vi": "Bhansali SA, Honrubia V. Current status of electronystagmography testing. Otolaryngol Head Neck Surg. 1999;120:419–26.",
+   "no_translate": true
+  },
+  {
+   "id": "s39",
+   "en": "Baloh RW, Honrubia V. Clinical neurophysiology of the vestibular system. Philadelphia: FA Davis; 1990.",
+   "vi": "Baloh RW, Honrubia V. Clinical neurophysiology of the vestibular system. Philadelphia: FA Davis; 1990.",
+   "no_translate": true
+  },
+  {
+   "id": "s40",
+   "en": "Leigh RJ, Zee DS. The neurology of eye movements. Philadelphia: FA Davis; 1991.",
+   "vi": "Leigh RJ, Zee DS. The neurology of eye movements. Philadelphia: FA Davis; 1991.",
+   "no_translate": true
+  },
+  {
+   "id": "s41",
+   "en": "Barber HO, Stockwell CW. Manual of electronystagmography. 2nd ed. St. Louis: CV Mosby; 1980.",
+   "vi": "Barber HO, Stockwell CW. Manual of electronystagmography. 2nd ed. St. Louis: CV Mosby; 1980.",
+   "no_translate": true
+  },
+  {
+   "id": "s42",
+   "en": "Baloh RW, Honrubia V, Jacobson K. Benign positional vertigo: clinical and oculographic features in 240 cases. Neurology. 1987;37:371–8.",
+   "vi": "Baloh RW, Honrubia V, Jacobson K. Benign positional vertigo: clinical and oculographic features in 240 cases. Neurology. 1987;37:371–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s43",
+   "en": "Baloh RW, Yue O, Jacobson KM, Honrubia V. Persistent directionchanging positional nystagmus: another variant of benign positional nystagmus? Neurology. 1995;45:1297–301.",
+   "vi": "Baloh RW, Yue O, Jacobson KM, Honrubia V. Persistent directionchanging positional nystagmus: another variant of benign positional nystagmus? Neurology. 1995;45:1297–301.",
+   "no_translate": true
+  },
+  {
+   "id": "s44",
+   "en": "Baloh RW, Jacobson K, Honrubia V. Horizontal semicircular canal variant of benign positional vertigo. Neurology. 1993;43:2542–9.",
+   "vi": "Baloh RW, Jacobson K, Honrubia V. Horizontal semicircular canal variant of benign positional vertigo. Neurology. 1993;43:2542–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s45",
+   "en": "Jacobson GP, Newman CW, Peterson EL. Interpretation and usefulness of caloric testing. In: Jacobson GP, Newman CW, Kartush JM, editors. Handbook of balance function testing. San Diego: Singular; 1997. p. 193–234.",
+   "vi": "Jacobson GP, Newman CW, Peterson EL. Interpretation and usefulness of caloric testing. In: Jacobson GP, Newman CW, Kartush JM, editors. Handbook of balance function testing. San Diego: Singular; 1997. p. 193–234.",
+   "no_translate": true
+  },
+  {
+   "id": "s46",
+   "en": "Bojrab DI, Bhansali SA, Battista RA. Peripheral vestibular disorders. In: Jackler RK, Brackman DE, editors. Neurotology. St. Louis: Mosby-Year Book; 1994. p. 629–50.",
+   "vi": "Bojrab DI, Bhansali SA, Battista RA. Peripheral vestibular disorders. In: Jackler RK, Brackman DE, editors. Neurotology. St. Louis: Mosby-Year Book; 1994. p. 629–50.",
+   "no_translate": true
+  },
+  {
+   "id": "s47",
+   "en": "Alhabib SF, Saliba I. Video head impulse test: a review of the literature. Eur Arch Otorhinolaryngol. 2017;274(3):1215–22. https://doi. org/10.1007/s00405-016-4157-4. Epub 2016 Jun 21.",
+   "vi": "Alhabib SF, Saliba I. Video head impulse test: a review of the literature. Eur Arch Otorhinolaryngol. 2017;274(3):1215–22. https://doi. org/10.1007/s00405-016-4157-4. Epub 2016 Jun 21.",
+   "no_translate": true
+  },
+  {
+   "id": "s48",
+   "en": "Blödow A, Pannasch S, Walther LE. Detection of isolated covert saccades with the video head impulse test in peripheral vestibular disorders. Auris Nasus Larynx. 2013;40(4):348–51. https://doi. org/10.1016/j.anl.2012.11.002. Epub 2012 Dec 11.",
+   "vi": "Blödow A, Pannasch S, Walther LE. Detection of isolated covert saccades with the video head impulse test in peripheral vestibular disorders. Auris Nasus Larynx. 2013;40(4):348–51. https://doi. org/10.1016/j.anl.2012.11.002. Epub 2012 Dec 11.",
+   "no_translate": true
+  },
+  {
+   "id": "s49",
+   "en": "Bhansali SA, Stockwell CW, Bojrab DI. Oscillopsia in patients with loss of vestibular function. Otolaryngol Head Neck Surg. 1993;109:120–5.",
+   "vi": "Bhansali SA, Stockwell CW, Bojrab DI. Oscillopsia in patients with loss of vestibular function. Otolaryngol Head Neck Surg. 1993;109:120–5.",
+   "no_translate": true
+  },
+  {
+   "id": "s50",
+   "en": "Stockwell CW, Bojrab DI. Background and technique of rotational testing. In: Jacobson GP, Newman CW, Kartush JM, editors. Handbook of balance function testing. St. Louis: Mosby-Year Book; 1993. p. 237–48.",
+   "vi": "Stockwell CW, Bojrab DI. Background and technique of rotational testing. In: Jacobson GP, Newman CW, Kartush JM, editors. Handbook of balance function testing. St. Louis: Mosby-Year Book; 1993. p. 237–48.",
+   "no_translate": true
+  },
+  {
+   "id": "s51",
+   "en": "Stockwell CW, Bojrab DI. Interpretation and usefulness of rotational testing. In: Jacobson GP, Newman CW, Kartush JM, editors. Handbook of balance function testing. St. Louis: Mosby-Year Book; 1993. p. 249–58.",
+   "vi": "Stockwell CW, Bojrab DI. Interpretation and usefulness of rotational testing. In: Jacobson GP, Newman CW, Kartush JM, editors. Handbook of balance function testing. St. Louis: Mosby-Year Book; 1993. p. 249–58.",
+   "no_translate": true
+  },
+  {
+   "id": "s52",
+   "en": "Raphan T, Matsuo V, Cohen B. Velocity storage in the vestibuloocular reflex arc (VOR). Exp Brain Res. 1979;35:229–48.",
+   "vi": "Raphan T, Matsuo V, Cohen B. Velocity storage in the vestibuloocular reflex arc (VOR). Exp Brain Res. 1979;35:229–48.",
+   "no_translate": true
+  },
+  {
+   "id": "s53",
+   "en": "Honrubia V, Jenkins HA, Baloh RW, et al. Vestibulo-ocular reflexes in peripheral labyrinthine lesions: I. Unilateral dysfunction. Am J Otolaryngol. 1984;5:15–26.",
+   "vi": "Honrubia V, Jenkins HA, Baloh RW, et al. Vestibulo-ocular reflexes in peripheral labyrinthine lesions: I. Unilateral dysfunction. Am J Otolaryngol. 1984;5:15–26.",
+   "no_translate": true
+  },
+  {
+   "id": "s54",
+   "en": "Baloh RW, Henn V, Jager J. Habituation of the human vestibuloocular reflex by low frequency harmonic acceleration. Am J Otolaryngol. 1982;3:235–41.",
+   "vi": "Baloh RW, Henn V, Jager J. Habituation of the human vestibuloocular reflex by low frequency harmonic acceleration. Am J Otolaryngol. 1982;3:235–41.",
+   "no_translate": true
+  },
+  {
+   "id": "s55",
+   "en": "Honrubia V, Jenkins HA, Baloh RW, et al. Evaluation of rotatory vestibular tests in peripheral labyrinthine lesions. In: Honrubia V, Brazier MAB, editors. Nystagmus and vertigo. Clinical approaches to the patient with dizziness. New York: Academic; 1982. p. 57–78.",
+   "vi": "Honrubia V, Jenkins HA, Baloh RW, et al. Evaluation of rotatory vestibular tests in peripheral labyrinthine lesions. In: Honrubia V, Brazier MAB, editors. Nystagmus and vertigo. Clinical approaches to the patient with dizziness. New York: Academic; 1982. p. 57–78.",
+   "no_translate": true
+  },
+  {
+   "id": "s56",
+   "en": "Stockwell CW. Vestibular function testing: 4-year update. In: Cummings CW, Harker, Kralee, et al., editors. Otolaryngologyhead and neck surgery: update II. St. Louis: Mosby-Year Book; 1989. p. 39–53.",
+   "vi": "Stockwell CW. Vestibular function testing: 4-year update. In: Cummings CW, Harker, Kralee, et al., editors. Otolaryngologyhead and neck surgery: update II. St. Louis: Mosby-Year Book; 1989. p. 39–53.",
+   "no_translate": true
+  },
+  {
+   "id": "s57",
+   "en": "Baloh RW, Honrubia V, Yee RD, et al. Changes in the human vestibulo-ocular reflex after loss of peripheral sensitivity. Ann Neurol. 1984;16:222–8.",
+   "vi": "Baloh RW, Honrubia V, Yee RD, et al. Changes in the human vestibulo-ocular reflex after loss of peripheral sensitivity. Ann Neurol. 1984;16:222–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s58",
+   "en": "Baloh RW, Sills AW, Honrubia V. Impulsive and sinusoidal rotatory testing: a comparison with results of caloric testing. Laryngoscope. 1979;89:646–54.",
+   "vi": "Baloh RW, Sills AW, Honrubia V. Impulsive and sinusoidal rotatory testing: a comparison with results of caloric testing. Laryngoscope. 1979;89:646–54.",
+   "no_translate": true
+  },
+  {
+   "id": "s59",
+   "en": "Shepard NT. Rotational chair testing. In: Goebel JA, editor. Practical management of the dizzy patient. Philadelphia: Lippincott Williams & Wilkins; 2001. p. 129–41.",
+   "vi": "Shepard NT. Rotational chair testing. In: Goebel JA, editor. Practical management of the dizzy patient. Philadelphia: Lippincott Williams & Wilkins; 2001. p. 129–41.",
+   "no_translate": true
+  },
+  {
+   "id": "s60",
+   "en": "Nashner LM. Computerized dynamic posturography. In: Goebel JA, editor. Practical management of the dizzy patient. Philadelphia: Lippincott Williams & Wilkins; 2001. p. 143–70.",
+   "vi": "Nashner LM. Computerized dynamic posturography. In: Goebel JA, editor. Practical management of the dizzy patient. Philadelphia: Lippincott Williams & Wilkins; 2001. p. 143–70.",
+   "no_translate": true
+  },
+  {
+   "id": "s61",
+   "en": "Stockwell CW. Posturography. Otolaryngol Head Neck Surg. 1981;89:333–5.",
+   "vi": "Stockwell CW. Posturography. Otolaryngol Head Neck Surg. 1981;89:333–5.",
+   "no_translate": true
+  },
+  {
+   "id": "s62",
+   "en": "Welgampola MS, Colebatch JG. Characteristics and clinical applications of vestibular-evoked myogenic potentials. Neurology. 2005;64:1682–8.",
+   "vi": "Welgampola MS, Colebatch JG. Characteristics and clinical applications of vestibular-evoked myogenic potentials. Neurology. 2005;64:1682–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s63",
+   "en": "Minor LB, Solomon D, Zinreich JS, Zee DS. Sound-and/or pressureinduced vertigo due to bone dehiscence of the superior semicircular canal. Arch Otolaryngol Head Neck Surg. 1998;124:249–58.",
+   "vi": "Minor LB, Solomon D, Zinreich JS, Zee DS. Sound-and/or pressureinduced vertigo due to bone dehiscence of the superior semicircular canal. Arch Otolaryngol Head Neck Surg. 1998;124:249–58.",
+   "no_translate": true
+  },
+  {
+   "id": "s64",
+   "en": "Zuniga MG, Janky KL, Nguyen KD, Welgampola MS, Carey JP. Ocular versus cervical VEMPs in the diagnosis of superior semicircular canal dehiscence syndrome. Otol Neurotol. 2013;34(1):121–6.",
+   "vi": "Zuniga MG, Janky KL, Nguyen KD, Welgampola MS, Carey JP. Ocular versus cervical VEMPs in the diagnosis of superior semicircular canal dehiscence syndrome. Otol Neurotol. 2013;34(1):121–6.",
+   "no_translate": true
+  }
+ ],
+ "vocab": [
+  {
+   "id": "vestibular-evoked-myogenic-potential",
+   "term": "vestibular evoked myogenic potential",
+   "pos": "noun phrase",
+   "ipa": "/vɛˈstɪbjʊlər ɪˈvoʊkt ˌmaɪoʊˈdʒɛnɪk pəˈtɛnʃəl/",
+   "meaning_vi": "điện thế cơ gợi bởi kích thích tiền đình",
+   "category": "investigation",
+   "level": 3,
+   "definition_vi": "Đáp ứng cơ cổ hoặc cơ mắt khi kích thích âm, đánh giá cơ quan sỏi tai.",
+   "abbreviation": "VEMP",
+   "morphology": [
+    {
+     "part": "myo-",
+     "type": "root",
+     "meaning_vi": "cơ"
+    },
+    {
+     "part": "-genic",
+     "type": "suffix",
+     "meaning_vi": "sinh ra"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "Vestibular Evoked Myogenic Potential",
+     "vi_surface": "điện thế cơ gợi bởi kích thích tiền đình"
+    },
+    {
+     "sentence_id": "s2",
+     "surface": "Vestibular evoked myogenic potentials",
+     "vi_surface": "Điện thế cơ gợi bởi kích thích tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "utricle",
+   "term": "utricle",
+   "pos": "noun",
+   "ipa": "/ˈjuːtrɪkəl/",
+   "meaning_vi": "soan nang",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "utricle",
+     "vi_surface": "soan nang"
+    }
+   ]
+  },
+  {
+   "id": "saccule",
+   "term": "saccule",
+   "pos": "noun",
+   "ipa": "/ˈsækjuːl/",
+   "meaning_vi": "cầu nang",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "sacc-",
+     "type": "root",
+     "meaning_vi": "túi"
+    },
+    {
+     "part": "-ule",
+     "type": "suffix",
+     "meaning_vi": "nhỏ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "saccule",
+     "vi_surface": "cầu nang"
+    }
+   ]
+  },
+  {
+   "id": "third-window",
+   "term": "third window",
+   "pos": "noun phrase",
+   "ipa": "/θɜːrd ˈwɪndoʊ/",
+   "meaning_vi": "cửa sổ thứ ba",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Chỗ hở xương ngoài hai cửa sổ tròn và bầu dục của tai trong.",
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "third window",
+     "vi_surface": "cửa sổ thứ ba"
+    }
+   ]
+  },
+  {
+   "id": "latency",
+   "term": "latency",
+   "pos": "noun",
+   "ipa": "/ˈleɪtənsi/",
+   "meaning_vi": "thời gian tiềm",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Khoảng thời gian từ kích thích tới khi có đáp ứng.",
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "latency",
+     "vi_surface": "thời gian tiềm"
+    },
+    {
+     "sentence_id": "s12",
+     "surface": "latencies",
+     "vi_surface": "thời gian tiềm"
+    },
+    {
+     "sentence_id": "s25",
+     "surface": "latency",
+     "vi_surface": "Thời gian tiềm"
+    }
+   ]
+  },
+  {
+   "id": "unilateral-weakness",
+   "term": "unilateral weakness",
+   "pos": "noun phrase",
+   "ipa": "/ˌjuːnɪˈlætərəl ˈwiːknəs/",
+   "meaning_vi": "giảm đáp ứng một bên",
+   "category": "sign",
+   "level": 2,
+   "definition_vi": "Một bên tai đáp ứng nghiệm pháp nhiệt kém hơn bên kia.",
+   "abbreviation": "UW",
+   "occurrences": [
+    {
+     "sentence_id": "s16",
+     "surface": "unilateral weakness",
+     "vi_surface": "giảm đáp ứng một bên"
+    }
+   ]
+  },
+  {
+   "id": "meniere-s-disease",
+   "term": "Ménière's disease",
+   "pos": "noun phrase",
+   "ipa": "/meɪnˈjɛərz dɪˈziːz/",
+   "meaning_vi": "bệnh Ménière",
+   "category": "disease",
+   "level": 1,
+   "definition_vi": "Bệnh tai trong với cơn chóng mặt, nghe kém dao động, ù tai và đầy tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s21",
+     "surface": "Ménière’s disease",
+     "vi_surface": "bệnh Ménière"
+    },
+    {
+     "sentence_id": "s22",
+     "surface": "Ménière’s disease",
+     "vi_surface": "bệnh Ménière"
+    }
+   ]
+  },
+  {
+   "id": "vestibular-schwannoma",
+   "term": "vestibular schwannoma",
+   "pos": "noun phrase",
+   "ipa": "/vɛˈstɪbjələr ʃwɑːˈnoʊmə/",
+   "meaning_vi": "u bao sợi thần kinh tiền đình",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "schwann",
+     "type": "root",
+     "meaning_vi": "tế bào Schwann"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s21",
+     "surface": "vestibular schwannoma",
+     "vi_surface": "u bao sợi thần kinh tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "intratympanic",
+   "term": "intratympanic",
+   "pos": "adjective",
+   "ipa": "/ˌɪntrətɪmˈpænɪk/",
+   "meaning_vi": "tiêm qua màng nhĩ",
+   "category": "procedure",
+   "level": 2,
+   "definition_vi": "Đưa thuốc vào hòm nhĩ qua màng nhĩ.",
+   "morphology": [
+    {
+     "part": "intra-",
+     "type": "prefix",
+     "meaning_vi": "trong"
+    },
+    {
+     "part": "tympan-",
+     "type": "root",
+     "meaning_vi": "nhĩ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s21",
+     "surface": "intratympanic"
+    }
+   ]
+  },
+  {
+   "id": "gentamicin",
+   "term": "gentamicin",
+   "pos": "noun",
+   "ipa": "/ˌdʒɛntəˈmaɪsɪn/",
+   "meaning_vi": "gentamicin",
+   "category": "drug",
+   "level": 2,
+   "definition_vi": "Kháng sinh nhóm aminoglycosid; tiêm hòm nhĩ để phá tiền đình trong bệnh Ménière.",
+   "occurrences": [
+    {
+     "sentence_id": "s21",
+     "surface": "gentamicin",
+     "vi_surface": "gentamicin"
+    }
+   ]
+  },
+  {
+   "id": "dehiscence",
+   "term": "dehiscence",
+   "pos": "noun",
+   "ipa": "/dɪˈhɪsəns/",
+   "meaning_vi": "hở (vỏ xương)",
+   "category": "sign",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s22",
+     "surface": "dehiscence"
+    }
+   ]
+  },
+  {
+   "id": "electrode",
+   "term": "electrode",
+   "pos": "noun",
+   "ipa": "/ɪˈlɛktroʊd/",
+   "meaning_vi": "điện cực",
+   "category": "instrument",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "Electrodes",
+     "vi_surface": "Điện cực"
+    }
+   ]
+  },
+  {
+   "id": "dizziness",
+   "term": "dizziness",
+   "pos": "noun",
+   "ipa": "/ˈdɪzinəs/",
+   "meaning_vi": "chóng mặt",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Cảm giác mất thăng bằng hoặc choáng váng.",
+   "occurrences": [
+    {
+     "sentence_id": "s34",
+     "surface": "dizziness",
+     "vi_surface": "Chóng mặt"
+    }
+   ]
+  },
+  {
+   "id": "indication",
+   "term": "indication",
+   "pos": "noun",
+   "ipa": "/ˌɪndɪˈkeɪʃən/",
+   "meaning_vi": "chỉ định",
+   "category": "academic",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s35",
+     "surface": "indications",
+     "vi_surface": "chỉ định"
+    }
+   ]
+  }
+ ]
+}

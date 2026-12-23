@@ -512,6 +512,34 @@
  ],
  "vocab": [
   {
+   "id": "sensorineural-hearing-loss",
+   "term": "sensorineural hearing loss",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛnsəriˈnjʊərəl ˈhɪərɪŋ lɒs/",
+   "meaning_vi": "nghe kém tiếp nhận",
+   "category": "disease",
+   "level": 1,
+   "definition_vi": "Nghe kém do tổn thương ốc tai hoặc dây thần kinh thính giác.",
+   "abbreviation": "SNHL",
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "sensorineural hearing loss",
+     "vi_surface": "nghe kém tiếp nhận"
+    },
+    {
+     "sentence_id": "s9",
+     "surface": "sensorineural hearing loss",
+     "vi_surface": "nghe kém tiếp nhận"
+    },
+    {
+     "sentence_id": "s45",
+     "surface": "sensorineural hearing loss",
+     "vi_surface": "nghe kém tiếp nhận"
+    }
+   ]
+  },
+  {
    "id": "organ-of-corti",
    "term": "organ of Corti",
    "pos": "noun phrase",
@@ -845,6 +873,29 @@
    ]
   },
   {
+   "id": "malformation",
+   "term": "malformation",
+   "pos": "noun",
+   "ipa": "/ˌmælfɔːrˈmeɪʃən/",
+   "meaning_vi": "dị dạng",
+   "category": "disease",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "mal-",
+     "type": "prefix",
+     "meaning_vi": "xấu, sai"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s17",
+     "surface": "malformations",
+     "vi_surface": "dị dạng"
+    }
+   ]
+  },
+  {
    "id": "vestibular-aqueduct",
    "term": "vestibular aqueduct",
    "pos": "noun phrase",
@@ -870,34 +921,6 @@
      "sentence_id": "s17",
      "surface": "vestibular aqueduct",
      "vi_surface": "cống tiền đình"
-    },
-    {
-     "sentence_id": "s45",
-     "surface": "vestibular aqueduct",
-     "vi_surface": "cống tiền đình"
-    }
-   ]
-  },
-  {
-   "id": "malformation",
-   "term": "malformation",
-   "pos": "noun",
-   "ipa": "/ˌmælfɔːrˈmeɪʃən/",
-   "meaning_vi": "dị dạng",
-   "category": "disease",
-   "level": 1,
-   "morphology": [
-    {
-     "part": "mal-",
-     "type": "prefix",
-     "meaning_vi": "xấu, sai"
-    }
-   ],
-   "occurrences": [
-    {
-     "sentence_id": "s17",
-     "surface": "malformations",
-     "vi_surface": "dị dạng"
     }
    ]
   },
@@ -915,6 +938,24 @@
      "sentence_id": "s17",
      "surface": "modiolus",
      "vi_surface": "trụ ốc"
+    }
+   ]
+  },
+  {
+   "id": "magnetic-resonance-imaging",
+   "term": "magnetic resonance imaging",
+   "pos": "noun phrase",
+   "ipa": "/mæɡˈnɛtɪk ˈrɛzənəns ˈɪmɪdʒɪŋ/",
+   "meaning_vi": "cộng hưởng từ",
+   "category": "investigation",
+   "level": 1,
+   "definition_vi": "Kỹ thuật tạo ảnh bằng từ trường, rõ mô mềm.",
+   "abbreviation": "MRI",
+   "occurrences": [
+    {
+     "sentence_id": "s23",
+     "surface": "magnetic resonance imaging",
+     "vi_surface": "cộng hưởng từ"
     }
    ]
   },
@@ -1020,6 +1061,23 @@
      "sentence_id": "s56",
      "surface": "syndromic",
      "vi_surface": "hội chứng"
+    }
+   ]
+  },
+  {
+   "id": "enlarged-vestibular-aqueduct",
+   "term": "enlarged vestibular aqueduct",
+   "pos": "noun phrase",
+   "ipa": "/ɪnˈlɑːrdʒd vɛˈstɪbjʊlər ˈækwɪdʌkt/",
+   "meaning_vi": "cống tiền đình giãn rộng",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Dị dạng tai trong hay gặp gây nghe kém ở trẻ.",
+   "abbreviation": "EVA",
+   "occurrences": [
+    {
+     "sentence_id": "s45",
+     "surface": "enlarged vestibular aqueduct"
     }
    ]
   }

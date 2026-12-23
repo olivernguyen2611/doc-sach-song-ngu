@@ -1,0 +1,758 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch10",
+ "lesson_id": "ch10-l01",
+ "title_en": "Introduction",
+ "title_vi": "Mở đầu",
+ "specialty": "ent",
+ "source": {
+  "pages": "145-146"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "145"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s5",
+    "s6",
+    "s7"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s8",
+    "s9",
+    "s10"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s11",
+    "s12",
+    "s13"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s14"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s15",
+    "s16",
+    "s17"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "page_marker",
+   "page": "146"
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s36",
+    "s37",
+    "s38",
+    "s39",
+    "s40"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s41",
+    "s42",
+    "s43",
+    "s44",
+    "s45",
+    "s46",
+    "s47"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Introduction",
+   "vi": "Mở đầu"
+  },
+  {
+   "id": "s2",
+   "en": "Recent advances in molecular biology have led to a better understanding of the etiology of many cranial base tumors.",
+   "vi": "Những tiến bộ gần đây của sinh học phân tử đã giúp hiểu rõ hơn bệnh nguyên của nhiều khối u nền sọ."
+  },
+  {
+   "id": "s3",
+   "en": "The ultimate goal of understanding the cellular mechanisms of tumorigenesis is to develop new treatment options that improve patient outcomes.",
+   "vi": "Mục tiêu cuối cùng của việc hiểu các cơ chế tế bào trong quá trình sinh u là phát triển các lựa chọn điều trị mới nhằm cải thiện kết cục cho người bệnh."
+  },
+  {
+   "id": "s4",
+   "en": "Indeed, trials of several therapeutic agents targeting known pathways are underway.",
+   "vi": "Thực tế, các thử nghiệm của một số thuốc nhắm vào những con đường tín hiệu đã biết đang được tiến hành."
+  },
+  {
+   "id": "s5",
+   "en": "As an example of the recent advances in cranial base tumors, vestibular schwannomas (VS) will be highlighted.",
+   "vi": "Để minh họa cho những tiến bộ gần đây về u nền sọ, chương này tập trung vào u bao sợi thần kinh tiền đình (vestibular schwannoma – VS)."
+  },
+  {
+   "id": "s6",
+   "en": "VS generally arise as sporadic unilateral tumors in the internal auditory canal (IAC) and the cerebellopontine angle (CPA); however, they are also found bilaterally as the hallmark of the inherited genetic disorder <i>NF2</i> -related schwannomatosis, formerly known as neurofibromatosis type 2 (NF2) [Online Mendelian Inheritance in Man (OMIM) #101000].",
+   "vi": "VS thường phát sinh dưới dạng u một bên, tản phát, trong ống tai trong (IAC) và góc cầu – tiểu não (CPA); tuy nhiên, u cũng gặp ở cả hai bên như dấu hiệu đặc trưng của rối loạn di truyền <i>NF2</i>-related schwannomatosis (bệnh u bao sợi thần kinh liên quan <i>NF2</i>), trước đây gọi là u xơ thần kinh typ 2 (neurofibromatosis type 2 – NF2) [Online Mendelian Inheritance in Man (OMIM) #101000]."
+  },
+  {
+   "id": "s7",
+   "en": "NF2 syndrome is an autosomal-dominant disorder caused by the pathogenic biallelic variants on chromosome 22, which gives rise to VS, as well as meningiomas, ependymomas, epiretinal membranes, hamartomas, and presenile cataracts.",
+   "vi": "Hội chứng NF2 là rối loạn di truyền trội trên nhiễm sắc thể thường, do các biến thể gây bệnh trên cả hai alen ở nhiễm sắc thể 22, gây ra VS cũng như u màng não, u màng não thất, màng trước võng mạc, u mô thừa (hamartoma) và đục thủy tinh thể trước tuổi già."
+  },
+  {
+   "id": "s8",
+   "en": "Fundamental understanding of the underlying molecular events leading to tumor formation began when the neurofibromatosis type 2 tumor suppressor gene (<i>NF2</i> gene) was identified, and pathogenic variants were confirmed in the VS or the germ line [1–3].",
+   "vi": "Hiểu biết nền tảng về các biến cố phân tử dẫn tới hình thành khối u bắt đầu khi gen ức chế khối u của u xơ thần kinh typ 2 (gen <i>NF2</i>) được xác định, và các biến thể gây bệnh được khẳng định trong VS hoặc trong dòng mầm [1–3]."
+  },
+  {
+   "id": "s9",
+   "en": "The clinical characteristics of VS and NF2 syndromes have both been related to alterations in the <i>NF2</i> gene.",
+   "vi": "Đặc điểm lâm sàng của VS và của hội chứng NF2 đều được liên hệ với các biến đổi của gen <i>NF2</i>."
+  },
+  {
+   "id": "s10",
+   "en": "The clinical manifestations of NF2 have been described in association with various pathogenic variants, and signaling pathways affected by merlin (the product of the <i>NF2</i> gene) are becoming better understood.",
+   "vi": "Biểu hiện lâm sàng của NF2 đã được mô tả gắn với nhiều biến thể gây bệnh khác nhau, và các con đường tín hiệu chịu ảnh hưởng của merlin (sản phẩm của gen <i>NF2</i>) ngày càng được hiểu rõ hơn."
+  },
+  {
+   "id": "s11",
+   "en": "For purposes of this chapter and elsewhere in the literature, abbreviations are as follows: “NF2” is used to indicate the human disease of neurofibromatosis type 2; the italicized “ <i>NF2</i> ” represents the human neurofibromatosis type 2 gene; and “ <i>Nf2</i> ” indicates the homolog or similar gene expressed in rodents.",
+   "vi": "Trong chương này cũng như trong y văn, các chữ viết tắt được dùng như sau: “NF2” chỉ bệnh u xơ thần kinh typ 2 ở người; “<i>NF2</i>” in nghiêng chỉ gen u xơ thần kinh typ 2 ở người; và “<i>Nf2</i>” chỉ gen tương đồng hay gen tương tự biểu hiện ở loài gặm nhấm."
+  },
+  {
+   "id": "s12",
+   "en": "The mouse <i>Nf2</i> gene and the human <i>NF2</i> gene share greater than 98% amino acid homology, thus making the mouse a relevant model for study.",
+   "vi": "Gen <i>Nf2</i> của chuột nhắt và gen <i>NF2</i> của người tương đồng về acid amin trên 98%, nên chuột là mô hình phù hợp để nghiên cứu."
+  },
+  {
+   "id": "s13",
+   "en": "Interestingly, chickens have 94% and drosophila have 50% human amino acid homology as well [4].",
+   "vi": "Điều thú vị là gà có 94% và ruồi giấm có 50% tương đồng acid amin với người [4]."
+  },
+  {
+   "id": "s14",
+   "en": "The nomenclature nf is wild-type or normal nf gene. nf refers to the absence of both alleles (homozygosity), and nf refers to heterozygosity or one allele only being nonfunctional.",
+   "vi": "Về danh pháp, nf<sup>+/+</sup> là gen nf kiểu hoang dại hay bình thường; nf<sup>−/−</sup> chỉ sự vắng mặt cả hai alen (đồng hợp tử), còn nf<sup>+/−</sup> chỉ trạng thái dị hợp tử, tức chỉ một alen mất chức năng."
+  },
+  {
+   "id": "s15",
+   "en": "Vestibular schwannomas can be grouped into unilateral sporadic solid VS or bilateral NF2-associated schwannomas [5].",
+   "vi": "U bao sợi thần kinh tiền đình có thể chia thành VS đặc, một bên, tản phát hoặc u bao sợi thần kinh hai bên liên quan NF2 [5]."
+  },
+  {
+   "id": "s16",
+   "en": "VS with true cysts or cystic schwannomas present with a unique and aggressive phenotype, which may distinguish it from the more benign solid unilateral sporadic schwannoma.",
+   "vi": "VS có nang thật sự hay u bao sợi thần kinh dạng nang có kiểu hình riêng biệt và hung hãn, giúp phân biệt với u bao sợi thần kinh đặc, một bên, tản phát vốn lành tính hơn."
+  },
+  {
+   "id": "s17",
+   "en": "Pathogenic variants in the <i>NF2</i> gene have been identified in all three tumor types, but at the molecular level, the tumors are only beginning to be distinguished from each other [6, 7].",
+   "vi": "Biến thể gây bệnh của gen <i>NF2</i> đã được xác định ở cả ba loại u, nhưng ở mức phân tử, các khối u này chỉ mới bắt đầu được phân biệt với nhau [6, 7]."
+  },
+  {
+   "id": "s18",
+   "en": "Schwannomas most commonly present as solitary tumors and constitute 95% of all VS.",
+   "vi": "U bao sợi thần kinh thường gặp nhất dưới dạng u đơn độc và chiếm 95% tổng số VS."
+  },
+  {
+   "id": "s19",
+   "en": "Sporadic unilateral VS occur in approximately 10–20 persons per million per year [8, 9].",
+   "vi": "VS một bên tản phát xuất hiện ở khoảng 10–20 người/1 triệu dân/năm [8, 9]."
+  },
+  {
+   "id": "s20",
+   "en": "However, the true incidence may be higher.",
+   "vi": "Tuy nhiên, tỉ lệ mới mắc thực sự có thể cao hơn."
+  },
+  {
+   "id": "s21",
+   "en": "Anderson et al. [10] reported an incidence of 7 unsuspected schwannomas per 10,000 brain MRI studies (0.07%) or 70 per million.",
+   "vi": "Anderson và cs."
+  },
+  {
+   "id": "s22",
+   "en": "Sporadic tumors usually occur in the fourth and fifth decades with a mean presentation at about 50 years of age.",
+   "vi": "[10] báo cáo tỉ lệ 7 u bao sợi thần kinh không nghi ngờ trước trên 10.000 phim MRI não (0,07%), tức 70/1 triệu."
+  },
+  {
+   "id": "s23",
+   "en": "Although histologically benign, schwannomas can compress the brain stem, leading to hydrocephalus, herniation, and death.",
+   "vi": "U tản phát thường xuất hiện ở thập niên thứ tư và thứ năm của cuộc đời, tuổi trung bình lúc biểu hiện khoảng 50. Dù lành tính về mô học, u bao sợi thần kinh có thể chèn ép thân não, gây não úng thủy, tụt kẹt não và tử vong."
+  },
+  {
+   "id": "s24",
+   "en": "Most commonly, they are associated with hearing loss, tinnitus, imbalance, facial paralysis, and facial paresthesias.",
+   "vi": "Thường gặp nhất, u gây nghe kém, ù tai, mất thăng bằng, liệt mặt và dị cảm mặt."
+  },
+  {
+   "id": "s25",
+   "en": "NF2 [OMIM #101000] is clinically an autosomaldominant disease that is highly penetrant [11].",
+   "vi": "Về lâm sàng, NF2 [OMIM #101000] là bệnh di truyền trội trên nhiễm sắc thể thường với độ thâm nhập cao [11]."
+  },
+  {
+   "id": "s26",
+   "en": "NF2-associated tumors account for about 5% of all VS.",
+   "vi": "U liên quan NF2 chiếm khoảng 5% tổng số VS."
+  },
+  {
+   "id": "s27",
+   "en": "Patients who inherit an abnormal copy of the <i>NF2</i> tumor suppressor gene have a 95% chance of developing bilateral VS.",
+   "vi": "Người bệnh thừa hưởng một bản sao bất thường của gen ức chế khối u <i>NF2</i> có 95% khả năng xuất hiện VS hai bên."
+  },
+  {
+   "id": "s28",
+   "en": "However, about one-half of patients have no family history of NF2 in Caucasian populations.",
+   "vi": "Tuy nhiên, khoảng một nửa số người bệnh trong quần thể người da trắng không có tiền sử gia đình mắc NF2."
+  },
+  {
+   "id": "s29",
+   "en": "In a study by Teranishi et al., the number of familial NF2 cases in Japan was found to be around 7% [12].",
+   "vi": "Trong nghiên cứu của Teranishi và cs., tỉ lệ NF2 có tính gia đình ở Nhật Bản vào khoảng 7% [12]."
+  },
+  {
+   "id": "s30",
+   "en": "As founders, patients without family history of NF2 represent new germ line mutations that were not inherited.",
+   "vi": "Là người khởi phát (founder), những người bệnh không có tiền sử gia đình mắc NF2 mang đột biến dòng mầm mới, không do di truyền."
+  },
+  {
+   "id": "s31",
+   "en": "Other disease features of NF2 include intracranial meningiomas, ependymomas, spinal schwannomas, epiretinal membranes, hamartomas, and presenile lens opacities [13–16].",
+   "vi": "Các biểu hiện khác của NF2 gồm u màng não nội sọ, u màng não thất, u bao sợi thần kinh tủy sống, màng trước võng mạc, u mô thừa và đục thủy tinh thể trước tuổi già [13–16]."
+  },
+  {
+   "id": "s32",
+   "en": "The onset of symptoms is usually between 11 and 30 years of age, but for some patients, the symptoms may present in their fifth or sixth decade.",
+   "vi": "Triệu chứng thường khởi phát trong khoảng 11–30 tuổi, nhưng ở một số người bệnh, triệu chứng có thể xuất hiện ở thập niên thứ năm hoặc thứ sáu."
+  },
+  {
+   "id": "s33",
+   "en": "The incidence is estimated at between 1 in 33,000 and 1 in 40,000 [17, 18].",
+   "vi": "Tỉ lệ mới mắc ước tính từ 1/33.000 đến 1/40.000 [17, 18]."
+  },
+  {
+   "id": "s34",
+   "en": "NF2 is not to be confused with neurofibromatosis type 1 (NF1), historically referred to as von Recklinghausen’s syndrome [OMIM #162200].",
+   "vi": "Không được nhầm NF2 với u xơ thần kinh typ 1 (NF1), trước đây gọi là hội chứng von Recklinghausen [OMIM #162200]."
+  },
+  {
+   "id": "s35",
+   "en": "NF1 is associated with multiple peripheral neurofibromas and is caused by a pathogenic variant in the <i>NF1</i> tumor suppressor gene on chromosome 17.",
+   "vi": "NF1 gắn với nhiều u xơ thần kinh ngoại biên và do biến thể gây bệnh ở gen ức chế khối u <i>NF1</i> trên nhiễm sắc thể 17."
+  },
+  {
+   "id": "s36",
+   "en": "The spectrum of phenotypic expression in NF2 varies widely.",
+   "vi": "Phổ biểu hiện kiểu hình của NF2 rất đa dạng."
+  },
+  {
+   "id": "s37",
+   "en": "In the past, the more severe clinical presentations were termed the Wishart type [19].",
+   "vi": "Trước đây, các thể lâm sàng nặng hơn được gọi là typ Wishart [19]."
+  },
+  {
+   "id": "s38",
+   "en": "In addition to bilateral VS, patients often suffered from associated spinal tumors with a typical onset of symptoms in the late teens or early 20s. The less severe phenotypes have been termed the Gardner type with a later onset of bilateral schwannomas and fewer associated intracranial or spinal tumors [20].",
+   "vi": "Ngoài VS hai bên, người bệnh thường kèm u tủy sống, triệu chứng điển hình khởi phát cuối tuổi thiếu niên hoặc đầu tuổi 20. Các kiểu hình nhẹ hơn được gọi là typ Gardner, với u bao sợi thần kinh hai bên khởi phát muộn hơn và ít u nội sọ hay u tủy sống đi kèm hơn [20]."
+  },
+  {
+   "id": "s39",
+   "en": "A third subtype known as segmental or mosaic NF2 has been described, where only a portion of cells carries the NF2 pathogenic variant due to a postzygotic mutation [21].",
+   "vi": "Một phân nhóm thứ ba được mô tả là NF2 phân đoạn hay NF2 khảm (mosaic), trong đó chỉ một phần tế bào mang biến thể gây bệnh NF2 do đột biến sau hợp tử [21]."
+  },
+  {
+   "id": "s40",
+   "en": "In truth, the spectrum of disease does not always allow a clear distinction but rather follows a continuum.",
+   "vi": "Thực tế, phổ bệnh không phải lúc nào cũng phân định rõ ràng mà là một chuỗi liên tục."
+  },
+  {
+   "id": "s41",
+   "en": "Mosaic NF2 may vary in its clinical presentation compared to familial cases of NF2 [22].",
+   "vi": "NF2 khảm có thể khác về biểu hiện lâm sàng so với các ca NF2 có tính gia đình [22]."
+  },
+  {
+   "id": "s42",
+   "en": "The cause of segmental NF2 may be due to somatic mosaicism where a pathogenic variant occurs later in embryogenesis rather than in the germ line DNA; therefore, only a portion of the patient’s cells carry the pathogenic variant, and the disease is manifested in limited areas of the body [23, 24].",
+   "vi": "NF2 phân đoạn có thể do khảm thể (somatic mosaicism), khi biến thể gây bệnh xuất hiện muộn hơn trong quá trình phát triển phôi chứ không có trong DNA dòng mầm; do đó chỉ một phần tế bào của người bệnh mang biến thể gây bệnh và bệnh chỉ biểu hiện ở những vùng giới hạn của cơ thể [23, 24]."
+  },
+  {
+   "id": "s43",
+   "en": "In contrast, patients with familial NF2 inherit one pathogenic variant from a parent at conception, and all cells carry one mutant allele.",
+   "vi": "Ngược lại, người bệnh NF2 có tính gia đình thừa hưởng một biến thể gây bệnh từ cha hoặc mẹ ngay khi thụ thai, và mọi tế bào đều mang một alen đột biến."
+  },
+  {
+   "id": "s44",
+   "en": "Kluwe et al. [22] estimated that mosaicism may account for 25% of the NF2 cases of any subtype among patients whose parents did not display the disease.",
+   "vi": "Kluwe và cs. [22] ước tính tình trạng khảm có thể chiếm 25% các ca NF2 thuộc mọi phân nhóm ở những người bệnh có cha mẹ không mắc bệnh."
+  },
+  {
+   "id": "s45",
+   "en": "Patients with somatic mosaicism could display bilateral VS if the postzygotic mutation occurred early in embryogenesis.",
+   "vi": "Người bệnh khảm thể có thể có VS hai bên nếu đột biến sau hợp tử xảy ra sớm trong quá trình phát triển phôi."
+  },
+  {
+   "id": "s46",
+   "en": "However, they may also display an atypical presentation or segmental NF2, in which the patient has a unilateral vestibular schwannoma and an ipsilateral, additional intracranial tumor, such as a meningioma, if the postzygotic mutation occurred later in development [25].",
+   "vi": "Tuy nhiên, họ cũng có thể biểu hiện không điển hình hoặc NF2 phân đoạn, trong đó người bệnh có một VS một bên kèm một khối u nội sọ khác cùng bên, như u màng não, nếu đột biến sau hợp tử xảy ra muộn hơn trong quá trình phát triển [25]."
+  },
+  {
+   "id": "s47",
+   "en": "Unlike the traditional forms of NF2, the risk of passing NF2 caused by mosaicism to future offspring is low.",
+   "vi": "Khác với các thể NF2 kinh điển, nguy cơ truyền NF2 do khảm cho thế hệ sau là thấp."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "vestibular-schwannoma",
+   "term": "vestibular schwannoma",
+   "pos": "noun phrase",
+   "ipa": "/vɛˈstɪbjələr ʃwɑːˈnoʊmə/",
+   "meaning_vi": "u bao sợi thần kinh tiền đình",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "schwann",
+     "type": "root",
+     "meaning_vi": "tế bào Schwann"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "vestibular schwannomas",
+     "vi_surface": "u bao sợi thần kinh tiền đình"
+    },
+    {
+     "sentence_id": "s15",
+     "surface": "Vestibular schwannomas",
+     "vi_surface": "U bao sợi thần kinh tiền đình"
+    },
+    {
+     "sentence_id": "s46",
+     "surface": "vestibular schwannoma"
+    }
+   ]
+  },
+  {
+   "id": "neurofibromatosis-type-2",
+   "term": "neurofibromatosis type 2",
+   "pos": "noun phrase",
+   "ipa": "/ˌnjʊəroʊˌfaɪbroʊməˈtoʊsɪs taɪp tuː/",
+   "meaning_vi": "u xơ thần kinh typ 2",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Bệnh di truyền gây u bao sợi thần kinh tiền đình hai bên.",
+   "abbreviation": "NF2",
+   "morphology": [
+    {
+     "part": "neuro-",
+     "type": "root",
+     "meaning_vi": "thần kinh"
+    },
+    {
+     "part": "fibr-",
+     "type": "root",
+     "meaning_vi": "sợi"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "u"
+    },
+    {
+     "part": "-osis",
+     "type": "suffix",
+     "meaning_vi": "bệnh"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "neurofibromatosis type 2",
+     "vi_surface": "u xơ thần kinh typ 2"
+    },
+    {
+     "sentence_id": "s8",
+     "surface": "neurofibromatosis type 2",
+     "vi_surface": "u xơ thần kinh typ 2"
+    },
+    {
+     "sentence_id": "s11",
+     "surface": "neurofibromatosis type 2",
+     "vi_surface": "u xơ thần kinh typ 2"
+    }
+   ]
+  },
+  {
+   "id": "internal-auditory-canal",
+   "term": "internal auditory canal",
+   "pos": "noun phrase",
+   "ipa": "/ɪnˈtɜːrnəl ˈɔːdɪtɔːri kəˈnæl/",
+   "meaning_vi": "ống tai trong",
+   "category": "anatomy",
+   "level": 2,
+   "abbreviation": "IAC",
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "internal auditory canal",
+     "vi_surface": "ống tai trong"
+    }
+   ]
+  },
+  {
+   "id": "cerebellopontine-angle",
+   "term": "cerebellopontine angle",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛrəˌbɛloʊˈpɑːntaɪn ˈæŋɡəl/",
+   "meaning_vi": "góc cầu tiểu não",
+   "category": "anatomy",
+   "level": 2,
+   "abbreviation": "CPA",
+   "morphology": [
+    {
+     "part": "cerebell-",
+     "type": "root",
+     "meaning_vi": "tiểu não"
+    },
+    {
+     "part": "pont-",
+     "type": "root",
+     "meaning_vi": "cầu não"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "cerebellopontine angle"
+    }
+   ]
+  },
+  {
+   "id": "schwannomatosis",
+   "term": "schwannomatosis",
+   "pos": "noun",
+   "ipa": "/ˌʃwɒnəməˈtoʊsɪs/",
+   "meaning_vi": "bệnh u bao sợi thần kinh nhiều nơi",
+   "category": "disease",
+   "level": 3,
+   "definition_vi": "Bệnh có nhiều u bao sợi thần kinh, ví dụ liên quan NF2.",
+   "morphology": [
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    },
+    {
+     "part": "-osis",
+     "type": "suffix",
+     "meaning_vi": "bệnh"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "schwannomatosis"
+    }
+   ]
+  },
+  {
+   "id": "variant",
+   "term": "variant",
+   "pos": "noun",
+   "ipa": "/ˈvɛəriənt/",
+   "meaning_vi": "biến thể",
+   "category": "academic",
+   "level": 1,
+   "definition_vi": "Thay đổi trong trình tự ADN so với trình tự tham chiếu.",
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "variants",
+     "vi_surface": "biến thể"
+    },
+    {
+     "sentence_id": "s8",
+     "surface": "variants",
+     "vi_surface": "biến thể"
+    },
+    {
+     "sentence_id": "s10",
+     "surface": "variants",
+     "vi_surface": "biến thể"
+    }
+   ]
+  },
+  {
+   "id": "pathogenic",
+   "term": "pathogenic",
+   "pos": "adjective",
+   "ipa": "/ˌpæθəˈdʒɛnɪk/",
+   "meaning_vi": "gây bệnh",
+   "category": "academic",
+   "level": 2,
+   "definition_vi": "Được xếp loại là gây bệnh.",
+   "morphology": [
+    {
+     "part": "path-",
+     "type": "root",
+     "meaning_vi": "bệnh"
+    },
+    {
+     "part": "-genic",
+     "type": "suffix",
+     "meaning_vi": "sinh ra"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "pathogenic",
+     "vi_surface": "gây bệnh"
+    },
+    {
+     "sentence_id": "s8",
+     "surface": "pathogenic",
+     "vi_surface": "gây bệnh"
+    },
+    {
+     "sentence_id": "s10",
+     "surface": "pathogenic",
+     "vi_surface": "gây bệnh"
+    }
+   ]
+  },
+  {
+   "id": "tumor-suppressor",
+   "term": "tumor suppressor",
+   "pos": "noun phrase",
+   "ipa": "/ˈtjuːmər səˈprɛsər/",
+   "meaning_vi": "ức chế khối u",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Gen/protein kìm hãm tế bào tăng sinh quá mức.",
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "tumor suppressor",
+     "vi_surface": "ức chế khối u"
+    },
+    {
+     "sentence_id": "s27",
+     "surface": "tumor suppressor",
+     "vi_surface": "ức chế khối u"
+    },
+    {
+     "sentence_id": "s35",
+     "surface": "tumor suppressor",
+     "vi_surface": "ức chế khối u"
+    }
+   ]
+  },
+  {
+   "id": "signaling-pathway",
+   "term": "signaling pathway",
+   "pos": "noun phrase",
+   "ipa": "/ˈsɪɡnəlɪŋ ˈpæθweɪ/",
+   "meaning_vi": "đường tín hiệu",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Chuỗi phân tử truyền tín hiệu trong tế bào.",
+   "occurrences": [
+    {
+     "sentence_id": "s10",
+     "surface": "signaling pathways",
+     "vi_surface": "đường tín hiệu"
+    }
+   ]
+  },
+  {
+   "id": "merlin",
+   "term": "merlin",
+   "pos": "noun",
+   "ipa": "/ˈmɜːrlɪn/",
+   "meaning_vi": "merlin",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Protein ức chế khối u do gen NF2 mã hóa.",
+   "occurrences": [
+    {
+     "sentence_id": "s10",
+     "surface": "merlin",
+     "vi_surface": "merlin"
+    }
+   ]
+  },
+  {
+   "id": "imbalance",
+   "term": "imbalance",
+   "pos": "noun",
+   "ipa": "/ɪmˈbæləns/",
+   "meaning_vi": "mất thăng bằng",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Khó giữ tư thế, dễ ngã.",
+   "morphology": [
+    {
+     "part": "im-",
+     "type": "prefix",
+     "meaning_vi": "không"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s24",
+     "surface": "imbalance",
+     "vi_surface": "mất thăng bằng"
+    }
+   ]
+  },
+  {
+   "id": "tinnitus",
+   "term": "tinnitus",
+   "pos": "noun",
+   "ipa": "/ˈtɪnɪtəs/",
+   "meaning_vi": "ù tai",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Nghe tiếng kêu trong tai khi không có nguồn âm bên ngoài.",
+   "occurrences": [
+    {
+     "sentence_id": "s24",
+     "surface": "tinnitus",
+     "vi_surface": "ù tai"
+    }
+   ]
+  },
+  {
+   "id": "mosaicism",
+   "term": "mosaicism",
+   "pos": "noun",
+   "ipa": "/moʊˈzeɪɪsɪzəm/",
+   "meaning_vi": "thể khảm",
+   "category": "academic",
+   "level": 3,
+   "definition_vi": "Cơ thể có hai dòng tế bào khác nhau về di truyền.",
+   "occurrences": [
+    {
+     "sentence_id": "s42",
+     "surface": "mosaicism"
+    },
+    {
+     "sentence_id": "s44",
+     "surface": "mosaicism"
+    },
+    {
+     "sentence_id": "s45",
+     "surface": "mosaicism"
+    }
+   ]
+  },
+  {
+   "id": "somatic",
+   "term": "somatic",
+   "pos": "adjective",
+   "ipa": "/soʊˈmætɪk/",
+   "meaning_vi": "thân",
+   "category": "academic",
+   "level": 3,
+   "definition_vi": "Biến thể chỉ xuất hiện trong mô u, không di truyền.",
+   "morphology": [
+    {
+     "part": "somat-",
+     "type": "root",
+     "meaning_vi": "cơ thể"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s42",
+     "surface": "somatic",
+     "vi_surface": "soma"
+    },
+    {
+     "sentence_id": "s45",
+     "surface": "somatic"
+    }
+   ]
+  }
+ ]
+}

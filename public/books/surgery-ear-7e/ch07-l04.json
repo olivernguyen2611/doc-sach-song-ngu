@@ -804,6 +804,30 @@
    ]
   },
   {
+   "id": "smooth-pursuit",
+   "term": "smooth pursuit",
+   "pos": "noun phrase",
+   "ipa": "/smuːð pərˈsjuːt/",
+   "meaning_vi": "đuổi theo êm",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Cử động mắt chậm bám theo vật di chuyển.",
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "Smooth pursuit"
+    },
+    {
+     "sentence_id": "s29",
+     "surface": "smooth pursuit"
+    },
+    {
+     "sentence_id": "s30",
+     "surface": "smooth pursuit"
+    }
+   ]
+  },
+  {
    "id": "vestibulo-ocular-reflex",
    "term": "vestibulo-ocular reflex",
    "pos": "noun phrase",
@@ -823,6 +847,28 @@
      "sentence_id": "s36",
      "surface": "Vestibulo-Ocular Reflexes",
      "vi_surface": "Phản xạ tiền đình – mắt"
+    }
+   ]
+  },
+  {
+   "id": "latency",
+   "term": "latency",
+   "pos": "noun",
+   "ipa": "/ˈleɪtənsi/",
+   "meaning_vi": "thời gian tiềm",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Khoảng thời gian từ kích thích tới khi có đáp ứng.",
+   "occurrences": [
+    {
+     "sentence_id": "s42",
+     "surface": "latency",
+     "vi_surface": "thời gian tiềm"
+    },
+    {
+     "sentence_id": "s45",
+     "surface": "latency",
+     "vi_surface": "thời gian tiềm"
     }
    ]
   }

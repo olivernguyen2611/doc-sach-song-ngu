@@ -606,6 +606,24 @@
      "vi_surface": "hồi Heschl"
     }
    ]
+  },
+  {
+   "id": "magnetic-resonance-imaging",
+   "term": "magnetic resonance imaging",
+   "pos": "noun phrase",
+   "ipa": "/mæɡˈnɛtɪk ˈrɛzənəns ˈɪmɪdʒɪŋ/",
+   "meaning_vi": "cộng hưởng từ",
+   "category": "investigation",
+   "level": 1,
+   "definition_vi": "Kỹ thuật tạo ảnh bằng từ trường, rõ mô mềm.",
+   "abbreviation": "MRI",
+   "occurrences": [
+    {
+     "sentence_id": "s52",
+     "surface": "magnetic resonance imaging",
+     "vi_surface": "cộng hưởng từ"
+    }
+   ]
   }
  ]
 }

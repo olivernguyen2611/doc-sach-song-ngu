@@ -722,6 +722,30 @@
    ]
   },
   {
+   "id": "endolymphatic-hydrops",
+   "term": "endolymphatic hydrops",
+   "pos": "noun phrase",
+   "ipa": "/ˌɛndoʊlɪmˈfætɪk ˈhaɪdrɒps/",
+   "meaning_vi": "phù nội dịch",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Ứ nội dịch trong mê nhĩ màng, cơ chế của bệnh Ménière.",
+   "morphology": [
+    {
+     "part": "hydr-",
+     "type": "root",
+     "meaning_vi": "nước"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "endolymphatic hydrops",
+     "vi_surface": "phù nội dịch"
+    }
+   ]
+  },
+  {
    "id": "malleus",
    "term": "malleus",
    "pos": "noun",
