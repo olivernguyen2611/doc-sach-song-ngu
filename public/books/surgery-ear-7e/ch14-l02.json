@@ -1,0 +1,938 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch14",
+ "lesson_id": "ch14-l02",
+ "title_en": "Electrophysiological Testing of the Facial Nerve (Fig. 14.2)",
+ "title_vi": "Thăm dò điện sinh lý dây thần kinh mặt (Hình 14.2)",
+ "specialty": "ent",
+ "source": {
+  "pages": "206-207"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "206"
+  },
+  {
+   "id": "b2",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s11"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "page_marker",
+   "page": "207"
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s30"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s31",
+    "s32",
+    "s33",
+    "s34"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s35",
+    "s36",
+    "s37",
+    "s38"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s39",
+    "s40",
+    "s41",
+    "s42"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s43"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s44",
+    "s45",
+    "s46",
+    "s47",
+    "s48",
+    "s49"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s50"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "references",
+   "items": [
+    {
+     "sentence_ids": [
+      "s51"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s52"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s53"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s54"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s55"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s56"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s57"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s58"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s59"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s60"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s61"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s62"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s63"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s64"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s65"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s66"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s67"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s68"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s69"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s70"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s71"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s72"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s73"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s74"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s75"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s76"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s77"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s78"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s79"
+     ]
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "<b>Fig. 14.2</b> Time course of neural degeneration.",
+   "vi": "<b>Hình 14.2</b> Diễn tiến thoái hoá thần kinh theo thời gian."
+  },
+  {
+   "id": "s2",
+   "en": "(Used with permission and adapted from Gantz et al. [19])",
+   "vi": "(Used with permission and adapted from Gantz et al. [ 19 ])"
+  },
+  {
+   "id": "s3",
+   "en": "Since ENoG relies on the measurement of muscle action potentials, it is not useful in chronic paralysis where there is deterioration of the neuromuscular junction and muscle atrophy.",
+   "vi": "Vì ENoG dựa trên việc đo điện thế hoạt động của cơ nên không hữu ích trong liệt mạn tính, khi đã có thoái triển synap thần kinh – cơ và teo cơ."
+  },
+  {
+   "id": "s4",
+   "en": "Furthermore, since CMAP recording relies on synchronous firing of the stimulated nerve, ENoG is also inaccurate in chronic conditions such as facial nerve neuromas where individual nerve fibers undergo simultaneous degeneration and regeneration, which leads to dyssynchrony in neural response [19].",
+   "vi": "Hơn nữa, vì ghi CMAP dựa trên sự phóng điện đồng bộ của dây thần kinh được kích thích nên ENoG cũng không chính xác trong các tình trạng mạn tính như u dây thần kinh mặt, nơi từng sợi thần kinh vừa thoái hoá vừa tái sinh đồng thời, dẫn tới mất đồng bộ trong đáp ứng thần kinh [ 19 ]."
+  },
+  {
+   "id": "s5",
+   "en": "Since regenerating fibers do not fire synchronously, it is not uncommon to see voluntary facial movement, while ENoG recordings still reveal 100% neural degeneration.",
+   "vi": "Vì các sợi đang tái sinh không phóng điện đồng bộ nên không hiếm khi thấy bệnh nhân có vận động mặt chủ động trong khi bản ghi ENoG vẫn cho thấy thoái hoá thần kinh 100%."
+  },
+  {
+   "id": "s6",
+   "en": "Termed <i>deblocking</i>, this phenomenon is frequently present in patients recovering from Bell’s palsy [18, 22].",
+   "vi": "Hiện tượng này, gọi là <i>giải khối dẫn truyền</i> (deblocking), hay gặp ở bệnh nhân đang hồi phục sau liệt mặt Bell [ 18 , 22 ]."
+  },
+  {
+   "id": "s7",
+   "en": "It is for this reason that all patients with severe degeneration on ENoG who are potential candidates for surgical decompression must undergo volitional EMG testing.",
+   "vi": "Chính vì vậy mà mọi bệnh nhân có thoái hoá nặng trên ENoG và là ứng viên tiềm năng của giải ép phẫu thuật đều phải được làm EMG chủ động."
+  },
+  {
+   "id": "s8",
+   "en": "Although rare, early deblocking occurring within 14 days of paralysis may result in the presence of voluntary motion that can be captured as muscle motor unit potentials on EMG, while ENoG recordings still yield severe degeneration due to dyssynchrony.",
+   "vi": "Tuy hiếm, giải khối dẫn truyền sớm xảy ra trong vòng 14 ngày kể từ khi liệt có thể dẫn tới xuất hiện vận động chủ động ghi được dưới dạng điện thế đơn vị vận động trên EMG, trong khi ENoG vẫn cho kết quả thoái hoá nặng do mất đồng bộ."
+  },
+  {
+   "id": "s9",
+   "en": "Patients with early deblocking have a favorable prognosis for good recovery and therefore are not appropriate for surgical decompression.",
+   "vi": "Bệnh nhân có giải khối dẫn truyền sớm có tiên lượng hồi phục tốt và do đó không phù hợp để giải ép phẫu thuật."
+  },
+  {
+   "id": "s10",
+   "en": "ENoG has not been shown to be prognostic in other etiologies of facial palsy that do not have discrete lesions, such as Ramsay Hunt syndrome or autoimmune vasculitides [27], and remains most useful in Bell’s palsy and trauma.",
+   "vi": "ENoG chưa được chứng minh có giá trị tiên lượng trong các nguyên nhân liệt mặt khác không có tổn thương khu trú rõ, như hội chứng Ramsay Hunt hay viêm mạch tự miễn [ 27 ], và vẫn hữu ích nhất trong liệt mặt Bell và chấn thương."
+  },
+  {
+   "id": "s11",
+   "en": "Electromyography",
+   "vi": "Điện cơ đồ"
+  },
+  {
+   "id": "s12",
+   "en": "EMG uses needle electrodes to record spontaneous and/or voluntary motor unit potentials (MUPs)—typically from <i>orbicularis oculi</i> and <i>oris</i> for facial palsies.",
+   "vi": "EMG dùng điện cực kim để ghi các điện thế đơn vị vận động (motor unit potential – MUP) tự phát và/hoặc chủ động, trong liệt mặt thường ghi từ cơ <i>vòng mi</i> và <i>vòng miệng</i>."
+  },
+  {
+   "id": "s13",
+   "en": "In contrast to ENoG, no stimulation current is provided, and recordings are able to capture the activity of individual muscle fibers.",
+   "vi": "Khác với ENoG, không có dòng kích thích nào được đưa vào, và bản ghi có thể bắt được hoạt động của từng sợi cơ riêng lẻ."
+  },
+  {
+   "id": "s14",
+   "en": "Insertional activity can be measured upon needle placement and subsequently moving it within the muscle.",
+   "vi": "Hoạt động khi chọc kim được đo lúc đặt kim và lúc di chuyển kim trong cơ."
+  },
+  {
+   "id": "s15",
+   "en": "Once the needle is at rest, spontaneous activity is measured.",
+   "vi": "Khi kim đã nằm yên thì đo hoạt động tự phát."
+  },
+  {
+   "id": "s16",
+   "en": "Normal muscle is electrically silent at rest; however, spontaneous firing of individual muscle fibers occurs when the muscle fibers are functionally denervated.",
+   "vi": "Cơ bình thường im lặng về điện lúc nghỉ; tuy nhiên, từng sợi cơ sẽ phóng điện tự phát khi các sợi cơ bị mất chi phối thần kinh về mặt chức năng."
+  },
+  {
+   "id": "s17",
+   "en": "Termed <i>fibrillation potentials</i>, they are indicative of Wallerian degeneration, decoupling of the motor endplate from its nerve terminal, and consequent spontaneous discharge of the denervated muscle membranes.",
+   "vi": "Các điện thế này, gọi là <i>điện thế rung sợi cơ</i>, là dấu hiệu của thoái hoá Waller, của sự tách rời tấm vận động khỏi đầu tận thần kinh và hậu quả là màng cơ mất chi phối thần kinh phóng điện tự phát."
+  },
+  {
+   "id": "s18",
+   "en": "Even after nerve transection, motor unit fibrillation potentials are not present until at least 10–14 days later even though clinical paresis/paralysis may be evident.",
+   "vi": "Ngay cả sau khi cắt đứt dây thần kinh, điện thế rung sợi cơ cũng chỉ xuất hiện sau ít nhất 10–14 ngày, dù yếu/liệt trên lâm sàng có thể đã rõ."
+  },
+  {
+   "id": "s19",
+   "en": "Therefore, EMG is typically only clinically useful 2–3 weeks after onset of complete paralysis.",
+   "vi": "Vì vậy, EMG thường chỉ hữu ích trên lâm sàng sau 2–3 tuần kể từ khi khởi phát liệt hoàn toàn."
+  },
+  {
+   "id": "s20",
+   "en": "In the acute phase of paralysis, EMG is used to rule out early deblocking when ENoG shows severe degeneration, as discussed previously.",
+   "vi": "Ở giai đoạn liệt cấp, EMG được dùng để loại trừ giải khối dẫn truyền sớm khi ENoG cho thấy thoái hoá nặng, như đã bàn ở trên."
+  },
+  {
+   "id": "s21",
+   "en": "In this setting, since EMG is able to measure the activity of individual muscle fibers and does not rely on synchronous firing of the nerve, it is able to capture MUPs when the patient is asked to make voluntary movements that are indicative of regeneration despite minimal or absent CMAP amplitude.",
+   "vi": "Trong tình huống này, vì EMG đo được hoạt động của từng sợi cơ riêng lẻ và không phụ thuộc vào sự phóng điện đồng bộ của dây thần kinh nên có thể ghi được MUP khi yêu cầu bệnh nhân vận động chủ động, cho thấy có tái sinh dù biên độ CMAP rất nhỏ hoặc không có."
+  },
+  {
+   "id": "s22",
+   "en": "EMG plays an important role in the evaluation of chronic paralysis.",
+   "vi": "EMG giữ vai trò quan trọng trong đánh giá liệt mạn tính."
+  },
+  {
+   "id": "s23",
+   "en": "Polyphasic potentials are indicative of reestablishment of nerve terminals to motor endplates and, therefore, reinnervation; such potentials arise prior to evidence of motion on clinical exam.",
+   "vi": "Điện thế đa pha là dấu hiệu của việc tái lập đầu tận thần kinh tới tấm vận động, tức là có tái chi phối thần kinh; các điện thế này xuất hiện trước khi thấy được vận động trên thăm khám lâm sàng."
+  },
+  {
+   "id": "s24",
+   "en": "Thus, the presence of polyphasic potentials following nerve injury and/or repair reassures the clinician that at least partial neural regeneration has occurred and more time may be needed for its full clinical manifestation.",
+   "vi": "Vì vậy, sự hiện diện của điện thế đa pha sau tổn thương và/hoặc sau khâu nối thần kinh giúp thầy thuốc yên tâm rằng ít nhất đã có tái sinh thần kinh một phần và có thể cần thêm thời gian để biểu hiện đầy đủ trên lâm sàng."
+  },
+  {
+   "id": "s25",
+   "en": "If regeneration does not occur and chronic paralysis persists, muscle atrophy typically occurs after 12 months.",
+   "vi": "Nếu không có tái sinh và liệt mạn tính kéo dài thì cơ thường teo sau 12 tháng."
+  },
+  {
+   "id": "s26",
+   "en": "On EMG, fibrillation potentials will diminish to electrical silence.",
+   "vi": "Trên EMG, điện thế rung sợi cơ sẽ giảm dần tới im lặng về điện."
+  },
+  {
+   "id": "s27",
+   "en": "Therefore, EMG can be used to guide facial reanimation decisions.",
+   "vi": "Do đó, có thể dùng EMG để định hướng quyết định phục hồi vận động mặt."
+  },
+  {
+   "id": "s28",
+   "en": "Electrical silence in the setting of chronic paralysis indicates muscle atrophy, and therefore nerve grafts alone will be inadequate for reanimation.",
+   "vi": "Im lặng về điện trong bối cảnh liệt mạn tính cho thấy cơ đã teo, và vì vậy ghép thần kinh đơn thuần sẽ không đủ để phục hồi vận động."
+  },
+  {
+   "id": "s29",
+   "en": "Grafting of the entire neuromuscular unit, such as gracilis free tissue transfer, will then be necessary.",
+   "vi": "Khi đó cần ghép toàn bộ đơn vị thần kinh – cơ, chẳng hạn chuyển vạt cơ thon tự do."
+  },
+  {
+   "id": "s30",
+   "en": "Nerve Excitability and Maximum Stimulation Tests",
+   "vi": "Nghiệm pháp ngưỡng kích thích thần kinh và nghiệm pháp kích thích tối đa"
+  },
+  {
+   "id": "s31",
+   "en": "NET and MSTs are tests of facial function that have been largely supplanted by ENoG in today’s clinical practice.",
+   "vi": "NET và MST là các nghiệm pháp đánh giá chức năng mặt nay phần lớn đã được ENoG thay thế trong thực hành lâm sàng."
+  },
+  {
+   "id": "s32",
+   "en": "First introduced by Laumans and Jongkees in 1963 [10], NET uses a stimulating bipolar electrode to deliver successively higher current levels at the stylomastoid foramen until the technician notes a facial twitch.",
+   "vi": "Được Laumans và Jongkees giới thiệu lần đầu năm 1963 [ 10 ], NET dùng một điện cực kích thích lưỡng cực đưa các mức dòng điện tăng dần tại lỗ trâm chũm cho tới khi kỹ thuật viên nhận thấy cơ mặt giật."
+  },
+  {
+   "id": "s33",
+   "en": "This is done for both the normal and lesioned sides, and the minimum current threshold required to elicit facial motion is compared between the two sides.",
+   "vi": "Thao tác này được làm ở cả bên lành và bên tổn thương, rồi so sánh giữa hai bên ngưỡng dòng điện tối thiểu cần để gây vận động mặt."
+  },
+  {
+   "id": "s34",
+   "en": "A difference of 2–3.5 mA has been proposed as a sign of severe degeneration and predicts complete versus incomplete recovery with 80% accuracy [10].",
+   "vi": "Chênh lệch 2–3,5 mA được đề xuất là dấu hiệu thoái hoá nặng và dự đoán hồi phục hoàn toàn hay không hoàn toàn với độ chính xác 80% [ 10 ]."
+  },
+  {
+   "id": "s35",
+   "en": "MST also uses a stimulating current delivered at the stylomastoid foramen to elicit facial movement, but in contrast to NET, suprathreshold, maximal current levels are used.",
+   "vi": "MST cũng dùng dòng kích thích đưa vào tại lỗ trâm chũm để gây vận động mặt, nhưng khác với NET, MST dùng mức dòng trên ngưỡng, tức mức tối đa."
+  },
+  {
+   "id": "s36",
+   "en": "On the unaffected side, the current level is increased incrementally until no further increase in the magnitude of facial movement is seen.",
+   "vi": "Ở bên lành, mức dòng được tăng dần cho tới khi biên độ vận động mặt không tăng thêm nữa."
+  },
+  {
+   "id": "s37",
+   "en": "This current level is then used to stimulate the affected side, and the relative difference in the magnitude of facial movement is then noted and scored using a standardized rubric [28].",
+   "vi": "Mức dòng này sau đó được dùng để kích thích bên bệnh, rồi ghi nhận chênh lệch tương đối về biên độ vận động mặt và cho điểm theo một thang chuẩn hoá [ 28 ]."
+  },
+  {
+   "id": "s38",
+   "en": "MST has also been found to have prognostic value in Bell’s palsy; patients with marked reduction of facial movement on MST had 86% chance of incomplete recovery [29].",
+   "vi": "MST cũng được ghi nhận có giá trị tiên lượng trong liệt mặt Bell; bệnh nhân giảm rõ vận động mặt trên MST có 86% khả năng hồi phục không hoàn toàn [ 29 ]."
+  },
+  {
+   "id": "s39",
+   "en": "One weakness of both NET and MST is that subjective visual detection of facial movement is required.",
+   "vi": "Một điểm yếu của cả NET lẫn MST là đều cần nhận định vận động mặt bằng mắt một cách chủ quan."
+  },
+  {
+   "id": "s40",
+   "en": "In contrast, ENoG records quantitative CMAP amplitudes as a marker of nerve function.",
+   "vi": "Ngược lại, ENoG ghi được biên độ CMAP định lượng như một dấu ấn của chức năng thần kinh."
+  },
+  {
+   "id": "s41",
+   "en": "Correlation between ENoG and NET has also been shown by some authors [15].",
+   "vi": "Một số tác giả cũng đã chứng minh tương quan giữa ENoG và NET [ 15 ]."
+  },
+  {
+   "id": "s42",
+   "en": "For these reasons, NET and MST are seldom used today for clinical decisionmaking in acute facial palsy.",
+   "vi": "Vì những lý do đó, ngày nay NET và MST ít khi được dùng để ra quyết định lâm sàng trong liệt mặt cấp tính."
+  },
+  {
+   "id": "s43",
+   "en": "Conclusions",
+   "vi": "Kết luận"
+  },
+  {
+   "id": "s44",
+   "en": "Electrophysiological testing of the facial nerve provides significant diagnostic and prognostic information, with important treatment implications.",
+   "vi": "Thăm dò điện sinh lý dây thần kinh mặt cung cấp thông tin chẩn đoán và tiên lượng có ý nghĩa, kèm theo những hệ quả quan trọng về điều trị."
+  },
+  {
+   "id": "s45",
+   "en": "Understanding the differential clinical role of various test modalities requires an understanding of the neuromuscular physiology on which they rely.",
+   "vi": "Muốn hiểu vai trò lâm sàng khác nhau của từng loại nghiệm pháp thì phải hiểu sinh lý thần kinh – cơ mà chúng dựa vào."
+  },
+  {
+   "id": "s46",
+   "en": "In acute facial paralysis, ENoG is most useful in providing prognostic information on the severity and trajectory of neural degeneration.",
+   "vi": "Trong liệt mặt cấp tính, ENoG hữu ích nhất trong việc cung cấp thông tin tiên lượng về mức độ nặng và quỹ đạo thoái hoá thần kinh."
+  },
+  {
+   "id": "s47",
+   "en": "EMG is then used as a confirmatory test for those with severe-enough degeneration (90%) to warrant consideration for surgical decompression.",
+   "vi": "EMG sau đó được dùng làm nghiệm pháp xác nhận ở những bệnh nhân thoái hoá đủ nặng (≥ 90%) để cân nhắc giải ép phẫu thuật."
+  },
+  {
+   "id": "s48",
+   "en": "In the chronic phase of paralysis, EMG provides valuable information on presence or absence of regeneration and helps select the most suitable option for facial reanimation.",
+   "vi": "Ở giai đoạn liệt mạn tính, EMG cung cấp thông tin giá trị về việc có hay không có tái sinh và giúp chọn phương án phù hợp nhất để phục hồi vận động mặt."
+  },
+  {
+   "id": "s49",
+   "en": "Their complementary roles are used in concert to optimize the diagnosis and management of patients with facial palsy.",
+   "vi": "Vai trò bổ sung cho nhau của hai nghiệm pháp được phối hợp để tối ưu hoá chẩn đoán và điều trị bệnh nhân liệt mặt."
+  },
+  {
+   "id": "s50",
+   "en": "References",
+   "vi": "Tài liệu tham khảo"
+  },
+  {
+   "id": "s51",
+   "en": "Peitersen E. Bell’s palsy: the spontaneous course of 2,500 peripheral facial nerve palsies of different etiologies. Acta Otolaryngol Suppl. 2002;122:4–30.",
+   "vi": "Peitersen E. Bell’s palsy: the spontaneous course of 2,500 peripheral facial nerve palsies of different etiologies. Acta Otolaryngol Suppl. 2002;122:4–30.",
+   "no_translate": true
+  },
+  {
+   "id": "s52",
+   "en": "Seddon HJ, Medawar PB, Smith H. Rate of regeneration of peripheral nerves in man. J Physiol. 1943;102:191–215.",
+   "vi": "Seddon HJ, Medawar PB, Smith H. Rate of regeneration of peripheral nerves in man. J Physiol. 1943;102:191–215.",
+   "no_translate": true
+  },
+  {
+   "id": "s53",
+   "en": "Sunderland S, Cossar DF. The structure of the facial nerve. Anat Rec. 1953;116:147–65.",
+   "vi": "Sunderland S, Cossar DF. The structure of the facial nerve. Anat Rec. 1953;116:147–65.",
+   "no_translate": true
+  },
+  {
+   "id": "s54",
+   "en": "May S. The facial nerve. 2nd ed. Thieme Publishers; 2000.",
+   "vi": "May S. The facial nerve. 2nd ed. Thieme Publishers; 2000.",
+   "no_translate": true
+  },
+  {
+   "id": "s55",
+   "en": "Duchenne GB. Mécanisme de la physionomie humaine, ou analyse électro-physiologique de ses différents modes de l’expression. Paris: Ve Jules Renouard, libraire; 1862.",
+   "vi": "Duchenne GB. Mécanisme de la physionomie humaine, ou analyse électro-physiologique de ses différents modes de l’expression. Paris: Ve Jules Renouard, libraire; 1862.",
+   "no_translate": true
+  },
+  {
+   "id": "s56",
+   "en": "Gantz BJ, Gmuer AA, Holliday M, et al. Electroneurographic evaluation of the facial nerve. Method and technical problems. Ann Otol Rhinol Laryngol. 1984;93:394–8.",
+   "vi": "Gantz BJ, Gmuer AA, Holliday M, et al. Electroneurographic evaluation of the facial nerve. Method and technical problems. Ann Otol Rhinol Laryngol. 1984;93:394–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s57",
+   "en": "Weddell G, Feinstein B, Pattle RE. The electrical activity of voluntary muscle in man under normal and pathological conditions. Brain. 1944;67:178.",
+   "vi": "Weddell G, Feinstein B, Pattle RE. The electrical activity of voluntary muscle in man under normal and pathological conditions. Brain. 1944;67:178.",
+   "no_translate": true
+  },
+  {
+   "id": "s58",
+   "en": "Taverner D. Bell’s palsy: a clinical and electromyographic study. Brain. 1955;78:209–28.",
+   "vi": "Taverner D. Bell’s palsy: a clinical and electromyographic study. Brain. 1955;78:209–28.",
+   "no_translate": true
+  },
+  {
+   "id": "s59",
+   "en": "Campbell ED, Hickey RP, Nixon KH, et al. Value of nerveexcitability measurements in prognosis of facial palsy. Br Med J. 1962;2:7–10.",
+   "vi": "Campbell ED, Hickey RP, Nixon KH, et al. Value of nerveexcitability measurements in prognosis of facial palsy. Br Med J. 1962;2:7–10.",
+   "no_translate": true
+  },
+  {
+   "id": "s60",
+   "en": "Laumans EP, Jongkees LB. On the prognosis of peripheral facial paralysis of endotemporal origin. Ann Otol Rhinol Laryngol. 1963;72:621–36.",
+   "vi": "Laumans EP, Jongkees LB. On the prognosis of peripheral facial paralysis of endotemporal origin. Ann Otol Rhinol Laryngol. 1963;72:621–36.",
+   "no_translate": true
+  },
+  {
+   "id": "s61",
+   "en": "Laumans EP, Jongkees LB. On the prognosis of peripheral facial paralysis of endotemporal origin. III. Ann Otol Rhinol Laryngol. 1963;72:894–9.",
+   "vi": "Laumans EP, Jongkees LB. On the prognosis of peripheral facial paralysis of endotemporal origin. III. Ann Otol Rhinol Laryngol. 1963;72:894–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s62",
+   "en": "Esslen E. Electromyography and electroneurography. In: Fisch U, editor. Facial Nerve Surgery. Birmingham: Aesculapius; 1977. p. 93–100.",
+   "vi": "Esslen E. Electromyography and electroneurography. In: Fisch U, editor. Facial Nerve Surgery. Birmingham: Aesculapius; 1977. p. 93–100.",
+   "no_translate": true
+  },
+  {
+   "id": "s63",
+   "en": "Schularick NM, Mowry SE, Soken H, et al. Is electroneurography beneficial in the management of Bell’s palsy? Laryngoscope. 2013;123:1066–7.",
+   "vi": "Schularick NM, Mowry SE, Soken H, et al. Is electroneurography beneficial in the management of Bell’s palsy? Laryngoscope. 2013;123:1066–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s64",
+   "en": "Blumenthal F, May M. Electrodiagnosis. In: May M, editor. The facial nerve. New York: Thieme; 1986.",
+   "vi": "Blumenthal F, May M. Electrodiagnosis. In: May M, editor. The facial nerve. New York: Thieme; 1986.",
+   "no_translate": true
+  },
+  {
+   "id": "s65",
+   "en": "Coker NJ. Facial electroneurography: analysis of techniques and correlation with degenerating motoneurons. Laryngoscope. 1992;102:747–59.",
+   "vi": "Coker NJ. Facial electroneurography: analysis of techniques and correlation with degenerating motoneurons. Laryngoscope. 1992;102:747–59.",
+   "no_translate": true
+  },
+  {
+   "id": "s66",
+   "en": "Hughes GB, Josey AF, Glasscock ME, et al. Clinical electroneurography: statistical analysis of controlled measures in twenty-two normal subjects. Laryngoscope. 1981;91:1834–46.",
+   "vi": "Hughes GB, Josey AF, Glasscock ME, et al. Clinical electroneurography: statistical analysis of controlled measures in twenty-two normal subjects. Laryngoscope. 1981;91:1834–46.",
+   "no_translate": true
+  },
+  {
+   "id": "s67",
+   "en": "Esslen E. The acute facial palsies: investigations on the localization and pathogenesis of meato-labyrinthine facial palsies. Berlin: Springer-Verlag; 1976.",
+   "vi": "Esslen E. The acute facial palsies: investigations on the localization and pathogenesis of meato-labyrinthine facial palsies. Berlin: Springer-Verlag; 1976.",
+   "no_translate": true
+  },
+  {
+   "id": "s68",
+   "en": "Fisch U. Maximal nerve excitability testing vs electroneuronography. Arch Otolaryngol. 1980;106:352–7.",
+   "vi": "Fisch U. Maximal nerve excitability testing vs electroneuronography. Arch Otolaryngol. 1980;106:352–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s69",
+   "en": "Gantz BJ, Rubinstein JT, Gidley P, et al. Surgical management of Bell’s palsy. Laryngoscope. 1999;109:1177–88.",
+   "vi": "Gantz BJ, Rubinstein JT, Gidley P, et al. Surgical management of Bell’s palsy. Laryngoscope. 1999;109:1177–88.",
+   "no_translate": true
+  },
+  {
+   "id": "s70",
+   "en": "Gavilan J, Gavilan C, Sarria MJ. Facial electroneurography: results on normal humans. J Laryngol Otol. 1985;99:1085–8.",
+   "vi": "Gavilan J, Gavilan C, Sarria MJ. Facial electroneurography: results on normal humans. J Laryngol Otol. 1985;99:1085–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s71",
+   "en": "Thomander L, Stalberg E. Electroneurography in the prognostication of Bell’s palsy. Acta Otolaryngol. 1981;92:221–37.",
+   "vi": "Thomander L, Stalberg E. Electroneurography in the prognostication of Bell’s palsy. Acta Otolaryngol. 1981;92:221–37.",
+   "no_translate": true
+  },
+  {
+   "id": "s72",
+   "en": "Sillman JS, Niparko JK, Lee SS, et al. Prognostic value of evoked and standard electromyography in acute facial paralysis. Otolaryngol Head Neck Surg. 1992;107:377–81.",
+   "vi": "Sillman JS, Niparko JK, Lee SS, et al. Prognostic value of evoked and standard electromyography in acute facial paralysis. Otolaryngol Head Neck Surg. 1992;107:377–81.",
+   "no_translate": true
+  },
+  {
+   "id": "s73",
+   "en": "Kartush JM, Lilly DJ, Kemink JL. Facial electroneurography: clinical and experimental investigations. Otolaryngol Head Neck Surg. 1985;93:516–23.",
+   "vi": "Kartush JM, Lilly DJ, Kemink JL. Facial electroneurography: clinical and experimental investigations. Otolaryngol Head Neck Surg. 1985;93:516–23.",
+   "no_translate": true
+  },
+  {
+   "id": "s74",
+   "en": "Fisch U, Esslen E. Total intratemporal exposure of the facial nerve. Pathologic findings in Bell’s palsy. Arch Otolaryngol. 1972;95:335–41.",
+   "vi": "Fisch U, Esslen E. Total intratemporal exposure of the facial nerve. Pathologic findings in Bell’s palsy. Arch Otolaryngol. 1972;95:335–41.",
+   "no_translate": true
+  },
+  {
+   "id": "s75",
+   "en": "Byun H, Cho YS, Jang JY, et al. Value of electroneurography as a prognostic indicator for recovery in acute severe inflammatory facial paralysis: a prospective study of Bell’s palsy and Ramsay Hunt syndrome. Laryngoscope. 2013;123:2526–32.",
+   "vi": "Byun H, Cho YS, Jang JY, et al. Value of electroneurography as a prognostic indicator for recovery in acute severe inflammatory facial paralysis: a prospective study of Bell’s palsy and Ramsay Hunt syndrome. Laryngoscope. 2013;123:2526–32.",
+   "no_translate": true
+  },
+  {
+   "id": "s76",
+   "en": "Fisch U. Prognostic value of electrical tests in acute facial paralysis. Am J Otol. 1984;5:494–8.",
+   "vi": "Fisch U. Prognostic value of electrical tests in acute facial paralysis. Am J Otol. 1984;5:494–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s77",
+   "en": "Honda N, Yanagihara N, Hato N, et al. Swelling of the intratemporal facial nerve in Ramsay Hunt syndrome. Acta Otolaryngol. 2002;122:348–52.",
+   "vi": "Honda N, Yanagihara N, Hato N, et al. Swelling of the intratemporal facial nerve in Ramsay Hunt syndrome. Acta Otolaryngol. 2002;122:348–52.",
+   "no_translate": true
+  },
+  {
+   "id": "s78",
+   "en": "May M, Blumenthal F, Klein SR. Acute Bell’s palsy: prognostic value of evoked electromyography, maximal stimulation, and other electrical tests. Am J Otol. 1983;5:1–7.",
+   "vi": "May M, Blumenthal F, Klein SR. Acute Bell’s palsy: prognostic value of evoked electromyography, maximal stimulation, and other electrical tests. Am J Otol. 1983;5:1–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s79",
+   "en": "May M, Hardin WB, Sullivan J, et al. Natural history of Bell’s palsy: the salivary flow test and other prognostic indicators. Laryngoscope. 1976;86:704–12.",
+   "vi": "May M, Hardin WB, Sullivan J, et al. Natural history of Bell’s palsy: the salivary flow test and other prognostic indicators. Laryngoscope. 1976;86:704–12.",
+   "no_translate": true
+  }
+ ],
+ "vocab": [
+  {
+   "id": "facial-nerve",
+   "term": "facial nerve",
+   "pos": "noun phrase",
+   "ipa": "/ˈfeɪʃəl nɜːrv/",
+   "meaning_vi": "dây thần kinh mặt",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "CN VII",
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    },
+    {
+     "sentence_id": "s44",
+     "surface": "facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    }
+   ]
+  },
+  {
+   "id": "bell-s-palsy",
+   "term": "Bell's palsy",
+   "pos": "noun phrase",
+   "ipa": "/bɛlz ˈpɔːlzi/",
+   "meaning_vi": "liệt mặt Bell",
+   "category": "disease",
+   "level": 1,
+   "definition_vi": "Liệt dây VII ngoại biên cấp, không rõ nguyên nhân.",
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "Bell’s palsy",
+     "vi_surface": "liệt mặt Bell"
+    },
+    {
+     "sentence_id": "s10",
+     "surface": "Bell’s palsy",
+     "vi_surface": "liệt mặt Bell"
+    },
+    {
+     "sentence_id": "s38",
+     "surface": "Bell’s palsy",
+     "vi_surface": "liệt mặt Bell"
+    }
+   ]
+  },
+  {
+   "id": "electromyography",
+   "term": "electromyography",
+   "pos": "noun",
+   "ipa": "/ɪˌlɛktroʊmaɪˈɒɡrəfi/",
+   "meaning_vi": "điện cơ đồ",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Ghi hoạt động điện của cơ bằng kim.",
+   "abbreviation": "EMG",
+   "morphology": [
+    {
+     "part": "electro-",
+     "type": "prefix",
+     "meaning_vi": "điện"
+    },
+    {
+     "part": "myo-",
+     "type": "root",
+     "meaning_vi": "cơ"
+    },
+    {
+     "part": "-graphy",
+     "type": "suffix",
+     "meaning_vi": "ghi"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s11",
+     "surface": "Electromyography",
+     "vi_surface": "Điện cơ đồ"
+    }
+   ]
+  },
+  {
+   "id": "electrode",
+   "term": "electrode",
+   "pos": "noun",
+   "ipa": "/ɪˈlɛktroʊd/",
+   "meaning_vi": "điện cực",
+   "category": "instrument",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "electrodes",
+     "vi_surface": "điện cực"
+    },
+    {
+     "sentence_id": "s32",
+     "surface": "electrode",
+     "vi_surface": "điện cực"
+    }
+   ]
+  },
+  {
+   "id": "fibrillation-potential",
+   "term": "fibrillation potential",
+   "pos": "noun phrase",
+   "ipa": "/ˌfaɪbrɪˈleɪʃən pəˈtɛnʃəl/",
+   "meaning_vi": "điện thế rung sợi cơ",
+   "category": "sign",
+   "level": 3,
+   "definition_vi": "Điện thế tự phát của sợi cơ mất phân bố thần kinh.",
+   "occurrences": [
+    {
+     "sentence_id": "s17",
+     "surface": "fibrillation potentials",
+     "vi_surface": "điện thế rung sợi cơ"
+    },
+    {
+     "sentence_id": "s18",
+     "surface": "fibrillation potentials",
+     "vi_surface": "điện thế rung sợi cơ"
+    },
+    {
+     "sentence_id": "s26",
+     "surface": "fibrillation potentials",
+     "vi_surface": "điện thế rung sợi cơ"
+    }
+   ]
+  },
+  {
+   "id": "wallerian-degeneration",
+   "term": "Wallerian degeneration",
+   "pos": "noun phrase",
+   "ipa": "/wɒˈlɪəriən dɪˌdʒɛnəˈreɪʃən/",
+   "meaning_vi": "thoái hoá Waller",
+   "category": "disease",
+   "level": 3,
+   "definition_vi": "Đoạn sợi trục phía xa chỗ tổn thương thoái hóa.",
+   "occurrences": [
+    {
+     "sentence_id": "s17",
+     "surface": "Wallerian degeneration",
+     "vi_surface": "thoái hoá Waller"
+    }
+   ]
+  },
+  {
+   "id": "facial-reanimation",
+   "term": "facial reanimation",
+   "pos": "noun phrase",
+   "ipa": "/ˈfeɪʃəl riˌænɪˈmeɪʃən/",
+   "meaning_vi": "phục hồi vận động mặt",
+   "category": "procedure",
+   "level": 3,
+   "definition_vi": "Phẫu thuật phục hồi cử động mặt sau liệt.",
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "facial reanimation",
+     "vi_surface": "phục hồi vận động mặt"
+    },
+    {
+     "sentence_id": "s48",
+     "surface": "facial reanimation",
+     "vi_surface": "phục hồi vận động mặt"
+    }
+   ]
+  },
+  {
+   "id": "graft",
+   "term": "graft",
+   "pos": "noun",
+   "ipa": "/ɡræft/",
+   "meaning_vi": "mảnh ghép",
+   "category": "procedure",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "grafts",
+     "vi_surface": "ghép"
+    }
+   ]
+  },
+  {
+   "id": "stylomastoid-foramen",
+   "term": "stylomastoid foramen",
+   "pos": "noun phrase",
+   "ipa": "/ˌstaɪloʊˈmæstɔɪd fəˈreɪmən/",
+   "meaning_vi": "lỗ trâm chũm",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s32",
+     "surface": "stylomastoid foramen",
+     "vi_surface": "lỗ trâm chũm"
+    },
+    {
+     "sentence_id": "s35",
+     "surface": "stylomastoid foramen",
+     "vi_surface": "lỗ trâm chũm"
+    }
+   ]
+  }
+ ]
+}

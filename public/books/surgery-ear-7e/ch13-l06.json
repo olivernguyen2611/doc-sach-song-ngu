@@ -1,0 +1,767 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch13",
+ "lesson_id": "ch13-l06",
+ "title_en": "Vestibular Habituation and Asymmetry",
+ "title_vi": "Quen tiền đình kèm mất đối xứng",
+ "specialty": "ent",
+ "source": {
+  "pages": "195-197"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "195"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s6",
+    "s7"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s8"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "page_marker",
+   "page": "196"
+  },
+  {
+   "id": "b8",
+   "type": "figure",
+   "image": "images/ch13-l06-fig1.webp",
+   "alt_vi": "Hình 13.8 Giá trị pha, độ lợi và mất đối xứng theo tần số dao động ở một người bình thường. Lưu ý rằng tín hiệu tốc độ m",
+   "caption_sentence_ids": [
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "figure",
+   "image": "images/ch13-l06-fig2.webp",
+   "alt_vi": "Hình 13.9 Giá trị pha, độ lợi và mất đối xứng theo tần số dao động ở một bệnh nhân tổn thương tiền đình ngoại biên bên p",
+   "caption_sentence_ids": [
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s37"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "page_marker",
+   "page": "197"
+  },
+  {
+   "id": "b13",
+   "type": "figure",
+   "image": "images/ch13-l06-fig3.webp",
+   "alt_vi": "Hình 13.10 Giá trị pha, độ lợi và mất đối xứng theo tần số dao động ở một bệnh nhân tổn thương tiền đình ngoại biên bên ",
+   "caption_sentence_ids": [
+    "s45",
+    "s46",
+    "s47",
+    "s48",
+    "s49",
+    "s50",
+    "s51",
+    "s52",
+    "s53",
+    "s54",
+    "s55",
+    "s56",
+    "s57"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "figure",
+   "image": "images/ch13-l06-fig4.webp",
+   "alt_vi": "Hình 13.11 Giá trị pha, độ lợi và mất đối xứng theo tần số dao động ở một bệnh nhân mất đáp ứng nhiệt hai bên, cho thấy ",
+   "caption_sentence_ids": [
+    "s58",
+    "s59",
+    "s60",
+    "s61",
+    "s62",
+    "s63",
+    "s64",
+    "s65"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Vestibular Habituation and Asymmetry",
+   "vi": "Quen tiền đình kèm mất đối xứng"
+  },
+  {
+   "id": "s2",
+   "en": "Abnormal low-frequency phase leads and high-frequency asymmetry are most often seen in patients with acute unilateral peripheral dysfunction (Fig. 13.9).",
+   "vi": "Sớm pha bất thường ở tần số thấp và mất đối xứng ở tần số cao thường gặp nhất ở bệnh nhân rối loạn chức năng tiền đình ngoại biên một bên cấp tính (Hình 13.9 )."
+  },
+  {
+   "id": "s3",
+   "en": "At the lower oscillation frequencies, patients display progressively greater-than-normal phase leads, which are thought to be caused by a loss of velocity storage normally provided by the central vestibular system to enhance the low-frequency response of the vestibulo-ocular system [16, 17].",
+   "vi": "Ở các tần số dao động thấp hơn, bệnh nhân biểu hiện sớm pha ngày càng lớn hơn bình thường, được cho là do mất khả năng lưu giữ tốc độ mà hệ tiền đình trung ương vốn cung cấp để tăng cường đáp ứng tần số thấp của hệ tiền đình – mắt [ 16 , 17 ]."
+  },
+  {
+   "id": "s4",
+   "en": "Loss of velocity storage seems to represent habituation to the strong tonic asymmetry produced by the unilateral peripheral vestibular lesion [17].",
+   "vi": "Mất lưu giữ tốc độ dường như thể hiện sự quen với tình trạng mất đối xứng nền mạnh do tổn thương tiền đình ngoại biên một bên gây ra [ 17 ]."
+  },
+  {
+   "id": "s5",
+   "en": "Loss of velocity storage is not an exclusive feature of unilateral peripheral vestibular lesions as it is also seen in a variety of vestibular disorders, both peripheral and central, and it has also been observed in normal individuals who have undergone prolonged rotation [18].",
+   "vi": "Mất lưu giữ tốc độ không phải là đặc điểm riêng của tổn thương tiền đình ngoại biên một bên, vì còn gặp trong nhiều bệnh tiền đình khác, cả ngoại biên và trung ương, và cũng từng được ghi nhận ở người bình thường sau khi bị quay kéo dài [ 18 ]."
+  },
+  {
+   "id": "s6",
+   "en": "At low oscillation frequencies, asymmetry is essentially equal to the slow-phase velocities of the patient’s spontaneous nystagmus, but at higher frequencies, the asymmetry is greater than can be accounted for by this bias.",
+   "vi": "Ở tần số dao động thấp, mức mất đối xứng về cơ bản bằng tốc độ pha chậm của động nhãn tự phát của bệnh nhân, nhưng ở tần số cao hơn, mức mất đối xứng lớn hơn mức mà sự thiên lệch này giải thích được."
+  },
+  {
+   "id": "s7",
+   "en": "This additional asymmetry is thought to be attributable to either saturation of inhibitory responses of the intact labyrinth during rotation toward the side of the lesion or an asymmetric loss of velocity storage [19].",
+   "vi": "Phần mất đối xứng thêm đó được cho là do bão hòa các đáp ứng ức chế của mê nhĩ lành khi quay về phía bên tổn thương, hoặc do mất lưu giữ tốc độ không đối xứng [ 19 ]."
+  },
+  {
+   "id": "s8",
+   "en": "Vestibular Habituation (Abnormal Low-Frequency Phase Leads)",
+   "vi": "Quen tiền đình (sớm pha bất thường ở tần số thấp)"
+  },
+  {
+   "id": "s9",
+   "en": "This finding is, by far, the most common abnormality seen in the slow sinusoidal rotation test.",
+   "vi": "Đây là bất thường thường gặp nhất trong nghiệm pháp quay hình sin chậm."
+  },
+  {
+   "id": "s10",
+   "en": "This abnormality is often seen in patients with a chronic, unilateral peripheral vestibular loss (Fig. 13.10).",
+   "vi": "Bất thường này thường gặp ở bệnh nhân mất chức năng tiền đình ngoại biên một bên mạn tính (Hình 13.10 )."
+  },
+  {
+   "id": "s11",
+   "en": "Stockwell reported abnormal lowfrequency phase leads as the sole abnormality on the slow harmonic acceleration test in 109 of 305 patients with dizziness [20].",
+   "vi": "Stockwell báo cáo sớm pha bất thường ở tần số thấp là bất thường duy nhất trên nghiệm pháp gia tốc điều hòa chậm ở 109 trong số 305 bệnh nhân chóng mặt [ 20 ]."
+  },
+  {
+   "id": "s12",
+   "en": "Twenty-seven of these patients (eight with a diagnosis of unilateral Ménière’s disease and the rest with a variety of diagnoses) showed no abnormality on ENG.",
+   "vi": "Hai mươi bảy bệnh nhân trong số này (tám người được chẩn đoán bệnh Ménière một bên, số còn lại với nhiều chẩn đoán khác nhau) không có bất thường nào trên ENG."
+  },
+  {
+   "id": "s13",
+   "en": "Moreover, 55 of the 305 patients showed evidence of a chronic unilateral peripheral vestibular lesion (i.e., a significant unilateral caloric weakness without significant spontaneous nystagmus), and most were diagnosed as having either Ménière’s disease or a vestibular schwannoma.",
+   "vi": "Hơn nữa, 55 trong số 305 bệnh nhân có bằng chứng tổn thương tiền đình ngoại biên một bên mạn tính (tức giảm đáp ứng nhiệt một bên đáng kể mà không có động nhãn tự phát đáng kể), và phần lớn được chẩn đoán bệnh Ménière hoặc u bao sợi thần kinh tiền đình."
+  },
+  {
+   "id": "s14",
+   "en": "The reduction in vestibular caloric response in these patients was nearly always greater than 50%.",
+   "vi": "Mức giảm đáp ứng nhiệt tiền đình ở những bệnh nhân này hầu như luôn trên 50%."
+  },
+  {
+   "id": "s15",
+   "en": "Patients with a unilateral caloric weakness of less than 50% generally did not have abnormal phase leads.",
+   "vi": "Bệnh nhân giảm đáp ứng nhiệt một bên dưới 50% nói chung không có sớm pha bất thường."
+  },
+  {
+   "id": "s16",
+   "en": "The remaining 27 patients showed a variety of abnormalities on ENG, mostly consistent with either CNS dysfunction or a combination of abnormalities.",
+   "vi": "27 bệnh nhân còn lại có nhiều bất thường khác nhau trên ENG, phần lớn phù hợp với rối loạn chức năng CNS hoặc với sự kết hợp nhiều bất thường."
+  },
+  {
+   "id": "s17",
+   "en": "<b>Fig. 13.8</b> Phase, gain, and asymmetry values in relation to oscillation frequency from a normal individual.",
+   "vi": "<b>Hình 13.8</b> Giá trị pha, độ lợi và mất đối xứng theo tần số dao động ở một người bình thường."
+  },
+  {
+   "id": "s18",
+   "en": "Note that eye velocity signal is inverted during the analysis so that a phase angle of 180° is expressed as a phase angle of 0°.",
+   "vi": "Lưu ý rằng tín hiệu tốc độ mắt được đảo dấu khi phân tích, nên góc pha 180° được biểu diễn thành góc pha 0°."
+  },
+  {
+   "id": "s19",
+   "en": "Phase leads become progressively larger and gains become progressively lower as oscillation frequency decreases.",
+   "vi": "Sớm pha ngày càng lớn hơn và độ lợi ngày càng thấp hơn khi tần số dao động giảm."
+  },
+  {
+   "id": "s20",
+   "en": "Symmetry values are approximately zero at all frequencies.",
+   "vi": "Giá trị đối xứng xấp xỉ bằng không ở mọi tần số."
+  },
+  {
+   "id": "s21",
+   "en": "(Adapted from Surgery of the Ear.",
+   "vi": "(Phỏng theo Surgery of the Ear."
+  },
+  {
+   "id": "s22",
+   "en": "6th Ed.",
+   "vi": "6th Ed."
+  },
+  {
+   "id": "s23",
+   "en": "Eds.",
+   "vi": "Eds."
+  },
+  {
+   "id": "s24",
+   "en": "Gulya, Minor, Poe.",
+   "vi": "Gulya, Minor, Poe."
+  },
+  {
+   "id": "s25",
+   "en": "PMPH.",
+   "vi": "PMPH."
+  },
+  {
+   "id": "s26",
+   "en": "2010)",
+   "vi": "2010)"
+  },
+  {
+   "id": "s27",
+   "en": "<b>Fig. 13.9</b> Phase, gain, and asymmetry values in relation to oscillation frequency for a patient with an acute right peripheral vestibular lesion.",
+   "vi": "<b>Hình 13.9</b> Giá trị pha, độ lợi và mất đối xứng theo tần số dao động ở một bệnh nhân tổn thương tiền đình ngoại biên bên phải cấp tính."
+  },
+  {
+   "id": "s28",
+   "en": "At lower oscillation frequencies, this patient shows progressively greater-than-normal phase leads.",
+   "vi": "Ở các tần số thấp hơn, bệnh nhân này biểu hiện sớm pha ngày càng lớn hơn bình thường, kèm mất đối xứng về bên phải."
+  },
+  {
+   "id": "s29",
+   "en": "The patient also has a rightward asymmetry. This response pattern—abnormal low-frequency phase leads and high-frequency asymmetry—is routinely observed in patients with acute unilateral vestibular loss.",
+   "vi": "Mẫu đáp ứng này — sớm pha bất thường ở tần số thấp kèm mất đối xứng ở tần số cao — thường thấy ở bệnh nhân mất chức năng tiền đình một bên cấp tính."
+  },
+  {
+   "id": "s30",
+   "en": "The asymmetry is always toward the side of the loss.",
+   "vi": "Mất đối xứng luôn hướng về bên tổn thương."
+  },
+  {
+   "id": "s31",
+   "en": "(Adapted from Surgery of the Ear.",
+   "vi": "(Phỏng theo Surgery of the Ear."
+  },
+  {
+   "id": "s32",
+   "en": "6th Ed.",
+   "vi": "6th Ed."
+  },
+  {
+   "id": "s33",
+   "en": "Eds.",
+   "vi": "Eds."
+  },
+  {
+   "id": "s34",
+   "en": "Gulya, Minor, Poe.",
+   "vi": "Gulya, Minor, Poe."
+  },
+  {
+   "id": "s35",
+   "en": "PMPH.",
+   "vi": "PMPH."
+  },
+  {
+   "id": "s36",
+   "en": "2010)",
+   "vi": "2010)"
+  },
+  {
+   "id": "s37",
+   "en": "Vestibular Deficit (No Definite Nystagmus Response at Any Oscillation Frequency or Abnormal Low-Frequency Gain and Phase)",
+   "vi": "Thiếu hụt tiền đình (không có đáp ứng động nhãn rõ ở bất kỳ tần số dao động nào, hoặc độ lợi và pha bất thường ở tần số thấp)"
+  },
+  {
+   "id": "s38",
+   "en": "RCT has particular significance in cases of bilateral reduced or absent caloric responses.",
+   "vi": "RCT có ý nghĩa đặc biệt trong các trường hợp đáp ứng nhiệt giảm hoặc mất ở cả hai bên."
+  },
+  {
+   "id": "s39",
+   "en": "If rotatory chair responses are also diminished in these patients, then the findings provide a strong indication of bilateral vestibular hypofunction (Fig. 13.11).",
+   "vi": "Nếu đáp ứng trên ghế quay cũng giảm ở những bệnh nhân này thì kết quả đó là bằng chứng mạnh cho giảm chức năng tiền đình hai bên (Hình 13.11 )."
+  },
+  {
+   "id": "s40",
+   "en": "Some patients with bilaterally absent caloric responses, even to ice water, show absent or reduced response gains at the lower oscillation frequencies but normal gains at the highest frequencies [21].",
+   "vi": "Một số bệnh nhân mất hoàn toàn đáp ứng nhiệt hai bên, kể cả với nước đá, lại có độ lợi đáp ứng mất hoặc giảm ở các tần số dao động thấp nhưng độ lợi bình thường ở tần số cao nhất [ 21 ]."
+  },
+  {
+   "id": "s41",
+   "en": "An example is shown in Fig. 13.12 of a patient who developed unsteadiness following a course of gentamicin therapy and showed a bilateral absence of caloric response.",
+   "vi": "Một ví dụ được trình bày ở Hình 13.12 , của một bệnh nhân xuất hiện mất vững sau một đợt điều trị gentamicin và mất đáp ứng nhiệt hai bên."
+  },
+  {
+   "id": "s42",
+   "en": "In these cases, the results of caloric and rotation tests are not contradictory because the caloric response is instigated by a low-frequency stimulus and therefore should be similar to responses to low-frequency rotational stimuli.",
+   "vi": "Trong các trường hợp này, kết quả nghiệm pháp nhiệt và nghiệm pháp quay không mâu thuẫn nhau, vì đáp ứng nhiệt được khởi phát bởi kích thích tần số thấp nên phải tương tự đáp ứng với kích thích quay tần số thấp."
+  },
+  {
+   "id": "s43",
+   "en": "However, in other cases, RCT shows normal response gains at all frequencies, despite absent caloric responses, indicating a false-positive caloric test result [22].",
+   "vi": "Tuy nhiên, ở những trường hợp khác, RCT cho độ lợi đáp ứng bình thường ở mọi tần số dù mất đáp ứng nhiệt, cho thấy kết quả nghiệm pháp nhiệt là dương tính giả [ 22 ]."
+  },
+  {
+   "id": "s44",
+   "en": "This RCT is the procedure of choice in evaluating patients suspected of having bilateral loss of vestibular function because caloric testing, even with ice water, does not define the extent of the loss and sometimes yields false-positive results.",
+   "vi": "RCT là nghiệm pháp được lựa chọn để đánh giá bệnh nhân nghi mất chức năng tiền đình hai bên, vì nghiệm pháp nhiệt, kể cả với nước đá, không xác định được mức độ mất chức năng và đôi khi cho kết quả dương tính giả."
+  },
+  {
+   "id": "s45",
+   "en": "<b>Fig. 13.10</b> Phase, gain, and asymmetry values in relation to oscillation frequency for a patient with a chronic left peripheral vestibular lesion (vestibular schwannoma).",
+   "vi": "<b>Hình 13.10</b> Giá trị pha, độ lợi và mất đối xứng theo tần số dao động ở một bệnh nhân tổn thương tiền đình ngoại biên bên trái mạn tính (u bao sợi thần kinh tiền đình)."
+  },
+  {
+   "id": "s46",
+   "en": "Electronystagmography showed a severe left caloric weakness.",
+   "vi": "Điện động nhãn đồ cho thấy giảm đáp ứng nhiệt bên trái nặng."
+  },
+  {
+   "id": "s47",
+   "en": "The rotational chair test shows greater-than-normal phase leads at lower test frequencies, reflecting a loss of velocity storage.",
+   "vi": "Nghiệm pháp ghế quay cho thấy sớm pha lớn hơn bình thường ở các tần số thấp hơn, phản ánh mất lưu giữ tốc độ."
+  },
+  {
+   "id": "s48",
+   "en": "This loss can be persistent, remaining for years following vestibular malfunction, although there is nearly always some recovery.",
+   "vi": "Mất lưu giữ tốc độ có thể dai dẳng, tồn tại nhiều năm sau khi tiền đình bị tổn thương, dù hầu như luôn có phục hồi phần nào."
+  },
+  {
+   "id": "s49",
+   "en": "The absence of tonic asymmetry in this individual illustrates the effect of vestibular compensation.",
+   "vi": "Việc không có mất đối xứng nền ở người này minh họa tác dụng của sự bù trừ tiền đình."
+  },
+  {
+   "id": "s50",
+   "en": "If a peripheral vestibular lesion develops slowly, compensation is able to gradually rebalance the asymmetric input, preventing the vertigo and spontaneous nystagmus that would otherwise occur.",
+   "vi": "Nếu tổn thương tiền đình ngoại biên diễn tiến chậm, sự bù trừ có thể dần tái cân bằng tín hiệu vào bất đối xứng, ngăn chóng mặt và động nhãn tự phát vốn sẽ xuất hiện."
+  },
+  {
+   "id": "s51",
+   "en": "Even when lesions develop suddenly, compensation quickly rebalances the tonic asymmetry over a period of days.",
+   "vi": "Ngay cả khi tổn thương xuất hiện đột ngột, sự bù trừ cũng nhanh chóng tái cân bằng mất đối xứng nền trong vài ngày."
+  },
+  {
+   "id": "s52",
+   "en": "(Adapted from Surgery of the Ear.",
+   "vi": "(Phỏng theo Surgery of the Ear."
+  },
+  {
+   "id": "s53",
+   "en": "6th Ed.",
+   "vi": "6th Ed."
+  },
+  {
+   "id": "s54",
+   "en": "Eds.",
+   "vi": "Eds."
+  },
+  {
+   "id": "s55",
+   "en": "Gulya, Minor, Poe.",
+   "vi": "Gulya, Minor, Poe."
+  },
+  {
+   "id": "s56",
+   "en": "PMPH.",
+   "vi": "PMPH."
+  },
+  {
+   "id": "s57",
+   "en": "2010)",
+   "vi": "2010)"
+  },
+  {
+   "id": "s58",
+   "en": "<b>Fig. 13.11</b> Phase, gain, and asymmetry values in relation to oscillation frequency for a patient with bilateral absence of caloric responses, showing absent responses at all oscillation frequencies.",
+   "vi": "<b>Hình 13.11</b> Giá trị pha, độ lợi và mất đối xứng theo tần số dao động ở một bệnh nhân mất đáp ứng nhiệt hai bên, cho thấy mất đáp ứng ở mọi tần số dao động."
+  },
+  {
+   "id": "s59",
+   "en": "Phase values were not plotted owing to low response gains.",
+   "vi": "Các giá trị pha không được vẽ do độ lợi đáp ứng thấp."
+  },
+  {
+   "id": "s60",
+   "en": "(Adapted from Surgery of the Ear.",
+   "vi": "(Phỏng theo Surgery of the Ear."
+  },
+  {
+   "id": "s61",
+   "en": "6th Ed.",
+   "vi": "6th Ed."
+  },
+  {
+   "id": "s62",
+   "en": "Eds.",
+   "vi": "Eds."
+  },
+  {
+   "id": "s63",
+   "en": "Gulya, Minor, Poe.",
+   "vi": "Gulya, Minor, Poe."
+  },
+  {
+   "id": "s64",
+   "en": "PMPH.",
+   "vi": "PMPH."
+  },
+  {
+   "id": "s65",
+   "en": "2010)",
+   "vi": "2010)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "velocity-storage",
+   "term": "velocity storage",
+   "pos": "noun phrase",
+   "ipa": "/vəˈlɒsɪti ˈstɔːrɪdʒ/",
+   "meaning_vi": "tích trữ vận tốc",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Cơ chế thân não kéo dài tín hiệu quay của ống bán khuyên.",
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "velocity storage"
+    },
+    {
+     "sentence_id": "s4",
+     "surface": "velocity storage"
+    },
+    {
+     "sentence_id": "s5",
+     "surface": "velocity storage"
+    }
+   ]
+  },
+  {
+   "id": "nystagmus",
+   "term": "nystagmus",
+   "pos": "noun",
+   "ipa": "/nɪˈstæɡməs/",
+   "meaning_vi": "rung giật nhãn cầu",
+   "category": "sign",
+   "level": 1,
+   "definition_vi": "Cử động mắt nhịp nhàng, không tự chủ.",
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "nystagmus"
+    },
+    {
+     "sentence_id": "s13",
+     "surface": "nystagmus"
+    },
+    {
+     "sentence_id": "s37",
+     "surface": "Nystagmus"
+    }
+   ]
+  },
+  {
+   "id": "labyrinth",
+   "term": "labyrinth",
+   "pos": "noun",
+   "ipa": "/ˈlæbərɪnθ/",
+   "meaning_vi": "mê nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Tai trong, gồm ốc tai và hệ tiền đình.",
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "labyrinth",
+     "vi_surface": "mê nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "dizziness",
+   "term": "dizziness",
+   "pos": "noun",
+   "ipa": "/ˈdɪzinəs/",
+   "meaning_vi": "chóng mặt",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Cảm giác mất thăng bằng hoặc choáng váng.",
+   "occurrences": [
+    {
+     "sentence_id": "s11",
+     "surface": "dizziness",
+     "vi_surface": "chóng mặt"
+    }
+   ]
+  },
+  {
+   "id": "meniere-s-disease",
+   "term": "Ménière's disease",
+   "pos": "noun phrase",
+   "ipa": "/meɪnˈjɛərz dɪˈziːz/",
+   "meaning_vi": "bệnh Ménière",
+   "category": "disease",
+   "level": 1,
+   "definition_vi": "Bệnh tai trong với cơn chóng mặt, nghe kém dao động, ù tai và đầy tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "Ménière’s disease",
+     "vi_surface": "bệnh Ménière"
+    },
+    {
+     "sentence_id": "s13",
+     "surface": "Ménière’s disease",
+     "vi_surface": "bệnh Ménière"
+    }
+   ]
+  },
+  {
+   "id": "vestibular-schwannoma",
+   "term": "vestibular schwannoma",
+   "pos": "noun phrase",
+   "ipa": "/vɛˈstɪbjələr ʃwɑːˈnoʊmə/",
+   "meaning_vi": "u bao sợi thần kinh tiền đình",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "schwann",
+     "type": "root",
+     "meaning_vi": "tế bào Schwann"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "vestibular schwannoma",
+     "vi_surface": "u bao sợi thần kinh tiền đình"
+    },
+    {
+     "sentence_id": "s45",
+     "surface": "vestibular schwannoma",
+     "vi_surface": "u bao sợi thần kinh tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "indication",
+   "term": "indication",
+   "pos": "noun",
+   "ipa": "/ˌɪndɪˈkeɪʃən/",
+   "meaning_vi": "chỉ định",
+   "category": "academic",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s39",
+     "surface": "indication"
+    }
+   ]
+  },
+  {
+   "id": "gentamicin",
+   "term": "gentamicin",
+   "pos": "noun",
+   "ipa": "/ˌdʒɛntəˈmaɪsɪn/",
+   "meaning_vi": "gentamicin",
+   "category": "drug",
+   "level": 2,
+   "definition_vi": "Kháng sinh nhóm aminoglycosid; tiêm hòm nhĩ để phá tiền đình trong bệnh Ménière.",
+   "occurrences": [
+    {
+     "sentence_id": "s41",
+     "surface": "gentamicin",
+     "vi_surface": "gentamicin"
+    }
+   ]
+  },
+  {
+   "id": "caloric-test",
+   "term": "caloric test",
+   "pos": "noun phrase",
+   "ipa": "/kəˈlɒrɪk tɛst/",
+   "meaning_vi": "nghiệm pháp nhiệt",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Bơm nước/khí nóng lạnh vào ống tai để kích thích ống bán khuyên ngang.",
+   "morphology": [
+    {
+     "part": "calor-",
+     "type": "root",
+     "meaning_vi": "nhiệt"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s43",
+     "surface": "caloric test",
+     "vi_surface": "nghiệm pháp nhiệt"
+    }
+   ]
+  },
+  {
+   "id": "electronystagmography",
+   "term": "electronystagmography",
+   "pos": "noun",
+   "ipa": "/ɪˌlɛktroʊˌnɪstæɡˈmɒɡrəfi/",
+   "meaning_vi": "điện động nhãn đồ",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Ghi rung giật nhãn cầu bằng điện cực quanh mắt.",
+   "abbreviation": "ENG",
+   "morphology": [
+    {
+     "part": "electro-",
+     "type": "prefix",
+     "meaning_vi": "điện"
+    },
+    {
+     "part": "-graphy",
+     "type": "suffix",
+     "meaning_vi": "ghi"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s46",
+     "surface": "Electronystagmography",
+     "vi_surface": "Điện động nhãn đồ"
+    }
+   ]
+  },
+  {
+   "id": "compensation",
+   "term": "compensation",
+   "pos": "noun",
+   "ipa": "/ˌkɒmpɛnˈseɪʃən/",
+   "meaning_vi": "bù trừ",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Quá trình não thích nghi sau tổn thương tiền đình.",
+   "occurrences": [
+    {
+     "sentence_id": "s49",
+     "surface": "compensation",
+     "vi_surface": "bù trừ"
+    },
+    {
+     "sentence_id": "s50",
+     "surface": "compensation",
+     "vi_surface": "bù trừ"
+    },
+    {
+     "sentence_id": "s51",
+     "surface": "compensation",
+     "vi_surface": "bù trừ"
+    }
+   ]
+  },
+  {
+   "id": "vertigo",
+   "term": "vertigo",
+   "pos": "noun",
+   "ipa": "/ˈvɜːrtɪɡoʊ/",
+   "meaning_vi": "chóng mặt",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s50",
+     "surface": "vertigo",
+     "vi_surface": "chóng mặt"
+    }
+   ]
+  }
+ ]
+}

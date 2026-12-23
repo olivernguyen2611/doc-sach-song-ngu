@@ -1,0 +1,653 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch10",
+ "lesson_id": "ch10-l06",
+ "title_en": "Potential Drug Treatments",
+ "title_vi": "Các thuốc điều trị tiềm năng",
+ "specialty": "ent",
+ "source": {
+  "pages": "156-157"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "156"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s9",
+    "s10",
+    "s11",
+    "s12"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s13",
+    "s14"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s15",
+    "s16",
+    "s17",
+    "s18"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s36",
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "page_marker",
+   "page": "157"
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s44",
+    "s45",
+    "s46",
+    "s47"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s48",
+    "s49",
+    "s50",
+    "s51",
+    "s52",
+    "s53",
+    "s54"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Potential Drug Treatments",
+   "vi": "Các thuốc điều trị tiềm năng"
+  },
+  {
+   "id": "s2",
+   "en": "As the understanding of merlin and its interacting partners is better, new means of targeting these pathways for intervention in schwannoma cells is occurring.",
+   "vi": "Khi hiểu biết về merlin và các đối tác tương tác của nó tốt hơn, những phương thức mới nhắm vào các con đường này để can thiệp vào tế bào u bao sợi thần kinh đang xuất hiện."
+  },
+  {
+   "id": "s3",
+   "en": "Some treatments are aimed at restoring the wild-type merlin protein to the mutant cells, while other strategies attempt to block the proliferation of schwannoma cells by blocking its growth pathways or by increasing programmed cell death or apoptosis.",
+   "vi": "Một số phương pháp nhằm phục hồi protein merlin kiểu hoang dại cho tế bào đột biến, trong khi các chiến lược khác cố gắng chặn tăng sinh tế bào u bao sợi thần kinh bằng cách chặn các con đường tăng trưởng hoặc tăng chết tế bào theo chương trình (apoptosis)."
+  },
+  {
+   "id": "s4",
+   "en": "For example, Messerli et al. [165] showed an effective reduction of schwannoma growth in both a transgenic and a xenograft mouse model by injecting wild-type merlin packaged in an oncolytic recombinant herpes simplex virus vector in the tumor.",
+   "vi": "Ví dụ, Messerli và cs. [165] cho thấy giảm hiệu quả sự tăng trưởng u bao sợi thần kinh ở cả mô hình chuột chuyển gen lẫn mô hình chuột ghép dị loài bằng cách tiêm vào u merlin kiểu hoang dại được đóng gói trong một vector virus herpes simplex tái tổ hợp tiêu u."
+  },
+  {
+   "id": "s5",
+   "en": "The vehicle for delivery was a replication competent herpes simplex virus, which has tumoricidal properties.",
+   "vi": "Phương tiện chuyển là một virus herpes simplex còn khả năng nhân lên, có đặc tính diệt u."
+  },
+  {
+   "id": "s6",
+   "en": "There were no apparent toxicities with the injection of the oncolytic vector.",
+   "vi": "Không thấy độc tính rõ rệt khi tiêm vector tiêu u."
+  },
+  {
+   "id": "s7",
+   "en": "A paradigm for the use of oncolytic vectors to reduce the volume of benign tumors when surgical resection may cause nerve damage is suggested.",
+   "vi": "Tác giả đề xuất mô hình dùng vector tiêu u để giảm thể tích u lành tính khi phẫu thuật cắt u có thể gây tổn thương thần kinh."
+  },
+  {
+   "id": "s8",
+   "en": "Likewise, reintroducing the <i>NF2</i> gene by direct injection resulted in tumor regression and reversion toward normal histology [166].",
+   "vi": "Tương tự, đưa lại gen <i>NF2</i> bằng tiêm trực tiếp làm u thoái triển và mô học trở về gần bình thường [166]."
+  },
+  {
+   "id": "s9",
+   "en": "Hansen et al. [167] and Doherty et al. [168] demonstrated cell surface human epidermal growth factor, also known as erythroblastic leukemia viral oncogene homolog 2 or ErbB2, receptors as possible targets for VS cell growth inhibition.",
+   "vi": "Hansen và cs. [167] và Doherty và cs. [168] chứng minh thụ thể yếu tố tăng trưởng biểu bì người trên bề mặt tế bào, còn gọi là đồng đẳng 2 của gen sinh ung virus bệnh bạch cầu nguyên hồng cầu hay ErbB2, là đích khả dĩ để ức chế tăng trưởng tế bào VS."
+  },
+  {
+   "id": "s10",
+   "en": "Blocking the ligand or interacting proteins, which activates this receptor by treatment with blocking antineuregulin antibodies, also inhibited schwannoma cell proliferation.",
+   "vi": "Chặn phối tử hay các protein tương tác hoạt hóa thụ thể này bằng kháng thể kháng neuregulin cũng ức chế tăng sinh tế bào u bao sợi thần kinh."
+  },
+  {
+   "id": "s11",
+   "en": "ErbB2 is a tyrosine kinase receptor, a common cellular switch, on the VS cell surface, which triggers the MAPK kinase cascade, a process that leads sequentially to nuclear activation of cell division.",
+   "vi": "ErbB2 là thụ thể tyrosin kinase – một công tắc tế bào phổ biến – trên bề mặt tế bào VS, khởi động dòng thác MAPK kinase, một quá trình tuần tự dẫn tới hoạt hóa nhân để phân chia tế bào."
+  },
+  {
+   "id": "s12",
+   "en": "One of its ligands, neuregulin-1, is a growth factor produced by schwannoma cells, thus creating an autocrine feedback loop; the schwannoma cells cause further stimulation of schwannoma growth.",
+   "vi": "Một trong các phối tử của nó, neuregulin-1, là yếu tố tăng trưởng do tế bào u bao sợi thần kinh tiết ra, tạo nên vòng phản hồi tự tiết; tế bào u bao sợi thần kinh tự kích thích thêm sự tăng trưởng của u."
+  },
+  {
+   "id": "s13",
+   "en": "Plotkin et al. showed that epidermal growth factor receptor (EGFR) blockage with erlotinib HCl was tolerated and showed radiographic and audiometric response to treatment in a patient with NF2 in short follow-up.",
+   "vi": "Plotkin và cs. cho thấy chặn thụ thể yếu tố tăng trưởng biểu bì (EGFR) bằng erlotinib HCl được dung nạp và có đáp ứng trên hình ảnh và thính lực ở một người bệnh NF2 trong thời gian theo dõi ngắn."
+  },
+  {
+   "id": "s14",
+   "en": "Karajannis et al. demonstrated effectiveness of lapatinib, an Erb2 inhibitor for control of the growth of the majority of NF2-associated vestibular schwannomas although only 4 of 17 showed reduction in volume by greater than 15% [170].",
+   "vi": "Karajannis và cs. chứng minh hiệu quả của lapatinib, một chất ức chế Erb2, trong kiểm soát sự tăng trưởng của phần lớn VS liên quan NF2, dù chỉ 4/17 u giảm thể tích trên 15% [170]."
+  },
+  {
+   "id": "s15",
+   "en": "Several investigators demonstrated that intervention at the intracellular proliferation pathways, specifically the MAPK pathway and the PI3K pathway, respectively, may also result in schwannoma growth suppression.",
+   "vi": "Một số nhà nghiên cứu chứng minh can thiệp vào các con đường tăng sinh nội bào, cụ thể là con đường MAPK và con đường PI3K, cũng có thể ức chế tăng trưởng u bao sợi thần kinh."
+  },
+  {
+   "id": "s16",
+   "en": "Nakai et al. [169] showed that merlin is involved in suppression of Rac signaling, and cultured schwannoma cells contain elevated, GTP-bound, active Rac.",
+   "vi": "Nakai và cs. [169] cho thấy merlin tham gia ức chế tín hiệu Rac, và tế bào u bao sợi thần kinh nuôi cấy chứa Rac hoạt động gắn GTP tăng cao."
+  },
+  {
+   "id": "s17",
+   "en": "Application of a Rac-specific inhibitor, the chemical compound NSC23766, to schwannoma cells restored neuronal interaction.",
+   "vi": "Dùng chất ức chế đặc hiệu Rac, hợp chất NSC23766, trên tế bào u bao sợi thần kinh đã phục hồi tương tác với neuron."
+  },
+  {
+   "id": "s18",
+   "en": "The data support the significance of regulated Rac signaling in mediating Schwann cellaxon interaction and suggest controlling Rac activity as a possible therapy for schwannomas.",
+   "vi": "Dữ liệu ủng hộ tầm quan trọng của tín hiệu Rac được điều hòa trong việc làm trung gian cho tương tác tế bào Schwann – sợi trục, và gợi ý kiểm soát hoạt tính Rac là một hướng điều trị khả dĩ cho u bao sợi thần kinh."
+  },
+  {
+   "id": "s19",
+   "en": "Jacob et al. [170] demonstrated the activation of the PI3K/ AKT pathway in human schwannomas.",
+   "vi": "Jacob và cs. [170] chứng minh con đường PI3K/AKT được hoạt hóa trong u bao sợi thần kinh ở người."
+  },
+  {
+   "id": "s20",
+   "en": "It has been shown that merlin can inhibit PI3K through its binding to the PI3-kinase enhancer-L (PIKE-L), a GTPase which binds to and stimulates PI3K (Fig. 10.4).",
+   "vi": "Merlin được chứng minh có thể ức chế PI3K thông qua gắn với chất tăng cường PI3-kinase-L (PIKE-L), một GTPase gắn với và kích thích PI3K (Hình 10.4)."
+  },
+  {
+   "id": "s21",
+   "en": "The suppression of PI3K activity results from merlin disrupting the binding of PIKE-L to PI3K.",
+   "vi": "Sự ức chế hoạt tính PI3K là do merlin phá vỡ liên kết giữa PIKE-L với PI3K."
+  },
+  {
+   "id": "s22",
+   "en": "Our recent studies using cultured schwannoma cells further suggest that both an AKT pathway inhibitor and a histone deacetylase inhibitor could suppress schwannoma cell growth by blocking the PI3K pathway.",
+   "vi": "Các nghiên cứu gần đây của chúng tôi trên tế bào u bao sợi thần kinh nuôi cấy gợi ý thêm rằng cả chất ức chế con đường AKT lẫn chất ức chế histon deacetylase đều có thể ức chế tăng trưởng tế bào u bao sợi thần kinh bằng cách chặn con đường PI3K."
+  },
+  {
+   "id": "s23",
+   "en": "Utilizing a quantifiable xenograft model for VS, we are currently testing the efficacy of these novel compounds.",
+   "vi": "Dùng một mô hình ghép dị loài định lượng được cho VS, chúng tôi đang thử nghiệm hiệu quả của các hợp chất mới này."
+  },
+  {
+   "id": "s24",
+   "en": "Recently, Zhao et al. performed a screening of 157 inhibitors targeting the PI3K/ AKT pathway in an in vitro NF2 model and identified over a dozen inhibitors which suppressed schwannoma growth.",
+   "vi": "Gần đây, Zhao và cs. đã sàng lọc 157 chất ức chế nhắm vào con đường PI3K/AKT trên một mô hình NF2 in vitro và xác định hơn một chục chất ức chế làm giảm tăng trưởng u bao sợi thần kinh."
+  },
+  {
+   "id": "s25",
+   "en": "Of these inhibitors, AZD8005 and PQR309, which are orally available, were found to inhibit growth both in vitro and in vivo.",
+   "vi": "Trong số đó, AZD8005 và PQR309, là các thuốc dùng đường uống, ức chế tăng trưởng cả in vitro lẫn in vivo."
+  },
+  {
+   "id": "s26",
+   "en": "These findings highlight potential therapeutic benefit to targeting proteins within the PI3K/AKT pathway [171].",
+   "vi": "Những phát hiện này nhấn mạnh lợi ích điều trị tiềm năng của việc nhắm vào các protein trong con đường PI3K/AKT [171]."
+  },
+  {
+   "id": "s27",
+   "en": "Transduction of growth factor stimulation of the mammalian target of rapamycin (mTOR) signaling pathway ultimately results in stimulation of protein synthesis and entry into the G phase of the cell cycle.",
+   "vi": "Sự dẫn truyền kích thích của yếu tố tăng trưởng qua con đường tín hiệu đích của rapamycin ở động vật có vú (mTOR) cuối cùng dẫn tới kích thích tổng hợp protein và đưa tế bào vào pha G<sub>1</sub> của chu kỳ tế bào."
+  },
+  {
+   "id": "s28",
+   "en": "Decreased phosphatase and tensin homolog gene (PTEN), a human gene that acts as a tumor suppressor gene, manifests as AKT and mTOR activation stimulating growth.",
+   "vi": "Giảm gen tương đồng phosphatase và tensin (PTEN), một gen người hoạt động như gen ức chế khối u, biểu hiện bằng hoạt hóa AKT và mTOR, kích thích tăng trưởng."
+  },
+  {
+   "id": "s29",
+   "en": "Additionally, hypoxia-inducible factors HIF-1 alpha and HIF-2 alpha show increased expression and account for enhanced angiogenesis with mTOR activation.",
+   "vi": "Ngoài ra, các yếu tố cảm ứng thiếu oxy HIF-1 alpha và HIF-2 alpha tăng biểu hiện và làm tăng tạo mạch khi mTOR được hoạt hóa."
+  },
+  {
+   "id": "s30",
+   "en": "This may lead to the necessary blood vessel supply to schwannomas.",
+   "vi": "Điều này có thể tạo nguồn cung cấp mạch máu cần thiết cho u bao sợi thần kinh."
+  },
+  {
+   "id": "s31",
+   "en": "AKT and mTOR activation have been noted in VS.",
+   "vi": "Hoạt hóa AKT và mTOR đã được ghi nhận trong VS."
+  },
+  {
+   "id": "s32",
+   "en": "The immunosuppressant, rapamycin, inhibits mTOR and induces G 1 arrest and apoptosis.",
+   "vi": "Thuốc ức chế miễn dịch rapamycin ức chế mTOR và gây ngừng ở pha G<sub>1</sub> và chết theo chương trình."
+  },
+  {
+   "id": "s33",
+   "en": "Newer mTOR inhibitors, such as temsirolimus, have shown good effect in the treatment of renal cell carcinoma alone and in combination with other agents (Fig. 10.5).",
+   "vi": "Các thuốc ức chế mTOR mới hơn, như temsirolimus, cho hiệu quả tốt trong điều trị ung thư biểu mô tế bào thận khi dùng đơn độc hoặc phối hợp với thuốc khác (Hình 10.5)."
+  },
+  {
+   "id": "s34",
+   "en": "Everolimus (or Rad001) is an orally administered mTORC1 inhibitor.",
+   "vi": "Everolimus (hay Rad001) là thuốc ức chế mTORC1 dùng đường uống."
+  },
+  {
+   "id": "s35",
+   "en": "Goutagny et al. in a prospective trial of everolimus for progressive VS in NF2 patients showed five of ten patients with decrease in growth rates and resumption of growth after termination of drug [172].",
+   "vi": "Goutagny và cs., trong một thử nghiệm tiến cứu dùng everolimus cho VS tiến triển ở người bệnh NF2, cho thấy năm trong mười người bệnh giảm tốc độ tăng trưởng u và u lớn trở lại sau khi ngừng thuốc [172]."
+  },
+  {
+   "id": "s36",
+   "en": "Karajannis et al. reported the results of a separate trial using everolimus in ten patients with NF2 and progressive vestibular schwannomas.",
+   "vi": "Karajannis và cs. báo cáo kết quả một thử nghiệm khác dùng everolimus ở mười người bệnh NF2 có u bao sợi thần kinh tiền đình tiến triển."
+  },
+  {
+   "id": "s37",
+   "en": "No objective improvement in hearing or imaging response was reported [173].",
+   "vi": "Không ghi nhận cải thiện khách quan về sức nghe hay đáp ứng trên hình ảnh [173]."
+  },
+  {
+   "id": "s38",
+   "en": "Subsequently, in a phase 0 presurgical clinical trial, blood levels of everolimus were found to be in a high therapeutic range.",
+   "vi": "Sau đó, trong một thử nghiệm lâm sàng pha 0 trước phẫu thuật, nồng độ everolimus trong máu đạt mức cao của khoảng điều trị."
+  },
+  {
+   "id": "s39",
+   "en": "Tumor tissue drug concentration was determined.",
+   "vi": "Nồng độ thuốc trong mô u cũng được xác định."
+  },
+  {
+   "id": "s40",
+   "en": "Only partial inhibition of phospho-S6 was found in the treated tumors, indicating incomplete target inhibition compared with control tissues from untreated patients.",
+   "vi": "Chỉ thấy ức chế một phần phospho-S6 ở các u được điều trị, cho thấy ức chế đích không hoàn toàn so với mô chứng từ người bệnh không điều trị."
+  },
+  {
+   "id": "s41",
+   "en": "Everolimus led to incomplete inhibition of mTORC1 and downstream signaling.",
+   "vi": "Everolimus ức chế không hoàn toàn mTORC1 và tín hiệu hạ nguồn."
+  },
+  {
+   "id": "s42",
+   "en": "The authors concluded that their data may explain the “limited antitumor effect of everolimus observed in clinical studies for patients with NF2” and that such preclinical surgical studies may influence future preclinical and clinical studies [174].",
+   "vi": "Các tác giả kết luận dữ liệu của họ có thể giải thích “tác dụng chống u hạn chế của everolimus quan sát được trong các nghiên cứu lâm sàng ở người bệnh NF2” và rằng những nghiên cứu phẫu thuật tiền lâm sàng như vậy có thể định hướng các nghiên cứu tiền lâm sàng và lâm sàng sau này [174]."
+  },
+  {
+   "id": "s43",
+   "en": "Side effects of everolimus include mouth ulcers early in the treatment course, anemia, decreased neutrophil and lymphocyte counts, peripheral edema, hyperglycemia, and pericardial effusion [175].",
+   "vi": "Tác dụng phụ của everolimus gồm loét miệng ở giai đoạn đầu điều trị, thiếu máu, giảm bạch cầu trung tính và lympho, phù ngoại biên, tăng đường huyết và tràn dịch màng ngoài tim [175]."
+  },
+  {
+   "id": "s44",
+   "en": "Angiogenesis inhibitors such as bevacizumab (Avastin) have been used alone or in combination for treatment of colorectal, lung, and prostate carcinomas [176–179].",
+   "vi": "Các thuốc ức chế tạo mạch như bevacizumab (Avastin) đã được dùng đơn độc hoặc phối hợp để điều trị ung thư biểu mô đại trực tràng, phổi và tuyến tiền liệt [176–179]."
+  },
+  {
+   "id": "s45",
+   "en": "It acts by inhibiting vascular endothelial growth factor (VEGF) and is used in several combination treatment protocols.",
+   "vi": "Thuốc tác động bằng cách ức chế yếu tố tăng trưởng nội mô mạch máu (VEGF) và được dùng trong nhiều phác đồ phối hợp."
+  },
+  {
+   "id": "s46",
+   "en": "Bevacizumab has shown temporary suppression of VS growth.",
+   "vi": "Bevacizumab cho thấy ức chế tạm thời sự tăng trưởng của VS."
+  },
+  {
+   "id": "s47",
+   "en": "Its temporary effect on tumor growth reduction, the potential side effects of leukopenia, and bleeding limit its use in surgical patients, and it is currently considered a temporizing agent.",
+   "vi": "Tác dụng làm giảm tăng trưởng u chỉ tạm thời, cùng các tác dụng phụ tiềm tàng như giảm bạch cầu và chảy máu, hạn chế việc dùng thuốc ở người bệnh phẫu thuật, và hiện thuốc được xem là biện pháp trì hoãn."
+  },
+  {
+   "id": "s48",
+   "en": "Plotkin et al. reported a cohort of ten NF2 patients with poor candidacy for surgery or radiation therapy who received intravenous bevacizumab over 18 months.",
+   "vi": "Plotkin và cs. báo cáo một nhóm mười người bệnh NF2 không phù hợp để phẫu thuật hay xạ trị, được truyền tĩnh mạch bevacizumab trong 18 tháng."
+  },
+  {
+   "id": "s49",
+   "en": "A volume reduction of 20% or more was observed in 41% of tumors, primarily within the first 12 months of treatment, with relapse and regrowth following discontinuation of bevacizumab treatment [180].",
+   "vi": "Giảm thể tích từ 20% trở lên được ghi nhận ở 41% số u, chủ yếu trong 12 tháng đầu điều trị, với tái phát và u lớn trở lại sau khi ngừng bevacizumab [180]."
+  },
+  {
+   "id": "s50",
+   "en": "Significantly favorable effects were observed in patients above 25 years of age, while younger patients with fastergrowing tumors showed a weaker response to bevacizumab.",
+   "vi": "Hiệu quả thuận lợi rõ rệt được ghi nhận ở người bệnh trên 25 tuổi, trong khi người bệnh trẻ hơn có u lớn nhanh hơn đáp ứng kém hơn với bevacizumab."
+  },
+  {
+   "id": "s51",
+   "en": "A second retrospective analysis of 31 VS patients receiving bevacizumab found a decrease in tumor volume of 20% or more in 55% of the sample and an increase in word recognition score in 57% of the sample.",
+   "vi": "Một phân tích hồi cứu thứ hai trên 31 người bệnh VS dùng bevacizumab cho thấy thể tích u giảm từ 20% trở lên ở 55% mẫu và điểm nhận biết từ tăng ở 57% mẫu."
+  },
+  {
+   "id": "s52",
+   "en": "At 1 year, 88% of patients had stable or decreased tumor size [5].",
+   "vi": "Sau 1 năm, 88% người bệnh có kích thước u ổn định hoặc giảm [5]."
+  },
+  {
+   "id": "s53",
+   "en": "Reduction in tumor volume and improvement in hearing response with bevacizumab have been reported in several other cohort studies, demonstrating that bevacizumab may have a significant therapeutic effect in VS in about one-third of patients [181–183].",
+   "vi": "Giảm thể tích u và cải thiện đáp ứng nghe với bevacizumab đã được báo cáo trong nhiều nghiên cứu nhóm khác, cho thấy bevacizumab có thể có tác dụng điều trị đáng kể trên VS ở khoảng một phần ba số người bệnh [181–183]."
+  },
+  {
+   "id": "s54",
+   "en": "Adverse effects including hypertension, proteinuria, hemorrhage, and tumor growth with interruption or discontinuation of therapy are all known side effects to be managed [184, 185].",
+   "vi": "Các tác dụng bất lợi gồm tăng huyết áp, protein niệu, xuất huyết và u lớn lên khi gián đoạn hoặc ngừng điều trị, đều là những tác dụng phụ đã biết cần được xử trí [184, 185]."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "merlin",
+   "term": "merlin",
+   "pos": "noun",
+   "ipa": "/ˈmɜːrlɪn/",
+   "meaning_vi": "merlin",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Protein ức chế khối u do gen NF2 mã hóa.",
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "merlin",
+     "vi_surface": "merlin"
+    },
+    {
+     "sentence_id": "s3",
+     "surface": "merlin",
+     "vi_surface": "merlin"
+    },
+    {
+     "sentence_id": "s4",
+     "surface": "merlin",
+     "vi_surface": "merlin"
+    }
+   ]
+  },
+  {
+   "id": "proliferation",
+   "term": "proliferation",
+   "pos": "noun",
+   "ipa": "/prəˌlɪfəˈreɪʃən/",
+   "meaning_vi": "tăng sinh",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Tế bào phân chia làm tăng số lượng.",
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "proliferation",
+     "vi_surface": "tăng sinh"
+    },
+    {
+     "sentence_id": "s10",
+     "surface": "proliferation",
+     "vi_surface": "tăng sinh"
+    },
+    {
+     "sentence_id": "s15",
+     "surface": "proliferation",
+     "vi_surface": "tăng sinh"
+    }
+   ]
+  },
+  {
+   "id": "xenograft",
+   "term": "xenograft",
+   "pos": "noun",
+   "ipa": "/ˈzɛnoʊɡræft/",
+   "meaning_vi": "ghép dị loài",
+   "category": "academic",
+   "level": 3,
+   "definition_vi": "Mô u người cấy vào động vật để nghiên cứu.",
+   "morphology": [
+    {
+     "part": "xeno-",
+     "type": "prefix",
+     "meaning_vi": "lạ"
+    },
+    {
+     "part": "graft",
+     "type": "root",
+     "meaning_vi": "mảnh ghép"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "xenograft",
+     "vi_surface": "ghép dị loài"
+    },
+    {
+     "sentence_id": "s23",
+     "surface": "xenograft",
+     "vi_surface": "ghép dị loài"
+    }
+   ]
+  },
+  {
+   "id": "signaling-pathway",
+   "term": "signaling pathway",
+   "pos": "noun phrase",
+   "ipa": "/ˈsɪɡnəlɪŋ ˈpæθweɪ/",
+   "meaning_vi": "đường tín hiệu",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Chuỗi phân tử truyền tín hiệu trong tế bào.",
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "signaling pathway",
+     "vi_surface": "đường tín hiệu"
+    }
+   ]
+  },
+  {
+   "id": "tumor-suppressor",
+   "term": "tumor suppressor",
+   "pos": "noun phrase",
+   "ipa": "/ˈtjuːmər səˈprɛsər/",
+   "meaning_vi": "ức chế khối u",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Gen/protein kìm hãm tế bào tăng sinh quá mức.",
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "tumor suppressor",
+     "vi_surface": "ức chế khối u"
+    }
+   ]
+  },
+  {
+   "id": "apoptosis",
+   "term": "apoptosis",
+   "pos": "noun",
+   "ipa": "/ˌæpəpˈtoʊsɪs/",
+   "meaning_vi": "chết theo chương trình",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Quá trình tế bào tự hủy có kiểm soát.",
+   "morphology": [
+    {
+     "part": "apo-",
+     "type": "prefix",
+     "meaning_vi": "rời"
+    },
+    {
+     "part": "ptosis",
+     "type": "root",
+     "meaning_vi": "rơi"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "apoptosis"
+    },
+    {
+     "sentence_id": "s32",
+     "surface": "apoptosis",
+     "vi_surface": "chết theo chương trình"
+    }
+   ]
+  },
+  {
+   "id": "vestibular-schwannoma",
+   "term": "vestibular schwannoma",
+   "pos": "noun phrase",
+   "ipa": "/vɛˈstɪbjələr ʃwɑːˈnoʊmə/",
+   "meaning_vi": "u bao sợi thần kinh tiền đình",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "schwann",
+     "type": "root",
+     "meaning_vi": "tế bào Schwann"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s14",
+     "surface": "vestibular schwannomas"
+    },
+    {
+     "sentence_id": "s36",
+     "surface": "vestibular schwannomas",
+     "vi_surface": "u bao sợi thần kinh tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "bevacizumab",
+   "term": "bevacizumab",
+   "pos": "noun",
+   "ipa": "/ˌbɛvəˈsɪzjʊmæb/",
+   "meaning_vi": "bevacizumab",
+   "category": "drug",
+   "level": 3,
+   "definition_vi": "Kháng thể kháng VEGF dùng làm nhỏ u trong NF2.",
+   "morphology": [
+    {
+     "part": "-mab",
+     "type": "suffix",
+     "meaning_vi": "kháng thể đơn dòng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s44",
+     "surface": "bevacizumab",
+     "vi_surface": "bevacizumab"
+    },
+    {
+     "sentence_id": "s46",
+     "surface": "Bevacizumab",
+     "vi_surface": "Bevacizumab"
+    },
+    {
+     "sentence_id": "s48",
+     "surface": "bevacizumab",
+     "vi_surface": "bevacizumab"
+    }
+   ]
+  },
+  {
+   "id": "word-recognition-score",
+   "term": "word recognition score",
+   "pos": "noun phrase",
+   "ipa": "/wɜːrd ˌrɛkəɡˈnɪʃən skɔːr/",
+   "meaning_vi": "điểm nhận biết từ",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Tỉ lệ từ đơn âm tiết lặp lại đúng.",
+   "abbreviation": "WRS",
+   "occurrences": [
+    {
+     "sentence_id": "s51",
+     "surface": "word recognition score",
+     "vi_surface": "điểm nhận biết từ"
+    }
+   ]
+  }
+ ]
+}

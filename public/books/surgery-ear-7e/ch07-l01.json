@@ -495,11 +495,6 @@
      "sentence_id": "s9",
      "surface": "vertigo",
      "vi_surface": "chóng mặt"
-    },
-    {
-     "sentence_id": "s36",
-     "surface": "vertigo",
-     "vi_surface": "chóng mặt"
     }
    ]
   },
@@ -947,6 +942,53 @@
      "sentence_id": "s53",
      "surface": "cochlea",
      "vi_surface": "ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "benign-paroxysmal-positional-vertigo",
+   "term": "benign paroxysmal positional vertigo",
+   "pos": "noun phrase",
+   "ipa": "/bɪˈnaɪn ˌpærəkˈsɪzməl pəˈzɪʃənəl ˈvɜːrtɪɡoʊ/",
+   "meaning_vi": "chóng mặt tư thế kịch phát lành tính",
+   "category": "disease",
+   "level": 1,
+   "definition_vi": "Chóng mặt ngắn khi đổi tư thế đầu do sỏi tai lạc chỗ.",
+   "abbreviation": "BPPV",
+   "occurrences": [
+    {
+     "sentence_id": "s36",
+     "surface": "benign paroxysmal positional vertigo",
+     "vi_surface": "chóng mặt tư thế kịch phát lành tính"
+    }
+   ]
+  },
+  {
+   "id": "electronystagmography",
+   "term": "electronystagmography",
+   "pos": "noun",
+   "ipa": "/ɪˌlɛktroʊˌnɪstæɡˈmɒɡrəfi/",
+   "meaning_vi": "điện động nhãn đồ",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Ghi rung giật nhãn cầu bằng điện cực quanh mắt.",
+   "abbreviation": "ENG",
+   "morphology": [
+    {
+     "part": "electro-",
+     "type": "prefix",
+     "meaning_vi": "điện"
+    },
+    {
+     "part": "-graphy",
+     "type": "suffix",
+     "meaning_vi": "ghi"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s50",
+     "surface": "Electronystagmography"
     }
    ]
   },

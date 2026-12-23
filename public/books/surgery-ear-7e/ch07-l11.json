@@ -512,17 +512,20 @@
    ]
   },
   {
-   "id": "dehiscence",
-   "term": "dehiscence",
-   "pos": "noun",
-   "ipa": "/dɪˈhɪsəns/",
-   "meaning_vi": "hở (vỏ xương)",
-   "category": "sign",
-   "level": 2,
+   "id": "superior-semicircular-canal-dehiscence",
+   "term": "superior semicircular canal dehiscence",
+   "pos": "noun phrase",
+   "ipa": "/suːˈpɪəriər ˌsɛmiˈsɜːrkjʊlər kəˈnæl dɪˈhɪsəns/",
+   "meaning_vi": "hở ống bán khuyên trên",
+   "category": "disease",
+   "level": 3,
+   "definition_vi": "Mất lớp xương phủ ống bán khuyên trên, tạo cửa sổ thứ ba.",
+   "abbreviation": "SSCD",
    "occurrences": [
     {
      "sentence_id": "s31",
-     "surface": "dehiscence"
+     "surface": "superior semicircular canal dehiscence",
+     "vi_surface": "hở ống bán khuyên trên"
     }
    ]
   },
@@ -624,6 +627,22 @@
      "sentence_id": "s35",
      "surface": "mastoid",
      "vi_surface": "xương chũm"
+    }
+   ]
+  },
+  {
+   "id": "smooth-pursuit",
+   "term": "smooth pursuit",
+   "pos": "noun phrase",
+   "ipa": "/smuːð pərˈsjuːt/",
+   "meaning_vi": "đuổi theo êm",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Cử động mắt chậm bám theo vật di chuyển.",
+   "occurrences": [
+    {
+     "sentence_id": "s35",
+     "surface": "Smooth pursuit"
     }
    ]
   },

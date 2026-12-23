@@ -1527,6 +1527,22 @@
      "vi_surface": "định vị âm"
     }
    ]
+  },
+  {
+   "id": "latency",
+   "term": "latency",
+   "pos": "noun",
+   "ipa": "/ˈleɪtənsi/",
+   "meaning_vi": "thời gian tiềm",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Khoảng thời gian từ kích thích tới khi có đáp ứng.",
+   "occurrences": [
+    {
+     "sentence_id": "s14",
+     "surface": "latency"
+    }
+   ]
   }
  ]
 }

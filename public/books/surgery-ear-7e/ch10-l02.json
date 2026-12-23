@@ -1,0 +1,1057 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch10",
+ "lesson_id": "ch10-l02",
+ "title_en": "Cystic Schwannomas",
+ "title_vi": "U bao sợi thần kinh dạng nang",
+ "specialty": "ent",
+ "source": {
+  "pages": "146-148"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "146"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s11"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s12"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s13"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s14",
+    "s15",
+    "s16",
+    "s17"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "page_marker",
+   "page": "147"
+  },
+  {
+   "id": "b9",
+   "type": "figure",
+   "image": "images/ch10-l02-fig1.webp",
+   "alt_vi": "Hình 10.1 Tóm tắt các nguyên lý di truyền. Biến thể gây bệnh có thể xảy ra ở thượng nguồn của gen, trong vùng khởi động ",
+   "caption_sentence_ids": [
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s29"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s30",
+    "s31",
+    "s32"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s45",
+    "s46",
+    "s47",
+    "s48"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "page_marker",
+   "page": "148"
+  },
+  {
+   "id": "b15",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s49",
+    "s50",
+    "s51"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "sentence_ids": [
+      "s52"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s53"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s54"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s55",
+      "s56"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s57",
+    "s58",
+    "s59"
+   ]
+  },
+  {
+   "id": "b18",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s60",
+    "s61",
+    "s62",
+    "s63",
+    "s64",
+    "s65",
+    "s66",
+    "s67",
+    "s68"
+   ]
+  },
+  {
+   "id": "b19",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s69",
+    "s70",
+    "s71",
+    "s72",
+    "s73",
+    "s74",
+    "s75",
+    "s76",
+    "s77",
+    "s78",
+    "s79",
+    "s80",
+    "s81"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Cystic Schwannomas",
+   "vi": "U bao sợi thần kinh dạng nang"
+  },
+  {
+   "id": "s2",
+   "en": "Cystic VS are a particularly aggressive group of unilateral, sporadic schwannomas, which invade the surrounding cranial nerves, splaying them throughout the tumors.",
+   "vi": "VS dạng nang là nhóm u bao sợi thần kinh một bên, tản phát đặc biệt hung hãn, xâm lấn các dây thần kinh sọ xung quanh và làm chúng tõe ra khắp khối u."
+  },
+  {
+   "id": "s3",
+   "en": "Cystic VS are associated with either intratumoral or extratumoral cysts, which develop within Antoni B regions, a histologic term to describe loosely organized tissue within peripheral nerve sheath tumors.",
+   "vi": "VS dạng nang kèm nang trong u hoặc ngoài u, phát triển trong vùng Antoni B – thuật ngữ mô học chỉ mô sắp xếp lỏng lẻo trong u bao thần kinh ngoại biên."
+  },
+  {
+   "id": "s4",
+   "en": "In addition, a higher degree of nuclear atypia is seen in cystic tumors [26, 27].",
+   "vi": "Ngoài ra, u dạng nang có mức độ bất thường nhân cao hơn [26, 27]."
+  },
+  {
+   "id": "s5",
+   "en": "Careful distinction must be drawn between the truly cystic schwannomas and the very common heterogeneous schwannomas, which are not as aggressive in their clinical behavior.",
+   "vi": "Cần phân biệt cẩn thận giữa u bao sợi thần kinh dạng nang thật sự với u bao sợi thần kinh không đồng nhất rất thường gặp, vốn không hung hãn bằng về diễn tiến lâm sàng."
+  },
+  {
+   "id": "s6",
+   "en": "On magnetic resonance imaging (MRI), truly cystic regions of the tumors are hyperintense on T2-weighted images, and the cysts do not enhance with gadolinium administration.",
+   "vi": "Trên cộng hưởng từ (MRI), vùng nang thật sự của u tăng tín hiệu trên T2 và nang không ngấm thuốc khi tiêm gadolinium."
+  },
+  {
+   "id": "s7",
+   "en": "The noncystic component of cystic tumors enhances with gadolinium in a manner similar to the unilateral and NF2-associated schwannomas.",
+   "vi": "Phần không nang của u dạng nang ngấm gadolinium tương tự u bao sợi thần kinh một bên và u liên quan NF2."
+  },
+  {
+   "id": "s8",
+   "en": "Cystic tumors may grow rapidly and are difficult to manage due to the high rate of hearing loss, facial nerve paralysis, and recurrence that occurs after surgical removal [28].",
+   "vi": "U dạng nang có thể lớn nhanh và khó xử trí do tỉ lệ nghe kém, liệt dây thần kinh mặt và tái phát cao sau phẫu thuật lấy u [28]."
+  },
+  {
+   "id": "s9",
+   "en": "When compared to solid tumors of a similar size, the rate of complete facial nerve paralysis (House-Brackmann grade VI) with surgical removal of cystic tumors was 41%, as compared to 27% for that of solid unilateral schwannomas [29].",
+   "vi": "So với u đặc có kích thước tương tự, tỉ lệ liệt mặt hoàn toàn (House-Brackmann độ VI) sau phẫu thuật lấy u dạng nang là 41%, so với 27% ở u bao sợi thần kinh đặc một bên [29]."
+  },
+  {
+   "id": "s10",
+   "en": "Cystic tumors are also more likely to have continued growth and facial nerve paralysis when treated with stereotactic radiation therapy than either the unilateral spontaneous or NF2-associated schwannomas [30].",
+   "vi": "U dạng nang cũng dễ tiếp tục lớn và gây liệt mặt khi điều trị bằng xạ trị định vị hơn so với u một bên tự phát hoặc u liên quan NF2 [30]."
+  },
+  {
+   "id": "s11",
+   "en": "Although the effectiveness of treatment with current surgical and radiation treatments for VS is generally good, treatment-related morbidity continues to be problematic.",
+   "vi": "Mặc dù hiệu quả của các phương pháp phẫu thuật và xạ trị hiện nay đối với VS nhìn chung là tốt, bệnh suất liên quan đến điều trị vẫn còn là vấn đề."
+  },
+  {
+   "id": "s12",
+   "en": "A brief review of recent discoveries and advances in the molecular biology of VS will follow.",
+   "vi": "Phần sau sẽ điểm qua các phát hiện và tiến bộ gần đây trong sinh học phân tử của VS."
+  },
+  {
+   "id": "s13",
+   "en": "The <i>NF2</i> Gene",
+   "vi": "Gen <i>NF2</i>"
+  },
+  {
+   "id": "s14",
+   "en": "The <i>NF2</i> gene was localized to chromosome 22 band q12 through genetic and physical mapping (Fig. 10.1) [31, 32].",
+   "vi": "Gen <i>NF2</i> được định vị trên nhiễm sắc thể 22, băng q12, nhờ lập bản đồ di truyền và bản đồ vật lý (Hình 10.1) [31, 32]."
+  },
+  {
+   "id": "s15",
+   "en": "Positional cloning studies led to the discovery of the <i>NF2</i> gene in 1993 by two independent groups, Rouleau et al. [2] and Trofatter et al. [1] The gene was found to be frequently mutated in NF2-related VS.",
+   "vi": "Các nghiên cứu nhân dòng theo vị trí (positional cloning) đã dẫn tới phát hiện gen <i>NF2</i> năm 1993 bởi hai nhóm độc lập, Rouleau và cs. [2] và Trofatter và cs. [1]."
+  },
+  {
+   "id": "s16",
+   "en": "Since that time, pathogenic variants in the <i>NF2</i> gene have been found not only in NF2-associated tumors but also in sporadic unilateral schwannomas and cystic schwannomas [3, 33–40].",
+   "vi": "Gen này thường xuyên bị đột biến trong VS liên quan NF2. Từ đó, biến thể gây bệnh của gen <i>NF2</i> không chỉ được tìm thấy trong u liên quan NF2 mà cả trong u bao sợi thần kinh một bên tản phát và u bao sợi thần kinh dạng nang [3, 33–40]."
+  },
+  {
+   "id": "s17",
+   "en": "Additionally, pathogenic variants within the <i>NF2</i> gene have been frequently identified in meningiomas and occasionally identified in other tumor types such as mesotheliomas [36–38, 41–45].",
+   "vi": "Ngoài ra, các biến thể gây bệnh trong gen <i>NF2</i> thường được phát hiện trong u màng não và đôi khi trong các loại u khác như u trung biểu mô [36–38, 41–45]."
+  },
+  {
+   "id": "s18",
+   "en": "<b>Fig. 10.1</b> Summary of genetic principles.",
+   "vi": "<b>Hình 10.1</b> Tóm tắt các nguyên lý di truyền."
+  },
+  {
+   "id": "s19",
+   "en": "Pathogenic variants can occur upstream of the gene itself in the promoter or regulatory regions or at the boundaries between introns and exons (splice sites).",
+   "vi": "Biến thể gây bệnh có thể xảy ra ở thượng nguồn của gen, trong vùng khởi động (promoter) hay vùng điều hòa, hoặc tại ranh giới giữa intron và exon (vị trí cắt nối)."
+  },
+  {
+   "id": "s20",
+   "en": "Pathogenic variants in the promoter or regulatory region may lead to over-or underexpression of the gene, while mutations in the intron/ exon boundary may lead to aberrant splicing.",
+   "vi": "Biến thể gây bệnh ở vùng khởi động hay vùng điều hòa có thể làm gen biểu hiện quá mức hoặc dưới mức, còn đột biến ở ranh giới intron/exon có thể gây cắt nối bất thường."
+  },
+  {
+   "id": "s21",
+   "en": "Aberrant splicing might delete part of the resulting protein, add a new section of amino acids, or result in a frameshift.",
+   "vi": "Cắt nối bất thường có thể làm mất một phần protein tạo thành, thêm một đoạn acid amin mới, hoặc gây lệch khung."
+  },
+  {
+   "id": "s22",
+   "en": "Single-nucleotide pathogenic variants within the exon may be classified as missense (single amino acid change), nonsense (premature stop codon), or frameshift (altered reading frame with multiple changes in downstream amino acids).",
+   "vi": "Biến thể gây bệnh đơn nucleotid trong exon có thể được xếp loại sai nghĩa (missense – thay đổi một acid amin), vô nghĩa (nonsense – codon kết thúc sớm) hoặc lệch khung (frameshift – khung đọc bị thay đổi, kéo theo nhiều thay đổi acid amin phía sau)."
+  },
+  {
+   "id": "s23",
+   "en": "Frameshift and nonsense pathogenic variants can be particularly disruptive to protein function.",
+   "vi": "Biến thể lệch khung và vô nghĩa có thể đặc biệt gây rối loạn chức năng protein."
+  },
+  {
+   "id": "s24",
+   "en": "(Adapted from Surgery of the Ear.",
+   "vi": "(Phỏng theo Surgery of the Ear."
+  },
+  {
+   "id": "s25",
+   "en": "6th Ed.",
+   "vi": "6th Ed."
+  },
+  {
+   "id": "s26",
+   "en": "Eds.",
+   "vi": "Eds."
+  },
+  {
+   "id": "s27",
+   "en": "PMPH.",
+   "vi": "PMPH."
+  },
+  {
+   "id": "s28",
+   "en": "2010)",
+   "vi": "2010)"
+  },
+  {
+   "id": "s29",
+   "en": "Human <i>NF2</i> Pathogenic Variants and Their Clinical Correlation",
+   "vi": "Biến thể gây bệnh <i>NF2</i> ở người và tương quan lâm sàng"
+  },
+  {
+   "id": "s30",
+   "en": "Specific <i>NF2</i> pathogenic variants in VS have been characterized in sporadic unilateral schwannomas and NF2-associated schwannomas [32–36, 38, 46–61].",
+   "vi": "Các biến thể gây bệnh <i>NF2</i> đặc hiệu trong VS đã được mô tả ở u bao sợi thần kinh một bên tản phát và u liên quan NF2 [32–36, 38, 46–61]."
+  },
+  {
+   "id": "s31",
+   "en": "The frequency, type, and distribution of <i>NF2</i> pathogenic variants were shown to be different between the sporadic and familial NF2 tumors [3].",
+   "vi": "Tần suất, loại và phân bố biến thể gây bệnh <i>NF2</i> được chứng minh là khác nhau giữa u tản phát và u NF2 có tính gia đình [3]."
+  },
+  {
+   "id": "s32",
+   "en": "Point mutations accounted for the majority of pathogenic variants identified in NF2 patients, whereas small deletions accounted for the majority of pathogenic variants found in sporadic unilateral tumors [47, 48, 56].",
+   "vi": "Đột biến điểm chiếm phần lớn biến thể gây bệnh ở người bệnh NF2, trong khi mất đoạn nhỏ chiếm phần lớn biến thể gây bệnh ở u một bên tản phát [47, 48, 56]."
+  },
+  {
+   "id": "s33",
+   "en": "Two groups have recently published large databases of NF2 pathogenic variants.",
+   "vi": "Gần đây hai nhóm đã công bố các cơ sở dữ liệu lớn về biến thể gây bệnh NF2. Ahronowitz và cs."
+  },
+  {
+   "id": "s34",
+   "en": "Ahronowitz et al. [62] presented a meta-analysis of 1070 small genetic changes detected primarily by exon scanning including 42 intragenic changes of 1 whole exon or larger and 29 whole gene deletions and gross chromosomal rearrangements.",
+   "vi": "[62] trình bày một phân tích gộp 1070 thay đổi di truyền nhỏ, chủ yếu phát hiện bằng sàng lọc exon, gồm 42 thay đổi trong gen từ 1 exon trọn vẹn trở lên và 29 trường hợp mất trọn gen hay tái sắp xếp nhiễm sắc thể lớn."
+  },
+  {
+   "id": "s35",
+   "en": "Overall, somatic events detected by tumor analysis showed a significantly different genetic profile than constitutional events detected in the patients’ leukocytes.",
+   "vi": "Nhìn chung, các biến cố thân (somatic) phát hiện qua phân tích khối u có hồ sơ di truyền khác biệt rõ so với các biến cố thể tạng phát hiện trong bạch cầu của người bệnh."
+  },
+  {
+   "id": "s36",
+   "en": "Over half of the pathogenic variants detected in tumors were frameshift pathogenic variants.",
+   "vi": "Hơn một nửa số biến thể gây bệnh phát hiện trong khối u là biến thể lệch khung."
+  },
+  {
+   "id": "s37",
+   "en": "The deletion of a single nucleotide from a gene can have particularly disrupting effects because all the codons downstream from the mutation are changed.",
+   "vi": "Việc mất một nucleotid đơn lẻ khỏi gen có thể gây rối loạn đặc biệt nặng vì mọi codon phía sau đột biến đều bị thay đổi."
+  },
+  {
+   "id": "s38",
+   "en": "In comparison, constitutional or system-wide inherited changes were primarily nonsense and splice site pathogenic variants (Fig. 10.1) [63].",
+   "vi": "Trong khi đó, các thay đổi thể tạng hay di truyền toàn thân chủ yếu là biến thể vô nghĩa và biến thể tại vị trí cắt nối (Hình 10.1) [63]."
+  },
+  {
+   "id": "s39",
+   "en": "Somatic events also differed markedly in meningiomas where most pathogenic variants were within the 5-prime protein 4.1 (ezrin, radixin, and moesin) (FERM) domain of the transcript with a complete absence of pathogenic variants in exons 14 and 15. Less than 10% of small alterations were nontruncating or lesions, which would not completely destroy the protein.",
+   "vi": "Các biến cố thân cũng khác biệt rõ ở u màng não, nơi phần lớn biến thể gây bệnh nằm trong vùng FERM [protein 4.1 (ezrin, radixin và moesin)] ở đầu 5′ của bản phiên mã, và hoàn toàn không có biến thể gây bệnh ở exon 14 và 15. Dưới 10% các thay đổi nhỏ là không gây cắt cụt hay là những tổn thương không phá hủy hoàn toàn protein."
+  },
+  {
+   "id": "s40",
+   "en": "These changes were clustered in exons 2 and 3, suggesting that this region may be especially crucial to tumor suppressor activity in the protein.",
+   "vi": "Các thay đổi này tập trung ở exon 2 và 3, gợi ý vùng này có thể đặc biệt quan trọng đối với hoạt tính ức chế khối u của protein."
+  },
+  {
+   "id": "s41",
+   "en": "We and others have shown a frequent pattern of mutation changing arginine codons (CGA) to the thymine stop codon (TGA).",
+   "vi": "Chúng tôi và các tác giả khác đã chỉ ra một kiểu đột biến thường gặp biến codon arginin (CGA) thành codon kết thúc chứa thymin (TGA)."
+  },
+  {
+   "id": "s42",
+   "en": "This type of “stop” codon not only terminates the transcription of mRNA but often results in degradation of the mRNA already transcribed in both VS and meningiomas, causing a truncating lesion [3, 64].",
+   "vi": "Loại codon “kết thúc” này không chỉ chấm dứt quá trình phiên mã mRNA mà còn thường dẫn đến thoái giáng mRNA đã được phiên mã ở cả VS và u màng não, gây tổn thương cắt cụt [3, 64]."
+  },
+  {
+   "id": "s43",
+   "en": "The chemical bonds associated with the configuration of these nucleotides make them less stable and more likely to undergo spontaneous mutation not only in NF2 but many other tumors as well.",
+   "vi": "Các liên kết hóa học gắn với cấu hình của những nucleotid này khiến chúng kém bền hơn và dễ đột biến tự phát hơn, không chỉ ở NF2 mà ở nhiều loại u khác."
+  },
+  {
+   "id": "s44",
+   "en": "No pathogenic variants have been reported in exons 16 and 17, and few were noted in exon 9.",
+   "vi": "Chưa có biến thể gây bệnh nào được báo cáo ở exon 16 và 17, và rất ít ở exon 9."
+  },
+  {
+   "id": "s45",
+   "en": "Studies to determine if genotype could be a predictor of disease severity showed that deletions that caused truncation of the NF2 protein have a more severe phenotype in NF2 pedigrees [47, 48, 56], while missense mutations (Fig. 10.1) or small in-frame insertions in the <i>NF2-</i> coding region have been reported to associate with a mild phenotype [3, 36, 37, 55, 57, 58].",
+   "vi": "Các nghiên cứu nhằm xác định liệu kiểu gen có tiên đoán được mức độ nặng của bệnh hay không cho thấy các mất đoạn gây cắt cụt protein NF2 có kiểu hình nặng hơn trong các phả hệ NF2 [47, 48, 56], còn đột biến sai nghĩa (Hình 10.1) hay các đoạn chèn nhỏ cùng khung trong vùng mã hóa <i>NF2</i> được báo cáo là gắn với kiểu hình nhẹ [3, 36, 37, 55, 57, 58]."
+  },
+  {
+   "id": "s46",
+   "en": "However, exceptions are common as some missense mutations have been associated with severe phenotypes.",
+   "vi": "Tuy nhiên, ngoại lệ thường gặp, vì một số đột biến sai nghĩa lại gắn với kiểu hình nặng."
+  },
+  {
+   "id": "s47",
+   "en": "The location of the mutation within the gene may influence phenotype as missense mutations within the -helical domain of the NF2 protein are associated with a less severe phenotype than those within the conserved ERM domain [62].",
+   "vi": "Vị trí đột biến trong gen có thể ảnh hưởng đến kiểu hình, vì đột biến sai nghĩa trong vùng xoắn α của protein NF2 gắn với kiểu hình nhẹ hơn so với đột biến trong vùng ERM bảo tồn [62]."
+  },
+  {
+   "id": "s48",
+   "en": "This lack of genotype-phenotype correlation was also seen for large deletions, which could give rise to mild phenotypes as well as the previously reported severe disease expression [65].",
+   "vi": "Sự thiếu tương quan kiểu gen – kiểu hình này cũng thấy ở các mất đoạn lớn, vốn có thể gây kiểu hình nhẹ cũng như biểu hiện bệnh nặng như đã báo cáo trước đây [65]."
+  },
+  {
+   "id": "s49",
+   "en": "Recent studies have suggested that genetic severity scores of NF2 may have direct clinical implications, such as stratification during clinical trials.",
+   "vi": "Các nghiên cứu gần đây gợi ý điểm mức độ nặng di truyền của NF2 có thể có ý nghĩa lâm sàng trực tiếp, chẳng hạn để phân tầng trong thử nghiệm lâm sàng."
+  },
+  {
+   "id": "s50",
+   "en": "Phenotypic scales, such as the NF2 impact on quality of life (NFTI-QOL) survey, have been shown to be moderately associated with genetic severity.",
+   "vi": "Các thang kiểu hình, như bộ câu hỏi ảnh hưởng của NF2 lên chất lượng sống (NFTI-QOL), cho thấy có liên quan ở mức vừa với mức độ nặng di truyền."
+  },
+  {
+   "id": "s51",
+   "en": "One of such genetic severity scales was validated on a cohort of 142 patients and has been proposed with the following genotype-phenotype correlations:",
+   "vi": "Một trong các thang mức độ nặng di truyền như vậy đã được thẩm định trên một nhóm 142 người bệnh và được đề xuất với các tương quan kiểu gen – kiểu hình sau:"
+  },
+  {
+   "id": "s52",
+   "en": "Type 1 cases present with a mild phenotype and include mosaic cases where the pathogenic variants are seen only in the tumor and not in the blood.",
+   "vi": "Typ 1: kiểu hình nhẹ, gồm các ca khảm trong đó biến thể gây bệnh chỉ thấy trong khối u mà không có trong máu."
+  },
+  {
+   "id": "s53",
+   "en": "Type 2a cases present with a mild phenotype and include missense mutations, truncating mutations in exons 1 and 13/14, splicing variants in exons 7–15, and mosaic variants in the blood (excluding those in exons 2–13).",
+   "vi": "Typ 2a: kiểu hình nhẹ, gồm đột biến sai nghĩa, đột biến cắt cụt ở exon 1 và 13/14, biến thể cắt nối ở exon 7–15 và biến thể khảm trong máu (trừ các biến thể ở exon 2–13)."
+  },
+  {
+   "id": "s54",
+   "en": "Type 2b cases present with a moderately severe phenotype and include large deletions, splicing variants in exons 1–6, and mosaics for truncating variants (exons 2–13) in the blood.",
+   "vi": "Typ 2b: kiểu hình nặng vừa, gồm mất đoạn lớn, biến thể cắt nối ở exon 1–6 và khảm biến thể cắt cụt (exon 2–13) trong máu."
+  },
+  {
+   "id": "s55",
+   "en": "Type 3 cases present with a severe phenotype and are frequently childhood onset with an expected mortality before the age of 60 years.",
+   "vi": "Typ 3: kiểu hình nặng, thường khởi phát từ nhỏ với tử vong dự kiến trước 60 tuổi."
+  },
+  {
+   "id": "s56",
+   "en": "These cases involve truncating mutations in exons 2–13.",
+   "vi": "Các ca này gồm đột biến cắt cụt ở exon 2–13."
+  },
+  {
+   "id": "s57",
+   "en": "The genetic severity score has been found to correlate with various hearing outcomes, including pure tone average (PTA) deterioration, hearing classification, and optimum discrimination scores (ODS).",
+   "vi": "Điểm mức độ nặng di truyền được ghi nhận có tương quan với nhiều kết cục thính lực, gồm sự suy giảm ngưỡng nghe trung bình đơn âm (PTA), phân loại sức nghe và điểm phân biệt lời tối ưu (ODS)."
+  },
+  {
+   "id": "s58",
+   "en": "A weak correlation has also been reported between quality of life outcomes and the number of interventions.",
+   "vi": "Tương quan yếu cũng được báo cáo giữa kết cục chất lượng sống và số lần can thiệp."
+  },
+  {
+   "id": "s59",
+   "en": "Genetic severity scores for NF2 have been used to counsel patients and may be implemented in clinical trial design, such as confining early phase trials to type 2b and 3 cases [66, 67].",
+   "vi": "Điểm mức độ nặng di truyền của NF2 đã được dùng để tư vấn người bệnh và có thể áp dụng trong thiết kế thử nghiệm lâm sàng, ví dụ giới hạn các thử nghiệm giai đoạn sớm cho ca typ 2b và 3 [66, 67]."
+  },
+  {
+   "id": "s60",
+   "en": "This classification system has been supplemented with additional genotypic and phenotypic data.",
+   "vi": "Hệ thống phân loại này đã được bổ sung thêm dữ liệu kiểu gen và kiểu hình."
+  },
+  {
+   "id": "s61",
+   "en": "A cohort of 57 NF2 patients was sequenced and found to have a variety of germ line NF2 mutations, including truncating mutations, large deletions, splice site variants, and missense mutations, as well as mosaic NF2 mutations.",
+   "vi": "Một nhóm 57 người bệnh NF2 được giải trình tự và phát hiện nhiều loại đột biến NF2 dòng mầm, gồm đột biến cắt cụt, mất đoạn lớn, biến thể vị trí cắt nối và đột biến sai nghĩa, cũng như đột biến NF2 khảm."
+  },
+  {
+   "id": "s62",
+   "en": "Patients were assessed for progression of functional disability in hearing, swallowing, and gait function.",
+   "vi": "Người bệnh được đánh giá diễn tiến suy giảm chức năng nghe, nuốt và dáng đi."
+  },
+  {
+   "id": "s63",
+   "en": "The length of functional preservation differed significantly by mutation type, with longer functional preservation in mosaic variants and shortest preservation in truncating mutations.",
+   "vi": "Thời gian bảo tồn chức năng khác biệt có ý nghĩa theo loại đột biến: dài hơn ở biến thể khảm và ngắn nhất ở đột biến cắt cụt."
+  },
+  {
+   "id": "s64",
+   "en": "The authors used their findings and the previously described genetic severity score to generate a revised scale.",
+   "vi": "Các tác giả dùng kết quả này cùng điểm mức độ nặng di truyền đã mô tả trước đó để xây dựng một thang điểm sửa đổi."
+  },
+  {
+   "id": "s65",
+   "en": "Cases were scored by genotype: 0 for mosaic and variants in exons 1, 14, and 15; 1 for missense mutations, large deletions in exon 1 or promoter, splice site variants in exons 8–15, and mosaic variants in exons 2–13; 2 for large deletions excluding exon 1 or promoter and splice site variants in exons 1–17; and 3 for truncating variants in exons 2–15 and classified into mild (0, 1), moderate (2), and severe (3).",
+   "vi": "Các ca được cho điểm theo kiểu gen: 0 cho khảm và biến thể ở exon 1, 14 và 15; 1 cho đột biến sai nghĩa, mất đoạn lớn ở exon 1 hoặc vùng khởi động, biến thể vị trí cắt nối ở exon 8–15 và biến thể khảm ở exon 2–13; 2 cho mất đoạn lớn không gồm exon 1 hoặc vùng khởi động và biến thể vị trí cắt nối ở exon 1–17; và 3 cho biến thể cắt cụt ở exon 2–15; rồi xếp thành nhẹ (0, 1), vừa (2) và nặng (3)."
+  },
+  {
+   "id": "s66",
+   "en": "Age of onset was incorporated into the genetic severity score, where cases scored as 0 had an age of onset at or after 25 years and cases scored 1–3 had an age of onset before 25 years.",
+   "vi": "Tuổi khởi phát được đưa vào điểm mức độ nặng di truyền: ca được 0 điểm có tuổi khởi phát từ 25 tuổi trở lên và ca được 1–3 điểm có tuổi khởi phát trước 25 tuổi."
+  },
+  {
+   "id": "s67",
+   "en": "NF2 class predicted various clinical outcomes, including length of functional preservation, progression of functional disability, the schwannoma growth rate, and the number of interventions per year.",
+   "vi": "Phân loại NF2 tiên đoán nhiều kết cục lâm sàng, gồm thời gian bảo tồn chức năng, diễn tiến suy giảm chức năng, tốc độ lớn của u bao sợi thần kinh và số lần can thiệp mỗi năm."
+  },
+  {
+   "id": "s68",
+   "en": "As more cohorts are studied, genotype-phenotype correlation analyses may help predict functional outcomes and inform long-term disease management for patients with NF2 [12].",
+   "vi": "Khi nghiên cứu thêm nhiều nhóm người bệnh, phân tích tương quan kiểu gen – kiểu hình có thể giúp tiên đoán kết cục chức năng và định hướng quản lý bệnh lâu dài cho người bệnh NF2 [12]."
+  },
+  {
+   "id": "s69",
+   "en": "Clinical studies indicate that the phenotypic expression is more closely related within families than between families, but even within families, variability exists [68].",
+   "vi": "Các nghiên cứu lâm sàng cho thấy biểu hiện kiểu hình giống nhau trong cùng gia đình nhiều hơn giữa các gia đình, nhưng ngay trong một gia đình vẫn có sự khác biệt [68]."
+  },
+  {
+   "id": "s70",
+   "en": "When statistically analyzed, the age of onset of NF2, the age at onset of hearing loss, and the number of intracranial meningiomas were all found to have a significant intrafamilial correlation [69].",
+   "vi": "Khi phân tích thống kê, tuổi khởi phát NF2, tuổi bắt đầu nghe kém và số u màng não nội sọ đều có tương quan có ý nghĩa trong gia đình [69]."
+  },
+  {
+   "id": "s71",
+   "en": "It is not known whether this variability occurs by chance, by epigenetic phenomena, or by modifying genes at other loci [70].",
+   "vi": "Chưa rõ sự khác biệt này xảy ra do ngẫu nhiên, do hiện tượng ngoại di truyền (epigenetic) hay do các gen biến đổi ở những locus khác [70]."
+  },
+  {
+   "id": "s72",
+   "en": "Epigenetic phenomena are not caused by a change in the coding sequence of the DNA but rather alter the gene expression during gene development or cell proliferation.",
+   "vi": "Hiện tượng ngoại di truyền không do thay đổi trình tự mã hóa của DNA mà làm thay đổi biểu hiện gen trong quá trình phát triển gen hay tăng sinh tế bào."
+  },
+  {
+   "id": "s73",
+   "en": "An example would be the methylation of segments of the promoter region of the <i>NF2</i> gene, which suppresses the expression of the gene.",
+   "vi": "Một ví dụ là methyl hóa các đoạn của vùng khởi động gen <i>NF2</i>, làm ức chế biểu hiện của gen."
+  },
+  {
+   "id": "s74",
+   "en": "The <i>NF2-</i> coding region encompasses 17 exons spanning 90 kilobase pairs (kBp) of DNA on chromosome 22 [1, 2, 71].",
+   "vi": "Vùng mã hóa <i>NF2</i> gồm 17 exon trải trên 90 kilobase (kBp) DNA ở nhiễm sắc thể 22 [1, 2, 71]."
+  },
+  {
+   "id": "s75",
+   "en": "By extensive screening of the entire <i>NF2</i> gene, Zucman-Rocci et al. [69] reported an 84% mutation detection rate in VS.",
+   "vi": "Bằng sàng lọc rộng toàn bộ gen <i>NF2</i>, Zucman-Rocci và cs. [69] báo cáo tỉ lệ phát hiện đột biến trong VS là 84%."
+  },
+  {
+   "id": "s76",
+   "en": "Thus, additional mechanisms of inactivation of the <i>NF2</i> gene in some patients may exist.",
+   "vi": "Như vậy, ở một số người bệnh có thể tồn tại các cơ chế bất hoạt gen <i>NF2</i> khác."
+  },
+  {
+   "id": "s77",
+   "en": "Mutation or methylation in the regulatory region of the <i>NF2</i> gene has been suggested (Fig. 10.1) as a possible mechanism of gene inactivation [72–74].",
+   "vi": "Đột biến hay methyl hóa ở vùng điều hòa gen <i>NF2</i> đã được đề xuất (Hình 10.1) là một cơ chế bất hoạt gen có thể có [72–74]."
+  },
+  {
+   "id": "s78",
+   "en": "Posttranscriptional alternative splicing and differential polyadenylation may also be considered as possible means of inactivating the <i>NF2</i> gene [71].",
+   "vi": "Cắt nối thay thế sau phiên mã và polyadenyl hóa khác biệt cũng có thể được xem là các cách bất hoạt gen <i>NF2</i> [71]."
+  },
+  {
+   "id": "s79",
+   "en": "Polyadenylation refers to the variable number of adenines that are attached at the 3 end of the mRNA which may play a role in the way a gene is regulated.",
+   "vi": "Polyadenyl hóa chỉ số lượng adenin thay đổi được gắn vào đầu 3′ của mRNA, có thể đóng vai trò trong cách điều hòa gen."
+  },
+  {
+   "id": "s80",
+   "en": "Alternative splicing refers to different patterns of splicing exons, in this case, the NF2 gene, resulting in differing isoforms of the gene.",
+   "vi": "Cắt nối thay thế chỉ các kiểu cắt nối exon khác nhau, ở đây là của gen NF2, tạo ra các đồng dạng (isoform) khác nhau của gen."
+  },
+  {
+   "id": "s81",
+   "en": "The two most common isoforms of NF2 have either exon 16 or exon 17 spliced out.",
+   "vi": "Hai đồng dạng thường gặp nhất của NF2 bị cắt bỏ exon 16 hoặc exon 17."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "magnetic-resonance-imaging",
+   "term": "magnetic resonance imaging",
+   "pos": "noun phrase",
+   "ipa": "/mæɡˈnɛtɪk ˈrɛzənəns ˈɪmɪdʒɪŋ/",
+   "meaning_vi": "cộng hưởng từ",
+   "category": "investigation",
+   "level": 1,
+   "definition_vi": "Kỹ thuật tạo ảnh bằng từ trường, rõ mô mềm.",
+   "abbreviation": "MRI",
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "magnetic resonance imaging",
+     "vi_surface": "cộng hưởng từ"
+    }
+   ]
+  },
+  {
+   "id": "hyperintense",
+   "term": "hyperintense",
+   "pos": "adjective",
+   "ipa": "/ˌhaɪpərɪnˈtɛns/",
+   "meaning_vi": "tăng tín hiệu",
+   "category": "sign",
+   "level": 2,
+   "definition_vi": "Sáng hơn mô so sánh trên MRI.",
+   "morphology": [
+    {
+     "part": "hyper-",
+     "type": "prefix",
+     "meaning_vi": "tăng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "hyperintense",
+     "vi_surface": "tăng tín hiệu"
+    }
+   ]
+  },
+  {
+   "id": "t2-weighted",
+   "term": "T2-weighted",
+   "pos": "adjective",
+   "ipa": "/tiː tuː ˈweɪtɪd/",
+   "meaning_vi": "ảnh T2",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Chuỗi xung MRI trong đó dịch có tín hiệu cao.",
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "T2-weighted"
+    }
+   ]
+  },
+  {
+   "id": "facial-nerve",
+   "term": "facial nerve",
+   "pos": "noun phrase",
+   "ipa": "/ˈfeɪʃəl nɜːrv/",
+   "meaning_vi": "dây thần kinh mặt",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "CN VII",
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    },
+    {
+     "sentence_id": "s9",
+     "surface": "facial nerve"
+    },
+    {
+     "sentence_id": "s10",
+     "surface": "facial nerve"
+    }
+   ]
+  },
+  {
+   "id": "morbidity",
+   "term": "morbidity",
+   "pos": "noun",
+   "ipa": "/mɔːrˈbɪdəti/",
+   "meaning_vi": "biến chứng",
+   "category": "academic",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s11",
+     "surface": "morbidity",
+     "vi_surface": "bệnh suất"
+    }
+   ]
+  },
+  {
+   "id": "variant",
+   "term": "variant",
+   "pos": "noun",
+   "ipa": "/ˈvɛəriənt/",
+   "meaning_vi": "biến thể",
+   "category": "academic",
+   "level": 1,
+   "definition_vi": "Thay đổi trong trình tự ADN so với trình tự tham chiếu.",
+   "occurrences": [
+    {
+     "sentence_id": "s16",
+     "surface": "variants",
+     "vi_surface": "biến thể"
+    },
+    {
+     "sentence_id": "s17",
+     "surface": "variants",
+     "vi_surface": "biến thể"
+    },
+    {
+     "sentence_id": "s19",
+     "surface": "variants",
+     "vi_surface": "Biến thể"
+    }
+   ]
+  },
+  {
+   "id": "pathogenic",
+   "term": "pathogenic",
+   "pos": "adjective",
+   "ipa": "/ˌpæθəˈdʒɛnɪk/",
+   "meaning_vi": "gây bệnh",
+   "category": "academic",
+   "level": 2,
+   "definition_vi": "Được xếp loại là gây bệnh.",
+   "morphology": [
+    {
+     "part": "path-",
+     "type": "root",
+     "meaning_vi": "bệnh"
+    },
+    {
+     "part": "-genic",
+     "type": "suffix",
+     "meaning_vi": "sinh ra"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s16",
+     "surface": "pathogenic",
+     "vi_surface": "gây bệnh"
+    },
+    {
+     "sentence_id": "s17",
+     "surface": "pathogenic",
+     "vi_surface": "gây bệnh"
+    },
+    {
+     "sentence_id": "s19",
+     "surface": "Pathogenic",
+     "vi_surface": "gây bệnh"
+    }
+   ]
+  },
+  {
+   "id": "splice-site",
+   "term": "splice site",
+   "pos": "noun phrase",
+   "ipa": "/splaɪs saɪt/",
+   "meaning_vi": "vị trí cắt nối",
+   "category": "academic",
+   "level": 3,
+   "definition_vi": "Chỗ nối exon – intron, nơi ARN được cắt nối.",
+   "occurrences": [
+    {
+     "sentence_id": "s19",
+     "surface": "splice sites",
+     "vi_surface": "vị trí cắt nối"
+    },
+    {
+     "sentence_id": "s38",
+     "surface": "splice site",
+     "vi_surface": "vị trí cắt nối"
+    },
+    {
+     "sentence_id": "s61",
+     "surface": "splice site",
+     "vi_surface": "vị trí cắt nối"
+    }
+   ]
+  },
+  {
+   "id": "promoter",
+   "term": "promoter",
+   "pos": "noun",
+   "ipa": "/prəˈmoʊtər/",
+   "meaning_vi": "vùng khởi động",
+   "category": "academic",
+   "level": 3,
+   "definition_vi": "Đoạn ADN khởi động phiên mã một gen.",
+   "occurrences": [
+    {
+     "sentence_id": "s19",
+     "surface": "promoter",
+     "vi_surface": "vùng khởi động"
+    },
+    {
+     "sentence_id": "s20",
+     "surface": "promoter",
+     "vi_surface": "vùng khởi động"
+    },
+    {
+     "sentence_id": "s65",
+     "surface": "promoter",
+     "vi_surface": "vùng khởi động"
+    }
+   ]
+  },
+  {
+   "id": "aberrant",
+   "term": "aberrant",
+   "pos": "adjective",
+   "ipa": "/æˈbɛrənt/",
+   "meaning_vi": "lạc chỗ",
+   "category": "academic",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "ab-",
+     "type": "prefix",
+     "meaning_vi": "rời xa"
+    },
+    {
+     "part": "err-",
+     "type": "root",
+     "meaning_vi": "đi lạc"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s20",
+     "surface": "aberrant",
+     "vi_surface": "bất thường"
+    },
+    {
+     "sentence_id": "s21",
+     "surface": "Aberrant",
+     "vi_surface": "bất thường"
+    }
+   ]
+  },
+  {
+   "id": "frameshift",
+   "term": "frameshift",
+   "pos": "adjective",
+   "ipa": "/ˈfreɪmʃɪft/",
+   "meaning_vi": "lệch khung",
+   "category": "academic",
+   "level": 3,
+   "definition_vi": "Biến thể thêm/mất nucleotid làm lệch khung đọc.",
+   "occurrences": [
+    {
+     "sentence_id": "s21",
+     "surface": "frameshift",
+     "vi_surface": "lệch khung"
+    },
+    {
+     "sentence_id": "s22",
+     "surface": "frameshift",
+     "vi_surface": "lệch khung"
+    },
+    {
+     "sentence_id": "s23",
+     "surface": "Frameshift",
+     "vi_surface": "lệch khung"
+    }
+   ]
+  },
+  {
+   "id": "missense",
+   "term": "missense",
+   "pos": "adjective",
+   "ipa": "/ˈmɪsˌsɛns/",
+   "meaning_vi": "sai nghĩa",
+   "category": "academic",
+   "level": 3,
+   "definition_vi": "Biến thể đổi một axit amin.",
+   "morphology": [
+    {
+     "part": "mis-",
+     "type": "prefix",
+     "meaning_vi": "sai"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s22",
+     "surface": "missense",
+     "vi_surface": "sai nghĩa"
+    },
+    {
+     "sentence_id": "s45",
+     "surface": "missense",
+     "vi_surface": "sai nghĩa"
+    },
+    {
+     "sentence_id": "s46",
+     "surface": "missense",
+     "vi_surface": "sai nghĩa"
+    }
+   ]
+  },
+  {
+   "id": "nonsense",
+   "term": "nonsense",
+   "pos": "adjective",
+   "ipa": "/ˈnɒnsɛns/",
+   "meaning_vi": "vô nghĩa",
+   "category": "academic",
+   "level": 3,
+   "definition_vi": "Biến thể tạo mã kết thúc sớm.",
+   "occurrences": [
+    {
+     "sentence_id": "s22",
+     "surface": "nonsense",
+     "vi_surface": "vô nghĩa"
+    },
+    {
+     "sentence_id": "s23",
+     "surface": "nonsense",
+     "vi_surface": "vô nghĩa"
+    },
+    {
+     "sentence_id": "s38",
+     "surface": "nonsense",
+     "vi_surface": "vô nghĩa"
+    }
+   ]
+  },
+  {
+   "id": "somatic",
+   "term": "somatic",
+   "pos": "adjective",
+   "ipa": "/soʊˈmætɪk/",
+   "meaning_vi": "thân",
+   "category": "academic",
+   "level": 3,
+   "definition_vi": "Biến thể chỉ xuất hiện trong mô u, không di truyền.",
+   "morphology": [
+    {
+     "part": "somat-",
+     "type": "root",
+     "meaning_vi": "cơ thể"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s35",
+     "surface": "somatic",
+     "vi_surface": "thân"
+    },
+    {
+     "sentence_id": "s39",
+     "surface": "Somatic",
+     "vi_surface": "thân"
+    }
+   ]
+  },
+  {
+   "id": "tumor-suppressor",
+   "term": "tumor suppressor",
+   "pos": "noun phrase",
+   "ipa": "/ˈtjuːmər səˈprɛsər/",
+   "meaning_vi": "ức chế khối u",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Gen/protein kìm hãm tế bào tăng sinh quá mức.",
+   "occurrences": [
+    {
+     "sentence_id": "s40",
+     "surface": "tumor suppressor",
+     "vi_surface": "ức chế khối u"
+    }
+   ]
+  },
+  {
+   "id": "mortality",
+   "term": "mortality",
+   "pos": "noun",
+   "ipa": "/mɔːrˈtæləti/",
+   "meaning_vi": "tử vong",
+   "category": "academic",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s55",
+     "surface": "mortality",
+     "vi_surface": "tử vong"
+    }
+   ]
+  },
+  {
+   "id": "proliferation",
+   "term": "proliferation",
+   "pos": "noun",
+   "ipa": "/prəˌlɪfəˈreɪʃən/",
+   "meaning_vi": "tăng sinh",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Tế bào phân chia làm tăng số lượng.",
+   "occurrences": [
+    {
+     "sentence_id": "s72",
+     "surface": "proliferation",
+     "vi_surface": "tăng sinh"
+    }
+   ]
+  }
+ ]
+}

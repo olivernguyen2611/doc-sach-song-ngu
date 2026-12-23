@@ -2048,6 +2048,23 @@
    ]
   },
   {
+   "id": "germline",
+   "term": "germline",
+   "pos": "adjective",
+   "ipa": "/ˈdʒɜːrmlaɪn/",
+   "meaning_vi": "dòng mầm",
+   "category": "academic",
+   "level": 3,
+   "definition_vi": "Biến thể có ở mọi tế bào, truyền được cho con.",
+   "occurrences": [
+    {
+     "sentence_id": "s11",
+     "surface": "germline",
+     "vi_surface": "dòng mầm"
+    }
+   ]
+  },
+  {
    "id": "autosomal-dominant",
    "term": "autosomal dominant",
    "pos": "adjective phrase",

@@ -1,0 +1,1176 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch15",
+ "lesson_id": "ch15-l02",
+ "title_en": "Angiography",
+ "title_vi": "Chụp mạch",
+ "specialty": "ent",
+ "source": {
+  "pages": "210-212"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "210"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s8"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s15"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s16",
+    "s17",
+    "s18"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "page_marker",
+   "page": "211"
+  },
+  {
+   "id": "b9",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s19"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s20",
+    "s21",
+    "s22"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s23"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s24",
+    "s25",
+    "s26",
+    "s27"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s28"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s29",
+    "s30",
+    "s31",
+    "s32"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s33"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43"
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s44"
+   ]
+  },
+  {
+   "id": "b18",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s45",
+    "s46",
+    "s47",
+    "s48",
+    "s49",
+    "s50",
+    "s51",
+    "s52"
+   ]
+  },
+  {
+   "id": "b19",
+   "type": "figure",
+   "image": "images/ch15-l02-fig1.webp",
+   "alt_vi": "Hình 15.1 CT xương tai trái cắt ngang cho thấy mức độ thông bào xương chũm khác nhau ở những người khỏe mạnh; ( a ) thu ",
+   "caption_sentence_ids": [
+    "s53"
+   ]
+  },
+  {
+   "id": "b20",
+   "type": "page_marker",
+   "page": "212"
+  },
+  {
+   "id": "b21",
+   "type": "figure",
+   "image": "images/ch15-l02-fig2.webp",
+   "alt_vi": "Hình 15.2 CT xương thái dương cắt trán cho thấy trần hòm nhĩ phía ngoài dốc xuống ở một trẻ bị tịt ống tai bẩm sinh (mũi",
+   "caption_sentence_ids": [
+    "s54",
+    "s55"
+   ]
+  },
+  {
+   "id": "b22",
+   "type": "figure",
+   "image": "images/ch15-l02-fig3.webp",
+   "alt_vi": "Hình 15.3 CT xương thái dương phải cắt trán cho thấy vịnh tĩnh mạch cảnh lên cao với lá xương sigma hở, làm vịnh tĩnh mạ",
+   "caption_sentence_ids": [
+    "s56"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Angiography",
+   "vi": "Chụp mạch"
+  },
+  {
+   "id": "s2",
+   "en": "Although not usually required for diagnosis of vascular tumors or anomalies, angiography can be helpful in defining feeding vessels for vascular tumors of the temporal bone.",
+   "vi": "Tuy thường không cần thiết để chẩn đoán u hay dị dạng mạch máu, chụp mạch có thể hữu ích trong xác định các mạch nuôi của u mạch xương thái dương."
+  },
+  {
+   "id": "s3",
+   "en": "Contrast injection is usually performed through the common carotid to visualize both the internal and external carotid flow.",
+   "vi": "Thuốc cản quang thường được tiêm qua động mạch cảnh chung để thấy được dòng chảy của cả động mạch cảnh trong và cảnh ngoài."
+  },
+  {
+   "id": "s4",
+   "en": "Subtraction techniques can be used to remove the dense surrounding bone from the vascular tumor.",
+   "vi": "Có thể dùng kỹ thuật xóa nền để loại bỏ xương đặc xung quanh khỏi khối u mạch."
+  },
+  {
+   "id": "s5",
+   "en": "Similar techniques can be used in the diagnosis of small, dural arteriovenous malformation not evident on conventional radiography.",
+   "vi": "Kỹ thuật tương tự cũng dùng được trong chẩn đoán dị dạng động – tĩnh mạch màng cứng nhỏ không thấy trên X-quang thường quy."
+  },
+  {
+   "id": "s6",
+   "en": "Development of magnetic resonance angiography (MRA) and CT angiography (CTA) can be used to evaluate vascular structures in three dimensions after electronic removal of bone and soft tissue.",
+   "vi": "Sự phát triển của chụp mạch cộng hưởng từ (magnetic resonance angiography – MRA) và chụp mạch cắt lớp vi tính (CT angiography – CTA) cho phép đánh giá các cấu trúc mạch máu trong không gian ba chiều sau khi loại bỏ xương và mô mềm bằng phần mềm."
+  },
+  {
+   "id": "s7",
+   "en": "MRA can be useful in the demonstration of small dural arteriovenous malformation not evident on conventional MRI or vaso-occlusive pathology, including dural venous thrombosis.",
+   "vi": "MRA có thể hữu ích để thấy các dị dạng động – tĩnh mạch màng cứng nhỏ không thấy trên MRI thường quy, hoặc bệnh lý tắc mạch như huyết khối tĩnh mạch màng cứng."
+  },
+  {
+   "id": "s8",
+   "en": "Nuclear Imaging",
+   "vi": "Y học hạt nhân"
+  },
+  {
+   "id": "s9",
+   "en": "In contrast to the other previously discussed imaging modalities, nuclear imaging provides important physiologic and biochemical information regarding tissue function.",
+   "vi": "Khác với các kỹ thuật đã nêu ở trên, y học hạt nhân cung cấp thông tin quan trọng về sinh lý và hóa sinh liên quan tới chức năng mô."
+  },
+  {
+   "id": "s10",
+   "en": "In evaluating temporal bone pathology, the main applications include positron emission tomography (PET) and skeletal (bone) scintigraphy.",
+   "vi": "Trong đánh giá bệnh lý xương thái dương, các ứng dụng chính gồm chụp cắt lớp phát xạ positron (positron emission tomography – PET) và xạ hình xương."
+  },
+  {
+   "id": "s11",
+   "en": "Both techniques rely on the use of radiotracers to demonstrate tissue metabolic activity.",
+   "vi": "Cả hai kỹ thuật đều dựa vào chất đánh dấu phóng xạ để thể hiện hoạt động chuyển hóa của mô."
+  },
+  {
+   "id": "s12",
+   "en": "Generated data can be combined with CT to provide anatomical localization of increased uptake.",
+   "vi": "Dữ liệu thu được có thể kết hợp với CT để định khu giải phẫu vùng tăng bắt xạ."
+  },
+  {
+   "id": "s13",
+   "en": "The indium-tagged white blood cell scan uses the patient’s own white blood cells, removed and tagged with indium 24 h prior to imaging, to evaluate areas of active infection.",
+   "vi": "Xạ hình bạch cầu đánh dấu indium dùng chính bạch cầu của bệnh nhân, được lấy ra và đánh dấu bằng indium 24 giờ trước khi chụp, để đánh giá các vùng đang nhiễm trùng."
+  },
+  {
+   "id": "s14",
+   "en": "These techniques are helpful in the diagnosis and management of highly metabolic lesions, specifically metastatic disease, perineural invasion, and osteogenic infections of the temporal bone and skull base.",
+   "vi": "Những kỹ thuật này hữu ích trong chẩn đoán và điều trị các tổn thương chuyển hóa mạnh, cụ thể là di căn, xâm lấn quanh thần kinh và nhiễm trùng xương của xương thái dương và nền sọ."
+  },
+  {
+   "id": "s15",
+   "en": "Anatomic Variations",
+   "vi": "Các biến thể giải phẫu"
+  },
+  {
+   "id": "s16",
+   "en": "The temporal bone is a heterogeneous structure.",
+   "vi": "Xương thái dương là một cấu trúc không đồng nhất."
+  },
+  {
+   "id": "s17",
+   "en": "Anatomic variations in the size and position of normal structures are commonly encountered and should not be mistaken for a pathologic process.",
+   "vi": "Các biến thể giải phẫu về kích thước và vị trí của những cấu trúc bình thường rất hay gặp và không nên nhầm với tổn thương bệnh lý."
+  },
+  {
+   "id": "s18",
+   "en": "An understanding of these common anatomical variations will aid in diagnosis and treatment.",
+   "vi": "Hiểu rõ các biến thể giải phẫu thường gặp này sẽ giúp ích cho chẩn đoán và điều trị."
+  },
+  {
+   "id": "s19",
+   "en": "Mastoid",
+   "vi": "Xương chũm"
+  },
+  {
+   "id": "s20",
+   "en": "Mastoid development is variable, and extensive pneumatization, involving the petrous apex, mastoid tip, and squamosal temporal bone and even extending into the adjacent zygoma and occipital bone, may be seen in some patients, whereas in others, pneumatization may be limited to a single antral cell (Fig. 15.1).",
+   "vi": "Mức độ phát triển của xương chũm thay đổi nhiều: ở một số bệnh nhân có thể thấy thông bào rất rộng, lan tới mỏm đá, mỏm chũm, phần trai xương thái dương, thậm chí lan sang xương gò má và xương chẩm kế cận; trong khi ở người khác, thông bào có thể chỉ giới hạn ở một tế bào sào bào duy nhất (Hình 15.1 )."
+  },
+  {
+   "id": "s21",
+   "en": "The non-pneumatized portions of the temporal bone may be made up of solid or diploic bone or filled with fatty marrow.",
+   "vi": "Phần không thông bào của xương thái dương có thể là xương đặc hoặc xương xốp, hoặc chứa tủy mỡ."
+  },
+  {
+   "id": "s22",
+   "en": "Adult bone marrow is hyperintense on T1W imaging but hypointense on the T2W sequence; this pattern should be distinguished from fluid or from a pathologic process, which will often have a high signal intensity on T2W imaging.",
+   "vi": "Tủy xương người lớn tăng tín hiệu trên ảnh T1W nhưng giảm tín hiệu trên chuỗi T2W; cần phân biệt hình ảnh này với dịch hoặc với một tổn thương bệnh lý, vốn thường có tín hiệu cao trên ảnh T2W."
+  },
+  {
+   "id": "s23",
+   "en": "Tegmen",
+   "vi": "Trần hòm nhĩ"
+  },
+  {
+   "id": "s24",
+   "en": "The tegmen is the roof of the mastoid and the attic of the middle ear.",
+   "vi": "Trần hòm nhĩ là trần của xương chũm và của thượng nhĩ."
+  },
+  {
+   "id": "s25",
+   "en": "It is usually oriented in the horizontal plane at a level just below the arcuate eminence.",
+   "vi": "Trần này thường nằm theo mặt phẳng ngang, ở ngay dưới mức lồi cung."
+  },
+  {
+   "id": "s26",
+   "en": "A low hanging tegmen, represented by the floor of the middle fossa deepening to form a groove lateral to the attic and labyrinth, is not an uncommon finding.",
+   "vi": "Trần hòm nhĩ thấp, biểu hiện bằng việc sàn hố não giữa sâu xuống tạo thành một rãnh ở phía ngoài thượng nhĩ và mê nhĩ, không phải là hình ảnh hiếm gặp."
+  },
+  {
+   "id": "s27",
+   "en": "In patients with congenital aural atresia, a stenotic external auditory canal may medialize a low hanging tegmen, causing it to dip laterally into the mesotympanum (Fig. 15.2).",
+   "vi": "Ở bệnh nhân tịt ống tai bẩm sinh, ống tai ngoài hẹp có thể đẩy trần hòm nhĩ thấp vào trong, khiến nó võng ra phía ngoài vào trung nhĩ (Hình 15.2 )."
+  },
+  {
+   "id": "s28",
+   "en": "Petrous Apex",
+   "vi": "Mỏm đá"
+  },
+  {
+   "id": "s29",
+   "en": "Similar to the mastoid, variable petrous apex pneumatization is common.",
+   "vi": "Tương tự xương chũm, mức độ thông bào mỏm đá cũng thay đổi nhiều."
+  },
+  {
+   "id": "s30",
+   "en": "Asymmetric pneumatization, marrow replacement, and trapped fluid are identifiable based on characteristic imaging qualities.",
+   "vi": "Thông bào không đối xứng, thay thế tủy và dịch ứ đọng đều nhận ra được dựa trên các đặc điểm hình ảnh đặc trưng."
+  },
+  {
+   "id": "s31",
+   "en": "Whenever possible, fat-suppressed T1W MRI or CT should be used to distinguish these lesions from pathologic processes.",
+   "vi": "Bất cứ khi nào có thể, nên dùng MRI T1W xóa mỡ hoặc CT để phân biệt các tổn thương này với tổn thương bệnh lý."
+  },
+  {
+   "id": "s32",
+   "en": "These lesions are considered “leave me alone” lesions and generally are not managed surgically, though the surgeon may use clinical judgment if the patient is symptomatic.",
+   "vi": "Những tổn thương này được xem là tổn thương “cứ để yên” và nói chung không cần can thiệp phẫu thuật, dù phẫu thuật viên có thể cân nhắc theo lâm sàng nếu bệnh nhân có triệu chứng."
+  },
+  {
+   "id": "s33",
+   "en": "Jugular Fossa",
+   "vi": "Hố tĩnh mạch cảnh"
+  },
+  {
+   "id": "s34",
+   "en": "The jugular fossa is a depression on the inferior surface of the petrous temporal bone posterior to the inferior opening of the carotid canal.",
+   "vi": "Hố tĩnh mạch cảnh là một chỗ lõm ở mặt dưới phần đá xương thái dương, nằm sau lỗ dưới của ống động mạch cảnh."
+  },
+  {
+   "id": "s35",
+   "en": "The size and contour of the jugular fossa can vary.",
+   "vi": "Kích thước và đường viền của hố tĩnh mạch cảnh có thể thay đổi."
+  },
+  {
+   "id": "s36",
+   "en": "A normal jugular fossa may only make a slight indentation into the petrous temporal bone or may extend superiorly up to the petrous ridge.",
+   "vi": "Một hố tĩnh mạch cảnh bình thường có thể chỉ tạo một vết lõm nhẹ vào phần đá xương thái dương, hoặc có thể lan lên trên tới bờ xương đá."
+  },
+  {
+   "id": "s37",
+   "en": "The right jugular bulb is dominant in most patients.",
+   "vi": "Vịnh tĩnh mạch cảnh bên phải ưu thế ở phần lớn bệnh nhân."
+  },
+  {
+   "id": "s38",
+   "en": "Often the jugular bulb can be lateralized or enlarged and extend into the hypotympanum or mesotympanum.",
+   "vi": "Vịnh tĩnh mạch cảnh thường có thể lệch ra ngoài hoặc giãn rộng và lan vào hạ nhĩ hay trung nhĩ."
+  },
+  {
+   "id": "s39",
+   "en": "There may be a bony cover over the vein, or it can be exposed within the middle ear and contact the tympanic membrane (Fig. 15.3).",
+   "vi": "Có thể có một lớp xương che phủ tĩnh mạch, hoặc tĩnh mạch nằm hở trong tai giữa và tiếp xúc với màng nhĩ (Hình 15.3 )."
+  },
+  {
+   "id": "s40",
+   "en": "This may lead to misdiagnosis as a jugular paraganglioma on otoscopy or manifest as intractable bleeding during tympanostomy tube placement.",
+   "vi": "Điều này có thể dẫn tới chẩn đoán nhầm là u cận hạch tĩnh mạch cảnh khi soi tai, hoặc biểu hiện bằng chảy máu khó cầm khi đặt ống thông khí."
+  },
+  {
+   "id": "s41",
+   "en": "A dehiscent jugular bulb may also extend superiorly to the superior petrosal ridge or laterally into the middle ear space. This can be a cause of pulsatile tinnitus in some patients.",
+   "vi": "Vịnh tĩnh mạch cảnh hở cũng có thể lan lên trên tới bờ trên xương đá hoặc ra ngoài vào khoang tai giữa, và ở một số bệnh nhân đây là nguyên nhân gây ù tai theo nhịp mạch."
+  },
+  {
+   "id": "s42",
+   "en": "Slow or turbulent flow through the jugular bulb can create flow voids that can be misinterpreted as a glomus tumor on MRI.",
+   "vi": "Dòng chảy chậm hoặc xoáy qua vịnh tĩnh mạch cảnh có thể tạo ra các khoảng trống tín hiệu dễ bị hiểu nhầm là u cuộn cảnh trên MRI."
+  },
+  {
+   "id": "s43",
+   "en": "In contrast to the multiple small dots of signal voids in glomus tumors, linear streaks paralleling the walls of the jugular bulb are seen in a pathologically normal high-riding jugular bulb.",
+   "vi": "Khác với nhiều chấm trống tín hiệu nhỏ trong u cuộn cảnh, ở một vịnh tĩnh mạch cảnh lên cao nhưng bình thường về bệnh học, ta thấy các vệt thẳng song song với thành vịnh."
+  },
+  {
+   "id": "s44",
+   "en": "Carotid Artery",
+   "vi": "Động mạch cảnh"
+  },
+  {
+   "id": "s45",
+   "en": "The intratemporal course of the carotid artery can be variable with little or no clinical significance.",
+   "vi": "Đường đi trong xương thái dương của động mạch cảnh có thể thay đổi mà ít hoặc không có ý nghĩa lâm sàng."
+  },
+  {
+   "id": "s46",
+   "en": "Occasionally the carotid artery may be displaced laterally, following an ectopic course through the middle ear.",
+   "vi": "Đôi khi động mạch cảnh có thể lệch ra ngoài, đi theo một đường lạc chỗ qua tai giữa."
+  },
+  {
+   "id": "s47",
+   "en": "This aberrant internal carotid artery will enter the middle ear via an enlarged inferior tympanic canaliculus or through an opening in the floor of the hypotympanum.",
+   "vi": "Động mạch cảnh trong lạc chỗ này sẽ vào tai giữa qua một ống tiểu quản nhĩ dưới giãn rộng, hoặc qua một lỗ ở sàn hạ nhĩ."
+  },
+  {
+   "id": "s48",
+   "en": "The artery will course the entirety of the middle ear from posterior to anterior and reconnect to the horizontal petrous ICA along its posterolateral margin (Fig. 15.4).",
+   "vi": "Động mạch sẽ đi qua toàn bộ tai giữa từ sau ra trước rồi nối lại với đoạn ngang của động mạch cảnh trong trong xương đá ở bờ sau ngoài (Hình 15.4 )."
+  },
+  {
+   "id": "s49",
+   "en": "The position of the artery coursing over the cochlear promontory can be easily mistaken as a glomus tympanicum, especially on the coronal CT view.",
+   "vi": "Vị trí động mạch đi qua ụ nhô rất dễ bị nhầm với u cuộn nhĩ, nhất là trên lát cắt trán của CT."
+  },
+  {
+   "id": "s50",
+   "en": "The tubular shape, as represented on three-dimensional imaging, is the key observation distinguishing an aberrant carotid artery from a glomus tumor.",
+   "vi": "Hình ống, thể hiện trên ảnh ba chiều, là dấu hiệu then chốt để phân biệt động mạch cảnh lạc chỗ với u cuộn."
+  },
+  {
+   "id": "s51",
+   "en": "Patients with an aberrant carotid artery will often be asymptomatic, and this will be discovered on routine physical exam, during middle ear surgery, or as an incidental imaging finding.",
+   "vi": "Bệnh nhân có động mạch cảnh lạc chỗ thường không có triệu chứng, và bất thường này được phát hiện khi khám thường quy, trong lúc mổ tai giữa, hoặc tình cờ trên phim."
+  },
+  {
+   "id": "s52",
+   "en": "Some patients may report some degree of pulsatile tinnitus or conductive hearing loss.",
+   "vi": "Một số bệnh nhân có thể kể có ù tai theo nhịp mạch hoặc nghe kém dẫn truyền ở mức độ nào đó."
+  },
+  {
+   "id": "s53",
+   "en": "<b>Fig. 15.1</b> Axial left bone CT’s demonstrating variable mastoid pneumatization in otherwise healthy patients; (<b>a</b>) contracted, (<b>b</b>) normal, (<b>c</b>) extensive",
+   "vi": "<b>Hình 15.1</b> CT xương tai trái cắt ngang cho thấy mức độ thông bào xương chũm khác nhau ở những người khỏe mạnh; ( <b>a</b> ) thu nhỏ, ( <b>b</b> ) bình thường, ( <b>c</b> ) rộng"
+  },
+  {
+   "id": "s54",
+   "en": "<b>Fig. 15.2</b> Coronal temporal bone CT demonstrates down-sloping lateral tegmen seen in a child with congenital aural atresia (white arrow).",
+   "vi": "<b>Hình 15.2</b> CT xương thái dương cắt trán cho thấy trần hòm nhĩ phía ngoài dốc xuống ở một trẻ bị tịt ống tai bẩm sinh (mũi tên trắng)."
+  },
+  {
+   "id": "s55",
+   "en": "There is normal middle ear anatomy (black arrow)",
+   "vi": "Giải phẫu tai giữa bình thường (mũi tên đen)"
+  },
+  {
+   "id": "s56",
+   "en": "<b>Fig. 15.3</b> Coronal right temporal bone CT demonstrating a high\u0000rid-ing jugular bulb with a dehiscent sigmoid plate resulting in protrusion of the jugular bulb (white arrow) into the mesotympanum",
+   "vi": "<b>Hình 15.3</b> CT xương thái dương phải cắt trán cho thấy vịnh tĩnh mạch cảnh lên cao với lá xương sigma hở, làm vịnh tĩnh mạch cảnh lồi (mũi tên trắng) vào trung nhĩ"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "angiography",
+   "term": "angiography",
+   "pos": "noun",
+   "ipa": "/ˌændʒiˈɒɡrəfi/",
+   "meaning_vi": "chụp mạch",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Chụp hình mạch máu có thuốc cản quang.",
+   "morphology": [
+    {
+     "part": "angi-",
+     "type": "root",
+     "meaning_vi": "mạch"
+    },
+    {
+     "part": "-graphy",
+     "type": "suffix",
+     "meaning_vi": "ghi"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "Angiography",
+     "vi_surface": "Chụp mạch"
+    },
+    {
+     "sentence_id": "s2",
+     "surface": "angiography",
+     "vi_surface": "chụp mạch"
+    },
+    {
+     "sentence_id": "s6",
+     "surface": "angiography",
+     "vi_surface": "chụp mạch"
+    }
+   ]
+  },
+  {
+   "id": "temporal-bone",
+   "term": "temporal bone",
+   "pos": "noun phrase",
+   "ipa": "/ˈtɛmpərəl boʊn/",
+   "meaning_vi": "xương thái dương",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Xương ở hai bên nền sọ, chứa tai giữa và tai trong.",
+   "morphology": [
+    {
+     "part": "tempor-",
+     "type": "root",
+     "meaning_vi": "thái dương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    },
+    {
+     "sentence_id": "s10",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    }
+   ]
+  },
+  {
+   "id": "anomaly",
+   "term": "anomaly",
+   "pos": "noun",
+   "ipa": "/əˈnɑːməli/",
+   "meaning_vi": "dị tật",
+   "category": "disease",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "anomalies"
+    }
+   ]
+  },
+  {
+   "id": "malformation",
+   "term": "malformation",
+   "pos": "noun",
+   "ipa": "/ˌmælfɔːrˈmeɪʃən/",
+   "meaning_vi": "dị dạng",
+   "category": "disease",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "mal-",
+     "type": "prefix",
+     "meaning_vi": "xấu, sai"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "malformation",
+     "vi_surface": "dị dạng"
+    },
+    {
+     "sentence_id": "s7",
+     "surface": "malformation",
+     "vi_surface": "dị dạng"
+    }
+   ]
+  },
+  {
+   "id": "skull-base",
+   "term": "skull base",
+   "pos": "noun phrase",
+   "ipa": "/skʌl beɪs/",
+   "meaning_vi": "nền sọ",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần đáy hộp sọ, nơi các mạch máu và dây thần kinh đi qua.",
+   "occurrences": [
+    {
+     "sentence_id": "s14",
+     "surface": "skull base",
+     "vi_surface": "nền sọ"
+    }
+   ]
+  },
+  {
+   "id": "mastoid",
+   "term": "mastoid",
+   "pos": "noun",
+   "ipa": "/ˈmæstɔɪd/",
+   "meaning_vi": "xương chũm",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần xương thái dương sau tai, chứa các tế bào khí.",
+   "morphology": [
+    {
+     "part": "mast-",
+     "type": "root",
+     "meaning_vi": "vú"
+    },
+    {
+     "part": "-oid",
+     "type": "suffix",
+     "meaning_vi": "giống như"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s19",
+     "surface": "Mastoid",
+     "vi_surface": "Xương chũm"
+    },
+    {
+     "sentence_id": "s20",
+     "surface": "Mastoid",
+     "vi_surface": "xương chũm"
+    },
+    {
+     "sentence_id": "s24",
+     "surface": "mastoid",
+     "vi_surface": "xương chũm"
+    }
+   ]
+  },
+  {
+   "id": "pneumatization",
+   "term": "pneumatization",
+   "pos": "noun",
+   "ipa": "/ˌnuːmətəˈzeɪʃən/",
+   "meaning_vi": "thông bào hóa",
+   "category": "physiology",
+   "level": 3,
+   "morphology": [
+    {
+     "part": "pneumat-",
+     "type": "root",
+     "meaning_vi": "khí"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s20",
+     "surface": "pneumatization",
+     "vi_surface": "thông bào"
+    },
+    {
+     "sentence_id": "s29",
+     "surface": "pneumatization",
+     "vi_surface": "thông bào"
+    },
+    {
+     "sentence_id": "s30",
+     "surface": "pneumatization",
+     "vi_surface": "Thông bào"
+    }
+   ]
+  },
+  {
+   "id": "petrous-apex",
+   "term": "petrous apex",
+   "pos": "noun phrase",
+   "ipa": "/ˈpɛtrəs ˈeɪpɛks/",
+   "meaning_vi": "đỉnh xương đá",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Đầu trong của phần đá xương thái dương.",
+   "morphology": [
+    {
+     "part": "petr-",
+     "type": "root",
+     "meaning_vi": "đá"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s20",
+     "surface": "petrous apex"
+    },
+    {
+     "sentence_id": "s28",
+     "surface": "Petrous Apex"
+    },
+    {
+     "sentence_id": "s29",
+     "surface": "petrous apex"
+    }
+   ]
+  },
+  {
+   "id": "hyperintense",
+   "term": "hyperintense",
+   "pos": "adjective",
+   "ipa": "/ˌhaɪpərɪnˈtɛns/",
+   "meaning_vi": "tăng tín hiệu",
+   "category": "sign",
+   "level": 2,
+   "definition_vi": "Sáng hơn mô so sánh trên MRI.",
+   "morphology": [
+    {
+     "part": "hyper-",
+     "type": "prefix",
+     "meaning_vi": "tăng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s22",
+     "surface": "hyperintense",
+     "vi_surface": "tăng tín hiệu"
+    }
+   ]
+  },
+  {
+   "id": "hypointense",
+   "term": "hypointense",
+   "pos": "adjective",
+   "ipa": "/ˌhaɪpoʊɪnˈtɛns/",
+   "meaning_vi": "giảm tín hiệu",
+   "category": "sign",
+   "level": 2,
+   "definition_vi": "Tối hơn mô so sánh trên MRI.",
+   "morphology": [
+    {
+     "part": "hypo-",
+     "type": "prefix",
+     "meaning_vi": "giảm"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s22",
+     "surface": "hypointense",
+     "vi_surface": "giảm tín hiệu"
+    }
+   ]
+  },
+  {
+   "id": "tegmen",
+   "term": "tegmen",
+   "pos": "noun",
+   "ipa": "/ˈtɛɡmən/",
+   "meaning_vi": "trần",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Lá xương mỏng ngăn tai giữa/chũm với hố sọ giữa.",
+   "occurrences": [
+    {
+     "sentence_id": "s23",
+     "surface": "Tegmen",
+     "vi_surface": "Trần"
+    },
+    {
+     "sentence_id": "s24",
+     "surface": "tegmen",
+     "vi_surface": "Trần"
+    },
+    {
+     "sentence_id": "s26",
+     "surface": "tegmen",
+     "vi_surface": "Trần"
+    }
+   ]
+  },
+  {
+   "id": "attic",
+   "term": "attic",
+   "pos": "noun",
+   "ipa": "/ˈætɪk/",
+   "meaning_vi": "thượng nhĩ",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Phần trên của hòm nhĩ, chứa chỏm xương búa và thân xương đe.",
+   "occurrences": [
+    {
+     "sentence_id": "s24",
+     "surface": "attic",
+     "vi_surface": "thượng nhĩ"
+    },
+    {
+     "sentence_id": "s26",
+     "surface": "attic",
+     "vi_surface": "thượng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "labyrinth",
+   "term": "labyrinth",
+   "pos": "noun",
+   "ipa": "/ˈlæbərɪnθ/",
+   "meaning_vi": "mê nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Tai trong, gồm ốc tai và hệ tiền đình.",
+   "occurrences": [
+    {
+     "sentence_id": "s26",
+     "surface": "labyrinth",
+     "vi_surface": "mê nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "mesotympanum",
+   "term": "mesotympanum",
+   "pos": "noun",
+   "ipa": "/ˌmɛzoʊˈtɪmpənəm/",
+   "meaning_vi": "trung nhĩ",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Phần hòm nhĩ nằm ngang mức màng nhĩ.",
+   "morphology": [
+    {
+     "part": "meso-",
+     "type": "prefix",
+     "meaning_vi": "giữa"
+    },
+    {
+     "part": "tympan-",
+     "type": "root",
+     "meaning_vi": "nhĩ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "mesotympanum",
+     "vi_surface": "trung nhĩ"
+    },
+    {
+     "sentence_id": "s38",
+     "surface": "mesotympanum",
+     "vi_surface": "trung nhĩ"
+    },
+    {
+     "sentence_id": "s56",
+     "surface": "mesotympanum",
+     "vi_surface": "trung nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "congenital",
+   "term": "congenital",
+   "pos": "adjective",
+   "ipa": "/kənˈdʒɛnɪtəl/",
+   "meaning_vi": "bẩm sinh",
+   "category": "academic",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "con-",
+     "type": "prefix",
+     "meaning_vi": "cùng"
+    },
+    {
+     "part": "genit-",
+     "type": "root",
+     "meaning_vi": "sinh ra"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "congenital",
+     "vi_surface": "bẩm sinh"
+    },
+    {
+     "sentence_id": "s54",
+     "surface": "congenital",
+     "vi_surface": "bẩm sinh"
+    }
+   ]
+  },
+  {
+   "id": "atresia",
+   "term": "atresia",
+   "pos": "noun",
+   "ipa": "/əˈtriːʒə/",
+   "meaning_vi": "teo tịt",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "a-",
+     "type": "prefix",
+     "meaning_vi": "không"
+    },
+    {
+     "part": "tres-",
+     "type": "root",
+     "meaning_vi": "lỗ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "atresia"
+    },
+    {
+     "sentence_id": "s54",
+     "surface": "atresia"
+    }
+   ]
+  },
+  {
+   "id": "external-auditory-canal",
+   "term": "external auditory canal",
+   "pos": "noun phrase",
+   "ipa": "/ɪkˈstɜːrnəl ˈɔːdɪtɔːri kəˈnæl/",
+   "meaning_vi": "ống tai ngoài",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "EAC",
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "external auditory canal",
+     "vi_surface": "ống tai ngoài"
+    }
+   ]
+  },
+  {
+   "id": "jugular-bulb",
+   "term": "jugular bulb",
+   "pos": "noun phrase",
+   "ipa": "/ˈdʒʌɡjʊlər bʌlb/",
+   "meaning_vi": "hành tĩnh mạch cảnh",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Chỗ phình đầu tĩnh mạch cảnh trong, nằm dưới hòm nhĩ.",
+   "occurrences": [
+    {
+     "sentence_id": "s37",
+     "surface": "jugular bulb"
+    },
+    {
+     "sentence_id": "s38",
+     "surface": "jugular bulb"
+    },
+    {
+     "sentence_id": "s41",
+     "surface": "jugular bulb"
+    }
+   ]
+  },
+  {
+   "id": "hypotympanum",
+   "term": "hypotympanum",
+   "pos": "noun",
+   "ipa": "/ˌhaɪpoʊˈtɪmpənəm/",
+   "meaning_vi": "hạ nhĩ",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Phần hòm nhĩ nằm dưới mức màng nhĩ.",
+   "morphology": [
+    {
+     "part": "hypo-",
+     "type": "prefix",
+     "meaning_vi": "dưới"
+    },
+    {
+     "part": "tympan-",
+     "type": "root",
+     "meaning_vi": "nhĩ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s38",
+     "surface": "hypotympanum",
+     "vi_surface": "hạ nhĩ"
+    },
+    {
+     "sentence_id": "s47",
+     "surface": "hypotympanum",
+     "vi_surface": "hạ nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "tympanic-membrane",
+   "term": "tympanic membrane",
+   "pos": "noun phrase",
+   "ipa": "/tɪmˈpænɪk ˈmɛmbreɪn/",
+   "meaning_vi": "màng nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "TM",
+   "morphology": [
+    {
+     "part": "tympan(o)-",
+     "type": "root",
+     "meaning_vi": "trống, màng nhĩ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s39",
+     "surface": "tympanic membrane",
+     "vi_surface": "màng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "paraganglioma",
+   "term": "paraganglioma",
+   "pos": "noun",
+   "ipa": "/ˌpærəˌɡæŋɡliˈoʊmə/",
+   "meaning_vi": "u cận hạch",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "U từ mô cận hạch, ở tai thường là u cuộn cảnh/nhĩ.",
+   "morphology": [
+    {
+     "part": "para-",
+     "type": "prefix",
+     "meaning_vi": "cạnh"
+    },
+    {
+     "part": "gangli-",
+     "type": "root",
+     "meaning_vi": "hạch"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s40",
+     "surface": "paraganglioma",
+     "vi_surface": "u cận hạch"
+    }
+   ]
+  },
+  {
+   "id": "pulsatile-tinnitus",
+   "term": "pulsatile tinnitus",
+   "pos": "noun phrase",
+   "ipa": "/ˈpʌlsətaɪl ˈtɪnɪtəs/",
+   "meaning_vi": "ù tai theo nhịp mạch",
+   "category": "symptom",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s41",
+     "surface": "pulsatile tinnitus",
+     "vi_surface": "ù tai theo nhịp mạch"
+    },
+    {
+     "sentence_id": "s52",
+     "surface": "pulsatile tinnitus",
+     "vi_surface": "ù tai theo nhịp mạch"
+    }
+   ]
+  },
+  {
+   "id": "aberrant",
+   "term": "aberrant",
+   "pos": "adjective",
+   "ipa": "/æˈbɛrənt/",
+   "meaning_vi": "lạc chỗ",
+   "category": "academic",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "ab-",
+     "type": "prefix",
+     "meaning_vi": "rời xa"
+    },
+    {
+     "part": "err-",
+     "type": "root",
+     "meaning_vi": "đi lạc"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s47",
+     "surface": "aberrant",
+     "vi_surface": "lạc chỗ"
+    },
+    {
+     "sentence_id": "s50",
+     "surface": "aberrant",
+     "vi_surface": "lạc chỗ"
+    },
+    {
+     "sentence_id": "s51",
+     "surface": "aberrant",
+     "vi_surface": "lạc chỗ"
+    }
+   ]
+  },
+  {
+   "id": "internal-carotid-artery",
+   "term": "internal carotid artery",
+   "pos": "noun phrase",
+   "ipa": "/ɪnˈtɜːrnəl kəˈrɑːtɪd ˈɑːrtəri/",
+   "meaning_vi": "động mạch cảnh trong",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "ICA",
+   "occurrences": [
+    {
+     "sentence_id": "s47",
+     "surface": "internal carotid artery",
+     "vi_surface": "Động mạch cảnh trong"
+    }
+   ]
+  },
+  {
+   "id": "conductive-hearing-loss",
+   "term": "conductive hearing loss",
+   "pos": "noun phrase",
+   "ipa": "/kənˈdʌktɪv ˈhɪrɪŋ lɔːs/",
+   "meaning_vi": "nghe kém dẫn truyền",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s52",
+     "surface": "conductive hearing loss",
+     "vi_surface": "nghe kém dẫn truyền"
+    }
+   ]
+  }
+ ]
+}

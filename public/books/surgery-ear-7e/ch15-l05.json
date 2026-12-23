@@ -1,0 +1,1149 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch15",
+ "lesson_id": "ch15-l05",
+ "title_en": "Pulsatile Tinnitus and Vascular Tumors",
+ "title_vi": "Ù tai theo nhịp mạch và u mạch",
+ "specialty": "ent",
+ "source": {
+  "pages": "219-223"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "219"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "page_marker",
+   "page": "220"
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "figure",
+   "image": "images/ch15-l05-fig1.webp",
+   "alt_vi": "Hình 15.17 MRI T1W cắt ngang ( a ) cho thấy một khối lớn ở lỗ tĩnh mạch cảnh (một mũi tên trắng) với nhiều vùng hình “mu",
+   "caption_sentence_ids": [
+    "s17",
+    "s18",
+    "s19",
+    "s20"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "page_marker",
+   "page": "221"
+  },
+  {
+   "id": "b8",
+   "type": "figure",
+   "image": "images/ch15-l05-fig2.webp",
+   "alt_vi": "Hình 15.18 CT xương cắt ngang bên trái cho thấy một túi thừa xoang sigma (mũi tên trắng). Bệnh nhân có tiền sử ù tai the",
+   "caption_sentence_ids": [
+    "s21",
+    "s22"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s23"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s30"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "figure",
+   "image": "images/ch15-l05-fig3.webp",
+   "alt_vi": "Hình 15.19 MRI T1W sau tiêm cắt ngang cho thấy các dấu hiệu kinh điển của liệt mặt Bell, gồm dấu hiệu chùm tua ở đáy ống",
+   "caption_sentence_ids": [
+    "s36"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s37",
+    "s38"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s39"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44"
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s45"
+   ]
+  },
+  {
+   "id": "b18",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s46",
+    "s47",
+    "s48",
+    "s49"
+   ]
+  },
+  {
+   "id": "b19",
+   "type": "page_marker",
+   "page": "222"
+  },
+  {
+   "id": "b20",
+   "type": "figure",
+   "image": "images/ch15-l05-fig4.webp",
+   "alt_vi": "Hình 15.20 CT xương thái dương cắt ngang ( a ) ở một bệnh nhân liệt mặt hoàn toàn cho thấy ống Fallope giãn rộng (một mũ",
+   "caption_sentence_ids": [
+    "s50",
+    "s51",
+    "s52",
+    "s53"
+   ]
+  },
+  {
+   "id": "b21",
+   "type": "figure",
+   "image": "images/ch15-l05-fig5.webp",
+   "alt_vi": "Hình 15.21 CT xương thái dương cắt ngang ( a ) ở một bệnh nhân liệt dây thần kinh mặt trái và u máu dây thần kinh mặt tr",
+   "caption_sentence_ids": [
+    "s54",
+    "s55",
+    "s56"
+   ]
+  },
+  {
+   "id": "b22",
+   "type": "page_marker",
+   "page": "223"
+  },
+  {
+   "id": "b23",
+   "type": "figure",
+   "image": "images/ch15-l05-fig6.webp",
+   "alt_vi": "Hình 15.22 MRI T1W sau tiêm cắt ngang bên phải ( a ) cho thấy ngấm thuốc đoạn xuống của dây thần kinh mặt trong xương ch",
+   "caption_sentence_ids": [
+    "s57",
+    "s58"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Pulsatile Tinnitus and Vascular Tumors",
+   "vi": "Ù tai theo nhịp mạch và u mạch"
+  },
+  {
+   "id": "s2",
+   "en": "For patients presenting with unilateral pulsatile tinnitus, the utility of imaging is dependent on clinical findings and suspicion [11].",
+   "vi": "Với bệnh nhân ù tai theo nhịp mạch một bên, giá trị của chẩn đoán hình ảnh phụ thuộc vào dấu hiệu lâm sàng và mức độ nghi ngờ [ 11 ]."
+  },
+  {
+   "id": "s3",
+   "en": "MRI and MRA can be used to image intratemporal vascular structures; however, the juxtaposition between low-signal bone, low-contrast air, and flowing blood makes fine detail identification difficult.",
+   "vi": "MRI và MRA có thể dùng để khảo sát các cấu trúc mạch máu trong xương thái dương; tuy nhiên, sự xen kẽ giữa xương có tín hiệu thấp, khí có độ tương phản thấp và dòng máu chảy khiến khó nhận ra chi tiết nhỏ."
+  },
+  {
+   "id": "s4",
+   "en": "CT should be used as the initial imaging modality for those presenting with an obvious vascular middle ear mass.",
+   "vi": "Nên dùng CT làm kỹ thuật đầu tay cho bệnh nhân có khối mạch rõ ở tai giữa."
+  },
+  {
+   "id": "s5",
+   "en": "If an aberrant carotid artery, dehiscent or high-riding jugular bulb, or paraganglioma (glomus tumor) is identified on initial imaging, no further imaging is required.",
+   "vi": "Nếu phim ban đầu đã xác định được động mạch cảnh lạc chỗ, vịnh tĩnh mạch cảnh hở hay lên cao, hoặc u cận hạch (u cuộn) thì không cần chụp thêm."
+  },
+  {
+   "id": "s6",
+   "en": "In cases of paraganglioma with suspected jugular bulb involvement or intracranial extension, a contrast-enhanced MRI will define the tumor margins, while CT can define precise bony surgical landmarks.",
+   "vi": "Trong các trường hợp u cận hạch nghi có tổn thương vịnh tĩnh mạch cảnh hoặc lan vào nội sọ, MRI có tiêm thuốc sẽ xác định ranh giới khối u, còn CT xác định chính xác các mốc xương cho phẫu thuật."
+  },
+  {
+   "id": "s7",
+   "en": "Large glomus tumors may exhibit a characteristic “salt and pepper” appearance on unenhanced T1W MRI (Fig. 15.17).",
+   "vi": "U cuộn lớn có thể biểu hiện hình ảnh “muối tiêu” đặc trưng trên MRI T1W không tiêm thuốc (Hình 15.17 )."
+  },
+  {
+   "id": "s8",
+   "en": "Subacute hemorrhage within the tumor represents the “salt,” while flow voids through the tumor represent the “pepper.”",
+   "vi": "Ổ chảy máu bán cấp trong u là phần “muối”, còn các khoảng trống dòng chảy trong u là phần “tiêu”."
+  },
+  {
+   "id": "s9",
+   "en": "Angiography is useful for management of glomus jugulare tumors; however, it is primarily utilized in preoperative embolization rather than diagnostic imaging.",
+   "vi": "Chụp mạch hữu ích trong điều trị u cuộn cảnh; tuy nhiên kỹ thuật này chủ yếu dùng để nút mạch trước mổ hơn là để chẩn đoán."
+  },
+  {
+   "id": "s10",
+   "en": "Both angiography and CTA can also provide identification of feeding vessels and flow within the jugular vein.",
+   "vi": "Cả chụp mạch và CTA cũng cho biết các mạch nuôi và dòng chảy trong tĩnh mạch cảnh."
+  },
+  {
+   "id": "s11",
+   "en": "Some clinicians have also argued that CT angiography is superior at differentiating between glomus tumors and jugular foramen schwannomas [12].",
+   "vi": "Một số tác giả còn cho rằng CTA tốt hơn trong phân biệt u cuộn với u bao sợi thần kinh lỗ tĩnh mạch cảnh [ 12 ]."
+  },
+  {
+   "id": "s12",
+   "en": "For patients without a clinically evident middle ear mass but a strong clinical suspicion for a vascular pathology (i.e., pulse-synchronous tinnitus or objective pulsatile tinnitus), CTA and MRA are important imaging modalities, which can detect paragangliomas not visible on clinical exam, demonstrate a dural arteriovenous malformation, or find evidence of internal carotid stenosis.",
+   "vi": "Với bệnh nhân không có khối tai giữa rõ trên lâm sàng nhưng nghi ngờ nhiều về bệnh lý mạch máu (tức ù tai đồng nhịp mạch hoặc ù tai theo nhịp mạch khách quan), CTA và MRA là những kỹ thuật quan trọng, có thể phát hiện u cận hạch không thấy khi khám, cho thấy dị dạng động – tĩnh mạch màng cứng, hoặc tìm ra bằng chứng hẹp động mạch cảnh trong."
+  },
+  {
+   "id": "s13",
+   "en": "MRA can detect small dural arteriovenous malformations but may miss very small or inconspicuous lesions.",
+   "vi": "MRA có thể phát hiện dị dạng động – tĩnh mạch màng cứng nhỏ nhưng có thể bỏ sót tổn thương rất nhỏ hoặc kín đáo."
+  },
+  {
+   "id": "s14",
+   "en": "If there is sufficient concern for a small dural arteriovenous malformation, the patient should undergo a diagnostic angiography with possible concomitant intervention if an arteriovenous malformation is found.",
+   "vi": "Nếu vẫn nghi nhiều về một dị dạng động – tĩnh mạch màng cứng nhỏ thì nên chụp mạch chẩn đoán, kèm can thiệp ngay nếu phát hiện dị dạng."
+  },
+  {
+   "id": "s15",
+   "en": "A sigmoid sinus diverticulum or dehiscence (SSDD) can also be a cause of objective, pulsesynchronous tinnitus [13] (Fig. 15.18).",
+   "vi": "Túi thừa hoặc hở xoang sigma (sigmoid sinus diverticulum or dehiscence – SSDD) cũng có thể là nguyên nhân gây ù tai đồng nhịp mạch khách quan [ 13 ] (Hình 15.18 )."
+  },
+  {
+   "id": "s16",
+   "en": "Loss of bone overlying the sigmoid sinus or a sinus diverticulum can be identified on CT and can be diagnostic on SSDD if sufficient clinical concern exists [14].",
+   "vi": "Mất lớp xương phủ xoang sigma hoặc một túi thừa xoang có thể nhận ra trên CT và đủ để chẩn đoán SSDD nếu nghi ngờ lâm sàng đủ cao [ 14 ]."
+  },
+  {
+   "id": "s17",
+   "en": "<b>Fig. 15.17</b> Axial T1W MRI (<b>a</b>) demonstrates a large jugular foramen mass (single white arrow) with multiple areas of salt and pepper.",
+   "vi": "<b>Hình 15.17</b> MRI T1W cắt ngang ( <b>a</b> ) cho thấy một khối lớn ở lỗ tĩnh mạch cảnh (một mũi tên trắng) với nhiều vùng hình “muối tiêu”."
+  },
+  {
+   "id": "s18",
+   "en": "The “salt” represents blood products or slow flow, while the “pepper” represents high-velocity arterial flow voids.",
+   "vi": "Phần “muối” là các sản phẩm của máu hoặc dòng chảy chậm, còn phần “tiêu” là các khoảng trống dòng chảy động mạch tốc độ cao."
+  },
+  {
+   "id": "s19",
+   "en": "Axial T1W C+ (<b>b</b>) in the same patient shows the classic intense enhancement of vascular glomus tumors (white arrow).",
+   "vi": "Ảnh T1W sau tiêm cắt ngang ( <b>b</b> ) ở cùng bệnh nhân cho thấy hình ảnh ngấm thuốc mạnh kinh điển của u cuộn giàu mạch (mũi tên trắng)."
+  },
+  {
+   "id": "s20",
+   "en": "There is an associated mastoid effusion due to Eustachian tube dysfunction (double white arrow)",
+   "vi": "Có tràn dịch xương chũm kèm theo do rối loạn chức năng vòi nhĩ (hai mũi tên trắng)"
+  },
+  {
+   "id": "s21",
+   "en": "<b>Fig. 15.18</b> Left axial bone CT reveals a sigmoid sinus diverticulum (white arrow).",
+   "vi": "<b>Hình 15.18</b> CT xương cắt ngang bên trái cho thấy một túi thừa xoang sigma (mũi tên trắng)."
+  },
+  {
+   "id": "s22",
+   "en": "The patient had a history of pulsatile tinnitus that could be heard by the clinician with a Toynbee stethoscope",
+   "vi": "Bệnh nhân có tiền sử ù tai theo nhịp mạch mà thầy thuốc nghe được bằng ống nghe Toynbee"
+  },
+  {
+   "id": "s23",
+   "en": "Facial Nerve Lesions",
+   "vi": "Tổn thương dây thần kinh mặt"
+  },
+  {
+   "id": "s24",
+   "en": "Bell’s palsy is the most common cause of acute unilateral facial paralysis.",
+   "vi": "Liệt mặt Bell là nguyên nhân thường gặp nhất của liệt mặt một bên cấp tính."
+  },
+  {
+   "id": "s25",
+   "en": "Most clinicians will agree that patients with the acute onset of facial paralysis and absence of other symptoms (i.e., parotid mass, voice changes, weight loss, trauma, etc.) do not require immediate imaging.",
+   "vi": "Phần lớn các tác giả đồng ý rằng bệnh nhân liệt mặt khởi phát cấp tính mà không có triệu chứng khác (tức khối tuyến mang tai, thay đổi giọng, sụt cân, chấn thương…) thì không cần chụp ngay."
+  },
+  {
+   "id": "s26",
+   "en": "An atypical presentation, including (1) recurrent ipsilateral paralysis, (2) slowly progressive paralysis, (3) no recovery at 6 months, or (4) palsy associated with ipsilateral facial twitching, requires imaging.",
+   "vi": "Biểu hiện không điển hình, gồm (1) liệt tái phát cùng bên, (2) liệt tiến triển chậm, (3) không hồi phục sau 6 tháng, hoặc (4) liệt kèm giật cơ mặt cùng bên, thì cần chụp phim."
+  },
+  {
+   "id": "s27",
+   "en": "High-resolution contrast-enhanced MRI from the brain stem through the parotid is the imaging modality of choice when evaluating facial nerve palsy.",
+   "vi": "MRI độ phân giải cao có tiêm thuốc từ thân não tới tuyến mang tai là kỹ thuật được lựa chọn khi đánh giá liệt dây thần kinh mặt."
+  },
+  {
+   "id": "s28",
+   "en": "It is important to differentiate between facial nerve tumors and viral inflammation of the facial nerve (Fig. 15.19) (as seen in Bell’s palsy and herpes zoster oticus).",
+   "vi": "Điều quan trọng là phân biệt u dây thần kinh mặt với viêm do virus của dây thần kinh mặt (Hình 15.19 ) (như trong liệt mặt Bell và zona tai)."
+  },
+  {
+   "id": "s29",
+   "en": "Specifically, facial nerve schwannomas significantly enlarge the facial nerve canal, while facial nerve inflammation does not.",
+   "vi": "Cụ thể, u bao sợi thần kinh mặt làm giãn rộng rõ ống Fallope, còn viêm dây thần kinh mặt thì không."
+  },
+  {
+   "id": "s30",
+   "en": "Facial Nerve Schwannoma",
+   "vi": "U bao sợi thần kinh mặt"
+  },
+  {
+   "id": "s31",
+   "en": "Facial nerve schwannomas are the most common primary tumors of the facial nerve and may present with symptoms of hearing loss and facial hypesthesia.",
+   "vi": "U bao sợi thần kinh mặt là u nguyên phát thường gặp nhất của dây thần kinh mặt, có thể biểu hiện bằng nghe kém và giảm cảm giác mặt."
+  },
+  {
+   "id": "s32",
+   "en": "Symptoms of facial paralysis and contracture typically arise when lesions become large.",
+   "vi": "Triệu chứng liệt mặt và co rút cơ mặt thường chỉ xuất hiện khi tổn thương đã lớn."
+  },
+  {
+   "id": "s33",
+   "en": "Facial nerve schwannomas are isointense on T1W imaging and hyperintense on T2W imaging and will enhance homogeneously and intensely on T1W contrastenhanced MRI (Fig. 15.20).",
+   "vi": "U bao sợi thần kinh mặt đồng tín hiệu trên ảnh T1W, tăng tín hiệu trên ảnh T2W và ngấm thuốc đồng nhất, mạnh trên MRI T1W có tiêm thuốc (Hình 15.20 )."
+  },
+  {
+   "id": "s34",
+   "en": "Smooth, tubular enlargement of the affected area of the fallopian canal can be seen in CT.",
+   "vi": "Trên CT có thể thấy vùng ống Fallope tổn thương giãn rộng đều đặn, hình ống."
+  },
+  {
+   "id": "s35",
+   "en": "Multiple segments of the facial nerve are commonly involved, and skip lesions with a “bead on a string” appearance can be seen on MRI.",
+   "vi": "Thường có nhiều đoạn của dây thần kinh mặt bị tổn thương, và trên MRI có thể thấy các tổn thương cách quãng tạo hình ảnh “chuỗi hạt”."
+  },
+  {
+   "id": "s36",
+   "en": "<b>Fig. 15.19</b> Axial T1W C+ MRI showing classic findings of Bell’s palsy including the internal auditory canal (IAC) fundal tuft sign (<b>a</b>), labyrinthine (<b>b</b>), and tympanic (<b>c</b>) facial nerve segment enhancement (white arrow)",
+   "vi": "<b>Hình 15.19</b> MRI T1W sau tiêm cắt ngang cho thấy các dấu hiệu kinh điển của liệt mặt Bell, gồm dấu hiệu chùm tua ở đáy ống tai trong (IAC) ( <b>a</b> ), ngấm thuốc đoạn mê nhĩ ( <b>b</b> ) và đoạn nhĩ ( <b>c</b> ) của dây thần kinh mặt (mũi tên trắng)"
+  },
+  {
+   "id": "s37",
+   "en": "Facial nerve schwannomas can develop or extend into the CPA, only being distinguished from vestibular schwannomas by MRI enhancement along the course of the labyrinthine segment of the facial nerve.",
+   "vi": "U bao sợi thần kinh mặt có thể phát sinh hoặc lan vào góc cầu – tiểu não, và chỉ phân biệt được với u bao sợi thần kinh tiền đình nhờ hình ảnh ngấm thuốc trên MRI dọc đoạn mê nhĩ của dây thần kinh mặt."
+  },
+  {
+   "id": "s38",
+   "en": "Other findings suggesting a facial nerve origin include erosion of the superior margin of the IAC, fallopian canal expansion, erosion of the region surrounding the geniculate fossa, and eccentricity of the CPA portion of the tumor relative to the porus of the IAC.",
+   "vi": "Các dấu hiệu khác gợi ý khối u xuất phát từ dây thần kinh mặt gồm hủy bờ trên ống tai trong, giãn ống Fallope, hủy vùng quanh hố hạch gối, và phần u ở góc cầu – tiểu não lệch tâm so với miệng ống tai trong."
+  },
+  {
+   "id": "s39",
+   "en": "Facial Nerve Hemangioma",
+   "vi": "U máu dây thần kinh mặt"
+  },
+  {
+   "id": "s40",
+   "en": "Facial nerve hemangiomas are vascular malformations most commonly arising in the geniculate ganglion.",
+   "vi": "U máu dây thần kinh mặt là các dị dạng mạch máu, hay gặp nhất ở hạch gối."
+  },
+  {
+   "id": "s41",
+   "en": "These tumors are slow-growing lesions that cause facial nerve paralysis out of proportion to their size.",
+   "vi": "Đây là tổn thương phát triển chậm nhưng gây liệt mặt nặng không tương xứng với kích thước."
+  },
+  {
+   "id": "s42",
+   "en": "Unlike schwannomas, facial nerve hemangiomas have irregular bony margins with intratumoral bone spicules and calcifications.",
+   "vi": "Khác với u bao sợi thần kinh, u máu dây thần kinh mặt có bờ xương không đều, kèm các gai xương và vôi hóa trong u."
+  },
+  {
+   "id": "s43",
+   "en": "Erosion can extend into the cochlea leading to sudden hearing loss.",
+   "vi": "Tổn thương hủy xương có thể lan tới ốc tai gây điếc đột ngột."
+  },
+  {
+   "id": "s44",
+   "en": "MRI will demonstrate a T1W enhancing lesion with punctate areas of nonenhancement corresponding to ossified foci (Fig. 15.21).",
+   "vi": "MRI cho thấy tổn thương ngấm thuốc trên T1W kèm các ổ chấm không ngấm thuốc tương ứng với các ổ cốt hóa (Hình 15.21 )."
+  },
+  {
+   "id": "s45",
+   "en": "Perineural Tumor Spread",
+   "vi": "U lan theo đường thần kinh"
+  },
+  {
+   "id": "s46",
+   "en": "Malignant tumors of the parotid gland, such as adenoid cystic and mucoepidermoid carcinoma, may spread retrograde to involve the intratemporal portion of the facial nerve (Fig. 15.22).",
+   "vi": "Các u ác tính của tuyến mang tai, như ung thư biểu mô dạng tuyến nang và ung thư biểu mô nhầy – biểu bì, có thể lan ngược dòng tới đoạn trong xương thái dương của dây thần kinh mặt (Hình 15.22 )."
+  },
+  {
+   "id": "s47",
+   "en": "For this reason, the entire course of the facial nerve should be included in the initial imaging in patients with an unresolved or progressive facial nerve palsy/paresis.",
+   "vi": "Vì vậy, cần đưa toàn bộ đường đi của dây thần kinh mặt vào phim chụp ban đầu ở bệnh nhân liệt/yếu mặt không hồi phục hoặc tiến triển."
+  },
+  {
+   "id": "s48",
+   "en": "Contrast-enhanced T1W MRI with fat suppression is used to increase the identification of the enhancing tumor by suppressing the enhancement of the surrounding fat.",
+   "vi": "MRI T1W có tiêm thuốc kèm xóa mỡ được dùng để làm rõ khối u ngấm thuốc bằng cách triệt tín hiệu ngấm thuốc của mỡ xung quanh."
+  },
+  {
+   "id": "s49",
+   "en": "These images can be correlated with PET/CT to facilitate perineural tumor spread diagnosis.",
+   "vi": "Các ảnh này có thể đối chiếu với PET/CT để hỗ trợ chẩn đoán u lan theo đường thần kinh."
+  },
+  {
+   "id": "s50",
+   "en": "<b>Fig. 15.20</b> Axial CT temporal bone (<b>a</b>) in a patient who presented with complete facial paresis demonstrating widening of the fallopian canal (single black arrow) and an expansile, nonerosive lesion of the petrous portion of the temporal bone (double black arrow).",
+   "vi": "<b>Hình 15.20</b> CT xương thái dương cắt ngang ( <b>a</b> ) ở một bệnh nhân liệt mặt hoàn toàn cho thấy ống Fallope giãn rộng (một mũi tên đen) và một tổn thương giãn nở, không ăn mòn ở phần đá xương thái dương (hai mũi tên đen)."
+  },
+  {
+   "id": "s51",
+   "en": "In the same patient, an axial T1W C+ MRI demonstrates (<b>b</b>) a homogeneously enhancing lesion arising from the geniculate ganglion with enhancement of the intracanalicular, labyrinthine, and tympanic segments of the facial nerve (large white arrow).",
+   "vi": "Ở cùng bệnh nhân, MRI T1W sau tiêm cắt ngang ( <b>b</b> ) cho thấy một tổn thương ngấm thuốc đồng nhất xuất phát từ hạch gối kèm ngấm thuốc các đoạn trong ống tai trong, đoạn mê nhĩ và đoạn nhĩ của dây thần kinh mặt (mũi tên trắng lớn)."
+  },
+  {
+   "id": "s52",
+   "en": "The tympanic segment of the facial nerve extends from the lesion (small white arrow).",
+   "vi": "Đoạn nhĩ của dây thần kinh mặt đi ra từ tổn thương (mũi tên trắng nhỏ)."
+  },
+  {
+   "id": "s53",
+   "en": "Extension through the fallopian canal and presence of skip lesions giving a bead on a string appearance help differentiate facial nerve schwannomas from vestibular schwannomas",
+   "vi": "Sự lan rộng qua ống Fallope và các tổn thương cách quãng tạo hình ảnh chuỗi hạt giúp phân biệt u bao sợi thần kinh mặt với u bao sợi thần kinh tiền đình"
+  },
+  {
+   "id": "s54",
+   "en": "<b>Fig. 15.21</b> Axial temporal bone CT (<b>a</b>) in a patient with left facial nerve palsy and left facial nerve hemangioma shows a petrous temporal bone lesion with irregular bony margins and intratumoral calcifications (large black arrow).",
+   "vi": "<b>Hình 15.21</b> CT xương thái dương cắt ngang ( <b>a</b> ) ở một bệnh nhân liệt dây thần kinh mặt trái và u máu dây thần kinh mặt trái cho thấy tổn thương phần đá xương thái dương với bờ xương không đều và vôi hóa trong u (mũi tên đen lớn)."
+  },
+  {
+   "id": "s55",
+   "en": "There is no erosion of the cochlea (small black arrow).",
+   "vi": "Không có hủy xương ốc tai (mũi tên đen nhỏ)."
+  },
+  {
+   "id": "s56",
+   "en": "An axial T1W C+ MRI (<b>b</b>) in the same patient demonstrates an enhancing lesion with punctate areas of non-enhancement corresponding to areas of ossified foci (white arrow)",
+   "vi": "MRI T1W sau tiêm cắt ngang ( <b>b</b> ) ở cùng bệnh nhân cho thấy một tổn thương ngấm thuốc kèm các ổ chấm không ngấm thuốc tương ứng với các ổ cốt hóa (mũi tên trắng)"
+  },
+  {
+   "id": "s57",
+   "en": "<b>Fig. 15.22</b> Axial right T1W C+ MRI (<b>a</b>) demonstrating enhancement of the descending segment of the facial nerve within the mastoid bone (white arrow) in a patient with a large mucoepidermoid carcinoma of the parotid gland.",
+   "vi": "<b>Hình 15.22</b> MRI T1W sau tiêm cắt ngang bên phải ( <b>a</b> ) cho thấy ngấm thuốc đoạn xuống của dây thần kinh mặt trong xương chũm (mũi tên trắng) ở một bệnh nhân ung thư biểu mô nhầy – biểu bì lớn của tuyến mang tai."
+  },
+  {
+   "id": "s58",
+   "en": "In the same patient, a coronal T1W C+ MRI (<b>b</b>) demonstrates enhancement extending through the stylomastoid foramen and into the mastoid bone",
+   "vi": "Ở cùng bệnh nhân, MRI T1W sau tiêm cắt trán ( <b>b</b> ) cho thấy ngấm thuốc lan qua lỗ trâm chũm và vào xương chũm"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "pulsatile-tinnitus",
+   "term": "pulsatile tinnitus",
+   "pos": "noun phrase",
+   "ipa": "/ˈpʌlsətaɪl ˈtɪnɪtəs/",
+   "meaning_vi": "ù tai theo nhịp mạch",
+   "category": "symptom",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "Pulsatile Tinnitus",
+     "vi_surface": "Ù tai theo nhịp mạch"
+    },
+    {
+     "sentence_id": "s2",
+     "surface": "pulsatile tinnitus",
+     "vi_surface": "ù tai theo nhịp mạch"
+    },
+    {
+     "sentence_id": "s12",
+     "surface": "pulsatile tinnitus",
+     "vi_surface": "ù tai theo nhịp mạch"
+    }
+   ]
+  },
+  {
+   "id": "paraganglioma",
+   "term": "paraganglioma",
+   "pos": "noun",
+   "ipa": "/ˌpærəˌɡæŋɡliˈoʊmə/",
+   "meaning_vi": "u cận hạch",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "U từ mô cận hạch, ở tai thường là u cuộn cảnh/nhĩ.",
+   "morphology": [
+    {
+     "part": "para-",
+     "type": "prefix",
+     "meaning_vi": "cạnh"
+    },
+    {
+     "part": "gangli-",
+     "type": "root",
+     "meaning_vi": "hạch"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "paraganglioma",
+     "vi_surface": "u cận hạch"
+    },
+    {
+     "sentence_id": "s6",
+     "surface": "paraganglioma",
+     "vi_surface": "u cận hạch"
+    },
+    {
+     "sentence_id": "s12",
+     "surface": "paragangliomas",
+     "vi_surface": "u cận hạch"
+    }
+   ]
+  },
+  {
+   "id": "jugular-bulb",
+   "term": "jugular bulb",
+   "pos": "noun phrase",
+   "ipa": "/ˈdʒʌɡjʊlər bʌlb/",
+   "meaning_vi": "hành tĩnh mạch cảnh",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Chỗ phình đầu tĩnh mạch cảnh trong, nằm dưới hòm nhĩ.",
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "jugular bulb"
+    },
+    {
+     "sentence_id": "s6",
+     "surface": "jugular bulb"
+    }
+   ]
+  },
+  {
+   "id": "aberrant",
+   "term": "aberrant",
+   "pos": "adjective",
+   "ipa": "/æˈbɛrənt/",
+   "meaning_vi": "lạc chỗ",
+   "category": "academic",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "ab-",
+     "type": "prefix",
+     "meaning_vi": "rời xa"
+    },
+    {
+     "part": "err-",
+     "type": "root",
+     "meaning_vi": "đi lạc"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "aberrant",
+     "vi_surface": "lạc chỗ"
+    }
+   ]
+  },
+  {
+   "id": "angiography",
+   "term": "angiography",
+   "pos": "noun",
+   "ipa": "/ˌændʒiˈɒɡrəfi/",
+   "meaning_vi": "chụp mạch",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Chụp hình mạch máu có thuốc cản quang.",
+   "morphology": [
+    {
+     "part": "angi-",
+     "type": "root",
+     "meaning_vi": "mạch"
+    },
+    {
+     "part": "-graphy",
+     "type": "suffix",
+     "meaning_vi": "ghi"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "Angiography",
+     "vi_surface": "Chụp mạch"
+    },
+    {
+     "sentence_id": "s10",
+     "surface": "angiography",
+     "vi_surface": "chụp mạch"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "angiography",
+     "vi_surface": "chụp mạch"
+    }
+   ]
+  },
+  {
+   "id": "jugular-foramen",
+   "term": "jugular foramen",
+   "pos": "noun phrase",
+   "ipa": "/ˈdʒʌɡjʊlər fəˈreɪmən/",
+   "meaning_vi": "lỗ tĩnh mạch cảnh",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Lỗ ở nền sọ cho tĩnh mạch cảnh trong và dây IX, X, XI đi qua.",
+   "occurrences": [
+    {
+     "sentence_id": "s11",
+     "surface": "jugular foramen",
+     "vi_surface": "lỗ tĩnh mạch cảnh"
+    },
+    {
+     "sentence_id": "s17",
+     "surface": "jugular foramen",
+     "vi_surface": "lỗ tĩnh mạch cảnh"
+    }
+   ]
+  },
+  {
+   "id": "malformation",
+   "term": "malformation",
+   "pos": "noun",
+   "ipa": "/ˌmælfɔːrˈmeɪʃən/",
+   "meaning_vi": "dị dạng",
+   "category": "disease",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "mal-",
+     "type": "prefix",
+     "meaning_vi": "xấu, sai"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "malformation",
+     "vi_surface": "dị dạng"
+    },
+    {
+     "sentence_id": "s13",
+     "surface": "malformations",
+     "vi_surface": "dị dạng"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "malformation",
+     "vi_surface": "dị dạng"
+    }
+   ]
+  },
+  {
+   "id": "tinnitus",
+   "term": "tinnitus",
+   "pos": "noun",
+   "ipa": "/ˈtɪnɪtəs/",
+   "meaning_vi": "ù tai",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Nghe tiếng kêu trong tai khi không có nguồn âm bên ngoài.",
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "tinnitus",
+     "vi_surface": "ù tai"
+    },
+    {
+     "sentence_id": "s15",
+     "surface": "tinnitus",
+     "vi_surface": "ù tai"
+    }
+   ]
+  },
+  {
+   "id": "stenosis",
+   "term": "stenosis",
+   "pos": "noun",
+   "ipa": "/stəˈnoʊsɪs/",
+   "meaning_vi": "hẹp",
+   "category": "sign",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "sten-",
+     "type": "root",
+     "meaning_vi": "hẹp"
+    },
+    {
+     "part": "-osis",
+     "type": "suffix",
+     "meaning_vi": "tình trạng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "stenosis",
+     "vi_surface": "hẹp"
+    }
+   ]
+  },
+  {
+   "id": "sigmoid-sinus",
+   "term": "sigmoid sinus",
+   "pos": "noun phrase",
+   "ipa": "/ˈsɪɡmɔɪd ˈsaɪnəs/",
+   "meaning_vi": "xoang sigma",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Xoang tĩnh mạch hình chữ S sau xương chũm.",
+   "morphology": [
+    {
+     "part": "sigm-",
+     "type": "root",
+     "meaning_vi": "chữ S"
+    },
+    {
+     "part": "-oid",
+     "type": "suffix",
+     "meaning_vi": "giống"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s15",
+     "surface": "sigmoid sinus",
+     "vi_surface": "xoang sigma"
+    },
+    {
+     "sentence_id": "s16",
+     "surface": "sigmoid sinus",
+     "vi_surface": "xoang sigma"
+    },
+    {
+     "sentence_id": "s21",
+     "surface": "sigmoid sinus",
+     "vi_surface": "xoang sigma"
+    }
+   ]
+  },
+  {
+   "id": "dehiscence",
+   "term": "dehiscence",
+   "pos": "noun",
+   "ipa": "/dɪˈhɪsəns/",
+   "meaning_vi": "hở (vỏ xương)",
+   "category": "sign",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s15",
+     "surface": "dehiscence"
+    }
+   ]
+  },
+  {
+   "id": "enhancement",
+   "term": "enhancement",
+   "pos": "noun",
+   "ipa": "/ɪnˈhænsmənt/",
+   "meaning_vi": "ngấm thuốc",
+   "category": "sign",
+   "level": 2,
+   "definition_vi": "Tăng tín hiệu sau tiêm thuốc cản quang.",
+   "occurrences": [
+    {
+     "sentence_id": "s19",
+     "surface": "enhancement",
+     "vi_surface": "ngấm thuốc"
+    },
+    {
+     "sentence_id": "s36",
+     "surface": "enhancement",
+     "vi_surface": "ngấm thuốc"
+    },
+    {
+     "sentence_id": "s37",
+     "surface": "enhancement",
+     "vi_surface": "ngấm thuốc"
+    }
+   ]
+  },
+  {
+   "id": "mastoid",
+   "term": "mastoid",
+   "pos": "noun",
+   "ipa": "/ˈmæstɔɪd/",
+   "meaning_vi": "xương chũm",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần xương thái dương sau tai, chứa các tế bào khí.",
+   "morphology": [
+    {
+     "part": "mast-",
+     "type": "root",
+     "meaning_vi": "vú"
+    },
+    {
+     "part": "-oid",
+     "type": "suffix",
+     "meaning_vi": "giống như"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s20",
+     "surface": "mastoid",
+     "vi_surface": "xương chũm"
+    },
+    {
+     "sentence_id": "s57",
+     "surface": "mastoid",
+     "vi_surface": "xương chũm"
+    },
+    {
+     "sentence_id": "s58",
+     "surface": "mastoid",
+     "vi_surface": "xương chũm"
+    }
+   ]
+  },
+  {
+   "id": "facial-nerve",
+   "term": "facial nerve",
+   "pos": "noun phrase",
+   "ipa": "/ˈfeɪʃəl nɜːrv/",
+   "meaning_vi": "dây thần kinh mặt",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "CN VII",
+   "occurrences": [
+    {
+     "sentence_id": "s23",
+     "surface": "Facial Nerve",
+     "vi_surface": "dây thần kinh mặt"
+    },
+    {
+     "sentence_id": "s27",
+     "surface": "facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    },
+    {
+     "sentence_id": "s28",
+     "surface": "facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    }
+   ]
+  },
+  {
+   "id": "bell-s-palsy",
+   "term": "Bell's palsy",
+   "pos": "noun phrase",
+   "ipa": "/bɛlz ˈpɔːlzi/",
+   "meaning_vi": "liệt mặt Bell",
+   "category": "disease",
+   "level": 1,
+   "definition_vi": "Liệt dây VII ngoại biên cấp, không rõ nguyên nhân.",
+   "occurrences": [
+    {
+     "sentence_id": "s24",
+     "surface": "Bell’s palsy",
+     "vi_surface": "Liệt mặt Bell"
+    },
+    {
+     "sentence_id": "s28",
+     "surface": "Bell’s palsy",
+     "vi_surface": "liệt mặt Bell"
+    },
+    {
+     "sentence_id": "s36",
+     "surface": "Bell’s palsy",
+     "vi_surface": "liệt mặt Bell"
+    }
+   ]
+  },
+  {
+   "id": "hyperintense",
+   "term": "hyperintense",
+   "pos": "adjective",
+   "ipa": "/ˌhaɪpərɪnˈtɛns/",
+   "meaning_vi": "tăng tín hiệu",
+   "category": "sign",
+   "level": 2,
+   "definition_vi": "Sáng hơn mô so sánh trên MRI.",
+   "morphology": [
+    {
+     "part": "hyper-",
+     "type": "prefix",
+     "meaning_vi": "tăng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s33",
+     "surface": "hyperintense",
+     "vi_surface": "tăng tín hiệu"
+    }
+   ]
+  },
+  {
+   "id": "fallopian-canal",
+   "term": "fallopian canal",
+   "pos": "noun phrase",
+   "ipa": "/fəˈloʊpiən kəˈnæl/",
+   "meaning_vi": "ống Fallope",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Ống xương trong xương thái dương mà dây thần kinh mặt đi qua.",
+   "occurrences": [
+    {
+     "sentence_id": "s34",
+     "surface": "fallopian canal",
+     "vi_surface": "ống Fallope"
+    },
+    {
+     "sentence_id": "s38",
+     "surface": "fallopian canal",
+     "vi_surface": "ống Fallope"
+    },
+    {
+     "sentence_id": "s50",
+     "surface": "fallopian canal",
+     "vi_surface": "ống Fallope"
+    }
+   ]
+  },
+  {
+   "id": "internal-auditory-canal",
+   "term": "internal auditory canal",
+   "pos": "noun phrase",
+   "ipa": "/ɪnˈtɜːrnəl ˈɔːdɪtɔːri kəˈnæl/",
+   "meaning_vi": "ống tai trong",
+   "category": "anatomy",
+   "level": 2,
+   "abbreviation": "IAC",
+   "occurrences": [
+    {
+     "sentence_id": "s36",
+     "surface": "internal auditory canal",
+     "vi_surface": "ống tai trong"
+    }
+   ]
+  },
+  {
+   "id": "vestibular-schwannoma",
+   "term": "vestibular schwannoma",
+   "pos": "noun phrase",
+   "ipa": "/vɛˈstɪbjələr ʃwɑːˈnoʊmə/",
+   "meaning_vi": "u bao sợi thần kinh tiền đình",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "schwann",
+     "type": "root",
+     "meaning_vi": "tế bào Schwann"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s37",
+     "surface": "vestibular schwannomas",
+     "vi_surface": "u bao sợi thần kinh tiền đình"
+    },
+    {
+     "sentence_id": "s53",
+     "surface": "vestibular schwannomas",
+     "vi_surface": "u bao sợi thần kinh tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "geniculate-ganglion",
+   "term": "geniculate ganglion",
+   "pos": "noun phrase",
+   "ipa": "/dʒəˈnɪkjələt ˈɡæŋɡliən/",
+   "meaning_vi": "hạch gối",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "genicul-",
+     "type": "root",
+     "meaning_vi": "gối"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s40",
+     "surface": "geniculate ganglion",
+     "vi_surface": "hạch gối"
+    },
+    {
+     "sentence_id": "s51",
+     "surface": "geniculate ganglion",
+     "vi_surface": "hạch gối"
+    }
+   ]
+  },
+  {
+   "id": "cochlea",
+   "term": "cochlea",
+   "pos": "noun",
+   "ipa": "/ˈkoʊkliə/",
+   "meaning_vi": "ốc tai",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần tai trong hình xoắn ốc, chứa cơ quan thính giác.",
+   "occurrences": [
+    {
+     "sentence_id": "s43",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    },
+    {
+     "sentence_id": "s55",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "temporal-bone",
+   "term": "temporal bone",
+   "pos": "noun phrase",
+   "ipa": "/ˈtɛmpərəl boʊn/",
+   "meaning_vi": "xương thái dương",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Xương ở hai bên nền sọ, chứa tai giữa và tai trong.",
+   "morphology": [
+    {
+     "part": "tempor-",
+     "type": "root",
+     "meaning_vi": "thái dương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s50",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    },
+    {
+     "sentence_id": "s54",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    }
+   ]
+  },
+  {
+   "id": "stylomastoid-foramen",
+   "term": "stylomastoid foramen",
+   "pos": "noun phrase",
+   "ipa": "/ˌstaɪloʊˈmæstɔɪd fəˈreɪmən/",
+   "meaning_vi": "lỗ trâm chũm",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s58",
+     "surface": "stylomastoid foramen",
+     "vi_surface": "lỗ trâm chũm"
+    }
+   ]
+  }
+ ]
+}

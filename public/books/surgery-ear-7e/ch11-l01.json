@@ -1,0 +1,1505 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch11",
+ "lesson_id": "ch11-l01",
+ "title_en": "Introduction",
+ "title_vi": "Mở đầu",
+ "specialty": "ent",
+ "source": {
+  "pages": "166-168"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "166"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s5"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s6",
+    "s7",
+    "s8",
+    "s9"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s10"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "page_marker",
+   "page": "167"
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s16"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s17"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "sentence_ids": [
+      "s18"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s19",
+      "s20"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s21"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s22"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s23"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s24"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s25"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s26"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s27"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s28"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s29"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s30"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s31"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s32"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s33"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s34"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "page_marker",
+   "page": "168"
+  },
+  {
+   "id": "b14",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s35"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s36",
+    "s37",
+    "s38"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "sentence_ids": [
+      "s39"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s40",
+      "s41"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s42",
+      "s43"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s44"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s45"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s46"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s47",
+      "s48"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s49"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s50"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s51"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s52"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s53"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s54"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s55"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s56"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s57"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s58"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s59"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s60",
+      "s61"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s62",
+      "s63"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s64"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s65",
+      "s66"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s67",
+      "s68"
+     ]
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Introduction",
+   "vi": "Mở đầu"
+  },
+  {
+   "id": "s2",
+   "en": "As with all medical conditions, the diagnosis of otologic and neurotologic disorders begins with a thorough history and physical examination, which is then augmented by ancillary audiologic, vestibular, and radiologic testing.",
+   "vi": "Như mọi bệnh lý nội khoa, chẩn đoán các rối loạn tai học và thần kinh tai học bắt đầu bằng hỏi bệnh và thăm khám kỹ lưỡng, sau đó được bổ sung bằng các thăm dò thính học, tiền đình và chẩn đoán hình ảnh."
+  },
+  {
+   "id": "s3",
+   "en": "While these ancillary tests are often important in establishing a definitive diagnosis to counsel the patients, complete and accurate history and physical exam are critical to narrowing down the differential diagnosis, thereby enabling directed and efficient use of additional testing.",
+   "vi": "Dù các thăm dò bổ trợ này thường quan trọng để xác lập chẩn đoán xác định phục vụ tư vấn người bệnh, hỏi bệnh và thăm khám đầy đủ, chính xác vẫn có vai trò then chốt trong việc thu hẹp chẩn đoán phân biệt, nhờ đó sử dụng các thăm dò bổ sung một cách có định hướng và hiệu quả."
+  },
+  {
+   "id": "s4",
+   "en": "This chapter will discuss the important elements of the otologic history and physical exam with discussion about how these key points will help to narrow down the differential diagnosis.",
+   "vi": "Chương này bàn về những nội dung quan trọng của hỏi bệnh và thăm khám tai, cùng với việc các điểm mấu chốt đó giúp thu hẹp chẩn đoán phân biệt như thế nào."
+  },
+  {
+   "id": "s5",
+   "en": "History",
+   "vi": "Hỏi bệnh"
+  },
+  {
+   "id": "s6",
+   "en": "The most crucial element in the evaluation of the otologic patient is a thorough and accurate history, which starts with the basic chief complaint.",
+   "vi": "Yếu tố quan trọng nhất trong đánh giá người bệnh tai học là hỏi bệnh kỹ lưỡng và chính xác, bắt đầu từ lý do đến khám."
+  },
+  {
+   "id": "s7",
+   "en": "Eliciting the chief complaint related to the ear (i.e., hearing loss, dizziness, ear drainage, tinnitus, or otalgia) can then enable further categorization and enable more directed questions pertinent to the problem at hand.",
+   "vi": "Khai thác lý do đến khám liên quan đến tai (nghe kém, chóng mặt, chảy tai, ù tai hay đau tai) sẽ cho phép phân nhóm và đặt các câu hỏi có định hướng hơn với vấn đề đang có."
+  },
+  {
+   "id": "s8",
+   "en": "It is important to consider other systemic symptoms in addition to the otologic-focused historical questions as systemic diseases such as granulomatosis with polyangiitis, tuberculosis, diabetes, and multiple sclerosis can all impact the otologic system (Table 11.1 [1]).",
+   "vi": "Cần lưu ý cả các triệu chứng toàn thân khác ngoài những câu hỏi tập trung vào tai, vì các bệnh toàn thân như u hạt kèm viêm đa mạch, lao, đái tháo đường và xơ cứng rải rác đều có thể ảnh hưởng đến hệ thống tai (Bảng 11.1 [1])."
+  },
+  {
+   "id": "s9",
+   "en": "Furthermore, complete past medical and surgical history as well as a complete list of current medications is of utmost importance, as certain medications can be ototoxic and can account for various otologic complaints.",
+   "vi": "Hơn nữa, tiền sử nội khoa và ngoại khoa đầy đủ cùng danh sách đầy đủ các thuốc đang dùng là hết sức quan trọng, vì một số thuốc có thể gây độc tai và là nguyên nhân của nhiều than phiền về tai."
+  },
+  {
+   "id": "s10",
+   "en": "<b>Table 11.1</b> Systemic diseases affecting the otologic system Granulomatous and infectious diseases Langerhans cell histiocytosis Tuberculosis Wegener granulomatosis Sarcoidosis Syphilis Lyme disease Mycotic diseases Cytomegalic inclusion disease <i>Neoplastic diseases</i> Multiple myeloma Leukemia Lymphoma Metastatic neoplasms <i>Diseases of the bone</i> Paget disease (osteitis deformans) Osteogenesis imperfecta Fibrous dysplasia Osteopetroses Osteitis fibrosa cystica <i>Storage and metabolic diseases</i> Mucopolysaccharidoses Gout Ochronosis Collagen vascular and autoimmune diseases Multiple sclerosis Susac disease Immunodeficiency disorders Primary or congenital Humoral immunodeficiency disorders Cellular immunodeficiency disorders Disorders of phagocyte function Complement system defects <i>Acquired</i> Acquired immunodeficiency syndrome <i>Other</i> Genetically determined defects Adapted from [1]",
+   "vi": "<b>Bảng 11.1</b> Các bệnh toàn thân ảnh hưởng đến hệ thống tai Bệnh u hạt và bệnh nhiễm trùng Mô bào Langerhans Lao U hạt Wegener Sarcoidosis Giang mai Bệnh Lyme Bệnh do nấm Bệnh thể vùi do Cytomegalovirus <i>Bệnh u tân sinh</i> Đa u tủy xương Bệnh bạch cầu U lympho U di căn <i>Bệnh của xương</i> Bệnh Paget (viêm xương biến dạng) Tạo xương bất toàn Loạn sản xơ Bệnh xương hóa đá Viêm xương xơ nang <i>Bệnh dự trữ và bệnh chuyển hóa</i> Bệnh tích mucopolysaccharid Gút Bệnh nước tiểu đen (ochronosis) Bệnh mô liên kết mạch máu và bệnh tự miễn Xơ cứng rải rác Bệnh Susac Các rối loạn suy giảm miễn dịch Tiên phát hay bẩm sinh Rối loạn suy giảm miễn dịch dịch thể Rối loạn suy giảm miễn dịch tế bào Rối loạn chức năng thực bào Khiếm khuyết hệ thống bổ thể <i>Mắc phải</i> Hội chứng suy giảm miễn dịch mắc phải <i>Khác</i> Khiếm khuyết do di truyền Phỏng theo [1]"
+  },
+  {
+   "id": "s11",
+   "en": "Direct interview of the patient is the standard for historical data gathering but can also be obtained with patient completed questionnaires or templates of questions, either generic or tailored to specific chief complaints.",
+   "vi": "Phỏng vấn trực tiếp người bệnh là cách chuẩn để thu thập thông tin bệnh sử, nhưng cũng có thể thu thập bằng bộ câu hỏi do người bệnh tự điền hoặc các mẫu câu hỏi, loại chung hoặc được thiết kế riêng cho từng lý do đến khám."
+  },
+  {
+   "id": "s12",
+   "en": "More recently, the institution of the electronic medical record has presented several other options for data gathering, including physician-or staff-completed templates, patient-completed templates or questionnaires prior to the visit, and interactive computerized interviews [2].",
+   "vi": "Gần đây hơn, việc triển khai bệnh án điện tử mở ra nhiều lựa chọn thu thập dữ liệu khác, gồm mẫu do bác sĩ hay nhân viên điền, mẫu hoặc bộ câu hỏi do người bệnh tự điền trước buổi khám, và phỏng vấn tương tác trên máy tính [2]."
+  },
+  {
+   "id": "s13",
+   "en": "The advent of software to allow patiententered data through directed lines of subsequent queries based on patient responses to initial questions holds the promise of a more efficient data-gathering system.",
+   "vi": "Sự ra đời của phần mềm cho phép người bệnh tự nhập dữ liệu thông qua các chuỗi câu hỏi tiếp nối dựa trên câu trả lời ban đầu hứa hẹn một hệ thống thu thập dữ liệu hiệu quả hơn."
+  },
+  {
+   "id": "s14",
+   "en": "Of course, physician review and refinement of additional questioning are likely warranted, but overall, an efficient and thorough history will make subsequent diagnosis and confirmatory testing more accurate and cost-effective.",
+   "vi": "Tất nhiên, việc bác sĩ xem lại và hỏi thêm cho rõ vẫn là cần thiết, nhưng nhìn chung, hỏi bệnh hiệu quả và kỹ lưỡng sẽ làm cho chẩn đoán và các thăm dò khẳng định sau đó chính xác và tiết kiệm chi phí hơn."
+  },
+  {
+   "id": "s15",
+   "en": "Directed questioning either by the physician or a computerized directed interview with self-reporting should address these bullet points based on chief complaints outlined in the following sections.",
+   "vi": "Việc hỏi có định hướng, dù do bác sĩ thực hiện hay qua phỏng vấn định hướng trên máy tính với người bệnh tự khai, nên đề cập các ý nêu trong các mục sau, tùy theo lý do đến khám."
+  },
+  {
+   "id": "s16",
+   "en": "Hearing Loss",
+   "vi": "Nghe kém"
+  },
+  {
+   "id": "s17",
+   "en": "When approaching the chief complaint of hearing loss, the clinician should ask pertinent questions including but not limited to:",
+   "vi": "Khi tiếp cận lý do đến khám là nghe kém, bác sĩ lâm sàng nên hỏi những câu hỏi liên quan, gồm nhưng không giới hạn ở:"
+  },
+  {
+   "id": "s18",
+   "en": "Laterality—unilateral or bilateral?",
+   "vi": "Bên tai – một bên hay hai bên?"
+  },
+  {
+   "id": "s19",
+   "en": "Unilateral or asymmetric hearing loss often indicates localized ear pathology such as vascular insult, inflammatory disease, trauma, hydrops, or retrocochlear pathology.",
+   "vi": "Nghe kém một bên hoặc không đối xứng thường chỉ điểm bệnh lý khu trú tại tai như tổn thương mạch máu, bệnh lý viêm, chấn thương, phù nội dịch hay bệnh lý sau ốc tai."
+  },
+  {
+   "id": "s20",
+   "en": "While the latter is often considered as a possible diagnosis, vestibular schwannomas have been only found in 1.5% of patients with asymmetric hearing loss [3].",
+   "vi": "Dù khả năng sau cùng thường được nghĩ đến, u bao sợi thần kinh tiền đình chỉ gặp ở 1,5% người bệnh nghe kém không đối xứng [3]."
+  },
+  {
+   "id": "s21",
+   "en": "Bilateral hearing loss suggests possible (1) degenerative etiology such as aging, noise damage, or ototoxicity or (2) systemic illness such as an autoimmune disease process.",
+   "vi": "Nghe kém hai bên gợi ý (1) nguyên nhân thoái hóa như lão thính, tổn thương do tiếng ồn hay độc tai, hoặc (2) bệnh toàn thân như một quá trình bệnh tự miễn."
+  },
+  {
+   "id": "s22",
+   "en": "Duration—sudden (<3 weeks) or chronic?",
+   "vi": "Thời gian – đột ngột (<3 tuần) hay mạn tính?"
+  },
+  {
+   "id": "s23",
+   "en": "Most hearing loss is chronic, and it is difficult to pinpoint the exact time of onset, but acute onset hearing loss raises concern for sudden sensorineural hearing loss, which must be treated promptly with corticosteroids, either intratympanic, oral, or a combination thereof [4].",
+   "vi": "Phần lớn nghe kém là mạn tính và khó xác định chính xác thời điểm khởi phát, nhưng nghe kém khởi phát cấp tính làm nghĩ đến điếc đột ngột tiếp nhận, cần được điều trị kịp thời bằng corticoid, qua màng nhĩ, đường uống hoặc phối hợp cả hai [4]."
+  },
+  {
+   "id": "s24",
+   "en": "Stability—fluctuating or not?",
+   "vi": "Tính ổn định – có dao động hay không?"
+  },
+  {
+   "id": "s25",
+   "en": "Fluctuating hearing loss commonly occurs with endolymphatic hydrops, perilymph fistula, labyrinthitis, sarcoidosis, tuberculosis, and multiple sclerosis [5].",
+   "vi": "Nghe kém dao động thường gặp trong phù nội dịch, rò ngoại dịch, viêm mê nhĩ, sarcoidosis, lao và xơ cứng rải rác [5]."
+  },
+  {
+   "id": "s26",
+   "en": "Autoimmune causes of hearing loss may have symptoms and characteristics similar to endolymphatic hydrops early in the disease course [5].",
+   "vi": "Nghe kém do nguyên nhân tự miễn có thể có triệu chứng và đặc điểm giống phù nội dịch ở giai đoạn sớm của bệnh [5]."
+  },
+  {
+   "id": "s27",
+   "en": "Associated symptoms (otalgia, tinnitus, vertigo, otorrhea)",
+   "vi": "Triệu chứng kèm theo (đau tai, ù tai, chóng mặt, chảy tai)"
+  },
+  {
+   "id": "s28",
+   "en": "The presence of hearing loss with otalgia or otorrhea could be concerning for infections such as acute or chronic otitis media as well as cholesteatoma [5].",
+   "vi": "Nghe kém kèm đau tai hoặc chảy tai có thể gợi ý nhiễm trùng như viêm tai giữa cấp hay mạn, cũng như cholesteatoma [5]."
+  },
+  {
+   "id": "s29",
+   "en": "Fluctuating tinnitus, aural fullness, and vertigo with hearing loss can be concerning for endolymphatic hydrops [5].",
+   "vi": "Ù tai dao động, cảm giác đầy tai và chóng mặt kèm nghe kém có thể gợi ý phù nội dịch [5]."
+  },
+  {
+   "id": "s30",
+   "en": "Past history of hearing problems, ear infections, head trauma, tympanostomy tubes, otologic surgery • Family history of hearing loss – Approximately 60% of patients with otosclerosis will report family history of hearing loss [6].",
+   "vi": "Tiền sử các vấn đề về sức nghe, viêm tai, chấn thương đầu, đặt ống thông khí, phẫu thuật tai • Tiền sử gia đình nghe kém – Khoảng 60% người bệnh xốp xơ tai có tiền sử gia đình nghe kém [6]."
+  },
+  {
+   "id": "s31",
+   "en": "Hereditary and familial hearing problems should prompt additional questions for syndromic conditions.",
+   "vi": "Các vấn đề về sức nghe mang tính di truyền và gia đình cần được hỏi thêm về các tình trạng hội chứng."
+  },
+  {
+   "id": "s32",
+   "en": "Noise exposure (firearms, occupational, recreational, etc.)",
+   "vi": "Tiếp xúc tiếng ồn (súng đạn, nghề nghiệp, giải trí, v.v.)"
+  },
+  {
+   "id": "s33",
+   "en": "Ototoxic medications – Loop diuretics, aminoglycoside antibiotics, salicylates, chemotherapeutic agents (Table 11.2) [7–11].",
+   "vi": "Thuốc độc tai – Lợi tiểu quai, kháng sinh aminoglycosid, salicylat, hóa chất điều trị ung thư (Bảng 11.2) [7–11]."
+  },
+  {
+   "id": "s34",
+   "en": "<b>Table 11.2</b> Agents and medications that can cause vestibular and auditory ototoxicity Antibiotics Aminoglycoside antibiotics Primarily cochleotoxic Neomycin Kanamycin Tobramycin Dihydrostreptomycin Amikacin Primarily vestibulotoxic Gentamicin Streptomycin Other Erythromycin Vancomycin Antineoplastic agents Cisplatin Carboplatin Nitrogen mustard Vincristine Vinblastine Diuretics Furosemide Ethacrynic acid Bumetanide Anti-inflammatory agents Salicylates Quinine Chloroquine Chelating agents Deferoxamine Chemicals",
+   "vi": "<b>Bảng 11.2</b> Các tác nhân và thuốc có thể gây độc tai trên tiền đình và thính giác Kháng sinh Kháng sinh aminoglycosid Chủ yếu độc với ốc tai Neomycin Kanamycin Tobramycin Dihydrostreptomycin Amikacin Chủ yếu độc với tiền đình Gentamicin Streptomycin Khác Erythromycin Vancomycin Thuốc chống ung thư Cisplatin Carboplatin Nitrogen mustard Vincristin Vinblastin Thuốc lợi tiểu Furosemid Acid ethacrynic Bumetanid Thuốc chống viêm Salicylat Quinin Chloroquin Thuốc tạo chelat Deferoxamin Hóa chất"
+  },
+  {
+   "id": "s35",
+   "en": "Dizziness",
+   "vi": "Chóng mặt"
+  },
+  {
+   "id": "s36",
+   "en": "History is especially important in the diagnosis of the dizzy patient.",
+   "vi": "Hỏi bệnh đặc biệt quan trọng trong chẩn đoán người bệnh chóng mặt."
+  },
+  {
+   "id": "s37",
+   "en": "Approximately 61.4% of patients with dizziness were correctly diagnosed by history alone [12].",
+   "vi": "Khoảng 61,4% người bệnh chóng mặt được chẩn đoán đúng chỉ bằng hỏi bệnh [12]."
+  },
+  {
+   "id": "s38",
+   "en": "When approaching the chief complaint of dizziness, the clinician should ask pertinent questions including but not limited to:",
+   "vi": "Khi tiếp cận lý do đến khám là chóng mặt, bác sĩ lâm sàng nên hỏi những câu hỏi liên quan, gồm nhưng không giới hạn ở:"
+  },
+  {
+   "id": "s39",
+   "en": "Character (lightheadedness, drop attacks, disequilibrium, room-spinning vertigo, syncope)",
+   "vi": "Tính chất (choáng váng, ngã đột ngột, mất thăng bằng, chóng mặt xoay tròn, ngất)"
+  },
+  {
+   "id": "s40",
+   "en": "Vertigo is the sensation that either the patient is moving, either linearly or rotating while stationary, or the sensation that the room or objects are moving [13].",
+   "vi": "Chóng mặt (vertigo) là cảm giác người bệnh đang chuyển động, theo đường thẳng hoặc xoay tròn trong khi vẫn đứng yên, hoặc cảm giác căn phòng hay đồ vật đang chuyển động [13]."
+  },
+  {
+   "id": "s41",
+   "en": "Vertigo is more concerning for vestibular dysfunction, either centrally or peripherally [13].",
+   "vi": "Chóng mặt gợi ý nhiều hơn tới rối loạn chức năng tiền đình, trung ương hoặc ngoại biên [13]."
+  },
+  {
+   "id": "s42",
+   "en": "Generalized imbalance is more concerning for a central neurologic cause.",
+   "vi": "Mất thăng bằng toàn thể gợi ý nhiều hơn tới nguyên nhân thần kinh trung ương."
+  },
+  {
+   "id": "s43",
+   "en": "One example is mal de debarquement, which typically occurs in patients after boat or air travel and is characterized by a back and forth rocking sensation [14].",
+   "vi": "Một ví dụ là hội chứng say đất (mal de débarquement), thường xảy ra sau khi đi tàu thuyền hay máy bay, đặc trưng bởi cảm giác bồng bềnh lắc lư tới lui [14]."
+  },
+  {
+   "id": "s44",
+   "en": "Hearing loss – Presence of hearing loss with vertigo is concerning for endolymphatic hydrops or labyrinthitis [12].",
+   "vi": "Nghe kém – Chóng mặt kèm nghe kém gợi ý phù nội dịch hoặc viêm mê nhĩ [12]."
+  },
+  {
+   "id": "s45",
+   "en": "Absence of hearing loss is concerning for vestibular neuritis, vestibular migraine, or benign positional paroxysmal vertigo [12].",
+   "vi": "Không có nghe kém gợi ý viêm thần kinh tiền đình, migraine tiền đình hoặc chóng mặt tư thế kịch phát lành tính [12]."
+  },
+  {
+   "id": "s46",
+   "en": "Episodic or constant vertigo – Episodic vertigo is more concerning for endolymphatic hydrops or benign positional paroxysmal vertigo [12].",
+   "vi": "Chóng mặt từng cơn hay liên tục – Chóng mặt từng cơn gợi ý nhiều hơn tới phù nội dịch hoặc chóng mặt tư thế kịch phát lành tính [12]."
+  },
+  {
+   "id": "s47",
+   "en": "Constant vertigo is suggestive of labyrinthitis or vestibular neuritis [12].",
+   "vi": "Chóng mặt liên tục gợi ý viêm mê nhĩ hoặc viêm thần kinh tiền đình [12]."
+  },
+  {
+   "id": "s48",
+   "en": "The combination of this question and the presence or absence of hearing loss correctly diagnosed 61.4% of patients [12].",
+   "vi": "Kết hợp câu hỏi này với việc có hay không nghe kém giúp chẩn đoán đúng 61,4% người bệnh [12]."
+  },
+  {
+   "id": "s49",
+   "en": "Time course (lasting seconds, minutes, or hours)",
+   "vi": "Diễn tiến thời gian (kéo dài vài giây, vài phút hay vài giờ)"
+  },
+  {
+   "id": "s50",
+   "en": "Labyrinthitis and vestibular neuritis have a sudden onset with constant vertigo for a few days with gradually improving disequilibrium for days to weeks after the initial event [15].",
+   "vi": "Viêm mê nhĩ và viêm thần kinh tiền đình khởi phát đột ngột với chóng mặt liên tục trong vài ngày, sau đó mất thăng bằng cải thiện dần trong nhiều ngày đến nhiều tuần sau đợt đầu [15]."
+  },
+  {
+   "id": "s51",
+   "en": "Benign paroxysmal positional vertigo has frequent episodes of vertigo which last less than a minute [15].",
+   "vi": "Chóng mặt tư thế kịch phát lành tính có các cơn chóng mặt thường xuyên, mỗi cơn kéo dài dưới một phút [15]."
+  },
+  {
+   "id": "s52",
+   "en": "Endolymphatic hydrops is characterized by more infrequent attacks that last hours but typically less than 24 h [15].",
+   "vi": "Phù nội dịch đặc trưng bởi các cơn thưa hơn, kéo dài hàng giờ nhưng thường dưới 24 giờ [15]."
+  },
+  {
+   "id": "s53",
+   "en": "Vestibular migraine has a similar time course to endolymphatic hydrops—tends to last hours, but unlike endolymphatic hydrops, vestibular migraine can last more than 24 h and is usually not associated with hearing loss [15].",
+   "vi": "Migraine tiền đình có diễn tiến thời gian tương tự phù nội dịch – thường kéo dài hàng giờ, nhưng khác phù nội dịch ở chỗ có thể kéo dài trên 24 giờ và thường không kèm nghe kém [15]."
+  },
+  {
+   "id": "s54",
+   "en": "Persistent postural perceptual dizziness, mal de debarquement, uncompensated peripheral vestibulopathy, and presbystasis are all chronic vestibular conditions which can last from days to years [15].",
+   "vi": "Chóng mặt tri giác tư thế dai dẳng, hội chứng say đất, bệnh lý tiền đình ngoại biên chưa bù trừ và mất thăng bằng tuổi già đều là các tình trạng tiền đình mạn tính, có thể kéo dài từ vài ngày đến nhiều năm [15]."
+  },
+  {
+   "id": "s55",
+   "en": "Associated symptoms (tinnitus, aural fullness, pulsatile tinnitus, headache, visual changes, nausea/vomiting)",
+   "vi": "Triệu chứng kèm theo (ù tai, đầy tai, ù tai theo nhịp mạch, đau đầu, thay đổi thị giác, buồn nôn/nôn)"
+  },
+  {
+   "id": "s56",
+   "en": "Endolymphatic hydrops presents with roaring tinnitus, aural fullness, hearing loss, and severe vertiginous attacks [5].",
+   "vi": "Phù nội dịch biểu hiện bằng ù tai tiếng gầm, cảm giác đầy tai, nghe kém và các cơn chóng mặt dữ dội [5]."
+  },
+  {
+   "id": "s57",
+   "en": "Vestibular migraine typically occurs with other migraine symptoms, including visual auras, photophobia, phonophobia, and headache [16].",
+   "vi": "Migraine tiền đình thường xảy ra cùng các triệu chứng migraine khác, gồm tiền triệu thị giác, sợ ánh sáng, sợ tiếng động và đau đầu [16]."
+  },
+  {
+   "id": "s58",
+   "en": "Presence of dysarthria, numbness of the face, hemiparesis, headache, diplopia, visual field defects, blindness, dysphagia, and ataxia raise concern for vertebrobasilar insufficiency, which causes vertigo lasting minutes that may be elicited by head turning [15].",
+   "vi": "Có nói khó, tê mặt, liệt nửa người, đau đầu, song thị, khuyết thị trường, mù, nuốt khó và thất điều làm nghĩ đến thiểu năng tuần hoàn sống – nền, gây chóng mặt kéo dài vài phút và có thể khởi phát khi quay đầu [15]."
+  },
+  {
+   "id": "s59",
+   "en": "Exacerbating factors (positional, noise induced)",
+   "vi": "Yếu tố làm nặng (tư thế, do tiếng ồn)"
+  },
+  {
+   "id": "s60",
+   "en": "Dizziness triggered by standing or leaning forward and characterized by lightheadedness or the sensation that one is about to lose consciousness is concerning for presyncope [13].",
+   "vi": "Chóng mặt khởi phát khi đứng dậy hay cúi người ra trước, biểu hiện bằng choáng váng hay cảm giác sắp mất ý thức, gợi ý tiền ngất [13]."
+  },
+  {
+   "id": "s61",
+   "en": "Presyncope may be related to neural factors as in the case of vasovagal syncope or may be related to cardiovascular system, but usually, presyncope is not otologic in origin [13].",
+   "vi": "Tiền ngất có thể liên quan đến yếu tố thần kinh như trong ngất do phản xạ phế vị, hoặc liên quan đến hệ tim mạch, nhưng thường không có nguồn gốc từ tai [13]."
+  },
+  {
+   "id": "s62",
+   "en": "Vertigo triggered by turning the head to the side or looking up is concerning for benign paroxysmal vertigo [15].",
+   "vi": "Chóng mặt khởi phát khi quay đầu sang bên hoặc ngước lên gợi ý chóng mặt tư thế lành tính [15]."
+  },
+  {
+   "id": "s63",
+   "en": "Noise or pressure-induced vertigo is concerning for superior semicircular canal dehiscence or perilymph fistula, though it can also be associated with endolymphatic hydrops and congenital or acquired syphilis [5].",
+   "vi": "Chóng mặt do tiếng ồn hay do áp lực gợi ý hở ống bán khuyên trên hoặc rò ngoại dịch, dù cũng có thể gặp trong phù nội dịch và giang mai bẩm sinh hay mắc phải [5]."
+  },
+  {
+   "id": "s64",
+   "en": "History of trauma to the head and neck – Head trauma may predispose patients for perilymph fistula, benign positional paroxysmal vertigo, labyrinthine concussion, temporal bone fractures involving otic capsule, or endolymphatic hydrops [15].",
+   "vi": "Tiền sử chấn thương vùng đầu và cổ – Chấn thương đầu có thể tạo điều kiện cho rò ngoại dịch, chóng mặt tư thế kịch phát lành tính, chấn động mê nhĩ, vỡ xương thái dương có tổn thương bao tai, hoặc phù nội dịch [15]."
+  },
+  {
+   "id": "s65",
+   "en": "Trauma can also cause cervical vertigo, which results from strain of the cervical muscles and is characterized by constant disequilibrium and restricted neck movement [15].",
+   "vi": "Chấn thương cũng có thể gây chóng mặt do cổ, hậu quả của căng cơ vùng cổ, đặc trưng bởi mất thăng bằng liên tục và hạn chế vận động cổ [15]."
+  },
+  {
+   "id": "s66",
+   "en": "Palpation of the cervical muscles can occasionally replicate this sensation in cervical vertigo [15].",
+   "vi": "Sờ nắn các cơ vùng cổ đôi khi tái tạo được cảm giác này trong chóng mặt do cổ [15]."
+  },
+  {
+   "id": "s67",
+   "en": "History of chronic ear infections or cholesteatoma – Patients with cholesteatoma or chronic ear infection may develop labyrinthine fistulas.",
+   "vi": "Tiền sử viêm tai mạn tính hay cholesteatoma – Người bệnh có cholesteatoma hay viêm tai mạn có thể xuất hiện rò mê nhĩ."
+  },
+  {
+   "id": "s68",
+   "en": "In a recent retrospective review, 6% of patients who underwent tympanoplasty for cholesteatoma had a lateral semicircular canal fistula [17].",
+   "vi": "Trong một nghiên cứu hồi cứu gần đây, 6% người bệnh được chỉnh hình tai giữa vì cholesteatoma có rò ống bán khuyên ngoài [17]."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "chief-complaint",
+   "term": "chief complaint",
+   "pos": "noun phrase",
+   "ipa": "/tʃiːf kəmˈpleɪnt/",
+   "meaning_vi": "lý do đến khám",
+   "category": "academic",
+   "level": 1,
+   "definition_vi": "Triệu chứng chính khiến người bệnh đi khám.",
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "chief complaint",
+     "vi_surface": "lý do đến khám"
+    },
+    {
+     "sentence_id": "s7",
+     "surface": "chief complaint",
+     "vi_surface": "lý do đến khám"
+    },
+    {
+     "sentence_id": "s11",
+     "surface": "chief complaints",
+     "vi_surface": "lý do đến khám"
+    }
+   ]
+  },
+  {
+   "id": "dizziness",
+   "term": "dizziness",
+   "pos": "noun",
+   "ipa": "/ˈdɪzinəs/",
+   "meaning_vi": "chóng mặt",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Cảm giác mất thăng bằng hoặc choáng váng.",
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "dizziness",
+     "vi_surface": "chóng mặt"
+    },
+    {
+     "sentence_id": "s35",
+     "surface": "Dizziness",
+     "vi_surface": "Chóng mặt"
+    },
+    {
+     "sentence_id": "s37",
+     "surface": "dizziness",
+     "vi_surface": "chóng mặt"
+    }
+   ]
+  },
+  {
+   "id": "tinnitus",
+   "term": "tinnitus",
+   "pos": "noun",
+   "ipa": "/ˈtɪnɪtəs/",
+   "meaning_vi": "ù tai",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Nghe tiếng kêu trong tai khi không có nguồn âm bên ngoài.",
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "tinnitus",
+     "vi_surface": "ù tai"
+    },
+    {
+     "sentence_id": "s27",
+     "surface": "tinnitus",
+     "vi_surface": "ù tai"
+    },
+    {
+     "sentence_id": "s29",
+     "surface": "tinnitus",
+     "vi_surface": "Ù tai"
+    }
+   ]
+  },
+  {
+   "id": "otalgia",
+   "term": "otalgia",
+   "pos": "noun",
+   "ipa": "/oʊˈtældʒiə/",
+   "meaning_vi": "đau tai",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Cảm giác đau ở tai.",
+   "morphology": [
+    {
+     "part": "ot-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-algia",
+     "type": "suffix",
+     "meaning_vi": "đau"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "otalgia",
+     "vi_surface": "đau tai"
+    },
+    {
+     "sentence_id": "s27",
+     "surface": "otalgia",
+     "vi_surface": "đau tai"
+    },
+    {
+     "sentence_id": "s28",
+     "surface": "otalgia",
+     "vi_surface": "đau tai"
+    }
+   ]
+  },
+  {
+   "id": "congenital",
+   "term": "congenital",
+   "pos": "adjective",
+   "ipa": "/kənˈdʒɛnɪtəl/",
+   "meaning_vi": "bẩm sinh",
+   "category": "academic",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "con-",
+     "type": "prefix",
+     "meaning_vi": "cùng"
+    },
+    {
+     "part": "genit-",
+     "type": "root",
+     "meaning_vi": "sinh ra"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s10",
+     "surface": "congenital",
+     "vi_surface": "bẩm sinh"
+    },
+    {
+     "sentence_id": "s63",
+     "surface": "congenital",
+     "vi_surface": "bẩm sinh"
+    }
+   ]
+  },
+  {
+   "id": "dysplasia",
+   "term": "dysplasia",
+   "pos": "noun",
+   "ipa": "/dɪsˈpleɪʒə/",
+   "meaning_vi": "loạn sản",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "dys-",
+     "type": "prefix",
+     "meaning_vi": "bất thường"
+    },
+    {
+     "part": "-plasia",
+     "type": "suffix",
+     "meaning_vi": "sự tạo thành"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s10",
+     "surface": "dysplasia",
+     "vi_surface": "Loạn sản"
+    }
+   ]
+  },
+  {
+   "id": "retrocochlear",
+   "term": "retrocochlear",
+   "pos": "adjective",
+   "ipa": "/ˌrɛtroʊˈkɒkliər/",
+   "meaning_vi": "sau ốc tai",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Thuộc dây VIII hoặc đường thính giác trung ương.",
+   "morphology": [
+    {
+     "part": "retro-",
+     "type": "prefix",
+     "meaning_vi": "sau"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s19",
+     "surface": "retrocochlear",
+     "vi_surface": "sau ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "vestibular-schwannoma",
+   "term": "vestibular schwannoma",
+   "pos": "noun phrase",
+   "ipa": "/vɛˈstɪbjələr ʃwɑːˈnoʊmə/",
+   "meaning_vi": "u bao sợi thần kinh tiền đình",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "schwann",
+     "type": "root",
+     "meaning_vi": "tế bào Schwann"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s20",
+     "surface": "vestibular schwannomas",
+     "vi_surface": "u bao sợi thần kinh tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "ototoxicity",
+   "term": "ototoxicity",
+   "pos": "noun",
+   "ipa": "/ˌoʊtoʊtɒkˈsɪsɪti/",
+   "meaning_vi": "độc tính trên tai",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Tổn thương tai trong do thuốc hoặc hóa chất.",
+   "morphology": [
+    {
+     "part": "oto-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "toxic-",
+     "type": "root",
+     "meaning_vi": "độc"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s21",
+     "surface": "ototoxicity"
+    },
+    {
+     "sentence_id": "s34",
+     "surface": "ototoxicity"
+    }
+   ]
+  },
+  {
+   "id": "corticosteroid",
+   "term": "corticosteroid",
+   "pos": "noun",
+   "ipa": "/ˌkɔːrtɪkoʊˈstɪərɔɪd/",
+   "meaning_vi": "corticosteroid",
+   "category": "drug",
+   "level": 1,
+   "definition_vi": "Nhóm thuốc kháng viêm, hay tiêm vào hòm nhĩ trong điếc đột ngột.",
+   "occurrences": [
+    {
+     "sentence_id": "s23",
+     "surface": "corticosteroids"
+    }
+   ]
+  },
+  {
+   "id": "sudden-sensorineural-hearing-loss",
+   "term": "sudden sensorineural hearing loss",
+   "pos": "noun phrase",
+   "ipa": "/ˈsʌdən ˌsɛnsəriˈnjʊərəl ˈhɪərɪŋ lɒs/",
+   "meaning_vi": "điếc đột ngột tiếp nhận",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Nghe kém tiếp nhận ≥30 dB ở 3 tần số liên tiếp trong ≤72 giờ.",
+   "abbreviation": "SSNHL",
+   "occurrences": [
+    {
+     "sentence_id": "s23",
+     "surface": "sudden sensorineural hearing loss",
+     "vi_surface": "điếc đột ngột tiếp nhận"
+    }
+   ]
+  },
+  {
+   "id": "intratympanic",
+   "term": "intratympanic",
+   "pos": "adjective",
+   "ipa": "/ˌɪntrətɪmˈpænɪk/",
+   "meaning_vi": "tiêm qua màng nhĩ",
+   "category": "procedure",
+   "level": 2,
+   "definition_vi": "Đưa thuốc vào hòm nhĩ qua màng nhĩ.",
+   "morphology": [
+    {
+     "part": "intra-",
+     "type": "prefix",
+     "meaning_vi": "trong"
+    },
+    {
+     "part": "tympan-",
+     "type": "root",
+     "meaning_vi": "nhĩ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s23",
+     "surface": "intratympanic"
+    }
+   ]
+  },
+  {
+   "id": "endolymphatic-hydrops",
+   "term": "endolymphatic hydrops",
+   "pos": "noun phrase",
+   "ipa": "/ˌɛndoʊlɪmˈfætɪk ˈhaɪdrɒps/",
+   "meaning_vi": "phù nội dịch",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Ứ nội dịch trong mê nhĩ màng, cơ chế của bệnh Ménière.",
+   "morphology": [
+    {
+     "part": "hydr-",
+     "type": "root",
+     "meaning_vi": "nước"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s25",
+     "surface": "endolymphatic hydrops",
+     "vi_surface": "phù nội dịch"
+    },
+    {
+     "sentence_id": "s26",
+     "surface": "endolymphatic hydrops",
+     "vi_surface": "phù nội dịch"
+    },
+    {
+     "sentence_id": "s29",
+     "surface": "endolymphatic hydrops",
+     "vi_surface": "phù nội dịch"
+    }
+   ]
+  },
+  {
+   "id": "fistula",
+   "term": "fistula",
+   "pos": "noun",
+   "ipa": "/ˈfɪstʃələ/",
+   "meaning_vi": "lỗ rò",
+   "category": "sign",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s25",
+     "surface": "fistula"
+    },
+    {
+     "sentence_id": "s63",
+     "surface": "fistula"
+    },
+    {
+     "sentence_id": "s64",
+     "surface": "fistula"
+    }
+   ]
+  },
+  {
+   "id": "perilymph",
+   "term": "perilymph",
+   "pos": "noun",
+   "ipa": "/ˈpɛrɪlɪmf/",
+   "meaning_vi": "ngoại dịch",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Dịch giàu natri bao quanh mê nhĩ màng.",
+   "morphology": [
+    {
+     "part": "peri-",
+     "type": "prefix",
+     "meaning_vi": "quanh"
+    },
+    {
+     "part": "lymph",
+     "type": "root",
+     "meaning_vi": "dịch"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s25",
+     "surface": "perilymph",
+     "vi_surface": "ngoại dịch"
+    },
+    {
+     "sentence_id": "s63",
+     "surface": "perilymph",
+     "vi_surface": "ngoại dịch"
+    },
+    {
+     "sentence_id": "s64",
+     "surface": "perilymph",
+     "vi_surface": "ngoại dịch"
+    }
+   ]
+  },
+  {
+   "id": "vertigo",
+   "term": "vertigo",
+   "pos": "noun",
+   "ipa": "/ˈvɜːrtɪɡoʊ/",
+   "meaning_vi": "chóng mặt",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "vertigo",
+     "vi_surface": "chóng mặt"
+    },
+    {
+     "sentence_id": "s29",
+     "surface": "vertigo",
+     "vi_surface": "chóng mặt"
+    },
+    {
+     "sentence_id": "s39",
+     "surface": "vertigo",
+     "vi_surface": "chóng mặt"
+    }
+   ]
+  },
+  {
+   "id": "otorrhea",
+   "term": "otorrhea",
+   "pos": "noun",
+   "ipa": "/ˌoʊtəˈriːə/",
+   "meaning_vi": "chảy mủ tai",
+   "category": "symptom",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "ot(o)-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-rrhea",
+     "type": "suffix",
+     "meaning_vi": "chảy"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "otorrhea"
+    },
+    {
+     "sentence_id": "s28",
+     "surface": "otorrhea"
+    }
+   ]
+  },
+  {
+   "id": "cholesteatoma",
+   "term": "cholesteatoma",
+   "pos": "noun",
+   "ipa": "/koʊˌlɛstiəˈtoʊmə/",
+   "meaning_vi": "cholesteatoma",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Khối biểu mô sừng hóa phát triển trong tai giữa, phá hủy xương.",
+   "morphology": [
+    {
+     "part": "chole-",
+     "type": "root",
+     "meaning_vi": "mật"
+    },
+    {
+     "part": "steat-",
+     "type": "root",
+     "meaning_vi": "mỡ"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "cholesteatoma",
+     "vi_surface": "cholesteatoma"
+    },
+    {
+     "sentence_id": "s67",
+     "surface": "cholesteatoma",
+     "vi_surface": "cholesteatoma"
+    },
+    {
+     "sentence_id": "s68",
+     "surface": "cholesteatoma",
+     "vi_surface": "cholesteatoma"
+    }
+   ]
+  },
+  {
+   "id": "chronic-otitis-media",
+   "term": "chronic otitis media",
+   "pos": "noun phrase",
+   "ipa": "/ˈkrɑːnɪk oʊˈtaɪtɪs ˈmiːdiə/",
+   "meaning_vi": "viêm tai giữa mạn tính",
+   "category": "disease",
+   "level": 1,
+   "abbreviation": "COM",
+   "morphology": [
+    {
+     "part": "ot-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-itis",
+     "type": "suffix",
+     "meaning_vi": "viêm"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "chronic otitis media"
+    }
+   ]
+  },
+  {
+   "id": "aural-fullness",
+   "term": "aural fullness",
+   "pos": "noun phrase",
+   "ipa": "/ˈɔːrəl ˈfʊlnəs/",
+   "meaning_vi": "đầy tai",
+   "category": "symptom",
+   "level": 2,
+   "definition_vi": "Cảm giác tai bị bít, căng.",
+   "occurrences": [
+    {
+     "sentence_id": "s29",
+     "surface": "aural fullness",
+     "vi_surface": "đầy tai"
+    },
+    {
+     "sentence_id": "s55",
+     "surface": "aural fullness",
+     "vi_surface": "đầy tai"
+    },
+    {
+     "sentence_id": "s56",
+     "surface": "aural fullness",
+     "vi_surface": "đầy tai"
+    }
+   ]
+  },
+  {
+   "id": "otosclerosis",
+   "term": "otosclerosis",
+   "pos": "noun",
+   "ipa": "/ˌoʊtoʊskləˈroʊsɪs/",
+   "meaning_vi": "xốp xơ tai",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Bệnh loạn sản xương bao tai, thường gây cố định xương bàn đạp.",
+   "morphology": [
+    {
+     "part": "ot(o)-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "scler-",
+     "type": "root",
+     "meaning_vi": "cứng"
+    },
+    {
+     "part": "-osis",
+     "type": "suffix",
+     "meaning_vi": "tình trạng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s30",
+     "surface": "otosclerosis",
+     "vi_surface": "xốp xơ tai"
+    }
+   ]
+  },
+  {
+   "id": "syndromic",
+   "term": "syndromic",
+   "pos": "adjective",
+   "ipa": "/sɪnˈdroʊmɪk/",
+   "meaning_vi": "hội chứng",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Nghe kém kèm bất thường ở cơ quan khác.",
+   "occurrences": [
+    {
+     "sentence_id": "s31",
+     "surface": "syndromic",
+     "vi_surface": "hội chứng"
+    }
+   ]
+  },
+  {
+   "id": "gentamicin",
+   "term": "gentamicin",
+   "pos": "noun",
+   "ipa": "/ˌdʒɛntəˈmaɪsɪn/",
+   "meaning_vi": "gentamicin",
+   "category": "drug",
+   "level": 2,
+   "definition_vi": "Kháng sinh nhóm aminoglycosid; tiêm hòm nhĩ để phá tiền đình trong bệnh Ménière.",
+   "occurrences": [
+    {
+     "sentence_id": "s34",
+     "surface": "Gentamicin",
+     "vi_surface": "Gentamicin"
+    }
+   ]
+  },
+  {
+   "id": "imbalance",
+   "term": "imbalance",
+   "pos": "noun",
+   "ipa": "/ɪmˈbæləns/",
+   "meaning_vi": "mất thăng bằng",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Khó giữ tư thế, dễ ngã.",
+   "morphology": [
+    {
+     "part": "im-",
+     "type": "prefix",
+     "meaning_vi": "không"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s42",
+     "surface": "imbalance",
+     "vi_surface": "Mất thăng bằng"
+    }
+   ]
+  },
+  {
+   "id": "benign-paroxysmal-positional-vertigo",
+   "term": "benign paroxysmal positional vertigo",
+   "pos": "noun phrase",
+   "ipa": "/bɪˈnaɪn ˌpærəkˈsɪzməl pəˈzɪʃənəl ˈvɜːrtɪɡoʊ/",
+   "meaning_vi": "chóng mặt tư thế kịch phát lành tính",
+   "category": "disease",
+   "level": 1,
+   "definition_vi": "Chóng mặt ngắn khi đổi tư thế đầu do sỏi tai lạc chỗ.",
+   "abbreviation": "BPPV",
+   "occurrences": [
+    {
+     "sentence_id": "s51",
+     "surface": "Benign paroxysmal positional vertigo",
+     "vi_surface": "Chóng mặt tư thế kịch phát lành tính"
+    }
+   ]
+  },
+  {
+   "id": "pulsatile-tinnitus",
+   "term": "pulsatile tinnitus",
+   "pos": "noun phrase",
+   "ipa": "/ˈpʌlsətaɪl ˈtɪnɪtəs/",
+   "meaning_vi": "ù tai theo nhịp mạch",
+   "category": "symptom",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s55",
+     "surface": "pulsatile tinnitus",
+     "vi_surface": "ù tai theo nhịp mạch"
+    }
+   ]
+  },
+  {
+   "id": "superior-semicircular-canal-dehiscence",
+   "term": "superior semicircular canal dehiscence",
+   "pos": "noun phrase",
+   "ipa": "/suːˈpɪəriər ˌsɛmiˈsɜːrkjʊlər kəˈnæl dɪˈhɪsəns/",
+   "meaning_vi": "hở ống bán khuyên trên",
+   "category": "disease",
+   "level": 3,
+   "definition_vi": "Mất lớp xương phủ ống bán khuyên trên, tạo cửa sổ thứ ba.",
+   "abbreviation": "SSCD",
+   "occurrences": [
+    {
+     "sentence_id": "s63",
+     "surface": "superior semicircular canal dehiscence",
+     "vi_surface": "hở ống bán khuyên trên"
+    }
+   ]
+  },
+  {
+   "id": "temporal-bone",
+   "term": "temporal bone",
+   "pos": "noun phrase",
+   "ipa": "/ˈtɛmpərəl boʊn/",
+   "meaning_vi": "xương thái dương",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Xương ở hai bên nền sọ, chứa tai giữa và tai trong.",
+   "morphology": [
+    {
+     "part": "tempor-",
+     "type": "root",
+     "meaning_vi": "thái dương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s64",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    }
+   ]
+  },
+  {
+   "id": "otic-capsule",
+   "term": "otic capsule",
+   "pos": "noun phrase",
+   "ipa": "/ˈoʊtɪk ˈkæpsəl/",
+   "meaning_vi": "bao tai",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "ot-",
+     "type": "root",
+     "meaning_vi": "tai"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s64",
+     "surface": "otic capsule",
+     "vi_surface": "bao tai"
+    }
+   ]
+  },
+  {
+   "id": "semicircular-canal",
+   "term": "semicircular canal",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛmiˈsɜːrkjələr kəˈnæl/",
+   "meaning_vi": "ống bán khuyên",
+   "category": "anatomy",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "semi-",
+     "type": "prefix",
+     "meaning_vi": "nửa"
+    },
+    {
+     "part": "circul-",
+     "type": "root",
+     "meaning_vi": "vòng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s68",
+     "surface": "semicircular canal",
+     "vi_surface": "ống bán khuyên"
+    }
+   ]
+  },
+  {
+   "id": "tympanoplasty",
+   "term": "tympanoplasty",
+   "pos": "noun",
+   "ipa": "/ˈtɪmpənoʊˌplæsti/",
+   "meaning_vi": "chỉnh hình tai giữa",
+   "category": "procedure",
+   "level": 2,
+   "definition_vi": "Phẫu thuật tái tạo màng nhĩ và hệ truyền âm tai giữa.",
+   "morphology": [
+    {
+     "part": "tympan(o)-",
+     "type": "root",
+     "meaning_vi": "màng nhĩ, hòm nhĩ"
+    },
+    {
+     "part": "-plasty",
+     "type": "suffix",
+     "meaning_vi": "tạo hình"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s68",
+     "surface": "tympanoplasty",
+     "vi_surface": "chỉnh hình tai giữa"
+    }
+   ]
+  }
+ ]
+}

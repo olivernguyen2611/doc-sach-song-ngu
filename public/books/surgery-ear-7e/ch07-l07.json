@@ -458,32 +458,6 @@
  ],
  "vocab": [
   {
-   "id": "vertigo",
-   "term": "vertigo",
-   "pos": "noun",
-   "ipa": "/ˈvɜːrtɪɡoʊ/",
-   "meaning_vi": "chóng mặt",
-   "category": "symptom",
-   "level": 1,
-   "occurrences": [
-    {
-     "sentence_id": "s4",
-     "surface": "vertigo",
-     "vi_surface": "chóng mặt"
-    },
-    {
-     "sentence_id": "s6",
-     "surface": "vertigo",
-     "vi_surface": "chóng mặt"
-    },
-    {
-     "sentence_id": "s9",
-     "surface": "vertigo",
-     "vi_surface": "chóng mặt"
-    }
-   ]
-  },
-  {
    "id": "dizziness",
    "term": "dizziness",
    "pos": "noun",
@@ -511,6 +485,55 @@
    ]
   },
   {
+   "id": "benign-paroxysmal-positional-vertigo",
+   "term": "benign paroxysmal positional vertigo",
+   "pos": "noun phrase",
+   "ipa": "/bɪˈnaɪn ˌpærəkˈsɪzməl pəˈzɪʃənəl ˈvɜːrtɪɡoʊ/",
+   "meaning_vi": "chóng mặt tư thế kịch phát lành tính",
+   "category": "disease",
+   "level": 1,
+   "definition_vi": "Chóng mặt ngắn khi đổi tư thế đầu do sỏi tai lạc chỗ.",
+   "abbreviation": "BPPV",
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "benign paroxysmal positional vertigo",
+     "vi_surface": "chóng mặt tư thế kịch phát lành tính"
+    },
+    {
+     "sentence_id": "s29",
+     "surface": "benign paroxysmal positional vertigo",
+     "vi_surface": "chóng mặt tư thế kịch phát lành tính"
+    }
+   ]
+  },
+  {
+   "id": "vertigo",
+   "term": "vertigo",
+   "pos": "noun",
+   "ipa": "/ˈvɜːrtɪɡoʊ/",
+   "meaning_vi": "chóng mặt",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "vertigo",
+     "vi_surface": "chóng mặt"
+    },
+    {
+     "sentence_id": "s9",
+     "surface": "vertigo",
+     "vi_surface": "chóng mặt"
+    },
+    {
+     "sentence_id": "s18",
+     "surface": "Vertigo",
+     "vi_surface": "Chóng mặt"
+    }
+   ]
+  },
+  {
    "id": "semicircular-canal",
    "term": "semicircular canal",
    "pos": "noun phrase",
@@ -534,11 +557,6 @@
     {
      "sentence_id": "s20",
      "surface": "semicircular canals",
-     "vi_surface": "ống bán khuyên"
-    },
-    {
-     "sentence_id": "s40",
-     "surface": "semicircular canal",
      "vi_surface": "ống bán khuyên"
     },
     {
@@ -698,17 +716,20 @@
    ]
   },
   {
-   "id": "dehiscence",
-   "term": "dehiscence",
-   "pos": "noun",
-   "ipa": "/dɪˈhɪsəns/",
-   "meaning_vi": "hở (vỏ xương)",
-   "category": "sign",
-   "level": 2,
+   "id": "superior-semicircular-canal-dehiscence",
+   "term": "superior semicircular canal dehiscence",
+   "pos": "noun phrase",
+   "ipa": "/suːˈpɪəriər ˌsɛmiˈsɜːrkjʊlər kəˈnæl dɪˈhɪsəns/",
+   "meaning_vi": "hở ống bán khuyên trên",
+   "category": "disease",
+   "level": 3,
+   "definition_vi": "Mất lớp xương phủ ống bán khuyên trên, tạo cửa sổ thứ ba.",
+   "abbreviation": "SSCD",
    "occurrences": [
     {
      "sentence_id": "s40",
-     "surface": "dehiscence"
+     "surface": "superior semicircular canal dehiscence",
+     "vi_surface": "hở ống bán khuyên trên"
     }
    ]
   },
@@ -811,6 +832,23 @@
      "sentence_id": "s51",
      "surface": "tinnitus",
      "vi_surface": "ù tai"
+    }
+   ]
+  },
+  {
+   "id": "aural-fullness",
+   "term": "aural fullness",
+   "pos": "noun phrase",
+   "ipa": "/ˈɔːrəl ˈfʊlnəs/",
+   "meaning_vi": "đầy tai",
+   "category": "symptom",
+   "level": 2,
+   "definition_vi": "Cảm giác tai bị bít, căng.",
+   "occurrences": [
+    {
+     "sentence_id": "s51",
+     "surface": "aural fullness",
+     "vi_surface": "đầy tai"
     }
    ]
   },

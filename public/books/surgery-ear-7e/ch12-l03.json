@@ -1,0 +1,1225 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch12",
+ "lesson_id": "ch12-l03",
+ "title_en": "The Audiological Evaluation of Otologic and Neurotologic Disease (Fig. 12.4–12.5)",
+ "title_vi": "Đánh giá thính học trong bệnh lý tai và thần kinh tai (Hình 12.4–12.5)",
+ "specialty": "ent",
+ "source": {
+  "pages": "180-183"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "180"
+  },
+  {
+   "id": "b2",
+   "type": "figure",
+   "image": "images/ch12-l03-fig1.webp",
+   "alt_vi": "Hình 12.4 Hàm hiệu năng – cường độ của các nhóm sức nghe khác nhau: (A) nghe bình thường, (B) nghe kém dẫn truyền, (C) n",
+   "caption_sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s2"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "page_marker",
+   "page": "181"
+  },
+  {
+   "id": "b6",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s5"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s16",
+    "s17",
+    "s18",
+    "s19"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "figure",
+   "image": "images/ch12-l03-fig2.webp",
+   "alt_vi": "Hình 12.5 Nhĩ lượng đồ. (a) Typ A, (b) typ As, (c) typ Ad, (d) typ B, (e) typ C",
+   "caption_sentence_ids": [
+    "s29",
+    "s30"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "page_marker",
+   "page": "182"
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s31"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s39",
+    "s40"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s41"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s42",
+    "s43",
+    "s44",
+    "s45",
+    "s46",
+    "s47",
+    "s48",
+    "s49"
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s50",
+    "s51"
+   ]
+  },
+  {
+   "id": "b18",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s52",
+    "s53",
+    "s54",
+    "s55",
+    "s56",
+    "s57",
+    "s58",
+    "s59",
+    "s60",
+    "s61",
+    "s62",
+    "s63",
+    "s64",
+    "s65",
+    "s66",
+    "s67",
+    "s68",
+    "s69",
+    "s70"
+   ]
+  },
+  {
+   "id": "b19",
+   "type": "page_marker",
+   "page": "183"
+  },
+  {
+   "id": "b20",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s71",
+    "s72",
+    "s73",
+    "s74",
+    "s75"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "<b>Fig. 12.4</b> Performance-intensity functions of various hearing categories: (A) Normal hearing, (B) conductive hearing loss, (C) cochlear hearing loss, and (D) retrocochlear hearing loss",
+   "vi": "<b>Hình 12.4</b> Hàm hiệu năng – cường độ của các nhóm sức nghe khác nhau: (A) nghe bình thường, (B) nghe kém dẫn truyền, (C) nghe kém tại ốc tai và (D) nghe kém sau ốc tai"
+  },
+  {
+   "id": "s2",
+   "en": "Immittance Testing",
+   "vi": "Đo trở kháng"
+  },
+  {
+   "id": "s3",
+   "en": "Acoustic immittance is an important portion of the test battery.",
+   "vi": "Trở kháng âm học là một phần quan trọng của bộ thăm dò."
+  },
+  {
+   "id": "s4",
+   "en": "Generally, if the tympanogram and static immittance are normal, the hearing loss is often due to an SNHL, and acoustic reflexes can help delineate between cochlear and retrocochlear processes [27].",
+   "vi": "Nhìn chung, nếu nhĩ lượng đồ và trở kháng tĩnh bình thường thì nghe kém thường là SNHL, và phản xạ âm có thể giúp phân định giữa quá trình tại ốc tai và sau ốc tai [27]."
+  },
+  {
+   "id": "s5",
+   "en": "Tympanometry",
+   "vi": "Đo nhĩ lượng"
+  },
+  {
+   "id": "s6",
+   "en": "During tympanometry, the ear canal is sealed with a probe that contains ports.",
+   "vi": "Khi đo nhĩ lượng, ống tai được bịt kín bằng một đầu dò có nhiều cổng."
+  },
+  {
+   "id": "s7",
+   "en": "One port contains a speaker that emits a continuous tone, another that contains a microphone to record reflected sound, and a third that controls pressure of the sealed canal.",
+   "vi": "Một cổng chứa loa phát âm liên tục, một cổng chứa micro ghi âm phản hồi, và cổng thứ ba kiểm soát áp lực của ống tai đã bịt kín."
+  },
+  {
+   "id": "s8",
+   "en": "Tympanometry is an objective measure of compliance or admittance (ease of sound energy flow) of the middle ear as a function of air pressure.",
+   "vi": "Đo nhĩ lượng là phép đo khách quan độ thuận (compliance) hay độ dẫn nạp (admittance – mức dễ dàng cho năng lượng âm đi qua) của tai giữa như một hàm của áp lực không khí."
+  },
+  {
+   "id": "s9",
+   "en": "The x-axis is a representation of the canal’s air pressure, whereas the y-axis shows compliance or admittance.",
+   "vi": "Trục x biểu diễn áp lực trong ống tai, còn trục y biểu diễn độ thuận hay độ dẫn nạp."
+  },
+  {
+   "id": "s10",
+   "en": "Results are based on the amount of sound reflected to the probe.",
+   "vi": "Kết quả dựa trên lượng âm phản hồi về đầu dò."
+  },
+  {
+   "id": "s11",
+   "en": "When pressure in the ear canal corresponds with the middle ear pressure, the middle ear is at its most compliant point and thus absorbs most sound.",
+   "vi": "Khi áp lực trong ống tai tương ứng với áp lực tai giữa, tai giữa ở điểm thuận nhất và hấp thu nhiều âm nhất."
+  },
+  {
+   "id": "s12",
+   "en": "The pressure where the most sound is absorbed is known as the tympanometric peak pressure (TPP).",
+   "vi": "Áp lực mà tại đó âm được hấp thu nhiều nhất gọi là áp lực đỉnh nhĩ lượng (tympanometric peak pressure – TPP)."
+  },
+  {
+   "id": "s13",
+   "en": "Increases or decreases in canal pressure relative to the middle ear will cause stiffening leading to more sound being reflected.",
+   "vi": "Tăng hay giảm áp lực ống tai so với tai giữa sẽ làm hệ thống cứng lại, khiến nhiều âm bị phản hồi hơn."
+  },
+  {
+   "id": "s14",
+   "en": "This will be depicted as a decrease in admittance.",
+   "vi": "Điều này thể hiện bằng độ dẫn nạp giảm."
+  },
+  {
+   "id": "s15",
+   "en": "In an ear with a normally pressurized middle ear cavity, the TPP is around atmospheric pressure (0 daPa) with a normal range from 150 to +50 daPa [20].",
+   "vi": "Ở tai có áp lực hòm nhĩ bình thường, TPP vào khoảng áp suất khí quyển (0 daPa), với khoảng bình thường từ −150 đến +50 daPa [20]."
+  },
+  {
+   "id": "s16",
+   "en": "Classification of tympanograms can be qualitative based on shape, height, and TPP (Fig. 12.5).",
+   "vi": "Phân loại nhĩ lượng đồ có thể mang tính định tính dựa trên hình dạng, chiều cao và TPP (Hình 12.5)."
+  },
+  {
+   "id": "s17",
+   "en": "Qualitative judgment gives an overall impression, but quantitative measures such as ear canal volume (ECV), static admittance (compliance), and tympanometric width (quantifies the sharpness of the peak) help to further delineate pathology.",
+   "vi": "Đánh giá định tính cho ấn tượng chung, nhưng các chỉ số định lượng như thể tích ống tai (ear canal volume – ECV), độ dẫn nạp tĩnh (độ thuận) và bề rộng nhĩ lượng đồ (tympanometric width – TW, định lượng độ nhọn của đỉnh) giúp phân định rõ hơn bệnh lý."
+  },
+  {
+   "id": "s18",
+   "en": "General normative values are presented in Table 12.2 [20, 28].",
+   "vi": "Các giá trị chuẩn chung được trình bày ở Bảng 12.2 [20, 28]."
+  },
+  {
+   "id": "s19",
+   "en": "Static admittance will be lower in conditions that increase stiffness of the middle ear (otitis media with effusion, ossicular adhesions) and will be higher in conditions that decrease stiffness (monomeric tympanic membrane, ossicular disarticulation).",
+   "vi": "Độ dẫn nạp tĩnh sẽ thấp hơn trong các tình trạng làm tăng độ cứng của tai giữa (viêm tai giữa ứ dịch, dính chuỗi xương con) và cao hơn trong các tình trạng làm giảm độ cứng (màng nhĩ đơn lớp, gián đoạn chuỗi xương con)."
+  },
+  {
+   "id": "s20",
+   "en": "Type A tympanograms usually indicate normal middle ear pressure and function.",
+   "vi": "Nhĩ lượng đồ typ A thường chỉ điểm áp lực và chức năng tai giữa bình thường."
+  },
+  {
+   "id": "s21",
+   "en": "Appropriate admittance is shown by a normal peak height, and normal pressure is demonstrated by TPP within the normal range.",
+   "vi": "Độ dẫn nạp phù hợp được thể hiện bằng chiều cao đỉnh bình thường, và áp lực bình thường thể hiện bằng TPP nằm trong khoảng bình thường."
+  },
+  {
+   "id": "s22",
+   "en": "Two variations of type A are type As (shallow) and type Ad (deep).",
+   "vi": "Hai biến thể của typ A là typ As (nông) và typ Ad (sâu)."
+  },
+  {
+   "id": "s23",
+   "en": "Both subtypes will have normal middle ear pressure, and thus admittance will be maximal within the normal range.",
+   "vi": "Cả hai dưới nhóm đều có áp lực tai giữa bình thường, nên độ dẫn nạp đạt cực đại trong khoảng bình thường."
+  },
+  {
+   "id": "s24",
+   "en": "The primary difference will be peak admittance height.",
+   "vi": "Khác biệt chính là chiều cao đỉnh dẫn nạp."
+  },
+  {
+   "id": "s25",
+   "en": "Type As will have a stiffened middle ear system with reduced admittance (<0.3 mL) but will remain in the 150 to +50 daPa.",
+   "vi": "Typ As có hệ thống tai giữa cứng với độ dẫn nạp giảm (<0,3 mL) nhưng vẫn nằm trong khoảng −150 đến +50 daPa."
+  },
+  {
+   "id": "s26",
+   "en": "This is seen in tympanosclerosis, otosclerosis, or fixation of the malleus.",
+   "vi": "Dạng này gặp trong xơ nhĩ, xốp xơ tai hay cố định xương búa."
+  },
+  {
+   "id": "s27",
+   "en": "Type Ad will have increased compliance, and peak admittance will be >1.6 mL.",
+   "vi": "Typ Ad có độ thuận tăng, và đỉnh dẫn nạp >1,6 mL."
+  },
+  {
+   "id": "s28",
+   "en": "This hypercompliant middle ear system is often due to a monomeric tympanic membrane (TM) or disarticulation of the ossicles.",
+   "vi": "Hệ thống tai giữa quá thuận này thường do màng nhĩ đơn lớp hoặc gián đoạn chuỗi xương con."
+  },
+  {
+   "id": "s29",
+   "en": "<b>Fig. 12.5</b> Tympanograms.",
+   "vi": "<b>Hình 12.5</b> Nhĩ lượng đồ."
+  },
+  {
+   "id": "s30",
+   "en": "(<b>a</b>) Type A, (<b>b</b>) type As, (<b>c</b>) type Ad, (<b>d</b>) type B, (<b>e</b>) type C",
+   "vi": "(<b>a</b>) Typ A, (<b>b</b>) typ As, (<b>c</b>) typ Ad, (<b>d</b>) typ B, (<b>e</b>) typ C"
+  },
+  {
+   "id": "s31",
+   "en": "<b>Table 12.2</b> Normal ranges of equivalent ear canal volume (ECV), static acoustic admittance, and tympanometric width (TW)",
+   "vi": "<b>Bảng 12.2</b> Khoảng bình thường của thể tích ống tai tương đương (ECV), độ dẫn nạp âm học tĩnh và bề rộng nhĩ lượng đồ (TW)"
+  },
+  {
+   "id": "s32",
+   "en": "Type B tympanograms will have low admittance that does not change drastically with variations in pressure.",
+   "vi": "Nhĩ lượng đồ typ B có độ dẫn nạp thấp, không thay đổi nhiều khi áp lực biến thiên."
+  },
+  {
+   "id": "s33",
+   "en": "The tympanogram can be flat or very wide with a high TW.",
+   "vi": "Nhĩ lượng đồ có thể dẹt hoặc rất rộng với TW cao."
+  },
+  {
+   "id": "s34",
+   "en": "One of the primary differentiators will be the ECV.",
+   "vi": "Một trong những yếu tố phân biệt chính là ECV."
+  },
+  {
+   "id": "s35",
+   "en": "A type B tympanogram with normal ECV is due to added mass to the middle ear system, most commonly due to otitis media with effusion, but also sometimes in space-occupying lesions of the tympanic cavity, such as cholesteatoma.",
+   "vi": "Nhĩ lượng đồ typ B với ECV bình thường là do tăng khối lượng cho hệ thống tai giữa, thường gặp nhất do viêm tai giữa ứ dịch, nhưng đôi khi cũng do tổn thương choán chỗ hòm nhĩ như cholesteatoma."
+  },
+  {
+   "id": "s36",
+   "en": "A decreased ECV indicates that the probe is blocked, commonly by cerumen, or that the probe tip is against the canal wall.",
+   "vi": "ECV giảm cho thấy đầu dò bị bít, thường do ráy tai, hoặc đầu dò áp vào thành ống tai."
+  },
+  {
+   "id": "s37",
+   "en": "Lastly, an increased ECV indicates a TM perforation or patent pressure equalization (PE) tube.",
+   "vi": "Cuối cùng, ECV tăng chỉ điểm thủng màng nhĩ hoặc ống thông khí còn thông."
+  },
+  {
+   "id": "s38",
+   "en": "It should also be noted that a type B with normal ECV could also be secondary to a perforation with an underlying middle ear mass occupying space.",
+   "vi": "Cũng cần lưu ý typ B với ECV bình thường có thể thứ phát sau thủng màng nhĩ kèm một khối choán chỗ ở tai giữa."
+  },
+  {
+   "id": "s39",
+   "en": "A type C tympanogram will have a normal admittance peak, but the TPP will be less than 150 daPa.",
+   "vi": "Nhĩ lượng đồ typ C có đỉnh dẫn nạp bình thường, nhưng TPP thấp hơn −150 daPa."
+  },
+  {
+   "id": "s40",
+   "en": "This is due to negative middle ear pressure often secondary to Eustachian tube dysfunction or initial/resolving stages of otitis media (OM).",
+   "vi": "Nguyên nhân là áp lực âm trong tai giữa, thường thứ phát sau rối loạn chức năng vòi nhĩ hoặc giai đoạn đầu/giai đoạn hồi phục của viêm tai giữa."
+  },
+  {
+   "id": "s41",
+   "en": "Acoustic Stapedial Reflex",
+   "vi": "Phản xạ cơ bàn đạp"
+  },
+  {
+   "id": "s42",
+   "en": "Another portion of the immittance battery is acoustic stapedial reflex (ASR) measurements.",
+   "vi": "Một phần khác của bộ thăm dò trở kháng là đo phản xạ cơ bàn đạp (acoustic stapedial reflex – ASR)."
+  },
+  {
+   "id": "s43",
+   "en": "These are based on the stapedial reflex that occurs with exposure to high intensity sound.",
+   "vi": "Phép đo dựa trên phản xạ cơ bàn đạp xảy ra khi tiếp xúc âm thanh cường độ cao."
+  },
+  {
+   "id": "s44",
+   "en": "The ASR is a bilateral response [29].",
+   "vi": "ASR là một đáp ứng hai bên [29]."
+  },
+  {
+   "id": "s45",
+   "en": "Once sound reaches the cochlea, afferent signals are transmitted along the cochlear nerve to the ipsilateral ventral cochlear nucleus (VCN).",
+   "vi": "Khi âm thanh đến ốc tai, tín hiệu hướng tâm được truyền dọc dây thần kinh ốc tai tới nhân ốc tai bụng (ventral cochlear nucleus – VCN) cùng bên."
+  },
+  {
+   "id": "s46",
+   "en": "The ipsilateral reflex is elicited as signals are conducted from the VCN directly to the ipsilateral motor nucleus of the facial nerve (MN7) and the ipsilateral medial superior olivary complex (MSO) which then conducts to MN7.",
+   "vi": "Phản xạ cùng bên được khởi phát khi tín hiệu dẫn từ VCN trực tiếp tới nhân vận động dây thần kinh mặt cùng bên (MN7) và tới phức hợp trám trên trong cùng bên (MSO), rồi từ đó dẫn tới MN7."
+  },
+  {
+   "id": "s47",
+   "en": "From MN7, afferent signals are transmitted along the facial nerve to the stapedius muscle.",
+   "vi": "Từ MN7, tín hiệu được truyền dọc dây thần kinh mặt tới cơ bàn đạp."
+  },
+  {
+   "id": "s48",
+   "en": "The contralateral reflex is elicited when signals are transmitted from the ipsilateral VCN to both the ipsilateral and contralateral MSO.",
+   "vi": "Phản xạ đối bên được khởi phát khi tín hiệu truyền từ VCN cùng bên tới cả MSO cùng bên và đối bên."
+  },
+  {
+   "id": "s49",
+   "en": "Both the ipsilateral and contralateral MSO then transmit to the contralateral MN7, which then signals the stapedius muscle.",
+   "vi": "Cả hai MSO sau đó truyền tới MN7 đối bên, rồi MN7 phát tín hiệu tới cơ bàn đạp."
+  },
+  {
+   "id": "s50",
+   "en": "Threshold is the most common measure of the ASR and is defined as the lowest intensity level that a middle ear admittance change can be detected in response to stimulus.",
+   "vi": "Ngưỡng là chỉ số thường dùng nhất của ASR, định nghĩa là mức cường độ thấp nhất mà tại đó phát hiện được thay đổi độ dẫn nạp của tai giữa khi đáp ứng với kích thích."
+  },
+  {
+   "id": "s51",
+   "en": "Normally, reflex thresholds for pure tones will be reached at levels ranging from 70 to 100 dB HL (or dB SL) with an average threshold level of approximately 85 dB [30].",
+   "vi": "Bình thường, ngưỡng phản xạ với đơn âm đạt được ở mức 70 đến 100 dB HL (hoặc dB SL), với ngưỡng trung bình khoảng 85 dB [30]."
+  },
+  {
+   "id": "s52",
+   "en": "ASR measurements can help to delineate the type of impairment as well as the probable location.",
+   "vi": "Đo ASR giúp phân định loại tổn thương cũng như vị trí nhiều khả năng của tổn thương."
+  },
+  {
+   "id": "s53",
+   "en": "In an impaired middle ear, admittance is already abnormally altered, and further changes due to stapedius contraction are often undetectable, and CHL can reduce sound transmitted.",
+   "vi": "Ở tai giữa bị tổn thương, độ dẫn nạp vốn đã thay đổi bất thường nên những thay đổi thêm do cơ bàn đạp co thường không phát hiện được, và CHL có thể làm giảm âm được truyền."
+  },
+  {
+   "id": "s54",
+   "en": "Typically, thresholds measured on the side of the middle ear impairment will be absent, and contralateral thresholds stimulated from the side of impairment can be elevated or absent.",
+   "vi": "Thông thường, ngưỡng đo ở bên tai giữa tổn thương sẽ mất, và ngưỡng đối bên khi kích thích từ bên tổn thương có thể tăng hoặc mất."
+  },
+  {
+   "id": "s55",
+   "en": "For example, a right OME and a 15-dB air-bone gap could have right ipsilateral and left contralateral reflexes absent with right contralateral elevated/absent and left ipsilateral normal.",
+   "vi": "Ví dụ, viêm tai giữa ứ dịch bên phải với khoảng cách khí – xương 15 dB có thể làm mất phản xạ cùng bên phải và đối bên trái, phản xạ đối bên phải tăng/mất, còn phản xạ cùng bên trái bình thường."
+  },
+  {
+   "id": "s56",
+   "en": "In cochlear hearing loss, the ASR thresholds can be normal, elevated, or absent depending on the amount of hearing loss, and thresholds generally occur at reduced sensation levels due to cochlear recruitment [31].",
+   "vi": "Trong nghe kém tại ốc tai, ngưỡng ASR có thể bình thường, tăng hoặc mất tùy mức độ nghe kém, và ngưỡng thường xuất hiện ở mức cảm giác thấp hơn do hiện tượng hồi thính (recruitment) của ốc tai [31]."
+  },
+  {
+   "id": "s57",
+   "en": "For example, a patient with a 30-dB cochlear SNHL could have normal thresholds at 85 dB HL or at 55 dB SL.",
+   "vi": "Ví dụ, người bệnh SNHL tại ốc tai 30 dB có thể có ngưỡng bình thường ở 85 dB HL hoặc ở 55 dB SL."
+  },
+  {
+   "id": "s58",
+   "en": "When the cochlear SNHL is 50 dB or less, reflex thresholds are often in the normal dB HL range [32].",
+   "vi": "Khi SNHL tại ốc tai từ 50 dB trở xuống, ngưỡng phản xạ thường vẫn trong khoảng dB HL bình thường [32]."
+  },
+  {
+   "id": "s59",
+   "en": "Above this level, reflex thresholds are generally elevated in proportion to the degree of HL.",
+   "vi": "Trên mức này, ngưỡng phản xạ thường tăng tỉ lệ với mức độ nghe kém."
+  },
+  {
+   "id": "s60",
+   "en": "Once hearing thresholds exceed 70–80 dB HL, the absence of a reflex is an equivocal finding because it can be attributed to either the degree of peripheral hearing loss or a retrocochlear disorder.",
+   "vi": "Khi ngưỡng nghe vượt quá 70–80 dB HL, việc mất phản xạ là dấu hiệu không rõ ràng vì có thể do mức độ nghe kém ngoại biên hoặc do rối loạn sau ốc tai."
+  },
+  {
+   "id": "s61",
+   "en": "Typically, in relation to the side with a significant cochlear SNHL, ipsilateral and contralateral reflexes will be absent or elevated.",
+   "vi": "Thông thường, ở bên có SNHL tại ốc tai đáng kể, phản xạ cùng bên và đối bên sẽ mất hoặc tăng ngưỡng."
+  },
+  {
+   "id": "s62",
+   "en": "Accordingly, a leftsided cochlear SNHL will affect left ipsilateral and left contralateral reflexes, and right reflexes will be normal.",
+   "vi": "Theo đó, SNHL tại ốc tai bên trái sẽ ảnh hưởng phản xạ cùng bên trái và đối bên trái, còn các phản xạ bên phải bình thường."
+  },
+  {
+   "id": "s63",
+   "en": "ASR thresholds in ears with vestibular schwannomas are likely to be elevated or absent, even with a minimal SNHL, and thresholds are at elevated sensation levels.",
+   "vi": "Ngưỡng ASR ở tai có u bao sợi thần kinh tiền đình nhiều khả năng tăng hoặc mất, ngay cả khi SNHL rất nhẹ, và ngưỡng ở mức cảm giác cao."
+  },
+  {
+   "id": "s64",
+   "en": "Thus, suspicion for a retrocochlear lesion is raised when the reflex threshold exceeds the normal range for the degree of hearing or is absent.",
+   "vi": "Vì vậy, cần nghi ngờ tổn thương sau ốc tai khi ngưỡng phản xạ vượt quá khoảng bình thường tương ứng với mức độ nghe, hoặc khi mất phản xạ."
+  },
+  {
+   "id": "s65",
+   "en": "For instance, the reflex threshold can be significantly elevated or absent with only a 5–10 dB HL [33].",
+   "vi": "Chẳng hạn, ngưỡng phản xạ có thể tăng rõ hoặc mất khi chỉ nghe kém 5–10 dB HL [33]."
+  },
+  {
+   "id": "s66",
+   "en": "The thresholds will be altered like that of a cochlear HL with thresholds of the stimulated ear (ipsilateral and contralateral) abnormal and reflexes present in the opposite normal ear.",
+   "vi": "Ngưỡng sẽ biến đổi giống nghe kém tại ốc tai, với ngưỡng của tai được kích thích (cùng bên và đối bên) bất thường và phản xạ còn ở tai bình thường đối diện."
+  },
+  {
+   "id": "s67",
+   "en": "Intra-axial (within brain stem) and extra-axial brain stem pathologies can result in a variety of ART patterns depending on the size and location of the lesion.",
+   "vi": "Bệnh lý trong trục (trong thân não) và ngoài trục của thân não có thể gây nhiều kiểu bất thường phản xạ khác nhau tùy kích thước và vị trí tổn thương."
+  },
+  {
+   "id": "s68",
+   "en": "A textbook example for a small intra-axial lesion is solely contralateral reflexes affected.",
+   "vi": "Ví dụ kinh điển của tổn thương nhỏ trong trục là chỉ phản xạ đối bên bị ảnh hưởng."
+  },
+  {
+   "id": "s69",
+   "en": "Facial nerve (if proximal to nerve to stapedius branch) or stapedius muscle injury can lead to reflexes on the side of injury being affected.",
+   "vi": "Tổn thương dây thần kinh mặt (nếu ở gần trước chỗ chia nhánh cho cơ bàn đạp) hoặc tổn thương cơ bàn đạp có thể làm ảnh hưởng phản xạ ở bên tổn thương."
+  },
+  {
+   "id": "s70",
+   "en": "Therefore, a right Bell’s palsy can cause right ipsilateral and left contralateral reflexes to be absent, but unlike a right CHL the right contralateral reflex would not be affected.",
+   "vi": "Do đó, liệt Bell bên phải có thể làm mất phản xạ cùng bên phải và đối bên trái, nhưng khác với CHL bên phải, phản xạ đối bên phải sẽ không bị ảnh hưởng."
+  },
+  {
+   "id": "s71",
+   "en": "Acoustic reflex decay (ARD) can help discern retrocochlear involvement from cochlear or conductive HL.",
+   "vi": "Suy giảm phản xạ âm (acoustic reflex decay – ARD) giúp phân biệt tổn thương sau ốc tai với nghe kém tại ốc tai hay nghe kém dẫn truyền."
+  },
+  {
+   "id": "s72",
+   "en": "ARD measures the ability of the stapedius muscle to maintain sustained contraction and not undergo the rapid adaptation that is seen in retrocochlear disease.",
+   "vi": "ARD đo khả năng cơ bàn đạp duy trì co kéo dài mà không thích nghi nhanh như trong bệnh lý sau ốc tai."
+  },
+  {
+   "id": "s73",
+   "en": "During this test, a signal is presented 10 dB above the acoustic reflex threshold for 10 s [20].",
+   "vi": "Trong nghiệm pháp này, một tín hiệu được phát ở mức cao hơn ngưỡng phản xạ âm 10 dB trong 10 giây [20]."
+  },
+  {
+   "id": "s74",
+   "en": "A response is considered abnormal with positive decay if the response amplitude decreases to one half or less of its original amplitude within 5 s.",
+   "vi": "Đáp ứng được coi là bất thường, tức có suy giảm dương tính, nếu biên độ đáp ứng giảm còn một nửa hoặc ít hơn so với biên độ ban đầu trong vòng 5 giây."
+  },
+  {
+   "id": "s75",
+   "en": "This is considered suggestive of VIIIth nerve disorders.",
+   "vi": "Dấu hiệu này gợi ý rối loạn dây thần kinh VIII."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "retrocochlear",
+   "term": "retrocochlear",
+   "pos": "adjective",
+   "ipa": "/ˌrɛtroʊˈkɒkliər/",
+   "meaning_vi": "sau ốc tai",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Thuộc dây VIII hoặc đường thính giác trung ương.",
+   "morphology": [
+    {
+     "part": "retro-",
+     "type": "prefix",
+     "meaning_vi": "sau"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "retrocochlear",
+     "vi_surface": "sau ốc tai"
+    },
+    {
+     "sentence_id": "s4",
+     "surface": "retrocochlear",
+     "vi_surface": "sau ốc tai"
+    },
+    {
+     "sentence_id": "s60",
+     "surface": "retrocochlear",
+     "vi_surface": "sau ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "conductive-hearing-loss",
+   "term": "conductive hearing loss",
+   "pos": "noun phrase",
+   "ipa": "/kənˈdʌktɪv ˈhɪrɪŋ lɔːs/",
+   "meaning_vi": "nghe kém dẫn truyền",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "conductive hearing loss",
+     "vi_surface": "nghe kém dẫn truyền"
+    }
+   ]
+  },
+  {
+   "id": "tympanogram",
+   "term": "tympanogram",
+   "pos": "noun",
+   "ipa": "/tɪmˈpænoʊɡræm/",
+   "meaning_vi": "nhĩ lượng đồ",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Đồ thị kết quả đo nhĩ lượng (typ A, B, C...).",
+   "morphology": [
+    {
+     "part": "tympan-",
+     "type": "root",
+     "meaning_vi": "nhĩ"
+    },
+    {
+     "part": "-gram",
+     "type": "suffix",
+     "meaning_vi": "bản ghi"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "tympanogram",
+     "vi_surface": "nhĩ lượng đồ"
+    },
+    {
+     "sentence_id": "s16",
+     "surface": "tympanograms",
+     "vi_surface": "nhĩ lượng đồ"
+    },
+    {
+     "sentence_id": "s20",
+     "surface": "tympanograms",
+     "vi_surface": "Nhĩ lượng đồ"
+    }
+   ]
+  },
+  {
+   "id": "acoustic-reflex",
+   "term": "acoustic reflex",
+   "pos": "noun phrase",
+   "ipa": "/əˈkuːstɪk ˈriːflɛks/",
+   "meaning_vi": "phản xạ cơ bàn đạp",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Cơ bàn đạp co khi có âm lớn, đo được bằng nhĩ lượng.",
+   "abbreviation": "ASR",
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "acoustic reflexes"
+    },
+    {
+     "sentence_id": "s71",
+     "surface": "Acoustic reflex"
+    },
+    {
+     "sentence_id": "s73",
+     "surface": "acoustic reflex"
+    }
+   ]
+  },
+  {
+   "id": "tympanometry",
+   "term": "tympanometry",
+   "pos": "noun",
+   "ipa": "/ˌtɪmpəˈnɒmɪtri/",
+   "meaning_vi": "đo nhĩ lượng",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Đo độ dẫn nạp tai giữa khi thay đổi áp lực ống tai.",
+   "morphology": [
+    {
+     "part": "tympan-",
+     "type": "root",
+     "meaning_vi": "nhĩ"
+    },
+    {
+     "part": "-metry",
+     "type": "suffix",
+     "meaning_vi": "đo"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "Tympanometry",
+     "vi_surface": "Đo nhĩ lượng"
+    },
+    {
+     "sentence_id": "s6",
+     "surface": "tympanometry",
+     "vi_surface": "đo nhĩ lượng"
+    },
+    {
+     "sentence_id": "s8",
+     "surface": "Tympanometry",
+     "vi_surface": "Đo nhĩ lượng"
+    }
+   ]
+  },
+  {
+   "id": "admittance",
+   "term": "admittance",
+   "pos": "noun",
+   "ipa": "/ədˈmɪtəns/",
+   "meaning_vi": "độ dẫn nạp",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Mức dễ truyền năng lượng âm qua tai giữa (nghịch đảo trở kháng).",
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "admittance",
+     "vi_surface": "độ dẫn nạp"
+    },
+    {
+     "sentence_id": "s9",
+     "surface": "admittance",
+     "vi_surface": "độ dẫn nạp"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "admittance",
+     "vi_surface": "độ dẫn nạp"
+    }
+   ]
+  },
+  {
+   "id": "compliance",
+   "term": "compliance",
+   "pos": "noun",
+   "ipa": "/kəmˈplaɪəns/",
+   "meaning_vi": "độ thông thuận",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Mức dễ dịch chuyển của hệ màng nhĩ – xương con khi có áp lực.",
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "compliance"
+    },
+    {
+     "sentence_id": "s9",
+     "surface": "compliance"
+    },
+    {
+     "sentence_id": "s17",
+     "surface": "compliance"
+    }
+   ]
+  },
+  {
+   "id": "tympanic-membrane",
+   "term": "tympanic membrane",
+   "pos": "noun phrase",
+   "ipa": "/tɪmˈpænɪk ˈmɛmbreɪn/",
+   "meaning_vi": "màng nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "TM",
+   "morphology": [
+    {
+     "part": "tympan(o)-",
+     "type": "root",
+     "meaning_vi": "trống, màng nhĩ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s19",
+     "surface": "tympanic membrane",
+     "vi_surface": "màng nhĩ"
+    },
+    {
+     "sentence_id": "s28",
+     "surface": "tympanic membrane",
+     "vi_surface": "màng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "stiffness",
+   "term": "stiffness",
+   "pos": "noun",
+   "ipa": "/ˈstɪfnəs/",
+   "meaning_vi": "độ cứng",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Tính chống biến dạng; chi phối đáp ứng ở tần số thấp.",
+   "occurrences": [
+    {
+     "sentence_id": "s19",
+     "surface": "stiffness",
+     "vi_surface": "độ cứng"
+    }
+   ]
+  },
+  {
+   "id": "malleus",
+   "term": "malleus",
+   "pos": "noun",
+   "ipa": "/ˈmæliəs/",
+   "meaning_vi": "xương búa",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s26",
+     "surface": "malleus",
+     "vi_surface": "xương búa"
+    }
+   ]
+  },
+  {
+   "id": "otosclerosis",
+   "term": "otosclerosis",
+   "pos": "noun",
+   "ipa": "/ˌoʊtoʊskləˈroʊsɪs/",
+   "meaning_vi": "xốp xơ tai",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Bệnh loạn sản xương bao tai, thường gây cố định xương bàn đạp.",
+   "morphology": [
+    {
+     "part": "ot(o)-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "scler-",
+     "type": "root",
+     "meaning_vi": "cứng"
+    },
+    {
+     "part": "-osis",
+     "type": "suffix",
+     "meaning_vi": "tình trạng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s26",
+     "surface": "otosclerosis",
+     "vi_surface": "xốp xơ tai"
+    }
+   ]
+  },
+  {
+   "id": "ossicle",
+   "term": "ossicle",
+   "pos": "noun",
+   "ipa": "/ˈɑːsɪkəl/",
+   "meaning_vi": "xương con",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Ba xương nhỏ của tai giữa: búa, đe, bàn đạp.",
+   "morphology": [
+    {
+     "part": "oss-",
+     "type": "root",
+     "meaning_vi": "xương"
+    },
+    {
+     "part": "-icle",
+     "type": "suffix",
+     "meaning_vi": "nhỏ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "ossicles",
+     "vi_surface": "xương con"
+    }
+   ]
+  },
+  {
+   "id": "tympanic-cavity",
+   "term": "tympanic cavity",
+   "pos": "noun phrase",
+   "ipa": "/tɪmˈpænɪk ˈkævəti/",
+   "meaning_vi": "hòm nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s35",
+     "surface": "tympanic cavity",
+     "vi_surface": "hòm nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "cholesteatoma",
+   "term": "cholesteatoma",
+   "pos": "noun",
+   "ipa": "/koʊˌlɛstiəˈtoʊmə/",
+   "meaning_vi": "cholesteatoma",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Khối biểu mô sừng hóa phát triển trong tai giữa, phá hủy xương.",
+   "morphology": [
+    {
+     "part": "chole-",
+     "type": "root",
+     "meaning_vi": "mật"
+    },
+    {
+     "part": "steat-",
+     "type": "root",
+     "meaning_vi": "mỡ"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s35",
+     "surface": "cholesteatoma",
+     "vi_surface": "cholesteatoma"
+    }
+   ]
+  },
+  {
+   "id": "perforation",
+   "term": "perforation",
+   "pos": "noun",
+   "ipa": "/ˌpɜːrfəˈreɪʃən/",
+   "meaning_vi": "lỗ thủng",
+   "category": "sign",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "per-",
+     "type": "prefix",
+     "meaning_vi": "xuyên qua"
+    },
+    {
+     "part": "for-",
+     "type": "root",
+     "meaning_vi": "khoan"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s37",
+     "surface": "perforation",
+     "vi_surface": "thủng"
+    },
+    {
+     "sentence_id": "s38",
+     "surface": "perforation",
+     "vi_surface": "thủng"
+    }
+   ]
+  },
+  {
+   "id": "afferent",
+   "term": "afferent",
+   "pos": "adjective",
+   "ipa": "/ˈæfərənt/",
+   "meaning_vi": "hướng tâm",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Dẫn tín hiệu từ ngoại vi về trung ương.",
+   "morphology": [
+    {
+     "part": "af-",
+     "type": "prefix",
+     "meaning_vi": "về phía"
+    },
+    {
+     "part": "fer-",
+     "type": "root",
+     "meaning_vi": "mang"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s45",
+     "surface": "afferent",
+     "vi_surface": "hướng tâm"
+    },
+    {
+     "sentence_id": "s47",
+     "surface": "afferent"
+    }
+   ]
+  },
+  {
+   "id": "cochlea",
+   "term": "cochlea",
+   "pos": "noun",
+   "ipa": "/ˈkoʊkliə/",
+   "meaning_vi": "ốc tai",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần tai trong hình xoắn ốc, chứa cơ quan thính giác.",
+   "occurrences": [
+    {
+     "sentence_id": "s45",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "cochlear-nucleus",
+   "term": "cochlear nucleus",
+   "pos": "noun phrase",
+   "ipa": "/ˈkɒkliər ˈnjuːkliəs/",
+   "meaning_vi": "nhân ốc tai",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Trạm đầu tiên của đường thính giác ở thân não.",
+   "occurrences": [
+    {
+     "sentence_id": "s45",
+     "surface": "cochlear nucleus",
+     "vi_surface": "nhân ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "ventral",
+   "term": "ventral",
+   "pos": "adjective",
+   "ipa": "/ˈvɛntrəl/",
+   "meaning_vi": "bụng",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "ventr-",
+     "type": "root",
+     "meaning_vi": "bụng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s45",
+     "surface": "ventral",
+     "vi_surface": "bụng"
+    }
+   ]
+  },
+  {
+   "id": "facial-nerve",
+   "term": "facial nerve",
+   "pos": "noun phrase",
+   "ipa": "/ˈfeɪʃəl nɜːrv/",
+   "meaning_vi": "dây thần kinh mặt",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "CN VII",
+   "occurrences": [
+    {
+     "sentence_id": "s46",
+     "surface": "facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    },
+    {
+     "sentence_id": "s47",
+     "surface": "facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    },
+    {
+     "sentence_id": "s69",
+     "surface": "Facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    }
+   ]
+  },
+  {
+   "id": "superior-olivary-complex",
+   "term": "superior olivary complex",
+   "pos": "noun phrase",
+   "ipa": "/suːˈpɪəriər ˈɒlɪvəri ˈkɒmplɛks/",
+   "meaning_vi": "phức hợp trám trên",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Nhóm nhân ở cầu não so sánh âm hai tai để định hướng.",
+   "occurrences": [
+    {
+     "sentence_id": "s46",
+     "surface": "superior olivary complex",
+     "vi_surface": "phức hợp trám trên"
+    }
+   ]
+  },
+  {
+   "id": "stapedius-muscle",
+   "term": "stapedius muscle",
+   "pos": "noun phrase",
+   "ipa": "/stəˈpiːdiəs ˈmʌsəl/",
+   "meaning_vi": "cơ bàn đạp",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s47",
+     "surface": "stapedius muscle",
+     "vi_surface": "cơ bàn đạp"
+    },
+    {
+     "sentence_id": "s49",
+     "surface": "stapedius muscle",
+     "vi_surface": "cơ bàn đạp"
+    },
+    {
+     "sentence_id": "s69",
+     "surface": "stapedius muscle",
+     "vi_surface": "cơ bàn đạp"
+    }
+   ]
+  },
+  {
+   "id": "recruitment",
+   "term": "recruitment",
+   "pos": "noun",
+   "ipa": "/rɪˈkruːtmənt/",
+   "meaning_vi": "hiện tượng hồi thính",
+   "category": "symptom",
+   "level": 3,
+   "definition_vi": "Cảm giác độ to tăng nhanh bất thường ở tai nghe kém tiếp nhận.",
+   "occurrences": [
+    {
+     "sentence_id": "s56",
+     "surface": "recruitment",
+     "vi_surface": "hiện tượng hồi thính"
+    }
+   ]
+  },
+  {
+   "id": "vestibular-schwannoma",
+   "term": "vestibular schwannoma",
+   "pos": "noun phrase",
+   "ipa": "/vɛˈstɪbjələr ʃwɑːˈnoʊmə/",
+   "meaning_vi": "u bao sợi thần kinh tiền đình",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "schwann",
+     "type": "root",
+     "meaning_vi": "tế bào Schwann"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s63",
+     "surface": "vestibular schwannomas",
+     "vi_surface": "u bao sợi thần kinh tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "bell-s-palsy",
+   "term": "Bell's palsy",
+   "pos": "noun phrase",
+   "ipa": "/bɛlz ˈpɔːlzi/",
+   "meaning_vi": "liệt mặt Bell",
+   "category": "disease",
+   "level": 1,
+   "definition_vi": "Liệt dây VII ngoại biên cấp, không rõ nguyên nhân.",
+   "occurrences": [
+    {
+     "sentence_id": "s70",
+     "surface": "Bell’s palsy"
+    }
+   ]
+  }
+ ]
+}

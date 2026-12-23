@@ -1,0 +1,909 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch13",
+ "lesson_id": "ch13-l03",
+ "title_en": "Abnormal Eye Movements",
+ "title_vi": "Các vận động mắt bất thường",
+ "specialty": "ent",
+ "source": {
+  "pages": "190-192"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "190"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s2"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s5",
+    "s6",
+    "s7",
+    "s8"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s15",
+    "s16",
+    "s17"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s18"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "page_marker",
+   "page": "191"
+  },
+  {
+   "id": "b12",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s31"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s43",
+    "s44",
+    "s45",
+    "s46"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "figure",
+   "image": "images/ch13-l03-fig1.webp",
+   "alt_vi": "Hình 13.5 Nghiệm pháp đặt tư thế. ( a , b ) Minh họa động tác đặt tư thế Dix-Hallpike. Đầu bệnh nhân trước tiên được qua",
+   "caption_sentence_ids": [
+    "s47",
+    "s48",
+    "s49",
+    "s50",
+    "s51",
+    "s52",
+    "s53",
+    "s54",
+    "s55",
+    "s56",
+    "s57",
+    "s58",
+    "s59",
+    "s60",
+    "s61",
+    "s62",
+    "s63",
+    "s64",
+    "s65"
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "page_marker",
+   "page": "192"
+  },
+  {
+   "id": "b18",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s66",
+    "s67",
+    "s68"
+   ]
+  },
+  {
+   "id": "b19",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s69",
+    "s70",
+    "s71",
+    "s72"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Abnormal Eye Movements",
+   "vi": "Các vận động mắt bất thường"
+  },
+  {
+   "id": "s2",
+   "en": "Gaze Test",
+   "vi": "Nghiệm pháp nhìn hướng"
+  },
+  {
+   "id": "s3",
+   "en": "The gaze test is valuable in the detection of nystagmus that occurs without active vestibular stimulation.",
+   "vi": "Nghiệm pháp nhìn hướng có giá trị trong phát hiện động nhãn xuất hiện khi không có kích thích tiền đình chủ động."
+  },
+  {
+   "id": "s4",
+   "en": "It may reveal disorders of peripheral vestibular origin, CNS origin, or congenital nystagmus. The test differentiates spontaneous, gazeevoked, dysconjugate, and rebound nystagmus.",
+   "vi": "Nghiệm pháp có thể bộc lộ rối loạn nguồn gốc tiền đình ngoại biên, nguồn gốc trung ương, hoặc động nhãn bẩm sinh, và phân biệt được động nhãn tự phát, động nhãn do nhìn hướng, động nhãn không đồng vận và động nhãn dội."
+  },
+  {
+   "id": "s5",
+   "en": "The gaze test is performed by recording eye movements first in the primary position and then while fixating on a target 30° to the right, left, above, and below the center position.",
+   "vi": "Nghiệm pháp nhìn hướng được thực hiện bằng cách ghi vận động mắt trước tiên ở vị trí nguyên phát, rồi khi nhìn cố định vào đích lệch 30° sang phải, sang trái, lên trên và xuống dưới so với vị trí giữa."
+  },
+  {
+   "id": "s6",
+   "en": "Each position should be held for at least 30 s.",
+   "vi": "Mỗi vị trí cần giữ ít nhất 30 s."
+  },
+  {
+   "id": "s7",
+   "en": "Young, normal individuals rarely have nystagmus while fixating at any of these gaze positions, but many elderly individuals demonstrate end-gaze nystagmus.",
+   "vi": "Người trẻ bình thường rất ít khi có động nhãn khi nhìn cố định ở các hướng này, nhưng nhiều người lớn tuổi biểu hiện động nhãn cuối hướng nhìn."
+  },
+  {
+   "id": "s8",
+   "en": "This nystagmus is usually subtle, with a centripetal slow phase, and generally is of equal intensity on right and left gaze.",
+   "vi": "Động nhãn này thường rất nhẹ, có pha chậm hướng tâm, và nói chung cường độ bằng nhau khi nhìn sang phải và sang trái."
+  },
+  {
+   "id": "s9",
+   "en": "Spontaneous vestibular nystagmus occurs when there is an imbalance in the tonic input from the labyrinth.",
+   "vi": "Động nhãn tiền đình tự phát xuất hiện khi có mất cân bằng tín hiệu nền từ mê nhĩ."
+  },
+  {
+   "id": "s10",
+   "en": "It is typically seen with unilateral vestibular lesions, and the fast phase of the nystagmus beats away from the side of vestibular hypofunction.",
+   "vi": "Thường gặp trong tổn thương tiền đình một bên, với pha nhanh của động nhãn đập về phía đối diện bên giảm chức năng tiền đình."
+  },
+  {
+   "id": "s11",
+   "en": "The intensity of the nystagmus may increase when visual fixation is denied or with a change in the direction of the gaze, being stronger when looking away from the side of vestibular hypofunction (Alexander’s law).",
+   "vi": "Cường độ động nhãn có thể tăng khi loại bỏ sự nhìn cố định hoặc khi thay đổi hướng nhìn, mạnh hơn khi nhìn về phía đối diện bên giảm chức năng tiền đình (định luật Alexander)."
+  },
+  {
+   "id": "s12",
+   "en": "Spontaneous nystagmus that is not diminished or increases with visual fixation often suggests the presence of a central lesion.",
+   "vi": "Động nhãn tự phát không giảm hoặc tăng lên khi nhìn cố định thường gợi ý tổn thương trung ương."
+  },
+  {
+   "id": "s13",
+   "en": "Upbeat nystagmus usually is a result of medullary lesions that involve the vertical vestibular pathways.",
+   "vi": "Động nhãn đập lên thường là hậu quả của tổn thương hành não liên quan các đường tiền đình dọc."
+  },
+  {
+   "id": "s14",
+   "en": "Other types of central nystagmus seen in the gaze test are described by Leigh and Zee [4], and ENG tracings of many of these are illustrated by Barber and Stockwell [5].",
+   "vi": "Các loại động nhãn trung ương khác gặp trong nghiệm pháp nhìn hướng đã được Leigh và Zee mô tả [ 4 ], còn đường ghi ENG của nhiều loại trong số đó được Barber và Stockwell minh họa [ 5 ]."
+  },
+  {
+   "id": "s15",
+   "en": "Gaze-evoked nystagmus may be a side effect of a variety of medications, including anticonvulsants, sedatives, and alcohol.",
+   "vi": "Động nhãn do nhìn hướng có thể là tác dụng phụ của nhiều loại thuốc, gồm thuốc chống co giật, thuốc an thần và rượu."
+  },
+  {
+   "id": "s16",
+   "en": "It can also occur in such diverse conditions as myasthenia gravis, multiple sclerosis, and cerebellar atrophy.",
+   "vi": "Nó cũng có thể xuất hiện trong những bệnh rất khác nhau như nhược cơ, xơ cứng rải rác và teo tiểu não."
+  },
+  {
+   "id": "s17",
+   "en": "Dysconjugate gaze nystagmus is commonly present with medial longitudinal fasciculus lesions, such as internuclear ophthalmoplegia [4].",
+   "vi": "Động nhãn không đồng vận khi nhìn hướng thường gặp trong tổn thương bó dọc giữa, chẳng hạn liệt vận nhãn liên nhân [ 4 ]."
+  },
+  {
+   "id": "s18",
+   "en": "Positional Test",
+   "vi": "Nghiệm pháp theo tư thế"
+  },
+  {
+   "id": "s19",
+   "en": "The positional test helps to determine if different head positions inspire or modulate nystagmus.",
+   "vi": "Nghiệm pháp theo tư thế giúp xác định xem các tư thế đầu khác nhau có gây ra hay điều biến động nhãn hay không."
+  },
+  {
+   "id": "s20",
+   "en": "Nystagmus induced by positional testing is referred to as positional nystagmus or static positional nystagmus, to differentiate it from the positioning nystagmus of the Dix-Hallpike maneuver.",
+   "vi": "Động nhãn gây ra bởi nghiệm pháp theo tư thế được gọi là động nhãn theo tư thế hay động nhãn tư thế tĩnh, để phân biệt với động nhãn do đặt tư thế trong nghiệm pháp Dix-Hallpike."
+  },
+  {
+   "id": "s21",
+   "en": "During the positional tests, the patient’s eye movements are monitored while the head is in at least four positions: sitting, supine, head right, and head left.",
+   "vi": "Trong nghiệm pháp theo tư thế, vận động mắt của bệnh nhân được theo dõi khi đầu ở ít nhất bốn tư thế: ngồi, nằm ngửa, đầu quay sang phải và đầu quay sang trái."
+  },
+  {
+   "id": "s22",
+   "en": "If nystagmus appears or is modified in either of the latter two positions, the patient is tested again while lying on that side to determine if the effect is caused by neck rotation.",
+   "vi": "Nếu động nhãn xuất hiện hoặc bị biến đổi ở một trong hai tư thế sau, bệnh nhân được làm lại khi nằm nghiêng về bên đó để xác định xem hiệu ứng có phải do xoay cổ hay không."
+  },
+  {
+   "id": "s23",
+   "en": "Eye movements are monitored in each position for 20 s, both with and without visual fixation.",
+   "vi": "Vận động mắt được theo dõi 20 s ở mỗi tư thế, cả khi có và khi không nhìn cố định."
+  },
+  {
+   "id": "s24",
+   "en": "When persistent nystagmus is seen, it is important to extend the observation period to at least 2 min in order to evaluate for signs of a CNS lesion.",
+   "vi": "Khi thấy động nhãn dai dẳng, cần kéo dài thời gian quan sát tới ít nhất 2 phút để đánh giá dấu hiệu tổn thương CNS."
+  },
+  {
+   "id": "s25",
+   "en": "Specifically, certain types of directionchanging nystagmus, such as periodic alternating nystagmus, reverse direction in this timeframe [4].",
+   "vi": "Cụ thể, một số loại động nhãn đổi hướng, như động nhãn xen kẽ chu kỳ, sẽ đảo chiều trong khoảng thời gian này [ 4 ]."
+  },
+  {
+   "id": "s26",
+   "en": "Positional nystagmus may be intermittent or persistent, unlike positioning nystagmus, which fatigues over time.",
+   "vi": "Động nhãn theo tư thế có thể từng lúc hoặc dai dẳng, khác với động nhãn do đặt tư thế là loại mất dần theo thời gian."
+  },
+  {
+   "id": "s27",
+   "en": "Persistent positional nystagmus is sustained as long as the head position is maintained and may reflect changing otolithic influences on the central processes involved in control of the VOR.",
+   "vi": "Động nhãn theo tư thế dai dẳng kéo dài chừng nào còn giữ tư thế đầu và có thể phản ánh ảnh hưởng thay đổi của sỏi tai lên các quá trình trung ương tham gia điều khiển VOR."
+  },
+  {
+   "id": "s28",
+   "en": "The nystagmus may be direction fixed (beating to the same direction in different head positions) or direction changing (changing direction with differing head positions).",
+   "vi": "Động nhãn có thể cố định hướng (đập cùng một hướng ở các tư thế đầu khác nhau) hoặc đổi hướng (đổi hướng theo các tư thế đầu khác nhau)."
+  },
+  {
+   "id": "s29",
+   "en": "Both of these types of nystagmus occur most commonly with peripheral vestibular disorders, but they may also occur with central lesions.",
+   "vi": "Cả hai loại động nhãn này thường gặp nhất trong bệnh tiền đình ngoại biên, nhưng cũng có thể xuất hiện trong tổn thương trung ương."
+  },
+  {
+   "id": "s30",
+   "en": "Peripheral vestibular nystagmus is eliminated or diminished with visual fixation.",
+   "vi": "Động nhãn tiền đình ngoại biên bị triệt tiêu hoặc giảm đi khi nhìn cố định."
+  },
+  {
+   "id": "s31",
+   "en": "Positioning Test",
+   "vi": "Nghiệm pháp đặt tư thế"
+  },
+  {
+   "id": "s32",
+   "en": "The most frequently employed test for positioning nystagmus is the Dix-Hallpike maneuver (Fig. 13.5).",
+   "vi": "Nghiệm pháp được dùng nhiều nhất để tìm động nhãn do đặt tư thế là nghiệm pháp Dix-Hallpike (Hình 13.5 )."
+  },
+  {
+   "id": "s33",
+   "en": "In this test, the patient is subjected to two brisk movements, both beginning with the patient in the sitting position.",
+   "vi": "Trong nghiệm pháp này, bệnh nhân được thực hiện hai động tác nhanh, cả hai đều bắt đầu từ tư thế ngồi."
+  },
+  {
+   "id": "s34",
+   "en": "The patient’s head is first turned 45° toward one side, and then the patient is briskly brought backward to assume the supine position with the head hanging over the end of the examining table.",
+   "vi": "Đầu bệnh nhân trước tiên được quay 45° về một bên, sau đó bệnh nhân được đưa nhanh ra sau để về tư thế nằm ngửa với đầu thả lơi ra ngoài đầu bàn khám."
+  },
+  {
+   "id": "s35",
+   "en": "The examiner holds the patient’s head in position for at least 20 s and looks for nystagmus. The duration and direction of any nystagmus are noted.",
+   "vi": "Người khám giữ đầu bệnh nhân ở tư thế đó ít nhất 20 s và quan sát tìm động nhãn, ghi nhận thời gian kéo dài và hướng của động nhãn nếu có."
+  },
+  {
+   "id": "s36",
+   "en": "Next the patient is returned to the sitting position and again observed for the presence of nystagmus.",
+   "vi": "Tiếp đó bệnh nhân được đưa về tư thế ngồi và lại quan sát xem có động nhãn hay không."
+  },
+  {
+   "id": "s37",
+   "en": "The maneuver is then repeated with the patient’s head turned 45° to the opposite side.",
+   "vi": "Sau đó lặp lại động tác với đầu bệnh nhân quay 45° về bên đối diện."
+  },
+  {
+   "id": "s38",
+   "en": "Patients with BPPV display a burst of intense nystagmus after a latency of 10–20 s dissipating after 15–45 s.",
+   "vi": "Bệnh nhân chóng mặt tư thế lành tính kịch phát (BPPV) biểu hiện một cơn động nhãn dữ dội sau thời gian tiềm 10–20 s và mất dần sau 15–45 s."
+  },
+  {
+   "id": "s39",
+   "en": "In BPPV of the posterior semicircular canal, the examiner sees a vertical-torsional nystagmus that is upbeating with torsional fast phases that involve motion of the superior pole of the eye toward the downward ear.",
+   "vi": "Trong BPPV của ống bán khuyên sau, người khám thấy động nhãn dọc – xoay đập lên trên với các pha nhanh xoay làm cực trên của nhãn cầu quay về phía tai ở dưới."
+  },
+  {
+   "id": "s40",
+   "en": "It should be noted, however, that traditional methods of electrooculography record only horizontal and vertical and not torsional eye movements.",
+   "vi": "Tuy nhiên cần lưu ý rằng các phương pháp điện nhãn đồ kinh điển chỉ ghi được vận động mắt ngang và dọc, không ghi được vận động xoay."
+  },
+  {
+   "id": "s41",
+   "en": "Thus, findings of this test may seem paradoxical in comparison with the clinically observed nystagmus.",
+   "vi": "Vì vậy, kết quả nghiệm pháp có thể trông như nghịch lý khi so với động nhãn quan sát trên lâm sàng."
+  },
+  {
+   "id": "s42",
+   "en": "The horizontal component of the nystagmus from posterior canal BPPV recorded with electrooculography generally has the fast phase away toward the undermost ear, and the vertical component has an upbeating fast phase [6].",
+   "vi": "Thành phần ngang của động nhãn trong BPPV ống bán khuyên sau khi ghi bằng điện nhãn đồ nói chung có pha nhanh hướng về phía tai ở dưới, còn thành phần dọc có pha nhanh đập lên trên [ 6 ]."
+  },
+  {
+   "id": "s43",
+   "en": "On exam, BPPV shows changes in direction with respect to the patient’s gaze [7].",
+   "vi": "Khi thăm khám, BPPV cho thấy động nhãn đổi hướng theo hướng nhìn của bệnh nhân [ 7 ]."
+  },
+  {
+   "id": "s44",
+   "en": "The rotary component is more prominent during gaze toward the undermost ear, whereas the vertical component is more prominent during gaze toward the uppermost ear.",
+   "vi": "Thành phần xoay rõ hơn khi nhìn về phía tai ở dưới, trong khi thành phần dọc rõ hơn khi nhìn về phía tai ở trên."
+  },
+  {
+   "id": "s45",
+   "en": "We are accustomed to describing eye movements with respect to an eye-fixed frame of reference, which explains why the direction of nystagmus appears to change with eye position.",
+   "vi": "Chúng ta vốn quen mô tả vận động mắt theo hệ quy chiếu gắn với nhãn cầu, điều này giải thích vì sao hướng động nhãn có vẻ thay đổi theo vị trí nhãn cầu."
+  },
+  {
+   "id": "s46",
+   "en": "When described with respect to the canal planes, the nystagmus maintains the same alignment with the plane of the posterior canal regardless of eye position.",
+   "vi": "Khi mô tả theo mặt phẳng của các ống bán khuyên, động nhãn vẫn giữ nguyên hướng trùng với mặt phẳng ống bán khuyên sau bất kể vị trí nhãn cầu."
+  },
+  {
+   "id": "s47",
+   "en": "<b>Fig. 13.5</b> Positioning testing.",
+   "vi": "<b>Hình 13.5</b> Nghiệm pháp đặt tư thế."
+  },
+  {
+   "id": "s48",
+   "en": "(<b>a</b>, <b>b</b>) Dix-Hallpike positioning maneuver demonstrated.",
+   "vi": "( <b>a</b> , <b>b</b> ) Minh họa động tác đặt tư thế Dix-Hallpike."
+  },
+  {
+   "id": "s49",
+   "en": "The patient’s head is first turned to the right.",
+   "vi": "Đầu bệnh nhân trước tiên được quay sang phải."
+  },
+  {
+   "id": "s50",
+   "en": "The patient is then rapidly brought into the head-hanging position.",
+   "vi": "Sau đó bệnh nhân được đưa nhanh về tư thế đầu thả lơi."
+  },
+  {
+   "id": "s51",
+   "en": "Patients with benign paroxysmal positional vertigo typically demonstrate a geotropic, torsional nystagmus with the affected ear down.",
+   "vi": "Bệnh nhân chóng mặt tư thế lành tính kịch phát thường biểu hiện động nhãn xoay hướng đất với tai bệnh ở phía dưới."
+  },
+  {
+   "id": "s52",
+   "en": "(<b>c</b>) Corresponding labyrinth position which results in ampullofugal endolymphatic flow in the right posterior canal.",
+   "vi": "( <b>c</b> ) Vị trí tương ứng của mê nhĩ, dẫn tới dòng nội dịch ly phình trong ống bán khuyên sau bên phải."
+  },
+  {
+   "id": "s53",
+   "en": "(<b>d</b>) Stimulatory cupula deflection by right posterior canalithiasis.",
+   "vi": "( <b>d</b> ) Vòm (cupula) bị đẩy lệch theo hướng gây kích thích do sỏi ống bán khuyên sau bên phải."
+  },
+  {
+   "id": "s54",
+   "en": "(<b>e</b>) VNG tracing representing right lateral canal electrode showing right-beating nystagmus which is seen with right posterior canal BPPV.",
+   "vi": "( <b>e</b> ) Đường ghi VNG của điện cực ống bán khuyên ngang bên phải cho thấy động nhãn đập sang phải, gặp trong BPPV ống bán khuyên sau bên phải."
+  },
+  {
+   "id": "s55",
+   "en": "(<b>f</b>) The Bojrab maneuver demonstrated as an alternative method for positional testing of the right posterior canal.",
+   "vi": "( <b>f</b> ) Minh họa động tác Bojrab như một phương pháp thay thế để thăm dò tư thế cho ống bán khuyên sau bên phải."
+  },
+  {
+   "id": "s56",
+   "en": "The head is turned 45° to the left so that the pinna is perpendicular to the table surface.",
+   "vi": "Đầu được quay 45° sang trái sao cho vành tai vuông góc với mặt bàn."
+  },
+  {
+   "id": "s57",
+   "en": "The examiner holds the head in that position as the patient is briskly lowered onto his/her shoulder with the head resting on the table.",
+   "vi": "Người khám giữ đầu ở tư thế đó trong khi bệnh nhân được hạ nhanh xuống vai mình, đầu tựa trên mặt bàn."
+  },
+  {
+   "id": "s58",
+   "en": "This position is held for at least 20 s, while eye movements are monitored.",
+   "vi": "Giữ tư thế này ít nhất 20 s và theo dõi vận động mắt."
+  },
+  {
+   "id": "s59",
+   "en": "The patient is then returned to the sitting position.",
+   "vi": "Sau đó bệnh nhân được đưa về tư thế ngồi."
+  },
+  {
+   "id": "s60",
+   "en": "If nystagmus was elicited, the examiner repeats the same maneuver to determine if the nystagmus is fatigable.",
+   "vi": "Nếu gây được động nhãn, người khám lặp lại cùng động tác để xác định động nhãn có mất dần hay không."
+  },
+  {
+   "id": "s61",
+   "en": "(Reused from Diagnosis and Treatment of Vestibular Disorders.",
+   "vi": "(Reused from Diagnosis and Treatment of Vestibular Disorders."
+  },
+  {
+   "id": "s62",
+   "en": "Eds.",
+   "vi": "Eds."
+  },
+  {
+   "id": "s63",
+   "en": "Babu, Schutt, Bojrab.",
+   "vi": "Babu, Schutt, Bojrab."
+  },
+  {
+   "id": "s64",
+   "en": "Springer.",
+   "vi": "Springer."
+  },
+  {
+   "id": "s65",
+   "en": "2019)",
+   "vi": "2019)"
+  },
+  {
+   "id": "s66",
+   "en": "One limitation of the Dix-Hallpike maneuver is that it cannot be performed on patients with cervical spine disease that limits neck extension or back disorders that prohibit rapid positioning of the patient into the head-hanging position.",
+   "vi": "Một hạn chế của nghiệm pháp Dix-Hallpike là không thực hiện được ở bệnh nhân có bệnh cột sống cổ làm hạn chế ngửa cổ, hoặc bệnh lý lưng không cho phép đặt nhanh bệnh nhân về tư thế đầu thả lơi."
+  },
+  {
+   "id": "s67",
+   "en": "In those patients, a side-lying Bojrab-Calvert maneuver may be employed.",
+   "vi": "Ở những bệnh nhân này có thể dùng động tác Bojrab-Calvert nằm nghiêng."
+  },
+  {
+   "id": "s68",
+   "en": "This maneuver allows the same positioning of the posterior semicircular canal as with the Dix-Hallpike maneuver, without the head hanging (Fig. 13.5).",
+   "vi": "Động tác này đặt ống bán khuyên sau vào cùng vị trí như nghiệm pháp Dix-Hallpike mà không cần thả lơi đầu (Hình 13.5 )."
+  },
+  {
+   "id": "s69",
+   "en": "Lateral semicircular canal BPPV can often be detected with the Dix-Hallpike maneuver; however, a more effective maneuver involves placing the patient in the supine position, turning the head quickly to the right-ear-down position, and holding it there for at least 30 s (or, if nystagmus is provoked, for up to several minutes).",
+   "vi": "BPPV ống bán khuyên ngang thường có thể phát hiện bằng nghiệm pháp Dix-Hallpike; tuy nhiên có một động tác hiệu quả hơn là đặt bệnh nhân nằm ngửa, quay nhanh đầu về tư thế tai phải ở dưới và giữ ít nhất 30 s (hoặc tới vài phút nếu gây được động nhãn)."
+  },
+  {
+   "id": "s70",
+   "en": "The patient’s head is then returned slowly to the supine position; lastly, the head is turned quickly into the left-ear-down position and held there for at least 30 s (or, if nystagmus is provoked, for up to several minutes).",
+   "vi": "Sau đó đầu bệnh nhân được đưa chậm về tư thế ngửa; cuối cùng quay nhanh đầu về tư thế tai trái ở dưới và giữ ít nhất 30 s (hoặc tới vài phút nếu gây được động nhãn)."
+  },
+  {
+   "id": "s71",
+   "en": "In patients with lateral canal BPPV, this maneuver provokes horizontal nystagmus, as described by Baloh and colleagues [8].",
+   "vi": "Ở bệnh nhân BPPV ống bán khuyên ngang, động tác này gây động nhãn ngang như Baloh và cộng sự đã mô tả [ 8 ]."
+  },
+  {
+   "id": "s72",
+   "en": "The nystagmus of lateral canal BPPV is (1) geotropic (right beating in the right-ear-down position and left beating in the leftear-down position) and often followed by an ageotropic secondary nystagmus; (2) stronger when the ear presumed to be diseased is undermost; (3) transient (although more persistent than the response of posterior canal BPPV); (4) accompanied by vertigo, usually intense, which follows the same time course as the response; and (5) not delayed in onset.",
+   "vi": "Động nhãn của BPPV ống bán khuyên ngang có đặc điểm: (1) hướng đất (đập sang phải ở tư thế tai phải ở dưới và đập sang trái ở tư thế tai trái ở dưới), thường kèm theo động nhãn thứ phát ngược hướng đất; (2) mạnh hơn khi tai nghi bị bệnh ở phía dưới; (3) tạm thời (dù dai dẳng hơn so với đáp ứng của BPPV ống bán khuyên sau); (4) kèm chóng mặt, thường dữ dội, diễn biến cùng thời gian với đáp ứng; và (5) không có độ trễ khi khởi phát."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "nystagmus",
+   "term": "nystagmus",
+   "pos": "noun",
+   "ipa": "/nɪˈstæɡməs/",
+   "meaning_vi": "rung giật nhãn cầu",
+   "category": "sign",
+   "level": 1,
+   "definition_vi": "Cử động mắt nhịp nhàng, không tự chủ.",
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "nystagmus"
+    },
+    {
+     "sentence_id": "s4",
+     "surface": "nystagmus"
+    },
+    {
+     "sentence_id": "s7",
+     "surface": "nystagmus"
+    }
+   ]
+  },
+  {
+   "id": "congenital",
+   "term": "congenital",
+   "pos": "adjective",
+   "ipa": "/kənˈdʒɛnɪtəl/",
+   "meaning_vi": "bẩm sinh",
+   "category": "academic",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "con-",
+     "type": "prefix",
+     "meaning_vi": "cùng"
+    },
+    {
+     "part": "genit-",
+     "type": "root",
+     "meaning_vi": "sinh ra"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "congenital",
+     "vi_surface": "bẩm sinh"
+    }
+   ]
+  },
+  {
+   "id": "labyrinth",
+   "term": "labyrinth",
+   "pos": "noun",
+   "ipa": "/ˈlæbərɪnθ/",
+   "meaning_vi": "mê nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Tai trong, gồm ốc tai và hệ tiền đình.",
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "labyrinth",
+     "vi_surface": "mê nhĩ"
+    },
+    {
+     "sentence_id": "s52",
+     "surface": "labyrinth",
+     "vi_surface": "mê nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "imbalance",
+   "term": "imbalance",
+   "pos": "noun",
+   "ipa": "/ɪmˈbæləns/",
+   "meaning_vi": "mất thăng bằng",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Khó giữ tư thế, dễ ngã.",
+   "morphology": [
+    {
+     "part": "im-",
+     "type": "prefix",
+     "meaning_vi": "không"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "imbalance"
+    }
+   ]
+  },
+  {
+   "id": "dix-hallpike-maneuver",
+   "term": "Dix-Hallpike maneuver",
+   "pos": "noun phrase",
+   "ipa": "/dɪks ˈhɔːlpaɪk məˈnuːvər/",
+   "meaning_vi": "nghiệm pháp Dix-Hallpike",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Đặt tư thế đầu để gây rung giật nhãn cầu trong chóng mặt tư thế.",
+   "occurrences": [
+    {
+     "sentence_id": "s20",
+     "surface": "Dix-Hallpike maneuver",
+     "vi_surface": "nghiệm pháp Dix-Hallpike"
+    },
+    {
+     "sentence_id": "s32",
+     "surface": "Dix-Hallpike maneuver",
+     "vi_surface": "nghiệm pháp Dix-Hallpike"
+    },
+    {
+     "sentence_id": "s66",
+     "surface": "Dix-Hallpike maneuver",
+     "vi_surface": "nghiệm pháp Dix-Hallpike"
+    }
+   ]
+  },
+  {
+   "id": "latency",
+   "term": "latency",
+   "pos": "noun",
+   "ipa": "/ˈleɪtənsi/",
+   "meaning_vi": "thời gian tiềm",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Khoảng thời gian từ kích thích tới khi có đáp ứng.",
+   "occurrences": [
+    {
+     "sentence_id": "s38",
+     "surface": "latency",
+     "vi_surface": "thời gian tiềm"
+    }
+   ]
+  },
+  {
+   "id": "semicircular-canal",
+   "term": "semicircular canal",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛmiˈsɜːrkjələr kəˈnæl/",
+   "meaning_vi": "ống bán khuyên",
+   "category": "anatomy",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "semi-",
+     "type": "prefix",
+     "meaning_vi": "nửa"
+    },
+    {
+     "part": "circul-",
+     "type": "root",
+     "meaning_vi": "vòng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s39",
+     "surface": "semicircular canal",
+     "vi_surface": "ống bán khuyên"
+    },
+    {
+     "sentence_id": "s68",
+     "surface": "semicircular canal",
+     "vi_surface": "ống bán khuyên"
+    },
+    {
+     "sentence_id": "s69",
+     "surface": "semicircular canal",
+     "vi_surface": "ống bán khuyên"
+    }
+   ]
+  },
+  {
+   "id": "geotropic",
+   "term": "geotropic",
+   "pos": "adjective",
+   "ipa": "/ˌdʒiːoʊˈtrɒpɪk/",
+   "meaning_vi": "hướng đất",
+   "category": "sign",
+   "level": 3,
+   "definition_vi": "Rung giật nhãn cầu đập về phía mặt đất.",
+   "morphology": [
+    {
+     "part": "geo-",
+     "type": "root",
+     "meaning_vi": "đất"
+    },
+    {
+     "part": "-tropic",
+     "type": "suffix",
+     "meaning_vi": "hướng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s51",
+     "surface": "geotropic",
+     "vi_surface": "hướng đất"
+    },
+    {
+     "sentence_id": "s72",
+     "surface": "geotropic",
+     "vi_surface": "hướng đất"
+    }
+   ]
+  },
+  {
+   "id": "benign-paroxysmal-positional-vertigo",
+   "term": "benign paroxysmal positional vertigo",
+   "pos": "noun phrase",
+   "ipa": "/bɪˈnaɪn ˌpærəkˈsɪzməl pəˈzɪʃənəl ˈvɜːrtɪɡoʊ/",
+   "meaning_vi": "chóng mặt tư thế kịch phát lành tính",
+   "category": "disease",
+   "level": 1,
+   "definition_vi": "Chóng mặt ngắn khi đổi tư thế đầu do sỏi tai lạc chỗ.",
+   "abbreviation": "BPPV",
+   "occurrences": [
+    {
+     "sentence_id": "s51",
+     "surface": "benign paroxysmal positional vertigo"
+    }
+   ]
+  },
+  {
+   "id": "ampullofugal",
+   "term": "ampullofugal",
+   "pos": "adjective",
+   "ipa": "/ˌæmpəˈlɒfjʊɡəl/",
+   "meaning_vi": "rời bóng",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Dòng nội dịch chảy ra xa bóng.",
+   "morphology": [
+    {
+     "part": "ampull-",
+     "type": "root",
+     "meaning_vi": "bóng"
+    },
+    {
+     "part": "-fugal",
+     "type": "suffix",
+     "meaning_vi": "rời xa"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s52",
+     "surface": "ampullofugal"
+    }
+   ]
+  },
+  {
+   "id": "cupula",
+   "term": "cupula",
+   "pos": "noun",
+   "ipa": "/ˈkjuːpjʊlə/",
+   "meaning_vi": "vòm",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Khối gel trên mào bóng, bị nội dịch đẩy lệch khi quay đầu.",
+   "occurrences": [
+    {
+     "sentence_id": "s53",
+     "surface": "cupula",
+     "vi_surface": "Vòm"
+    }
+   ]
+  },
+  {
+   "id": "canalithiasis",
+   "term": "canalithiasis",
+   "pos": "noun",
+   "ipa": "/ˌkænəlɪˈθaɪəsɪs/",
+   "meaning_vi": "sỏi ống bán khuyên",
+   "category": "disease",
+   "level": 3,
+   "definition_vi": "Sỏi tai rơi tự do trong ống bán khuyên, gây chóng mặt tư thế.",
+   "morphology": [
+    {
+     "part": "canal-",
+     "type": "root",
+     "meaning_vi": "ống"
+    },
+    {
+     "part": "lith-",
+     "type": "root",
+     "meaning_vi": "sỏi"
+    },
+    {
+     "part": "-iasis",
+     "type": "suffix",
+     "meaning_vi": "tình trạng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s53",
+     "surface": "canalithiasis",
+     "vi_surface": "sỏi ống bán khuyên"
+    }
+   ]
+  },
+  {
+   "id": "electrode",
+   "term": "electrode",
+   "pos": "noun",
+   "ipa": "/ɪˈlɛktroʊd/",
+   "meaning_vi": "điện cực",
+   "category": "instrument",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s54",
+     "surface": "electrode",
+     "vi_surface": "điện cực"
+    }
+   ]
+  },
+  {
+   "id": "vertigo",
+   "term": "vertigo",
+   "pos": "noun",
+   "ipa": "/ˈvɜːrtɪɡoʊ/",
+   "meaning_vi": "chóng mặt",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s72",
+     "surface": "vertigo",
+     "vi_surface": "chóng mặt"
+    }
+   ]
+  }
+ ]
+}

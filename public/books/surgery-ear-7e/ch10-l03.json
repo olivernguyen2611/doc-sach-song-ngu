@@ -1,0 +1,902 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch10",
+ "lesson_id": "ch10-l03",
+ "title_en": "The NF2 Protein: Structure and Function",
+ "title_vi": "Protein NF2: cấu trúc và chức năng",
+ "specialty": "ent",
+ "source": {
+  "pages": "148-152"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "148"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "page_marker",
+   "page": "149"
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s19"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s20",
+    "s21",
+    "s22"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s23"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s33",
+    "s34",
+    "s35",
+    "s36"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s37",
+    "s38",
+    "s39"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s40"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s41",
+    "s42",
+    "s43",
+    "s44",
+    "s45"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "page_marker",
+   "page": "150"
+  },
+  {
+   "id": "b16",
+   "type": "figure",
+   "image": "images/ch10-l03-fig1.webp",
+   "alt_vi": "Hình 10.2 Sơ đồ cơ chế hoạt động của merlin. Sơ đồ cho thấy Rac1 và Pak giúp chuyển protein merlin từ cấu hình đóng sang",
+   "caption_sentence_ids": [
+    "s46"
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s47",
+    "s48",
+    "s49",
+    "s50",
+    "s51",
+    "s52",
+    "s53",
+    "s54",
+    "s55"
+   ]
+  },
+  {
+   "id": "b18",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s56",
+    "s57",
+    "s58",
+    "s59",
+    "s60",
+    "s61",
+    "s62",
+    "s63"
+   ]
+  },
+  {
+   "id": "b19",
+   "type": "page_marker",
+   "page": "151"
+  },
+  {
+   "id": "b20",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s64"
+   ]
+  },
+  {
+   "id": "b21",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s65",
+    "s66",
+    "s67",
+    "s68",
+    "s69",
+    "s70",
+    "s71"
+   ]
+  },
+  {
+   "id": "b22",
+   "type": "page_marker",
+   "page": "152"
+  },
+  {
+   "id": "b23",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s72",
+    "s73",
+    "s74",
+    "s75",
+    "s76",
+    "s77",
+    "s78"
+   ]
+  },
+  {
+   "id": "b24",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s79",
+    "s80",
+    "s81"
+   ]
+  },
+  {
+   "id": "b25",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s82",
+    "s83",
+    "s84",
+    "s85",
+    "s86",
+    "s87"
+   ]
+  },
+  {
+   "id": "b26",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s88",
+    "s89",
+    "s90",
+    "s91",
+    "s92",
+    "s93"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "The NF2 Protein: Structure and Function",
+   "vi": "Protein NF2: cấu trúc và chức năng"
+  },
+  {
+   "id": "s2",
+   "en": "The <i>NF2</i> gene product is named merlin, for moesin\u0000ezrin-radixin-like protein, or <i>schwannomin</i>, a name derived from schwannoma [1, 2].",
+   "vi": "Sản phẩm của gen <i>NF2</i> được đặt tên là merlin (moesin-ezrin-radixin-like protein – protein giống moesin-ezrin-radixin), hay <i>schwannomin</i>, tên bắt nguồn từ schwannoma [1, 2]."
+  },
+  {
+   "id": "s3",
+   "en": "For simplicity, the NF2 protein is referred to as “merlin” in this chapter.",
+   "vi": "Để đơn giản, chương này gọi protein NF2 là “merlin”."
+  },
+  {
+   "id": "s4",
+   "en": "The <i>NF2</i> gene is transcribed into multiple RNA species by alternative splicing.",
+   "vi": "Gen <i>NF2</i> được phiên mã thành nhiều loại RNA nhờ cắt nối thay thế."
+  },
+  {
+   "id": "s5",
+   "en": "Isoforms I and II are the two major RNA isoforms expressed in the cell.",
+   "vi": "Đồng dạng I và II là hai đồng dạng RNA chính được biểu hiện trong tế bào."
+  },
+  {
+   "id": "s6",
+   "en": "Isoform I encodes a 595-amino-acid protein and has exon 16 spliced out. Isoform II, containing all 17 exons, differs from Isoform I only at the C-terminus. Insertion of exon 16 into the mRNA provides a new stop codon, resulting in a 590-amino-acid protein that is identical to isoform I over the first 579 residues.",
+   "vi": "Đồng dạng I mã hóa một protein 595 acid amin và bị cắt bỏ exon 16. Đồng dạng II chứa cả 17 exon, chỉ khác đồng dạng I ở đầu tận C. Việc chèn exon 16 vào mRNA tạo ra một codon kết thúc mới, cho ra protein 590 acid amin, giống hệt đồng dạng I ở 579 gốc đầu tiên."
+  },
+  {
+   "id": "s7",
+   "en": "Intriguingly, only isoform I possesses growth suppression activity [75].",
+   "vi": "Điều đáng chú ý là chỉ đồng dạng I có hoạt tính ức chế tăng trưởng [75]."
+  },
+  {
+   "id": "s8",
+   "en": "Merlin shares a high degree of homology to the erythrocyte protein 4.1-related superfamily of proteins, which act to link the actin cytoskeleton to the plasma membrane [1, 2].",
+   "vi": "Merlin có mức độ tương đồng cao với siêu họ protein liên quan protein 4.1 của hồng cầu, vốn có vai trò nối khung xương tế bào actin với màng bào tương [1, 2]."
+  },
+  {
+   "id": "s9",
+   "en": "In particular, three proteins, ezrin, radixin, and moesin, referred to as the ERM family, share a great deal of structural similarity with merlin [76, 77].",
+   "vi": "Đặc biệt, ba protein ezrin, radixin và moesin, gọi chung là họ ERM, có cấu trúc rất giống merlin [76, 77]."
+  },
+  {
+   "id": "s10",
+   "en": "The proteins belonging to this family have a similar N-terminal globular domain, also known as the FERM domain, followed by an -helical stretch, and finally a charged carboxyl terminus [75, 78, 79].",
+   "vi": "Các protein thuộc họ này có vùng hình cầu đầu tận N tương tự, còn gọi là vùng FERM, tiếp theo là một đoạn xoắn α và cuối cùng là đầu tận carboxyl tích điện [75, 78, 79]."
+  },
+  {
+   "id": "s11",
+   "en": "The key functional domains of merlin may lie within the highly conserved FERM domains and the unique C-terminus of the protein.",
+   "vi": "Các vùng chức năng then chốt của merlin có thể nằm trong vùng FERM bảo tồn cao và đầu tận C đặc thù của protein."
+  },
+  {
+   "id": "s12",
+   "en": "The ERM proteins have been shown to be involved in cellular remodeling involving the actin cytoskeleton [80].",
+   "vi": "Các protein ERM được chứng minh là tham gia tái cấu trúc tế bào liên quan khung xương actin [80]."
+  },
+  {
+   "id": "s13",
+   "en": "These proteins bind actin filaments in the cytoskeleton via a conserved C-terminal domain and possibly via a second actin-binding site in the N-terminal half of the protein [81, 82].",
+   "vi": "Chúng gắn với các sợi actin của khung xương tế bào qua một vùng đầu tận C bảo tồn và có thể qua một vị trí gắn actin thứ hai ở nửa đầu tận N của protein [81, 82]."
+  },
+  {
+   "id": "s14",
+   "en": "Like the ERM proteins, merlin is expressed in a variety of cell types where it localizes to the areas of membrane remodeling, particularly membrane ruffles, although its precise distribution may differ from the ERM proteins expressed in the same cell [83].",
+   "vi": "Giống các protein ERM, merlin được biểu hiện ở nhiều loại tế bào, khu trú tại các vùng tái cấu trúc màng, đặc biệt là các nếp gợn màng (membrane ruffles), dù phân bố chính xác có thể khác với các protein ERM biểu hiện trong cùng tế bào [83]."
+  },
+  {
+   "id": "s15",
+   "en": "Membrane ruffling is related to the interaction between the cytoskeleton with the cell body and the cell membrane.",
+   "vi": "Hiện tượng gợn màng liên quan tới tương tác giữa khung xương tế bào với thân tế bào và màng tế bào."
+  },
+  {
+   "id": "s16",
+   "en": "Schwannoma cells from NF2 tumors show dramatic alterations in the actin cytoskeleton and display abnormalities in cell spreading as well [84].",
+   "vi": "Tế bào u bao sợi thần kinh từ u NF2 có biến đổi rõ rệt của khung xương actin và cũng bất thường trong khả năng dàn trải tế bào [84]."
+  },
+  {
+   "id": "s17",
+   "en": "These results suggest that merlin may play an important role in regulating both the actin cytoskeleton-mediated processes and cell proliferation [85].",
+   "vi": "Các kết quả này gợi ý merlin có thể đóng vai trò quan trọng trong điều hòa cả các quá trình qua trung gian khung xương actin lẫn tăng sinh tế bào [85]."
+  },
+  {
+   "id": "s18",
+   "en": "However, it should be noted that merlin has a growth suppression role, while other ERM family members seem to facilitate cell growth.",
+   "vi": "Tuy nhiên, cần lưu ý merlin có vai trò ức chế tăng trưởng, trong khi các thành viên khác của họ ERM dường như thúc đẩy tăng trưởng tế bào."
+  },
+  {
+   "id": "s19",
+   "en": "Merlin Acts as a Tumor Suppressor",
+   "vi": "Merlin hoạt động như một chất ức chế khối u"
+  },
+  {
+   "id": "s20",
+   "en": "Overexpression of the <i>NF2</i> gene in mouse fibroblasts or rat schwannoma cells limits cell growth [61, 86] and suppresses cell transformation by the ras oncogene [87].",
+   "vi": "Biểu hiện quá mức gen <i>NF2</i> trong nguyên bào sợi chuột nhắt hoặc tế bào u bao sợi thần kinh chuột cống làm hạn chế tăng trưởng tế bào [61, 86] và ức chế sự chuyển dạng tế bào do gen sinh ung thư ras [87]."
+  },
+  {
+   "id": "s21",
+   "en": "Without the <i>NF2</i> gene overexpressed, transformation occurs when a cancer-causing protein, ras, allows the cellular proliferation machinery to become activated without proper regulatory mechanisms in place, causing malignant tumor growth.",
+   "vi": "Khi không có gen <i>NF2</i> biểu hiện quá mức, chuyển dạng xảy ra khi một protein gây ung thư là ras cho phép bộ máy tăng sinh tế bào được hoạt hóa mà không có các cơ chế điều hòa thích hợp, gây tăng trưởng u ác tính."
+  },
+  {
+   "id": "s22",
+   "en": "The growth control of certain Schwann cells and meningeal cells is lost in the absence of <i>NF2</i> function, suggesting that <i>NF2</i> mutations and merlin deficiency disrupt some aspect of intracellular signaling that leads to cellular transformation.",
+   "vi": "Sự kiểm soát tăng trưởng của một số tế bào Schwann và tế bào màng não bị mất khi không có chức năng <i>NF2</i>, gợi ý đột biến <i>NF2</i> và thiếu merlin làm rối loạn một khía cạnh nào đó của tín hiệu nội bào dẫn tới chuyển dạng tế bào."
+  },
+  {
+   "id": "s23",
+   "en": "Together, these findings demonstrate merlin’s ability to act as a growth suppressor.",
+   "vi": "Tổng hợp lại, các phát hiện này chứng tỏ merlin có khả năng ức chế tăng trưởng."
+  },
+  {
+   "id": "s24",
+   "en": "<i>Nf2</i> knockout mouse models, which are either heterozygous or homozygous for the <i>Nf2</i> gene in the germ line, have been created [88, 89].",
+   "vi": "Các mô hình chuột bất hoạt gen (knockout) <i>Nf2</i>, dị hợp tử hoặc đồng hợp tử với gen <i>Nf2</i> ở dòng mầm, đã được tạo ra [88, 89]."
+  },
+  {
+   "id": "s25",
+   "en": "Heterozygous <i>Nf2</i> knockout mice go on to develop osteosarcomas and, less often, fibrosarcomas or hepatocellular carcinomas [86].",
+   "vi": "Chuột knockout <i>Nf2</i> dị hợp tử phát triển sarcom xương và ít gặp hơn là sarcom sợi hoặc ung thư biểu mô tế bào gan [86]."
+  },
+  {
+   "id": "s26",
+   "en": "Metastatic disease is common in this model.",
+   "vi": "Bệnh di căn thường gặp ở mô hình này."
+  },
+  {
+   "id": "s27",
+   "en": "Genetic analysis shows that nearly all these malignant tumors are missing both <i>Nf2</i> alleles.",
+   "vi": "Phân tích di truyền cho thấy gần như mọi khối u ác tính này đều mất cả hai alen <i>Nf2</i>."
+  },
+  {
+   "id": "s28",
+   "en": "Tumor growth in the absence of both <i>Nf2</i> alleles indicates that the <i>Nf2</i> gene possesses a classical tumor suppressor function.",
+   "vi": "Khối u phát triển khi không có cả hai alen <i>Nf2</i> chứng tỏ gen <i>Nf2</i> có chức năng ức chế khối u kinh điển."
+  },
+  {
+   "id": "s29",
+   "en": "However, none of the heterozygous <i>Nf2</i> mice develop tumors or clinical manifestations associated with human NF2.",
+   "vi": "Tuy nhiên, không con chuột <i>Nf2</i> dị hợp tử nào phát triển u hay biểu hiện lâm sàng như NF2 ở người."
+  },
+  {
+   "id": "s30",
+   "en": "The <i>Nf2</i> gene also plays an important role during early embryogenesis.",
+   "vi": "Gen <i>Nf2</i> cũng đóng vai trò quan trọng ở giai đoạn sớm của phát triển phôi."
+  },
+  {
+   "id": "s31",
+   "en": "Homozygous <i>Nf2</i> mutant mice, which are missing both <i>Nf2</i> alleles, died at approximately 7 days of gestation from a gastrulation defect or failure of inward migration of cells.",
+   "vi": "Chuột đột biến <i>Nf2</i> đồng hợp tử, mất cả hai alen <i>Nf2</i>, chết vào khoảng ngày thứ 7 của thai kỳ do khiếm khuyết tạo phôi vị hay do tế bào không di chuyển vào trong được."
+  },
+  {
+   "id": "s32",
+   "en": "Merlin is important in cell migration during embryogenesis [90].",
+   "vi": "Merlin quan trọng đối với sự di chuyển của tế bào trong quá trình phát triển phôi [90]."
+  },
+  {
+   "id": "s33",
+   "en": "By engineering mice whose Schwann cells have exon 2 excised from both <i>Nf2</i> alleles, conditional homozygous <i>Nf2</i> knockout mice have been produced, which display some characteristics of NF2 including schwannomas, Schwann cell hyperplasia, cataracts, and osseous metaplasia [91].",
+   "vi": "Bằng cách tạo ra chuột có tế bào Schwann bị cắt bỏ exon 2 ở cả hai alen <i>Nf2</i>, người ta đã có chuột knockout <i>Nf2</i> đồng hợp tử có điều kiện, biểu hiện một số đặc điểm của NF2 như u bao sợi thần kinh, tăng sản tế bào Schwann, đục thủy tinh thể và dị sản xương [91]."
+  },
+  {
+   "id": "s34",
+   "en": "A conditional knockout model is engineered by inserting a regulatory mechanism into the gene, allowing the investigator to choose the time at which the desired gene (in this case <i>Nf2</i>) will be knocked out.",
+   "vi": "Mô hình knockout có điều kiện được tạo bằng cách chèn một cơ chế điều hòa vào gen, cho phép nhà nghiên cứu chọn thời điểm bất hoạt gen mong muốn (ở đây là <i>Nf2</i>)."
+  },
+  {
+   "id": "s35",
+   "en": "Although these results are in favor of the argument that loss of merlin is sufficient for schwannoma formation in vivo, none of the tumors observed in these conditional knockout mice were found on the vestibular nerve.",
+   "vi": "Dù các kết quả này ủng hộ lập luận rằng mất merlin đủ để hình thành u bao sợi thần kinh in vivo, không khối u nào ở các chuột knockout có điều kiện này nằm trên dây thần kinh tiền đình."
+  },
+  {
+   "id": "s36",
+   "en": "This contrasts with those VS commonly found in patients with NF2.",
+   "vi": "Điều này trái ngược với VS thường gặp ở người bệnh NF2."
+  },
+  {
+   "id": "s37",
+   "en": "Biallelic <i>NF2</i> inactivation is also frequently found in sporadic and in NF2-associated meningiomas.",
+   "vi": "Bất hoạt <i>NF2</i> cả hai alen cũng thường gặp ở u màng não tản phát và u màng não liên quan NF2."
+  },
+  {
+   "id": "s38",
+   "en": "By engineering mice whose arachnoidal cells have exon 2 excised from both <i>Nf2</i> alleles, homozygous <i>Nf2</i> mice show a range of meningioma subtypes histologically similar to human tumors [92].",
+   "vi": "Bằng cách tạo ra chuột có tế bào màng nhện bị cắt bỏ exon 2 ở cả hai alen <i>Nf2</i>, chuột <i>Nf2</i><sup>−/−</sup> đồng hợp tử xuất hiện nhiều phân typ u màng não giống u ở người về mô học [92]."
+  },
+  {
+   "id": "s39",
+   "en": "Taken together, these results demonstrate a tumor suppressor function for merlin in both Schwann cells and arachnoidal cells, from which meningiomas commonly originate.",
+   "vi": "Tổng hợp lại, các kết quả này chứng tỏ merlin có chức năng ức chế khối u ở cả tế bào Schwann lẫn tế bào màng nhện – nguồn gốc thường gặp của u màng não."
+  },
+  {
+   "id": "s40",
+   "en": "Merlin Signaling and Regulation",
+   "vi": "Tín hiệu và điều hòa của merlin"
+  },
+  {
+   "id": "s41",
+   "en": "Merlin overexpression (Fig. 10.2), unlike other members of the ERM protein family, causes growth suppression.",
+   "vi": "Khác với các thành viên khác của họ protein ERM, biểu hiện quá mức merlin (Hình 10.2) gây ức chế tăng trưởng."
+  },
+  {
+   "id": "s42",
+   "en": "In addition to the actin cytoskeleton, merlin has been shown to associate with cell membrane domains, which are highly enriched in signaling molecules that regulate cellular responses to proliferative and antiproliferative stimuli [93].",
+   "vi": "Ngoài khung xương actin, merlin còn được chứng minh là liên kết với các vi vùng màng tế bào giàu phân tử tín hiệu điều hòa đáp ứng của tế bào với các kích thích tăng sinh và chống tăng sinh [93]."
+  },
+  {
+   "id": "s43",
+   "en": "Vestibular schwannoma cells with NF2 inactivation have dramatic alterations in cell spreading.",
+   "vi": "Tế bào u bao sợi thần kinh tiền đình bị bất hoạt NF2 có biến đổi rõ rệt trong khả năng dàn trải."
+  },
+  {
+   "id": "s44",
+   "en": "To date, several proteins that are likely to interact with merlin have been identified including the ERM proteins [94, 95], CD44 [96, 97], F-actin [98], paxillin [99], microtubules [100], BII-spectrin [101], B1-integrin [102], B-fodrin [99], the regulatory cofactor of Na+-H+ exchanger (NHE-RF) [103, 104], SCHIP-1 [105], hepatocyte growth factor-regulated tyrosine kinase substrate (HRS) [106, 107], p21-activated kinase 1 and 2 (Pak1 and Pak2), Rac1, the RIB subunit of protein kinase A [108, 109], components of cadherin-mediated cell junctions [110], PIKE-L [phosphatidylinositol-3-kinase (PI3K) enhancer] [111, 112], erbin (erbB2-interacting protein) [113, 114], Hippo [115, 116], and NF-kB [84, 117, 118].",
+   "vi": "Đến nay, đã xác định được nhiều protein có khả năng tương tác với merlin, gồm các protein ERM [94, 95], CD44 [96, 97], F-actin [98], paxillin [99], vi ống [100], βII-spectrin [101], β1-integrin [102], β-fodrin [99], đồng yếu tố điều hòa của bộ trao đổi Na<sup>+</sup>-H<sup>+</sup> (NHE-RF) [103, 104], SCHIP-1 [105], cơ chất tyrosin kinase điều hòa bởi yếu tố tăng trưởng tế bào gan (HRS) [106, 107], kinase hoạt hóa bởi p21 số 1 và 2 (Pak1 và Pak2), Rac1, tiểu đơn vị RIβ của protein kinase A [108, 109], các thành phần của liên kết tế bào qua trung gian cadherin [110], PIKE-L [chất tăng cường phosphatidylinositol-3-kinase (PI3K)] [111, 112], erbin (protein tương tác với erbB2) [113, 114], Hippo [115, 116] và NF-κB [84, 117, 118]."
+  },
+  {
+   "id": "s45",
+   "en": "Major protein interactions are summarized in Table 10.1.",
+   "vi": "Các tương tác protein chính được tóm tắt trong Bảng 10.1."
+  },
+  {
+   "id": "s46",
+   "en": "<b>Fig. 10.2</b> Schematic diagram of merlin action. This diagram shows how Rac1 and Pak help convert the merlin protein from a closed conformation to an open conformation by",
+   "vi": "<b>Hình 10.2</b> Sơ đồ cơ chế hoạt động của merlin. Sơ đồ cho thấy Rac1 và Pak giúp chuyển protein merlin từ cấu hình đóng sang cấu hình mở bằng cách phosphoryl hóa protein. Nhờ đó, merlin ở cấu hình mở có thể tương tác với CD44 và giúp nối khung xương actin với màng tế bào. Kinase hoạt hóa bởi p21 số 2 (Pak2) được chứng minh phosphoryl hóa merlin tại serin 518, qua đó làm bất hoạt chức năng của nó. Merlin được hoạt hóa nhờ khử phosphoryl bởi myosin phosphatase (MYPT-1-PP1δ). (Phỏng theo Surgery of the Ear. 6th Ed. Eds. PMPH. 2010)"
+  },
+  {
+   "id": "s47",
+   "en": "Presently, how these protein-protein interactions relate to the tumor suppressor activity of merlin is not well understood.",
+   "vi": "Hiện nay, mối liên hệ giữa các tương tác protein – protein này với hoạt tính ức chế khối u của merlin vẫn chưa được hiểu rõ."
+  },
+  {
+   "id": "s48",
+   "en": "Merlin is located in the cell membrane and binds to transmembrane proteins and actin with its N-terminal FERM domain. Merlin’s ability to function as a growth regulator is also related to its ability to form such intramolecular associations [119].",
+   "vi": "Merlin nằm ở màng tế bào và gắn với các protein xuyên màng và actin bằng vùng FERM đầu tận N. Khả năng điều hòa tăng trưởng của merlin cũng liên quan tới khả năng tạo các liên kết nội phân tử như vậy [119]."
+  },
+  {
+   "id": "s49",
+   "en": "Two such interactions have been identified.",
+   "vi": "Đã xác định được hai tương tác như thế."
+  },
+  {
+   "id": "s50",
+   "en": "The first interaction is between residues that fold the N-terminal end of the protein onto itself, while the second interaction folds the entire protein so that there is no contact between N-and C-terminal ends of the protein [84, 105, 117].",
+   "vi": "Tương tác thứ nhất là giữa các gốc làm gập đầu tận N của protein lên chính nó, còn tương tác thứ hai gập toàn bộ protein sao cho không có tiếp xúc giữa đầu tận N và C [84, 105, 117]."
+  },
+  {
+   "id": "s51",
+   "en": "In a fashion similar to the ERM proteins, merlin may cycle between the “open” and “closed” conformations that differentially determine whether it binds with the ERM proteins or other molecules to transduce merlin’s growth inhibition signal [120].",
+   "vi": "Tương tự các protein ERM, merlin có thể luân chuyển giữa cấu hình “mở” và “đóng”, quyết định việc nó gắn với các protein ERM hay các phân tử khác để truyền tín hiệu ức chế tăng trưởng của merlin [120]."
+  },
+  {
+   "id": "s52",
+   "en": "Merlin’s function is regulated by phosphorylation [108, 109].",
+   "vi": "Chức năng của merlin được điều hòa bằng phosphoryl hóa [108, 109]."
+  },
+  {
+   "id": "s53",
+   "en": "Phosphorylation of the C-terminus disrupts N-terminal and C-terminal binding, which favors the “open” configuration of merlin.",
+   "vi": "Phosphoryl hóa đầu tận C phá vỡ liên kết giữa đầu tận N và C, thuận lợi cho cấu hình “mở” của merlin."
+  },
+  {
+   "id": "s54",
+   "en": "In this state, proliferation is favored.",
+   "vi": "Ở trạng thái này, tăng sinh được ưu thế."
+  },
+  {
+   "id": "s55",
+   "en": "In the “closed” configuration, where the N-terminal FERM and C-terminal domains are bound to each other, merlin mediates contact-dependent growth inhibition.",
+   "vi": "Ở cấu hình “đóng”, khi vùng FERM đầu tận N và vùng đầu tận C gắn với nhau, merlin làm trung gian cho ức chế tăng trưởng phụ thuộc tiếp xúc."
+  },
+  {
+   "id": "s56",
+   "en": "The association of merlin with CD44 and B1-integrin raises the possibility that merlin might function as a molecular switch in the signaling pathways.",
+   "vi": "Sự liên kết của merlin với CD44 và β1-integrin làm nảy sinh khả năng merlin có thể hoạt động như một công tắc phân tử trong các con đường tín hiệu."
+  },
+  {
+   "id": "s57",
+   "en": "CD44 is a transmembrane hyaluronic acid receptor implicated in cell-cell adhesion, cell-matrix adhesion, cell motility, and metastasis [92, 103].",
+   "vi": "CD44 là một glycoprotein xuyên màng, thụ thể của acid hyaluronic, có liên quan đến kết dính tế bào – tế bào, kết dính tế bào – chất nền, vận động tế bào và di căn [92, 103]."
+  },
+  {
+   "id": "s58",
+   "en": "Merlin mediates contact inhibition of cell growth through signals from the extracellular matrix.",
+   "vi": "Merlin làm trung gian cho ức chế tiếp xúc đối với tăng trưởng tế bào thông qua các tín hiệu từ chất nền ngoại bào."
+  },
+  {
+   "id": "s59",
+   "en": "At high cell density, merlin becomes hypophosphorylated and inhibits cell growth in response to hyaluronate, a mucopolysaccharide that surrounds cells [121].",
+   "vi": "Ở mật độ tế bào cao, merlin trở nên giảm phosphoryl hóa và ức chế tăng trưởng tế bào để đáp ứng với hyaluronat, một mucopolysaccharid bao quanh tế bào [121]."
+  },
+  {
+   "id": "s60",
+   "en": "At low cell density, merlin is phosphorylated, growth permissive, and exists in a complex with ezrin, moesin, and CD44.",
+   "vi": "Ở mật độ tế bào thấp, merlin được phosphoryl hóa, cho phép tăng trưởng và tồn tại trong phức hợp với ezrin, moesin và CD44."
+  },
+  {
+   "id": "s61",
+   "en": "CD44 is also thought to associate with anti-mitogenic signals, such as CD44-dependent MYPT1 phosphatase, which hypophosphorylate merlin at the C-terminus and maintain the closed configuration to inhibit cell growth.",
+   "vi": "CD44 cũng được cho là liên kết với các tín hiệu chống phân bào, như MYPT1 phosphatase phụ thuộc CD44, vốn giảm phosphoryl hóa merlin ở đầu tận C và duy trì cấu hình đóng để ức chế tăng trưởng tế bào."
+  },
+  {
+   "id": "s62",
+   "en": "In this manner, CD44 may amplify the function of hyaluronate, which also maintains merlin in a hypophosphorylated state and signals growth arrest.",
+   "vi": "Theo cách này, CD44 có thể khuếch đại chức năng của hyaluronat, chất cũng duy trì merlin ở trạng thái giảm phosphoryl hóa và phát tín hiệu ngừng tăng trưởng."
+  },
+  {
+   "id": "s63",
+   "en": "These data indicate that merlin and CD44 form a molecular switch that specifies growth arrest or proliferation.",
+   "vi": "Các dữ liệu này cho thấy merlin và CD44 tạo thành một công tắc phân tử quy định ngừng tăng trưởng hay tăng sinh."
+  },
+  {
+   "id": "s64",
+   "en": "<b>Table 10.1</b> Major protein-protein interactions that modulate merlin’s growth regulatory function",
+   "vi": "<b>Bảng 10.1</b> Các tương tác protein – protein chính điều biến chức năng điều hòa tăng trưởng của merlin"
+  },
+  {
+   "id": "s65",
+   "en": "Various pro-mitogenic signals act via activating kinases that phosphorylate merlin, disrupt the binding between the N-terminal FERM and C-terminal domains, and allow for a growth-permissive configuration.",
+   "vi": "Nhiều tín hiệu thúc đẩy phân bào tác động qua việc hoạt hóa các kinase phosphoryl hóa merlin, phá vỡ liên kết giữa vùng FERM đầu tận N và vùng đầu tận C, tạo ra cấu hình cho phép tăng trưởng."
+  },
+  {
+   "id": "s66",
+   "en": "For instance, Rac1, a member of the RhoGTPase family, has been demonstrated to promote the phosphorylation of merlin, thereby inactivating its growth suppressor mechanism [109, 110].",
+   "vi": "Chẳng hạn, Rac1, một thành viên họ RhoGTPase, được chứng minh thúc đẩy phosphoryl hóa merlin, qua đó bất hoạt cơ chế ức chế tăng trưởng của nó [109, 110]."
+  },
+  {
+   "id": "s67",
+   "en": "Among the effects of Rac1 and Cdc42 GTPases, members of the p21-activated kinase (PAK) family have demonstrated interactions with merlin.",
+   "vi": "Trong số các tác động của GTPase Rac1 và Cdc42, các thành viên họ kinase hoạt hóa bởi p21 (PAK) đã cho thấy có tương tác với merlin."
+  },
+  {
+   "id": "s68",
+   "en": "Specifically, Pak2 has been shown to phosphorylate merlin at serine 518 and inactivate its function [91, 105, 122, 123].",
+   "vi": "Cụ thể, Pak2 được chứng minh phosphoryl hóa merlin tại serin 518 và làm bất hoạt chức năng của nó [91, 105, 122, 123]."
+  },
+  {
+   "id": "s69",
+   "en": "Other pro-mitogenic signals act by directly degrading merlin.",
+   "vi": "Các tín hiệu thúc đẩy phân bào khác tác động bằng cách phân hủy trực tiếp merlin."
+  },
+  {
+   "id": "s70",
+   "en": "The cyclic AMP-protein kinase A (PKA) pathway and AKT signaling pathways both modulate merlin phosphorylation and ubiquitination.",
+   "vi": "Con đường AMP vòng – protein kinase A (PKA) và con đường tín hiệu AKT đều điều biến sự phosphoryl hóa và gắn ubiquitin của merlin."
+  },
+  {
+   "id": "s71",
+   "en": "Activating these pathways drives merlin into its open, growth-permissive configuration and tags merlin for proteasome-mediated degradation, both of which disrupt its tumor suppressor function [124].",
+   "vi": "Hoạt hóa các con đường này đưa merlin sang cấu hình mở, cho phép tăng trưởng, và đánh dấu merlin để phân hủy qua trung gian proteasom, mà cả hai đều phá vỡ chức năng ức chế khối u của nó [124]."
+  },
+  {
+   "id": "s72",
+   "en": "Kissil et al. [121] also reported an interaction between merlin and Pak1, and merlin could inhibit the activation dynamic of Pak1.",
+   "vi": "Kissil và cs. [121] cũng báo cáo tương tác giữa merlin và Pak1, và merlin có thể ức chế động học hoạt hóa của Pak1."
+  },
+  {
+   "id": "s73",
+   "en": "Loss of merlin expression leads to the inappropriate activation of Pak1, while overexpression of merlin results in the inhibition of Pak1 activity.",
+   "vi": "Mất biểu hiện merlin dẫn tới hoạt hóa Pak1 không thích hợp, còn biểu hiện quá mức merlin ức chế hoạt tính Pak1."
+  },
+  {
+   "id": "s74",
+   "en": "Conversely, merlin is activated by dephosphorylation at serine 518, which occurs on serum withdrawal or on cell-cell or cell-matrix contact [119].",
+   "vi": "Ngược lại, merlin được hoạt hóa nhờ khử phosphoryl tại serin 518, xảy ra khi rút huyết thanh hoặc khi có tiếp xúc tế bào – tế bào hay tế bào – chất nền [119]."
+  },
+  {
+   "id": "s75",
+   "en": "Although the members of the PAK family have been implicated in various cellular processes, such as cytoskeletal reorganization and apoptotic signaling, their exact roles and functions have not been clearly defined.",
+   "vi": "Dù các thành viên họ PAK được cho là tham gia nhiều quá trình tế bào như tái tổ chức khung xương tế bào và tín hiệu chết theo chương trình, vai trò và chức năng chính xác của chúng vẫn chưa được xác định rõ."
+  },
+  {
+   "id": "s76",
+   "en": "Jin et al. [125] identified the myosin phosphatase (MYPT-1-PP1) as a merlin phosphatase.",
+   "vi": "Jin và cs. [125] xác định myosin phosphatase (MYPT-1-PP1δ) là một phosphatase của merlin."
+  },
+  {
+   "id": "s77",
+   "en": "Interestingly, the cellular MYPT-1-PP1 -specific inhibitor, CPI-17, could cause decreased merlin activity by merlin phosphorylation, Ras activation, and transformation.",
+   "vi": "Điều thú vị là chất ức chế đặc hiệu MYPT-1-PP1δ trong tế bào, CPI-17, có thể làm giảm hoạt tính merlin thông qua phosphoryl hóa merlin, hoạt hóa Ras và chuyển dạng tế bào."
+  },
+  {
+   "id": "s78",
+   "en": "These results implicate MYPT-1-PP1 and CPI-17 as important regulatory components in the merlin tumor suppressor pathway.",
+   "vi": "Các kết quả này cho thấy MYPT-1-PP1δ và CPI-17 là những thành phần điều hòa quan trọng trong con đường ức chế khối u của merlin."
+  },
+  {
+   "id": "s79",
+   "en": "The activities of the ERM proteins are controlled by selfassociation of the proteins’ N-terminal and C-terminal regions [126, 127].",
+   "vi": "Hoạt tính của các protein ERM được kiểm soát nhờ sự tự liên kết giữa vùng đầu tận N và đầu tận C của protein [126, 127]."
+  },
+  {
+   "id": "s80",
+   "en": "The ERM proteins can exist in the “closed” conformation, where the N-and C-terminal regions undergo an intramolecular interaction, thus folding the protein to mask the conserved actin-binding site (Fig. 10.3).",
+   "vi": "Các protein ERM có thể tồn tại ở cấu hình “đóng”, trong đó vùng đầu tận N và C tương tác nội phân tử, làm gập protein lại và che vị trí gắn actin bảo tồn (Hình 10.3)."
+  },
+  {
+   "id": "s81",
+   "en": "The molecule can be converted to the “open” conformation in which the intramolecular interaction is disrupted by signals such as phosphorylation or treatment with phosphoinositides [107, 121, 128].",
+   "vi": "Phân tử có thể chuyển sang cấu hình “mở”, trong đó tương tác nội phân tử bị phá vỡ bởi các tín hiệu như phosphoryl hóa hoặc xử lý bằng phosphoinositid [107, 121, 128]."
+  },
+  {
+   "id": "s82",
+   "en": "The association between merlin and HRS, a substrate implicated in the signaling pathway initiated by hepatocyte growth factor (HGF) binding to the c-met receptor [120], appears to be regulated by protein folding [105].",
+   "vi": "Liên kết giữa merlin và HRS – một cơ chất tham gia con đường tín hiệu khởi đầu khi yếu tố tăng trưởng tế bào gan (HGF) gắn với thụ thể c-met [120] – dường như được điều hòa bởi sự gập protein [105]."
+  },
+  {
+   "id": "s83",
+   "en": "These results suggest that the ability of merlin to cycle between the “open” and “closed” conformations may integrate CD44 and HGF signaling pathways.",
+   "vi": "Các kết quả này gợi ý khả năng luân chuyển giữa cấu hình “mở” và “đóng” của merlin có thể tích hợp các con đường tín hiệu CD44 và HGF."
+  },
+  {
+   "id": "s84",
+   "en": "All these findings are relevant to growth regulation.",
+   "vi": "Tất cả các phát hiện này đều liên quan đến điều hòa tăng trưởng."
+  },
+  {
+   "id": "s85",
+   "en": "Also, merlin can exert its activity by inhibiting phosphatidylinositol 3-kinase (PI3-kinase) through binding to PIKE-L, a brain-specific GTPase that binds to PI3-kinase and stimulates its lipid kinase activity [109].",
+   "vi": "Ngoài ra, merlin có thể phát huy hoạt tính bằng cách ức chế phosphatidylinositol 3-kinase (PI3-kinase) thông qua gắn với PIKE-L, một GTPase đặc hiệu ở não gắn với PI3-kinase và kích thích hoạt tính lipid kinase của nó [109]."
+  },
+  {
+   "id": "s86",
+   "en": "This finding suggests that PIKE-L is an important mediator of merlin growth suppression.",
+   "vi": "Phát hiện này gợi ý PIKE-L là chất trung gian quan trọng của tác dụng ức chế tăng trưởng của merlin."
+  },
+  {
+   "id": "s87",
+   "en": "Along this notion, we have found that the PI3-kinase/Akt pathway is activated in VS [129, 130].",
+   "vi": "Theo hướng này, chúng tôi đã phát hiện con đường PI3-kinase/Akt được hoạt hóa trong VS [129, 130]."
+  },
+  {
+   "id": "s88",
+   "en": "The configuration of merlin also modulates the function of downstream proteins, such as B1-integrin.",
+   "vi": "Cấu hình của merlin cũng điều biến chức năng của các protein hạ nguồn như β1-integrin."
+  },
+  {
+   "id": "s89",
+   "en": "B1-integrin is involved in cell-cell adhesion and is a key protein that drives contact-dependent growth arrest.",
+   "vi": "β1-integrin tham gia kết dính tế bào – tế bào và là protein then chốt thúc đẩy ngừng tăng trưởng phụ thuộc tiếp xúc."
+  },
+  {
+   "id": "s90",
+   "en": "The N-terminal FERM domain of merlin interacts with the transcription factor Yesassociated protein 1 (YAP1) and with large tumor suppressor genes 1 and 2 (LATS1/2).",
+   "vi": "Vùng FERM đầu tận N của merlin tương tác với yếu tố phiên mã protein liên kết Yes 1 (YAP1) và với các gen ức chế khối u lớn 1 và 2 (LATS1/2)."
+  },
+  {
+   "id": "s91",
+   "en": "LATS1/2 is thought to drive hypophosphorylation of YAP1, allowing for YAP1 relocation to the nucleus and inhibition of B1-integrin-dependent cell adhesion.",
+   "vi": "LATS1/2 được cho là thúc đẩy giảm phosphoryl hóa YAP1, cho phép YAP1 chuyển vào nhân và ức chế kết dính tế bào phụ thuộc β1-integrin."
+  },
+  {
+   "id": "s92",
+   "en": "When merlin is phosphorylated, by pro-mitotic kinases such as Pak2, FERM, and C-terminal domain interactions with YAP1 and LATS1/2 are reduced, resulting in YAP1 dephosphorylation and suppression of B1\u0000integrin-mediated growth arrest.",
+   "vi": "Khi merlin bị phosphoryl hóa bởi các kinase thúc đẩy phân bào như Pak2, tương tác của vùng FERM và vùng đầu tận C với YAP1 và LATS1/2 giảm, dẫn tới khử phosphoryl YAP1 và ức chế sự ngừng tăng trưởng qua trung gian β1-integrin."
+  },
+  {
+   "id": "s93",
+   "en": "Thus, merlin phosphorylation is both mediated by upstream proteins and can regulate the function of downstream effectors involved in growth arrest and proliferation [131].",
+   "vi": "Như vậy, phosphoryl hóa merlin vừa chịu sự chi phối của các protein thượng nguồn vừa có thể điều hòa chức năng của các chất hiệu ứng hạ nguồn tham gia ngừng tăng trưởng và tăng sinh [131]."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "merlin",
+   "term": "merlin",
+   "pos": "noun",
+   "ipa": "/ˈmɜːrlɪn/",
+   "meaning_vi": "merlin",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Protein ức chế khối u do gen NF2 mã hóa.",
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "merlin",
+     "vi_surface": "merlin"
+    },
+    {
+     "sentence_id": "s3",
+     "surface": "merlin",
+     "vi_surface": "merlin"
+    },
+    {
+     "sentence_id": "s8",
+     "surface": "Merlin",
+     "vi_surface": "Merlin"
+    }
+   ]
+  },
+  {
+   "id": "proliferation",
+   "term": "proliferation",
+   "pos": "noun",
+   "ipa": "/prəˌlɪfəˈreɪʃən/",
+   "meaning_vi": "tăng sinh",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Tế bào phân chia làm tăng số lượng.",
+   "occurrences": [
+    {
+     "sentence_id": "s17",
+     "surface": "proliferation",
+     "vi_surface": "tăng sinh"
+    },
+    {
+     "sentence_id": "s21",
+     "surface": "proliferation",
+     "vi_surface": "tăng sinh"
+    },
+    {
+     "sentence_id": "s54",
+     "surface": "proliferation",
+     "vi_surface": "tăng sinh"
+    }
+   ]
+  },
+  {
+   "id": "tumor-suppressor",
+   "term": "tumor suppressor",
+   "pos": "noun phrase",
+   "ipa": "/ˈtjuːmər səˈprɛsər/",
+   "meaning_vi": "ức chế khối u",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Gen/protein kìm hãm tế bào tăng sinh quá mức.",
+   "occurrences": [
+    {
+     "sentence_id": "s19",
+     "surface": "Tumor Suppressor",
+     "vi_surface": "ức chế khối u"
+    },
+    {
+     "sentence_id": "s28",
+     "surface": "tumor suppressor",
+     "vi_surface": "ức chế khối u"
+    },
+    {
+     "sentence_id": "s39",
+     "surface": "tumor suppressor",
+     "vi_surface": "ức chế khối u"
+    }
+   ]
+  },
+  {
+   "id": "gestation",
+   "term": "gestation",
+   "pos": "noun",
+   "ipa": "/dʒɛˈsteɪʃən/",
+   "meaning_vi": "thai kỳ",
+   "category": "physiology",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s31",
+     "surface": "gestation",
+     "vi_surface": "thai kỳ"
+    }
+   ]
+  },
+  {
+   "id": "vestibular-schwannoma",
+   "term": "vestibular schwannoma",
+   "pos": "noun phrase",
+   "ipa": "/vɛˈstɪbjələr ʃwɑːˈnoʊmə/",
+   "meaning_vi": "u bao sợi thần kinh tiền đình",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "schwann",
+     "type": "root",
+     "meaning_vi": "tế bào Schwann"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s43",
+     "surface": "Vestibular schwannoma",
+     "vi_surface": "u bao sợi thần kinh tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "signaling-pathway",
+   "term": "signaling pathway",
+   "pos": "noun phrase",
+   "ipa": "/ˈsɪɡnəlɪŋ ˈpæθweɪ/",
+   "meaning_vi": "đường tín hiệu",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Chuỗi phân tử truyền tín hiệu trong tế bào.",
+   "occurrences": [
+    {
+     "sentence_id": "s56",
+     "surface": "signaling pathways",
+     "vi_surface": "đường tín hiệu"
+    },
+    {
+     "sentence_id": "s70",
+     "surface": "signaling pathways",
+     "vi_surface": "đường tín hiệu"
+    },
+    {
+     "sentence_id": "s82",
+     "surface": "signaling pathway",
+     "vi_surface": "đường tín hiệu"
+    }
+   ]
+  },
+  {
+   "id": "contact-inhibition",
+   "term": "contact inhibition",
+   "pos": "noun phrase",
+   "ipa": "/ˈkɒntækt ˌɪnhɪˈbɪʃən/",
+   "meaning_vi": "ức chế tiếp xúc",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Tế bào ngừng phân chia khi chạm nhau.",
+   "occurrences": [
+    {
+     "sentence_id": "s58",
+     "surface": "contact inhibition",
+     "vi_surface": "ức chế tiếp xúc"
+    }
+   ]
+  }
+ ]
+}

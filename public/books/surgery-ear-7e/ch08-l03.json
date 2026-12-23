@@ -603,6 +603,34 @@
    ]
   },
   {
+   "id": "sensorineural-hearing-loss",
+   "term": "sensorineural hearing loss",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛnsəriˈnjʊərəl ˈhɪərɪŋ lɒs/",
+   "meaning_vi": "nghe kém tiếp nhận",
+   "category": "disease",
+   "level": 1,
+   "definition_vi": "Nghe kém do tổn thương ốc tai hoặc dây thần kinh thính giác.",
+   "abbreviation": "SNHL",
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "sensorineural hearing loss",
+     "vi_surface": "nghe kém tiếp nhận"
+    },
+    {
+     "sentence_id": "s40",
+     "surface": "sensorineural hearing loss",
+     "vi_surface": "nghe kém tiếp nhận"
+    },
+    {
+     "sentence_id": "s42",
+     "surface": "sensorineural hearing loss",
+     "vi_surface": "nghe kém tiếp nhận"
+    }
+   ]
+  },
+  {
    "id": "syndromic",
    "term": "syndromic",
    "pos": "adjective",

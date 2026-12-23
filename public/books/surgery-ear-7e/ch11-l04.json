@@ -1,0 +1,1018 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch11",
+ "lesson_id": "ch11-l04",
+ "title_en": "Tuning Fork",
+ "title_vi": "Âm thoa",
+ "specialty": "ent",
+ "source": {
+  "pages": "172-173"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "172"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s13"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s14"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "page_marker",
+   "page": "173"
+  },
+  {
+   "id": "b8",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s22"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s23",
+    "s24"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "sentence_ids": [
+      "s25"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s26"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s27"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s28"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "sentence_ids": [
+      "s29"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s30",
+      "s31"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s32",
+      "s33",
+      "s34",
+      "s35"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s36",
+      "s37"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s38"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s39",
+    "s40",
+    "s41"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Tuning Fork",
+   "vi": "Âm thoa"
+  },
+  {
+   "id": "s2",
+   "en": "The tuning fork exam is a simple and effective means for the assessment of hearing loss.",
+   "vi": "Khám bằng âm thoa là cách đơn giản và hiệu quả để đánh giá nghe kém."
+  },
+  {
+   "id": "s3",
+   "en": "Although a more accurate hearing assessment can be obtained with audiometry, the tuning fork exam is still considered a reliable means to confirm surgical candidacy in patients with conductive or mixed hearing loss.",
+   "vi": "Dù đo thính lực cho kết quả chính xác hơn, khám âm thoa vẫn được coi là phương tiện đáng tin cậy để khẳng định chỉ định phẫu thuật ở người bệnh nghe kém dẫn truyền hay hỗn hợp."
+  },
+  {
+   "id": "s4",
+   "en": "The first test using the tuning forks is the Weber test, which assesses laterality with bone conduction.",
+   "vi": "Nghiệm pháp đầu tiên là nghiệm pháp Weber, đánh giá sự lệch bên bằng đường xương."
+  },
+  {
+   "id": "s5",
+   "en": "This test is performed by placing the vibrating tuning fork on the glabella or the central incisor and asking the patient to localize the sound.",
+   "vi": "Nghiệm pháp được thực hiện bằng cách đặt âm thoa đang rung lên gốc mũi (glabella) hoặc răng cửa giữa và yêu cầu người bệnh định vị âm thanh."
+  },
+  {
+   "id": "s6",
+   "en": "The normal response is midline.",
+   "vi": "Đáp ứng bình thường là nghe ở giữa."
+  },
+  {
+   "id": "s7",
+   "en": "Lateralization to one side indicates possible conductive hearing loss in the ipsilateral ear or sensorineural hearing loss in the contralateral ear.",
+   "vi": "Lệch về một bên gợi ý có thể nghe kém dẫn truyền ở tai cùng bên hoặc nghe kém tiếp nhận ở tai đối bên."
+  },
+  {
+   "id": "s8",
+   "en": "The examiner then proceeds to test each ear with the Rinne test, which is performed by first placing the vibrating tuning fork on the mastoid process and then within 1 cm of the external auditory canal, with the patient queried to identify the location which is loudest.",
+   "vi": "Sau đó, người khám làm nghiệm pháp Rinne cho từng tai: đặt âm thoa đang rung lên mỏm chũm rồi đưa ra cách ống tai ngoài trong vòng 1 cm, hỏi người bệnh vị trí nào nghe to hơn."
+  },
+  {
+   "id": "s9",
+   "en": "The normal response is to hear the tuning fork immediately next to the ear louder than when it is against the mastoid, indicating that air conduction is louder than bone conduction.",
+   "vi": "Đáp ứng bình thường là nghe âm thoa to hơn khi ở ngay cạnh tai so với khi áp vào mỏm chũm, tức đường khí to hơn đường xương."
+  },
+  {
+   "id": "s10",
+   "en": "If bone conduction is greater than air conduction, then there is likely a conductive hearing loss in that ear.",
+   "vi": "Nếu đường xương to hơn đường khí thì nhiều khả năng tai đó nghe kém dẫn truyền."
+  },
+  {
+   "id": "s11",
+   "en": "The difference between air conduction and bone conduction at which bone conduction becomes louder than air conduction varies by the frequency of the tuning fork (Table 11.3).",
+   "vi": "Mức chênh giữa đường khí và đường xương mà tại đó đường xương trở nên to hơn đường khí thay đổi theo tần số của âm thoa (Bảng 11.3)."
+  },
+  {
+   "id": "s12",
+   "en": "Bone conduction greater than air conduction with the most commonly used 512 Hz tuning fork indicates an air bone gap of at least 30–45 dB [34].",
+   "vi": "Đường xương to hơn đường khí với âm thoa 512 Hz thường dùng cho thấy khoảng cách khí – xương ít nhất 30–45 dB [34]."
+  },
+  {
+   "id": "s13",
+   "en": "<b>Table 11.3</b> Estimation of hearing loss by Rinne exam Estimated conductive loss 20–30 dB 30–45 dB 45–60 dB",
+   "vi": "<b>Bảng 11.3</b> Ước lượng mức nghe kém bằng nghiệm pháp Rinne Mức nghe kém dẫn truyền ước lượng 20–30 dB 30–45 dB 45–60 dB"
+  },
+  {
+   "id": "s14",
+   "en": "Head and Neck",
+   "vi": "Đầu và cổ"
+  },
+  {
+   "id": "s15",
+   "en": "Otalgia, hearing loss, and tinnitus may all be symptoms of underlying pathology elsewhere in the head and neck; as such, a thorough head and neck examination is often indicated.",
+   "vi": "Đau tai, nghe kém và ù tai đều có thể là triệu chứng của bệnh lý nền ở nơi khác vùng đầu cổ; vì vậy, khám đầu cổ kỹ lưỡng thường được chỉ định."
+  },
+  {
+   "id": "s16",
+   "en": "Unilateral middle ear effusion with associated conductive or mixed hearing loss in an adult may be a presenting condition for a nasopharyngeal mass [26], and nasopharyngoscopy or MRI is indicated.",
+   "vi": "Ứ dịch tai giữa một bên kèm nghe kém dẫn truyền hay hỗn hợp ở người lớn có thể là biểu hiện của khối u vòm mũi họng [26], và cần nội soi vòm hoặc chụp MRI."
+  },
+  {
+   "id": "s17",
+   "en": "Even bilateral middle ear effusions may be likewise associated with nasopharyngeal masses, and investigation is warranted for persistent or recurrent problems with no obvious inflammatory etiology.",
+   "vi": "Ngay cả ứ dịch tai giữa hai bên cũng có thể liên quan đến khối u vòm mũi họng, và cần thăm dò khi vấn đề dai dẳng hay tái diễn mà không có nguyên nhân viêm rõ ràng."
+  },
+  {
+   "id": "s18",
+   "en": "Otalgia in the absence of any ear findings can also be a referred symptom of pharyngeal or laryngeal malignancy and should be further evaluated with thorough head and neck examination and possible flexible nasopharyngoscopy [5].",
+   "vi": "Đau tai mà không có dấu hiệu gì ở tai cũng có thể là triệu chứng quy chiếu của ung thư họng hay thanh quản, cần được đánh giá thêm bằng khám đầu cổ kỹ lưỡng và có thể nội soi vòm họng ống mềm [5]."
+  },
+  {
+   "id": "s19",
+   "en": "Pulsatile or objective tinnitus requires head and neck examination as well, with attention to the cranial nerves.",
+   "vi": "Ù tai theo nhịp mạch hay ù tai khách quan cũng đòi hỏi khám đầu cổ, chú ý các dây thần kinh sọ."
+  },
+  {
+   "id": "s20",
+   "en": "In patients with pulsatile tinnitus, auscultation of the neck can reveal bruits and raise suspicion for carotid artery stenosis [20].",
+   "vi": "Ở người bệnh ù tai theo nhịp mạch, nghe vùng cổ có thể phát hiện tiếng thổi và làm nghi ngờ hẹp động mạch cảnh [20]."
+  },
+  {
+   "id": "s21",
+   "en": "Additionally, improvement in the tinnitus with compression of the neck is more suggestive of a venous cause [20].",
+   "vi": "Ngoài ra, ù tai cải thiện khi ép vùng cổ gợi ý nhiều hơn tới nguyên nhân tĩnh mạch [20]."
+  },
+  {
+   "id": "s22",
+   "en": "Vestibular Examination",
+   "vi": "Khám tiền đình"
+  },
+  {
+   "id": "s23",
+   "en": "Evaluation of the vestibular system is reliant upon assessing eye movements.",
+   "vi": "Đánh giá hệ tiền đình dựa vào khảo sát cử động mắt."
+  },
+  {
+   "id": "s24",
+   "en": "The theoretical basis for the use of eye movements in the evaluation of the vestibular system is as follows:",
+   "vi": "Cơ sở lý thuyết của việc dùng cử động mắt để đánh giá hệ tiền đình như sau:"
+  },
+  {
+   "id": "s25",
+   "en": "If there is a unilateral weakness, then the contralateral vestibular system sends signal while the ipsilateral vestibular system is silent, which is then interpreted as head movement to the contralateral side [7].",
+   "vi": "Nếu có giảm chức năng một bên thì hệ tiền đình đối bên phát tín hiệu trong khi hệ tiền đình cùng bên im lặng, và tín hiệu này được diễn giải như đầu đang chuyển động sang bên đối diện [7]."
+  },
+  {
+   "id": "s26",
+   "en": "The eyes then drift toward the side of the weakness in order to keep fixation and counter the aberrant signal indicating head movement to the contralateral side [7].",
+   "vi": "Mắt khi đó trôi về phía bên giảm chức năng để giữ điểm nhìn và bù lại tín hiệu sai lệch báo đầu chuyển động sang bên đối diện [7]."
+  },
+  {
+   "id": "s27",
+   "en": "The central processing system compensates for this drift by exerting a series of fast saccades toward the contralateral side to correct the eye drift and keep the eyes focused on the subject, resulting in nystagmus [7].",
+   "vi": "Hệ xử lý trung ương bù trừ cho sự trôi này bằng một loạt sóng giật nhanh (saccade) hướng về bên đối diện để chỉnh lại sự trôi của mắt và giữ mắt tập trung vào vật, tạo nên rung giật nhãn cầu [7]."
+  },
+  {
+   "id": "s28",
+   "en": "Evaluation of nystagmus involves identifying:",
+   "vi": "Đánh giá rung giật nhãn cầu bao gồm xác định:"
+  },
+  {
+   "id": "s29",
+   "en": "Spontaneous or evoked by maneuvers (i.e., Dix-Hallpike maneuver)",
+   "vi": "Tự phát hay khởi phát bởi nghiệm pháp (ví dụ nghiệm pháp Dix-Hallpike)"
+  },
+  {
+   "id": "s30",
+   "en": "Direction – Direction is also denoted by the fast phase of the nystagmus.",
+   "vi": "Hướng – Hướng được quy ước theo pha nhanh của rung giật nhãn cầu."
+  },
+  {
+   "id": "s31",
+   "en": "Nystagmus can be described as horizontal, vertical, or torsional geotropic (beating toward ground) or apogeotropic (beating away from the ground) [7].",
+   "vi": "Rung giật nhãn cầu có thể là ngang, dọc hoặc xoay, hướng đất (geotropic, đập về phía mặt đất) hay ngược đất (apogeotropic, đập ra xa mặt đất) [7]."
+  },
+  {
+   "id": "s32",
+   "en": "Intensity – Nystagmus is graded as first, second, or third degree.",
+   "vi": "Cường độ – Rung giật nhãn cầu được phân thành độ một, độ hai hay độ ba."
+  },
+  {
+   "id": "s33",
+   "en": "First degree occurs when the nystagmus occurs at end gaze in the direction of the fast phase of the nystagmus.",
+   "vi": "Độ một là khi rung giật xuất hiện ở cuối tầm nhìn theo hướng pha nhanh."
+  },
+  {
+   "id": "s34",
+   "en": "Second degree describes nystagmus at midgaze and gaze in the direction of the fast phase.",
+   "vi": "Độ hai mô tả rung giật khi nhìn thẳng và khi nhìn theo hướng pha nhanh."
+  },
+  {
+   "id": "s35",
+   "en": "Third degree describes nystagmus occurring in all horizontal directions including toward the slowphase side [7].",
+   "vi": "Độ ba mô tả rung giật xuất hiện ở mọi hướng nhìn ngang, kể cả hướng về phía pha chậm [7]."
+  },
+  {
+   "id": "s36",
+   "en": "Direction fixed or direction changing Frenzel lenses are magnifying lenses that prevent fixation which can make the nystagmus more pronounced and aid in diagnosis without recording in clinic or at the bedside.",
+   "vi": "Hướng cố định hay hướng thay đổi Kính Frenzel là loại kính phóng đại ngăn cản sự định thị, giúp rung giật nhãn cầu rõ hơn và hỗ trợ chẩn đoán mà không cần ghi hình tại phòng khám hay tại giường."
+  },
+  {
+   "id": "s37",
+   "en": "Recording tests such as electronystagmography or videonystagmography provide an objective evaluation of vestibular function.",
+   "vi": "Các thăm dò có ghi hình như điện động nhãn đồ hay video động nhãn đồ cho phép đánh giá khách quan chức năng tiền đình."
+  },
+  {
+   "id": "s38",
+   "en": "Fistula Test",
+   "vi": "Nghiệm pháp rò"
+  },
+  {
+   "id": "s39",
+   "en": "The fistula test describes applying pressure to the tympanic membrane and observing for subjective vertigo (subjectively positive fistula test) or eye deviation (objective positive fistula test).",
+   "vi": "Nghiệm pháp rò là tạo áp lực lên màng nhĩ và quan sát xem có chóng mặt chủ quan (nghiệm pháp rò dương tính chủ quan) hay lệch mắt (nghiệm pháp rò dương tính khách quan)."
+  },
+  {
+   "id": "s40",
+   "en": "A positive fistula test is associated with oval or round window fistula, post-stapedectomy perilymph leaks, semicircular canal fistula, endolymphatic hydrops, labyrinthitis, or syphilis [35, 36].",
+   "vi": "Nghiệm pháp rò dương tính gặp trong rò cửa sổ bầu dục hay cửa sổ tròn, rò ngoại dịch sau mổ cắt xương bàn đạp, rò ống bán khuyên, phù nội dịch, viêm mê nhĩ hay giang mai [35, 36]."
+  },
+  {
+   "id": "s41",
+   "en": "In addition to a positive fistula test, superior semicircular canal dehiscence can also demonstrate nystagmus with pressure applied to the tragus [37, 38].",
+   "vi": "Ngoài nghiệm pháp rò dương tính, hở ống bán khuyên trên còn có thể gây rung giật nhãn cầu khi tạo áp lực lên bình tai [37, 38]."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "tuning-fork",
+   "term": "tuning fork",
+   "pos": "noun phrase",
+   "ipa": "/ˈtjuːnɪŋ fɔːrk/",
+   "meaning_vi": "âm thoa",
+   "category": "instrument",
+   "level": 1,
+   "definition_vi": "Dụng cụ phát âm chuẩn dùng trong nghiệm pháp Weber, Rinne.",
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "Tuning Fork",
+     "vi_surface": "Âm thoa"
+    },
+    {
+     "sentence_id": "s2",
+     "surface": "tuning fork",
+     "vi_surface": "âm thoa"
+    },
+    {
+     "sentence_id": "s3",
+     "surface": "tuning fork",
+     "vi_surface": "âm thoa"
+    }
+   ]
+  },
+  {
+   "id": "weber-test",
+   "term": "Weber test",
+   "pos": "noun phrase",
+   "ipa": "/ˈvɛbər tɛst/",
+   "meaning_vi": "nghiệm pháp Weber",
+   "category": "investigation",
+   "level": 1,
+   "definition_vi": "Đặt âm thoa ở đường giữa, xem âm lệch về tai nào.",
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "Weber test",
+     "vi_surface": "nghiệm pháp Weber"
+    }
+   ]
+  },
+  {
+   "id": "conductive-hearing-loss",
+   "term": "conductive hearing loss",
+   "pos": "noun phrase",
+   "ipa": "/kənˈdʌktɪv ˈhɪrɪŋ lɔːs/",
+   "meaning_vi": "nghe kém dẫn truyền",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "conductive hearing loss",
+     "vi_surface": "nghe kém dẫn truyền"
+    },
+    {
+     "sentence_id": "s10",
+     "surface": "conductive hearing loss",
+     "vi_surface": "nghe kém dẫn truyền"
+    }
+   ]
+  },
+  {
+   "id": "sensorineural-hearing-loss",
+   "term": "sensorineural hearing loss",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛnsəriˈnjʊərəl ˈhɪərɪŋ lɒs/",
+   "meaning_vi": "nghe kém tiếp nhận",
+   "category": "disease",
+   "level": 1,
+   "definition_vi": "Nghe kém do tổn thương ốc tai hoặc dây thần kinh thính giác.",
+   "abbreviation": "SNHL",
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "sensorineural hearing loss",
+     "vi_surface": "nghe kém tiếp nhận"
+    }
+   ]
+  },
+  {
+   "id": "mastoid",
+   "term": "mastoid",
+   "pos": "noun",
+   "ipa": "/ˈmæstɔɪd/",
+   "meaning_vi": "xương chũm",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần xương thái dương sau tai, chứa các tế bào khí.",
+   "morphology": [
+    {
+     "part": "mast-",
+     "type": "root",
+     "meaning_vi": "vú"
+    },
+    {
+     "part": "-oid",
+     "type": "suffix",
+     "meaning_vi": "giống như"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "mastoid",
+     "vi_surface": "chũm"
+    },
+    {
+     "sentence_id": "s9",
+     "surface": "mastoid",
+     "vi_surface": "chũm"
+    }
+   ]
+  },
+  {
+   "id": "external-auditory-canal",
+   "term": "external auditory canal",
+   "pos": "noun phrase",
+   "ipa": "/ɪkˈstɜːrnəl ˈɔːdɪtɔːri kəˈnæl/",
+   "meaning_vi": "ống tai ngoài",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "EAC",
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "external auditory canal",
+     "vi_surface": "ống tai ngoài"
+    }
+   ]
+  },
+  {
+   "id": "rinne-test",
+   "term": "Rinne test",
+   "pos": "noun phrase",
+   "ipa": "/ˈrɪnə tɛst/",
+   "meaning_vi": "nghiệm pháp Rinne",
+   "category": "investigation",
+   "level": 1,
+   "definition_vi": "So sánh dẫn truyền đường khí và đường xương ở một tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "Rinne test",
+     "vi_surface": "nghiệm pháp Rinne"
+    }
+   ]
+  },
+  {
+   "id": "tinnitus",
+   "term": "tinnitus",
+   "pos": "noun",
+   "ipa": "/ˈtɪnɪtəs/",
+   "meaning_vi": "ù tai",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Nghe tiếng kêu trong tai khi không có nguồn âm bên ngoài.",
+   "occurrences": [
+    {
+     "sentence_id": "s15",
+     "surface": "tinnitus",
+     "vi_surface": "ù tai"
+    },
+    {
+     "sentence_id": "s19",
+     "surface": "tinnitus",
+     "vi_surface": "Ù tai"
+    },
+    {
+     "sentence_id": "s21",
+     "surface": "tinnitus",
+     "vi_surface": "ù tai"
+    }
+   ]
+  },
+  {
+   "id": "otalgia",
+   "term": "otalgia",
+   "pos": "noun",
+   "ipa": "/oʊˈtældʒiə/",
+   "meaning_vi": "đau tai",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Cảm giác đau ở tai.",
+   "morphology": [
+    {
+     "part": "ot-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-algia",
+     "type": "suffix",
+     "meaning_vi": "đau"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s15",
+     "surface": "Otalgia",
+     "vi_surface": "Đau tai"
+    },
+    {
+     "sentence_id": "s18",
+     "surface": "Otalgia",
+     "vi_surface": "Đau tai"
+    }
+   ]
+  },
+  {
+   "id": "middle-ear-effusion",
+   "term": "middle ear effusion",
+   "pos": "noun phrase",
+   "ipa": "/ˈmɪdəl ɪər ɪˈfjuːʒən/",
+   "meaning_vi": "dịch tai giữa",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Dịch đọng trong hòm nhĩ, làm giảm dẫn truyền.",
+   "occurrences": [
+    {
+     "sentence_id": "s16",
+     "surface": "middle ear effusion",
+     "vi_surface": "dịch tai giữa"
+    },
+    {
+     "sentence_id": "s17",
+     "surface": "middle ear effusions",
+     "vi_surface": "dịch tai giữa"
+    }
+   ]
+  },
+  {
+   "id": "stenosis",
+   "term": "stenosis",
+   "pos": "noun",
+   "ipa": "/stəˈnoʊsɪs/",
+   "meaning_vi": "hẹp",
+   "category": "sign",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "sten-",
+     "type": "root",
+     "meaning_vi": "hẹp"
+    },
+    {
+     "part": "-osis",
+     "type": "suffix",
+     "meaning_vi": "tình trạng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s20",
+     "surface": "stenosis",
+     "vi_surface": "hẹp"
+    }
+   ]
+  },
+  {
+   "id": "pulsatile-tinnitus",
+   "term": "pulsatile tinnitus",
+   "pos": "noun phrase",
+   "ipa": "/ˈpʌlsətaɪl ˈtɪnɪtəs/",
+   "meaning_vi": "ù tai theo nhịp mạch",
+   "category": "symptom",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s20",
+     "surface": "pulsatile tinnitus",
+     "vi_surface": "ù tai theo nhịp mạch"
+    }
+   ]
+  },
+  {
+   "id": "unilateral-weakness",
+   "term": "unilateral weakness",
+   "pos": "noun phrase",
+   "ipa": "/ˌjuːnɪˈlætərəl ˈwiːknəs/",
+   "meaning_vi": "giảm đáp ứng một bên",
+   "category": "sign",
+   "level": 2,
+   "definition_vi": "Một bên tai đáp ứng nghiệm pháp nhiệt kém hơn bên kia.",
+   "abbreviation": "UW",
+   "occurrences": [
+    {
+     "sentence_id": "s25",
+     "surface": "unilateral weakness"
+    }
+   ]
+  },
+  {
+   "id": "aberrant",
+   "term": "aberrant",
+   "pos": "adjective",
+   "ipa": "/æˈbɛrənt/",
+   "meaning_vi": "lạc chỗ",
+   "category": "academic",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "ab-",
+     "type": "prefix",
+     "meaning_vi": "rời xa"
+    },
+    {
+     "part": "err-",
+     "type": "root",
+     "meaning_vi": "đi lạc"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s26",
+     "surface": "aberrant"
+    }
+   ]
+  },
+  {
+   "id": "nystagmus",
+   "term": "nystagmus",
+   "pos": "noun",
+   "ipa": "/nɪˈstæɡməs/",
+   "meaning_vi": "rung giật nhãn cầu",
+   "category": "sign",
+   "level": 1,
+   "definition_vi": "Cử động mắt nhịp nhàng, không tự chủ.",
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "nystagmus",
+     "vi_surface": "rung giật nhãn cầu"
+    },
+    {
+     "sentence_id": "s28",
+     "surface": "nystagmus",
+     "vi_surface": "rung giật nhãn cầu"
+    },
+    {
+     "sentence_id": "s30",
+     "surface": "nystagmus",
+     "vi_surface": "rung giật nhãn cầu"
+    }
+   ]
+  },
+  {
+   "id": "saccade",
+   "term": "saccade",
+   "pos": "noun",
+   "ipa": "/səˈkɑːd/",
+   "meaning_vi": "saccade",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Cử động mắt nhanh chuyển điểm nhìn.",
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "saccades",
+     "vi_surface": "saccade"
+    }
+   ]
+  },
+  {
+   "id": "dix-hallpike-maneuver",
+   "term": "Dix-Hallpike maneuver",
+   "pos": "noun phrase",
+   "ipa": "/dɪks ˈhɔːlpaɪk məˈnuːvər/",
+   "meaning_vi": "nghiệm pháp Dix-Hallpike",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Đặt tư thế đầu để gây rung giật nhãn cầu trong chóng mặt tư thế.",
+   "occurrences": [
+    {
+     "sentence_id": "s29",
+     "surface": "Dix-Hallpike maneuver",
+     "vi_surface": "nghiệm pháp Dix-Hallpike"
+    }
+   ]
+  },
+  {
+   "id": "geotropic",
+   "term": "geotropic",
+   "pos": "adjective",
+   "ipa": "/ˌdʒiːoʊˈtrɒpɪk/",
+   "meaning_vi": "hướng đất",
+   "category": "sign",
+   "level": 3,
+   "definition_vi": "Rung giật nhãn cầu đập về phía mặt đất.",
+   "morphology": [
+    {
+     "part": "geo-",
+     "type": "root",
+     "meaning_vi": "đất"
+    },
+    {
+     "part": "-tropic",
+     "type": "suffix",
+     "meaning_vi": "hướng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s31",
+     "surface": "geotropic",
+     "vi_surface": "hướng đất"
+    }
+   ]
+  },
+  {
+   "id": "electronystagmography",
+   "term": "electronystagmography",
+   "pos": "noun",
+   "ipa": "/ɪˌlɛktroʊˌnɪstæɡˈmɒɡrəfi/",
+   "meaning_vi": "điện động nhãn đồ",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Ghi rung giật nhãn cầu bằng điện cực quanh mắt.",
+   "abbreviation": "ENG",
+   "morphology": [
+    {
+     "part": "electro-",
+     "type": "prefix",
+     "meaning_vi": "điện"
+    },
+    {
+     "part": "-graphy",
+     "type": "suffix",
+     "meaning_vi": "ghi"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s37",
+     "surface": "electronystagmography",
+     "vi_surface": "điện động nhãn đồ"
+    }
+   ]
+  },
+  {
+   "id": "videonystagmography",
+   "term": "videonystagmography",
+   "pos": "noun",
+   "ipa": "/ˌvɪdioʊˌnɪstæɡˈmɒɡrəfi/",
+   "meaning_vi": "động nhãn đồ ghi hình",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Ghi cử động mắt bằng camera hồng ngoại.",
+   "abbreviation": "VNG",
+   "occurrences": [
+    {
+     "sentence_id": "s37",
+     "surface": "videonystagmography"
+    }
+   ]
+  },
+  {
+   "id": "fistula",
+   "term": "fistula",
+   "pos": "noun",
+   "ipa": "/ˈfɪstʃələ/",
+   "meaning_vi": "lỗ rò",
+   "category": "sign",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s38",
+     "surface": "Fistula"
+    },
+    {
+     "sentence_id": "s39",
+     "surface": "fistula"
+    },
+    {
+     "sentence_id": "s40",
+     "surface": "fistula"
+    }
+   ]
+  },
+  {
+   "id": "tympanic-membrane",
+   "term": "tympanic membrane",
+   "pos": "noun phrase",
+   "ipa": "/tɪmˈpænɪk ˈmɛmbreɪn/",
+   "meaning_vi": "màng nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "TM",
+   "morphology": [
+    {
+     "part": "tympan(o)-",
+     "type": "root",
+     "meaning_vi": "trống, màng nhĩ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s39",
+     "surface": "tympanic membrane",
+     "vi_surface": "màng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "vertigo",
+   "term": "vertigo",
+   "pos": "noun",
+   "ipa": "/ˈvɜːrtɪɡoʊ/",
+   "meaning_vi": "chóng mặt",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s39",
+     "surface": "vertigo",
+     "vi_surface": "chóng mặt"
+    }
+   ]
+  },
+  {
+   "id": "semicircular-canal",
+   "term": "semicircular canal",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛmiˈsɜːrkjələr kəˈnæl/",
+   "meaning_vi": "ống bán khuyên",
+   "category": "anatomy",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "semi-",
+     "type": "prefix",
+     "meaning_vi": "nửa"
+    },
+    {
+     "part": "circul-",
+     "type": "root",
+     "meaning_vi": "vòng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s40",
+     "surface": "semicircular canal",
+     "vi_surface": "ống bán khuyên"
+    }
+   ]
+  },
+  {
+   "id": "endolymphatic-hydrops",
+   "term": "endolymphatic hydrops",
+   "pos": "noun phrase",
+   "ipa": "/ˌɛndoʊlɪmˈfætɪk ˈhaɪdrɒps/",
+   "meaning_vi": "phù nội dịch",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Ứ nội dịch trong mê nhĩ màng, cơ chế của bệnh Ménière.",
+   "morphology": [
+    {
+     "part": "hydr-",
+     "type": "root",
+     "meaning_vi": "nước"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s40",
+     "surface": "endolymphatic hydrops",
+     "vi_surface": "phù nội dịch"
+    }
+   ]
+  },
+  {
+   "id": "perilymph",
+   "term": "perilymph",
+   "pos": "noun",
+   "ipa": "/ˈpɛrɪlɪmf/",
+   "meaning_vi": "ngoại dịch",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Dịch giàu natri bao quanh mê nhĩ màng.",
+   "morphology": [
+    {
+     "part": "peri-",
+     "type": "prefix",
+     "meaning_vi": "quanh"
+    },
+    {
+     "part": "lymph",
+     "type": "root",
+     "meaning_vi": "dịch"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s40",
+     "surface": "perilymph",
+     "vi_surface": "ngoại dịch"
+    }
+   ]
+  },
+  {
+   "id": "tragus",
+   "term": "tragus",
+   "pos": "noun",
+   "ipa": "/ˈtreɪɡəs/",
+   "meaning_vi": "bình tai",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s41",
+     "surface": "tragus",
+     "vi_surface": "bình tai"
+    }
+   ]
+  },
+  {
+   "id": "superior-semicircular-canal-dehiscence",
+   "term": "superior semicircular canal dehiscence",
+   "pos": "noun phrase",
+   "ipa": "/suːˈpɪəriər ˌsɛmiˈsɜːrkjʊlər kəˈnæl dɪˈhɪsəns/",
+   "meaning_vi": "hở ống bán khuyên trên",
+   "category": "disease",
+   "level": 3,
+   "definition_vi": "Mất lớp xương phủ ống bán khuyên trên, tạo cửa sổ thứ ba.",
+   "abbreviation": "SSCD",
+   "occurrences": [
+    {
+     "sentence_id": "s41",
+     "surface": "superior semicircular canal dehiscence",
+     "vi_surface": "hở ống bán khuyên trên"
+    }
+   ]
+  }
+ ]
+}

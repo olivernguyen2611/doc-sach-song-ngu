@@ -649,14 +649,37 @@
      "vi_surface": "cống tiền đình"
     },
     {
-     "sentence_id": "s6",
-     "surface": "vestibular aqueduct",
-     "vi_surface": "cống tiền đình"
-    },
-    {
      "sentence_id": "s7",
      "surface": "vestibular aqueduct",
      "vi_surface": "cống tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "sensorineural-hearing-loss",
+   "term": "sensorineural hearing loss",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛnsəriˈnjʊərəl ˈhɪərɪŋ lɒs/",
+   "meaning_vi": "nghe kém tiếp nhận",
+   "category": "disease",
+   "level": 1,
+   "definition_vi": "Nghe kém do tổn thương ốc tai hoặc dây thần kinh thính giác.",
+   "abbreviation": "SNHL",
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "sensorineural hearing loss",
+     "vi_surface": "nghe kém tiếp nhận"
+    },
+    {
+     "sentence_id": "s8",
+     "surface": "sensorineural hearing loss",
+     "vi_surface": "nghe kém tiếp nhận"
+    },
+    {
+     "sentence_id": "s29",
+     "surface": "sensorineural hearing loss",
+     "vi_surface": "nghe kém tiếp nhận"
     }
    ]
   },
@@ -681,6 +704,23 @@
      "sentence_id": "s6",
      "surface": "temporal bone",
      "vi_surface": "xương thái dương"
+    }
+   ]
+  },
+  {
+   "id": "enlarged-vestibular-aqueduct",
+   "term": "enlarged vestibular aqueduct",
+   "pos": "noun phrase",
+   "ipa": "/ɪnˈlɑːrdʒd vɛˈstɪbjʊlər ˈækwɪdʌkt/",
+   "meaning_vi": "cống tiền đình giãn rộng",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Dị dạng tai trong hay gặp gây nghe kém ở trẻ.",
+   "abbreviation": "EVA",
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "enlarged vestibular aqueduct"
     }
    ]
   },

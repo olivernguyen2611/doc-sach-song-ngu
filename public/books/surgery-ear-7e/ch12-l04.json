@@ -1,0 +1,1418 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch12",
+ "lesson_id": "ch12-l04",
+ "title_en": "Specialized Testing",
+ "title_vi": "Các thăm dò chuyên biệt",
+ "specialty": "ent",
+ "source": {
+  "pages": "183-184"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "183"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s4"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s5",
+    "s6",
+    "s7"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s8",
+    "s9",
+    "s10",
+    "s11"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s29"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "figure",
+   "image": "images/ch12-l04-fig1.webp",
+   "alt_vi": "Hình 12.6 Dạng sóng đáp ứng thính giác thân não bình thường",
+   "caption_sentence_ids": [
+    "s37"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "page_marker",
+   "page": "184"
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s38",
+    "s39",
+    "s40",
+    "s41"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s42",
+    "s43",
+    "s44",
+    "s45",
+    "s46",
+    "s47",
+    "s48",
+    "s49"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s50",
+    "s51",
+    "s52",
+    "s53",
+    "s54",
+    "s55"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s56",
+    "s57",
+    "s58",
+    "s59",
+    "s60",
+    "s61",
+    "s62",
+    "s63"
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s64",
+    "s65",
+    "s66",
+    "s67",
+    "s68",
+    "s69",
+    "s70"
+   ]
+  },
+  {
+   "id": "b18",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s71"
+   ]
+  },
+  {
+   "id": "b19",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s72",
+    "s73"
+   ]
+  },
+  {
+   "id": "b20",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s74"
+   ]
+  },
+  {
+   "id": "b21",
+   "type": "references",
+   "items": [
+    {
+     "sentence_ids": [
+      "s75"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s76"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s77"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s78"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s79"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s80"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s81"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s82"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s83"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s84"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s85"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s86"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s87"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s88"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s89"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s90"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s91"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s92"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s93"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s94"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s95"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s96"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s97"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s98"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s99"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s100"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s101"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s102"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s103"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s104"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s105"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s106"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s107"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s108"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s109"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s110"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s111"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s112"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s113"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s114"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s115"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s116"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s117"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s118"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s119"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s120"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s121"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s122"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s123"
+     ]
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Specialized Testing",
+   "vi": "Các thăm dò chuyên biệt"
+  },
+  {
+   "id": "s2",
+   "en": "The basic immittance battery is a good starting point for patients with suspected hearing loss.",
+   "vi": "Bộ thăm dò trở kháng cơ bản là điểm khởi đầu tốt cho người bệnh nghi ngờ nghe kém."
+  },
+  {
+   "id": "s3",
+   "en": "However, further testing may be required if the basic battery is abnormal or if other tests are more sensitive or feasible, such as in children or functional hearing loss.",
+   "vi": "Tuy nhiên, có thể cần thăm dò thêm nếu bộ cơ bản bất thường, hoặc khi các thăm dò khác nhạy hơn hay khả thi hơn, chẳng hạn ở trẻ em hoặc trong nghe kém chức năng."
+  },
+  {
+   "id": "s4",
+   "en": "Otoacoustic Emissions (OAEs)",
+   "vi": "Âm ốc tai (OAE)"
+  },
+  {
+   "id": "s5",
+   "en": "OAEs are sounds that arise in the ear canal when the TM receives vibrations transmitted backwards through the middle ear from the cochlea.",
+   "vi": "OAE là những âm phát sinh trong ống tai khi màng nhĩ nhận các rung động truyền ngược qua tai giữa từ ốc tai."
+  },
+  {
+   "id": "s6",
+   "en": "These vibrations occur as a nonlinear by-product of the cochlear amplification mechanism that is generated by outer hair cells (OHCs) [34].",
+   "vi": "Các rung động này là sản phẩm phụ phi tuyến của cơ chế khuếch đại ốc tai do tế bào lông ngoài (outer hair cell – OHC) tạo ra [34]."
+  },
+  {
+   "id": "s7",
+   "en": "The OHCs restore the traveling wave’s energy that is lost as it progresses along the basilar membrane, but at the same time this amplification system transfers energy in the “reverse” direction along the basilar membrane that causes differential oscillating fluid pressure on the oval and round windows causing vibration of the ossicles and TM to produce measurable sounds in the ear canal [35].",
+   "vi": "OHC khôi phục năng lượng của sóng truyền bị mất đi khi sóng tiến dọc màng đáy, nhưng đồng thời hệ khuếch đại này cũng truyền năng lượng theo chiều “ngược” dọc màng đáy, gây dao động áp lực dịch khác biệt ở cửa sổ bầu dục và cửa sổ tròn, làm chuỗi xương con và màng nhĩ rung, tạo ra âm đo được trong ống tai [35]."
+  },
+  {
+   "id": "s8",
+   "en": "There are two major categories of OAEs: spontaneous and evoked.",
+   "vi": "Có hai nhóm OAE chính: tự phát và khơi gợi."
+  },
+  {
+   "id": "s9",
+   "en": "Spontaneous OAEs are limited in their clinical significance [36].",
+   "vi": "OAE tự phát có ý nghĩa lâm sàng hạn chế [36]."
+  },
+  {
+   "id": "s10",
+   "en": "Evoked OAEs (EOAEs) are elicited by a sound stimulus and are recorded by a sensitive microphone.",
+   "vi": "OAE khơi gợi (evoked OAE – EOAE) được khởi phát bằng một kích thích âm và được ghi bằng micro nhạy."
+  },
+  {
+   "id": "s11",
+   "en": "The two most clinically useful EOAEs are transient otoacoustic emissions (TEOAEs) and distortion product otoacoustic emissions (DPOAEs).",
+   "vi": "Hai loại EOAE hữu ích nhất trên lâm sàng là âm ốc tai thoáng qua (transient OAE – TEOAE) và âm ốc tai sản phẩm méo (distortion product OAE – DPOAE)."
+  },
+  {
+   "id": "s12",
+   "en": "With TEOAEs, a transient click or tone burst is presented to the ear, and a subsequent response occurs following a brief time delay.",
+   "vi": "Với TEOAE, một tiếng click hoặc đoạn âm ngắn thoáng qua được phát vào tai, và đáp ứng xuất hiện sau một khoảng trễ ngắn."
+  },
+  {
+   "id": "s13",
+   "en": "TEOAEs are broadband emissions that reflect the spectrum of the evoking stimuli.",
+   "vi": "TEOAE là âm phát băng rộng, phản ánh phổ của kích thích khơi gợi."
+  },
+  {
+   "id": "s14",
+   "en": "Click stimuli generally evoke broadband responses, while tone bursts are more frequency specific [37].",
+   "vi": "Kích thích click thường khơi gợi đáp ứng băng rộng, còn các đoạn âm thì đặc hiệu tần số hơn [37]."
+  },
+  {
+   "id": "s15",
+   "en": "While TEOAEs are not frequency specific, they give information about frequency bands between 1 kHz and 4–5 kHz [38].",
+   "vi": "Dù TEOAE không đặc hiệu tần số, chúng cung cấp thông tin về các dải tần giữa 1 kHz và 4–5 kHz [38]."
+  },
+  {
+   "id": "s16",
+   "en": "Averaged emission responses are alternately stored in two separate memory locations so that two responses are obtained and can be correlated as wave reproducibility.",
+   "vi": "Các đáp ứng trung bình hóa được lưu luân phiên vào hai vùng nhớ riêng để thu được hai đáp ứng và có thể đối chiếu dưới dạng độ lặp lại của sóng."
+  },
+  {
+   "id": "s17",
+   "en": "As the wave reproducibility increases, one can be more confident that an emission is present.",
+   "vi": "Độ lặp lại càng cao thì càng chắc chắn có âm phát."
+  },
+  {
+   "id": "s18",
+   "en": "If wave reproducibility is >50% and the signal-to-noise ratio (SNR) is at least 3 dB (often 6 dB), the TEOAE response is usually accepted as present [20, 39].",
+   "vi": "Nếu độ lặp lại >50% và tỉ số tín hiệu trên nhiễu (SNR) ít nhất 3 dB (thường 6 dB), đáp ứng TEOAE thường được chấp nhận là có [20, 39]."
+  },
+  {
+   "id": "s19",
+   "en": "If TEOAEs are present, this demonstrates that hearing, up to the cochlea’s OHCs, is normal or has no more than approximately a 30–40 dB SNHL in that frequency band [22].",
+   "vi": "Nếu có TEOAE, điều đó cho thấy sức nghe cho tới OHC của ốc tai là bình thường hoặc không nghe kém tiếp nhận quá khoảng 30–40 dB ở dải tần đó [22]."
+  },
+  {
+   "id": "s20",
+   "en": "DPOAEs are relatively frequency-specific OAEs that occur in response to two simultaneous brief pure tones of different frequencies (F1, F2).",
+   "vi": "DPOAE là loại OAE tương đối đặc hiệu tần số, xuất hiện khi đáp ứng với hai đơn âm ngắn đồng thời có tần số khác nhau (F1, F2)."
+  },
+  {
+   "id": "s21",
+   "en": "When the two stimuli are reasonably close in frequency, interaction on the basilar membrane results in the production of energy at other discrete frequencies, which are arithmetically related to the frequencies of the primaries (f2–f1, 2f1–f2, 2f2–f1) [20, 40].",
+   "vi": "Khi hai kích thích đủ gần nhau về tần số, tương tác trên màng đáy tạo ra năng lượng ở các tần số rời rạc khác, có quan hệ số học với tần số của hai âm gốc (f2–f1, 2f1–f2, 2f2–f1) [20, 40]."
+  },
+  {
+   "id": "s22",
+   "en": "DPOAEs occur simultaneously, as the two pure tones are evoking the responses.",
+   "vi": "DPOAE xuất hiện đồng thời, vì hai đơn âm đang khơi gợi đáp ứng."
+  },
+  {
+   "id": "s23",
+   "en": "The 2f1–f2 DPOAE usually has the greatest amplitude and is most commonly measured to screen for an emission [41].",
+   "vi": "DPOAE 2f1–f2 thường có biên độ lớn nhất và hay được đo nhất để sàng lọc âm phát [41]."
+  },
+  {
+   "id": "s24",
+   "en": "The actual cochlear frequency region assessed is closest to the F2 tone [15].",
+   "vi": "Vùng tần số ốc tai thực sự được đánh giá gần nhất với âm F2 [15]."
+  },
+  {
+   "id": "s25",
+   "en": "DPOAEs are generally used to estimate cochlear function in the 1–8 kHz range, and numerous points per octave can be evaluated.",
+   "vi": "DPOAE thường dùng để ước lượng chức năng ốc tai trong dải 1–8 kHz, và có thể đánh giá nhiều điểm trên mỗi quãng tám."
+  },
+  {
+   "id": "s26",
+   "en": "Multivariate analysis is used to detect DPOAEs taking into account DPOAE amplitude and SNR.",
+   "vi": "Phân tích đa biến được dùng để phát hiện DPOAE, có tính đến biên độ DPOAE và SNR."
+  },
+  {
+   "id": "s27",
+   "en": "If the DPOAE amplitude is sufficient and exceeds the background noise, often with DPOAE amplitude 6 dB or more above mean noise level, the DPOAE is often considered to be present.",
+   "vi": "Nếu biên độ DPOAE đủ lớn và vượt nhiễu nền, thường là cao hơn mức nhiễu trung bình từ 6 dB trở lên, DPOAE thường được coi là có."
+  },
+  {
+   "id": "s28",
+   "en": "DPOAEs are generally not absent until hearing loss is worse than 40–50 dB [42].",
+   "vi": "DPOAE thường chỉ mất khi nghe kém nặng hơn 40–50 dB [42]."
+  },
+  {
+   "id": "s29",
+   "en": "Auditory Brain Stem Response",
+   "vi": "Đáp ứng thính giác thân não"
+  },
+  {
+   "id": "s30",
+   "en": "The ABR is the most clinically useful transient evoked response as it can be used for estimating hearing thresholds, neonatal hearing screening, furthering the differential diagnosis, and intraoperative monitoring.",
+   "vi": "ABR là đáp ứng khơi gợi thoáng qua hữu ích nhất trên lâm sàng vì có thể dùng để ước lượng ngưỡng nghe, sàng lọc thính lực sơ sinh, hỗ trợ chẩn đoán phân biệt và theo dõi trong mổ."
+  },
+  {
+   "id": "s31",
+   "en": "The ABR waveform contains 5–7 peaks that occur within 10 ms after stimulus onset presented at suprathreshold levels (Fig. 12.6).",
+   "vi": "Dạng sóng ABR chứa 5–7 đỉnh xuất hiện trong vòng 10 ms sau khi bắt đầu kích thích ở mức trên ngưỡng (Hình 12.6)."
+  },
+  {
+   "id": "s32",
+   "en": "This waveform is a representation of the synchronized neuronal discharges from the auditory nerve through brain stem structures.",
+   "vi": "Dạng sóng này biểu thị các phóng điện thần kinh đồng bộ từ dây thần kinh thính giác qua các cấu trúc thân não."
+  },
+  {
+   "id": "s33",
+   "en": "The first five waves have received the most attention clinically, and extensive research has been conducted to delineate generator sites [43].",
+   "vi": "Năm sóng đầu được quan tâm nhiều nhất trên lâm sàng, và đã có nhiều nghiên cứu nhằm xác định vị trí phát sinh [43]."
+  },
+  {
+   "id": "s34",
+   "en": "Wave I arises from the distal auditory nerve, whereas wave II arises from the proximal eighth nerve.",
+   "vi": "Sóng I phát sinh từ phần xa của dây thần kinh thính giác, còn sóng II từ phần gần của dây VIII."
+  },
+  {
+   "id": "s35",
+   "en": "Wave III is primarily generated by the cochlear nuclei and wave IV by the superior olivary complex.",
+   "vi": "Sóng III chủ yếu do các nhân ốc tai tạo ra, còn sóng IV do phức hợp trám trên."
+  },
+  {
+   "id": "s36",
+   "en": "Wave V (most prominent peak) appears to originate from the lateral lemniscus as it approaches the inferior colliculus (IC), whereas the trough following wave V may originate from the IC [43, 44].",
+   "vi": "Sóng V (đỉnh rõ nhất) dường như xuất phát từ dải bên khi nó tiến tới củ não sinh tư dưới (inferior colliculus – IC), còn rãnh sau sóng V có thể xuất phát từ IC [43, 44]."
+  },
+  {
+   "id": "s37",
+   "en": "<b>Fig. 12.6</b> Normal auditory brain stem response waveforms",
+   "vi": "<b>Hình 12.6</b> Dạng sóng đáp ứng thính giác thân não bình thường"
+  },
+  {
+   "id": "s38",
+   "en": "ABR results are affected by several variables including core temperature, stimuli intensity, gender, and age.",
+   "vi": "Kết quả ABR chịu ảnh hưởng của nhiều yếu tố, gồm thân nhiệt trung tâm, cường độ kích thích, giới tính và tuổi."
+  },
+  {
+   "id": "s39",
+   "en": "Very early in life, only waves I, III, and V are apparent, with wave I having greater amplitude than V. Their absolute latencies as well as interwave latencies are prolonged relative to adults [20].",
+   "vi": "Trong giai đoạn rất sớm của cuộc đời, chỉ thấy rõ sóng I, III và V, với sóng I có biên độ lớn hơn sóng V. Thời gian tiềm tuyệt đối cũng như thời gian tiềm giữa các sóng đều kéo dài hơn so với người lớn [20]."
+  },
+  {
+   "id": "s40",
+   "en": "In general, females show shorter absolute and interwave latency values and larger amplitudes [45].",
+   "vi": "Nhìn chung, nữ giới có thời gian tiềm tuyệt đối và giữa các sóng ngắn hơn, biên độ lớn hơn [45]."
+  },
+  {
+   "id": "s41",
+   "en": "ABR results are also altered by muscular activity, but results are not affected by sleep, sedation, or most general anesthetics.",
+   "vi": "Kết quả ABR cũng bị thay đổi bởi hoạt động cơ, nhưng không bị ảnh hưởng bởi giấc ngủ, thuốc an thần hay phần lớn các thuốc mê toàn thân."
+  },
+  {
+   "id": "s42",
+   "en": "During ABR testing, AC or BC stimuli are introduced to the ear of interest, and far-field recordings of electrical discharges are obtained.",
+   "vi": "Khi đo ABR, kích thích đường khí hoặc đường xương được đưa vào tai cần đánh giá, và các phóng điện được ghi ở trường xa."
+  },
+  {
+   "id": "s43",
+   "en": "Both clicks (broadband) and narrow-spectrum stimuli (tone burst or tone pips) are used to elicit the ABR.",
+   "vi": "Cả click (băng rộng) lẫn kích thích phổ hẹp (đoạn âm hay xung âm) đều được dùng để khơi gợi ABR."
+  },
+  {
+   "id": "s44",
+   "en": "The ABR is not a test of hearing itself but rather of the physiological function of the auditory nerve and brain stem in which results can be extrapolated.",
+   "vi": "ABR không phải là thăm dò sức nghe mà là thăm dò chức năng sinh lý của dây thần kinh thính giác và thân não, từ đó có thể suy luận ra kết quả."
+  },
+  {
+   "id": "s45",
+   "en": "Clicks of high intensity levels are the commonly used stimuli in neurodiagnostic ABR because their abrupt rise time and broad spectrum enhance neural synchrony giving robust responses; however, these results are dominated by the high-frequency region, and lower-frequency tone pips have been used to circumvent effects of high\u0000fre-quency cochlear hearing loss.",
+   "vi": "Click cường độ cao là kích thích thường dùng trong ABR chẩn đoán thần kinh vì thời gian khởi phát đột ngột và phổ rộng giúp tăng đồng bộ thần kinh, cho đáp ứng rõ; tuy nhiên, kết quả này bị chi phối bởi vùng tần số cao, nên các xung âm tần số thấp hơn đã được dùng để tránh ảnh hưởng của nghe kém tại ốc tai ở tần số cao."
+  },
+  {
+   "id": "s46",
+   "en": "During neurodiagnostic testing, latencies and amplitudes of waves are analyzed.",
+   "vi": "Khi đo chẩn đoán thần kinh, thời gian tiềm và biên độ các sóng được phân tích."
+  },
+  {
+   "id": "s47",
+   "en": "Absolute values differ, but normal adult maximum absolute latencies include wave I, 2.0–2.1 ms; wave III, 4.15–4.25 ms; and wave V, 6.1–6.2 ms [46–48].",
+   "vi": "Giá trị tuyệt đối có khác nhau, nhưng thời gian tiềm tuyệt đối tối đa bình thường ở người lớn gồm sóng I 2,0–2,1 ms; sóng III 4,15–4,25 ms; và sóng V 6,1–6,2 ms [46–48]."
+  },
+  {
+   "id": "s48",
+   "en": "The upper limits for the interwave latencies (IWL) are I–III, 2.40–2.50 ms; III–V, 2.20–2.40 ms; and I–V, 4.40–4.60 ms.",
+   "vi": "Giới hạn trên của thời gian tiềm giữa các sóng (interwave latency – IWL) là I–III 2,40–2,50 ms; III–V 2,20–2,40 ms; và I–V 4,40–4,60 ms."
+  },
+  {
+   "id": "s49",
+   "en": "An interaural latency difference (ILD) of wave V of more than 0.3–0.4 ms is considered abnormal.",
+   "vi": "Chênh lệch thời gian tiềm giữa hai tai (interaural latency difference – ILD) của sóng V trên 0,3–0,4 ms được coi là bất thường."
+  },
+  {
+   "id": "s50",
+   "en": "CHL reduces the effective stimulus intensity level activating the cochlea.",
+   "vi": "CHL làm giảm cường độ kích thích hiệu dụng tác động lên ốc tai."
+  },
+  {
+   "id": "s51",
+   "en": "Therefore, absolute latency values at a given air conduction stimulus intensity level are prolonged consistent with latencies expected for the intensity level actually reaching the cochlea.",
+   "vi": "Do đó, giá trị thời gian tiềm tuyệt đối ở một mức cường độ kích thích đường khí nhất định sẽ kéo dài, phù hợp với thời gian tiềm dự kiến ở mức cường độ thực sự tới ốc tai."
+  },
+  {
+   "id": "s52",
+   "en": "Most notably, the ABR will often show a clear, reliable wave I that is significantly delayed and will usually still be recordable even with a maximal CHL.",
+   "vi": "Đáng chú ý nhất, ABR thường cho thấy sóng I rõ, đáng tin cậy nhưng trễ rõ rệt, và thường vẫn ghi được ngay cả khi CHL tối đa."
+  },
+  {
+   "id": "s53",
+   "en": "The ABR will show good morphology that is just shifted to the right.",
+   "vi": "ABR sẽ có hình thái tốt, chỉ dịch sang phải."
+  },
+  {
+   "id": "s54",
+   "en": "This is because all absolute latencies will be delayed; however, IWL will be normal.",
+   "vi": "Đó là vì mọi thời gian tiềm tuyệt đối đều trễ; tuy nhiên, IWL vẫn bình thường."
+  },
+  {
+   "id": "s55",
+   "en": "There will be an elevation in ABR thresholds (lowest dB where wave V is initially observed), and ABR for bone conduction click stimulation will be normal.",
+   "vi": "Ngưỡng ABR (mức dB thấp nhất mà sóng V bắt đầu xuất hiện) sẽ tăng, và ABR với kích thích click đường xương sẽ bình thường."
+  },
+  {
+   "id": "s56",
+   "en": "With sensory (cochlear) hearing loss, findings are more variable.",
+   "vi": "Với nghe kém tại ốc tai (cảm giác), kết quả thay đổi nhiều hơn."
+  },
+  {
+   "id": "s57",
+   "en": "If available, ABR should be assessed in relation to audiological evaluation, as minimal loss or low-frequency sensory hearing loss should not drastically skew ABR results.",
+   "vi": "Nếu có thể, nên đánh giá ABR trong tương quan với kết quả thính học, vì nghe kém nhẹ hay nghe kém cảm giác ở tần số thấp không làm lệch nhiều kết quả ABR."
+  },
+  {
+   "id": "s58",
+   "en": "Since click-evoked ABR response is more dependent on high-frequency hearing, low-frequency SNHL tends to affect waveform indices minimally.",
+   "vi": "Vì đáp ứng ABR khơi gợi bằng click phụ thuộc nhiều hơn vào sức nghe tần số cao, nên SNHL tần số thấp thường ít ảnh hưởng đến các chỉ số dạng sóng."
+  },
+  {
+   "id": "s59",
+   "en": "With high-frequency sensory HL, wave I latency may be normal, occasionally slightly earlier, but most commonly it is slightly delayed and smaller in amplitude, yet as hearing loss worsens, wave I can become undetectable [20].",
+   "vi": "Với nghe kém cảm giác tần số cao, thời gian tiềm sóng I có thể bình thường, đôi khi sớm hơn chút ít, nhưng thường gặp nhất là trễ nhẹ và biên độ nhỏ hơn; khi nghe kém nặng dần, sóng I có thể trở nên không phát hiện được [20]."
+  },
+  {
+   "id": "s60",
+   "en": "If wave I is detectable, I–V and I–III IWL can be calculated and commonly fall within normal limits.",
+   "vi": "Nếu phát hiện được sóng I, có thể tính IWL I–V và I–III, và các giá trị này thường trong giới hạn bình thường."
+  },
+  {
+   "id": "s61",
+   "en": "If wave I is not identifiable, the differentiation between cochlear and retrocochlear dysfunction becomes more difficult as both can result in abnormal wave V latencies and abnormal ILD, especially in cases of asymmetrical hearing losses.",
+   "vi": "Nếu không nhận ra sóng I, việc phân biệt rối loạn tại ốc tai với sau ốc tai trở nên khó hơn, vì cả hai đều có thể gây thời gian tiềm sóng V bất thường và ILD bất thường, nhất là trong nghe kém không đối xứng."
+  },
+  {
+   "id": "s62",
+   "en": "If severe-to-profound high-frequency sensory HL is present, the absence of a response is equivocal as this can be explained by either degree of sensory HL or retrocochlear process, but if loss is only mild, some degree of a response is expected with cochlear dysfunction [44].",
+   "vi": "Nếu có nghe kém cảm giác tần số cao mức nặng đến sâu, việc không có đáp ứng là dấu hiệu không rõ ràng vì có thể do mức độ nghe kém cảm giác hoặc do quá trình sau ốc tai; nhưng nếu nghe kém chỉ ở mức nhẹ thì vẫn mong đợi có một mức đáp ứng nào đó trong rối loạn tại ốc tai [44]."
+  },
+  {
+   "id": "s63",
+   "en": "However, an absent wave V in the presence of a replicated wave I or III is suggestive of retrocochlear involvement.",
+   "vi": "Tuy nhiên, mất sóng V trong khi sóng I hoặc III vẫn lặp lại được gợi ý tổn thương sau ốc tai."
+  },
+  {
+   "id": "s64",
+   "en": "Neural (retrocochlear) auditory dysfunction is associated with poor ABR morphology.",
+   "vi": "Rối loạn thính giác thần kinh (sau ốc tai) đi kèm hình thái ABR kém."
+  },
+  {
+   "id": "s65",
+   "en": "If wave I is present, it often has a normal absolute latency, yet absolute latencies for later waves are usually delayed.",
+   "vi": "Nếu có sóng I, sóng này thường có thời gian tiềm tuyệt đối bình thường, nhưng thời gian tiềm tuyệt đối của các sóng sau thường trễ."
+  },
+  {
+   "id": "s66",
+   "en": "Interwave latencies are typically delayed [49].",
+   "vi": "Thời gian tiềm giữa các sóng thường kéo dài [49]."
+  },
+  {
+   "id": "s67",
+   "en": "Although not an exact science, I–III IWL prolongation can imply eighth nerve or CN abnormality, and III–V IWL prolongation can imply the brain stem.",
+   "vi": "Dù không phải là một khoa học chính xác, IWL I–III kéo dài có thể gợi ý bất thường dây VIII hay góc cầu – tiểu não, còn IWL III–V kéo dài có thể gợi ý thân não."
+  },
+  {
+   "id": "s68",
+   "en": "While being mindful that drastic asymmetrical sensory HL could be contributing, a wave V ILD of greater than 0.3–0.4 ms is suggestive of retrocochlear involvement, especially if measured at equivalent sensation levels.",
+   "vi": "Trong khi vẫn lưu ý rằng nghe kém cảm giác không đối xứng rõ rệt có thể góp phần, ILD sóng V lớn hơn 0,3–0,4 ms gợi ý tổn thương sau ốc tai, nhất là khi đo ở mức cảm giác tương đương."
+  },
+  {
+   "id": "s69",
+   "en": "Complete absence of an ABR response can be due to neural or significant sensory dysfunction.",
+   "vi": "Mất hoàn toàn đáp ứng ABR có thể do rối loạn thần kinh hoặc rối loạn cảm giác đáng kể."
+  },
+  {
+   "id": "s70",
+   "en": "However, if there is minimal deficit, and no detectable ABR, this is suggestive of neural pathology.",
+   "vi": "Tuy nhiên, nếu khiếm khuyết rất nhẹ mà không ghi được ABR thì điều này gợi ý bệnh lý thần kinh."
+  },
+  {
+   "id": "s71",
+   "en": "Summary",
+   "vi": "Tóm tắt"
+  },
+  {
+   "id": "s72",
+   "en": "The audiological evaluation for otologic and neurotologic disease is critical to determining the underlying pathology, quantifying the significance of dysfunction, and in assessing management success.",
+   "vi": "Đánh giá thính học trong bệnh lý tai và thần kinh tai có vai trò then chốt để xác định bệnh lý nền tảng, định lượng mức độ rối loạn chức năng và đánh giá hiệu quả điều trị."
+  },
+  {
+   "id": "s73",
+   "en": "It is important to remember that the basic audiological test battery and further specialized testing should be accessed in light of each other as no one test is usually definitive.",
+   "vi": "Cần nhớ rằng bộ thăm dò thính học cơ bản và các thăm dò chuyên biệt tiếp theo phải được xem xét trong tương quan với nhau, vì thường không một thăm dò đơn lẻ nào có tính quyết định."
+  },
+  {
+   "id": "s74",
+   "en": "References",
+   "vi": "Tài liệu tham khảo"
+  },
+  {
+   "id": "s75",
+   "en": "Central auditory processing disorders. American Speech-Language-Hearing Association; 2005.",
+   "vi": "Central auditory processing disorders. American Speech-Language-Hearing Association; 2005.",
+   "no_translate": true
+  },
+  {
+   "id": "s76",
+   "en": "Monsell EM, Herzon FS. Functional hearing loss presenting as sudden hearing loss: a case report. Am J Otol. 1984;5(5):407–10.",
+   "vi": "Monsell EM, Herzon FS. Functional hearing loss presenting as sudden hearing loss: a case report. Am J Otol. 1984;5(5):407–10.",
+   "no_translate": true
+  },
+  {
+   "id": "s77",
+   "en": "Schlauch RS, et al. Identification of pseudohypacusis using speech recognition thresholds. Ear Hear. 1996;17(3):229–36.",
+   "vi": "Schlauch RS, et al. Identification of pseudohypacusis using speech recognition thresholds. Ear Hear. 1996;17(3):229–36.",
+   "no_translate": true
+  },
+  {
+   "id": "s78",
+   "en": "Lin J, Staecker H. Nonorganic hearing loss. Semin Neurol. 2006;26(3):321–30.",
+   "vi": "Lin J, Staecker H. Nonorganic hearing loss. Semin Neurol. 2006;26(3):321–30.",
+   "no_translate": true
+  },
+  {
+   "id": "s79",
+   "en": "Durrant JD, Kesterson RK, Kamerer DB. Evaluation of the nonorganic hearing loss suspect. Am J Otol. 1997;18(3):361–7.",
+   "vi": "Durrant JD, Kesterson RK, Kamerer DB. Evaluation of the nonorganic hearing loss suspect. Am J Otol. 1997;18(3):361–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s80",
+   "en": "Durmaz A, et al. Efficiency of Stenger test in confirming profound, unilateral pseudohypacusis. J Laryngol Otol. 2009;123(8):840–4.",
+   "vi": "Durmaz A, et al. Efficiency of Stenger test in confirming profound, unilateral pseudohypacusis. J Laryngol Otol. 2009;123(8):840–4.",
+   "no_translate": true
+  },
+  {
+   "id": "s81",
+   "en": "Margolis R, Trine MB. Influence of middle-ear disease on otoacoustic emissions. In: Otoacoustic emissions: clinical applications. New York: Thieme; 1997.",
+   "vi": "Margolis R, Trine MB. Influence of middle-ear disease on otoacoustic emissions. In: Otoacoustic emissions: clinical applications. New York: Thieme; 1997.",
+   "no_translate": true
+  },
+  {
+   "id": "s82",
+   "en": "Kolb B, Whishaw IQ. Fundamentals of human neuropsychology. 6th ed. New York: Worth Publishers; 2009.",
+   "vi": "Kolb B, Whishaw IQ. Fundamentals of human neuropsychology. 6th ed. New York: Worth Publishers; 2009.",
+   "no_translate": true
+  },
+  {
+   "id": "s83",
+   "en": "Clark JG. Uses and abuses of hearing loss classification. ASHA. 1981;23(7):493–500.",
+   "vi": "Clark JG. Uses and abuses of hearing loss classification. ASHA. 1981;23(7):493–500.",
+   "no_translate": true
+  },
+  {
+   "id": "s84",
+   "en": "Schneider BA, et al. Auditory sensitivity in preschool children. J Acoust Soc Am. 1986;79(2):447–52.",
+   "vi": "Schneider BA, et al. Auditory sensitivity in preschool children. J Acoust Soc Am. 1986;79(2):447–52.",
+   "no_translate": true
+  },
+  {
+   "id": "s85",
+   "en": "Cunningham M, et al. Hearing assessment in infants and children: recommendations beyond neonatal screening. Pediatrics. 2003;111(2):436–40.",
+   "vi": "Cunningham M, et al. Hearing assessment in infants and children: recommendations beyond neonatal screening. Pediatrics. 2003;111(2):436–40.",
+   "no_translate": true
+  },
+  {
+   "id": "s86",
+   "en": "Dauman R. Bone conduction: an explanation for this phenomenon comprising complex mechanisms. Eur Ann Otorhinolaryngol Head Neck Dis. 2013;130(4):209–13.",
+   "vi": "Dauman R. Bone conduction: an explanation for this phenomenon comprising complex mechanisms. Eur Ann Otorhinolaryngol Head Neck Dis. 2013;130(4):209–13.",
+   "no_translate": true
+  },
+  {
+   "id": "s87",
+   "en": "Alshuaib WB, Al-Kandari JM, Hasan SM. Classification of hearing loss. InTech; 2015.",
+   "vi": "Alshuaib WB, Al-Kandari JM, Hasan SM. Classification of hearing loss. InTech; 2015.",
+   "no_translate": true
+  },
+  {
+   "id": "s88",
+   "en": "Kim J, Koo M. Mass and stiffness impact on the middle ear and the cochlear partition. J Audiol Otol. 2015;19(1):1–6.",
+   "vi": "Kim J, Koo M. Mass and stiffness impact on the middle ear and the cochlear partition. J Audiol Otol. 2015;19(1):1–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s89",
+   "en": "Rosen CA, Bailey BJ, Johnson JT. Bailey’s Head and Neck Surgery - Otolaryngology. 5th ed. Wolters Kluwer Health/ Lippincott Williams & Wilkins; 2014. 1 online resource (2 volumes (3484 pages)).",
+   "vi": "Rosen CA, Bailey BJ, Johnson JT. Bailey’s Head and Neck Surgery - Otolaryngology. 5th ed. Wolters Kluwer Health/ Lippincott Williams & Wilkins; 2014. 1 online resource (2 volumes (3484 pages)).",
+   "no_translate": true
+  },
+  {
+   "id": "s90",
+   "en": "Mahoney CF, Luxon LM. Misdiagnosis of hearing loss due to ear canal collapse: a report of two cases. J Laryngol Otol. 1996;110(6):561–6.",
+   "vi": "Mahoney CF, Luxon LM. Misdiagnosis of hearing loss due to ear canal collapse: a report of two cases. J Laryngol Otol. 1996;110(6):561–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s91",
+   "en": "Jansen E, et al. Noise induced hearing loss and other hearing complaints among musicians of symphony orchestras. Int Arch Occup Environ Health. 2009;82(2):153–64.",
+   "vi": "Jansen E, et al. Noise induced hearing loss and other hearing complaints among musicians of symphony orchestras. Int Arch Occup Environ Health. 2009;82(2):153–64.",
+   "no_translate": true
+  },
+  {
+   "id": "s92",
+   "en": "Hoa M, et al. Prognostic implications of and audiometric evidence for hearing fluctuation in Meniere’s disease. Laryngoscope. 2015;125(Suppl 12):S1–12.",
+   "vi": "Hoa M, et al. Prognostic implications of and audiometric evidence for hearing fluctuation in Meniere’s disease. Laryngoscope. 2015;125(Suppl 12):S1–12.",
+   "no_translate": true
+  },
+  {
+   "id": "s93",
+   "en": "Henry JA, et al. Reliability of hearing thresholds: computerautomated testing with ER-4B Canal Phone earphones. J Rehabil Res Dev. 2001;38(5):567–81.",
+   "vi": "Henry JA, et al. Reliability of hearing thresholds: computerautomated testing with ER-4B Canal Phone earphones. J Rehabil Res Dev. 2001;38(5):567–81.",
+   "no_translate": true
+  },
+  {
+   "id": "s94",
+   "en": "Katz J, et al. Handbook of clinical audiology. 7th ed. Philadelphia: Wolters Kluwer Health; 2015. xvi, 927 pages.",
+   "vi": "Katz J, et al. Handbook of clinical audiology. 7th ed. Philadelphia: Wolters Kluwer Health; 2015. xvi, 927 pages.",
+   "no_translate": true
+  },
+  {
+   "id": "s95",
+   "en": "Gurgel RK, et al. A new standardized format for reporting hearing outcomes in clinical trials. Otolaryngol Head Neck Surg. 2012;147(5):803–7.",
+   "vi": "Gurgel RK, et al. A new standardized format for reporting hearing outcomes in clinical trials. Otolaryngol Head Neck Surg. 2012;147(5):803–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s96",
+   "en": "Kramer SJ. Audiology: science to practice. 2E ed. San Diego: Plural Publishing; 2014. xv, 425 p.",
+   "vi": "Kramer SJ. Audiology: science to practice. 2E ed. San Diego: Plural Publishing; 2014. xv, 425 p.",
+   "no_translate": true
+  },
+  {
+   "id": "s97",
+   "en": "Yellin MW, Jerger J, Fifer RC. Norms for disproportionate loss in speech intelligibility. Ear Hear. 1989;10(4):231–4.",
+   "vi": "Yellin MW, Jerger J, Fifer RC. Norms for disproportionate loss in speech intelligibility. Ear Hear. 1989;10(4):231–4.",
+   "no_translate": true
+  },
+  {
+   "id": "s98",
+   "en": "Dubno JR, et al. Confidence limits for maximum word-recognition scores. J Speech Hear Res. 1995;38(2):490–502.",
+   "vi": "Dubno JR, et al. Confidence limits for maximum word-recognition scores. J Speech Hear Res. 1995;38(2):490–502.",
+   "no_translate": true
+  },
+  {
+   "id": "s99",
+   "en": "Jerger J, Jerger S. Diagnostic significance of PB word functions. Arch Otolaryngol. 1971;93(6):573–80.",
+   "vi": "Jerger J, Jerger S. Diagnostic significance of PB word functions. Arch Otolaryngol. 1971;93(6):573–80.",
+   "no_translate": true
+  },
+  {
+   "id": "s100",
+   "en": "Lawson G, Peterson M. Speech audiometry. In: Core clinical concepts in audiology. San Diego: Plural Pub; 2011. 1 online resource (viii, 166 pages).",
+   "vi": "Lawson G, Peterson M. Speech audiometry. In: Core clinical concepts in audiology. San Diego: Plural Pub; 2011. 1 online resource (viii, 166 pages).",
+   "no_translate": true
+  },
+  {
+   "id": "s101",
+   "en": "Jerger J, Jerger S, Mauldin L. Studies in impedance audiometry. I. Normal and sensorineural ears. Arch Otolaryngol. 1972;96(6):513–23.",
+   "vi": "Jerger J, Jerger S, Mauldin L. Studies in impedance audiometry. I. Normal and sensorineural ears. Arch Otolaryngol. 1972;96(6):513–23.",
+   "no_translate": true
+  },
+  {
+   "id": "s102",
+   "en": "Margolis RH, Heller JW. Screening tympanometry: criteria for medical referral. Audiology. 1987;26(4):197–208.",
+   "vi": "Margolis RH, Heller JW. Screening tympanometry: criteria for medical referral. Audiology. 1987;26(4):197–208.",
+   "no_translate": true
+  },
+  {
+   "id": "s103",
+   "en": "Silman S. The acoustic reflex: basic principles and clinical applications. Elsevier Science; 2012.",
+   "vi": "Silman S. The acoustic reflex: basic principles and clinical applications. Elsevier Science; 2012.",
+   "no_translate": true
+  },
+  {
+   "id": "s104",
+   "en": "Moller AR. The sensitivity of contraction of the tympanic muscles in man. Ann Otol Rhinol Laryngol. 1962;71:86–95.",
+   "vi": "Moller AR. The sensitivity of contraction of the tympanic muscles in man. Ann Otol Rhinol Laryngol. 1962;71:86–95.",
+   "no_translate": true
+  },
+  {
+   "id": "s105",
+   "en": "Jerger J, Hayes D, Anthony L. Effect of age on prediction of sensorineural hearing level from the acoustic reflex. Arch Otolaryngol. 1978;104(7):393–4.",
+   "vi": "Jerger J, Hayes D, Anthony L. Effect of age on prediction of sensorineural hearing level from the acoustic reflex. Arch Otolaryngol. 1978;104(7):393–4.",
+   "no_translate": true
+  },
+  {
+   "id": "s106",
+   "en": "Gelfand SA, Schwander T, Silman S. Acoustic reflex thresholds in normal and cochlear-impaired ears: effects of no-response rates on 90th percentiles in a large sample. J Speech Hear Disord. 1990;55(2):198–205.",
+   "vi": "Gelfand SA, Schwander T, Silman S. Acoustic reflex thresholds in normal and cochlear-impaired ears: effects of no-response rates on 90th percentiles in a large sample. J Speech Hear Disord. 1990;55(2):198–205.",
+   "no_translate": true
+  },
+  {
+   "id": "s107",
+   "en": "Jerger J, et al. The acoustic reflex in eighth nerve disorders. Arch Otolaryngol. 1974;99(6):409–13.",
+   "vi": "Jerger J, et al. The acoustic reflex in eighth nerve disorders. Arch Otolaryngol. 1974;99(6):409–13.",
+   "no_translate": true
+  },
+  {
+   "id": "s108",
+   "en": "Ashmore JF. A fast motile response in Guinea-pig outer hair cells: the cellular basis of the cochlear amplifier. J Physiol. 1987;388:323–47.",
+   "vi": "Ashmore JF. A fast motile response in Guinea-pig outer hair cells: the cellular basis of the cochlear amplifier. J Physiol. 1987;388:323–47.",
+   "no_translate": true
+  },
+  {
+   "id": "s109",
+   "en": "Kemp DT. Otoacoustic emissions, their origin in cochlear function, and use. Br Med Bull. 2002;63:223–41.",
+   "vi": "Kemp DT. Otoacoustic emissions, their origin in cochlear function, and use. Br Med Bull. 2002;63:223–41.",
+   "no_translate": true
+  },
+  {
+   "id": "s110",
+   "en": "Penner MJ, Zhang T. Prevalence of spontaneous otoacoustic emissions in adults revisited. Hear Res. 1997;103(1–2):28–34.",
+   "vi": "Penner MJ, Zhang T. Prevalence of spontaneous otoacoustic emissions in adults revisited. Hear Res. 1997;103(1–2):28–34.",
+   "no_translate": true
+  },
+  {
+   "id": "s111",
+   "en": "Probst R, et al. Spontaneous, click-, and toneburst-evoked otoacoustic emissions from normal ears. Hear Res. 1986;21(3):261–75.",
+   "vi": "Probst R, et al. Spontaneous, click-, and toneburst-evoked otoacoustic emissions from normal ears. Hear Res. 1986;21(3):261–75.",
+   "no_translate": true
+  },
+  {
+   "id": "s112",
+   "en": "Ramos JA, Kristensen SGB, Beck DL. An overview of OAEs and normative data for DPOAEs. Hear Rev. 2013;20(11):30–3.",
+   "vi": "Ramos JA, Kristensen SGB, Beck DL. An overview of OAEs and normative data for DPOAEs. Hear Rev. 2013;20(11):30–3.",
+   "no_translate": true
+  },
+  {
+   "id": "s113",
+   "en": "Uribe-Escamilla R, et al. Transient evoked otoacoustic emissions and cochlear dysfunction. Egypt J Ear Nose Throat Allied Sci. 2013;14(3):195–200.",
+   "vi": "Uribe-Escamilla R, et al. Transient evoked otoacoustic emissions and cochlear dysfunction. Egypt J Ear Nose Throat Allied Sci. 2013;14(3):195–200.",
+   "no_translate": true
+  },
+  {
+   "id": "s114",
+   "en": "Harris FP, et al. Acoustic distortion products in humans: systematic changes in amplitudes as a function of f2/f1 ratio. J Acoust Soc Am. 1989;85(1):220–9.",
+   "vi": "Harris FP, et al. Acoustic distortion products in humans: systematic changes in amplitudes as a function of f2/f1 ratio. J Acoust Soc Am. 1989;85(1):220–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s115",
+   "en": "Gaskill SA, Brown AM. The behavior of the acoustic distortion product, 2f1-f2, from the human ear and its relation to auditory sensitivity. J Acoust Soc Am. 1990;88(2):821–39.",
+   "vi": "Gaskill SA, Brown AM. The behavior of the acoustic distortion product, 2f1-f2, from the human ear and its relation to auditory sensitivity. J Acoust Soc Am. 1990;88(2):821–39.",
+   "no_translate": true
+  },
+  {
+   "id": "s116",
+   "en": "Lonsbury-Martin BL, Martin GK. The clinical utility of distortionproduct otoacoustic emissions. Ear Hear. 1990;11(2):144–54.",
+   "vi": "Lonsbury-Martin BL, Martin GK. The clinical utility of distortionproduct otoacoustic emissions. Ear Hear. 1990;11(2):144–54.",
+   "no_translate": true
+  },
+  {
+   "id": "s117",
+   "en": "Moller AR. Auditory neurophysiology. J Clin Neurophysiol. 1994;11(3):284–308.",
+   "vi": "Moller AR. Auditory neurophysiology. J Clin Neurophysiol. 1994;11(3):284–308.",
+   "no_translate": true
+  },
+  {
+   "id": "s118",
+   "en": "Jacobson JT. The auditory brainstem response. San Diego: College-Hill Press; 1985. 444 p.",
+   "vi": "Jacobson JT. The auditory brainstem response. San Diego: College-Hill Press; 1985. 444 p.",
+   "no_translate": true
+  },
+  {
+   "id": "s119",
+   "en": "Wharton JA, Church GT. Influence of menopause on the auditory brainstem response. Audiology. 1990;29(4):196–201.",
+   "vi": "Wharton JA, Church GT. Influence of menopause on the auditory brainstem response. Audiology. 1990;29(4):196–201.",
+   "no_translate": true
+  },
+  {
+   "id": "s120",
+   "en": "Jiang ZD, et al. Brainstem auditory evoked responses from birth to adulthood: normative data of latency and interval. Hear Res. 1991;54(1):67–74.",
+   "vi": "Jiang ZD, et al. Brainstem auditory evoked responses from birth to adulthood: normative data of latency and interval. Hear Res. 1991;54(1):67–74.",
+   "no_translate": true
+  },
+  {
+   "id": "s121",
+   "en": "Hall JW. In: Education P, editor. New handbook for auditory evoked responses. Boston: Pearson; 2006.",
+   "vi": "Hall JW. In: Education P, editor. New handbook for auditory evoked responses. Boston: Pearson; 2006.",
+   "no_translate": true
+  },
+  {
+   "id": "s122",
+   "en": "Lima JP, et al. Polarity stimulation effects on brainstem auditory evoked potentials. Braz J Otorhinolaryngol. 2008;74(5):725–30.",
+   "vi": "Lima JP, et al. Polarity stimulation effects on brainstem auditory evoked potentials. Braz J Otorhinolaryngol. 2008;74(5):725–30.",
+   "no_translate": true
+  },
+  {
+   "id": "s123",
+   "en": "Burkard RF, Don M, Eggermont JJ. Auditory evoked potentials: basic principles and clinical application. Baltimore: Lippincott Williams & Wilkins; 2007.",
+   "vi": "Burkard RF, Don M, Eggermont JJ. Auditory evoked potentials: basic principles and clinical application. Baltimore: Lippincott Williams & Wilkins; 2007.",
+   "no_translate": true
+  }
+ ],
+ "vocab": [
+  {
+   "id": "otoacoustic-emissions",
+   "term": "otoacoustic emissions",
+   "pos": "noun phrase",
+   "ipa": "/ˌoʊtoʊəˈkuːstɪk ɪˈmɪʃənz/",
+   "meaning_vi": "âm ốc tai",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Âm do tế bào lông ngoài phát ra, đo ở ống tai.",
+   "abbreviation": "OAE",
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "Otoacoustic Emissions",
+     "vi_surface": "Âm ốc tai"
+    },
+    {
+     "sentence_id": "s11",
+     "surface": "otoacoustic emissions",
+     "vi_surface": "âm ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "cochlea",
+   "term": "cochlea",
+   "pos": "noun",
+   "ipa": "/ˈkoʊkliə/",
+   "meaning_vi": "ốc tai",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần tai trong hình xoắn ốc, chứa cơ quan thính giác.",
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    },
+    {
+     "sentence_id": "s19",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    },
+    {
+     "sentence_id": "s50",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "hair-cell",
+   "term": "hair cell",
+   "pos": "noun phrase",
+   "ipa": "/hɛər sɛl/",
+   "meaning_vi": "tế bào lông",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Tế bào cảm giác chuyển dao động cơ học thành tín hiệu điện.",
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "hair cells",
+     "vi_surface": "tế bào lông"
+    }
+   ]
+  },
+  {
+   "id": "basilar-membrane",
+   "term": "basilar membrane",
+   "pos": "noun phrase",
+   "ipa": "/ˈbæsɪlər ˈmɛmbreɪn/",
+   "meaning_vi": "màng đáy",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Màng mang cơ quan Corti, dao động theo tần số âm.",
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "basilar membrane",
+     "vi_surface": "màng đáy"
+    },
+    {
+     "sentence_id": "s21",
+     "surface": "basilar membrane",
+     "vi_surface": "màng đáy"
+    }
+   ]
+  },
+  {
+   "id": "ossicle",
+   "term": "ossicle",
+   "pos": "noun",
+   "ipa": "/ˈɑːsɪkəl/",
+   "meaning_vi": "xương con",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Ba xương nhỏ của tai giữa: búa, đe, bàn đạp.",
+   "morphology": [
+    {
+     "part": "oss-",
+     "type": "root",
+     "meaning_vi": "xương"
+    },
+    {
+     "part": "-icle",
+     "type": "suffix",
+     "meaning_vi": "nhỏ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "ossicles",
+     "vi_surface": "xương con"
+    }
+   ]
+  },
+  {
+   "id": "traveling-wave",
+   "term": "traveling wave",
+   "pos": "noun phrase",
+   "ipa": "/ˈtrævəlɪŋ weɪv/",
+   "meaning_vi": "sóng chạy",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Sóng lan dọc màng đáy, đạt đỉnh ở vị trí tương ứng tần số.",
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "traveling wave"
+    }
+   ]
+  },
+  {
+   "id": "octave",
+   "term": "octave",
+   "pos": "noun",
+   "ipa": "/ˈɒktɪv/",
+   "meaning_vi": "quãng tám",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Khoảng tần số gấp đôi.",
+   "morphology": [
+    {
+     "part": "oct-",
+     "type": "root",
+     "meaning_vi": "tám"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s25",
+     "surface": "octave",
+     "vi_surface": "quãng tám"
+    }
+   ]
+  },
+  {
+   "id": "cochlear-nucleus",
+   "term": "cochlear nucleus",
+   "pos": "noun phrase",
+   "ipa": "/ˈkɒkliər ˈnjuːkliəs/",
+   "meaning_vi": "nhân ốc tai",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Trạm đầu tiên của đường thính giác ở thân não.",
+   "occurrences": [
+    {
+     "sentence_id": "s35",
+     "surface": "cochlear nuclei",
+     "vi_surface": "nhân ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "superior-olivary-complex",
+   "term": "superior olivary complex",
+   "pos": "noun phrase",
+   "ipa": "/suːˈpɪəriər ˈɒlɪvəri ˈkɒmplɛks/",
+   "meaning_vi": "phức hợp trám trên",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Nhóm nhân ở cầu não so sánh âm hai tai để định hướng.",
+   "occurrences": [
+    {
+     "sentence_id": "s35",
+     "surface": "superior olivary complex",
+     "vi_surface": "phức hợp trám trên"
+    }
+   ]
+  },
+  {
+   "id": "inferior-colliculus",
+   "term": "inferior colliculus",
+   "pos": "noun phrase",
+   "ipa": "/ɪnˈfɪəriər kəˈlɪkjʊləs/",
+   "meaning_vi": "lồi não dưới",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Trạm thính giác lớn ở trung não.",
+   "occurrences": [
+    {
+     "sentence_id": "s36",
+     "surface": "inferior colliculus"
+    }
+   ]
+  },
+  {
+   "id": "lateral-lemniscus",
+   "term": "lateral lemniscus",
+   "pos": "noun phrase",
+   "ipa": "/ˈlætərəl lɛmˈnɪskəs/",
+   "meaning_vi": "dải cảm giác bên",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Bó sợi thính giác đi lên từ cầu não tới lồi não dưới.",
+   "occurrences": [
+    {
+     "sentence_id": "s36",
+     "surface": "lateral lemniscus"
+    }
+   ]
+  },
+  {
+   "id": "latency",
+   "term": "latency",
+   "pos": "noun",
+   "ipa": "/ˈleɪtənsi/",
+   "meaning_vi": "thời gian tiềm",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Khoảng thời gian từ kích thích tới khi có đáp ứng.",
+   "occurrences": [
+    {
+     "sentence_id": "s39",
+     "surface": "latencies",
+     "vi_surface": "Thời gian tiềm"
+    },
+    {
+     "sentence_id": "s40",
+     "surface": "latency",
+     "vi_surface": "thời gian tiềm"
+    },
+    {
+     "sentence_id": "s46",
+     "surface": "latencies",
+     "vi_surface": "thời gian tiềm"
+    }
+   ]
+  },
+  {
+   "id": "retrocochlear",
+   "term": "retrocochlear",
+   "pos": "adjective",
+   "ipa": "/ˌrɛtroʊˈkɒkliər/",
+   "meaning_vi": "sau ốc tai",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Thuộc dây VIII hoặc đường thính giác trung ương.",
+   "morphology": [
+    {
+     "part": "retro-",
+     "type": "prefix",
+     "meaning_vi": "sau"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s61",
+     "surface": "retrocochlear",
+     "vi_surface": "sau ốc tai"
+    },
+    {
+     "sentence_id": "s62",
+     "surface": "retrocochlear",
+     "vi_surface": "sau ốc tai"
+    },
+    {
+     "sentence_id": "s63",
+     "surface": "retrocochlear",
+     "vi_surface": "sau ốc tai"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1380 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch11",
+ "lesson_id": "ch11-l03",
+ "title_en": "Physical Exam",
+ "title_vi": "Thăm khám lâm sàng",
+ "specialty": "ent",
+ "source": {
+  "pages": "170-172"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "170"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s2"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s10"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s22"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "page_marker",
+   "page": "171"
+  },
+  {
+   "id": "b11",
+   "type": "figure",
+   "image": "images/ch11-l03-fig1.webp",
+   "alt_vi": "Hình 11.1 Một lỗ thủng gần toàn bộ trên hình soi tai. Qua lỗ thủng thấy rõ rốn nhĩ của xương búa, ngành dài xương đe và ",
+   "caption_sentence_ids": [
+    "s43",
+    "s44",
+    "s45"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "figure",
+   "image": "images/ch11-l03-fig2.webp",
+   "alt_vi": "Hình 11.2 Hình soi tai phù hợp với cholesteatoma thượng nhĩ. Có túi co kéo phía trên kèm ăn mòn tường thượng nhĩ và chất",
+   "caption_sentence_ids": [
+    "s46",
+    "s47",
+    "s48"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "figure",
+   "image": "images/ch11-l03-fig3.webp",
+   "alt_vi": "Hình 11.3 Hình soi tai gợi ý viêm màng nhĩ hạt. Màng nhĩ có hình thái giống niêm mạc do mô hạt lan khắp màng nhĩ",
+   "caption_sentence_ids": [
+    "s49",
+    "s50"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "page_marker",
+   "page": "172"
+  },
+  {
+   "id": "b15",
+   "type": "figure",
+   "image": "images/ch11-l03-fig4.webp",
+   "alt_vi": "Hình 11.4 (a và b) Các hình này minh họa hình thái điển hình của khối sau màng nhĩ màu đỏ phù hợp với u cận hạch tai giữ",
+   "caption_sentence_ids": [
+    "s51",
+    "s52"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Physical Exam",
+   "vi": "Thăm khám lâm sàng"
+  },
+  {
+   "id": "s2",
+   "en": "Auricle",
+   "vi": "Vành tai"
+  },
+  {
+   "id": "s3",
+   "en": "The otologic exam begins with examination of the auricle.",
+   "vi": "Khám tai bắt đầu bằng khám vành tai."
+  },
+  {
+   "id": "s4",
+   "en": "Specifically, the auricle should be inspected for erythema, induration, fluctuance, which could be concerning for acute bacterial perichondritis [7].",
+   "vi": "Cụ thể, cần quan sát vành tai xem có đỏ da, thâm nhiễm cứng, dấu phập phều – những dấu hiệu gợi ý viêm màng sụn do vi khuẩn cấp tính [7]."
+  },
+  {
+   "id": "s5",
+   "en": "Particular attention should be paid to the mastoid region.",
+   "vi": "Cần đặc biệt chú ý vùng chũm."
+  },
+  {
+   "id": "s6",
+   "en": "Erythema, induration, tenderness, and fluctuance of this region with proptosis of the auricle should be concerning for acute mastoiditis, which could be related to acute otitis media [7].",
+   "vi": "Đỏ da, thâm nhiễm cứng, đau khi ấn và dấu phập phều ở vùng này kèm vành tai vểnh ra trước gợi ý viêm xương chũm cấp, có thể liên quan đến viêm tai giữa cấp [7]."
+  },
+  {
+   "id": "s7",
+   "en": "Additionally, the postauricular regions should be inspected for scars or evidence of prior otologic surgery.",
+   "vi": "Ngoài ra, cần quan sát vùng sau tai tìm sẹo hay dấu vết phẫu thuật tai trước đó."
+  },
+  {
+   "id": "s8",
+   "en": "The preauricular area, particularly immediately superior to the tragus, should be inspected for auricular pits, which are developmental abnormalities that occur due to failure of fusion of the hillocks of His [7].",
+   "vi": "Vùng trước tai, nhất là ngay trên bình tai, cần được quan sát tìm lỗ rò trước tai – dị tật phát triển do các gò His không hòa nhập [7]."
+  },
+  {
+   "id": "s9",
+   "en": "These pits and sinus tracts can be sources of recurrent infection [7].",
+   "vi": "Các lỗ rò và đường rò này có thể là nguồn nhiễm trùng tái diễn [7]."
+  },
+  {
+   "id": "s10",
+   "en": "External Auditory Canal",
+   "vi": "Ống tai ngoài"
+  },
+  {
+   "id": "s11",
+   "en": "Attention is next directed to the external auditory canal (EAC), which is examined with either an otoscope or a microscope.",
+   "vi": "Tiếp theo là khám ống tai ngoài (external auditory canal – EAC) bằng ống soi tai hoặc kính hiển vi."
+  },
+  {
+   "id": "s12",
+   "en": "Cerumen and debris first must be cleared to allow for adequate exam of proximal structures.",
+   "vi": "Trước hết phải lấy sạch ráy tai và chất bẩn để khám rõ các cấu trúc phía trong."
+  },
+  {
+   "id": "s13",
+   "en": "Inspection of the canal skin for erythema, swelling, induration, or discharge can reveal the presence of otitis externa [22].",
+   "vi": "Quan sát da ống tai tìm đỏ da, sưng nề, thâm nhiễm cứng hay dịch tiết có thể phát hiện viêm ống tai ngoài [22]."
+  },
+  {
+   "id": "s14",
+   "en": "Careful attention should be paid to the bony cartilaginous junction of the external auditory canal; granulation in this location, especially in patients who are immunocompromised, is pathognomonic for necrotizing otitis externa, which can subsequently develop into skull base osteomyelitis [22].",
+   "vi": "Cần chú ý kỹ chỗ nối xương – sụn của ống tai ngoài; mô hạt ở vị trí này, nhất là ở người bệnh suy giảm miễn dịch, là dấu hiệu đặc trưng của viêm ống tai ngoài hoại tử, về sau có thể tiến triển thành viêm xương tủy nền sọ [22]."
+  },
+  {
+   "id": "s15",
+   "en": "The external auditory canal can also contain whitish or blackish spore like debris, concerning for possible otomycosis [22].",
+   "vi": "Ống tai ngoài cũng có thể chứa chất bẩn dạng bào tử màu trắng hoặc đen, gợi ý khả năng nấm ống tai [22]."
+  },
+  {
+   "id": "s16",
+   "en": "Additionally, the canal should be inspected for irregularities in the bony canal, such as bony outgrowths.",
+   "vi": "Ngoài ra, cần quan sát ống tai tìm bất thường ở phần ống xương, như các chồi xương."
+  },
+  {
+   "id": "s17",
+   "en": "A solitary pedunculated osseous mass is consistent with an osteoma, which is often attached to the tympanosquamous or tympanomastoid suture lines [23].",
+   "vi": "Một khối xương đơn độc có cuống phù hợp với u xương (osteoma), thường bám vào đường khớp nhĩ – trai hay nhĩ – chũm [23]."
+  },
+  {
+   "id": "s18",
+   "en": "Bilateral, symmetric broad-based osseous elevations are more consistent with exostoses [23].",
+   "vi": "Các khối xương nhô lên nền rộng, đối xứng hai bên phù hợp hơn với u xương lồi (exostosis) [23]."
+  },
+  {
+   "id": "s19",
+   "en": "Significant squamous debris with bony erosion is concerning for canal cholesteatoma, malignancy, or keratosis obturans.",
+   "vi": "Chất bẩn sừng nhiều kèm ăn mòn xương gợi ý cholesteatoma ống tai, ung thư hoặc bệnh dày sừng bít tắc (keratosis obturans)."
+  },
+  {
+   "id": "s20",
+   "en": "Keratosis obturans is characterized by significant recurrent circumferential keratin debris with circumferential widening of the osseous canal [24].",
+   "vi": "Keratosis obturans đặc trưng bởi chất sừng tái diễn nhiều, bao quanh chu vi, kèm giãn rộng toàn chu vi của ống tai xương [24]."
+  },
+  {
+   "id": "s21",
+   "en": "Canal cholesteatoma, on the other hand, is often unilateral and is characterized by squamous debris and focal posterior-inferior bone erosion [24].",
+   "vi": "Ngược lại, cholesteatoma ống tai thường một bên và đặc trưng bởi chất bẩn sừng kèm ăn mòn xương khu trú ở phía sau – dưới [24]."
+  },
+  {
+   "id": "s22",
+   "en": "Tympanic Membrane",
+   "vi": "Màng nhĩ"
+  },
+  {
+   "id": "s23",
+   "en": "Careful inspection of the tympanic membrane (TM) and the scutum is crucial to the clinical evaluation of the otologic patient, especially regarding complaints of hearing loss, otalgia, and otorrhea.",
+   "vi": "Quan sát kỹ màng nhĩ (tympanic membrane – TM) và tường thượng nhĩ có vai trò then chốt trong đánh giá lâm sàng người bệnh tai học, nhất là với các than phiền nghe kém, đau tai và chảy tai."
+  },
+  {
+   "id": "s24",
+   "en": "The operating microscope is well suited for identifying problems along the scutum and pars flaccida; however, the addition of endoscopes allows for inspection of areas out of the line of sight unlike the microscope.",
+   "vi": "Kính hiển vi phẫu thuật rất phù hợp để phát hiện vấn đề dọc tường thượng nhĩ và màng chùng; tuy nhiên, bổ sung nội soi cho phép quan sát những vùng nằm ngoài tầm nhìn thẳng mà kính hiển vi không thấy được."
+  },
+  {
+   "id": "s25",
+   "en": "The endoscope also enables an expanded field of view of the tympanic membrane, which is especially useful for visualization of the anterior TM and EAC in the presence of a prominent anterior canal wall overhang.",
+   "vi": "Nội soi cũng mở rộng trường nhìn màng nhĩ, đặc biệt hữu ích để quan sát phần trước màng nhĩ và ống tai ngoài khi có gờ thành trước ống tai nhô cao."
+  },
+  {
+   "id": "s26",
+   "en": "If a tympanic membrane perforation is present, the size and location of the perforation should be estimated.",
+   "vi": "Nếu có thủng màng nhĩ, cần ước lượng kích thước và vị trí lỗ thủng."
+  },
+  {
+   "id": "s27",
+   "en": "The middle ear mucosa should be assessed for the presence of edema, inflammation, and squamous debris in the setting of a TM perforation.",
+   "vi": "Cần đánh giá niêm mạc tai giữa xem có phù nề, viêm và chất bẩn sừng trong bối cảnh thủng màng nhĩ."
+  },
+  {
+   "id": "s28",
+   "en": "A large subtotal perforation is demonstrated in Fig. 11.1 with healthy-appearing middle ear mucosa.",
+   "vi": "Hình 11.1 minh họa một lỗ thủng gần toàn bộ với niêm mạc tai giữa trông lành mạnh."
+  },
+  {
+   "id": "s29",
+   "en": "Perforations extending to the osseous external canal are marginal and are the result of destruction of a portion of the TM annulus; these are thought to be associated with an increased risk of middle ear cholesteatoma formation [25].",
+   "vi": "Lỗ thủng lan tới ống tai xương là lỗ thủng sát rìa, hậu quả của việc phá hủy một phần vòng nhĩ; những lỗ thủng này được cho là làm tăng nguy cơ hình thành cholesteatoma tai giữa [25]."
+  },
+  {
+   "id": "s30",
+   "en": "Erosion of the scutum associated with an attic retraction pocket, which is demonstrated in Fig. 11.2, raises concern for the development of an epitympanic cholesteatoma [26].",
+   "vi": "Ăn mòn tường thượng nhĩ kèm túi co kéo thượng nhĩ, minh họa ở Hình 11.2, làm nghĩ đến khả năng hình thành cholesteatoma thượng nhĩ [26]."
+  },
+  {
+   "id": "s31",
+   "en": "The color and appearance of the tympanic membrane can also provide clues to abnormalities and disease processes affecting the middle ear.",
+   "vi": "Màu sắc và hình thái màng nhĩ cũng cung cấp manh mối về các bất thường và quá trình bệnh lý ảnh hưởng đến tai giữa."
+  },
+  {
+   "id": "s32",
+   "en": "Additionally, pneumatic otoscopy is used to assess Eustachian tube function and/or the presence of middle ear fluid [27].",
+   "vi": "Ngoài ra, soi tai có bơm hơi được dùng để đánh giá chức năng vòi nhĩ và/hoặc sự hiện diện của dịch tai giữa [27]."
+  },
+  {
+   "id": "s33",
+   "en": "Either a bulging TM or a retracted TM can be associated with middle ear effusion; erythema suggests acute infection, and opacity suggests suppuration, while an amber or brown color suggests a serous or mucoid condition [27].",
+   "vi": "Màng nhĩ phồng hay co lõm đều có thể đi kèm ứ dịch tai giữa; đỏ gợi ý nhiễm trùng cấp, màng nhĩ mờ đục gợi ý hóa mủ, trong khi màu hổ phách hay nâu gợi ý dịch thanh hay dịch nhầy [27]."
+  },
+  {
+   "id": "s34",
+   "en": "Erythematous granulation tissue on a thickened TM is concerning for granular myringitis, which is demonstrated in Fig. 11.3 [28].",
+   "vi": "Mô hạt đỏ trên một màng nhĩ dày lên gợi ý viêm màng nhĩ hạt, minh họa ở Hình 11.3 [28]."
+  },
+  {
+   "id": "s35",
+   "en": "Bullae or vesicles may also be apparent with bullous myringitis [5].",
+   "vi": "Bọng nước hay mụn nước cũng có thể thấy trong viêm màng nhĩ bọng nước [5]."
+  },
+  {
+   "id": "s36",
+   "en": "Marked retraction or atelectasis, signs of Eustachian tube dysfunction, may be flaccid and mobile with pneumatic otoscopy or static, the latter which may suggest either middle ear fluid or adhesions with possible myringoincudostapediopexy.",
+   "vi": "Co lõm rõ hay xẹp nhĩ – dấu hiệu của rối loạn chức năng vòi nhĩ – có thể mềm và di động khi soi tai bơm hơi, hoặc cố định; dạng cố định có thể gợi ý có dịch tai giữa hoặc dính kèm khả năng màng nhĩ dính vào xương đe – bàn đạp."
+  },
+  {
+   "id": "s37",
+   "en": "Opacities in patches or circumferentially involving the TM are indicative of myringosclerosis which may develop after multiple infections but is also commonly seen after placement of a ventilation tube.",
+   "vi": "Các mảng đục khu trú hay lan theo chu vi màng nhĩ chỉ điểm xơ nhĩ, có thể xuất hiện sau nhiều lần nhiễm trùng nhưng cũng thường gặp sau đặt ống thông khí."
+  },
+  {
+   "id": "s38",
+   "en": "Isolated erythema or injection of the posterior superior TM, corresponding to inflammation of the chorda tympani nerve, is seen in approximately 30–50% of cases of Bell’s palsy and Ramsay Hunt syndrome suggesting a viral neuropathy [29, 30].",
+   "vi": "Đỏ hay sung huyết đơn độc ở phần sau trên màng nhĩ, tương ứng với tình trạng viêm của dây thừng nhĩ, gặp ở khoảng 30–50% các ca liệt Bell và hội chứng Ramsay Hunt, gợi ý bệnh lý thần kinh do virus [29, 30]."
+  },
+  {
+   "id": "s39",
+   "en": "Additionally, middle ear paraganglioma, seen in Fig. 11.4, or jugular paragangliomas, seen in Fig. 11.4b, can be visualized as a red, pulsatile, retrotympanic mass.",
+   "vi": "Ngoài ra, u cận hạch tai giữa, thấy ở Hình 11.4, hay u cận hạch tĩnh mạch cảnh, thấy ở Hình 11.4b, có thể thấy dưới dạng khối sau màng nhĩ màu đỏ, đập theo nhịp mạch."
+  },
+  {
+   "id": "s40",
+   "en": "Blanching of a red, retrotympanic mass adjacent to the tympanic membrane with pneumatic otoscopy (Brown’s sign) confirms the presence of a vascular tumor [31].",
+   "vi": "Khối sau màng nhĩ màu đỏ nằm sát màng nhĩ nhạt màu đi khi soi tai bơm hơi (dấu hiệu Brown) khẳng định có u mạch máu [31]."
+  },
+  {
+   "id": "s41",
+   "en": "In a recent review, all middle ear paragangliomas were visible on physical exam, and 55% had Brown’s sign [32].",
+   "vi": "Trong một tổng quan gần đây, tất cả u cận hạch tai giữa đều thấy được khi thăm khám, và 55% có dấu hiệu Brown [32]."
+  },
+  {
+   "id": "s42",
+   "en": "In cases of conductive hearing loss, a reddish blush seen on the TM over the promontory anterior to the round window, termed the Schwartze’s sign, can be indicative of active otosclerosis [33].",
+   "vi": "Trong nghe kém dẫn truyền, một vùng ửng đỏ trên màng nhĩ ở vị trí ụ nhô phía trước cửa sổ tròn, gọi là dấu hiệu Schwartze, có thể chỉ điểm xốp xơ tai đang hoạt động [33]."
+  },
+  {
+   "id": "s43",
+   "en": "<b>Fig. 11.1</b> A large subtotal perforation on otoscopic examination.",
+   "vi": "<b>Hình 11.1</b> Một lỗ thủng gần toàn bộ trên hình soi tai."
+  },
+  {
+   "id": "s44",
+   "en": "The umbo of the malleus, long process of the incus, and incudostapedial joint are clearly seen through the perforation.",
+   "vi": "Qua lỗ thủng thấy rõ rốn nhĩ của xương búa, ngành dài xương đe và khớp đe – bàn đạp."
+  },
+  {
+   "id": "s45",
+   "en": "The middle ear mucosa is normal and healthy appearing",
+   "vi": "Niêm mạc tai giữa bình thường, trông lành mạnh"
+  },
+  {
+   "id": "s46",
+   "en": "<b>Fig. 11.2</b> An otoscopic image consistent with an attic cholesteatoma.",
+   "vi": "<b>Hình 11.2</b> Hình soi tai phù hợp với cholesteatoma thượng nhĩ."
+  },
+  {
+   "id": "s47",
+   "en": "There is a superior retraction pocket with erosion of the scutum and squamous debris coming from the retraction pocket, concerning for a cholesteatoma.",
+   "vi": "Có túi co kéo phía trên kèm ăn mòn tường thượng nhĩ và chất bẩn sừng đi ra từ túi co kéo, gợi ý cholesteatoma."
+  },
+  {
+   "id": "s48",
+   "en": "Additionally, there is a tympanostomy tube placed in the inferior portion of the tympanic membrane, demonstrating likely previous retraction and Eustachian tube dysfunction",
+   "vi": "Ngoài ra, có một ống thông khí đặt ở phần dưới màng nhĩ, cho thấy nhiều khả năng trước đó đã có co lõm và rối loạn chức năng vòi nhĩ"
+  },
+  {
+   "id": "s49",
+   "en": "<b>Fig. 11.3</b> An otoscopic examination concerning for granular myringitis.",
+   "vi": "<b>Hình 11.3</b> Hình soi tai gợi ý viêm màng nhĩ hạt."
+  },
+  {
+   "id": "s50",
+   "en": "The tympanic membrane develops a mucosal appearance due to the granulation tissue throughout the tympanic membrane",
+   "vi": "Màng nhĩ có hình thái giống niêm mạc do mô hạt lan khắp màng nhĩ"
+  },
+  {
+   "id": "s51",
+   "en": "<b>Fig. 11.4</b> (<b>a</b> and <b>b</b>) These figures demonstrate the typical appearance of retrotympanic red mass consistent with middle ear paraganglioma (<b>a</b>) or jugular paraganglioma (<b>b</b>).",
+   "vi": "<b>Hình 11.4</b> (<b>a</b> và <b>b</b>) Các hình này minh họa hình thái điển hình của khối sau màng nhĩ màu đỏ phù hợp với u cận hạch tai giữa (<b>a</b>) hoặc u cận hạch tĩnh mạch cảnh (<b>b</b>)."
+  },
+  {
+   "id": "s52",
+   "en": "The red mass is typically pulsatile in nature, inferiorly based, and blanches with pneumatic pressure (Brown’s sign)",
+   "vi": "Khối màu đỏ thường đập theo nhịp mạch, nền ở phía dưới và nhạt màu khi bơm hơi tạo áp lực (dấu hiệu Brown)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "auricle",
+   "term": "auricle",
+   "pos": "noun",
+   "ipa": "/ˈɔːrɪkəl/",
+   "meaning_vi": "vành tai",
+   "category": "anatomy",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "auri-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-cle",
+     "type": "suffix",
+     "meaning_vi": "nhỏ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "Auricle",
+     "vi_surface": "Vành tai"
+    },
+    {
+     "sentence_id": "s3",
+     "surface": "auricle",
+     "vi_surface": "vành tai"
+    },
+    {
+     "sentence_id": "s4",
+     "surface": "auricle",
+     "vi_surface": "vành tai"
+    }
+   ]
+  },
+  {
+   "id": "mastoid",
+   "term": "mastoid",
+   "pos": "noun",
+   "ipa": "/ˈmæstɔɪd/",
+   "meaning_vi": "xương chũm",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần xương thái dương sau tai, chứa các tế bào khí.",
+   "morphology": [
+    {
+     "part": "mast-",
+     "type": "root",
+     "meaning_vi": "vú"
+    },
+    {
+     "part": "-oid",
+     "type": "suffix",
+     "meaning_vi": "giống như"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "mastoid",
+     "vi_surface": "chũm"
+    }
+   ]
+  },
+  {
+   "id": "mastoiditis",
+   "term": "mastoiditis",
+   "pos": "noun",
+   "ipa": "/ˌmæstɔɪˈdaɪtɪs/",
+   "meaning_vi": "viêm xương chũm",
+   "category": "disease",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "mastoid",
+     "type": "root",
+     "meaning_vi": "xương chũm"
+    },
+    {
+     "part": "-itis",
+     "type": "suffix",
+     "meaning_vi": "viêm"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "mastoiditis",
+     "vi_surface": "viêm xương chũm"
+    }
+   ]
+  },
+  {
+   "id": "tragus",
+   "term": "tragus",
+   "pos": "noun",
+   "ipa": "/ˈtreɪɡəs/",
+   "meaning_vi": "bình tai",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "tragus",
+     "vi_surface": "bình tai"
+    }
+   ]
+  },
+  {
+   "id": "hillocks-of-his",
+   "term": "hillocks of His",
+   "pos": "noun phrase",
+   "ipa": "/ˈhɪləks əv hɪs/",
+   "meaning_vi": "gò His",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Sáu gò mô quanh khe mang thứ nhất, hợp lại tạo thành vành tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "hillocks of His",
+     "vi_surface": "gò His"
+    }
+   ]
+  },
+  {
+   "id": "external-auditory-canal",
+   "term": "external auditory canal",
+   "pos": "noun phrase",
+   "ipa": "/ɪkˈstɜːrnəl ˈɔːdɪtɔːri kəˈnæl/",
+   "meaning_vi": "ống tai ngoài",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "EAC",
+   "occurrences": [
+    {
+     "sentence_id": "s10",
+     "surface": "External Auditory Canal",
+     "vi_surface": "Ống tai ngoài"
+    },
+    {
+     "sentence_id": "s11",
+     "surface": "external auditory canal",
+     "vi_surface": "ống tai ngoài"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "external auditory canal",
+     "vi_surface": "ống tai ngoài"
+    }
+   ]
+  },
+  {
+   "id": "microscope",
+   "term": "microscope",
+   "pos": "noun",
+   "ipa": "/ˈmaɪkrəskoʊp/",
+   "meaning_vi": "kính hiển vi",
+   "category": "instrument",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "micro-",
+     "type": "prefix",
+     "meaning_vi": "nhỏ"
+    },
+    {
+     "part": "-scope",
+     "type": "suffix",
+     "meaning_vi": "dụng cụ quan sát"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s11",
+     "surface": "microscope",
+     "vi_surface": "kính hiển vi"
+    },
+    {
+     "sentence_id": "s24",
+     "surface": "microscope",
+     "vi_surface": "Kính hiển vi"
+    }
+   ]
+  },
+  {
+   "id": "skull-base",
+   "term": "skull base",
+   "pos": "noun phrase",
+   "ipa": "/skʌl beɪs/",
+   "meaning_vi": "nền sọ",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần đáy hộp sọ, nơi các mạch máu và dây thần kinh đi qua.",
+   "occurrences": [
+    {
+     "sentence_id": "s14",
+     "surface": "skull base",
+     "vi_surface": "nền sọ"
+    }
+   ]
+  },
+  {
+   "id": "necrotizing-otitis-externa",
+   "term": "necrotizing otitis externa",
+   "pos": "noun phrase",
+   "ipa": "/ˈnɛkrətaɪzɪŋ oʊˈtaɪtɪs ɛkˈstɜːrnə/",
+   "meaning_vi": "viêm ống tai ngoài hoại tử",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Nhiễm trùng ống tai lan vào xương nền sọ, hay gặp ở người đái tháo đường.",
+   "morphology": [
+    {
+     "part": "necr-",
+     "type": "root",
+     "meaning_vi": "chết"
+    },
+    {
+     "part": "-itis",
+     "type": "suffix",
+     "meaning_vi": "viêm"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s14",
+     "surface": "necrotizing otitis externa",
+     "vi_surface": "viêm ống tai ngoài hoại tử"
+    }
+   ]
+  },
+  {
+   "id": "exostosis",
+   "term": "exostosis",
+   "pos": "noun",
+   "ipa": "/ˌɛksɒˈstoʊsɪs/",
+   "meaning_vi": "u xương lồi",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Lồi xương lành tính ở ống tai, thường do bơi nước lạnh.",
+   "morphology": [
+    {
+     "part": "ex-",
+     "type": "prefix",
+     "meaning_vi": "ra ngoài"
+    },
+    {
+     "part": "ost-",
+     "type": "root",
+     "meaning_vi": "xương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s18",
+     "surface": "exostoses",
+     "vi_surface": "u xương lồi"
+    }
+   ]
+  },
+  {
+   "id": "cholesteatoma",
+   "term": "cholesteatoma",
+   "pos": "noun",
+   "ipa": "/koʊˌlɛstiəˈtoʊmə/",
+   "meaning_vi": "cholesteatoma",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Khối biểu mô sừng hóa phát triển trong tai giữa, phá hủy xương.",
+   "morphology": [
+    {
+     "part": "chole-",
+     "type": "root",
+     "meaning_vi": "mật"
+    },
+    {
+     "part": "steat-",
+     "type": "root",
+     "meaning_vi": "mỡ"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s19",
+     "surface": "cholesteatoma",
+     "vi_surface": "cholesteatoma"
+    },
+    {
+     "sentence_id": "s21",
+     "surface": "cholesteatoma",
+     "vi_surface": "cholesteatoma"
+    },
+    {
+     "sentence_id": "s29",
+     "surface": "cholesteatoma",
+     "vi_surface": "cholesteatoma"
+    }
+   ]
+  },
+  {
+   "id": "squamous",
+   "term": "squamous",
+   "pos": "adjective",
+   "ipa": "/ˈskweɪməs/",
+   "meaning_vi": "trai",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Phần dẹt hình vảy của xương thái dương.",
+   "morphology": [
+    {
+     "part": "squam-",
+     "type": "root",
+     "meaning_vi": "vảy"
+    },
+    {
+     "part": "-ous",
+     "type": "suffix",
+     "meaning_vi": "thuộc về"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s19",
+     "surface": "squamous"
+    },
+    {
+     "sentence_id": "s21",
+     "surface": "squamous"
+    },
+    {
+     "sentence_id": "s27",
+     "surface": "squamous"
+    }
+   ]
+  },
+  {
+   "id": "tympanic-membrane",
+   "term": "tympanic membrane",
+   "pos": "noun phrase",
+   "ipa": "/tɪmˈpænɪk ˈmɛmbreɪn/",
+   "meaning_vi": "màng nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "TM",
+   "morphology": [
+    {
+     "part": "tympan(o)-",
+     "type": "root",
+     "meaning_vi": "trống, màng nhĩ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s22",
+     "surface": "Tympanic Membrane",
+     "vi_surface": "Màng nhĩ"
+    },
+    {
+     "sentence_id": "s23",
+     "surface": "tympanic membrane",
+     "vi_surface": "màng nhĩ"
+    },
+    {
+     "sentence_id": "s25",
+     "surface": "tympanic membrane",
+     "vi_surface": "màng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "scutum",
+   "term": "scutum",
+   "pos": "noun",
+   "ipa": "/ˈskjuːtəm/",
+   "meaning_vi": "tường thượng nhĩ",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Bờ xương nhọn ở thành ngoài thượng nhĩ.",
+   "occurrences": [
+    {
+     "sentence_id": "s23",
+     "surface": "scutum",
+     "vi_surface": "tường thượng nhĩ"
+    },
+    {
+     "sentence_id": "s24",
+     "surface": "scutum",
+     "vi_surface": "tường thượng nhĩ"
+    },
+    {
+     "sentence_id": "s30",
+     "surface": "scutum",
+     "vi_surface": "tường thượng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "otorrhea",
+   "term": "otorrhea",
+   "pos": "noun",
+   "ipa": "/ˌoʊtəˈriːə/",
+   "meaning_vi": "chảy mủ tai",
+   "category": "symptom",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "ot(o)-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-rrhea",
+     "type": "suffix",
+     "meaning_vi": "chảy"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s23",
+     "surface": "otorrhea"
+    }
+   ]
+  },
+  {
+   "id": "otalgia",
+   "term": "otalgia",
+   "pos": "noun",
+   "ipa": "/oʊˈtældʒiə/",
+   "meaning_vi": "đau tai",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Cảm giác đau ở tai.",
+   "morphology": [
+    {
+     "part": "ot-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-algia",
+     "type": "suffix",
+     "meaning_vi": "đau"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s23",
+     "surface": "otalgia",
+     "vi_surface": "đau tai"
+    }
+   ]
+  },
+  {
+   "id": "endoscope",
+   "term": "endoscope",
+   "pos": "noun",
+   "ipa": "/ˈɛndəˌskoʊp/",
+   "meaning_vi": "ống nội soi",
+   "category": "instrument",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "endo-",
+     "type": "prefix",
+     "meaning_vi": "trong"
+    },
+    {
+     "part": "-scope",
+     "type": "suffix",
+     "meaning_vi": "dụng cụ quan sát"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s24",
+     "surface": "endoscopes",
+     "vi_surface": "nội soi"
+    },
+    {
+     "sentence_id": "s25",
+     "surface": "endoscope",
+     "vi_surface": "Nội soi"
+    }
+   ]
+  },
+  {
+   "id": "operating-microscope",
+   "term": "operating microscope",
+   "pos": "noun phrase",
+   "ipa": "/ˈɑːpəreɪtɪŋ ˈmaɪkrəskoʊp/",
+   "meaning_vi": "kính hiển vi phẫu thuật",
+   "category": "instrument",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "micro-",
+     "type": "prefix",
+     "meaning_vi": "nhỏ"
+    },
+    {
+     "part": "-scope",
+     "type": "suffix",
+     "meaning_vi": "dụng cụ quan sát"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s24",
+     "surface": "operating microscope",
+     "vi_surface": "Kính hiển vi phẫu thuật"
+    }
+   ]
+  },
+  {
+   "id": "pars-flaccida",
+   "term": "pars flaccida",
+   "pos": "noun phrase",
+   "ipa": "/pɑːrz ˈflæksɪdə/",
+   "meaning_vi": "phần chùng",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Phần nhỏ phía trên màng nhĩ, mềm, không có lớp sợi.",
+   "occurrences": [
+    {
+     "sentence_id": "s24",
+     "surface": "pars flaccida"
+    }
+   ]
+  },
+  {
+   "id": "perforation",
+   "term": "perforation",
+   "pos": "noun",
+   "ipa": "/ˌpɜːrfəˈreɪʃən/",
+   "meaning_vi": "lỗ thủng",
+   "category": "sign",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "per-",
+     "type": "prefix",
+     "meaning_vi": "xuyên qua"
+    },
+    {
+     "part": "for-",
+     "type": "root",
+     "meaning_vi": "khoan"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s26",
+     "surface": "perforation",
+     "vi_surface": "lỗ thủng"
+    },
+    {
+     "sentence_id": "s27",
+     "surface": "perforation",
+     "vi_surface": "thủng"
+    },
+    {
+     "sentence_id": "s28",
+     "surface": "perforation",
+     "vi_surface": "lỗ thủng"
+    }
+   ]
+  },
+  {
+   "id": "attic",
+   "term": "attic",
+   "pos": "noun",
+   "ipa": "/ˈætɪk/",
+   "meaning_vi": "thượng nhĩ",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Phần trên của hòm nhĩ, chứa chỏm xương búa và thân xương đe.",
+   "occurrences": [
+    {
+     "sentence_id": "s30",
+     "surface": "attic",
+     "vi_surface": "thượng nhĩ"
+    },
+    {
+     "sentence_id": "s46",
+     "surface": "attic",
+     "vi_surface": "thượng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "pneumatic-otoscopy",
+   "term": "pneumatic otoscopy",
+   "pos": "noun phrase",
+   "ipa": "/njuːˈmætɪk oʊˈtɒskəpi/",
+   "meaning_vi": "soi tai có bơm hơi",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Soi tai và bơm hơi để xem màng nhĩ di động.",
+   "morphology": [
+    {
+     "part": "pneum-",
+     "type": "root",
+     "meaning_vi": "hơi"
+    },
+    {
+     "part": "-scopy",
+     "type": "suffix",
+     "meaning_vi": "soi"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s32",
+     "surface": "pneumatic otoscopy",
+     "vi_surface": "soi tai có bơm hơi"
+    },
+    {
+     "sentence_id": "s36",
+     "surface": "pneumatic otoscopy"
+    },
+    {
+     "sentence_id": "s40",
+     "surface": "pneumatic otoscopy"
+    }
+   ]
+  },
+  {
+   "id": "middle-ear-effusion",
+   "term": "middle ear effusion",
+   "pos": "noun phrase",
+   "ipa": "/ˈmɪdəl ɪər ɪˈfjuːʒən/",
+   "meaning_vi": "dịch tai giữa",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Dịch đọng trong hòm nhĩ, làm giảm dẫn truyền.",
+   "occurrences": [
+    {
+     "sentence_id": "s33",
+     "surface": "middle ear effusion",
+     "vi_surface": "dịch tai giữa"
+    }
+   ]
+  },
+  {
+   "id": "suppuration",
+   "term": "suppuration",
+   "pos": "noun",
+   "ipa": "/ˌsʌpjəˈreɪʃən/",
+   "meaning_vi": "mưng mủ",
+   "category": "sign",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "sub-",
+     "type": "prefix",
+     "meaning_vi": "dưới"
+    },
+    {
+     "part": "pur",
+     "type": "root",
+     "meaning_vi": "mủ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s33",
+     "surface": "suppuration"
+    }
+   ]
+  },
+  {
+   "id": "granular-myringitis",
+   "term": "granular myringitis",
+   "pos": "noun phrase",
+   "ipa": "/ˈɡrænjʊlər ˌmɪrɪnˈdʒaɪtɪs/",
+   "meaning_vi": "viêm màng nhĩ hạt",
+   "category": "disease",
+   "level": 3,
+   "definition_vi": "Viêm mạn tính lớp ngoài màng nhĩ, có mô hạt.",
+   "morphology": [
+    {
+     "part": "myring-",
+     "type": "root",
+     "meaning_vi": "màng nhĩ"
+    },
+    {
+     "part": "-itis",
+     "type": "suffix",
+     "meaning_vi": "viêm"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s34",
+     "surface": "granular myringitis",
+     "vi_surface": "viêm màng nhĩ hạt"
+    },
+    {
+     "sentence_id": "s49",
+     "surface": "granular myringitis",
+     "vi_surface": "viêm màng nhĩ hạt"
+    }
+   ]
+  },
+  {
+   "id": "atelectasis",
+   "term": "atelectasis",
+   "pos": "noun",
+   "ipa": "/ˌætəˈlɛktəsɪs/",
+   "meaning_vi": "xẹp nhĩ",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Màng nhĩ bị kéo lõm vào hòm nhĩ do áp lực âm.",
+   "morphology": [
+    {
+     "part": "a-",
+     "type": "prefix",
+     "meaning_vi": "không"
+    },
+    {
+     "part": "tel-",
+     "type": "root",
+     "meaning_vi": "hoàn toàn"
+    },
+    {
+     "part": "ectasis",
+     "type": "suffix",
+     "meaning_vi": "giãn"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s36",
+     "surface": "atelectasis",
+     "vi_surface": "xẹp nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "myringosclerosis",
+   "term": "myringosclerosis",
+   "pos": "noun",
+   "ipa": "/mɪˌrɪŋɡoʊskləˈroʊsɪs/",
+   "meaning_vi": "xơ nhĩ",
+   "category": "sign",
+   "level": 2,
+   "definition_vi": "Mảng vôi trắng trên màng nhĩ.",
+   "morphology": [
+    {
+     "part": "myring-",
+     "type": "root",
+     "meaning_vi": "màng nhĩ"
+    },
+    {
+     "part": "scler-",
+     "type": "root",
+     "meaning_vi": "cứng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s37",
+     "surface": "myringosclerosis",
+     "vi_surface": "xơ nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "bell-s-palsy",
+   "term": "Bell's palsy",
+   "pos": "noun phrase",
+   "ipa": "/bɛlz ˈpɔːlzi/",
+   "meaning_vi": "liệt mặt Bell",
+   "category": "disease",
+   "level": 1,
+   "definition_vi": "Liệt dây VII ngoại biên cấp, không rõ nguyên nhân.",
+   "occurrences": [
+    {
+     "sentence_id": "s38",
+     "surface": "Bell’s palsy"
+    }
+   ]
+  },
+  {
+   "id": "chorda-tympani",
+   "term": "chorda tympani",
+   "pos": "noun phrase",
+   "ipa": "/ˈkɔːrdə ˈtɪmpəni/",
+   "meaning_vi": "dây thừng nhĩ",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s38",
+     "surface": "chorda tympani",
+     "vi_surface": "dây thừng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "paraganglioma",
+   "term": "paraganglioma",
+   "pos": "noun",
+   "ipa": "/ˌpærəˌɡæŋɡliˈoʊmə/",
+   "meaning_vi": "u cận hạch",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "U từ mô cận hạch, ở tai thường là u cuộn cảnh/nhĩ.",
+   "morphology": [
+    {
+     "part": "para-",
+     "type": "prefix",
+     "meaning_vi": "cạnh"
+    },
+    {
+     "part": "gangli-",
+     "type": "root",
+     "meaning_vi": "hạch"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s39",
+     "surface": "paraganglioma",
+     "vi_surface": "u cận hạch"
+    },
+    {
+     "sentence_id": "s41",
+     "surface": "paragangliomas",
+     "vi_surface": "u cận hạch"
+    },
+    {
+     "sentence_id": "s51",
+     "surface": "paraganglioma",
+     "vi_surface": "u cận hạch"
+    }
+   ]
+  },
+  {
+   "id": "conductive-hearing-loss",
+   "term": "conductive hearing loss",
+   "pos": "noun phrase",
+   "ipa": "/kənˈdʌktɪv ˈhɪrɪŋ lɔːs/",
+   "meaning_vi": "nghe kém dẫn truyền",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s42",
+     "surface": "conductive hearing loss",
+     "vi_surface": "nghe kém dẫn truyền"
+    }
+   ]
+  },
+  {
+   "id": "otosclerosis",
+   "term": "otosclerosis",
+   "pos": "noun",
+   "ipa": "/ˌoʊtoʊskləˈroʊsɪs/",
+   "meaning_vi": "xốp xơ tai",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Bệnh loạn sản xương bao tai, thường gây cố định xương bàn đạp.",
+   "morphology": [
+    {
+     "part": "ot(o)-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "scler-",
+     "type": "root",
+     "meaning_vi": "cứng"
+    },
+    {
+     "part": "-osis",
+     "type": "suffix",
+     "meaning_vi": "tình trạng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s42",
+     "surface": "otosclerosis",
+     "vi_surface": "xốp xơ tai"
+    }
+   ]
+  },
+  {
+   "id": "malleus",
+   "term": "malleus",
+   "pos": "noun",
+   "ipa": "/ˈmæliəs/",
+   "meaning_vi": "xương búa",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s44",
+     "surface": "malleus",
+     "vi_surface": "xương búa"
+    }
+   ]
+  },
+  {
+   "id": "incus",
+   "term": "incus",
+   "pos": "noun",
+   "ipa": "/ˈɪŋkəs/",
+   "meaning_vi": "xương đe",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s44",
+     "surface": "incus",
+     "vi_surface": "xương đe"
+    }
+   ]
+  },
+  {
+   "id": "umbo",
+   "term": "umbo",
+   "pos": "noun",
+   "ipa": "/ˈʌmboʊ/",
+   "meaning_vi": "rốn nhĩ",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Điểm lõm nhất của màng nhĩ, đầu cán xương búa.",
+   "occurrences": [
+    {
+     "sentence_id": "s44",
+     "surface": "umbo",
+     "vi_surface": "rốn nhĩ"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1557 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch15",
+ "lesson_id": "ch15-l04",
+ "title_en": "Temporal Bone Trauma",
+ "title_vi": "Chấn thương xương thái dương",
+ "specialty": "ent",
+ "source": {
+  "pages": "215-219"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "215"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "page_marker",
+   "page": "216"
+  },
+  {
+   "id": "b5",
+   "type": "figure",
+   "image": "images/ch15-l04-fig1.webp",
+   "alt_vi": "Hình 15.10 MRI T1W ( a ) và T1W sau tiêm ( b ) cho thấy ngấm thuốc không đặc hiệu ở nền sọ (mũi tên trắng) trên một bệnh",
+   "caption_sentence_ids": [
+    "s12",
+    "s13"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "figure",
+   "image": "images/ch15-l04-fig2.webp",
+   "alt_vi": "Hình 15.11 Xạ hình gallium cho thấy tăng bắt xạ ở nền sọ trung tâm trên một bệnh nhân viêm xương nền sọ",
+   "caption_sentence_ids": [
+    "s14"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "page_marker",
+   "page": "217"
+  },
+  {
+   "id": "b8",
+   "type": "figure",
+   "image": "images/ch15-l04-fig3.webp",
+   "alt_vi": "Hình 15.12 Xạ hình bạch cầu đánh dấu indium cho thấy tăng bắt xạ trên nhiều lát cắt ở nền sọ trung tâm trên một bệnh nhâ",
+   "caption_sentence_ids": [
+    "s15"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s16",
+    "s17",
+    "s18"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s25"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s26",
+    "s27",
+    "s28"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s29"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s30",
+    "s31",
+    "s32"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "page_marker",
+   "page": "218"
+  },
+  {
+   "id": "b16",
+   "type": "figure",
+   "image": "images/ch15-l04-fig4.webp",
+   "alt_vi": "Hình 15.13 CT xương cắt ngang bên trái ( a ) cho thấy đường vỡ dọc xương thái dương không di lệch (một mũi tên trắng). Đ",
+   "caption_sentence_ids": [
+    "s33",
+    "s34"
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "figure",
+   "image": "images/ch15-l04-fig5.webp",
+   "alt_vi": "Hình 15.14 CT xương thái dương trái cắt ngang cho thấy khớp búa – đe giãn rộng bất thường (mũi tên trắng), tương ứng với",
+   "caption_sentence_ids": [
+    "s35",
+    "s36"
+   ]
+  },
+  {
+   "id": "b18",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s37",
+    "s38",
+    "s39",
+    "s40"
+   ]
+  },
+  {
+   "id": "b19",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s41",
+    "s42",
+    "s43",
+    "s44",
+    "s45",
+    "s46",
+    "s47"
+   ]
+  },
+  {
+   "id": "b20",
+   "type": "page_marker",
+   "page": "219"
+  },
+  {
+   "id": "b21",
+   "type": "figure",
+   "image": "images/ch15-l04-fig6.webp",
+   "alt_vi": "Hình 15.15 CT xương thái dương phải cắt ngang cho thấy cống tiền đình giãn rộng (mũi tên trắng) trên một bệnh nhân 7 tuổ",
+   "caption_sentence_ids": [
+    "s48"
+   ]
+  },
+  {
+   "id": "b22",
+   "type": "figure",
+   "image": "images/ch15-l04-fig7.webp",
+   "alt_vi": "Hình 15.16 U bao sợi thần kinh tiền đình hai bên ở một bệnh nhân u xơ thần kinh týp II. MRI T1W sau tiêm cắt ngang cho t",
+   "caption_sentence_ids": [
+    "s49",
+    "s50"
+   ]
+  },
+  {
+   "id": "b23",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s51"
+   ]
+  },
+  {
+   "id": "b24",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s52",
+    "s53",
+    "s54",
+    "s55",
+    "s56"
+   ]
+  },
+  {
+   "id": "b25",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s57",
+    "s58",
+    "s59",
+    "s60",
+    "s61"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Temporal Bone Trauma",
+   "vi": "Chấn thương xương thái dương"
+  },
+  {
+   "id": "s2",
+   "en": "Imaging studies of the temporal bone are necessary for evaluation of cerebrospinal rhinorrhea, hearing loss, or facial paralysis after trauma [3].",
+   "vi": "Chẩn đoán hình ảnh xương thái dương là cần thiết để đánh giá chảy dịch não tủy qua mũi, nghe kém hoặc liệt mặt sau chấn thương [ 3 ]."
+  },
+  {
+   "id": "s3",
+   "en": "CT, including axial, coronal, and oblique sagittal sections, should be performed to define the location, severity of the injury, and any associated injuries including involvement of the facial nerve, labyrinth, ossicles, or vascular structures.",
+   "vi": "Cần chụp CT gồm các lát cắt ngang, cắt trán và cắt đứng dọc chếch để xác định vị trí, mức độ nặng của tổn thương và các tổn thương phối hợp gồm tổn thương dây thần kinh mặt, mê nhĩ, xương con hoặc các cấu trúc mạch máu."
+  },
+  {
+   "id": "s4",
+   "en": "Traditionally, temporal bone fractures have been classified as longitudinal (parallel to the long axis of the temporal bone), transverse (perpendicular to the long axis of the temporal bone), or mixed (Fig. 15.13).",
+   "vi": "Theo truyền thống, vỡ xương thái dương được phân thành vỡ dọc (song song với trục dài của xương thái dương), vỡ ngang (vuông góc với trục dài của xương thái dương) hoặc vỡ hỗn hợp (Hình 15.13 )."
+  },
+  {
+   "id": "s5",
+   "en": "Longitudinal fractures occur more frequently and are more likely to result in disruption of the ossicular chain, whereas transverse fractures are more likely to cross the course of the facial nerve.",
+   "vi": "Vỡ dọc hay gặp hơn và dễ gây gián đoạn chuỗi xương con hơn, trong khi vỡ ngang dễ cắt ngang đường đi của dây thần kinh mặt hơn."
+  },
+  {
+   "id": "s6",
+   "en": "Disruption of the ossicular chain is difficult to assess on imaging.",
+   "vi": "Gián đoạn chuỗi xương con khó đánh giá trên phim."
+  },
+  {
+   "id": "s7",
+   "en": "The malleus is rarely dislocated due to firm attachments to the tympanic membrane and malleal ligament.",
+   "vi": "Xương búa hiếm khi bị trật do bám chắc vào màng nhĩ và dây chằng búa."
+  },
+  {
+   "id": "s8",
+   "en": "Dislocation of the incus is easily recognizable as widening of the incudomalleolar joint (Fig. 15.14), while fractures or dislocations of the stapes superstructure or footplate are seldom recognizable though air can occasionally be visible within the vestibule in this setting.",
+   "vi": "Trật xương đe dễ nhận ra dưới dạng giãn rộng khớp búa – đe (Hình 15.14 ), trong khi gãy hoặc trật cấu trúc trên hay đế xương bàn đạp hiếm khi nhận ra được, dù đôi khi có thể thấy khí trong tiền đình trong tình huống này."
+  },
+  {
+   "id": "s9",
+   "en": "A more current classification is to describe the integrity of the otic capsule [4] (i.e., otic capsule sparing versus involved, rather than fracture orientation).",
+   "vi": "Một cách phân loại cập nhật hơn là mô tả sự toàn vẹn của bao mê nhĩ [ 4 ] (tức có hay không tổn thương bao mê nhĩ, thay vì theo hướng đường vỡ)."
+  },
+  {
+   "id": "s10",
+   "en": "Fractures involving the immediate area surrounding the geniculate ganglion are more likely to lead to facial nerve injury.",
+   "vi": "Đường vỡ đi ngay sát quanh hạch gối dễ gây tổn thương dây thần kinh mặt hơn."
+  },
+  {
+   "id": "s11",
+   "en": "If the fracture extends toward the petrous portion of the carotid artery, or an injury is suspected, a dedicated CTA is indicated.",
+   "vi": "Nếu đường vỡ lan về phía đoạn đá của động mạch cảnh, hoặc nghi có tổn thương động mạch, thì có chỉ định chụp CTA chuyên biệt."
+  },
+  {
+   "id": "s12",
+   "en": "<b>Fig. 15.10</b> Axial T1W (<b>a</b>) and C+ (<b>b</b>) MRI demonstrating nonspecific enhancement of the skull base (white arrow) in a patient with skull base osteomyelitis.",
+   "vi": "<b>Hình 15.10</b> MRI T1W ( <b>a</b> ) và T1W sau tiêm ( <b>b</b> ) cho thấy ngấm thuốc không đặc hiệu ở nền sọ (mũi tên trắng) trên một bệnh nhân viêm xương nền sọ."
+  },
+  {
+   "id": "s13",
+   "en": "The diagnosis was biopsy confirmed",
+   "vi": "Chẩn đoán đã được xác nhận bằng sinh thiết"
+  },
+  {
+   "id": "s14",
+   "en": "<b>Fig. 15.11</b> Nuclear medicine gallium scan demonstrating increased uptake in the central skull base in a patient with skull base osteomyelitis",
+   "vi": "<b>Hình 15.11</b> Xạ hình gallium cho thấy tăng bắt xạ ở nền sọ trung tâm trên một bệnh nhân viêm xương nền sọ"
+  },
+  {
+   "id": "s15",
+   "en": "<b>Fig. 15.12</b> Nuclear medicine indium-tagged white blood cell scan demonstrating increased uptake through multiple slices of the central skull base in a patient with skull base osteomyelitis",
+   "vi": "<b>Hình 15.12</b> Xạ hình bạch cầu đánh dấu indium cho thấy tăng bắt xạ trên nhiều lát cắt ở nền sọ trung tâm trên một bệnh nhân viêm xương nền sọ"
+  },
+  {
+   "id": "s16",
+   "en": "Bleeding within the membranous inner ear structures can occur after trauma.",
+   "vi": "Chảy máu trong các cấu trúc màng của tai trong có thể xảy ra sau chấn thương."
+  },
+  {
+   "id": "s17",
+   "en": "If the fracture traverses the otic capsule, then the detection of blood is irrelevant since the patient has an irreversible total deafness and/or vestibular injury; however, if bleeding occurs without fracture, MRI may be indicated to confirm the diagnosis.",
+   "vi": "Nếu đường vỡ đi qua bao mê nhĩ thì việc phát hiện máu không còn ý nghĩa, vì bệnh nhân đã điếc hoàn toàn không hồi phục và/hoặc tổn thương tiền đình; tuy nhiên nếu chảy máu mà không có đường vỡ thì có thể cần chụp MRI để xác định chẩn đoán."
+  },
+  {
+   "id": "s18",
+   "en": "The study should be performed at least 2 days after the injury to allow for the transformation of deoxyhemoglobin into methemoglobin which has a bright signal on both T1W and T2W MRI.",
+   "vi": "Nên chụp ít nhất 2 ngày sau chấn thương để deoxyhemoglobin kịp chuyển thành methemoglobin, chất cho tín hiệu sáng trên cả MRI T1W và T2W."
+  },
+  {
+   "id": "s19",
+   "en": "Meningoceles and meningoencephaloceles are usually post-traumatic following a fracture of the tegmen but also may be iatrogenic after mastoid surgery.",
+   "vi": "Thoát vị màng não và thoát vị não – màng não thường xuất hiện sau chấn thương vỡ trần hòm nhĩ, nhưng cũng có thể do thầy thuốc gây ra sau mổ xương chũm."
+  },
+  {
+   "id": "s20",
+   "en": "The brain and meninges will herniate through the defect and into the middle ear or mastoid antrum.",
+   "vi": "Não và màng não sẽ thoát vị qua chỗ khuyết vào tai giữa hoặc sào bào."
+  },
+  {
+   "id": "s21",
+   "en": "CT can demonstrate a tegmen dehiscence and an adjacent soft tissue mass.",
+   "vi": "CT có thể cho thấy chỗ hở trần hòm nhĩ và một khối mô mềm kế cận."
+  },
+  {
+   "id": "s22",
+   "en": "The constant pulsation of CSF is transmitted through the walls of the meningocele causing gradual bony erosion and resorption.",
+   "vi": "Nhịp đập liên tục của dịch não tủy truyền qua thành khối thoát vị gây hủy và tiêu xương dần dần."
+  },
+  {
+   "id": "s23",
+   "en": "An MRI can be performed whenever the nature of the mass is unclear.",
+   "vi": "Có thể chụp MRI bất cứ khi nào chưa rõ bản chất khối."
+  },
+  {
+   "id": "s24",
+   "en": "On MRI, a meningocele will have similar signals to CSF, while the signal of an encephalocele will have a similar signal to the surrounding brain.",
+   "vi": "Trên MRI, thoát vị màng não có tín hiệu giống dịch não tủy, còn thoát vị não có tín hiệu giống nhu mô não xung quanh."
+  },
+  {
+   "id": "s25",
+   "en": "Congenital Hearing Loss",
+   "vi": "Nghe kém bẩm sinh"
+  },
+  {
+   "id": "s26",
+   "en": "Congenital hearing loss is one of the most common birth defects in developed countries, occurring in 2–3 per 1000 live births and affecting nearly 28 million Americans [5].",
+   "vi": "Nghe kém bẩm sinh là một trong những dị tật bẩm sinh thường gặp nhất ở các nước phát triển, xảy ra ở 2–3 trên 1000 trẻ sinh sống và ảnh hưởng gần 28 triệu người Mỹ [ 5 ]."
+  },
+  {
+   "id": "s27",
+   "en": "For patients presenting with congenital hearing loss, both a conductive and sensorineural cause should be suspected.",
+   "vi": "Ở bệnh nhân nghe kém bẩm sinh, cần nghĩ tới cả nguyên nhân dẫn truyền lẫn tiếp nhận."
+  },
+  {
+   "id": "s28",
+   "en": "Imaging plays a critical role in the diagnosis of congenital hearing loss, and reviews have suggested that temporal bone imaging is cost-effective for evaluation of pediatric hearing loss [6].",
+   "vi": "Chẩn đoán hình ảnh giữ vai trò then chốt trong chẩn đoán nghe kém bẩm sinh, và các tổng quan đã gợi ý rằng chụp xương thái dương có hiệu quả về chi phí trong đánh giá nghe kém ở trẻ em [ 6 ]."
+  },
+  {
+   "id": "s29",
+   "en": "Sensorineural",
+   "vi": "Nghe kém tiếp nhận"
+  },
+  {
+   "id": "s30",
+   "en": "Anomalies of inner ear morphology, including the cochlea, vestibule and semicircular canals, and cochlear nerve, are the primary concern for patients with congenital sensorineural hearing loss (SNHL).",
+   "vi": "Các bất thường hình thái tai trong, gồm ốc tai, tiền đình và ống bán khuyên, cùng dây thần kinh ốc tai, là mối quan tâm chính ở bệnh nhân nghe kém tiếp nhận bẩm sinh (sensorineural hearing loss – SNHL)."
+  },
+  {
+   "id": "s31",
+   "en": "A non-contrasted CT provides excellent resolution of the otic capsule and internal auditory canal and can evaluate for an enlarged vestibular aqueduct.",
+   "vi": "CT không tiêm thuốc cho độ phân giải rất tốt với bao mê nhĩ và ống tai trong, và có thể đánh giá được tình trạng giãn rộng cống tiền đình."
+  },
+  {
+   "id": "s32",
+   "en": "T2W fast-spin echo MRI can detect defects of the membranous labyrinth.",
+   "vi": "MRI T2W fast-spin echo có thể phát hiện các khuyết tật của mê nhĩ màng."
+  },
+  {
+   "id": "s33",
+   "en": "<b>Fig. 15.13</b> Left axial bone CT (<b>a</b>) demonstrates a nondepressed longitudinal temporal bone fracture (single white arrow).",
+   "vi": "<b>Hình 15.13</b> CT xương cắt ngang bên trái ( <b>a</b> ) cho thấy đường vỡ dọc xương thái dương không di lệch (một mũi tên trắng)."
+  },
+  {
+   "id": "s34",
+   "en": "The fracture extends through the malleoincudal joint (double white arrow) and",
+   "vi": "Đường vỡ đi qua khớp búa – đe (hai mũi tên trắng) và"
+  },
+  {
+   "id": "s35",
+   "en": "<b>Fig. 15.14</b> Axial left temporal bone CT showing an abnormal widening of the malleoincudal joint (white arrow) representing a traumatic dislocation between the malleus and incus spares the otic capsule.",
+   "vi": "<b>Hình 15.14</b> CT xương thái dương trái cắt ngang cho thấy khớp búa – đe giãn rộng bất thường (mũi tên trắng), tương ứng với trật khớp do chấn thương giữa xương búa và xương đe không ảnh hưởng bao mê nhĩ."
+  },
+  {
+   "id": "s36",
+   "en": "In contrast, a left axial bone CT (<b>b</b>) demonstrates a nondepressed transverse temporal bone fracture (black arrow) with involvement of the otic capsule and evidence of pneumocochlea",
+   "vi": "Ngược lại, CT xương cắt ngang bên trái ( <b>b</b> ) cho thấy đường vỡ ngang xương thái dương không di lệch (mũi tên đen) có tổn thương bao mê nhĩ và có khí trong ốc tai"
+  },
+  {
+   "id": "s37",
+   "en": "Imaging studies can provide information that alters therapy for those with progressive SNHL.",
+   "vi": "Chẩn đoán hình ảnh có thể cung cấp thông tin làm thay đổi hướng điều trị ở bệnh nhân nghe kém tiếp nhận tiến triển."
+  },
+  {
+   "id": "s38",
+   "en": "The detection of a large vestibular aqueduct may lead to restrictions of physical activity or any activity that could predispose to head trauma (Fig. 15.15), while in the older child, a retrocochlear lesion may be detected, particularly a vestibular schwannoma possibly associated with neurofibromatosis type II (Fig. 15.16).",
+   "vi": "Phát hiện cống tiền đình giãn rộng có thể dẫn tới hạn chế hoạt động thể lực hoặc bất kỳ hoạt động nào dễ gây chấn thương đầu (Hình 15.15 ), trong khi ở trẻ lớn hơn, có thể phát hiện tổn thương sau ốc tai, đặc biệt là u bao sợi thần kinh tiền đình có thể đi kèm u xơ thần kinh týp II (Hình 15.16 )."
+  },
+  {
+   "id": "s39",
+   "en": "If there is suspicion of a vestibular schwannoma, a gadolinium-enhanced MRI is indicated.",
+   "vi": "Nếu nghi u bao sợi thần kinh tiền đình thì có chỉ định chụp MRI có tiêm gadolinium."
+  },
+  {
+   "id": "s40",
+   "en": "In these patients, multiple cranial nerve tumors may also be evident.",
+   "vi": "Ở những bệnh nhân này, có thể thấy nhiều u dây thần kinh sọ cùng lúc."
+  },
+  {
+   "id": "s41",
+   "en": "For patients meeting criteria for cochlear implant, preimplant imaging can provide important presurgical planning information, including patency of the cochlea, presence of cochlear malformations, any associated facial nerve anomalies, and the presence of a cochlear nerve.",
+   "vi": "Với bệnh nhân đủ tiêu chuẩn cấy ốc tai điện tử, phim chụp trước cấy cung cấp thông tin quan trọng cho lập kế hoạch mổ, gồm sự thông thoáng của ốc tai, có dị dạng ốc tai hay không, các bất thường dây thần kinh mặt kèm theo, và sự hiện diện của dây thần kinh ốc tai."
+  },
+  {
+   "id": "s42",
+   "en": "Both CT and MRI should be obtained during preoperative imaging [7].",
+   "vi": "Nên chụp cả CT và MRI trước mổ [ 7 ]."
+  },
+  {
+   "id": "s43",
+   "en": "CT may underestimate cochlear lumen occlusion, particularly if there is a history of meningitis making it possible that labyrinthine ossificans is present.",
+   "vi": "CT có thể đánh giá thấp mức độ bít tắc lòng ốc tai, nhất là khi có tiền sử viêm màng não khiến có thể đã cốt hóa mê nhĩ."
+  },
+  {
+   "id": "s44",
+   "en": "In such a case, high-resolution T2W MRI is recommended to evaluate for the presence or absence of fluid within the cochlea.",
+   "vi": "Trong trường hợp đó, nên chụp MRI T2W độ phân giải cao để đánh giá có hay không có dịch trong ốc tai."
+  },
+  {
+   "id": "s45",
+   "en": "High-resolution T2W MRI with oblique sagittal views of the internal auditory canal (IAC) provides anatomical pictures of the nerves within the IAC to verify the presence of a cochlear nerve.",
+   "vi": "MRI T2W độ phân giải cao với lát cắt đứng dọc chếch qua ống tai trong (internal auditory canal – IAC) cho hình ảnh giải phẫu các dây thần kinh trong ống tai trong, giúp xác nhận có dây thần kinh ốc tai hay không."
+  },
+  {
+   "id": "s46",
+   "en": "Use of MRI in the pre-cochlear implant screening of children with profound congenital SNHL has the additional benefits of identifying other central nervous system (CNS) abnormalities while avoiding CT-associated radiation; however, contrast enhancement in young children should be avoided, as recent evidence has suggested that gadolinium can accumulate in the brain of patients with intact blood-brain barriers [8].",
+   "vi": "Dùng MRI để sàng lọc trước cấy ốc tai điện tử ở trẻ nghe kém tiếp nhận bẩm sinh mức sâu còn có thêm lợi ích là phát hiện các bất thường khác của hệ thần kinh trung ương (central nervous system – CNS) mà tránh được bức xạ của CT; tuy nhiên nên tránh tiêm thuốc đối quang ở trẻ nhỏ, vì bằng chứng gần đây gợi ý gadolinium có thể tích lũy trong não của bệnh nhân còn nguyên hàng rào máu – não [ 8 ]."
+  },
+  {
+   "id": "s47",
+   "en": "Long-term sequelae of this accumulation is unknown.",
+   "vi": "Hậu quả lâu dài của sự tích lũy này chưa rõ."
+  },
+  {
+   "id": "s48",
+   "en": "<b>Fig. 15.15</b> Axial right temporal bone CT demonstrating an enlarged vestibular aqueduct (white arrow) in a 7-year-old patient who presented for evaluation of bilateral severe to profound sensorineural hearing loss",
+   "vi": "<b>Hình 15.15</b> CT xương thái dương phải cắt ngang cho thấy cống tiền đình giãn rộng (mũi tên trắng) trên một bệnh nhân 7 tuổi đến khám vì nghe kém tiếp nhận hai bên mức nặng đến sâu"
+  },
+  {
+   "id": "s49",
+   "en": "<b>Fig. 15.16</b> Bilateral vestibular schwannomas seen in a patient with neurofibromatosis type II.",
+   "vi": "<b>Hình 15.16</b> U bao sợi thần kinh tiền đình hai bên ở một bệnh nhân u xơ thần kinh týp II."
+  },
+  {
+   "id": "s50",
+   "en": "Axial T1W C+ MRI reveals large bilateral enhancing vestibular lesions (white arrow)",
+   "vi": "MRI T1W sau tiêm cắt ngang cho thấy hai khối tiền đình lớn hai bên có ngấm thuốc (mũi tên trắng)"
+  },
+  {
+   "id": "s51",
+   "en": "Conductive",
+   "vi": "Nghe kém dẫn truyền"
+  },
+  {
+   "id": "s52",
+   "en": "Conductive hearing loss (CHL) is a result of abnormalities of the external or middle ear.",
+   "vi": "Nghe kém dẫn truyền (conductive hearing loss – CHL) là hậu quả của các bất thường tai ngoài hoặc tai giữa."
+  },
+  {
+   "id": "s53",
+   "en": "Imaging can provide insight into any external canal, middle ear, or ossicular chain malformations.",
+   "vi": "Chẩn đoán hình ảnh có thể cho biết các dị dạng của ống tai ngoài, tai giữa hoặc chuỗi xương con."
+  },
+  {
+   "id": "s54",
+   "en": "Normal imaging may suggest congenital stapes fixation.",
+   "vi": "Phim bình thường có thể gợi ý cứng khớp bàn đạp bẩm sinh."
+  },
+  {
+   "id": "s55",
+   "en": "Highresolution CT scanning is usually recommended for evaluating a young child and prior to surgery for any congenital conductive hearing loss.",
+   "vi": "CT độ phân giải cao thường được khuyến cáo khi đánh giá trẻ nhỏ và trước mổ cho mọi trường hợp nghe kém dẫn truyền bẩm sinh."
+  },
+  {
+   "id": "s56",
+   "en": "Abnormalities, including oval window atresia, an anomalous facial nerve over the oval window, and an enlarged vestibular aqueduct (which can also cause a conductive loss), are reasons to consider nonsurgical management of a patient with congenital conductive hearing loss.",
+   "vi": "Các bất thường như tịt cửa sổ bầu dục, dây thần kinh mặt chạy lạc chỗ qua cửa sổ bầu dục, và cống tiền đình giãn rộng (cũng có thể gây nghe kém dẫn truyền) là lý do để cân nhắc điều trị không phẫu thuật ở bệnh nhân nghe kém dẫn truyền bẩm sinh."
+  },
+  {
+   "id": "s57",
+   "en": "Imaging is critical in the evaluation of patients with congenital aural atresia.",
+   "vi": "Chẩn đoán hình ảnh có vai trò then chốt trong đánh giá bệnh nhân tịt ống tai bẩm sinh."
+  },
+  {
+   "id": "s58",
+   "en": "Jahrsdoerfer and others have shown that hearing results after atresia repair are correlated with the development and presence of specific anatomical features, including the presence of a stapes, a malleus/incus complex, incus to stapes connections, round and oval windows, middle ear space aeration, mastoid pneumatization, and a facial nerve in a favorable location [9, 10].",
+   "vi": "Jahrsdoerfer và các tác giả khác đã cho thấy kết quả nghe sau mổ tạo hình tịt ống tai tương quan với sự phát triển và hiện diện của một số đặc điểm giải phẫu, gồm có xương bàn đạp, có phức hợp búa – đe, có khớp nối đe – bàn đạp, có cửa sổ tròn và cửa sổ bầu dục, khoang tai giữa thông khí tốt, xương chũm thông bào và dây thần kinh mặt ở vị trí thuận lợi [ 9 , 10 ]."
+  },
+  {
+   "id": "s59",
+   "en": "Imaging, specifically CT, can help identify these structures and is also critical in determining the feasibility of reconstruction, the presence of a coexisting congenital cholesteatoma, and any anatomic information that may facilitate surgery.",
+   "vi": "Chẩn đoán hình ảnh, cụ thể là CT, giúp nhận diện các cấu trúc này, đồng thời có vai trò then chốt trong xác định khả năng tái tạo, sự tồn tại của cholesteatoma bẩm sinh kèm theo, và mọi thông tin giải phẫu có thể giúp ích cho cuộc mổ."
+  },
+  {
+   "id": "s60",
+   "en": "Imaging should be delayed until the child is old enough to cooperate with the study and not require sedation.",
+   "vi": "Nên trì hoãn chụp cho tới khi trẻ đủ lớn để hợp tác và không cần gây mê."
+  },
+  {
+   "id": "s61",
+   "en": "For many children, this will be at age 5–6 years, which is the age most surgeons will begin to offer reconstructive surgery.",
+   "vi": "Với nhiều trẻ, độ tuổi đó là 5–6 tuổi, cũng là tuổi mà phần lớn phẫu thuật viên bắt đầu mổ tái tạo."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "temporal-bone",
+   "term": "temporal bone",
+   "pos": "noun phrase",
+   "ipa": "/ˈtɛmpərəl boʊn/",
+   "meaning_vi": "xương thái dương",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Xương ở hai bên nền sọ, chứa tai giữa và tai trong.",
+   "morphology": [
+    {
+     "part": "tempor-",
+     "type": "root",
+     "meaning_vi": "thái dương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "Temporal Bone",
+     "vi_surface": "xương thái dương"
+    },
+    {
+     "sentence_id": "s2",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    },
+    {
+     "sentence_id": "s4",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    }
+   ]
+  },
+  {
+   "id": "facial-nerve",
+   "term": "facial nerve",
+   "pos": "noun phrase",
+   "ipa": "/ˈfeɪʃəl nɜːrv/",
+   "meaning_vi": "dây thần kinh mặt",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "CN VII",
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    },
+    {
+     "sentence_id": "s5",
+     "surface": "facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    },
+    {
+     "sentence_id": "s10",
+     "surface": "facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    }
+   ]
+  },
+  {
+   "id": "labyrinth",
+   "term": "labyrinth",
+   "pos": "noun",
+   "ipa": "/ˈlæbərɪnθ/",
+   "meaning_vi": "mê nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Tai trong, gồm ốc tai và hệ tiền đình.",
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "labyrinth",
+     "vi_surface": "mê nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "ossicle",
+   "term": "ossicle",
+   "pos": "noun",
+   "ipa": "/ˈɑːsɪkəl/",
+   "meaning_vi": "xương con",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Ba xương nhỏ của tai giữa: búa, đe, bàn đạp.",
+   "morphology": [
+    {
+     "part": "oss-",
+     "type": "root",
+     "meaning_vi": "xương"
+    },
+    {
+     "part": "-icle",
+     "type": "suffix",
+     "meaning_vi": "nhỏ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "ossicles",
+     "vi_surface": "xương con"
+    }
+   ]
+  },
+  {
+   "id": "ossicular-chain",
+   "term": "ossicular chain",
+   "pos": "noun phrase",
+   "ipa": "/ɑˈsɪkjələr tʃeɪn/",
+   "meaning_vi": "chuỗi xương con",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "ossicular chain",
+     "vi_surface": "chuỗi xương con"
+    },
+    {
+     "sentence_id": "s6",
+     "surface": "ossicular chain",
+     "vi_surface": "chuỗi xương con"
+    },
+    {
+     "sentence_id": "s53",
+     "surface": "ossicular chain",
+     "vi_surface": "chuỗi xương con"
+    }
+   ]
+  },
+  {
+   "id": "malleus",
+   "term": "malleus",
+   "pos": "noun",
+   "ipa": "/ˈmæliəs/",
+   "meaning_vi": "xương búa",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "malleus",
+     "vi_surface": "Xương búa"
+    },
+    {
+     "sentence_id": "s35",
+     "surface": "malleus",
+     "vi_surface": "xương búa"
+    },
+    {
+     "sentence_id": "s58",
+     "surface": "malleus"
+    }
+   ]
+  },
+  {
+   "id": "tympanic-membrane",
+   "term": "tympanic membrane",
+   "pos": "noun phrase",
+   "ipa": "/tɪmˈpænɪk ˈmɛmbreɪn/",
+   "meaning_vi": "màng nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "TM",
+   "morphology": [
+    {
+     "part": "tympan(o)-",
+     "type": "root",
+     "meaning_vi": "trống, màng nhĩ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "tympanic membrane",
+     "vi_surface": "màng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "stapes",
+   "term": "stapes",
+   "pos": "noun",
+   "ipa": "/ˈsteɪpiːz/",
+   "meaning_vi": "xương bàn đạp",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    },
+    {
+     "sentence_id": "s54",
+     "surface": "stapes"
+    },
+    {
+     "sentence_id": "s58",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    }
+   ]
+  },
+  {
+   "id": "incus",
+   "term": "incus",
+   "pos": "noun",
+   "ipa": "/ˈɪŋkəs/",
+   "meaning_vi": "xương đe",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "incus",
+     "vi_surface": "xương đe"
+    },
+    {
+     "sentence_id": "s35",
+     "surface": "incus",
+     "vi_surface": "xương đe"
+    },
+    {
+     "sentence_id": "s58",
+     "surface": "incus"
+    }
+   ]
+  },
+  {
+   "id": "vestibule",
+   "term": "vestibule",
+   "pos": "noun",
+   "ipa": "/ˈvɛstɪbjuːl/",
+   "meaning_vi": "tiền đình",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "vestibule",
+     "vi_surface": "tiền đình"
+    },
+    {
+     "sentence_id": "s30",
+     "surface": "vestibule",
+     "vi_surface": "tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "footplate",
+   "term": "footplate",
+   "pos": "noun",
+   "ipa": "/ˈfʊtˌpleɪt/",
+   "meaning_vi": "đế xương bàn đạp",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "footplate",
+     "vi_surface": "đế xương bàn đạp"
+    }
+   ]
+  },
+  {
+   "id": "otic-capsule",
+   "term": "otic capsule",
+   "pos": "noun phrase",
+   "ipa": "/ˈoʊtɪk ˈkæpsəl/",
+   "meaning_vi": "bao tai",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "ot-",
+     "type": "root",
+     "meaning_vi": "tai"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "otic capsule"
+    },
+    {
+     "sentence_id": "s17",
+     "surface": "otic capsule"
+    },
+    {
+     "sentence_id": "s31",
+     "surface": "otic capsule"
+    }
+   ]
+  },
+  {
+   "id": "geniculate-ganglion",
+   "term": "geniculate ganglion",
+   "pos": "noun phrase",
+   "ipa": "/dʒəˈnɪkjələt ˈɡæŋɡliən/",
+   "meaning_vi": "hạch gối",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "genicul-",
+     "type": "root",
+     "meaning_vi": "gối"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s10",
+     "surface": "geniculate ganglion",
+     "vi_surface": "hạch gối"
+    }
+   ]
+  },
+  {
+   "id": "skull-base",
+   "term": "skull base",
+   "pos": "noun phrase",
+   "ipa": "/skʌl beɪs/",
+   "meaning_vi": "nền sọ",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần đáy hộp sọ, nơi các mạch máu và dây thần kinh đi qua.",
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "skull base",
+     "vi_surface": "nền sọ"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "skull base",
+     "vi_surface": "nền sọ"
+    },
+    {
+     "sentence_id": "s15",
+     "surface": "skull base",
+     "vi_surface": "nền sọ"
+    }
+   ]
+  },
+  {
+   "id": "enhancement",
+   "term": "enhancement",
+   "pos": "noun",
+   "ipa": "/ɪnˈhænsmənt/",
+   "meaning_vi": "ngấm thuốc",
+   "category": "sign",
+   "level": 2,
+   "definition_vi": "Tăng tín hiệu sau tiêm thuốc cản quang.",
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "enhancement",
+     "vi_surface": "ngấm thuốc"
+    },
+    {
+     "sentence_id": "s46",
+     "surface": "enhancement"
+    }
+   ]
+  },
+  {
+   "id": "deafness",
+   "term": "deafness",
+   "pos": "noun",
+   "ipa": "/ˈdɛfnəs/",
+   "meaning_vi": "điếc",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s17",
+     "surface": "deafness",
+     "vi_surface": "điếc"
+    }
+   ]
+  },
+  {
+   "id": "mastoid",
+   "term": "mastoid",
+   "pos": "noun",
+   "ipa": "/ˈmæstɔɪd/",
+   "meaning_vi": "xương chũm",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần xương thái dương sau tai, chứa các tế bào khí.",
+   "morphology": [
+    {
+     "part": "mast-",
+     "type": "root",
+     "meaning_vi": "vú"
+    },
+    {
+     "part": "-oid",
+     "type": "suffix",
+     "meaning_vi": "giống như"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s19",
+     "surface": "mastoid",
+     "vi_surface": "xương chũm"
+    },
+    {
+     "sentence_id": "s58",
+     "surface": "mastoid",
+     "vi_surface": "xương chũm"
+    }
+   ]
+  },
+  {
+   "id": "tegmen",
+   "term": "tegmen",
+   "pos": "noun",
+   "ipa": "/ˈtɛɡmən/",
+   "meaning_vi": "trần",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Lá xương mỏng ngăn tai giữa/chũm với hố sọ giữa.",
+   "occurrences": [
+    {
+     "sentence_id": "s19",
+     "surface": "tegmen",
+     "vi_surface": "trần"
+    },
+    {
+     "sentence_id": "s21",
+     "surface": "tegmen",
+     "vi_surface": "trần"
+    }
+   ]
+  },
+  {
+   "id": "mastoid-antrum",
+   "term": "mastoid antrum",
+   "pos": "noun phrase",
+   "ipa": "/ˈmæstɔɪd ˈæntrəm/",
+   "meaning_vi": "sào bào chũm",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Tế bào khí lớn nhất của xương chũm, thông với thượng nhĩ.",
+   "occurrences": [
+    {
+     "sentence_id": "s20",
+     "surface": "mastoid antrum",
+     "vi_surface": "sào bào"
+    }
+   ]
+  },
+  {
+   "id": "dehiscence",
+   "term": "dehiscence",
+   "pos": "noun",
+   "ipa": "/dɪˈhɪsəns/",
+   "meaning_vi": "hở (vỏ xương)",
+   "category": "sign",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s21",
+     "surface": "dehiscence"
+    }
+   ]
+  },
+  {
+   "id": "congenital",
+   "term": "congenital",
+   "pos": "adjective",
+   "ipa": "/kənˈdʒɛnɪtəl/",
+   "meaning_vi": "bẩm sinh",
+   "category": "academic",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "con-",
+     "type": "prefix",
+     "meaning_vi": "cùng"
+    },
+    {
+     "part": "genit-",
+     "type": "root",
+     "meaning_vi": "sinh ra"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s25",
+     "surface": "Congenital",
+     "vi_surface": "bẩm sinh"
+    },
+    {
+     "sentence_id": "s26",
+     "surface": "Congenital",
+     "vi_surface": "bẩm sinh"
+    },
+    {
+     "sentence_id": "s27",
+     "surface": "congenital",
+     "vi_surface": "bẩm sinh"
+    }
+   ]
+  },
+  {
+   "id": "cochlea",
+   "term": "cochlea",
+   "pos": "noun",
+   "ipa": "/ˈkoʊkliə/",
+   "meaning_vi": "ốc tai",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần tai trong hình xoắn ốc, chứa cơ quan thính giác.",
+   "occurrences": [
+    {
+     "sentence_id": "s30",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    },
+    {
+     "sentence_id": "s41",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    },
+    {
+     "sentence_id": "s44",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "sensorineural-hearing-loss",
+   "term": "sensorineural hearing loss",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛnsəriˈnjʊərəl ˈhɪərɪŋ lɒs/",
+   "meaning_vi": "nghe kém tiếp nhận",
+   "category": "disease",
+   "level": 1,
+   "definition_vi": "Nghe kém do tổn thương ốc tai hoặc dây thần kinh thính giác.",
+   "abbreviation": "SNHL",
+   "occurrences": [
+    {
+     "sentence_id": "s30",
+     "surface": "sensorineural hearing loss",
+     "vi_surface": "nghe kém tiếp nhận"
+    },
+    {
+     "sentence_id": "s48",
+     "surface": "sensorineural hearing loss",
+     "vi_surface": "nghe kém tiếp nhận"
+    }
+   ]
+  },
+  {
+   "id": "anomaly",
+   "term": "anomaly",
+   "pos": "noun",
+   "ipa": "/əˈnɑːməli/",
+   "meaning_vi": "dị tật",
+   "category": "disease",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s30",
+     "surface": "Anomalies",
+     "vi_surface": "bất thường"
+    },
+    {
+     "sentence_id": "s41",
+     "surface": "anomalies",
+     "vi_surface": "bất thường"
+    }
+   ]
+  },
+  {
+   "id": "semicircular-canal",
+   "term": "semicircular canal",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛmiˈsɜːrkjələr kəˈnæl/",
+   "meaning_vi": "ống bán khuyên",
+   "category": "anatomy",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "semi-",
+     "type": "prefix",
+     "meaning_vi": "nửa"
+    },
+    {
+     "part": "circul-",
+     "type": "root",
+     "meaning_vi": "vòng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s30",
+     "surface": "semicircular canals",
+     "vi_surface": "ống bán khuyên"
+    }
+   ]
+  },
+  {
+   "id": "internal-auditory-canal",
+   "term": "internal auditory canal",
+   "pos": "noun phrase",
+   "ipa": "/ɪnˈtɜːrnəl ˈɔːdɪtɔːri kəˈnæl/",
+   "meaning_vi": "ống tai trong",
+   "category": "anatomy",
+   "level": 2,
+   "abbreviation": "IAC",
+   "occurrences": [
+    {
+     "sentence_id": "s31",
+     "surface": "internal auditory canal",
+     "vi_surface": "ống tai trong"
+    },
+    {
+     "sentence_id": "s45",
+     "surface": "internal auditory canal",
+     "vi_surface": "ống tai trong"
+    }
+   ]
+  },
+  {
+   "id": "membranous-labyrinth",
+   "term": "membranous labyrinth",
+   "pos": "noun phrase",
+   "ipa": "/ˈmɛmbrənəs ˈlæbərɪnθ/",
+   "meaning_vi": "mê nhĩ màng",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s32",
+     "surface": "membranous labyrinth",
+     "vi_surface": "mê nhĩ màng"
+    }
+   ]
+  },
+  {
+   "id": "vestibular-schwannoma",
+   "term": "vestibular schwannoma",
+   "pos": "noun phrase",
+   "ipa": "/vɛˈstɪbjələr ʃwɑːˈnoʊmə/",
+   "meaning_vi": "u bao sợi thần kinh tiền đình",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "schwann",
+     "type": "root",
+     "meaning_vi": "tế bào Schwann"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s38",
+     "surface": "vestibular schwannoma",
+     "vi_surface": "u bao sợi thần kinh tiền đình"
+    },
+    {
+     "sentence_id": "s39",
+     "surface": "vestibular schwannoma",
+     "vi_surface": "u bao sợi thần kinh tiền đình"
+    },
+    {
+     "sentence_id": "s49",
+     "surface": "vestibular schwannomas",
+     "vi_surface": "U bao sợi thần kinh tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "vestibular-aqueduct",
+   "term": "vestibular aqueduct",
+   "pos": "noun phrase",
+   "ipa": "/vɛˈstɪbjʊlər ˈækwɪdʌkt/",
+   "meaning_vi": "cống tiền đình",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Ống xương chứa ống nội dịch, từ tiền đình đến mặt sau xương đá.",
+   "morphology": [
+    {
+     "part": "aque-",
+     "type": "root",
+     "meaning_vi": "nước"
+    },
+    {
+     "part": "duct",
+     "type": "root",
+     "meaning_vi": "ống"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s38",
+     "surface": "vestibular aqueduct",
+     "vi_surface": "cống tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "retrocochlear",
+   "term": "retrocochlear",
+   "pos": "adjective",
+   "ipa": "/ˌrɛtroʊˈkɒkliər/",
+   "meaning_vi": "sau ốc tai",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Thuộc dây VIII hoặc đường thính giác trung ương.",
+   "morphology": [
+    {
+     "part": "retro-",
+     "type": "prefix",
+     "meaning_vi": "sau"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s38",
+     "surface": "retrocochlear",
+     "vi_surface": "sau ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "malformation",
+   "term": "malformation",
+   "pos": "noun",
+   "ipa": "/ˌmælfɔːrˈmeɪʃən/",
+   "meaning_vi": "dị dạng",
+   "category": "disease",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "mal-",
+     "type": "prefix",
+     "meaning_vi": "xấu, sai"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s41",
+     "surface": "malformations",
+     "vi_surface": "dị dạng"
+    },
+    {
+     "sentence_id": "s53",
+     "surface": "malformations",
+     "vi_surface": "dị dạng"
+    }
+   ]
+  },
+  {
+   "id": "cochlear-implant",
+   "term": "cochlear implant",
+   "pos": "noun phrase",
+   "ipa": "/ˈkoʊkliər ˈɪmplænt/",
+   "meaning_vi": "ốc tai điện tử",
+   "category": "instrument",
+   "level": 1,
+   "abbreviation": "CI",
+   "occurrences": [
+    {
+     "sentence_id": "s41",
+     "surface": "cochlear implant",
+     "vi_surface": "ốc tai điện tử"
+    }
+   ]
+  },
+  {
+   "id": "meningitis",
+   "term": "meningitis",
+   "pos": "noun",
+   "ipa": "/ˌmɛnɪnˈdʒaɪtɪs/",
+   "meaning_vi": "viêm màng não",
+   "category": "disease",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "mening-",
+     "type": "root",
+     "meaning_vi": "màng não"
+    },
+    {
+     "part": "-itis",
+     "type": "suffix",
+     "meaning_vi": "viêm"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s43",
+     "surface": "meningitis",
+     "vi_surface": "viêm màng não"
+    }
+   ]
+  },
+  {
+   "id": "enlarged-vestibular-aqueduct",
+   "term": "enlarged vestibular aqueduct",
+   "pos": "noun phrase",
+   "ipa": "/ɪnˈlɑːrdʒd vɛˈstɪbjʊlər ˈækwɪdʌkt/",
+   "meaning_vi": "cống tiền đình giãn rộng",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Dị dạng tai trong hay gặp gây nghe kém ở trẻ.",
+   "abbreviation": "EVA",
+   "occurrences": [
+    {
+     "sentence_id": "s31",
+     "surface": "enlarged vestibular aqueduct"
+    },
+    {
+     "sentence_id": "s48",
+     "surface": "enlarged vestibular aqueduct",
+     "vi_surface": "cống tiền đình giãn rộng"
+    },
+    {
+     "sentence_id": "s56",
+     "surface": "enlarged vestibular aqueduct",
+     "vi_surface": "cống tiền đình giãn rộng"
+    }
+   ]
+  },
+  {
+   "id": "conductive-hearing-loss",
+   "term": "conductive hearing loss",
+   "pos": "noun phrase",
+   "ipa": "/kənˈdʌktɪv ˈhɪrɪŋ lɔːs/",
+   "meaning_vi": "nghe kém dẫn truyền",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s52",
+     "surface": "Conductive hearing loss",
+     "vi_surface": "Nghe kém dẫn truyền"
+    },
+    {
+     "sentence_id": "s55",
+     "surface": "conductive hearing loss",
+     "vi_surface": "nghe kém dẫn truyền"
+    },
+    {
+     "sentence_id": "s56",
+     "surface": "conductive hearing loss",
+     "vi_surface": "nghe kém dẫn truyền"
+    }
+   ]
+  },
+  {
+   "id": "atresia",
+   "term": "atresia",
+   "pos": "noun",
+   "ipa": "/əˈtriːʒə/",
+   "meaning_vi": "teo tịt",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "a-",
+     "type": "prefix",
+     "meaning_vi": "không"
+    },
+    {
+     "part": "tres-",
+     "type": "root",
+     "meaning_vi": "lỗ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s56",
+     "surface": "atresia"
+    },
+    {
+     "sentence_id": "s57",
+     "surface": "atresia"
+    },
+    {
+     "sentence_id": "s58",
+     "surface": "atresia"
+    }
+   ]
+  },
+  {
+   "id": "oval-window",
+   "term": "oval window",
+   "pos": "noun phrase",
+   "ipa": "/ˈoʊvəl ˈwɪndoʊ/",
+   "meaning_vi": "cửa sổ bầu dục",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Lỗ ở tiền đình được đế xương bàn đạp đậy kín.",
+   "occurrences": [
+    {
+     "sentence_id": "s56",
+     "surface": "oval window",
+     "vi_surface": "cửa sổ bầu dục"
+    },
+    {
+     "sentence_id": "s58",
+     "surface": "oval windows",
+     "vi_surface": "cửa sổ bầu dục"
+    }
+   ]
+  },
+  {
+   "id": "pneumatization",
+   "term": "pneumatization",
+   "pos": "noun",
+   "ipa": "/ˌnuːmətəˈzeɪʃən/",
+   "meaning_vi": "thông bào hóa",
+   "category": "physiology",
+   "level": 3,
+   "morphology": [
+    {
+     "part": "pneumat-",
+     "type": "root",
+     "meaning_vi": "khí"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s58",
+     "surface": "pneumatization",
+     "vi_surface": "thông bào"
+    }
+   ]
+  },
+  {
+   "id": "reconstruction",
+   "term": "reconstruction",
+   "pos": "noun",
+   "ipa": "/ˌriːkənˈstrʌkʃən/",
+   "meaning_vi": "tái tạo",
+   "category": "procedure",
+   "level": 1,
+   "definition_vi": "Phục hồi cấu trúc dẫn truyền của tai giữa.",
+   "morphology": [
+    {
+     "part": "re-",
+     "type": "prefix",
+     "meaning_vi": "lại"
+    },
+    {
+     "part": "construct",
+     "type": "root",
+     "meaning_vi": "dựng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s59",
+     "surface": "reconstruction",
+     "vi_surface": "tái tạo"
+    }
+   ]
+  },
+  {
+   "id": "cholesteatoma",
+   "term": "cholesteatoma",
+   "pos": "noun",
+   "ipa": "/koʊˌlɛstiəˈtoʊmə/",
+   "meaning_vi": "cholesteatoma",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Khối biểu mô sừng hóa phát triển trong tai giữa, phá hủy xương.",
+   "morphology": [
+    {
+     "part": "chole-",
+     "type": "root",
+     "meaning_vi": "mật"
+    },
+    {
+     "part": "steat-",
+     "type": "root",
+     "meaning_vi": "mỡ"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s59",
+     "surface": "cholesteatoma",
+     "vi_surface": "cholesteatoma"
+    }
+   ]
+  }
+ ]
+}

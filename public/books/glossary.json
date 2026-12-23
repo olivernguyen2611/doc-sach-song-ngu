@@ -11,7 +11,11 @@
       "lessons": [
         "surgery-ear-7e/ch02-l02",
         "surgery-ear-7e/ch02-l03",
-        "surgery-ear-7e/ch06-l03"
+        "surgery-ear-7e/ch06-l03",
+        "surgery-ear-7e/ch10-l02",
+        "surgery-ear-7e/ch11-l04",
+        "surgery-ear-7e/ch15-l02",
+        "surgery-ear-7e/ch15-l05"
       ]
     },
     "abscess": {
@@ -23,7 +27,9 @@
       "level": 1,
       "lessons": [
         "surgery-ear-7e/ch01-l01",
-        "surgery-ear-7e/ch01-l02"
+        "surgery-ear-7e/ch01-l02",
+        "surgery-ear-7e/ch11-l02",
+        "surgery-ear-7e/ch15-l03"
       ]
     },
     "acoustic-coupling": {
@@ -46,7 +52,31 @@
       "category": "disease",
       "level": 2,
       "lessons": [
-        "surgery-ear-7e/ch01-l04"
+        "surgery-ear-7e/ch01-l04",
+        "surgery-ear-7e/ch15-l06"
+      ]
+    },
+    "acoustic-reflex": {
+      "term": "acoustic reflex",
+      "pos": "noun phrase",
+      "ipa": "/əˈkuːstɪk ˈriːflɛks/",
+      "meaning_vi": "phản xạ cơ bàn đạp",
+      "abbreviation": "ASR",
+      "category": "investigation",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch12-l03"
+      ]
+    },
+    "admittance": {
+      "term": "admittance",
+      "pos": "noun",
+      "ipa": "/ədˈmɪtəns/",
+      "meaning_vi": "độ dẫn nạp",
+      "category": "physiology",
+      "level": 3,
+      "lessons": [
+        "surgery-ear-7e/ch12-l03"
       ]
     },
     "afferent": {
@@ -68,7 +98,10 @@
         "surgery-ear-7e/ch07-l04",
         "surgery-ear-7e/ch07-l05",
         "surgery-ear-7e/ch07-l08",
-        "surgery-ear-7e/ch08-l01"
+        "surgery-ear-7e/ch08-l01",
+        "surgery-ear-7e/ch12-l03",
+        "surgery-ear-7e/ch13-l04",
+        "surgery-ear-7e/ch14-l01"
       ]
     },
     "ampullofugal": {
@@ -79,7 +112,8 @@
       "category": "physiology",
       "level": 3,
       "lessons": [
-        "surgery-ear-7e/ch07-l03"
+        "surgery-ear-7e/ch07-l03",
+        "surgery-ear-7e/ch13-l03"
       ]
     },
     "ampullopetal": {
@@ -93,6 +127,19 @@
         "surgery-ear-7e/ch03-l03",
         "surgery-ear-7e/ch07-l03",
         "surgery-ear-7e/ch07-l10"
+      ]
+    },
+    "angiography": {
+      "term": "angiography",
+      "pos": "noun",
+      "ipa": "/ˌændʒiˈɒɡrəfi/",
+      "meaning_vi": "chụp mạch",
+      "category": "investigation",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch15-l01",
+        "surgery-ear-7e/ch15-l02",
+        "surgery-ear-7e/ch15-l05"
       ]
     },
     "ankylosis": {
@@ -134,7 +181,11 @@
         "surgery-ear-7e/ch02-l01",
         "surgery-ear-7e/ch02-l02",
         "surgery-ear-7e/ch08-l02",
-        "surgery-ear-7e/ch08-l03"
+        "surgery-ear-7e/ch08-l03",
+        "surgery-ear-7e/ch10-l05",
+        "surgery-ear-7e/ch15-l01",
+        "surgery-ear-7e/ch15-l02",
+        "surgery-ear-7e/ch15-l04"
       ]
     },
     "antihelix": {
@@ -178,7 +229,20 @@
       "category": "physiology",
       "level": 2,
       "lessons": [
-        "surgery-ear-7e/ch09-l03"
+        "surgery-ear-7e/ch09-l03",
+        "surgery-ear-7e/ch10-l04",
+        "surgery-ear-7e/ch10-l06"
+      ]
+    },
+    "arachnoid-granulation": {
+      "term": "arachnoid granulation",
+      "pos": "noun phrase",
+      "ipa": "/əˈræknɔɪd ˌɡrænjʊˈleɪʃən/",
+      "meaning_vi": "hạt màng nhện",
+      "category": "anatomy",
+      "level": 3,
+      "lessons": [
+        "surgery-ear-7e/ch15-l03"
       ]
     },
     "area-ratio": {
@@ -203,7 +267,8 @@
       "category": "disease",
       "level": 2,
       "lessons": [
-        "surgery-ear-7e/ch04-l04"
+        "surgery-ear-7e/ch04-l04",
+        "surgery-ear-7e/ch11-l03"
       ]
     },
     "atresia": {
@@ -214,7 +279,9 @@
       "category": "disease",
       "level": 2,
       "lessons": [
-        "surgery-ear-7e/ch02-l01"
+        "surgery-ear-7e/ch02-l01",
+        "surgery-ear-7e/ch15-l02",
+        "surgery-ear-7e/ch15-l04"
       ]
     },
     "attic": {
@@ -226,7 +293,25 @@
       "level": 2,
       "lessons": [
         "surgery-ear-7e/ch01-l01",
-        "surgery-ear-7e/ch03-l02"
+        "surgery-ear-7e/ch03-l02",
+        "surgery-ear-7e/ch11-l03",
+        "surgery-ear-7e/ch15-l02",
+        "surgery-ear-7e/ch15-l03"
+      ]
+    },
+    "audiogram": {
+      "term": "audiogram",
+      "pos": "noun",
+      "ipa": "/ˈɔːdioʊɡræm/",
+      "meaning_vi": "thính lực đồ",
+      "category": "investigation",
+      "level": 1,
+      "lessons": [
+        "surgery-ear-7e/ch04-l01",
+        "surgery-ear-7e/ch10-l05",
+        "surgery-ear-7e/ch12-l01",
+        "surgery-ear-7e/ch12-l02",
+        "surgery-ear-7e/ch15-l08"
       ]
     },
     "auditory-cortex": {
@@ -244,6 +329,20 @@
         "surgery-ear-7e/ch06-l04"
       ]
     },
+    "aural-fullness": {
+      "term": "aural fullness",
+      "pos": "noun phrase",
+      "ipa": "/ˈɔːrəl ˈfʊlnəs/",
+      "meaning_vi": "đầy tai",
+      "category": "symptom",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch07-l07",
+        "surgery-ear-7e/ch11-l01",
+        "surgery-ear-7e/ch11-l02",
+        "surgery-ear-7e/ch15-l08"
+      ]
+    },
     "auricle": {
       "term": "auricle",
       "pos": "noun",
@@ -254,7 +353,8 @@
       "lessons": [
         "surgery-ear-7e/ch01-l01",
         "surgery-ear-7e/ch01-l02",
-        "surgery-ear-7e/ch02-l01"
+        "surgery-ear-7e/ch02-l01",
+        "surgery-ear-7e/ch11-l03"
       ]
     },
     "autologous": {
@@ -269,6 +369,18 @@
         "surgery-ear-7e/ch09-l04"
       ]
     },
+    "autophony": {
+      "term": "autophony",
+      "pos": "noun",
+      "ipa": "/ɔːˈtɒfəni/",
+      "meaning_vi": "tự thính",
+      "category": "symptom",
+      "level": 3,
+      "lessons": [
+        "surgery-ear-7e/ch11-l02",
+        "surgery-ear-7e/ch15-l08"
+      ]
+    },
     "autosomal-dominant": {
       "term": "autosomal dominant",
       "pos": "adjective phrase",
@@ -278,7 +390,8 @@
       "level": 2,
       "lessons": [
         "surgery-ear-7e/ch08-l02",
-        "surgery-ear-7e/ch08-l07"
+        "surgery-ear-7e/ch08-l07",
+        "surgery-ear-7e/ch10-l07"
       ]
     },
     "autosomal-recessive": {
@@ -293,6 +406,17 @@
         "surgery-ear-7e/ch08-l03"
       ]
     },
+    "axonotmesis": {
+      "term": "axonotmesis",
+      "pos": "noun",
+      "ipa": "/ˌæksənɒtˈmiːsɪs/",
+      "meaning_vi": "đứt sợi trục",
+      "category": "disease",
+      "level": 3,
+      "lessons": [
+        "surgery-ear-7e/ch14-l01"
+      ]
+    },
     "basilar-membrane": {
       "term": "basilar membrane",
       "pos": "noun phrase",
@@ -304,7 +428,50 @@
         "surgery-ear-7e/ch04-l03",
         "surgery-ear-7e/ch05-l01",
         "surgery-ear-7e/ch05-l02",
-        "surgery-ear-7e/ch06-l02"
+        "surgery-ear-7e/ch06-l02",
+        "surgery-ear-7e/ch12-l01",
+        "surgery-ear-7e/ch12-l04"
+      ]
+    },
+    "bell-s-palsy": {
+      "term": "Bell's palsy",
+      "pos": "noun phrase",
+      "ipa": "/bɛlz ˈpɔːlzi/",
+      "meaning_vi": "liệt mặt Bell",
+      "category": "disease",
+      "level": 1,
+      "lessons": [
+        "surgery-ear-7e/ch11-l03",
+        "surgery-ear-7e/ch12-l03",
+        "surgery-ear-7e/ch14-l01",
+        "surgery-ear-7e/ch14-l02",
+        "surgery-ear-7e/ch15-l05"
+      ]
+    },
+    "benign-paroxysmal-positional-vertigo": {
+      "term": "benign paroxysmal positional vertigo",
+      "pos": "noun phrase",
+      "ipa": "/bɪˈnaɪn ˌpærəkˈsɪzməl pəˈzɪʃənəl ˈvɜːrtɪɡoʊ/",
+      "meaning_vi": "chóng mặt tư thế kịch phát lành tính",
+      "abbreviation": "BPPV",
+      "category": "disease",
+      "level": 1,
+      "lessons": [
+        "surgery-ear-7e/ch07-l01",
+        "surgery-ear-7e/ch07-l07",
+        "surgery-ear-7e/ch11-l01",
+        "surgery-ear-7e/ch13-l03"
+      ]
+    },
+    "bevacizumab": {
+      "term": "bevacizumab",
+      "pos": "noun",
+      "ipa": "/ˌbɛvəˈsɪzjʊmæb/",
+      "meaning_vi": "bevacizumab",
+      "category": "drug",
+      "level": 3,
+      "lessons": [
+        "surgery-ear-7e/ch10-l06"
       ]
     },
     "bill-s-bar": {
@@ -338,7 +505,8 @@
       "level": 1,
       "lessons": [
         "surgery-ear-7e/ch01-l02",
-        "surgery-ear-7e/ch01-l04"
+        "surgery-ear-7e/ch01-l04",
+        "surgery-ear-7e/ch15-l03"
       ]
     },
     "branchial-arch": {
@@ -351,7 +519,8 @@
       "lessons": [
         "surgery-ear-7e/ch02-l01",
         "surgery-ear-7e/ch02-l03",
-        "surgery-ear-7e/ch08-l02"
+        "surgery-ear-7e/ch08-l02",
+        "surgery-ear-7e/ch10-l04"
       ]
     },
     "branchial-cleft": {
@@ -363,6 +532,30 @@
       "level": 2,
       "lessons": [
         "surgery-ear-7e/ch02-l01"
+      ]
+    },
+    "caloric-test": {
+      "term": "caloric test",
+      "pos": "noun phrase",
+      "ipa": "/kəˈlɒrɪk tɛst/",
+      "meaning_vi": "nghiệm pháp nhiệt",
+      "category": "investigation",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch13-l02",
+        "surgery-ear-7e/ch13-l04",
+        "surgery-ear-7e/ch13-l06"
+      ]
+    },
+    "canalithiasis": {
+      "term": "canalithiasis",
+      "pos": "noun",
+      "ipa": "/ˌkænəlɪˈθaɪəsɪs/",
+      "meaning_vi": "sỏi ống bán khuyên",
+      "category": "disease",
+      "level": 3,
+      "lessons": [
+        "surgery-ear-7e/ch13-l03"
       ]
     },
     "cerebellopontine-angle": {
@@ -379,7 +572,23 @@
         "surgery-ear-7e/ch01-l05",
         "surgery-ear-7e/ch02-l03",
         "surgery-ear-7e/ch03-l05",
-        "surgery-ear-7e/ch07-l07"
+        "surgery-ear-7e/ch07-l07",
+        "surgery-ear-7e/ch10-l01",
+        "surgery-ear-7e/ch15-l06",
+        "surgery-ear-7e/ch15-l07"
+      ]
+    },
+    "chief-complaint": {
+      "term": "chief complaint",
+      "pos": "noun phrase",
+      "ipa": "/tʃiːf kəmˈpleɪnt/",
+      "meaning_vi": "lý do đến khám",
+      "category": "academic",
+      "level": 1,
+      "lessons": [
+        "surgery-ear-7e/ch11-l01",
+        "surgery-ear-7e/ch11-l02",
+        "surgery-ear-7e/ch11-l05"
       ]
     },
     "cholesteatoma": {
@@ -396,7 +605,28 @@
         "surgery-ear-7e/ch03-l03",
         "surgery-ear-7e/ch04-l04",
         "surgery-ear-7e/ch04-l05",
-        "surgery-ear-7e/ch07-l08"
+        "surgery-ear-7e/ch07-l08",
+        "surgery-ear-7e/ch11-l01",
+        "surgery-ear-7e/ch11-l02",
+        "surgery-ear-7e/ch11-l03",
+        "surgery-ear-7e/ch12-l03",
+        "surgery-ear-7e/ch15-l03",
+        "surgery-ear-7e/ch15-l04",
+        "surgery-ear-7e/ch15-l07",
+        "surgery-ear-7e/ch15-l08"
+      ]
+    },
+    "cholesterol-granuloma": {
+      "term": "cholesterol granuloma",
+      "pos": "noun phrase",
+      "ipa": "/kəˈlɛstərɒl ˌɡrænjʊˈloʊmə/",
+      "meaning_vi": "u hạt cholesterol",
+      "category": "disease",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch03-l04",
+        "surgery-ear-7e/ch15-l07",
+        "surgery-ear-7e/ch15-l08"
       ]
     },
     "chorda-tympani": {
@@ -408,7 +638,8 @@
       "level": 2,
       "lessons": [
         "surgery-ear-7e/ch02-l03",
-        "surgery-ear-7e/ch03-l02"
+        "surgery-ear-7e/ch03-l02",
+        "surgery-ear-7e/ch11-l03"
       ]
     },
     "chronic-otitis-media": {
@@ -420,7 +651,10 @@
       "category": "disease",
       "level": 1,
       "lessons": [
-        "surgery-ear-7e/ch01-l01"
+        "surgery-ear-7e/ch01-l01",
+        "surgery-ear-7e/ch11-l01",
+        "surgery-ear-7e/ch11-l02",
+        "surgery-ear-7e/ch15-l03"
       ]
     },
     "cochlea": {
@@ -447,7 +681,16 @@
         "surgery-ear-7e/ch08-l03",
         "surgery-ear-7e/ch08-l04",
         "surgery-ear-7e/ch09-l02",
-        "surgery-ear-7e/ch09-l04"
+        "surgery-ear-7e/ch09-l04",
+        "surgery-ear-7e/ch12-l01",
+        "surgery-ear-7e/ch12-l02",
+        "surgery-ear-7e/ch12-l03",
+        "surgery-ear-7e/ch12-l04",
+        "surgery-ear-7e/ch15-l03",
+        "surgery-ear-7e/ch15-l04",
+        "surgery-ear-7e/ch15-l05",
+        "surgery-ear-7e/ch15-l07",
+        "surgery-ear-7e/ch15-l08"
       ]
     },
     "cochlear-amplifier": {
@@ -489,7 +732,8 @@
         "surgery-ear-7e/ch06-l02",
         "surgery-ear-7e/ch09-l02",
         "surgery-ear-7e/ch09-l03",
-        "surgery-ear-7e/ch09-l04"
+        "surgery-ear-7e/ch09-l04",
+        "surgery-ear-7e/ch15-l04"
       ]
     },
     "cochlear-nucleus": {
@@ -503,7 +747,9 @@
         "surgery-ear-7e/ch03-l03",
         "surgery-ear-7e/ch05-l02",
         "surgery-ear-7e/ch06-l01",
-        "surgery-ear-7e/ch06-l02"
+        "surgery-ear-7e/ch06-l02",
+        "surgery-ear-7e/ch12-l03",
+        "surgery-ear-7e/ch12-l04"
       ]
     },
     "cochleariform-process": {
@@ -528,6 +774,19 @@
         "surgery-ear-7e/ch02-l02"
       ]
     },
+    "compensation": {
+      "term": "compensation",
+      "pos": "noun",
+      "ipa": "/ˌkɒmpɛnˈseɪʃən/",
+      "meaning_vi": "bù trừ",
+      "category": "physiology",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch13-l04",
+        "surgery-ear-7e/ch13-l06",
+        "surgery-ear-7e/ch13-l07"
+      ]
+    },
     "compliance": {
       "term": "compliance",
       "pos": "noun",
@@ -538,7 +797,20 @@
       "lessons": [
         "surgery-ear-7e/ch04-l01",
         "surgery-ear-7e/ch04-l02",
-        "surgery-ear-7e/ch04-l04"
+        "surgery-ear-7e/ch04-l04",
+        "surgery-ear-7e/ch12-l03"
+      ]
+    },
+    "compound-muscle-action-potential": {
+      "term": "compound muscle action potential",
+      "pos": "noun phrase",
+      "ipa": "/ˈkɒmpaʊnd ˈmʌsəl ˈækʃən pəˈtɛnʃəl/",
+      "meaning_vi": "điện thế hoạt động cơ toàn phần",
+      "abbreviation": "CMAP",
+      "category": "investigation",
+      "level": 3,
+      "lessons": [
+        "surgery-ear-7e/ch14-l01"
       ]
     },
     "computed-tomography": {
@@ -551,7 +823,8 @@
       "level": 1,
       "lessons": [
         "surgery-ear-7e/ch02-l01",
-        "surgery-ear-7e/ch02-l03"
+        "surgery-ear-7e/ch02-l03",
+        "surgery-ear-7e/ch15-l01"
       ]
     },
     "concha": {
@@ -578,7 +851,16 @@
         "surgery-ear-7e/ch03-l03",
         "surgery-ear-7e/ch04-l01",
         "surgery-ear-7e/ch04-l02",
-        "surgery-ear-7e/ch04-l05"
+        "surgery-ear-7e/ch04-l05",
+        "surgery-ear-7e/ch11-l03",
+        "surgery-ear-7e/ch11-l04",
+        "surgery-ear-7e/ch12-l01",
+        "surgery-ear-7e/ch12-l02",
+        "surgery-ear-7e/ch12-l03",
+        "surgery-ear-7e/ch15-l01",
+        "surgery-ear-7e/ch15-l02",
+        "surgery-ear-7e/ch15-l04",
+        "surgery-ear-7e/ch15-l08"
       ]
     },
     "congenital": {
@@ -598,7 +880,13 @@
         "surgery-ear-7e/ch08-l03",
         "surgery-ear-7e/ch08-l04",
         "surgery-ear-7e/ch08-l05",
-        "surgery-ear-7e/ch09-l04"
+        "surgery-ear-7e/ch09-l04",
+        "surgery-ear-7e/ch11-l01",
+        "surgery-ear-7e/ch12-l02",
+        "surgery-ear-7e/ch13-l03",
+        "surgery-ear-7e/ch15-l02",
+        "surgery-ear-7e/ch15-l04",
+        "surgery-ear-7e/ch15-l07"
       ]
     },
     "consanguinity": {
@@ -610,6 +898,29 @@
       "level": 3,
       "lessons": [
         "surgery-ear-7e/ch08-l04"
+      ]
+    },
+    "contact-inhibition": {
+      "term": "contact inhibition",
+      "pos": "noun phrase",
+      "ipa": "/ˈkɒntækt ˌɪnhɪˈbɪʃən/",
+      "meaning_vi": "ức chế tiếp xúc",
+      "category": "physiology",
+      "level": 3,
+      "lessons": [
+        "surgery-ear-7e/ch10-l03",
+        "surgery-ear-7e/ch10-l04"
+      ]
+    },
+    "corticosteroid": {
+      "term": "corticosteroid",
+      "pos": "noun",
+      "ipa": "/ˌkɔːrtɪkoʊˈstɪərɔɪd/",
+      "meaning_vi": "corticosteroid",
+      "category": "drug",
+      "level": 1,
+      "lessons": [
+        "surgery-ear-7e/ch11-l01"
       ]
     },
     "crista": {
@@ -641,7 +952,8 @@
         "surgery-ear-7e/ch07-l06",
         "surgery-ear-7e/ch07-l10",
         "surgery-ear-7e/ch07-l11",
-        "surgery-ear-7e/ch07-l12"
+        "surgery-ear-7e/ch07-l12",
+        "surgery-ear-7e/ch13-l03"
       ]
     },
     "deafness": {
@@ -660,7 +972,9 @@
         "surgery-ear-7e/ch08-l03",
         "surgery-ear-7e/ch08-l05",
         "surgery-ear-7e/ch08-l06",
-        "surgery-ear-7e/ch09-l04"
+        "surgery-ear-7e/ch09-l04",
+        "surgery-ear-7e/ch10-l07",
+        "surgery-ear-7e/ch15-l04"
       ]
     },
     "dehiscence": {
@@ -675,7 +989,12 @@
         "surgery-ear-7e/ch07-l05",
         "surgery-ear-7e/ch07-l07",
         "surgery-ear-7e/ch07-l08",
-        "surgery-ear-7e/ch07-l11"
+        "surgery-ear-7e/ch07-l11",
+        "surgery-ear-7e/ch13-l08",
+        "surgery-ear-7e/ch15-l03",
+        "surgery-ear-7e/ch15-l04",
+        "surgery-ear-7e/ch15-l05",
+        "surgery-ear-7e/ch15-l08"
       ]
     },
     "dexamethasone": {
@@ -687,6 +1006,34 @@
       "level": 2,
       "lessons": [
         "surgery-ear-7e/ch09-l03"
+      ]
+    },
+    "diffusion-weighted-imaging": {
+      "term": "diffusion-weighted imaging",
+      "pos": "noun phrase",
+      "ipa": "/dɪˈfjuːʒən ˈweɪtɪd ˈɪmɪdʒɪŋ/",
+      "meaning_vi": "xung khuếch tán",
+      "abbreviation": "DWI",
+      "category": "investigation",
+      "level": 3,
+      "lessons": [
+        "surgery-ear-7e/ch15-l07",
+        "surgery-ear-7e/ch15-l08"
+      ]
+    },
+    "dix-hallpike-maneuver": {
+      "term": "Dix-Hallpike maneuver",
+      "pos": "noun phrase",
+      "ipa": "/dɪks ˈhɔːlpaɪk məˈnuːvər/",
+      "meaning_vi": "nghiệm pháp Dix-Hallpike",
+      "category": "investigation",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch07-l10",
+        "surgery-ear-7e/ch11-l04",
+        "surgery-ear-7e/ch11-l05",
+        "surgery-ear-7e/ch13-l02",
+        "surgery-ear-7e/ch13-l03"
       ]
     },
     "dizziness": {
@@ -704,7 +1051,14 @@
         "surgery-ear-7e/ch07-l09",
         "surgery-ear-7e/ch07-l11",
         "surgery-ear-7e/ch07-l12",
-        "surgery-ear-7e/ch09-l03"
+        "surgery-ear-7e/ch09-l03",
+        "surgery-ear-7e/ch11-l01",
+        "surgery-ear-7e/ch11-l05",
+        "surgery-ear-7e/ch13-l04",
+        "surgery-ear-7e/ch13-l06",
+        "surgery-ear-7e/ch13-l07",
+        "surgery-ear-7e/ch13-l08",
+        "surgery-ear-7e/ch15-l06"
       ]
     },
     "drug-delivery": {
@@ -729,7 +1083,8 @@
       "category": "disease",
       "level": 2,
       "lessons": [
-        "surgery-ear-7e/ch02-l02"
+        "surgery-ear-7e/ch02-l02",
+        "surgery-ear-7e/ch11-l01"
       ]
     },
     "ectoderm": {
@@ -754,7 +1109,8 @@
         "surgery-ear-7e/ch03-l02",
         "surgery-ear-7e/ch05-l02",
         "surgery-ear-7e/ch06-l02",
-        "surgery-ear-7e/ch07-l03"
+        "surgery-ear-7e/ch07-l03",
+        "surgery-ear-7e/ch14-l01"
       ]
     },
     "electrode": {
@@ -769,7 +1125,13 @@
         "surgery-ear-7e/ch06-l03",
         "surgery-ear-7e/ch09-l02",
         "surgery-ear-7e/ch09-l03",
-        "surgery-ear-7e/ch09-l04"
+        "surgery-ear-7e/ch09-l04",
+        "surgery-ear-7e/ch13-l01",
+        "surgery-ear-7e/ch13-l03",
+        "surgery-ear-7e/ch13-l04",
+        "surgery-ear-7e/ch13-l08",
+        "surgery-ear-7e/ch14-l01",
+        "surgery-ear-7e/ch14-l02"
       ]
     },
     "electromotility": {
@@ -781,6 +1143,48 @@
       "level": 3,
       "lessons": [
         "surgery-ear-7e/ch05-l02"
+      ]
+    },
+    "electromyography": {
+      "term": "electromyography",
+      "pos": "noun",
+      "ipa": "/ɪˌlɛktroʊmaɪˈɒɡrəfi/",
+      "meaning_vi": "điện cơ đồ",
+      "abbreviation": "EMG",
+      "category": "investigation",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch14-l01",
+        "surgery-ear-7e/ch14-l02"
+      ]
+    },
+    "electroneurography": {
+      "term": "electroneurography",
+      "pos": "noun",
+      "ipa": "/ɪˌlɛktroʊnjʊəˈrɒɡrəfi/",
+      "meaning_vi": "điện thần kinh đồ",
+      "abbreviation": "ENoG",
+      "category": "investigation",
+      "level": 3,
+      "lessons": [
+        "surgery-ear-7e/ch14-l01"
+      ]
+    },
+    "electronystagmography": {
+      "term": "electronystagmography",
+      "pos": "noun",
+      "ipa": "/ɪˌlɛktroʊˌnɪstæɡˈmɒɡrəfi/",
+      "meaning_vi": "điện động nhãn đồ",
+      "abbreviation": "ENG",
+      "category": "investigation",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch07-l01",
+        "surgery-ear-7e/ch11-l04",
+        "surgery-ear-7e/ch13-l01",
+        "surgery-ear-7e/ch13-l02",
+        "surgery-ear-7e/ch13-l04",
+        "surgery-ear-7e/ch13-l06"
       ]
     },
     "embryology": {
@@ -849,6 +1253,20 @@
         "surgery-ear-7e/ch07-l01"
       ]
     },
+    "endolymphatic-hydrops": {
+      "term": "endolymphatic hydrops",
+      "pos": "noun phrase",
+      "ipa": "/ˌɛndoʊlɪmˈfætɪk ˈhaɪdrɒps/",
+      "meaning_vi": "phù nội dịch",
+      "category": "disease",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch03-l03",
+        "surgery-ear-7e/ch11-l01",
+        "surgery-ear-7e/ch11-l02",
+        "surgery-ear-7e/ch11-l04"
+      ]
+    },
     "endolymphatic-sac": {
       "term": "endolymphatic sac",
       "pos": "noun phrase",
@@ -873,7 +1291,53 @@
       "category": "instrument",
       "level": 1,
       "lessons": [
-        "surgery-ear-7e/ch01-l05"
+        "surgery-ear-7e/ch01-l05",
+        "surgery-ear-7e/ch11-l03"
+      ]
+    },
+    "enhancement": {
+      "term": "enhancement",
+      "pos": "noun",
+      "ipa": "/ɪnˈhænsmənt/",
+      "meaning_vi": "ngấm thuốc",
+      "category": "sign",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch15-l01",
+        "surgery-ear-7e/ch15-l03",
+        "surgery-ear-7e/ch15-l04",
+        "surgery-ear-7e/ch15-l05",
+        "surgery-ear-7e/ch15-l06",
+        "surgery-ear-7e/ch15-l08"
+      ]
+    },
+    "enlarged-vestibular-aqueduct": {
+      "term": "enlarged vestibular aqueduct",
+      "pos": "noun phrase",
+      "ipa": "/ɪnˈlɑːrdʒd vɛˈstɪbjʊlər ˈækwɪdʌkt/",
+      "meaning_vi": "cống tiền đình giãn rộng",
+      "abbreviation": "EVA",
+      "category": "disease",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch02-l02",
+        "surgery-ear-7e/ch08-l02",
+        "surgery-ear-7e/ch08-l04",
+        "surgery-ear-7e/ch08-l05",
+        "surgery-ear-7e/ch12-l01",
+        "surgery-ear-7e/ch15-l04"
+      ]
+    },
+    "epidermoid-cyst": {
+      "term": "epidermoid cyst",
+      "pos": "noun phrase",
+      "ipa": "/ˌɛpɪˈdɜːrmɔɪd sɪst/",
+      "meaning_vi": "nang biểu bì",
+      "category": "disease",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch15-l06",
+        "surgery-ear-7e/ch15-l07"
       ]
     },
     "epitympanum": {
@@ -886,7 +1350,19 @@
       "lessons": [
         "surgery-ear-7e/ch03-l01",
         "surgery-ear-7e/ch03-l02",
-        "surgery-ear-7e/ch03-l04"
+        "surgery-ear-7e/ch03-l04",
+        "surgery-ear-7e/ch15-l03"
+      ]
+    },
+    "exostosis": {
+      "term": "exostosis",
+      "pos": "noun",
+      "ipa": "/ˌɛksɒˈstoʊsɪs/",
+      "meaning_vi": "u xương lồi",
+      "category": "disease",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch11-l03"
       ]
     },
     "external-auditory-canal": {
@@ -903,7 +1379,13 @@
         "surgery-ear-7e/ch03-l01",
         "surgery-ear-7e/ch03-l04",
         "surgery-ear-7e/ch05-l01",
-        "surgery-ear-7e/ch07-l01"
+        "surgery-ear-7e/ch07-l01",
+        "surgery-ear-7e/ch11-l02",
+        "surgery-ear-7e/ch11-l03",
+        "surgery-ear-7e/ch11-l04",
+        "surgery-ear-7e/ch15-l01",
+        "surgery-ear-7e/ch15-l02",
+        "surgery-ear-7e/ch15-l03"
       ]
     },
     "facial-nerve": {
@@ -923,7 +1405,31 @@
         "surgery-ear-7e/ch03-l02",
         "surgery-ear-7e/ch03-l03",
         "surgery-ear-7e/ch03-l04",
-        "surgery-ear-7e/ch03-l05"
+        "surgery-ear-7e/ch03-l05",
+        "surgery-ear-7e/ch10-l02",
+        "surgery-ear-7e/ch10-l05",
+        "surgery-ear-7e/ch11-l02",
+        "surgery-ear-7e/ch11-l05",
+        "surgery-ear-7e/ch12-l03",
+        "surgery-ear-7e/ch14-l01",
+        "surgery-ear-7e/ch14-l02",
+        "surgery-ear-7e/ch15-l01",
+        "surgery-ear-7e/ch15-l03",
+        "surgery-ear-7e/ch15-l04",
+        "surgery-ear-7e/ch15-l05",
+        "surgery-ear-7e/ch15-l06",
+        "surgery-ear-7e/ch15-l07"
+      ]
+    },
+    "facial-reanimation": {
+      "term": "facial reanimation",
+      "pos": "noun phrase",
+      "ipa": "/ˈfeɪʃəl riˌænɪˈmeɪʃən/",
+      "meaning_vi": "phục hồi vận động mặt",
+      "category": "procedure",
+      "level": 3,
+      "lessons": [
+        "surgery-ear-7e/ch14-l02"
       ]
     },
     "facial-recess": {
@@ -947,7 +1453,8 @@
       "level": 2,
       "lessons": [
         "surgery-ear-7e/ch02-l03",
-        "surgery-ear-7e/ch03-l02"
+        "surgery-ear-7e/ch03-l02",
+        "surgery-ear-7e/ch15-l05"
       ]
     },
     "fenestration": {
@@ -964,6 +1471,17 @@
         "surgery-ear-7e/ch01-l05"
       ]
     },
+    "fibrillation-potential": {
+      "term": "fibrillation potential",
+      "pos": "noun phrase",
+      "ipa": "/ˌfaɪbrɪˈleɪʃən pəˈtɛnʃəl/",
+      "meaning_vi": "điện thế rung sợi cơ",
+      "category": "sign",
+      "level": 3,
+      "lessons": [
+        "surgery-ear-7e/ch14-l02"
+      ]
+    },
     "fistula": {
       "term": "fistula",
       "pos": "noun",
@@ -975,7 +1493,10 @@
         "surgery-ear-7e/ch01-l01",
         "surgery-ear-7e/ch01-l02",
         "surgery-ear-7e/ch07-l07",
-        "surgery-ear-7e/ch07-l08"
+        "surgery-ear-7e/ch07-l08",
+        "surgery-ear-7e/ch11-l01",
+        "surgery-ear-7e/ch11-l04",
+        "surgery-ear-7e/ch15-l03"
       ]
     },
     "flocculus": {
@@ -1008,7 +1529,8 @@
         "surgery-ear-7e/ch04-l03",
         "surgery-ear-7e/ch04-l04",
         "surgery-ear-7e/ch04-l05",
-        "surgery-ear-7e/ch09-l02"
+        "surgery-ear-7e/ch09-l02",
+        "surgery-ear-7e/ch15-l04"
       ]
     },
     "foramen-spinosum": {
@@ -1030,7 +1552,9 @@
       "category": "academic",
       "level": 3,
       "lessons": [
-        "surgery-ear-7e/ch08-l03"
+        "surgery-ear-7e/ch08-l03",
+        "surgery-ear-7e/ch10-l02",
+        "surgery-ear-7e/ch10-l05"
       ]
     },
     "gene-therapy": {
@@ -1057,7 +1581,9 @@
         "surgery-ear-7e/ch01-l04",
         "surgery-ear-7e/ch02-l03",
         "surgery-ear-7e/ch03-l02",
-        "surgery-ear-7e/ch03-l04"
+        "surgery-ear-7e/ch03-l04",
+        "surgery-ear-7e/ch15-l04",
+        "surgery-ear-7e/ch15-l05"
       ]
     },
     "gentamicin": {
@@ -1070,7 +1596,10 @@
       "lessons": [
         "surgery-ear-7e/ch07-l03",
         "surgery-ear-7e/ch07-l07",
-        "surgery-ear-7e/ch09-l03"
+        "surgery-ear-7e/ch09-l03",
+        "surgery-ear-7e/ch11-l01",
+        "surgery-ear-7e/ch13-l06",
+        "surgery-ear-7e/ch13-l08"
       ]
     },
     "geotropic": {
@@ -1081,7 +1610,22 @@
       "category": "sign",
       "level": 3,
       "lessons": [
-        "surgery-ear-7e/ch07-l10"
+        "surgery-ear-7e/ch07-l10",
+        "surgery-ear-7e/ch11-l04",
+        "surgery-ear-7e/ch11-l05",
+        "surgery-ear-7e/ch13-l03"
+      ]
+    },
+    "germline": {
+      "term": "germline",
+      "pos": "adjective",
+      "ipa": "/ˈdʒɜːrmlaɪn/",
+      "meaning_vi": "dòng mầm",
+      "category": "academic",
+      "level": 3,
+      "lessons": [
+        "surgery-ear-7e/ch08-l06",
+        "surgery-ear-7e/ch08-l07"
       ]
     },
     "gestation": {
@@ -1094,7 +1638,8 @@
       "lessons": [
         "surgery-ear-7e/ch02-l01",
         "surgery-ear-7e/ch02-l02",
-        "surgery-ear-7e/ch02-l03"
+        "surgery-ear-7e/ch02-l03",
+        "surgery-ear-7e/ch10-l03"
       ]
     },
     "glossopharyngeal-nerve": {
@@ -1123,7 +1668,20 @@
         "surgery-ear-7e/ch01-l02",
         "surgery-ear-7e/ch01-l03",
         "surgery-ear-7e/ch01-l04",
-        "surgery-ear-7e/ch04-l01"
+        "surgery-ear-7e/ch04-l01",
+        "surgery-ear-7e/ch14-l02",
+        "surgery-ear-7e/ch15-l06"
+      ]
+    },
+    "granular-myringitis": {
+      "term": "granular myringitis",
+      "pos": "noun phrase",
+      "ipa": "/ˈɡrænjʊlər ˌmɪrɪnˈdʒaɪtɪs/",
+      "meaning_vi": "viêm màng nhĩ hạt",
+      "category": "disease",
+      "level": 3,
+      "lessons": [
+        "surgery-ear-7e/ch11-l03"
       ]
     },
     "greater-superficial-petrosal-nerve": {
@@ -1162,7 +1720,8 @@
         "surgery-ear-7e/ch08-l03",
         "surgery-ear-7e/ch08-l04",
         "surgery-ear-7e/ch09-l03",
-        "surgery-ear-7e/ch09-l04"
+        "surgery-ear-7e/ch09-l04",
+        "surgery-ear-7e/ch12-l04"
       ]
     },
     "head-impulse-test": {
@@ -1175,7 +1734,9 @@
       "level": 2,
       "lessons": [
         "surgery-ear-7e/ch07-l03",
-        "surgery-ear-7e/ch07-l10"
+        "surgery-ear-7e/ch07-l10",
+        "surgery-ear-7e/ch13-l01",
+        "surgery-ear-7e/ch13-l05"
       ]
     },
     "helicotrema": {
@@ -1201,6 +1762,18 @@
         "surgery-ear-7e/ch02-l01",
         "surgery-ear-7e/ch02-l03",
         "surgery-ear-7e/ch03-l01"
+      ]
+    },
+    "hemifacial-spasm": {
+      "term": "hemifacial spasm",
+      "pos": "noun phrase",
+      "ipa": "/ˌhɛmiˈfeɪʃəl ˈspæzəm/",
+      "meaning_vi": "co giật nửa mặt",
+      "category": "disease",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch11-l05",
+        "surgery-ear-7e/ch15-l06"
       ]
     },
     "heschl-s-gyrus": {
@@ -1233,7 +1806,8 @@
       "category": "anatomy",
       "level": 3,
       "lessons": [
-        "surgery-ear-7e/ch02-l01"
+        "surgery-ear-7e/ch02-l01",
+        "surgery-ear-7e/ch11-l03"
       ]
     },
     "homograft": {
@@ -1245,6 +1819,17 @@
       "level": 3,
       "lessons": [
         "surgery-ear-7e/ch01-l03"
+      ]
+    },
+    "house-brackmann-scale": {
+      "term": "House-Brackmann scale",
+      "pos": "noun phrase",
+      "ipa": "/haʊs ˈbrækmən skeɪl/",
+      "meaning_vi": "thang House-Brackmann",
+      "category": "investigation",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch11-l05"
       ]
     },
     "hyperacusis": {
@@ -1259,6 +1844,36 @@
         "surgery-ear-7e/ch06-l02"
       ]
     },
+    "hyperintense": {
+      "term": "hyperintense",
+      "pos": "adjective",
+      "ipa": "/ˌhaɪpərɪnˈtɛns/",
+      "meaning_vi": "tăng tín hiệu",
+      "category": "sign",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch10-l02",
+        "surgery-ear-7e/ch15-l01",
+        "surgery-ear-7e/ch15-l02",
+        "surgery-ear-7e/ch15-l05",
+        "surgery-ear-7e/ch15-l06",
+        "surgery-ear-7e/ch15-l07",
+        "surgery-ear-7e/ch15-l08"
+      ]
+    },
+    "hypointense": {
+      "term": "hypointense",
+      "pos": "adjective",
+      "ipa": "/ˌhaɪpoʊɪnˈtɛns/",
+      "meaning_vi": "giảm tín hiệu",
+      "category": "sign",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch15-l02",
+        "surgery-ear-7e/ch15-l07",
+        "surgery-ear-7e/ch15-l08"
+      ]
+    },
     "hypotympanum": {
       "term": "hypotympanum",
       "pos": "noun",
@@ -1267,7 +1882,9 @@
       "category": "anatomy",
       "level": 2,
       "lessons": [
-        "surgery-ear-7e/ch03-l02"
+        "surgery-ear-7e/ch03-l02",
+        "surgery-ear-7e/ch15-l02",
+        "surgery-ear-7e/ch15-l03"
       ]
     },
     "imbalance": {
@@ -1282,7 +1899,10 @@
         "surgery-ear-7e/ch07-l07",
         "surgery-ear-7e/ch07-l08",
         "surgery-ear-7e/ch07-l09",
-        "surgery-ear-7e/ch07-l10"
+        "surgery-ear-7e/ch07-l10",
+        "surgery-ear-7e/ch10-l01",
+        "surgery-ear-7e/ch11-l01",
+        "surgery-ear-7e/ch13-l03"
       ]
     },
     "impedance": {
@@ -1341,7 +1961,10 @@
         "surgery-ear-7e/ch03-l04",
         "surgery-ear-7e/ch04-l03",
         "surgery-ear-7e/ch04-l04",
-        "surgery-ear-7e/ch05-l01"
+        "surgery-ear-7e/ch05-l01",
+        "surgery-ear-7e/ch11-l03",
+        "surgery-ear-7e/ch15-l03",
+        "surgery-ear-7e/ch15-l04"
       ]
     },
     "indication": {
@@ -1353,7 +1976,11 @@
       "level": 1,
       "lessons": [
         "surgery-ear-7e/ch01-l01",
-        "surgery-ear-7e/ch01-l05"
+        "surgery-ear-7e/ch01-l05",
+        "surgery-ear-7e/ch13-l06",
+        "surgery-ear-7e/ch13-l07",
+        "surgery-ear-7e/ch13-l08",
+        "surgery-ear-7e/ch15-l06"
       ]
     },
     "inferior-colliculus": {
@@ -1366,7 +1993,8 @@
       "lessons": [
         "surgery-ear-7e/ch03-l03",
         "surgery-ear-7e/ch06-l01",
-        "surgery-ear-7e/ch06-l02"
+        "surgery-ear-7e/ch06-l02",
+        "surgery-ear-7e/ch12-l04"
       ]
     },
     "innervation": {
@@ -1382,6 +2010,18 @@
         "surgery-ear-7e/ch03-l02",
         "surgery-ear-7e/ch05-l02",
         "surgery-ear-7e/ch08-l05"
+      ]
+    },
+    "interaural-attenuation": {
+      "term": "interaural attenuation",
+      "pos": "noun phrase",
+      "ipa": "/ˌɪntərˈɔːrəl əˌtɛnjuˈeɪʃən/",
+      "meaning_vi": "suy giảm liên tai",
+      "category": "investigation",
+      "level": 3,
+      "lessons": [
+        "surgery-ear-7e/ch12-l01",
+        "surgery-ear-7e/ch12-l02"
       ]
     },
     "interaural-level-difference": {
@@ -1424,7 +2064,12 @@
         "surgery-ear-7e/ch03-l02",
         "surgery-ear-7e/ch03-l04",
         "surgery-ear-7e/ch03-l05",
-        "surgery-ear-7e/ch08-l05"
+        "surgery-ear-7e/ch08-l05",
+        "surgery-ear-7e/ch10-l01",
+        "surgery-ear-7e/ch15-l04",
+        "surgery-ear-7e/ch15-l05",
+        "surgery-ear-7e/ch15-l06",
+        "surgery-ear-7e/ch15-l07"
       ]
     },
     "internal-auditory-meatus": {
@@ -1448,7 +2093,8 @@
       "category": "anatomy",
       "level": 1,
       "lessons": [
-        "surgery-ear-7e/ch02-l03"
+        "surgery-ear-7e/ch02-l03",
+        "surgery-ear-7e/ch15-l02"
       ]
     },
     "intratympanic": {
@@ -1459,7 +2105,9 @@
       "category": "procedure",
       "level": 2,
       "lessons": [
-        "surgery-ear-7e/ch09-l03"
+        "surgery-ear-7e/ch09-l03",
+        "surgery-ear-7e/ch11-l01",
+        "surgery-ear-7e/ch13-l08"
       ]
     },
     "jugular-bulb": {
@@ -1472,7 +2120,9 @@
       "lessons": [
         "surgery-ear-7e/ch01-l04",
         "surgery-ear-7e/ch03-l04",
-        "surgery-ear-7e/ch03-l05"
+        "surgery-ear-7e/ch03-l05",
+        "surgery-ear-7e/ch15-l02",
+        "surgery-ear-7e/ch15-l05"
       ]
     },
     "jugular-foramen": {
@@ -1483,7 +2133,11 @@
       "category": "anatomy",
       "level": 2,
       "lessons": [
-        "surgery-ear-7e/ch03-l05"
+        "surgery-ear-7e/ch03-l05",
+        "surgery-ear-7e/ch11-l02",
+        "surgery-ear-7e/ch15-l03",
+        "surgery-ear-7e/ch15-l05",
+        "surgery-ear-7e/ch15-l08"
       ]
     },
     "kinocilium": {
@@ -1520,7 +2174,15 @@
         "surgery-ear-7e/ch07-l07",
         "surgery-ear-7e/ch07-l08",
         "surgery-ear-7e/ch07-l09",
-        "surgery-ear-7e/ch07-l11"
+        "surgery-ear-7e/ch07-l11",
+        "surgery-ear-7e/ch13-l02",
+        "surgery-ear-7e/ch13-l03",
+        "surgery-ear-7e/ch13-l04",
+        "surgery-ear-7e/ch13-l05",
+        "surgery-ear-7e/ch13-l06",
+        "surgery-ear-7e/ch15-l02",
+        "surgery-ear-7e/ch15-l04",
+        "surgery-ear-7e/ch15-l08"
       ]
     },
     "labyrinthectomy": {
@@ -1534,6 +2196,25 @@
         "surgery-ear-7e/ch01-l03"
       ]
     },
+    "latency": {
+      "term": "latency",
+      "pos": "noun",
+      "ipa": "/ˈleɪtənsi/",
+      "meaning_vi": "thời gian tiềm",
+      "category": "investigation",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch06-l04",
+        "surgery-ear-7e/ch07-l04",
+        "surgery-ear-7e/ch07-l10",
+        "surgery-ear-7e/ch12-l04",
+        "surgery-ear-7e/ch13-l02",
+        "surgery-ear-7e/ch13-l03",
+        "surgery-ear-7e/ch13-l04",
+        "surgery-ear-7e/ch13-l08",
+        "surgery-ear-7e/ch14-l01"
+      ]
+    },
     "lateral-lemniscus": {
       "term": "lateral lemniscus",
       "pos": "noun phrase",
@@ -1544,7 +2225,19 @@
       "lessons": [
         "surgery-ear-7e/ch03-l03",
         "surgery-ear-7e/ch06-l01",
-        "surgery-ear-7e/ch06-l02"
+        "surgery-ear-7e/ch06-l02",
+        "surgery-ear-7e/ch12-l04"
+      ]
+    },
+    "lipoma": {
+      "term": "lipoma",
+      "pos": "noun",
+      "ipa": "/lɪˈpoʊmə/",
+      "meaning_vi": "u mỡ",
+      "category": "disease",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch15-l07"
       ]
     },
     "macula": {
@@ -1559,6 +2252,24 @@
         "surgery-ear-7e/ch07-l02",
         "surgery-ear-7e/ch07-l03",
         "surgery-ear-7e/ch07-l04"
+      ]
+    },
+    "magnetic-resonance-imaging": {
+      "term": "magnetic resonance imaging",
+      "pos": "noun phrase",
+      "ipa": "/mæɡˈnɛtɪk ˈrɛzənəns ˈɪmɪdʒɪŋ/",
+      "meaning_vi": "cộng hưởng từ",
+      "abbreviation": "MRI",
+      "category": "investigation",
+      "level": 1,
+      "lessons": [
+        "surgery-ear-7e/ch01-l04",
+        "surgery-ear-7e/ch06-l01",
+        "surgery-ear-7e/ch06-l03",
+        "surgery-ear-7e/ch07-l12",
+        "surgery-ear-7e/ch08-l05",
+        "surgery-ear-7e/ch10-l02",
+        "surgery-ear-7e/ch15-l01"
       ]
     },
     "mal-de-debarquement": {
@@ -1585,7 +2296,12 @@
         "surgery-ear-7e/ch02-l03",
         "surgery-ear-7e/ch07-l06",
         "surgery-ear-7e/ch07-l10",
-        "surgery-ear-7e/ch08-l05"
+        "surgery-ear-7e/ch08-l05",
+        "surgery-ear-7e/ch11-l02",
+        "surgery-ear-7e/ch15-l02",
+        "surgery-ear-7e/ch15-l04",
+        "surgery-ear-7e/ch15-l05",
+        "surgery-ear-7e/ch15-l07"
       ]
     },
     "malleus": {
@@ -1609,7 +2325,10 @@
         "surgery-ear-7e/ch04-l03",
         "surgery-ear-7e/ch04-l04",
         "surgery-ear-7e/ch05-l01",
-        "surgery-ear-7e/ch09-l01"
+        "surgery-ear-7e/ch09-l01",
+        "surgery-ear-7e/ch11-l03",
+        "surgery-ear-7e/ch12-l03",
+        "surgery-ear-7e/ch15-l04"
       ]
     },
     "masking": {
@@ -1620,7 +2339,9 @@
       "category": "physiology",
       "level": 2,
       "lessons": [
-        "surgery-ear-7e/ch06-l02"
+        "surgery-ear-7e/ch06-l02",
+        "surgery-ear-7e/ch12-l02",
+        "surgery-ear-7e/ch13-l04"
       ]
     },
     "mastoid": {
@@ -1643,7 +2364,15 @@
         "surgery-ear-7e/ch04-l03",
         "surgery-ear-7e/ch04-l04",
         "surgery-ear-7e/ch07-l11",
-        "surgery-ear-7e/ch09-l01"
+        "surgery-ear-7e/ch09-l01",
+        "surgery-ear-7e/ch11-l03",
+        "surgery-ear-7e/ch11-l04",
+        "surgery-ear-7e/ch12-l01",
+        "surgery-ear-7e/ch15-l01",
+        "surgery-ear-7e/ch15-l02",
+        "surgery-ear-7e/ch15-l03",
+        "surgery-ear-7e/ch15-l04",
+        "surgery-ear-7e/ch15-l05"
       ]
     },
     "mastoid-antrum": {
@@ -1655,7 +2384,9 @@
       "level": 2,
       "lessons": [
         "surgery-ear-7e/ch01-l01",
-        "surgery-ear-7e/ch02-l01"
+        "surgery-ear-7e/ch02-l01",
+        "surgery-ear-7e/ch15-l03",
+        "surgery-ear-7e/ch15-l04"
       ]
     },
     "mastoidectomy": {
@@ -1670,7 +2401,8 @@
         "surgery-ear-7e/ch01-l02",
         "surgery-ear-7e/ch01-l03",
         "surgery-ear-7e/ch03-l01",
-        "surgery-ear-7e/ch03-l04"
+        "surgery-ear-7e/ch03-l04",
+        "surgery-ear-7e/ch15-l03"
       ]
     },
     "mastoiditis": {
@@ -1682,7 +2414,9 @@
       "level": 1,
       "lessons": [
         "surgery-ear-7e/ch01-l01",
-        "surgery-ear-7e/ch01-l02"
+        "surgery-ear-7e/ch01-l02",
+        "surgery-ear-7e/ch11-l03",
+        "surgery-ear-7e/ch15-l03"
       ]
     },
     "meatoplasty": {
@@ -1733,7 +2467,10 @@
         "surgery-ear-7e/ch02-l02",
         "surgery-ear-7e/ch05-l01",
         "surgery-ear-7e/ch07-l01",
-        "surgery-ear-7e/ch07-l02"
+        "surgery-ear-7e/ch07-l02",
+        "surgery-ear-7e/ch15-l04",
+        "surgery-ear-7e/ch15-l07",
+        "surgery-ear-7e/ch15-l08"
       ]
     },
     "meniere-s-disease": {
@@ -1746,7 +2483,11 @@
       "lessons": [
         "surgery-ear-7e/ch09-l01",
         "surgery-ear-7e/ch09-l02",
-        "surgery-ear-7e/ch09-l03"
+        "surgery-ear-7e/ch09-l03",
+        "surgery-ear-7e/ch12-l02",
+        "surgery-ear-7e/ch13-l04",
+        "surgery-ear-7e/ch13-l06",
+        "surgery-ear-7e/ch13-l08"
       ]
     },
     "meningitis": {
@@ -1757,7 +2498,26 @@
       "category": "disease",
       "level": 1,
       "lessons": [
-        "surgery-ear-7e/ch01-l02"
+        "surgery-ear-7e/ch01-l02",
+        "surgery-ear-7e/ch15-l03",
+        "surgery-ear-7e/ch15-l04"
+      ]
+    },
+    "merlin": {
+      "term": "merlin",
+      "pos": "noun",
+      "ipa": "/ˈmɜːrlɪn/",
+      "meaning_vi": "merlin",
+      "category": "physiology",
+      "level": 3,
+      "lessons": [
+        "surgery-ear-7e/ch08-l06",
+        "surgery-ear-7e/ch10-l01",
+        "surgery-ear-7e/ch10-l03",
+        "surgery-ear-7e/ch10-l04",
+        "surgery-ear-7e/ch10-l05",
+        "surgery-ear-7e/ch10-l06",
+        "surgery-ear-7e/ch10-l07"
       ]
     },
     "mesenchyme": {
@@ -1780,7 +2540,9 @@
       "category": "anatomy",
       "level": 2,
       "lessons": [
-        "surgery-ear-7e/ch03-l02"
+        "surgery-ear-7e/ch03-l02",
+        "surgery-ear-7e/ch15-l02",
+        "surgery-ear-7e/ch15-l03"
       ]
     },
     "michel-s-deformity": {
@@ -1804,7 +2566,8 @@
       "lessons": [
         "surgery-ear-7e/ch01-l02",
         "surgery-ear-7e/ch01-l03",
-        "surgery-ear-7e/ch01-l05"
+        "surgery-ear-7e/ch01-l05",
+        "surgery-ear-7e/ch11-l03"
       ]
     },
     "microtia": {
@@ -1828,6 +2591,18 @@
       "level": 2,
       "lessons": [
         "surgery-ear-7e/ch01-l04"
+      ]
+    },
+    "middle-ear-effusion": {
+      "term": "middle ear effusion",
+      "pos": "noun phrase",
+      "ipa": "/ˈmɪdəl ɪər ɪˈfjuːʒən/",
+      "meaning_vi": "dịch tai giữa",
+      "category": "disease",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch11-l03",
+        "surgery-ear-7e/ch11-l04"
       ]
     },
     "middle-meningeal-artery": {
@@ -1867,7 +2642,9 @@
         "surgery-ear-7e/ch08-l01",
         "surgery-ear-7e/ch08-l03",
         "surgery-ear-7e/ch08-l04",
-        "surgery-ear-7e/ch08-l06"
+        "surgery-ear-7e/ch08-l06",
+        "surgery-ear-7e/ch10-l02",
+        "surgery-ear-7e/ch10-l05"
       ]
     },
     "modiolus": {
@@ -1904,7 +2681,8 @@
       "level": 2,
       "lessons": [
         "surgery-ear-7e/ch01-l02",
-        "surgery-ear-7e/ch01-l04"
+        "surgery-ear-7e/ch01-l04",
+        "surgery-ear-7e/ch10-l02"
       ]
     },
     "mortality": {
@@ -1916,7 +2694,8 @@
       "level": 1,
       "lessons": [
         "surgery-ear-7e/ch01-l02",
-        "surgery-ear-7e/ch01-l04"
+        "surgery-ear-7e/ch01-l04",
+        "surgery-ear-7e/ch10-l02"
       ]
     },
     "mosaicism": {
@@ -1928,7 +2707,21 @@
       "level": 3,
       "lessons": [
         "surgery-ear-7e/ch08-l06",
-        "surgery-ear-7e/ch08-l07"
+        "surgery-ear-7e/ch08-l07",
+        "surgery-ear-7e/ch10-l01",
+        "surgery-ear-7e/ch10-l05"
+      ]
+    },
+    "mucocele": {
+      "term": "mucocele",
+      "pos": "noun",
+      "ipa": "/ˈmjuːkoʊsiːl/",
+      "meaning_vi": "u nhầy",
+      "category": "disease",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch15-l07",
+        "surgery-ear-7e/ch15-l08"
       ]
     },
     "myringoplasty": {
@@ -1942,6 +2735,30 @@
         "surgery-ear-7e/ch01-l02"
       ]
     },
+    "myringosclerosis": {
+      "term": "myringosclerosis",
+      "pos": "noun",
+      "ipa": "/mɪˌrɪŋɡoʊskləˈroʊsɪs/",
+      "meaning_vi": "xơ nhĩ",
+      "category": "sign",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch11-l03"
+      ]
+    },
+    "necrotizing-otitis-externa": {
+      "term": "necrotizing otitis externa",
+      "pos": "noun phrase",
+      "ipa": "/ˈnɛkrətaɪzɪŋ oʊˈtaɪtɪs ɛkˈstɜːrnə/",
+      "meaning_vi": "viêm ống tai ngoài hoại tử",
+      "category": "disease",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch11-l02",
+        "surgery-ear-7e/ch11-l03",
+        "surgery-ear-7e/ch15-l03"
+      ]
+    },
     "neural-crest": {
       "term": "neural crest",
       "pos": "noun phrase",
@@ -1950,7 +2767,31 @@
       "category": "anatomy",
       "level": 2,
       "lessons": [
-        "surgery-ear-7e/ch02-l01"
+        "surgery-ear-7e/ch02-l01",
+        "surgery-ear-7e/ch10-l04"
+      ]
+    },
+    "neurofibromatosis-type-2": {
+      "term": "neurofibromatosis type 2",
+      "pos": "noun phrase",
+      "ipa": "/ˌnjʊəroʊˌfaɪbroʊməˈtoʊsɪs taɪp tuː/",
+      "meaning_vi": "u xơ thần kinh typ 2",
+      "abbreviation": "NF2",
+      "category": "disease",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch10-l01"
+      ]
+    },
+    "neurotmesis": {
+      "term": "neurotmesis",
+      "pos": "noun",
+      "ipa": "/ˌnjʊərɒtˈmiːsɪs/",
+      "meaning_vi": "đứt dây thần kinh",
+      "category": "disease",
+      "level": 3,
+      "lessons": [
+        "surgery-ear-7e/ch14-l01"
       ]
     },
     "neurotology": {
@@ -1965,7 +2806,8 @@
         "surgery-ear-7e/ch01-l03",
         "surgery-ear-7e/ch01-l04",
         "surgery-ear-7e/ch01-l05",
-        "surgery-ear-7e/ch03-l01"
+        "surgery-ear-7e/ch03-l01",
+        "surgery-ear-7e/ch13-l01"
       ]
     },
     "neurotrophin": {
@@ -1992,7 +2834,8 @@
         "surgery-ear-7e/ch08-l03",
         "surgery-ear-7e/ch08-l05",
         "surgery-ear-7e/ch08-l06",
-        "surgery-ear-7e/ch08-l07"
+        "surgery-ear-7e/ch08-l07",
+        "surgery-ear-7e/ch10-l05"
       ]
     },
     "non-syndromic": {
@@ -2019,7 +2862,8 @@
       "level": 3,
       "lessons": [
         "surgery-ear-7e/ch08-l01",
-        "surgery-ear-7e/ch08-l03"
+        "surgery-ear-7e/ch08-l03",
+        "surgery-ear-7e/ch10-l02"
       ]
     },
     "nystagmus": {
@@ -2037,7 +2881,16 @@
         "surgery-ear-7e/ch07-l09",
         "surgery-ear-7e/ch07-l10",
         "surgery-ear-7e/ch07-l11",
-        "surgery-ear-7e/ch07-l12"
+        "surgery-ear-7e/ch07-l12",
+        "surgery-ear-7e/ch11-l04",
+        "surgery-ear-7e/ch11-l05",
+        "surgery-ear-7e/ch13-l01",
+        "surgery-ear-7e/ch13-l02",
+        "surgery-ear-7e/ch13-l03",
+        "surgery-ear-7e/ch13-l04",
+        "surgery-ear-7e/ch13-l05",
+        "surgery-ear-7e/ch13-l06",
+        "surgery-ear-7e/ch13-l07"
       ]
     },
     "octave": {
@@ -2048,7 +2901,9 @@
       "category": "physiology",
       "level": 2,
       "lessons": [
-        "surgery-ear-7e/ch04-l02"
+        "surgery-ear-7e/ch04-l02",
+        "surgery-ear-7e/ch12-l01",
+        "surgery-ear-7e/ch12-l04"
       ]
     },
     "olivocochlear": {
@@ -2073,7 +2928,19 @@
       "level": 1,
       "lessons": [
         "surgery-ear-7e/ch01-l03",
-        "surgery-ear-7e/ch01-l04"
+        "surgery-ear-7e/ch01-l04",
+        "surgery-ear-7e/ch11-l03"
+      ]
+    },
+    "optokinetic": {
+      "term": "optokinetic",
+      "pos": "adjective",
+      "ipa": "/ˌɒptoʊkɪˈnɛtɪk/",
+      "meaning_vi": "thị động",
+      "category": "physiology",
+      "level": 3,
+      "lessons": [
+        "surgery-ear-7e/ch13-l02"
       ]
     },
     "organ-of-corti": {
@@ -2121,7 +2988,11 @@
         "surgery-ear-7e/ch02-l01",
         "surgery-ear-7e/ch03-l01",
         "surgery-ear-7e/ch03-l02",
-        "surgery-ear-7e/ch04-l04"
+        "surgery-ear-7e/ch04-l04",
+        "surgery-ear-7e/ch12-l03",
+        "surgery-ear-7e/ch12-l04",
+        "surgery-ear-7e/ch15-l04",
+        "surgery-ear-7e/ch15-l07"
       ]
     },
     "ossicular-chain": {
@@ -2135,7 +3006,9 @@
         "surgery-ear-7e/ch01-l03",
         "surgery-ear-7e/ch02-l01",
         "surgery-ear-7e/ch03-l02",
-        "surgery-ear-7e/ch05-l01"
+        "surgery-ear-7e/ch05-l01",
+        "surgery-ear-7e/ch15-l03",
+        "surgery-ear-7e/ch15-l04"
       ]
     },
     "ossicular-coupling": {
@@ -2163,6 +3036,21 @@
         "surgery-ear-7e/ch02-l03"
       ]
     },
+    "otalgia": {
+      "term": "otalgia",
+      "pos": "noun",
+      "ipa": "/oʊˈtældʒiə/",
+      "meaning_vi": "đau tai",
+      "category": "symptom",
+      "level": 1,
+      "lessons": [
+        "surgery-ear-7e/ch11-l01",
+        "surgery-ear-7e/ch11-l02",
+        "surgery-ear-7e/ch11-l03",
+        "surgery-ear-7e/ch11-l04",
+        "surgery-ear-7e/ch15-l03"
+      ]
+    },
     "otic-capsule": {
       "term": "otic capsule",
       "pos": "noun phrase",
@@ -2177,7 +3065,11 @@
         "surgery-ear-7e/ch03-l02",
         "surgery-ear-7e/ch05-l01",
         "surgery-ear-7e/ch07-l01",
-        "surgery-ear-7e/ch09-l02"
+        "surgery-ear-7e/ch09-l02",
+        "surgery-ear-7e/ch11-l01",
+        "surgery-ear-7e/ch15-l04",
+        "surgery-ear-7e/ch15-l07",
+        "surgery-ear-7e/ch15-l08"
       ]
     },
     "otic-placode": {
@@ -2189,6 +3081,19 @@
       "level": 3,
       "lessons": [
         "surgery-ear-7e/ch02-l02"
+      ]
+    },
+    "otoacoustic-emissions": {
+      "term": "otoacoustic emissions",
+      "pos": "noun phrase",
+      "ipa": "/ˌoʊtoʊəˈkuːstɪk ɪˈmɪʃənz/",
+      "meaning_vi": "âm ốc tai",
+      "abbreviation": "OAE",
+      "category": "investigation",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch12-l01",
+        "surgery-ear-7e/ch12-l04"
       ]
     },
     "otoconia": {
@@ -2255,7 +3160,22 @@
         "surgery-ear-7e/ch01-l03",
         "surgery-ear-7e/ch01-l05",
         "surgery-ear-7e/ch03-l01",
-        "surgery-ear-7e/ch04-l01"
+        "surgery-ear-7e/ch04-l01",
+        "surgery-ear-7e/ch15-l08"
+      ]
+    },
+    "otorrhea": {
+      "term": "otorrhea",
+      "pos": "noun",
+      "ipa": "/ˌoʊtəˈriːə/",
+      "meaning_vi": "chảy mủ tai",
+      "category": "symptom",
+      "level": 1,
+      "lessons": [
+        "surgery-ear-7e/ch11-l01",
+        "surgery-ear-7e/ch11-l02",
+        "surgery-ear-7e/ch11-l03",
+        "surgery-ear-7e/ch15-l03"
       ]
     },
     "otosclerosis": {
@@ -2269,7 +3189,12 @@
         "surgery-ear-7e/ch01-l02",
         "surgery-ear-7e/ch01-l03",
         "surgery-ear-7e/ch01-l04",
-        "surgery-ear-7e/ch02-l01"
+        "surgery-ear-7e/ch02-l01",
+        "surgery-ear-7e/ch11-l01",
+        "surgery-ear-7e/ch11-l03",
+        "surgery-ear-7e/ch12-l02",
+        "surgery-ear-7e/ch12-l03",
+        "surgery-ear-7e/ch15-l08"
       ]
     },
     "ototoxicity": {
@@ -2282,7 +3207,8 @@
       "lessons": [
         "surgery-ear-7e/ch07-l07",
         "surgery-ear-7e/ch09-l03",
-        "surgery-ear-7e/ch09-l04"
+        "surgery-ear-7e/ch09-l04",
+        "surgery-ear-7e/ch11-l01"
       ]
     },
     "oval-window": {
@@ -2303,7 +3229,9 @@
         "surgery-ear-7e/ch04-l03",
         "surgery-ear-7e/ch05-l01",
         "surgery-ear-7e/ch09-l01",
-        "surgery-ear-7e/ch09-l02"
+        "surgery-ear-7e/ch09-l02",
+        "surgery-ear-7e/ch15-l04",
+        "surgery-ear-7e/ch15-l08"
       ]
     },
     "paraganglioma": {
@@ -2314,7 +3242,12 @@
       "category": "disease",
       "level": 2,
       "lessons": [
-        "surgery-ear-7e/ch08-l07"
+        "surgery-ear-7e/ch08-l07",
+        "surgery-ear-7e/ch10-l07",
+        "surgery-ear-7e/ch11-l02",
+        "surgery-ear-7e/ch11-l03",
+        "surgery-ear-7e/ch15-l02",
+        "surgery-ear-7e/ch15-l05"
       ]
     },
     "pars-flaccida": {
@@ -2325,7 +3258,8 @@
       "category": "anatomy",
       "level": 2,
       "lessons": [
-        "surgery-ear-7e/ch03-l02"
+        "surgery-ear-7e/ch03-l02",
+        "surgery-ear-7e/ch11-l03"
       ]
     },
     "pars-tensa": {
@@ -2354,7 +3288,20 @@
         "surgery-ear-7e/ch08-l04",
         "surgery-ear-7e/ch08-l05",
         "surgery-ear-7e/ch08-l06",
-        "surgery-ear-7e/ch08-l07"
+        "surgery-ear-7e/ch08-l07",
+        "surgery-ear-7e/ch10-l01",
+        "surgery-ear-7e/ch10-l02"
+      ]
+    },
+    "patulous-eustachian-tube": {
+      "term": "patulous Eustachian tube",
+      "pos": "noun phrase",
+      "ipa": "/ˈpætjʊləs juːˈsteɪʃən tjuːb/",
+      "meaning_vi": "vòi nhĩ hở",
+      "category": "disease",
+      "level": 3,
+      "lessons": [
+        "surgery-ear-7e/ch11-l02"
       ]
     },
     "penetrance": {
@@ -2386,7 +3333,11 @@
         "surgery-ear-7e/ch03-l05",
         "surgery-ear-7e/ch04-l03",
         "surgery-ear-7e/ch08-l05",
-        "surgery-ear-7e/ch09-l01"
+        "surgery-ear-7e/ch09-l01",
+        "surgery-ear-7e/ch11-l02",
+        "surgery-ear-7e/ch11-l03",
+        "surgery-ear-7e/ch12-l03",
+        "surgery-ear-7e/ch15-l03"
       ]
     },
     "perichondrium": {
@@ -2414,7 +3365,9 @@
         "surgery-ear-7e/ch07-l01",
         "surgery-ear-7e/ch07-l07",
         "surgery-ear-7e/ch09-l01",
-        "surgery-ear-7e/ch09-l02"
+        "surgery-ear-7e/ch09-l02",
+        "surgery-ear-7e/ch11-l01",
+        "surgery-ear-7e/ch11-l04"
       ]
     },
     "petrous-apex": {
@@ -2425,7 +3378,10 @@
       "category": "anatomy",
       "level": 2,
       "lessons": [
-        "surgery-ear-7e/ch03-l04"
+        "surgery-ear-7e/ch03-l04",
+        "surgery-ear-7e/ch15-l02",
+        "surgery-ear-7e/ch15-l07",
+        "surgery-ear-7e/ch15-l08"
       ]
     },
     "pharyngeal-pouch": {
@@ -2439,6 +3395,17 @@
         "surgery-ear-7e/ch02-l01"
       ]
     },
+    "pneumatic-otoscopy": {
+      "term": "pneumatic otoscopy",
+      "pos": "noun phrase",
+      "ipa": "/njuːˈmætɪk oʊˈtɒskəpi/",
+      "meaning_vi": "soi tai có bơm hơi",
+      "category": "investigation",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch11-l03"
+      ]
+    },
     "pneumatization": {
       "term": "pneumatization",
       "pos": "noun",
@@ -2447,7 +3414,9 @@
       "category": "physiology",
       "level": 3,
       "lessons": [
-        "surgery-ear-7e/ch03-l04"
+        "surgery-ear-7e/ch03-l04",
+        "surgery-ear-7e/ch15-l02",
+        "surgery-ear-7e/ch15-l04"
       ]
     },
     "postauricular-incision": {
@@ -2473,7 +3442,21 @@
         "surgery-ear-7e/ch01-l01",
         "surgery-ear-7e/ch01-l04",
         "surgery-ear-7e/ch04-l01",
-        "surgery-ear-7e/ch09-l03"
+        "surgery-ear-7e/ch09-l03",
+        "surgery-ear-7e/ch15-l08"
+      ]
+    },
+    "posturography": {
+      "term": "posturography",
+      "pos": "noun",
+      "ipa": "/ˌpɒstʃəˈrɒɡrəfi/",
+      "meaning_vi": "ghi thế đứng",
+      "category": "investigation",
+      "level": 3,
+      "lessons": [
+        "surgery-ear-7e/ch13-l01",
+        "surgery-ear-7e/ch13-l04",
+        "surgery-ear-7e/ch13-l07"
       ]
     },
     "prestin": {
@@ -2495,7 +3478,37 @@
       "category": "academic",
       "level": 3,
       "lessons": [
-        "surgery-ear-7e/ch08-l03"
+        "surgery-ear-7e/ch08-l03",
+        "surgery-ear-7e/ch10-l05"
+      ]
+    },
+    "proliferation": {
+      "term": "proliferation",
+      "pos": "noun",
+      "ipa": "/prəˌlɪfəˈreɪʃən/",
+      "meaning_vi": "tăng sinh",
+      "category": "physiology",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch10-l02",
+        "surgery-ear-7e/ch10-l03",
+        "surgery-ear-7e/ch10-l04",
+        "surgery-ear-7e/ch10-l05",
+        "surgery-ear-7e/ch10-l06",
+        "surgery-ear-7e/ch10-l07"
+      ]
+    },
+    "promoter": {
+      "term": "promoter",
+      "pos": "noun",
+      "ipa": "/prəˈmoʊtər/",
+      "meaning_vi": "vùng khởi động",
+      "category": "academic",
+      "level": 3,
+      "lessons": [
+        "surgery-ear-7e/ch10-l02",
+        "surgery-ear-7e/ch10-l04",
+        "surgery-ear-7e/ch10-l07"
       ]
     },
     "prosthesis": {
@@ -2512,7 +3525,20 @@
         "surgery-ear-7e/ch04-l01",
         "surgery-ear-7e/ch04-l04",
         "surgery-ear-7e/ch04-l05",
-        "surgery-ear-7e/ch07-l07"
+        "surgery-ear-7e/ch07-l07",
+        "surgery-ear-7e/ch15-l08"
+      ]
+    },
+    "pseudohypacusis": {
+      "term": "pseudohypacusis",
+      "pos": "noun",
+      "ipa": "/ˌsjuːdoʊˌhaɪpəˈkjuːsɪs/",
+      "meaning_vi": "giả nghe kém",
+      "category": "disease",
+      "level": 3,
+      "lessons": [
+        "surgery-ear-7e/ch12-l01",
+        "surgery-ear-7e/ch12-l02"
       ]
     },
     "pulsatile-tinnitus": {
@@ -2523,7 +3549,25 @@
       "category": "symptom",
       "level": 2,
       "lessons": [
-        "surgery-ear-7e/ch02-l03"
+        "surgery-ear-7e/ch02-l03",
+        "surgery-ear-7e/ch11-l01",
+        "surgery-ear-7e/ch11-l02",
+        "surgery-ear-7e/ch11-l04",
+        "surgery-ear-7e/ch15-l02",
+        "surgery-ear-7e/ch15-l05"
+      ]
+    },
+    "pure-tone-average": {
+      "term": "pure-tone average",
+      "pos": "noun phrase",
+      "ipa": "/pjʊər toʊn ˈævərɪdʒ/",
+      "meaning_vi": "ngưỡng nghe đơn âm trung bình",
+      "abbreviation": "PTA",
+      "category": "investigation",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch12-l01",
+        "surgery-ear-7e/ch12-l02"
       ]
     },
     "pyramidal-eminence": {
@@ -2572,7 +3616,8 @@
         "surgery-ear-7e/ch04-l03",
         "surgery-ear-7e/ch04-l04",
         "surgery-ear-7e/ch04-l05",
-        "surgery-ear-7e/ch09-l01"
+        "surgery-ear-7e/ch09-l01",
+        "surgery-ear-7e/ch15-l04"
       ]
     },
     "recruitment": {
@@ -2583,7 +3628,25 @@
       "category": "symptom",
       "level": 3,
       "lessons": [
-        "surgery-ear-7e/ch06-l02"
+        "surgery-ear-7e/ch06-l02",
+        "surgery-ear-7e/ch12-l03"
+      ]
+    },
+    "retrocochlear": {
+      "term": "retrocochlear",
+      "pos": "adjective",
+      "ipa": "/ˌrɛtroʊˈkɒkliər/",
+      "meaning_vi": "sau ốc tai",
+      "category": "disease",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch11-l01",
+        "surgery-ear-7e/ch12-l01",
+        "surgery-ear-7e/ch12-l02",
+        "surgery-ear-7e/ch12-l03",
+        "surgery-ear-7e/ch12-l04",
+        "surgery-ear-7e/ch15-l04",
+        "surgery-ear-7e/ch15-l06"
       ]
     },
     "retrosigmoid-approach": {
@@ -2595,7 +3658,8 @@
       "level": 3,
       "lessons": [
         "surgery-ear-7e/ch03-l04",
-        "surgery-ear-7e/ch07-l06"
+        "surgery-ear-7e/ch07-l06",
+        "surgery-ear-7e/ch15-l07"
       ]
     },
     "ribbon-synapse": {
@@ -2609,6 +3673,29 @@
         "surgery-ear-7e/ch05-l02"
       ]
     },
+    "rinne-test": {
+      "term": "Rinne test",
+      "pos": "noun phrase",
+      "ipa": "/ˈrɪnə tɛst/",
+      "meaning_vi": "nghiệm pháp Rinne",
+      "category": "investigation",
+      "level": 1,
+      "lessons": [
+        "surgery-ear-7e/ch11-l04"
+      ]
+    },
+    "rotary-chair-test": {
+      "term": "rotary chair test",
+      "pos": "noun phrase",
+      "ipa": "/ˈroʊtəri tʃɛər tɛst/",
+      "meaning_vi": "nghiệm pháp ghế quay",
+      "abbreviation": "RCT",
+      "category": "investigation",
+      "level": 3,
+      "lessons": [
+        "surgery-ear-7e/ch13-l05"
+      ]
+    },
     "round-window-membrane": {
       "term": "round window membrane",
       "pos": "noun phrase",
@@ -2619,7 +3706,8 @@
       "level": 2,
       "lessons": [
         "surgery-ear-7e/ch05-l01",
-        "surgery-ear-7e/ch09-l02"
+        "surgery-ear-7e/ch09-l02",
+        "surgery-ear-7e/ch10-l07"
       ]
     },
     "round-window-niche": {
@@ -2659,7 +3747,11 @@
         "surgery-ear-7e/ch07-l04",
         "surgery-ear-7e/ch07-l06",
         "surgery-ear-7e/ch07-l09",
-        "surgery-ear-7e/ch07-l10"
+        "surgery-ear-7e/ch07-l10",
+        "surgery-ear-7e/ch11-l04",
+        "surgery-ear-7e/ch11-l05",
+        "surgery-ear-7e/ch13-l02",
+        "surgery-ear-7e/ch13-l05"
       ]
     },
     "saccule": {
@@ -2679,7 +3771,9 @@
         "surgery-ear-7e/ch07-l03",
         "surgery-ear-7e/ch07-l04",
         "surgery-ear-7e/ch07-l05",
-        "surgery-ear-7e/ch07-l06"
+        "surgery-ear-7e/ch07-l06",
+        "surgery-ear-7e/ch13-l04",
+        "surgery-ear-7e/ch13-l08"
       ]
     },
     "scala-media": {
@@ -2733,7 +3827,21 @@
       "category": "disease",
       "level": 3,
       "lessons": [
-        "surgery-ear-7e/ch08-l06"
+        "surgery-ear-7e/ch08-l06",
+        "surgery-ear-7e/ch10-l01",
+        "surgery-ear-7e/ch10-l07"
+      ]
+    },
+    "scutum": {
+      "term": "scutum",
+      "pos": "noun",
+      "ipa": "/ˈskjuːtəm/",
+      "meaning_vi": "tường thượng nhĩ",
+      "category": "anatomy",
+      "level": 3,
+      "lessons": [
+        "surgery-ear-7e/ch04-l01",
+        "surgery-ear-7e/ch11-l03"
       ]
     },
     "semicircular-canal": {
@@ -2762,7 +3870,40 @@
         "surgery-ear-7e/ch07-l08",
         "surgery-ear-7e/ch07-l10",
         "surgery-ear-7e/ch07-l11",
-        "surgery-ear-7e/ch07-l12"
+        "surgery-ear-7e/ch07-l12",
+        "surgery-ear-7e/ch11-l01",
+        "surgery-ear-7e/ch11-l04",
+        "surgery-ear-7e/ch11-l05",
+        "surgery-ear-7e/ch13-l03",
+        "surgery-ear-7e/ch13-l04",
+        "surgery-ear-7e/ch13-l05",
+        "surgery-ear-7e/ch15-l03",
+        "surgery-ear-7e/ch15-l04",
+        "surgery-ear-7e/ch15-l08"
+      ]
+    },
+    "sensorineural-hearing-loss": {
+      "term": "sensorineural hearing loss",
+      "pos": "noun phrase",
+      "ipa": "/ˌsɛnsəriˈnjʊərəl ˈhɪərɪŋ lɒs/",
+      "meaning_vi": "nghe kém tiếp nhận",
+      "abbreviation": "SNHL",
+      "category": "disease",
+      "level": 1,
+      "lessons": [
+        "surgery-ear-7e/ch02-l01",
+        "surgery-ear-7e/ch08-l02",
+        "surgery-ear-7e/ch08-l03",
+        "surgery-ear-7e/ch08-l04",
+        "surgery-ear-7e/ch08-l05",
+        "surgery-ear-7e/ch08-l06",
+        "surgery-ear-7e/ch11-l02",
+        "surgery-ear-7e/ch11-l04",
+        "surgery-ear-7e/ch12-l01",
+        "surgery-ear-7e/ch12-l02",
+        "surgery-ear-7e/ch15-l01",
+        "surgery-ear-7e/ch15-l04",
+        "surgery-ear-7e/ch15-l07"
       ]
     },
     "sigmoid-sinus": {
@@ -2773,7 +3914,23 @@
       "category": "anatomy",
       "level": 2,
       "lessons": [
-        "surgery-ear-7e/ch03-l04"
+        "surgery-ear-7e/ch03-l04",
+        "surgery-ear-7e/ch15-l05"
+      ]
+    },
+    "signaling-pathway": {
+      "term": "signaling pathway",
+      "pos": "noun phrase",
+      "ipa": "/ˈsɪɡnəlɪŋ ˈpæθweɪ/",
+      "meaning_vi": "đường tín hiệu",
+      "category": "physiology",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch10-l01",
+        "surgery-ear-7e/ch10-l03",
+        "surgery-ear-7e/ch10-l05",
+        "surgery-ear-7e/ch10-l06",
+        "surgery-ear-7e/ch10-l07"
       ]
     },
     "sinus-thrombosis": {
@@ -2784,7 +3941,8 @@
       "category": "disease",
       "level": 2,
       "lessons": [
-        "surgery-ear-7e/ch01-l02"
+        "surgery-ear-7e/ch01-l02",
+        "surgery-ear-7e/ch15-l03"
       ]
     },
     "sinus-tympani": {
@@ -2820,7 +3978,38 @@
         "surgery-ear-7e/ch01-l04",
         "surgery-ear-7e/ch03-l01",
         "surgery-ear-7e/ch03-l04",
-        "surgery-ear-7e/ch08-l07"
+        "surgery-ear-7e/ch08-l07",
+        "surgery-ear-7e/ch11-l03",
+        "surgery-ear-7e/ch15-l01",
+        "surgery-ear-7e/ch15-l02",
+        "surgery-ear-7e/ch15-l03",
+        "surgery-ear-7e/ch15-l04"
+      ]
+    },
+    "smooth-pursuit": {
+      "term": "smooth pursuit",
+      "pos": "noun phrase",
+      "ipa": "/smuːð pərˈsjuːt/",
+      "meaning_vi": "đuổi theo êm",
+      "category": "physiology",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch07-l04",
+        "surgery-ear-7e/ch07-l11",
+        "surgery-ear-7e/ch13-l02"
+      ]
+    },
+    "somatic": {
+      "term": "somatic",
+      "pos": "adjective",
+      "ipa": "/soʊˈmætɪk/",
+      "meaning_vi": "thân",
+      "category": "academic",
+      "level": 3,
+      "lessons": [
+        "surgery-ear-7e/ch10-l01",
+        "surgery-ear-7e/ch10-l02",
+        "surgery-ear-7e/ch10-l07"
       ]
     },
     "sound-localization": {
@@ -2837,6 +4026,31 @@
         "surgery-ear-7e/ch06-l04"
       ]
     },
+    "speech-recognition-threshold": {
+      "term": "speech recognition threshold",
+      "pos": "noun phrase",
+      "ipa": "/spiːtʃ ˌrɛkəɡˈnɪʃən ˈθrɛʃhoʊld/",
+      "meaning_vi": "ngưỡng nhận biết lời",
+      "abbreviation": "SRT",
+      "category": "investigation",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch12-l01",
+        "surgery-ear-7e/ch12-l02"
+      ]
+    },
+    "splice-site": {
+      "term": "splice site",
+      "pos": "noun phrase",
+      "ipa": "/splaɪs saɪt/",
+      "meaning_vi": "vị trí cắt nối",
+      "category": "academic",
+      "level": 3,
+      "lessons": [
+        "surgery-ear-7e/ch10-l02",
+        "surgery-ear-7e/ch10-l05"
+      ]
+    },
     "squamous": {
       "term": "squamous",
       "pos": "adjective",
@@ -2847,7 +4061,9 @@
       "lessons": [
         "surgery-ear-7e/ch03-l01",
         "surgery-ear-7e/ch03-l02",
-        "surgery-ear-7e/ch09-l02"
+        "surgery-ear-7e/ch09-l02",
+        "surgery-ear-7e/ch11-l02",
+        "surgery-ear-7e/ch11-l03"
       ]
     },
     "stapedectomy": {
@@ -2883,7 +4099,8 @@
       "level": 2,
       "lessons": [
         "surgery-ear-7e/ch02-l01",
-        "surgery-ear-7e/ch03-l02"
+        "surgery-ear-7e/ch03-l02",
+        "surgery-ear-7e/ch12-l03"
       ]
     },
     "stapedotomy": {
@@ -2925,7 +4142,10 @@
         "surgery-ear-7e/ch05-l01",
         "surgery-ear-7e/ch07-l07",
         "surgery-ear-7e/ch08-l05",
-        "surgery-ear-7e/ch09-l02"
+        "surgery-ear-7e/ch09-l02",
+        "surgery-ear-7e/ch15-l03",
+        "surgery-ear-7e/ch15-l04",
+        "surgery-ear-7e/ch15-l08"
       ]
     },
     "stapes-mobilization": {
@@ -2948,7 +4168,10 @@
       "category": "sign",
       "level": 1,
       "lessons": [
-        "surgery-ear-7e/ch02-l01"
+        "surgery-ear-7e/ch02-l01",
+        "surgery-ear-7e/ch11-l02",
+        "surgery-ear-7e/ch11-l04",
+        "surgery-ear-7e/ch15-l05"
       ]
     },
     "stereocilia": {
@@ -2980,7 +4203,9 @@
         "surgery-ear-7e/ch04-l02",
         "surgery-ear-7e/ch04-l04",
         "surgery-ear-7e/ch04-l05",
-        "surgery-ear-7e/ch05-l01"
+        "surgery-ear-7e/ch05-l01",
+        "surgery-ear-7e/ch12-l02",
+        "surgery-ear-7e/ch12-l03"
       ]
     },
     "stria-vascularis": {
@@ -3007,7 +4232,11 @@
         "surgery-ear-7e/ch01-l04",
         "surgery-ear-7e/ch02-l03",
         "surgery-ear-7e/ch03-l01",
-        "surgery-ear-7e/ch03-l02"
+        "surgery-ear-7e/ch03-l02",
+        "surgery-ear-7e/ch14-l01",
+        "surgery-ear-7e/ch14-l02",
+        "surgery-ear-7e/ch15-l03",
+        "surgery-ear-7e/ch15-l05"
       ]
     },
     "suboccipital": {
@@ -3030,7 +4259,21 @@
       "category": "disease",
       "level": 2,
       "lessons": [
-        "surgery-ear-7e/ch09-l03"
+        "surgery-ear-7e/ch09-l03",
+        "surgery-ear-7e/ch11-l01",
+        "surgery-ear-7e/ch12-l01"
+      ]
+    },
+    "superficial-siderosis": {
+      "term": "superficial siderosis",
+      "pos": "noun phrase",
+      "ipa": "/ˌsuːpərˈfɪʃəl ˌsɪdəˈroʊsɪs/",
+      "meaning_vi": "nhiễm sắt bề mặt",
+      "category": "disease",
+      "level": 3,
+      "lessons": [
+        "surgery-ear-7e/ch15-l07",
+        "surgery-ear-7e/ch15-l08"
       ]
     },
     "superior-olivary-complex": {
@@ -3042,7 +4285,27 @@
       "level": 3,
       "lessons": [
         "surgery-ear-7e/ch06-l01",
-        "surgery-ear-7e/ch06-l02"
+        "surgery-ear-7e/ch06-l02",
+        "surgery-ear-7e/ch12-l03",
+        "surgery-ear-7e/ch12-l04"
+      ]
+    },
+    "superior-semicircular-canal-dehiscence": {
+      "term": "superior semicircular canal dehiscence",
+      "pos": "noun phrase",
+      "ipa": "/suːˈpɪəriər ˌsɛmiˈsɜːrkjʊlər kəˈnæl dɪˈhɪsəns/",
+      "meaning_vi": "hở ống bán khuyên trên",
+      "abbreviation": "SSCD",
+      "category": "disease",
+      "level": 3,
+      "lessons": [
+        "surgery-ear-7e/ch03-l04",
+        "surgery-ear-7e/ch07-l07",
+        "surgery-ear-7e/ch07-l11",
+        "surgery-ear-7e/ch11-l01",
+        "surgery-ear-7e/ch11-l02",
+        "surgery-ear-7e/ch11-l04",
+        "surgery-ear-7e/ch15-l08"
       ]
     },
     "suppuration": {
@@ -3055,7 +4318,8 @@
       "lessons": [
         "surgery-ear-7e/ch01-l01",
         "surgery-ear-7e/ch01-l02",
-        "surgery-ear-7e/ch01-l03"
+        "surgery-ear-7e/ch01-l03",
+        "surgery-ear-7e/ch11-l03"
       ]
     },
     "syndromic": {
@@ -3070,7 +4334,32 @@
         "surgery-ear-7e/ch08-l02",
         "surgery-ear-7e/ch08-l03",
         "surgery-ear-7e/ch08-l04",
-        "surgery-ear-7e/ch08-l05"
+        "surgery-ear-7e/ch08-l05",
+        "surgery-ear-7e/ch11-l01"
+      ]
+    },
+    "synkinesis": {
+      "term": "synkinesis",
+      "pos": "noun",
+      "ipa": "/ˌsɪnkɪˈniːsɪs/",
+      "meaning_vi": "đồng vận",
+      "category": "sign",
+      "level": 3,
+      "lessons": [
+        "surgery-ear-7e/ch11-l05",
+        "surgery-ear-7e/ch14-l01"
+      ]
+    },
+    "t2-weighted": {
+      "term": "T2-weighted",
+      "pos": "adjective",
+      "ipa": "/tiː tuː ˈweɪtɪd/",
+      "meaning_vi": "ảnh T2",
+      "category": "investigation",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch10-l02",
+        "surgery-ear-7e/ch15-l01"
       ]
     },
     "tectorial-membrane": {
@@ -3095,7 +4384,11 @@
       "level": 2,
       "lessons": [
         "surgery-ear-7e/ch03-l01",
-        "surgery-ear-7e/ch03-l04"
+        "surgery-ear-7e/ch03-l04",
+        "surgery-ear-7e/ch15-l02",
+        "surgery-ear-7e/ch15-l03",
+        "surgery-ear-7e/ch15-l04",
+        "surgery-ear-7e/ch15-l08"
       ]
     },
     "temporal-bone": {
@@ -3122,7 +4415,17 @@
         "surgery-ear-7e/ch07-l07",
         "surgery-ear-7e/ch08-l03",
         "surgery-ear-7e/ch08-l04",
-        "surgery-ear-7e/ch08-l05"
+        "surgery-ear-7e/ch08-l05",
+        "surgery-ear-7e/ch11-l01",
+        "surgery-ear-7e/ch14-l01",
+        "surgery-ear-7e/ch15-l01",
+        "surgery-ear-7e/ch15-l02",
+        "surgery-ear-7e/ch15-l03",
+        "surgery-ear-7e/ch15-l04",
+        "surgery-ear-7e/ch15-l05",
+        "surgery-ear-7e/ch15-l06",
+        "surgery-ear-7e/ch15-l07",
+        "surgery-ear-7e/ch15-l08"
       ]
     },
     "temporalis-fascia": {
@@ -3148,6 +4451,18 @@
         "surgery-ear-7e/ch02-l01"
       ]
     },
+    "third-window": {
+      "term": "third window",
+      "pos": "noun phrase",
+      "ipa": "/θɜːrd ˈwɪndoʊ/",
+      "meaning_vi": "cửa sổ thứ ba",
+      "category": "physiology",
+      "level": 3,
+      "lessons": [
+        "surgery-ear-7e/ch13-l08",
+        "surgery-ear-7e/ch15-l08"
+      ]
+    },
     "tinnitus": {
       "term": "tinnitus",
       "pos": "noun",
@@ -3160,7 +4475,15 @@
         "surgery-ear-7e/ch06-l02",
         "surgery-ear-7e/ch07-l07",
         "surgery-ear-7e/ch08-l06",
-        "surgery-ear-7e/ch09-l03"
+        "surgery-ear-7e/ch09-l03",
+        "surgery-ear-7e/ch10-l01",
+        "surgery-ear-7e/ch11-l01",
+        "surgery-ear-7e/ch11-l02",
+        "surgery-ear-7e/ch11-l04",
+        "surgery-ear-7e/ch15-l05",
+        "surgery-ear-7e/ch15-l06",
+        "surgery-ear-7e/ch15-l07",
+        "surgery-ear-7e/ch15-l08"
       ]
     },
     "tip-link": {
@@ -3201,7 +4524,9 @@
       "lessons": [
         "surgery-ear-7e/ch02-l01",
         "surgery-ear-7e/ch02-l03",
-        "surgery-ear-7e/ch03-l01"
+        "surgery-ear-7e/ch03-l01",
+        "surgery-ear-7e/ch11-l03",
+        "surgery-ear-7e/ch11-l04"
       ]
     },
     "transfer-function": {
@@ -3251,7 +4576,8 @@
       "level": 2,
       "lessons": [
         "surgery-ear-7e/ch05-l01",
-        "surgery-ear-7e/ch05-l02"
+        "surgery-ear-7e/ch05-l02",
+        "surgery-ear-7e/ch12-l04"
       ]
     },
     "trigeminal-nerve": {
@@ -3269,6 +4595,35 @@
         "surgery-ear-7e/ch03-l05"
       ]
     },
+    "tumor-suppressor": {
+      "term": "tumor suppressor",
+      "pos": "noun phrase",
+      "ipa": "/ˈtjuːmər səˈprɛsər/",
+      "meaning_vi": "ức chế khối u",
+      "category": "physiology",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch10-l01",
+        "surgery-ear-7e/ch10-l02",
+        "surgery-ear-7e/ch10-l03",
+        "surgery-ear-7e/ch10-l04",
+        "surgery-ear-7e/ch10-l05",
+        "surgery-ear-7e/ch10-l06",
+        "surgery-ear-7e/ch10-l07"
+      ]
+    },
+    "tuning-fork": {
+      "term": "tuning fork",
+      "pos": "noun phrase",
+      "ipa": "/ˈtjuːnɪŋ fɔːrk/",
+      "meaning_vi": "âm thoa",
+      "category": "instrument",
+      "level": 1,
+      "lessons": [
+        "surgery-ear-7e/ch11-l04",
+        "surgery-ear-7e/ch11-l05"
+      ]
+    },
     "tympanic-cavity": {
       "term": "tympanic cavity",
       "pos": "noun phrase",
@@ -3282,7 +4637,8 @@
         "surgery-ear-7e/ch02-l01",
         "surgery-ear-7e/ch02-l03",
         "surgery-ear-7e/ch03-l01",
-        "surgery-ear-7e/ch03-l02"
+        "surgery-ear-7e/ch03-l02",
+        "surgery-ear-7e/ch12-l03"
       ]
     },
     "tympanic-membrane": {
@@ -3305,7 +4661,13 @@
         "surgery-ear-7e/ch04-l02",
         "surgery-ear-7e/ch04-l03",
         "surgery-ear-7e/ch04-l04",
-        "surgery-ear-7e/ch09-l01"
+        "surgery-ear-7e/ch09-l01",
+        "surgery-ear-7e/ch11-l02",
+        "surgery-ear-7e/ch11-l03",
+        "surgery-ear-7e/ch11-l04",
+        "surgery-ear-7e/ch12-l03",
+        "surgery-ear-7e/ch15-l02",
+        "surgery-ear-7e/ch15-l04"
       ]
     },
     "tympanic-ring": {
@@ -3321,6 +4683,29 @@
         "surgery-ear-7e/ch03-l02"
       ]
     },
+    "tympanogram": {
+      "term": "tympanogram",
+      "pos": "noun",
+      "ipa": "/tɪmˈpænoʊɡræm/",
+      "meaning_vi": "nhĩ lượng đồ",
+      "category": "investigation",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch12-l01",
+        "surgery-ear-7e/ch12-l03"
+      ]
+    },
+    "tympanometry": {
+      "term": "tympanometry",
+      "pos": "noun",
+      "ipa": "/ˌtɪmpəˈnɒmɪtri/",
+      "meaning_vi": "đo nhĩ lượng",
+      "category": "investigation",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch12-l03"
+      ]
+    },
     "tympanoplasty": {
       "term": "tympanoplasty",
       "pos": "noun",
@@ -3330,7 +4715,9 @@
       "level": 2,
       "lessons": [
         "surgery-ear-7e/ch01-l03",
-        "surgery-ear-7e/ch04-l03"
+        "surgery-ear-7e/ch04-l03",
+        "surgery-ear-7e/ch11-l01",
+        "surgery-ear-7e/ch15-l03"
       ]
     },
     "umbo": {
@@ -3341,7 +4728,22 @@
       "category": "anatomy",
       "level": 2,
       "lessons": [
-        "surgery-ear-7e/ch04-l02"
+        "surgery-ear-7e/ch04-l02",
+        "surgery-ear-7e/ch11-l03"
+      ]
+    },
+    "unilateral-weakness": {
+      "term": "unilateral weakness",
+      "pos": "noun phrase",
+      "ipa": "/ˌjuːnɪˈlætərəl ˈwiːknəs/",
+      "meaning_vi": "giảm đáp ứng một bên",
+      "abbreviation": "UW",
+      "category": "sign",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch11-l04",
+        "surgery-ear-7e/ch13-l04",
+        "surgery-ear-7e/ch13-l08"
       ]
     },
     "utricle": {
@@ -3361,7 +4763,9 @@
         "surgery-ear-7e/ch07-l03",
         "surgery-ear-7e/ch07-l04",
         "surgery-ear-7e/ch07-l06",
-        "surgery-ear-7e/ch07-l09"
+        "surgery-ear-7e/ch07-l09",
+        "surgery-ear-7e/ch13-l04",
+        "surgery-ear-7e/ch13-l08"
       ]
     },
     "variant": {
@@ -3379,7 +4783,11 @@
         "surgery-ear-7e/ch08-l04",
         "surgery-ear-7e/ch08-l05",
         "surgery-ear-7e/ch08-l06",
-        "surgery-ear-7e/ch08-l07"
+        "surgery-ear-7e/ch08-l07",
+        "surgery-ear-7e/ch10-l01",
+        "surgery-ear-7e/ch10-l02",
+        "surgery-ear-7e/ch10-l05",
+        "surgery-ear-7e/ch11-l05"
       ]
     },
     "velocity-storage": {
@@ -3391,7 +4799,8 @@
       "level": 3,
       "lessons": [
         "surgery-ear-7e/ch07-l06",
-        "surgery-ear-7e/ch07-l10"
+        "surgery-ear-7e/ch07-l10",
+        "surgery-ear-7e/ch13-l06"
       ]
     },
     "ventral": {
@@ -3408,7 +4817,8 @@
         "surgery-ear-7e/ch06-l01",
         "surgery-ear-7e/ch06-l02",
         "surgery-ear-7e/ch06-l03",
-        "surgery-ear-7e/ch06-l04"
+        "surgery-ear-7e/ch06-l04",
+        "surgery-ear-7e/ch12-l03"
       ]
     },
     "vertigo": {
@@ -3431,7 +4841,15 @@
         "surgery-ear-7e/ch07-l10",
         "surgery-ear-7e/ch07-l11",
         "surgery-ear-7e/ch07-l12",
-        "surgery-ear-7e/ch09-l03"
+        "surgery-ear-7e/ch09-l03",
+        "surgery-ear-7e/ch11-l01",
+        "surgery-ear-7e/ch11-l02",
+        "surgery-ear-7e/ch11-l04",
+        "surgery-ear-7e/ch11-l05",
+        "surgery-ear-7e/ch13-l03",
+        "surgery-ear-7e/ch13-l06",
+        "surgery-ear-7e/ch13-l07",
+        "surgery-ear-7e/ch15-l08"
       ]
     },
     "vestibular-aqueduct": {
@@ -3447,7 +4865,20 @@
         "surgery-ear-7e/ch07-l01",
         "surgery-ear-7e/ch08-l02",
         "surgery-ear-7e/ch08-l04",
-        "surgery-ear-7e/ch08-l05"
+        "surgery-ear-7e/ch08-l05",
+        "surgery-ear-7e/ch15-l04"
+      ]
+    },
+    "vestibular-evoked-myogenic-potential": {
+      "term": "vestibular evoked myogenic potential",
+      "pos": "noun phrase",
+      "ipa": "/vɛˈstɪbjʊlər ɪˈvoʊkt ˌmaɪoʊˈdʒɛnɪk pəˈtɛnʃəl/",
+      "meaning_vi": "điện thế cơ gợi bởi kích thích tiền đình",
+      "abbreviation": "VEMP",
+      "category": "investigation",
+      "level": 3,
+      "lessons": [
+        "surgery-ear-7e/ch13-l08"
       ]
     },
     "vestibular-paroxysmia": {
@@ -3476,7 +4907,22 @@
         "surgery-ear-7e/ch07-l09",
         "surgery-ear-7e/ch07-l10",
         "surgery-ear-7e/ch07-l11",
-        "surgery-ear-7e/ch08-l06"
+        "surgery-ear-7e/ch08-l06",
+        "surgery-ear-7e/ch10-l01",
+        "surgery-ear-7e/ch10-l03",
+        "surgery-ear-7e/ch10-l04",
+        "surgery-ear-7e/ch10-l05",
+        "surgery-ear-7e/ch10-l06",
+        "surgery-ear-7e/ch11-l01",
+        "surgery-ear-7e/ch11-l02",
+        "surgery-ear-7e/ch12-l02",
+        "surgery-ear-7e/ch12-l03",
+        "surgery-ear-7e/ch13-l06",
+        "surgery-ear-7e/ch13-l08",
+        "surgery-ear-7e/ch15-l04",
+        "surgery-ear-7e/ch15-l05",
+        "surgery-ear-7e/ch15-l06",
+        "surgery-ear-7e/ch15-l07"
       ]
     },
     "vestibule": {
@@ -3496,7 +4942,9 @@
         "surgery-ear-7e/ch04-l04",
         "surgery-ear-7e/ch05-l01",
         "surgery-ear-7e/ch07-l01",
-        "surgery-ear-7e/ch07-l03"
+        "surgery-ear-7e/ch07-l03",
+        "surgery-ear-7e/ch15-l04",
+        "surgery-ear-7e/ch15-l07"
       ]
     },
     "vestibulo-ocular-reflex": {
@@ -3511,7 +4959,9 @@
         "surgery-ear-7e/ch03-l03",
         "surgery-ear-7e/ch07-l04",
         "surgery-ear-7e/ch07-l06",
-        "surgery-ear-7e/ch07-l10"
+        "surgery-ear-7e/ch07-l10",
+        "surgery-ear-7e/ch13-l01",
+        "surgery-ear-7e/ch13-l05"
       ]
     },
     "vestibulocochlear-nerve": {
@@ -3541,6 +4991,19 @@
         "surgery-ear-7e/ch04-l04"
       ]
     },
+    "videonystagmography": {
+      "term": "videonystagmography",
+      "pos": "noun",
+      "ipa": "/ˌvɪdioʊˌnɪstæɡˈmɒɡrəfi/",
+      "meaning_vi": "động nhãn đồ ghi hình",
+      "abbreviation": "VNG",
+      "category": "investigation",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch11-l04",
+        "surgery-ear-7e/ch13-l01"
+      ]
+    },
     "volume-velocity": {
       "term": "volume velocity",
       "pos": "noun phrase",
@@ -3552,6 +5015,44 @@
         "surgery-ear-7e/ch04-l02",
         "surgery-ear-7e/ch04-l03",
         "surgery-ear-7e/ch04-l05"
+      ]
+    },
+    "wallerian-degeneration": {
+      "term": "Wallerian degeneration",
+      "pos": "noun phrase",
+      "ipa": "/wɒˈlɪəriən dɪˌdʒɛnəˈreɪʃən/",
+      "meaning_vi": "thoái hoá Waller",
+      "category": "disease",
+      "level": 3,
+      "lessons": [
+        "surgery-ear-7e/ch14-l01",
+        "surgery-ear-7e/ch14-l02"
+      ]
+    },
+    "weber-test": {
+      "term": "Weber test",
+      "pos": "noun phrase",
+      "ipa": "/ˈvɛbər tɛst/",
+      "meaning_vi": "nghiệm pháp Weber",
+      "category": "investigation",
+      "level": 1,
+      "lessons": [
+        "surgery-ear-7e/ch11-l04"
+      ]
+    },
+    "word-recognition-score": {
+      "term": "word recognition score",
+      "pos": "noun phrase",
+      "ipa": "/wɜːrd ˌrɛkəɡˈnɪʃən skɔːr/",
+      "meaning_vi": "điểm nhận biết từ",
+      "abbreviation": "WRS",
+      "category": "investigation",
+      "level": 2,
+      "lessons": [
+        "surgery-ear-7e/ch10-l06",
+        "surgery-ear-7e/ch10-l07",
+        "surgery-ear-7e/ch12-l01",
+        "surgery-ear-7e/ch12-l02"
       ]
     },
     "x-linked": {
@@ -3566,6 +5067,18 @@
         "surgery-ear-7e/ch08-l02",
         "surgery-ear-7e/ch08-l03",
         "surgery-ear-7e/ch08-l05"
+      ]
+    },
+    "xenograft": {
+      "term": "xenograft",
+      "pos": "noun",
+      "ipa": "/ˈzɛnoʊɡræft/",
+      "meaning_vi": "ghép dị loài",
+      "category": "academic",
+      "level": 3,
+      "lessons": [
+        "surgery-ear-7e/ch10-l06",
+        "surgery-ear-7e/ch10-l07"
       ]
     }
   }

@@ -1,0 +1,578 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch13",
+ "lesson_id": "ch13-l07",
+ "title_en": "Vestibular Asymmetry (Asymmetry at High Frequencies)",
+ "title_vi": "Mất đối xứng tiền đình (mất đối xứng ở tần số cao)",
+ "specialty": "ent",
+ "source": {
+  "pages": "197-199"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "197"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s5"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "page_marker",
+   "page": "198"
+  },
+  {
+   "id": "b7",
+   "type": "figure",
+   "image": "images/ch13-l07-fig1.webp",
+   "alt_vi": "Hình 13.12 Giá trị pha, độ lợi và mất đối xứng theo tần số dao động ở một bệnh nhân mất đáp ứng nhiệt hai bên, cho thấy ",
+   "caption_sentence_ids": [
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s20"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s21",
+    "s22"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s23"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s24"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s25",
+    "s26",
+    "s27"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s28",
+    "s29",
+    "s30"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s37"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "sentence_ids": [
+      "s38",
+      "s39",
+      "s40",
+      "s41",
+      "s42",
+      "s43"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "page_marker",
+   "page": "199"
+  },
+  {
+   "id": "b18",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s44",
+    "s45",
+    "s46"
+   ]
+  },
+  {
+   "id": "b19",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s47",
+    "s48",
+    "s49",
+    "s50",
+    "s51"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Vestibular Asymmetry (Asymmetry at High Frequencies)",
+   "vi": "Mất đối xứng tiền đình (mất đối xứng ở tần số cao)"
+  },
+  {
+   "id": "s2",
+   "en": "This finding is similar to the high-frequency asymmetry seen in patients with acute unilateral peripheral lesions, which is attributed to low firing rates of central vestibular neurons.",
+   "vi": "Dấu hiệu này tương tự tình trạng mất đối xứng ở tần số cao gặp ở bệnh nhân tổn thương tiền đình ngoại biên một bên cấp tính, vốn được cho là do tần số phóng điện thấp của các nơron tiền đình trung ương."
+  },
+  {
+   "id": "s3",
+   "en": "However, these patients have chronic complaints and do not show the spontaneous nystagmus and low-frequency phase leads of patients with acute peripheral lesions.",
+   "vi": "Tuy nhiên, những bệnh nhân này có triệu chứng mạn tính và không có động nhãn tự phát và sớm pha tần số thấp như bệnh nhân tổn thương ngoại biên cấp tính."
+  },
+  {
+   "id": "s4",
+   "en": "We suspect that vestibular asymmetry reflects a central vestibular disorder because several patients have shown clear concomitant evidence of CNS dysfunction, but we do not have enough numbers to justify making a firm statement regarding the clinical significance of this finding.",
+   "vi": "Chúng tôi cho rằng mất đối xứng tiền đình phản ánh một bệnh tiền đình trung ương, vì nhiều bệnh nhân có bằng chứng rõ kèm theo về rối loạn chức năng CNS, song số lượng bệnh nhân chưa đủ để đưa ra nhận định chắc chắn về ý nghĩa lâm sàng của dấu hiệu này."
+  },
+  {
+   "id": "s5",
+   "en": "Clinical Indications for Rotational Chair Testing",
+   "vi": "Chỉ định nghiệm pháp ghế quay trên lâm sàng"
+  },
+  {
+   "id": "s6",
+   "en": "Rotational chair testing may be helpful when: (1) The ENG is normal and oculomotor results are either normal, or observed abnormalities would not invalidate rotational chair results.",
+   "vi": "Nghiệm pháp ghế quay có thể hữu ích khi: (1) ENG bình thường và kết quả vận nhãn bình thường, hoặc các bất thường ghi nhận được không làm mất giá trị kết quả ghế quay."
+  },
+  {
+   "id": "s7",
+   "en": "In this case, RCT is used to expand the assessment of peripheral system dysfunction (2).",
+   "vi": "Trường hợp này, RCT được dùng để mở rộng đánh giá rối loạn chức năng hệ ngoại biên."
+  },
+  {
+   "id": "s8",
+   "en": "The ENG suggests a wellcompensated state, despite the presence of a clinically significant unilateral caloric weakness and active symptomatology.",
+   "vi": "(2) ENG gợi ý trạng thái bù trừ tốt dù có giảm đáp ứng nhiệt một bên đáng kể về mặt lâm sàng và bệnh nhân vẫn còn triệu chứng."
+  },
+  {
+   "id": "s9",
+   "en": "In this case, RCT is used to investigate dysfunction and compensation.",
+   "vi": "Trường hợp này, RCT được dùng để tìm hiểu rối loạn chức năng và mức bù trừ."
+  },
+  {
+   "id": "s10",
+   "en": "(3) The caloric irrigations are below 12°/s bilaterally, when caloric irrigations cannot be performed, or when results in the two ears may not be compared reliably because of anatomic variability.",
+   "vi": "(3) Đáp ứng bơm nhiệt dưới 12°/s ở cả hai bên, khi không thực hiện được bơm nhiệt, hoặc khi kết quả hai tai không so sánh được một cách tin cậy vì biến thiên giải phẫu."
+  },
+  {
+   "id": "s11",
+   "en": "In this case, RCT is used to verify the presence, and define the extent, of a bilateral weakness (4).",
+   "vi": "Trường hợp này, RCT được dùng để xác nhận sự hiện diện và xác định mức độ của tình trạng giảm đáp ứng hai bên."
+  },
+  {
+   "id": "s12",
+   "en": "When it is necessary to establish a baseline measure to follow the natural history of the patient’s disorder [23].",
+   "vi": "(4) Khi cần thiết lập một mốc đánh giá ban đầu để theo dõi diễn tiến tự nhiên của bệnh [ 23 ]."
+  },
+  {
+   "id": "s13",
+   "en": "<b>Fig. 13.12</b> Phase, gain, and asymmetry values in relation to oscillation frequencies for a patient with bilateral absence of caloric responses, showing normal response gains at the higher frequencies.",
+   "vi": "<b>Hình 13.12</b> Giá trị pha, độ lợi và mất đối xứng theo tần số dao động ở một bệnh nhân mất đáp ứng nhiệt hai bên, cho thấy độ lợi đáp ứng bình thường ở các tần số cao hơn."
+  },
+  {
+   "id": "s14",
+   "en": "(Adapted from Surgery of the Ear.",
+   "vi": "(Phỏng theo Surgery of the Ear."
+  },
+  {
+   "id": "s15",
+   "en": "6th Ed.",
+   "vi": "6th Ed."
+  },
+  {
+   "id": "s16",
+   "en": "Eds.",
+   "vi": "Eds."
+  },
+  {
+   "id": "s17",
+   "en": "Gulya, Minor, Poe.",
+   "vi": "Gulya, Minor, Poe."
+  },
+  {
+   "id": "s18",
+   "en": "PMPH.",
+   "vi": "PMPH."
+  },
+  {
+   "id": "s19",
+   "en": "2010)",
+   "vi": "2010)"
+  },
+  {
+   "id": "s20",
+   "en": "Vestibular Autorotational Testing",
+   "vi": "Nghiệm pháp tự quay đầu"
+  },
+  {
+   "id": "s21",
+   "en": "Vestibular autorotational testing is an active rotation test in which the patient actively shakes his/her head from side to side with increasing frequency.",
+   "vi": "Nghiệm pháp tự quay đầu là nghiệm pháp quay chủ động, trong đó bệnh nhân tự lắc đầu qua lại hai bên với tần số tăng dần."
+  },
+  {
+   "id": "s22",
+   "en": "An angular sensor is fixed to a headband that is worn by the patient, and the eyes are evaluated with electro-oculography.",
+   "vi": "Một cảm biến góc được gắn vào băng đeo đầu mà bệnh nhân mang, và mắt được đánh giá bằng điện nhãn đồ."
+  },
+  {
+   "id": "s23",
+   "en": "Advantages of vestibular autorotational testing over the other tests include portability of testing equipment, relatively brief duration of the test (18 s), and ability to test highfrequency (2–6 Hz) oscillations (when the VOR is active).",
+   "vi": "Ưu điểm của nghiệm pháp tự quay đầu so với các nghiệm pháp khác gồm thiết bị dễ di chuyển, thời gian làm tương đối ngắn (18 s), và khả năng thăm dò dao động tần số cao (2–6 Hz), là dải tần mà VOR hoạt động."
+  },
+  {
+   "id": "s24",
+   "en": "Posturography",
+   "vi": "Ghi thế đứng"
+  },
+  {
+   "id": "s25",
+   "en": "Posturography is a quantitative balance test that assesses standing balance function under a variety of conditions.",
+   "vi": "Ghi thế đứng là nghiệm pháp định lượng về thăng bằng, đánh giá chức năng giữ thăng bằng khi đứng trong nhiều điều kiện khác nhau."
+  },
+  {
+   "id": "s26",
+   "en": "It is often performed on a computerized testing device, called the Equitest™ (manufactured by Neurocom International, Inc., Portland, Oregon).",
+   "vi": "Nghiệm pháp thường được thực hiện trên một thiết bị vi tính hóa gọi là Equitest™ (do Neurocom International, Inc., Portland, Oregon sản xuất)."
+  },
+  {
+   "id": "s27",
+   "en": "This device consists of a platform that is capable of moving back and forth and tilting in the pitch plane about an axis collinear with the patient’s ankle joints.",
+   "vi": "Thiết bị gồm một mặt sàn có thể di chuyển tiến lùi và nghiêng trong mặt phẳng trước – sau quanh một trục trùng với khớp cổ chân của bệnh nhân."
+  },
+  {
+   "id": "s28",
+   "en": "During the test, the patient stands independently on the platform, wearing a harness for safety and facing a visual screen that is capable of tilting about the same axis as the platform.",
+   "vi": "Trong lúc làm nghiệm pháp, bệnh nhân đứng độc lập trên mặt sàn, mang dây đai bảo hiểm và đối diện một màn chắn thị giác cũng có thể nghiêng quanh cùng trục với mặt sàn."
+  },
+  {
+   "id": "s29",
+   "en": "As the patient sways on the platform, a built-in force plate measures the changes in the position of the patient’s center of gravity.",
+   "vi": "Khi bệnh nhân lắc lư trên sàn, một bàn đo lực tích hợp đo các biến đổi vị trí trọng tâm cơ thể."
+  },
+  {
+   "id": "s30",
+   "en": "These data are transmitted to the computer, which calculates the angle of the body sway in the pitch plane.",
+   "vi": "Các số liệu này được truyền tới máy tính để tính góc lắc lư của cơ thể trong mặt phẳng trước – sau."
+  },
+  {
+   "id": "s31",
+   "en": "Computerized dynamic posturography with the Equitest™ consists of two tests: the sensory organization test and the movement coordination test.",
+   "vi": "Ghi thế đứng động vi tính hóa với Equitest™ gồm hai nghiệm pháp: nghiệm pháp tổ chức cảm giác và nghiệm pháp phối hợp vận động."
+  },
+  {
+   "id": "s32",
+   "en": "Of the two, the sensory organization test is the more useful in the evaluation of patients with dizziness because it is designed primarily to test vestibular function.",
+   "vi": "Trong hai nghiệm pháp đó, nghiệm pháp tổ chức cảm giác hữu ích hơn trong đánh giá bệnh nhân chóng mặt vì được thiết kế chủ yếu để thăm dò chức năng tiền đình."
+  },
+  {
+   "id": "s33",
+   "en": "In the sensory organization test, the patient’s postural stability is evaluated under six conditions in which either visual or proprioceptive cues (or both) are denied.",
+   "vi": "Trong nghiệm pháp tổ chức cảm giác, sự ổn định tư thế của bệnh nhân được đánh giá trong sáu điều kiện, trong đó tín hiệu thị giác hoặc cảm thụ bản thể (hoặc cả hai) bị loại bỏ."
+  },
+  {
+   "id": "s34",
+   "en": "Normally, individuals maintain their balance by integrating visual and somatosensory cues.",
+   "vi": "Bình thường, con người giữ thăng bằng bằng cách tích hợp tín hiệu thị giác và cảm giác bản thể."
+  },
+  {
+   "id": "s35",
+   "en": "The visual cues can be disrupted in one of two ways: visual input can be denied (by blindfolding), or visual cues can be disrupted by sway referencing the surroundings.",
+   "vi": "Có thể làm rối loạn tín hiệu thị giác theo một trong hai cách: loại bỏ tín hiệu thị giác (bằng cách bịt mắt), hoặc làm nhiễu tín hiệu thị giác bằng cách cho khung cảnh chuyển động theo sự lắc lư của bệnh nhân."
+  },
+  {
+   "id": "s36",
+   "en": "Normal subjects ignore inaccurate sway-referenced visual input, relying on other information to maintain balance [24, 25].",
+   "vi": "Người bình thường bỏ qua tín hiệu thị giác sai lệch kiểu này và dựa vào các thông tin khác để giữ thăng bằng [ 24 , 25 ]."
+  },
+  {
+   "id": "s37",
+   "en": "The six test conditions in the sensory organization test are as follows:",
+   "vi": "Sáu điều kiện thăm dò trong nghiệm pháp tổ chức cảm giác như sau:"
+  },
+  {
+   "id": "s38",
+   "en": "1. Support fixed, eyes open, visual fixed 2. Support fixed, eyes closed, visual fixed 3. Support fixed, eyes open, visual sway referenced 4. Support swayed, eyes open, visual fixed 5. Support swayed, eyes closed, visual fixed 6. Support swayed, eyes open, visual sway referenced The patient is subjected to each test condition three times, and an equilibrium score is calculated for each condition.",
+   "vi": "1. Sàn cố định, mở mắt, khung cảnh cố định 2. Sàn cố định, nhắm mắt, khung cảnh cố định 3. Sàn cố định, mở mắt, khung cảnh chuyển động theo lắc lư 4. Sàn chuyển động theo lắc lư, mở mắt, khung cảnh cố định 5. Sàn chuyển động theo lắc lư, nhắm mắt, khung cảnh cố định 6. Sàn chuyển động theo lắc lư, mở mắt, khung cảnh chuyển động theo lắc lư Bệnh nhân được làm mỗi điều kiện ba lần, và một điểm thăng bằng được tính cho từng điều kiện."
+  },
+  {
+   "id": "s39",
+   "en": "The equilibrium score compares the patient’s sway in the anteroposterior direction, compared to the theoretical limits of anteroposterior sway.",
+   "vi": "Điểm thăng bằng so sánh mức lắc lư của bệnh nhân theo hướng trước – sau với giới hạn lý thuyết của lắc lư trước – sau."
+  },
+  {
+   "id": "s40",
+   "en": "A score of 100% implies little sway, and lower scores correspond to greater amounts of sway.",
+   "vi": "Điểm 100% hàm ý rất ít lắc lư, điểm thấp hơn tương ứng với lắc lư nhiều hơn."
+  },
+  {
+   "id": "s41",
+   "en": "The differences in scores for the six conditions are then analyzed to determine the specific nature of the patient’s balance disorder.",
+   "vi": "Sau đó, chênh lệch điểm giữa sáu điều kiện được phân tích để xác định bản chất cụ thể của rối loạn thăng bằng ở bệnh nhân."
+  },
+  {
+   "id": "s42",
+   "en": "Of particular interest is the vestibular ratio, which compares conditions 1 and 5 and delineates the reduction in stability when visual and somatosensory inputs are disrupted.",
+   "vi": "Đáng chú ý là tỉ số tiền đình, so sánh điều kiện 1 với điều kiện 5 và thể hiện mức giảm ổn định khi cả tín hiệu thị giác và cảm giác bản thể đều bị nhiễu."
+  },
+  {
+   "id": "s43",
+   "en": "Although healthy subjects sway a little in condition 5, those with vestibular disease score poorer than average.",
+   "vi": "Dù người khỏe mạnh cũng lắc lư chút ít ở điều kiện 5, bệnh nhân có bệnh tiền đình có điểm kém hơn mức trung bình."
+  },
+  {
+   "id": "s44",
+   "en": "<b>Fig. 13.13</b> Posturography tests demonstrating essentially normal results (<b>a</b>) versus instability (<b>b</b>).",
+   "vi": "<b>Hình 13.13</b> Nghiệm pháp ghi thế đứng cho kết quả về cơ bản bình thường ( <b>a</b> ) so với mất vững ( <b>b</b> )."
+  },
+  {
+   "id": "s45",
+   "en": "Note that the first test in a specific testing condition can be associated with a poorer outcome, though as shown in (<b>a</b>), subsequent trials can normalize.",
+   "vi": "Lưu ý rằng lần làm đầu tiên ở một điều kiện nhất định có thể cho kết quả kém hơn, song như thấy ở ( <b>a</b> ), các lần làm sau có thể trở về bình thường."
+  },
+  {
+   "id": "s46",
+   "en": "(Figure courtesy of Shireen Azeemuddin, DPT)",
+   "vi": "(Figure courtesy of Shireen Azeemuddin, DPT)"
+  },
+  {
+   "id": "s47",
+   "en": "Posturography may be helpful in evaluating patients with balance disorders in whom the history and physical examination do not suggest any apparent etiology.",
+   "vi": "Ghi thế đứng có thể hữu ích trong đánh giá bệnh nhân rối loạn thăng bằng mà bệnh sử và thăm khám thực thể không gợi ý được nguyên nhân rõ ràng."
+  },
+  {
+   "id": "s48",
+   "en": "In this regard, it is occasionally ordered for patients with vague symptoms of dizziness and unsteadiness, without vertigo.",
+   "vi": "Theo nghĩa đó, nghiệm pháp đôi khi được chỉ định cho bệnh nhân có triệu chứng chóng mặt và mất vững không rõ ràng, không kèm chóng mặt xoay."
+  },
+  {
+   "id": "s49",
+   "en": "It can also be used to detect malingerers, who will tend to exaggerate their symptoms, thus producing results that are inconsistent with those seen in patients with true vestibular dysfunction.",
+   "vi": "Nghiệm pháp cũng có thể dùng để phát hiện người giả bệnh, vốn có khuynh hướng phóng đại triệu chứng và do đó cho kết quả không phù hợp với kết quả ở bệnh nhân có rối loạn chức năng tiền đình thật sự."
+  },
+  {
+   "id": "s50",
+   "en": "More than a diagnostic tool, it can also be used to evaluate how patients with known balance problems are progressing in terms of compensation and return to health.",
+   "vi": "Hơn cả một công cụ chẩn đoán, nghiệm pháp còn có thể dùng để đánh giá tiến triển của bệnh nhân đã biết có rối loạn thăng bằng về mặt bù trừ và hồi phục."
+  },
+  {
+   "id": "s51",
+   "en": "Examples of posturography testing are shown in Fig. 13.13.",
+   "vi": "Các ví dụ về ghi thế đứng được trình bày ở Hình 13.13 ."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "nystagmus",
+   "term": "nystagmus",
+   "pos": "noun",
+   "ipa": "/nɪˈstæɡməs/",
+   "meaning_vi": "rung giật nhãn cầu",
+   "category": "sign",
+   "level": 1,
+   "definition_vi": "Cử động mắt nhịp nhàng, không tự chủ.",
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "nystagmus"
+    }
+   ]
+  },
+  {
+   "id": "indication",
+   "term": "indication",
+   "pos": "noun",
+   "ipa": "/ˌɪndɪˈkeɪʃən/",
+   "meaning_vi": "chỉ định",
+   "category": "academic",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "Indications",
+     "vi_surface": "Chỉ định"
+    }
+   ]
+  },
+  {
+   "id": "compensation",
+   "term": "compensation",
+   "pos": "noun",
+   "ipa": "/ˌkɒmpɛnˈseɪʃən/",
+   "meaning_vi": "bù trừ",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Quá trình não thích nghi sau tổn thương tiền đình.",
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "compensation",
+     "vi_surface": "bù trừ"
+    },
+    {
+     "sentence_id": "s50",
+     "surface": "compensation",
+     "vi_surface": "bù trừ"
+    }
+   ]
+  },
+  {
+   "id": "posturography",
+   "term": "posturography",
+   "pos": "noun",
+   "ipa": "/ˌpɒstʃəˈrɒɡrəfi/",
+   "meaning_vi": "ghi thế đứng",
+   "category": "investigation",
+   "level": 3,
+   "definition_vi": "Đo khả năng giữ thăng bằng khi đứng.",
+   "morphology": [
+    {
+     "part": "postur-",
+     "type": "root",
+     "meaning_vi": "tư thế"
+    },
+    {
+     "part": "-graphy",
+     "type": "suffix",
+     "meaning_vi": "ghi"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s24",
+     "surface": "Posturography",
+     "vi_surface": "Ghi thế đứng"
+    },
+    {
+     "sentence_id": "s25",
+     "surface": "Posturography",
+     "vi_surface": "Ghi thế đứng"
+    },
+    {
+     "sentence_id": "s31",
+     "surface": "posturography",
+     "vi_surface": "Ghi thế đứng"
+    }
+   ]
+  },
+  {
+   "id": "dizziness",
+   "term": "dizziness",
+   "pos": "noun",
+   "ipa": "/ˈdɪzinəs/",
+   "meaning_vi": "chóng mặt",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Cảm giác mất thăng bằng hoặc choáng váng.",
+   "occurrences": [
+    {
+     "sentence_id": "s32",
+     "surface": "dizziness",
+     "vi_surface": "chóng mặt"
+    },
+    {
+     "sentence_id": "s48",
+     "surface": "dizziness",
+     "vi_surface": "chóng mặt"
+    }
+   ]
+  },
+  {
+   "id": "vertigo",
+   "term": "vertigo",
+   "pos": "noun",
+   "ipa": "/ˈvɜːrtɪɡoʊ/",
+   "meaning_vi": "chóng mặt",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s48",
+     "surface": "vertigo",
+     "vi_surface": "chóng mặt"
+    }
+   ]
+  }
+ ]
+}
