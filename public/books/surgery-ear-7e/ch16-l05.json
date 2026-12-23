@@ -1,0 +1,1293 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch16",
+ "lesson_id": "ch16-l05",
+ "title_en": "Hearing Aid Fitting",
+ "title_vi": "Lắp máy trợ thính",
+ "specialty": "ent",
+ "source": {
+  "pages": "242-246"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "242"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s4"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s5"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s6",
+    "s7"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "sentence_ids": [
+      "s8"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s9"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s10"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s12",
+    "s13"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s14"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s15",
+    "s16",
+    "s17"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s18"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s19",
+    "s20",
+    "s21"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "page_marker",
+   "page": "243"
+  },
+  {
+   "id": "b14",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s22"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s28",
+    "s29"
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s30"
+   ]
+  },
+  {
+   "id": "b18",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s31"
+   ]
+  },
+  {
+   "id": "b19",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36"
+   ]
+  },
+  {
+   "id": "b20",
+   "type": "page_marker",
+   "page": "244"
+  },
+  {
+   "id": "b21",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s37"
+   ]
+  },
+  {
+   "id": "b22",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s38",
+    "s39",
+    "s40"
+   ]
+  },
+  {
+   "id": "b23",
+   "type": "page_marker",
+   "page": "245"
+  },
+  {
+   "id": "b24",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s41"
+   ]
+  },
+  {
+   "id": "b25",
+   "type": "page_marker",
+   "page": "246"
+  },
+  {
+   "id": "b26",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s42"
+   ]
+  },
+  {
+   "id": "b27",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s43"
+   ]
+  },
+  {
+   "id": "b28",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s44",
+    "s45",
+    "s46"
+   ]
+  },
+  {
+   "id": "b29",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s47",
+    "s48",
+    "s49"
+   ]
+  },
+  {
+   "id": "b30",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s50"
+   ]
+  },
+  {
+   "id": "b31",
+   "type": "references",
+   "items": [
+    {
+     "sentence_ids": [
+      "s51"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s52"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s53"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s54"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s55"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s56"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s57"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s58"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s59"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s60"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s61"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s62"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s63"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s64"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s65"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s66"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s67"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s68"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s69"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s70"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s71"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s72"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s73"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s74"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s75"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s76"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s77"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s78"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s79"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s80"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s81"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s82"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s83"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s84"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s85"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s86"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s87"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s88"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s89"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s90"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s91"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s92"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s93"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s94"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s95"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s96"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s97"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s98"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s99"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s100"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s101"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s102"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s103"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s104"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s105"
+     ]
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Hearing Aid Fitting",
+   "vi": "Lắp máy trợ thính"
+  },
+  {
+   "id": "s2",
+   "en": "Otolaryngologists and audiologists must stay up-to-date with hearing aid fitting advancements to provide patients with consistent and appropriate fitting recommendations.",
+   "vi": "Bác sĩ tai mũi họng và chuyên viên thính học phải cập nhật các tiến bộ về lắp máy trợ thính để đưa ra khuyến cáo nhất quán và phù hợp cho bệnh nhân."
+  },
+  {
+   "id": "s3",
+   "en": "After determining a patient’s suitability for hearing aids by evaluating the factors discussed in the previous section, the audiologist will outline fitting recommendations and set expectations.",
+   "vi": "Sau khi xác định bệnh nhân có phù hợp đeo máy hay không dựa trên các yếu tố đã bàn ở phần trước, chuyên viên thính học sẽ nêu các khuyến cáo lắp máy và đặt ra kỳ vọng."
+  },
+  {
+   "id": "s4",
+   "en": "Fitting Recommendations",
+   "vi": "Khuyến cáo về lắp máy"
+  },
+  {
+   "id": "s5",
+   "en": "Bilateral Amplification",
+   "vi": "Khuếch đại hai bên"
+  },
+  {
+   "id": "s6",
+   "en": "Bilateral amplification is advised when fitting patients with bilateral hearing loss unless there are medical or audiological contraindications.",
+   "vi": "Nên khuếch đại hai bên khi lắp máy cho bệnh nhân nghe kém hai bên, trừ khi có chống chỉ định về y khoa hoặc thính học."
+  },
+  {
+   "id": "s7",
+   "en": "The advantages of bilateral cues are numerous and include, but are not limited to:",
+   "vi": "Lợi ích của tín hiệu hai tai rất nhiều, gồm nhưng không giới hạn ở:"
+  },
+  {
+   "id": "s8",
+   "en": "<i>Loudness summation</i>: a natural phenomenon where the loudness of a sound is increased by an average of 3–6 dB when presented bilaterally vs. unilaterally [45, 46].",
+   "vi": "<i>Cộng gộp độ lớn</i>: hiện tượng tự nhiên trong đó độ lớn của âm thanh tăng trung bình 3–6 dB khi được đưa vào hai tai so với một tai [ 45 , 46 ]."
+  },
+  {
+   "id": "s9",
+   "en": "<i>Masking level</i>: uses bilateral differences in time and intensity to help separate a desired signal (i.e., speech) from background noise [47].",
+   "vi": "<i>Mức che lấp</i>: dùng khác biệt về thời gian và cường độ giữa hai tai để giúp tách tín hiệu cần nghe (tức lời nói) khỏi tiếng ồn nền [ 47 ]."
+  },
+  {
+   "id": "s10",
+   "en": "<i>Localization:</i> uses bilateral differences in intensity and phase to locate where sounds are in the environment.",
+   "vi": "<i>Định vị</i>: dùng khác biệt về cường độ và pha giữa hai tai để xác định vị trí âm thanh trong môi trường."
+  },
+  {
+   "id": "s11",
+   "en": "<i>Head shadow effect:</i> the decrease in the amplitude of sounds, especially high frequencies, as they travel from one side of the head to the other.",
+   "vi": "<i>Hiệu ứng bóng đầu</i>: sự giảm biên độ của âm thanh, nhất là các tần số cao, khi âm đi từ bên này sang bên kia của đầu."
+  },
+  {
+   "id": "s12",
+   "en": "Bilateral amplification will allow patients to use the above binaural cues to their advantage for better processing of the auditory information surrounding them.",
+   "vi": "Khuếch đại hai bên cho phép bệnh nhân tận dụng các tín hiệu hai tai nói trên để xử lý tốt hơn thông tin thính giác xung quanh."
+  },
+  {
+   "id": "s13",
+   "en": "Many digital hearing aids can also connect to each other wirelessly to provide improved processing of speech with the use of bilateral cues, especially in complex environments.",
+   "vi": "Nhiều máy trợ thính kỹ thuật số còn kết nối không dây với nhau để xử lý lời nói tốt hơn nhờ các tín hiệu hai tai, nhất là trong môi trường phức tạp."
+  },
+  {
+   "id": "s14",
+   "en": "Appropriate Fitting Expectations",
+   "vi": "Kỳ vọng phù hợp khi lắp máy"
+  },
+  {
+   "id": "s15",
+   "en": "The audiologist uses manufacturer-specific fitting software to program the hearing aid based on the patient’s audiogram at the fitting appointment.",
+   "vi": "Chuyên viên thính học dùng phần mềm lắp máy riêng của từng hãng để lập trình máy dựa trên thính lực đồ của bệnh nhân trong buổi lắp máy."
+  },
+  {
+   "id": "s16",
+   "en": "Standard practice for fitting hearing aids typically includes evaluating the physical fit, analyzing potential feedback issues, programming gain and maximum output of the hearing aid based on research or proprietary algorithms, activating beneficial features, and adding programs tailored for various environments.",
+   "vi": "Thực hành chuẩn khi lắp máy trợ thính thường gồm đánh giá độ vừa vặn về cơ học, phân tích nguy cơ hú, lập trình độ lợi và công suất ra tối đa của máy dựa trên các thuật toán nghiên cứu hoặc thuật toán độc quyền, kích hoạt các tính năng có lợi và thêm các chương trình phù hợp cho từng môi trường."
+  },
+  {
+   "id": "s17",
+   "en": "Additionally, the process involves counseling the patient on device use and maintenance and may also entail linking the devices to the patient’s phone and downloading and discussing relevant apps.",
+   "vi": "Ngoài ra, quy trình còn gồm tư vấn cho bệnh nhân cách dùng và bảo dưỡng thiết bị, và có thể gồm cả việc kết nối thiết bị với điện thoại của bệnh nhân, tải về và hướng dẫn các ứng dụng liên quan."
+  },
+  {
+   "id": "s18",
+   "en": "Verification",
+   "vi": "Kiểm định"
+  },
+  {
+   "id": "s19",
+   "en": "Current hearing aid fitting best-practice guidelines include using verification measurements for checking aided thresholds, aided speech understanding, or gain/output of the hearing aid(s) [33, 48, 49].",
+   "vi": "Hướng dẫn thực hành tốt nhất hiện nay về lắp máy trợ thính bao gồm dùng các phép đo kiểm định để kiểm tra ngưỡng nghe có máy, khả năng hiểu lời có máy, hoặc độ lợi/công suất ra của máy [ 33 , 48 , 49 ]."
+  },
+  {
+   "id": "s20",
+   "en": "The gold standard of hearing aid verification is called Real Ear Measurements, which involves placing a probe microphone into the patient’s ear canal to measure the actual gain and maximum output at the level of the eardrum.",
+   "vi": "Tiêu chuẩn vàng của kiểm định máy trợ thính là đo thực tai (Real Ear Measurement), tức đặt một micro đầu dò vào ống tai bệnh nhân để đo độ lợi và công suất ra tối đa thực tế ngay tại màng nhĩ."
+  },
+  {
+   "id": "s21",
+   "en": "These measurements verify that the hearing aid is meeting the prescribed targets across all frequencies and are used to adjust hearing aid gain, as needed, for the best fitting.",
+   "vi": "Các phép đo này xác nhận máy đạt các mức đích đã kê trên mọi tần số, và được dùng để chỉnh độ lợi của máy khi cần nhằm có được kết quả lắp máy tốt nhất."
+  },
+  {
+   "id": "s22",
+   "en": "Acclimatization",
+   "vi": "Thích nghi"
+  },
+  {
+   "id": "s23",
+   "en": "Providing guidance on the expectation of full-time hearing aid use is imperative.",
+   "vi": "Việc hướng dẫn kỳ vọng phải đeo máy trợ thính toàn thời gian là điều bắt buộc."
+  },
+  {
+   "id": "s24",
+   "en": "Increased exposure to sound by wearing hearing aids, even in quiet environments, is always preferable and will increase success in more difficult listening situations.",
+   "vi": "Tăng tiếp xúc với âm thanh nhờ đeo máy, kể cả trong môi trường yên tĩnh, luôn tốt hơn và sẽ làm tăng khả năng thành công trong những tình huống nghe khó hơn."
+  },
+  {
+   "id": "s25",
+   "en": "Acclimatization improves auditory processing performance by separating speech from noise and suppressing environmental sounds that may be initially perceived as bothersome.",
+   "vi": "Quá trình thích nghi cải thiện khả năng xử lý thính giác bằng cách tách lời nói khỏi tiếng ồn và ức chế những âm thanh môi trường ban đầu bị cảm nhận là khó chịu."
+  },
+  {
+   "id": "s26",
+   "en": "Initial acclimatization to hearing aids takes about 2–4 weeks, but it may take up to 6 months of consistent use to receive optimal benefit from hearing aids [50, 51].",
+   "vi": "Thích nghi ban đầu với máy trợ thính mất khoảng 2–4 tuần, nhưng có thể phải đeo đều đặn tới 6 tháng mới đạt lợi ích tối ưu [ 50 , 51 ]."
+  },
+  {
+   "id": "s27",
+   "en": "Some digital processing features, such as frequency lowering, have shown many benefits for speech, focusing on sound detection and consonants; however, it is important to note they can further increase the length of the acclimatization [52, 53].",
+   "vi": "Một số tính năng xử lý số, như hạ tần, đã cho thấy nhiều lợi ích với lời nói, tập trung vào việc phát hiện âm và các phụ âm; tuy nhiên cần lưu ý rằng chúng có thể kéo dài thêm thời gian thích nghi [ 52 , 53 ]."
+  },
+  {
+   "id": "s28",
+   "en": "Following the initial fitting session, the audiologist schedules subsequent follow-up appointments to ensure the patient’s optimal experience with the hearing aid.",
+   "vi": "Sau buổi lắp máy đầu tiên, chuyên viên thính học sẽ hẹn các buổi tái khám tiếp theo để bảo đảm bệnh nhân có trải nghiệm tối ưu với máy."
+  },
+  {
+   "id": "s29",
+   "en": "During these sessions, the audiologist provides counseling, evaluates the device’s performance and outcomes, reviews maintenance procedures, inspects the physical fit, cleans the device, and assesses whether any programming adjustments are necessary to enhance the user’s listening experience.",
+   "vi": "Trong các buổi này, chuyên viên thính học tư vấn, đánh giá hiệu quả và kết quả của thiết bị, nhắc lại quy trình bảo dưỡng, kiểm tra độ vừa vặn, vệ sinh thiết bị và đánh giá xem có cần chỉnh lập trình gì để cải thiện trải nghiệm nghe hay không."
+  },
+  {
+   "id": "s30",
+   "en": "<b>Table 16.3</b> Common accessories for hearing aids (continued)",
+   "vi": "<b>Bảng 16.3</b> Các phụ kiện thường dùng cho máy trợ thính (tiếp)"
+  },
+  {
+   "id": "s31",
+   "en": "Accessories and Assistive Listening Devices",
+   "vi": "Phụ kiện và thiết bị hỗ trợ nghe"
+  },
+  {
+   "id": "s32",
+   "en": "While hearing aids generally offer the most significant benefit for individuals with hearing loss, hearing aid accessories and other listening devices are available to assist those experiencing hearing challenges.",
+   "vi": "Tuy máy trợ thính nói chung mang lại lợi ích lớn nhất cho người nghe kém, vẫn có các phụ kiện máy trợ thính và thiết bị nghe khác hỗ trợ người gặp khó khăn về nghe."
+  },
+  {
+   "id": "s33",
+   "en": "Table 16.3 lists examples of hearing aid accessories that potentially enhance the effectiveness of hearing aids in challenging listening environments.",
+   "vi": "Bảng 16.3 liệt kê các ví dụ phụ kiện máy trợ thính có thể nâng cao hiệu quả của máy trong những môi trường nghe khó."
+  },
+  {
+   "id": "s34",
+   "en": "However, it is important to note that some hearing aids are incompatible with certain accessories.",
+   "vi": "Tuy nhiên cần lưu ý rằng một số máy trợ thính không tương thích với một số phụ kiện nhất định."
+  },
+  {
+   "id": "s35",
+   "en": "Figure 16.2 and Table 16.4 present examples of assistive listening devices that providers can recommend to improve the overall quality of life for individuals with hearing loss in various settings.",
+   "vi": "Hình 16.2 và Bảng 16.4 trình bày ví dụ các thiết bị hỗ trợ nghe mà thầy thuốc có thể khuyến cáo nhằm cải thiện chất lượng sống chung cho người nghe kém trong nhiều hoàn cảnh."
+  },
+  {
+   "id": "s36",
+   "en": "It’s important to remember that neither personal sound amplification products (PSAPs) nor assistive listening devices (ALDs) are considered medical devices.",
+   "vi": "Cần nhớ rằng cả sản phẩm khuếch đại âm thanh cá nhân (PSAP) lẫn thiết bị hỗ trợ nghe (assistive listening device – ALD) đều không được xem là thiết bị y tế."
+  },
+  {
+   "id": "s37",
+   "en": "<b>Table 16.3</b> (continued)",
+   "vi": "<b>Bảng 16.3</b> (tiếp)"
+  },
+  {
+   "id": "s38",
+   "en": "<b>Fig. 16.2</b> Common accessories for hearing aids.",
+   "vi": "<b>Hình 16.2</b> Các phụ kiện thường dùng cho máy trợ thính."
+  },
+  {
+   "id": "s39",
+   "en": "This figure displays five common accessory variations from one manufacturer that patients can use in conjunction with their hearing aids, providing insights into the variety available in the market.",
+   "vi": "Hình trình bày năm loại phụ kiện thường gặp của một hãng mà bệnh nhân có thể dùng kèm máy trợ thính, cho thấy sự đa dạng hiện có trên thị trường."
+  },
+  {
+   "id": "s40",
+   "en": "(Courtesy of Resound)",
+   "vi": "(Courtesy of Resound)"
+  },
+  {
+   "id": "s41",
+   "en": "<b>Table 16.4</b> Assistive listening devices and smartphone-based assistive technologies",
+   "vi": "<b>Bảng 16.4</b> Thiết bị hỗ trợ nghe và công nghệ hỗ trợ dựa trên điện thoại thông minh"
+  },
+  {
+   "id": "s42",
+   "en": "<b>Table 16.4</b> (continued)",
+   "vi": "<b>Bảng 16.4</b> (tiếp)"
+  },
+  {
+   "id": "s43",
+   "en": "Summary",
+   "vi": "Tóm tắt"
+  },
+  {
+   "id": "s44",
+   "en": "A myriad of tailored solutions is available to manage hearing loss, from digital hearing aids to accessories and assistive listening systems.",
+   "vi": "Có vô số giải pháp riêng biệt để xử trí nghe kém, từ máy trợ thính kỹ thuật số tới các phụ kiện và hệ thống hỗ trợ nghe."
+  },
+  {
+   "id": "s45",
+   "en": "Given the diversity in solutions, it is crucial to reflect on all factors discussed in this chapter when guiding patients toward better hearing.",
+   "vi": "Trước sự đa dạng của các giải pháp, điều then chốt là phải cân nhắc mọi yếu tố đã bàn trong chương này khi hướng dẫn bệnh nhân nghe tốt hơn."
+  },
+  {
+   "id": "s46",
+   "en": "Since the best solution varies significantly among individuals, clinicians must deeply empathize, recognizing the unique challenges hearing loss presents to patients and their families.",
+   "vi": "Vì giải pháp tốt nhất khác nhau rất nhiều giữa từng người, thầy thuốc phải thật sự thấu cảm, nhận ra những thách thức riêng mà nghe kém đặt ra cho bệnh nhân và gia đình họ."
+  },
+  {
+   "id": "s47",
+   "en": "With the anticipated advancements and the increasing significance of amplification in the aging population, continuous adaptation of hearing healthcare recommendations is essential.",
+   "vi": "Với những tiến bộ được dự báo và vai trò ngày càng quan trọng của việc khuếch đại ở dân số già hóa, việc liên tục điều chỉnh các khuyến cáo chăm sóc sức khỏe thính giác là điều thiết yếu."
+  },
+  {
+   "id": "s48",
+   "en": "Often being the initial consultants, otolaryngologists must remain abreast of current practices and ensure proper referrals and recommendations.",
+   "vi": "Thường là người được hỏi ý kiến đầu tiên, bác sĩ tai mũi họng phải nắm vững thực hành hiện hành và bảo đảm chuyển tuyến cũng như khuyến cáo đúng."
+  },
+  {
+   "id": "s49",
+   "en": "The decision-making process for choosing the most suitable option is highly individualized and dynamic, requiring adaptation to the evolving landscape of amplification and the unique needs of each patient, many of whom will remain active well into their eighth and ninth decades of life.",
+   "vi": "Quá trình quyết định lựa chọn phương án phù hợp nhất mang tính cá thể hóa cao và luôn thay đổi, đòi hỏi phải thích ứng với bối cảnh khuếch đại đang biến chuyển và với nhu cầu riêng của từng bệnh nhân, nhiều người trong số đó sẽ vẫn còn năng động đến tận tuổi 70–90."
+  },
+  {
+   "id": "s50",
+   "en": "References",
+   "vi": "Tài liệu tham khảo"
+  },
+  {
+   "id": "s51",
+   "en": "Ferguson MA, et al. Hearing aids for mild to moderate hearing loss in adults. Cochrane Database Syst Rev. 2017;9(9):CD012023.",
+   "vi": "Ferguson MA, et al. Hearing aids for mild to moderate hearing loss in adults. Cochrane Database Syst Rev. 2017;9(9):CD012023.",
+   "no_translate": true
+  },
+  {
+   "id": "s52",
+   "en": "Holmes AE, Saxon JP, Kaplan HS. Assistive listening devices and systems: amplification technology for consumers with hearing loss. J Rehabil. 2000;66(3):56–9. Limitations/disadvantages disruptive for individuals without hearing loss – Often requires multiple devices for full home coverage – Setup can be complex day – Often very visible – May be more suitable for situational use than all-day hearing assistance",
+   "vi": "Holmes AE, Saxon JP, Kaplan HS. Assistive listening devices and systems: amplification technology for consumers with hearing loss. J Rehabil. 2000;66(3):56–9. Limitations/disadvantages disruptive for individuals without hearing loss – Often requires multiple devices for full home coverage – Setup can be complex day – Often very visible – May be more suitable for situational use than all-day hearing assistance",
+   "no_translate": true
+  },
+  {
+   "id": "s53",
+   "en": "Mulrow CD, et al. Quality-of-life changes and hearing impairment<i>. A randomized trial</i>. Ann Intern Med. 1990;113(3):188–94.",
+   "vi": "Mulrow CD, et al. Quality-of-life changes and hearing impairment<i>. A randomized trial</i>. Ann Intern Med. 1990;113(3):188–94.",
+   "no_translate": true
+  },
+  {
+   "id": "s54",
+   "en": "Choi JE, et al. A comparison between wireless CROS/BiCROS and soft-band BAHA for patients with unilateral hearing loss. PLoS One. 2019;14(2):e0212503.",
+   "vi": "Choi JE, et al. A comparison between wireless CROS/BiCROS and soft-band BAHA for patients with unilateral hearing loss. PLoS One. 2019;14(2):e0212503.",
+   "no_translate": true
+  },
+  {
+   "id": "s55",
+   "en": "Snapp HA, et al. Comparison of speech-in-noise and localization benefits in unilateral hearing loss subjects using contralateral routing of signal hearing aids or bone-anchored implants. Otol Neurotol. 2017;38(1):11–8.",
+   "vi": "Snapp HA, et al. Comparison of speech-in-noise and localization benefits in unilateral hearing loss subjects using contralateral routing of signal hearing aids or bone-anchored implants. Otol Neurotol. 2017;38(1):11–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s56",
+   "en": "Gazia F, et al. Extended wear hearing aids: a comparative, pilot study. Eur Arch Otorhinolarygol. 2022;279(11):5415–22.",
+   "vi": "Gazia F, et al. Extended wear hearing aids: a comparative, pilot study. Eur Arch Otorhinolarygol. 2022;279(11):5415–22.",
+   "no_translate": true
+  },
+  {
+   "id": "s57",
+   "en": "Phonak, “Phonak Lyric”. https://www.phonakpro.com/content/ dam/phonakpro/gc_us/en/products_solutions/hearing_aid/lyric/ documents/028-6485-03_Keys_to_Success_for_Lyric_Fitters.pdf. Accessed 26 Jan 2026.",
+   "vi": "Phonak, “Phonak Lyric”. https://www.phonakpro.com/content/ dam/phonakpro/gc_us/en/products_solutions/hearing_aid/lyric/ documents/028-6485-03_Keys_to_Success_for_Lyric_Fitters.pdf. Accessed 26 Jan 2026.",
+   "no_translate": true
+  },
+  {
+   "id": "s58",
+   "en": "Arbogast TL, et al. Achieved gain and subjective outcomes for a wide-bandwidth contact hearing aid fitted using CAM2. Ear Hear. 2019;40(3):741–56.",
+   "vi": "Arbogast TL, et al. Achieved gain and subjective outcomes for a wide-bandwidth contact hearing aid fitted using CAM2. Ear Hear. 2019;40(3):741–56.",
+   "no_translate": true
+  },
+  {
+   "id": "s59",
+   "en": "Dundas D, Levy SC. A 10-year review of the Earlens system, part 3: what’s the big deal about audibility and broader audible bandwidth? Hear Rev. 2022;29(2):24–7.",
+   "vi": "Dundas D, Levy SC. A 10-year review of the Earlens system, part 3: what’s the big deal about audibility and broader audible bandwidth? Hear Rev. 2022;29(2):24–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s60",
+   "en": "Perkins R, et al. The EarLens system: new sound transduction methods. Hear Res. 2010;263(1–2):104–13.",
+   "vi": "Perkins R, et al. The EarLens system: new sound transduction methods. Hear Res. 2010;263(1–2):104–13.",
+   "no_translate": true
+  },
+  {
+   "id": "s61",
+   "en": "Dillon H., Hearing aids. Sydney: Boomerang Press. 2001.",
+   "vi": "Dillon H., Hearing aids. Sydney: Boomerang Press. 2001.",
+   "no_translate": true
+  },
+  {
+   "id": "s62",
+   "en": "Ricketts TA, Bentler R, Mueller HG. Essentials of modern hearing aids: selection, fitting, and verification. Plural Publishing, Inc.; 2019.",
+   "vi": "Ricketts TA, Bentler R, Mueller HG. Essentials of modern hearing aids: selection, fitting, and verification. Plural Publishing, Inc.; 2019.",
+   "no_translate": true
+  },
+  {
+   "id": "s63",
+   "en": "Launer S, Zakis J, Moore B. Hearing aid signal processing. In: Popelka GR, BCJ M, Fay RR, Popper AN, editors. Hearing aids; Springer handbook of auditory research. New York: Springer International Publishing; 2016. p. 93–130.",
+   "vi": "Launer S, Zakis J, Moore B. Hearing aid signal processing. In: Popelka GR, BCJ M, Fay RR, Popper AN, editors. Hearing aids; Springer handbook of auditory research. New York: Springer International Publishing; 2016. p. 93–130.",
+   "no_translate": true
+  },
+  {
+   "id": "s64",
+   "en": "Sandlin, R. Digital hearing aids: hype, hoax or hope. https:// www.audiologyonline.com/articles/digital\u0000hearing-aids-hype-hoax-1221. Audiology Online. 2001.",
+   "vi": "Sandlin, R. Digital hearing aids: hype, hoax or hope. https:// www.audiologyonline.com/articles/digital\u0000hearing-aids-hype-hoax-1221. Audiology Online. 2001.",
+   "no_translate": true
+  },
+  {
+   "id": "s65",
+   "en": "Kuk F., Baekgaard M. Hearing aid selection and BTEs: choosing among various “open-ear” and “receiver-in-canal” options. Hear Rev. 2008.",
+   "vi": "Kuk F., Baekgaard M. Hearing aid selection and BTEs: choosing among various “open-ear” and “receiver-in-canal” options. Hear Rev. 2008.",
+   "no_translate": true
+  },
+  {
+   "id": "s66",
+   "en": "Winkler A, Latzel M, Holube I. Open versus closed hearing aid fittings: a literature review of both fitting approaches. Trends Hear. 2016;20:1–13.",
+   "vi": "Winkler A, Latzel M, Holube I. Open versus closed hearing aid fittings: a literature review of both fitting approaches. Trends Hear. 2016;20:1–13.",
+   "no_translate": true
+  },
+  {
+   "id": "s67",
+   "en": "Starkey Hearing Technologies. The compression handbook. 4th ed. Eden Prairie: Starkey Laboratories; 2017.",
+   "vi": "Starkey Hearing Technologies. The compression handbook. 4th ed. Eden Prairie: Starkey Laboratories; 2017.",
+   "no_translate": true
+  },
+  {
+   "id": "s68",
+   "en": "Kuk F, et al. Performance of a fully adaptive directional microphone to signals presented from various azimuths. J Am Acad Audiol. 2005;16(6):333–47.",
+   "vi": "Kuk F, et al. Performance of a fully adaptive directional microphone to signals presented from various azimuths. J Am Acad Audiol. 2005;16(6):333–47.",
+   "no_translate": true
+  },
+  {
+   "id": "s69",
+   "en": "Geetha C, Tanniru K, Rajan RR. Efficacy of directional microphones in hearing aids equipped with wireless synchronization technology. J Int Adv Otol. 2017;13(1):113–7.",
+   "vi": "Geetha C, Tanniru K, Rajan RR. Efficacy of directional microphones in hearing aids equipped with wireless synchronization technology. J Int Adv Otol. 2017;13(1):113–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s70",
+   "en": "Ganesan P, et al. Combined amplification and sound therapy for individuals with tinnitus and coexisting hearing loss: a retrospective cohort study. J Int Adv Otol. 2021;17(6):514–9.",
+   "vi": "Ganesan P, et al. Combined amplification and sound therapy for individuals with tinnitus and coexisting hearing loss: a retrospective cohort study. J Int Adv Otol. 2021;17(6):514–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s71",
+   "en": "Tutaj L, Hoare DJ, Sereda M. Combined amplification and sound generation for tinnitus: a scoping review. Ear Hear. 2018;39(3):412–22.",
+   "vi": "Tutaj L, Hoare DJ, Sereda M. Combined amplification and sound generation for tinnitus: a scoping review. Ear Hear. 2018;39(3):412–22.",
+   "no_translate": true
+  },
+  {
+   "id": "s72",
+   "en": "Glista D, Scollie S. The use of frequency lowering technology in the treatment of severe-to-profound hearing loss: a review of the literature and candidacy considerations for clinical application. Semin Hear. 2018;39(4):377–89.",
+   "vi": "Glista D, Scollie S. The use of frequency lowering technology in the treatment of severe-to-profound hearing loss: a review of the literature and candidacy considerations for clinical application. Semin Hear. 2018;39(4):377–89.",
+   "no_translate": true
+  },
+  {
+   "id": "s73",
+   "en": "ASHA. Sensorineural hearing loss. https://www.asha.org/public/ hearing/Sensorineural-Hearing-Loss/. Accessed 26 Jan 2026.",
+   "vi": "ASHA. Sensorineural hearing loss. https://www.asha.org/public/ hearing/Sensorineural-Hearing-Loss/. Accessed 26 Jan 2026.",
+   "no_translate": true
+  },
+  {
+   "id": "s74",
+   "en": "de Wolf MJ, et al. Better performance with bone-anchored hearing aid than acoustic devices in patients with severe air-bone gap. Laryngoscope. 2011;121(3):613–6.",
+   "vi": "de Wolf MJ, et al. Better performance with bone-anchored hearing aid than acoustic devices in patients with severe air-bone gap. Laryngoscope. 2011;121(3):613–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s75",
+   "en": "Lerner S. Limitations of conventional hearing aids: examining common complaints and issues that can and cannot be remedied. Otolaryngol Clin N Am. 2019;52(2):211–20.",
+   "vi": "Lerner S. Limitations of conventional hearing aids: examining common complaints and issues that can and cannot be remedied. Otolaryngol Clin N Am. 2019;52(2):211–20.",
+   "no_translate": true
+  },
+  {
+   "id": "s76",
+   "en": "Zwolan TA, Schvartz-Leyzac KC, Pleasant T. Development of a 60/60 guideline for referring adults for a traditional cochlear implant candidacy evaluation. Otol Neurotol. 2020;41(7):895–900.",
+   "vi": "Zwolan TA, Schvartz-Leyzac KC, Pleasant T. Development of a 60/60 guideline for referring adults for a traditional cochlear implant candidacy evaluation. Otol Neurotol. 2020;41(7):895–900.",
+   "no_translate": true
+  },
+  {
+   "id": "s77",
+   "en": "Kuk F., Keenan D, Ludvigsen C. Changing with the times: managing low-frequency hearing loss. Hear Rev. 2003.",
+   "vi": "Kuk F., Keenan D, Ludvigsen C. Changing with the times: managing low-frequency hearing loss. Hear Rev. 2003.",
+   "no_translate": true
+  },
+  {
+   "id": "s78",
+   "en": "Hornsby BW, Johnson EE, Picou E. Effects of degree and configuration of hearing loss on the contribution of high-and lowfrequency speech information to bilateral speech understanding. Ear Hear. 2011;32(5):543–55.",
+   "vi": "Hornsby BW, Johnson EE, Picou E. Effects of degree and configuration of hearing loss on the contribution of high-and lowfrequency speech information to bilateral speech understanding. Ear Hear. 2011;32(5):543–55.",
+   "no_translate": true
+  },
+  {
+   "id": "s79",
+   "en": "Levy SC, et al. Extended high-frequency bandwidth improves speech reception in the presence of spatially separated masking speech. Ear Hear. 2015;36(5):e214–24.",
+   "vi": "Levy SC, et al. Extended high-frequency bandwidth improves speech reception in the presence of spatially separated masking speech. Ear Hear. 2015;36(5):e214–24.",
+   "no_translate": true
+  },
+  {
+   "id": "s80",
+   "en": "Plyler PN, Fleck EL. The effects of high-frequency amplification on the objective and subjective performance of hearing instrument users with varying degrees of high-frequency hearing loss. J Speech Lang Hear Res. 2006;49(3):616–27.",
+   "vi": "Plyler PN, Fleck EL. The effects of high-frequency amplification on the objective and subjective performance of hearing instrument users with varying degrees of high-frequency hearing loss. J Speech Lang Hear Res. 2006;49(3):616–27.",
+   "no_translate": true
+  },
+  {
+   "id": "s81",
+   "en": "Struck CJ, Prusick L. Comparison of real-world bandwidth in hearing aids vs Earlens light-driven hearing aid system. Hear Rev. 2017; 24(3):24–29.",
+   "vi": "Struck CJ, Prusick L. Comparison of real-world bandwidth in hearing aids vs Earlens light-driven hearing aid system. Hear Rev. 2017; 24(3):24–29.",
+   "no_translate": true
+  },
+  {
+   "id": "s82",
+   "en": "Dillon H., Hearing aids. 2nd Ed. Sydney: Boomerang Press. 2012.",
+   "vi": "Dillon H., Hearing aids. 2nd Ed. Sydney: Boomerang Press. 2012.",
+   "no_translate": true
+  },
+  {
+   "id": "s83",
+   "en": "APSO, S2.1. Hearing Aid Fitting for Adult & Geriatric Patients https://www.audiologystandards.org/standards/display. php?id=102. Standard S2.1[2021] Adopted May 2, 2021. Accessed 26 Jan 2026.",
+   "vi": "APSO, S2.1. Hearing Aid Fitting for Adult & Geriatric Patients https://www.audiologystandards.org/standards/display. php?id=102. Standard S2.1[2021] Adopted May 2, 2021. Accessed 26 Jan 2026.",
+   "no_translate": true
+  },
+  {
+   "id": "s84",
+   "en": "Wilson C, Stephens D. Reasons for referral and attitudes toward hearing aids: do they affect outcome? Clin Otolaryngol Allied Sci. 2003;28:81–4.",
+   "vi": "Wilson C, Stephens D. Reasons for referral and attitudes toward hearing aids: do they affect outcome? Clin Otolaryngol Allied Sci. 2003;28:81–4.",
+   "no_translate": true
+  },
+  {
+   "id": "s85",
+   "en": "Humes LE. What is normal hearing for older adults and can “normal-hearing older adults” benefit from hearing care intervention? Hear Rev. 2020;27(7):12–8.",
+   "vi": "Humes LE. What is normal hearing for older adults and can “normal-hearing older adults” benefit from hearing care intervention? Hear Rev. 2020;27(7):12–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s86",
+   "en": "Uhlmann RF, et al. Relationship of hearing impairment to dementia and cognitive dysfunction in older adults. JAMA. 1989;261(13):1916–9.",
+   "vi": "Uhlmann RF, et al. Relationship of hearing impairment to dementia and cognitive dysfunction in older adults. JAMA. 1989;261(13):1916–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s87",
+   "en": "Deal JA, et al. Hearing impairment and cognitive decline: a pilot study conducted within the atherosclerosis risk in communities neurocognitive study. Am J Epidemiol. 2015;181(9):680–90.",
+   "vi": "Deal JA, et al. Hearing impairment and cognitive decline: a pilot study conducted within the atherosclerosis risk in communities neurocognitive study. Am J Epidemiol. 2015;181(9):680–90.",
+   "no_translate": true
+  },
+  {
+   "id": "s88",
+   "en": "Gallacher J, et al. Auditory threshold, phonologic demand, and incident dementia. Neurology. 2012;79(15):1583–90.",
+   "vi": "Gallacher J, et al. Auditory threshold, phonologic demand, and incident dementia. Neurology. 2012;79(15):1583–90.",
+   "no_translate": true
+  },
+  {
+   "id": "s89",
+   "en": "Lin FR, Albert M. Hearing loss and dementia – who is listening? Aging Ment Health. 2014;18(6):671–3.",
+   "vi": "Lin FR, Albert M. Hearing loss and dementia – who is listening? Aging Ment Health. 2014;18(6):671–3.",
+   "no_translate": true
+  },
+  {
+   "id": "s90",
+   "en": "Lin FR, et al. Hearing loss and cognition in the Baltimore longitudinal study of aging. Neuropsychology. 2011;25(6):763–70.",
+   "vi": "Lin FR, et al. Hearing loss and cognition in the Baltimore longitudinal study of aging. Neuropsychology. 2011;25(6):763–70.",
+   "no_translate": true
+  },
+  {
+   "id": "s91",
+   "en": "Lin FR, et al. Hearing loss and incident dementia. Arch Neurol. 2011;68(2):214–20.",
+   "vi": "Lin FR, et al. Hearing loss and incident dementia. Arch Neurol. 2011;68(2):214–20.",
+   "no_translate": true
+  },
+  {
+   "id": "s92",
+   "en": "Lin FR, et al. Hearing loss and cognitive decline in older adults. JAMA Intern Med. 2013;173(4):293–9.",
+   "vi": "Lin FR, et al. Hearing loss and cognitive decline in older adults. JAMA Intern Med. 2013;173(4):293–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s93",
+   "en": "Lin FR, et al. Hearing intervention versus health education control to reduce cognitive decline in older adults with hearing loss in the USA (ACHIEVE): a multicentre, randomised controlled trial. Lancet. 2023;402(10404):786–97.",
+   "vi": "Lin FR, et al. Hearing intervention versus health education control to reduce cognitive decline in older adults with hearing loss in the USA (ACHIEVE): a multicentre, randomised controlled trial. Lancet. 2023;402(10404):786–97.",
+   "no_translate": true
+  },
+  {
+   "id": "s94",
+   "en": "Orji FT, Onyero OE, Agbo CE. The clinical implications of ear canal debris in hearing aid users. Pak J Med Sci. 2014;30(3):483–7.",
+   "vi": "Orji FT, Onyero OE, Agbo CE. The clinical implications of ear canal debris in hearing aid users. Pak J Med Sci. 2014;30(3):483–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s95",
+   "en": "Haggard MP, Hall JW. Forms of binaural summation and the implications of individual variability for binaural hearing aids. Scand Audiol Suppl. 1982;15:47–63.",
+   "vi": "Haggard MP, Hall JW. Forms of binaural summation and the implications of individual variability for binaural hearing aids. Scand Audiol Suppl. 1982;15:47–63.",
+   "no_translate": true
+  },
+  {
+   "id": "s96",
+   "en": "Reynolds G, Stevens S. Binaural summation of loudness. J Acoust Soc Am. 1960;32:1337–44.",
+   "vi": "Reynolds G, Stevens S. Binaural summation of loudness. J Acoust Soc Am. 1960;32:1337–44.",
+   "no_translate": true
+  },
+  {
+   "id": "s97",
+   "en": "Kock W. Binaural localization and masking. J Acoust Soc Am. 1950;22:810–4.",
+   "vi": "Kock W. Binaural localization and masking. J Acoust Soc Am. 1950;22:810–4.",
+   "no_translate": true
+  },
+  {
+   "id": "s98",
+   "en": "Valente M., et al. Guidelines for the audiologic management of adult hearing impairment. American Academy of Audiology Task Force (US). https://www.audiology.org/practice\u0000guideline/guidelines-for-the-audiologic-management-of-adult-hearing-impairment/.",
+   "vi": "Valente M., et al. Guidelines for the audiologic management of adult hearing impairment. American Academy of Audiology Task Force (US). https://www.audiology.org/practice\u0000guideline/guidelines-for-the-audiologic-management-of-adult-hearing-impairment/.",
+   "no_translate": true
+  },
+  {
+   "id": "s99",
+   "en": "Valente M, et al. Guidelines for hearing aid fitting for adults. Am J Aud. 1998;7:5–13.",
+   "vi": "Valente M, et al. Guidelines for hearing aid fitting for adults. Am J Aud. 1998;7:5–13.",
+   "no_translate": true
+  },
+  {
+   "id": "s100",
+   "en": "Gatehouse S. The time course and magnitude of perceptual acclimatization to frequency responses: evidence from monaural fitting of hearing aids. J Acoust Soc Am. 1992;92(3):1258–68.",
+   "vi": "Gatehouse S. The time course and magnitude of perceptual acclimatization to frequency responses: evidence from monaural fitting of hearing aids. J Acoust Soc Am. 1992;92(3):1258–68.",
+   "no_translate": true
+  },
+  {
+   "id": "s101",
+   "en": "Karawani H, Jenkins K, Anderson S. Neural plasticity induced by hearing aid use. Front Aging Neurosci. 2022;14:884917.",
+   "vi": "Karawani H, Jenkins K, Anderson S. Neural plasticity induced by hearing aid use. Front Aging Neurosci. 2022;14:884917.",
+   "no_translate": true
+  },
+  {
+   "id": "s102",
+   "en": "Giroud N, et al. The impact of hearing aids and age-related hearing loss on auditory plasticity across three months – an electrical neuroimaging study. Hear Res. 2017;353:162–75.",
+   "vi": "Giroud N, et al. The impact of hearing aids and age-related hearing loss on auditory plasticity across three months – an electrical neuroimaging study. Hear Res. 2017;353:162–75.",
+   "no_translate": true
+  },
+  {
+   "id": "s103",
+   "en": "Glista D, et al. Evaluation of nonlinear frequency compression: clinical outcomes. Int J Audiol. 2009;48(9):632–44.",
+   "vi": "Glista D, et al. Evaluation of nonlinear frequency compression: clinical outcomes. Int J Audiol. 2009;48(9):632–44.",
+   "no_translate": true
+  },
+  {
+   "id": "s104",
+   "en": "American Academy of Otolaryngology – Head and Neck Surgery. Position Statement. Red flags – Warning of ear disease. Available from: https://www.entnet.org/resource/position-statement-redflags-warning-of-ear-disease/. Revised April 21, 2021. Accessed 26 Jan 2026.",
+   "vi": "American Academy of Otolaryngology – Head and Neck Surgery. Position Statement. Red flags – Warning of ear disease. Available from: https://www.entnet.org/resource/position-statement-redflags-warning-of-ear-disease/. Revised April 21, 2021. Accessed 26 Jan 2026.",
+   "no_translate": true
+  },
+  {
+   "id": "s105",
+   "en": "Livingston G, Huntley J, Liu KY, et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. Lancet. 2024;404(10452):572–628. https://doi.org/10.1016/ S0140-6736(24)01296-0.",
+   "vi": "Livingston G, Huntley J, Liu KY, et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. Lancet. 2024;404(10452):572–628. https://doi.org/10.1016/ S0140-6736(24)01296-0.",
+   "no_translate": true
+  }
+ ],
+ "vocab": [
+  {
+   "id": "hearing-aid",
+   "term": "hearing aid",
+   "pos": "noun phrase",
+   "ipa": "/ˈhɪərɪŋ eɪd/",
+   "meaning_vi": "máy trợ thính",
+   "category": "instrument",
+   "level": 1,
+   "definition_vi": "Thiết bị khuếch đại âm đeo ở tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "Hearing Aid",
+     "vi_surface": "máy trợ thính"
+    },
+    {
+     "sentence_id": "s2",
+     "surface": "hearing aid",
+     "vi_surface": "máy trợ thính"
+    },
+    {
+     "sentence_id": "s13",
+     "surface": "hearing aids",
+     "vi_surface": "máy trợ thính"
+    }
+   ]
+  },
+  {
+   "id": "masking",
+   "term": "masking",
+   "pos": "noun",
+   "ipa": "/ˈmæskɪŋ/",
+   "meaning_vi": "che lấp",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Âm này làm khó nghe âm khác.",
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "Masking",
+     "vi_surface": "che lấp"
+    }
+   ]
+  },
+  {
+   "id": "audiogram",
+   "term": "audiogram",
+   "pos": "noun",
+   "ipa": "/ˈɔːdioʊɡræm/",
+   "meaning_vi": "thính lực đồ",
+   "category": "investigation",
+   "level": 1,
+   "definition_vi": "Biểu đồ ngưỡng nghe theo tần số.",
+   "morphology": [
+    {
+     "part": "audio-",
+     "type": "root",
+     "meaning_vi": "nghe"
+    },
+    {
+     "part": "-gram",
+     "type": "suffix",
+     "meaning_vi": "bản ghi"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s15",
+     "surface": "audiogram",
+     "vi_surface": "thính lực đồ"
+    }
+   ]
+  },
+  {
+   "id": "feedback",
+   "term": "feedback",
+   "pos": "noun",
+   "ipa": "/ˈfiːdbæk/",
+   "meaning_vi": "hú",
+   "category": "symptom",
+   "level": 2,
+   "definition_vi": "Tiếng rít do âm từ loa quay lại micro.",
+   "occurrences": [
+    {
+     "sentence_id": "s16",
+     "surface": "feedback",
+     "vi_surface": "hú"
+    }
+   ]
+  },
+  {
+   "id": "real-ear-measurement",
+   "term": "real ear measurement",
+   "pos": "noun phrase",
+   "ipa": "/rɪəl ɪər ˈmɛʒərmənt/",
+   "meaning_vi": "đo thực tế trên tai",
+   "category": "investigation",
+   "level": 3,
+   "definition_vi": "Đo âm thực tế trong ống tai khi đeo máy để chỉnh máy.",
+   "abbreviation": "REM",
+   "occurrences": [
+    {
+     "sentence_id": "s20",
+     "surface": "Real Ear Measurements"
+    }
+   ]
+  },
+  {
+   "id": "acclimatization",
+   "term": "acclimatization",
+   "pos": "noun",
+   "ipa": "/əˌklaɪmətaɪˈzeɪʃən/",
+   "meaning_vi": "thích nghi",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Quá trình làm quen dần với máy trợ thính.",
+   "occurrences": [
+    {
+     "sentence_id": "s22",
+     "surface": "Acclimatization",
+     "vi_surface": "Thích nghi"
+    },
+    {
+     "sentence_id": "s25",
+     "surface": "Acclimatization",
+     "vi_surface": "thích nghi"
+    },
+    {
+     "sentence_id": "s26",
+     "surface": "acclimatization",
+     "vi_surface": "Thích nghi"
+    }
+   ]
+  },
+  {
+   "id": "assistive-listening-device",
+   "term": "assistive listening device",
+   "pos": "noun phrase",
+   "ipa": "/əˈsɪstɪv ˈlɪsənɪŋ dɪˈvaɪs/",
+   "meaning_vi": "thiết bị hỗ trợ nghe",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Thiết bị đưa âm từ nguồn thẳng vào tai/máy, giảm tiếng ồn.",
+   "abbreviation": "ALD",
+   "occurrences": [
+    {
+     "sentence_id": "s31",
+     "surface": "Assistive Listening Devices",
+     "vi_surface": "thiết bị hỗ trợ nghe"
+    },
+    {
+     "sentence_id": "s35",
+     "surface": "assistive listening devices",
+     "vi_surface": "thiết bị hỗ trợ nghe"
+    },
+    {
+     "sentence_id": "s36",
+     "surface": "assistive listening devices",
+     "vi_surface": "thiết bị hỗ trợ nghe"
+    }
+   ]
+  }
+ ]
+}

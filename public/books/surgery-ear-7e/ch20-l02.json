@@ -1,0 +1,1091 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch20",
+ "lesson_id": "ch20-l02",
+ "title_en": "Deciding Which Ear to Implant",
+ "title_vi": "Chọn tai để cấy ghép",
+ "specialty": "ent",
+ "source": {
+  "pages": "293-294"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "293"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s5",
+    "s6"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s7",
+    "s8",
+    "s9",
+    "s10"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s16"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s25"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s31",
+    "s32",
+    "s33"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s34"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s35",
+    "s36",
+    "s37",
+    "s38"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "page_marker",
+   "page": "294"
+  },
+  {
+   "id": "b15",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s45",
+    "s46",
+    "s47"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Deciding Which Ear to Implant",
+   "vi": "Chọn tai để cấy ghép"
+  },
+  {
+   "id": "s2",
+   "en": "For patients undergoing candidacy evaluation for their first CI, several conditions enable decision-making regarding the ear to undergo surgery.",
+   "vi": "Với bệnh nhân đang được đánh giá chỉ định cấy ốc tai điện tử lần đầu, có một số điều kiện giúp quyết định nên mổ tai nào."
+  },
+  {
+   "id": "s3",
+   "en": "These criteria broadly consist of audiologic criteria and anatomic factors, although other considerations may prove valuable as well.",
+   "vi": "Các tiêu chí này chủ yếu gồm tiêu chuẩn thính học và yếu tố giải phẫu, tuy những cân nhắc khác cũng có thể có giá trị."
+  },
+  {
+   "id": "s4",
+   "en": "The potential impact of patient-related factors such as handedness, subjective hearing, and personal preference should not be ignored.",
+   "vi": "Không nên bỏ qua tác động tiềm tàng của các yếu tố thuộc về người bệnh như tay thuận, cảm nhận chủ quan về sức nghe và sở thích cá nhân."
+  },
+  {
+   "id": "s5",
+   "en": "From an audiologic perspective the degree of hearing loss, objective speech recognition scores, ability to utilize a hearing aid, and the duration of deafness for each ear should all be considered.",
+   "vi": "Về thính học, cần xem xét mức độ nghe kém, điểm nhận biết lời nói khách quan, khả năng dùng máy trợ thính và thời gian điếc của từng tai."
+  },
+  {
+   "id": "s6",
+   "en": "The etiology of hearing loss and any history of vestibular dysfunction should be evaluated as well.",
+   "vi": "Cũng cần đánh giá nguyên nhân nghe kém và tiền sử rối loạn chức năng tiền đình."
+  },
+  {
+   "id": "s7",
+   "en": "From an anatomic perspective, investigation into the status of the cochlea and the mastoid are paramount and may affect which side undergoes implantation.",
+   "vi": "Về giải phẫu, việc khảo sát tình trạng ốc tai và xương chũm là tối quan trọng và có thể ảnh hưởng tới việc chọn bên cấy."
+  },
+  {
+   "id": "s8",
+   "en": "While congenital malformations of the cochlea are more common in the pediatric population, acquired etiologies for cochlear duct fibrosis or labyrinthitis ossificans in the adult population may include a history of temporal bone/otic capsule trauma, meningitis, otosclerosis, or labyrinthitis.",
+   "vi": "Trong khi dị dạng ốc tai bẩm sinh hay gặp ở trẻ em, các nguyên nhân mắc phải gây xơ hóa ống ốc tai hoặc cốt hóa mê nhĩ ở người lớn có thể gồm tiền sử chấn thương xương thái dương/bao mê nhĩ, viêm màng não, xốp xơ tai hoặc viêm mê nhĩ."
+  },
+  {
+   "id": "s9",
+   "en": "The most common approach to cochlear implantation involves a mastoidectomy and facial recess drill-out; adequate pneumatization and accessibility of these regions are requisite.",
+   "vi": "Đường vào hay dùng nhất trong cấy ốc tai điện tử là khoét chũm kèm khoan mở ngách mặt; do đó cần có đủ thông bào và khả năng tiếp cận những vùng này."
+  },
+  {
+   "id": "s10",
+   "en": "A history of prior neurotologic surgery, chronic/active ear disease, or the presence of a canal-wall-down mastoid cavity may also influence laterality of device placement or necessitate a staged approach to implant placement.",
+   "vi": "Tiền sử mổ thần kinh tai, bệnh tai mạn tính/đang tiến triển, hoặc có sẵn hốc mổ chũm hạ thành ống tai cũng có thể ảnh hưởng tới việc chọn bên hoặc buộc phải chia nhiều thì."
+  },
+  {
+   "id": "s11",
+   "en": "With all other factors being equal, we recommend implantation of the poorer-hearing ear.",
+   "vi": "Khi mọi yếu tố khác là như nhau, chúng tôi khuyến cáo cấy ở tai nghe kém hơn."
+  },
+  {
+   "id": "s12",
+   "en": "This aligns with the otologic principle of preventing damage to the hearing and balance organ with better residual function.",
+   "vi": "Điều này phù hợp với nguyên tắc tai học là tránh gây tổn thương cho cơ quan thính giác và thăng bằng còn chức năng tốt hơn."
+  },
+  {
+   "id": "s13",
+   "en": "Several decades of studies demonstrate that speech recognition outcomes are no different based on implantation of the better or worse ear [35–37].",
+   "vi": "Nhiều thập kỷ nghiên cứu cho thấy kết quả nhận biết lời nói không khác nhau dù cấy ở tai tốt hơn hay tai kém hơn [ 35 – 37 ]."
+  },
+  {
+   "id": "s14",
+   "en": "Even for patients with different durations of hearing deprivation between ears, outcomes are more reflective of the overall health of the central auditory pathways than the individual ears [38–40].",
+   "vi": "Ngay cả với bệnh nhân có thời gian thiếu hụt thính giác khác nhau giữa hai tai, kết quả vẫn phản ánh sức khỏe chung của các đường dẫn truyền thính giác trung ương hơn là của từng tai [ 38 – 40 ]."
+  },
+  {
+   "id": "s15",
+   "en": "Furthermore, implantation of the poorer ear allows for bimodal stimulation (cochlear implant in one ear with hearing aid in the contralateral ear) with improvements in sound localization, speech recognition, and patient-reported outcomes measures [17, 41, 42].",
+   "vi": "Hơn nữa, cấy ở tai kém hơn cho phép kích thích hai phương thức (ốc tai điện tử ở một tai và máy trợ thính ở tai đối bên), giúp cải thiện định vị âm thanh, nhận biết lời nói và các thang đo do người bệnh tự báo cáo [ 17 , 41 , 42 ]."
+  },
+  {
+   "id": "s16",
+   "en": "Immunization",
+   "vi": "Tiêm chủng"
+  },
+  {
+   "id": "s17",
+   "en": "Patients with cochlear implants are thought to have an increased risk for some types of bacterial meningitis.",
+   "vi": "Người mang ốc tai điện tử được cho là có nguy cơ cao hơn với một số loại viêm màng não do vi khuẩn."
+  },
+  {
+   "id": "s18",
+   "en": "This evidence is based primarily on a 2002 study of pediatric CI recipients experiencing episodes of postimplantation bacterial meningitis.",
+   "vi": "Bằng chứng này chủ yếu dựa trên một nghiên cứu năm 2002 ở trẻ em được cấy ốc tai điện tử có các đợt viêm màng não do vi khuẩn sau cấy."
+  },
+  {
+   "id": "s19",
+   "en": "In this analysis, risk factors included the use of a silastic intracochlear surgical positioner, inner ear malformations, cerebrospinal fluid leak or gusher, prior episodes of meningitis, presence of ventriculoperitoneal shunt, or recurrent/acute otitis media.",
+   "vi": "Trong phân tích đó, các yếu tố nguy cơ gồm dùng bộ định vị silastic trong ốc tai, dị dạng tai trong, rò hoặc phụt dịch não tủy, tiền sử viêm màng não, có dẫn lưu não thất – ổ bụng, hoặc viêm tai giữa cấp/tái diễn."
+  },
+  {
+   "id": "s20",
+   "en": "Nonetheless, the US Centers for Disease Control and Prevention (CDC) issues a clear recommendation for all cochlear implant recipients to undergo vaccination.",
+   "vi": "Dù vậy, Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh Hoa Kỳ (CDC) vẫn đưa ra khuyến cáo rõ ràng rằng mọi người được cấy ốc tai điện tử đều phải tiêm chủng."
+  },
+  {
+   "id": "s21",
+   "en": "These guidelines include recently approved pneumococcal conjugate vaccines (PCV15, PCV20, and PCV21) as well as a 23-valent pneumococcal polysaccharide vaccine (PPSV23).",
+   "vi": "Hướng dẫn này gồm các vắc-xin phế cầu cộng hợp mới được chấp thuận (PCV15, PCV20 và PCV21) cũng như vắc-xin phế cầu polysaccharid 23 giá (PPSV23)."
+  },
+  {
+   "id": "s22",
+   "en": "Adults undergoing CI placement, if they have not previously received pneumococcal vaccines, should receive PCV15, PCV20, or PCV21.",
+   "vi": "Người lớn được cấy ốc tai điện tử, nếu chưa từng tiêm vắc-xin phế cầu, cần được tiêm PCV15, PCV20 hoặc PCV21."
+  },
+  {
+   "id": "s23",
+   "en": "If PCV15 is used, it should be followed with 1 dose of PPSV23 at least 8 weeks later [43].",
+   "vi": "Nếu dùng PCV15 thì cần tiêm tiếp 1 liều PPSV23 sau ít nhất 8 tuần [ 43 ]."
+  },
+  {
+   "id": "s24",
+   "en": "The patient’s chosen vaccination regimen should be completed at least 2 weeks prior to surgery, if possible.",
+   "vi": "Phác đồ tiêm chủng đã chọn nên hoàn tất ít nhất 2 tuần trước mổ nếu có thể."
+  },
+  {
+   "id": "s25",
+   "en": "Device/Electrode Selection",
+   "vi": "Chọn thiết bị và điện cực"
+  },
+  {
+   "id": "s26",
+   "en": "Broadly, CI electrode arrays are divided into two main designs: straight, lateral wall (LW), and pre-curved, perimodiolar (PM) types.",
+   "vi": "Nói chung, dải điện cực của ốc tai điện tử chia thành hai thiết kế chính: loại thẳng, áp thành ngoài (lateral wall – LW) và loại cong sẵn, áp trụ ốc (perimodiolar – PM)."
+  },
+  {
+   "id": "s27",
+   "en": "LW electrodes are designed to skirt the outer wall of the cochlea within the scala tympani.",
+   "vi": "Điện cực LW được thiết kế để chạy men theo thành ngoài của ốc tai trong thang nhĩ."
+  },
+  {
+   "id": "s28",
+   "en": "PM electrodes are intended to be placed more medially within the scala tympani abutting the cochlear modiolus and spiral ganglion cells, theoretically providing improved frequency resolution and decreased power consumption due to the proximity of stimulation.",
+   "vi": "Điện cực PM được thiết kế để nằm vào phía trong hơn trong thang nhĩ, áp sát trụ ốc và các tế bào hạch xoắn, về lý thuyết cho độ phân giải tần số tốt hơn và tiêu thụ điện năng ít hơn nhờ vị trí kích thích gần hơn."
+  },
+  {
+   "id": "s29",
+   "en": "However, PM electrodes are at higher risk of scalar translocation and tip fold-over events which may negatively impact speech recognition performance and the degree of residual hearing in hearing preservation CI surgery [44–46].",
+   "vi": "Tuy nhiên, điện cực PM có nguy cơ cao hơn bị chuyển thang và bị gập đầu, những sự cố có thể ảnh hưởng xấu tới khả năng nhận biết lời nói và mức sức nghe còn lại trong phẫu thuật bảo tồn sức nghe [ 44 – 46 ]."
+  },
+  {
+   "id": "s30",
+   "en": "Interestingly, a PM electrode array with external introducer sheath, rather than traditional stylet, resulted in just a single scalar translocation event for 24 patients undergoing CI with this device [47].",
+   "vi": "Điều thú vị là một loại dải điện cực PM dùng ống dẫn ngoài thay cho que dẫn truyền thống chỉ gây một trường hợp chuyển thang duy nhất trong 24 bệnh nhân được cấy thiết bị này [ 47 ]."
+  },
+  {
+   "id": "s31",
+   "en": "With LW arrays, longer electrodes portend greater angular insertion depths and are associated with better speech recognition performance [48–53].",
+   "vi": "Với dải điện cực LW, điện cực dài hơn cho độ sâu đưa vào theo góc lớn hơn và đi kèm khả năng nhận biết lời nói tốt hơn [ 48 – 53 ]."
+  },
+  {
+   "id": "s32",
+   "en": "This relationship is theorized to arise from (1) broader cochlear “coverage” with improved acoustic and electrical pitch-matching between the tonotopic map of the cochlea and the stimulating bands of the electrode array and (2) improved spectral resolution given the greater distance between the stimulating bands of the electrode array [49, 50].",
+   "vi": "Mối liên hệ này được cho là xuất phát từ (1) độ \"phủ\" ốc tai rộng hơn, giúp khớp cao độ âm học và điện học tốt hơn giữa bản đồ trương lực âm của ốc tai và các vòng kích thích của dải điện cực, và (2) độ phân giải phổ tốt hơn nhờ khoảng cách giữa các vòng kích thích lớn hơn [ 49 , 50 ]."
+  },
+  {
+   "id": "s33",
+   "en": "Moving forward, patient-specific measurements of cochlear duct length may inform clinician decision-making regarding specific electrode length and type.",
+   "vi": "Trong thời gian tới, việc đo chiều dài ống ốc tai riêng cho từng người bệnh có thể giúp thầy thuốc quyết định chiều dài và loại điện cực phù hợp."
+  },
+  {
+   "id": "s34",
+   "en": "Hearing Preservation",
+   "vi": "Bảo tồn sức nghe"
+  },
+  {
+   "id": "s35",
+   "en": "With the continued expansion of CI criteria, an increasing percentage of patients present with some degree of usable residual low-frequency hearing.",
+   "vi": "Khi tiêu chuẩn cấy ốc tai điện tử tiếp tục mở rộng, ngày càng có nhiều bệnh nhân còn một mức sức nghe hữu dụng ở tần số thấp."
+  },
+  {
+   "id": "s36",
+   "en": "Preservation of this lowfrequency hearing allows for combined electro-acoustic stimulation (EAS), which yields improved speech understanding, performance in complex listening environments, and binaural timing cues [54–57].",
+   "vi": "Việc bảo tồn sức nghe tần số thấp này cho phép kích thích phối hợp điện – âm (electro-acoustic stimulation – EAS), giúp cải thiện khả năng nghe hiểu lời nói, hiệu quả trong môi trường nghe phức tạp và các tín hiệu thời gian khi nghe hai tai [ 54 – 57 ]."
+  },
+  {
+   "id": "s37",
+   "en": "Advances in electrode design and atraumatic surgical technique have greatly improved hearing preservation rates [57, 58].",
+   "vi": "Những tiến bộ về thiết kế điện cực và kỹ thuật mổ ít sang chấn đã cải thiện đáng kể tỷ lệ bảo tồn sức nghe [ 57 , 58 ]."
+  },
+  {
+   "id": "s38",
+   "en": "It is our opinion that a “soft” surgical technique to minimize trauma to the cochlear structures during electrode placement should apply to all patients, regardless of preoperative hearing status.",
+   "vi": "Theo ý kiến của chúng tôi, kỹ thuật mổ \"mềm\" nhằm giảm thiểu sang chấn cho các cấu trúc ốc tai khi đặt điện cực nên được áp dụng cho mọi bệnh nhân, bất kể sức nghe trước mổ ra sao."
+  },
+  {
+   "id": "s39",
+   "en": "In general, the best hearing preservation results are attained for electrodes placed entirely within the scala tympani; LW electrodes placed through a round window (RW) or extended round window (ERW) approach appear to maximize the likelihood of such positioning [59].",
+   "vi": "Nói chung, kết quả bảo tồn sức nghe tốt nhất đạt được khi điện cực nằm hoàn toàn trong thang nhĩ; điện cực LW đặt qua đường cửa sổ tròn (round window – RW) hoặc cửa sổ tròn mở rộng (extended round window – ERW) có vẻ cho khả năng đạt vị trí này cao nhất [ 59 ]."
+  },
+  {
+   "id": "s40",
+   "en": "At our center, we emphasize a low drill speed while removing the bony niche to expose the RW.",
+   "vi": "Tại trung tâm của chúng tôi, chúng tôi nhấn mạnh việc khoan tốc độ thấp khi lấy bỏ hố xương để bộc lộ cửa sổ tròn."
+  },
+  {
+   "id": "s41",
+   "en": "At that point, we employ a large, atraumatic opening of the RW membrane to allow ample egress of perilymph as the electrode is inserted slowly and smoothly into the cochlea.",
+   "vi": "Sau đó, chúng tôi mở rộng màng cửa sổ tròn một cách ít sang chấn để ngoại dịch thoát ra thoải mái trong lúc đưa điện cực vào ốc tai chậm và êm."
+  },
+  {
+   "id": "s42",
+   "en": "Introduction with excessive force or against resistance is avoided.",
+   "vi": "Tránh đưa điện cực vào với lực quá mạnh hoặc khi gặp lực cản."
+  },
+  {
+   "id": "s43",
+   "en": "Care is taken to not suction the perilymph within the cochlea, and blood or bone dust is not permitted to enter the open labyrinth.",
+   "vi": "Cần chú ý không hút ngoại dịch trong ốc tai, và không để máu hay bụi xương lọt vào mê nhĩ đang mở."
+  },
+  {
+   "id": "s44",
+   "en": "In addition to soft surgical technique, other methods such as perioperative steroids [60–62], topical middle ear steroids [63], topical hyaluronic acid [64], and robotic insertion techniques [65, 66] have all been proposed to improve hearing preservation rates.",
+   "vi": "Ngoài kỹ thuật mổ mềm, nhiều biện pháp khác như corticoid quanh cuộc mổ [ 60 – 62 ], corticoid tại chỗ ở tai giữa [ 63 ], acid hyaluronic tại chỗ [ 64 ] và kỹ thuật đưa điện cực bằng robot [ 65 , 66 ] đều đã được đề xuất để cải thiện tỷ lệ bảo tồn sức nghe."
+  },
+  {
+   "id": "s45",
+   "en": "While opinions vary across centers, it is the authors’ preference to utilize a full-length rather than a shortened/hybrid electrode array for patients with residual low-frequency thresholds.",
+   "vi": "Tuy quan điểm khác nhau giữa các trung tâm, các tác giả ưa dùng dải điện cực dài đầy đủ thay vì loại ngắn/lai cho bệnh nhân còn ngưỡng nghe ở tần số thấp."
+  },
+  {
+   "id": "s46",
+   "en": "With an appropriately selected full-length array and meticulous soft surgical technique, these patients demonstrate excellent hearing preservation rates [67, 68].",
+   "vi": "Với dải điện cực dài được lựa chọn phù hợp và kỹ thuật mổ mềm tỉ mỉ, những bệnh nhân này có tỷ lệ bảo tồn sức nghe rất tốt [ 67 , 68 ]."
+  },
+  {
+   "id": "s47",
+   "en": "Furthermore, the apical electrical stimulation available from longer electrode arrays may prevent revision surgery for patients undergoing low-frequency threshold shifts immediately after surgery or further progression of their hearing loss years down the road.",
+   "vi": "Hơn nữa, khả năng kích thích điện ở vùng đỉnh mà dải điện cực dài mang lại có thể giúp tránh phải mổ lại cho những bệnh nhân bị dịch chuyển ngưỡng tần số thấp ngay sau mổ hoặc nghe kém tiến triển thêm sau nhiều năm."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "hearing-aid",
+   "term": "hearing aid",
+   "pos": "noun phrase",
+   "ipa": "/ˈhɪərɪŋ eɪd/",
+   "meaning_vi": "máy trợ thính",
+   "category": "instrument",
+   "level": 1,
+   "definition_vi": "Thiết bị khuếch đại âm đeo ở tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "hearing aid",
+     "vi_surface": "máy trợ thính"
+    },
+    {
+     "sentence_id": "s15",
+     "surface": "hearing aid",
+     "vi_surface": "máy trợ thính"
+    }
+   ]
+  },
+  {
+   "id": "deafness",
+   "term": "deafness",
+   "pos": "noun",
+   "ipa": "/ˈdɛfnəs/",
+   "meaning_vi": "điếc",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "deafness",
+     "vi_surface": "điếc"
+    }
+   ]
+  },
+  {
+   "id": "cochlea",
+   "term": "cochlea",
+   "pos": "noun",
+   "ipa": "/ˈkoʊkliə/",
+   "meaning_vi": "ốc tai",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần tai trong hình xoắn ốc, chứa cơ quan thính giác.",
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    },
+    {
+     "sentence_id": "s8",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    },
+    {
+     "sentence_id": "s27",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "mastoid",
+   "term": "mastoid",
+   "pos": "noun",
+   "ipa": "/ˈmæstɔɪd/",
+   "meaning_vi": "xương chũm",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần xương thái dương sau tai, chứa các tế bào khí.",
+   "morphology": [
+    {
+     "part": "mast-",
+     "type": "root",
+     "meaning_vi": "vú"
+    },
+    {
+     "part": "-oid",
+     "type": "suffix",
+     "meaning_vi": "giống như"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "mastoid",
+     "vi_surface": "xương chũm"
+    },
+    {
+     "sentence_id": "s10",
+     "surface": "mastoid",
+     "vi_surface": "chũm"
+    }
+   ]
+  },
+  {
+   "id": "meningitis",
+   "term": "meningitis",
+   "pos": "noun",
+   "ipa": "/ˌmɛnɪnˈdʒaɪtɪs/",
+   "meaning_vi": "viêm màng não",
+   "category": "disease",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "mening-",
+     "type": "root",
+     "meaning_vi": "màng não"
+    },
+    {
+     "part": "-itis",
+     "type": "suffix",
+     "meaning_vi": "viêm"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "meningitis",
+     "vi_surface": "viêm màng não"
+    },
+    {
+     "sentence_id": "s17",
+     "surface": "meningitis",
+     "vi_surface": "viêm màng não"
+    },
+    {
+     "sentence_id": "s18",
+     "surface": "meningitis",
+     "vi_surface": "viêm màng não"
+    }
+   ]
+  },
+  {
+   "id": "malformation",
+   "term": "malformation",
+   "pos": "noun",
+   "ipa": "/ˌmælfɔːrˈmeɪʃən/",
+   "meaning_vi": "dị dạng",
+   "category": "disease",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "mal-",
+     "type": "prefix",
+     "meaning_vi": "xấu, sai"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "malformations",
+     "vi_surface": "dị dạng"
+    },
+    {
+     "sentence_id": "s19",
+     "surface": "malformations",
+     "vi_surface": "dị dạng"
+    }
+   ]
+  },
+  {
+   "id": "temporal-bone",
+   "term": "temporal bone",
+   "pos": "noun phrase",
+   "ipa": "/ˈtɛmpərəl boʊn/",
+   "meaning_vi": "xương thái dương",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Xương ở hai bên nền sọ, chứa tai giữa và tai trong.",
+   "morphology": [
+    {
+     "part": "tempor-",
+     "type": "root",
+     "meaning_vi": "thái dương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    }
+   ]
+  },
+  {
+   "id": "congenital",
+   "term": "congenital",
+   "pos": "adjective",
+   "ipa": "/kənˈdʒɛnɪtəl/",
+   "meaning_vi": "bẩm sinh",
+   "category": "academic",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "con-",
+     "type": "prefix",
+     "meaning_vi": "cùng"
+    },
+    {
+     "part": "genit-",
+     "type": "root",
+     "meaning_vi": "sinh ra"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "congenital",
+     "vi_surface": "bẩm sinh"
+    }
+   ]
+  },
+  {
+   "id": "otosclerosis",
+   "term": "otosclerosis",
+   "pos": "noun",
+   "ipa": "/ˌoʊtoʊskləˈroʊsɪs/",
+   "meaning_vi": "xốp xơ tai",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Bệnh loạn sản xương bao tai, thường gây cố định xương bàn đạp.",
+   "morphology": [
+    {
+     "part": "ot(o)-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "scler-",
+     "type": "root",
+     "meaning_vi": "cứng"
+    },
+    {
+     "part": "-osis",
+     "type": "suffix",
+     "meaning_vi": "tình trạng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "otosclerosis",
+     "vi_surface": "xốp xơ tai"
+    }
+   ]
+  },
+  {
+   "id": "otic-capsule",
+   "term": "otic capsule",
+   "pos": "noun phrase",
+   "ipa": "/ˈoʊtɪk ˈkæpsəl/",
+   "meaning_vi": "bao tai",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "ot-",
+     "type": "root",
+     "meaning_vi": "tai"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "otic capsule"
+    }
+   ]
+  },
+  {
+   "id": "labyrinthitis-ossificans",
+   "term": "labyrinthitis ossificans",
+   "pos": "noun phrase",
+   "ipa": "/ˌlæbərɪnˈθaɪtɪs ɒˈsɪfɪkænz/",
+   "meaning_vi": "cốt hóa mê nhĩ",
+   "category": "disease",
+   "level": 3,
+   "definition_vi": "Xương mới lấp lòng ốc tai sau viêm, hay gặp sau viêm màng não.",
+   "morphology": [
+    {
+     "part": "-itis",
+     "type": "suffix",
+     "meaning_vi": "viêm"
+    },
+    {
+     "part": "ossi-",
+     "type": "root",
+     "meaning_vi": "xương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "labyrinthitis ossificans",
+     "vi_surface": "cốt hóa mê nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "mastoidectomy",
+   "term": "mastoidectomy",
+   "pos": "noun",
+   "ipa": "/ˌmæstɔɪˈdɛktəmi/",
+   "meaning_vi": "khoét chũm",
+   "category": "procedure",
+   "level": 2,
+   "definition_vi": "Phẫu thuật khoan mở các tế bào khí xương chũm.",
+   "morphology": [
+    {
+     "part": "mastoid",
+     "type": "root",
+     "meaning_vi": "xương chũm"
+    },
+    {
+     "part": "-ectomy",
+     "type": "suffix",
+     "meaning_vi": "cắt bỏ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "mastoidectomy",
+     "vi_surface": "khoét chũm"
+    }
+   ]
+  },
+  {
+   "id": "facial-recess",
+   "term": "facial recess",
+   "pos": "noun phrase",
+   "ipa": "/ˈfeɪʃəl ˈriːsɛs/",
+   "meaning_vi": "ngách mặt",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Khoang giữa dây VII đoạn chũm và thừng nhĩ, đường vào hòm nhĩ từ chũm.",
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "facial recess",
+     "vi_surface": "ngách mặt"
+    }
+   ]
+  },
+  {
+   "id": "pneumatization",
+   "term": "pneumatization",
+   "pos": "noun",
+   "ipa": "/ˌnuːmətəˈzeɪʃən/",
+   "meaning_vi": "thông bào hóa",
+   "category": "physiology",
+   "level": 3,
+   "morphology": [
+    {
+     "part": "pneumat-",
+     "type": "root",
+     "meaning_vi": "khí"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "pneumatization",
+     "vi_surface": "thông bào"
+    }
+   ]
+  },
+  {
+   "id": "cochlear-implant",
+   "term": "cochlear implant",
+   "pos": "noun phrase",
+   "ipa": "/ˈkoʊkliər ˈɪmplænt/",
+   "meaning_vi": "ốc tai điện tử",
+   "category": "instrument",
+   "level": 1,
+   "abbreviation": "CI",
+   "occurrences": [
+    {
+     "sentence_id": "s15",
+     "surface": "cochlear implant",
+     "vi_surface": "ốc tai điện tử"
+    },
+    {
+     "sentence_id": "s17",
+     "surface": "cochlear implants",
+     "vi_surface": "ốc tai điện tử"
+    },
+    {
+     "sentence_id": "s20",
+     "surface": "cochlear implant",
+     "vi_surface": "ốc tai điện tử"
+    }
+   ]
+  },
+  {
+   "id": "sound-localization",
+   "term": "sound localization",
+   "pos": "noun phrase",
+   "ipa": "/saʊnd ˌloʊkəlaɪˈzeɪʃən/",
+   "meaning_vi": "định vị âm",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Khả năng xác định hướng nguồn âm.",
+   "occurrences": [
+    {
+     "sentence_id": "s15",
+     "surface": "sound localization",
+     "vi_surface": "định vị âm"
+    }
+   ]
+  },
+  {
+   "id": "gusher",
+   "term": "gusher",
+   "pos": "noun",
+   "ipa": "/ˈɡʌʃər/",
+   "meaning_vi": "phụt dịch não tủy",
+   "category": "sign",
+   "level": 3,
+   "definition_vi": "Dịch não tủy trào mạnh khi mở tai trong dị dạng.",
+   "occurrences": [
+    {
+     "sentence_id": "s19",
+     "surface": "gusher",
+     "vi_surface": "phụt dịch não tủy"
+    }
+   ]
+  },
+  {
+   "id": "electrode",
+   "term": "electrode",
+   "pos": "noun",
+   "ipa": "/ɪˈlɛktroʊd/",
+   "meaning_vi": "điện cực",
+   "category": "instrument",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s25",
+     "surface": "Electrode",
+     "vi_surface": "điện cực"
+    },
+    {
+     "sentence_id": "s27",
+     "surface": "electrodes",
+     "vi_surface": "Điện cực"
+    },
+    {
+     "sentence_id": "s28",
+     "surface": "electrodes",
+     "vi_surface": "Điện cực"
+    }
+   ]
+  },
+  {
+   "id": "electrode-array",
+   "term": "electrode array",
+   "pos": "noun phrase",
+   "ipa": "/ɪˈlɛktroʊd əˈreɪ/",
+   "meaning_vi": "dải điện cực",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Dãy điện cực luồn vào ốc tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s26",
+     "surface": "electrode arrays",
+     "vi_surface": "dải điện cực"
+    },
+    {
+     "sentence_id": "s30",
+     "surface": "electrode array",
+     "vi_surface": "dải điện cực"
+    },
+    {
+     "sentence_id": "s32",
+     "surface": "electrode array",
+     "vi_surface": "dải điện cực"
+    }
+   ]
+  },
+  {
+   "id": "perimodiolar",
+   "term": "perimodiolar",
+   "pos": "adjective",
+   "ipa": "/ˌpɛrimoʊˈdaɪələr/",
+   "meaning_vi": "áp trụ ốc",
+   "category": "instrument",
+   "level": 3,
+   "definition_vi": "Điện cực ôm sát trụ ốc.",
+   "morphology": [
+    {
+     "part": "peri-",
+     "type": "prefix",
+     "meaning_vi": "quanh"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s26",
+     "surface": "perimodiolar",
+     "vi_surface": "áp trụ ốc"
+    }
+   ]
+  },
+  {
+   "id": "scala-tympani",
+   "term": "scala tympani",
+   "pos": "noun phrase",
+   "ipa": "/ˈskeɪlə ˈtɪmpənaɪ/",
+   "meaning_vi": "thang nhĩ",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Ngăn dưới của ốc tai, chứa ngoại dịch, kết thúc ở cửa sổ tròn.",
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "scala tympani",
+     "vi_surface": "thang nhĩ"
+    },
+    {
+     "sentence_id": "s28",
+     "surface": "scala tympani",
+     "vi_surface": "thang nhĩ"
+    },
+    {
+     "sentence_id": "s39",
+     "surface": "scala tympani",
+     "vi_surface": "thang nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "modiolus",
+   "term": "modiolus",
+   "pos": "noun",
+   "ipa": "/moʊˈdaɪələs/",
+   "meaning_vi": "trụ ốc",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Trục xương xốp trung tâm của ốc tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "modiolus",
+     "vi_surface": "trụ ốc"
+    }
+   ]
+  },
+  {
+   "id": "hearing-preservation",
+   "term": "hearing preservation",
+   "pos": "noun phrase",
+   "ipa": "/ˈhɪərɪŋ ˌprɛzərˈveɪʃən/",
+   "meaning_vi": "bảo tồn sức nghe",
+   "category": "procedure",
+   "level": 2,
+   "definition_vi": "Giữ lại sức nghe còn lại khi cấy ốc tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s29",
+     "surface": "hearing preservation",
+     "vi_surface": "bảo tồn sức nghe"
+    },
+    {
+     "sentence_id": "s34",
+     "surface": "Hearing Preservation",
+     "vi_surface": "Bảo tồn sức nghe"
+    },
+    {
+     "sentence_id": "s37",
+     "surface": "hearing preservation",
+     "vi_surface": "bảo tồn sức nghe"
+    }
+   ]
+  },
+  {
+   "id": "tip-fold-over",
+   "term": "tip fold-over",
+   "pos": "noun phrase",
+   "ipa": "/tɪp ˈfoʊldoʊvər/",
+   "meaning_vi": "gập đầu (điện cực)",
+   "category": "disease",
+   "level": 3,
+   "definition_vi": "Đầu điện cực bị gập ngược trong ốc tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s29",
+     "surface": "tip fold-over"
+    }
+   ]
+  },
+  {
+   "id": "tonotopic",
+   "term": "tonotopic",
+   "pos": "adjective",
+   "ipa": "/ˌtoʊnəˈtɒpɪk/",
+   "meaning_vi": "tổ chức theo tần số",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Mỗi vị trí đáp ứng một tần số riêng.",
+   "morphology": [
+    {
+     "part": "tono-",
+     "type": "root",
+     "meaning_vi": "âm"
+    },
+    {
+     "part": "top-",
+     "type": "root",
+     "meaning_vi": "vị trí"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s32",
+     "surface": "tonotopic"
+    }
+   ]
+  },
+  {
+   "id": "electro-acoustic-stimulation",
+   "term": "electro-acoustic stimulation",
+   "pos": "noun phrase",
+   "ipa": "/ɪˌlɛktroʊəˈkuːstɪk ˌstɪmjʊˈleɪʃən/",
+   "meaning_vi": "kích thích điện – âm",
+   "category": "procedure",
+   "level": 3,
+   "definition_vi": "Kết hợp ốc tai điện tử với khuếch đại âm cho tần số thấp còn nghe.",
+   "abbreviation": "EAS",
+   "occurrences": [
+    {
+     "sentence_id": "s36",
+     "surface": "electro-acoustic stimulation"
+    }
+   ]
+  },
+  {
+   "id": "perilymph",
+   "term": "perilymph",
+   "pos": "noun",
+   "ipa": "/ˈpɛrɪlɪmf/",
+   "meaning_vi": "ngoại dịch",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Dịch giàu natri bao quanh mê nhĩ màng.",
+   "morphology": [
+    {
+     "part": "peri-",
+     "type": "prefix",
+     "meaning_vi": "quanh"
+    },
+    {
+     "part": "lymph",
+     "type": "root",
+     "meaning_vi": "dịch"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s41",
+     "surface": "perilymph",
+     "vi_surface": "ngoại dịch"
+    },
+    {
+     "sentence_id": "s43",
+     "surface": "perilymph",
+     "vi_surface": "ngoại dịch"
+    }
+   ]
+  },
+  {
+   "id": "labyrinth",
+   "term": "labyrinth",
+   "pos": "noun",
+   "ipa": "/ˈlæbərɪnθ/",
+   "meaning_vi": "mê nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Tai trong, gồm ốc tai và hệ tiền đình.",
+   "occurrences": [
+    {
+     "sentence_id": "s43",
+     "surface": "labyrinth",
+     "vi_surface": "mê nhĩ"
+    }
+   ]
+  }
+ ]
+}

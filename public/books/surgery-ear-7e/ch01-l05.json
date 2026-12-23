@@ -2234,6 +2234,57 @@
    ]
   },
   {
+   "id": "hearing-aid",
+   "term": "hearing aid",
+   "pos": "noun phrase",
+   "ipa": "/ˈhɪərɪŋ eɪd/",
+   "meaning_vi": "máy trợ thính",
+   "category": "instrument",
+   "level": 1,
+   "definition_vi": "Thiết bị khuếch đại âm đeo ở tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s20",
+     "surface": "hearing aid",
+     "vi_surface": "máy trợ thính"
+    }
+   ]
+  },
+  {
+   "id": "bone-conduction",
+   "term": "bone conduction",
+   "pos": "noun phrase",
+   "ipa": "/boʊn kənˈdʌkʃən/",
+   "meaning_vi": "dẫn truyền xương",
+   "category": "physiology",
+   "level": 1,
+   "definition_vi": "Âm truyền qua xương sọ thẳng vào ốc tai.",
+   "abbreviation": "BC",
+   "occurrences": [
+    {
+     "sentence_id": "s21",
+     "surface": "bone conduction",
+     "vi_surface": "dẫn truyền xương"
+    }
+   ]
+  },
+  {
+   "id": "fully-implantable",
+   "term": "fully implantable",
+   "pos": "adjective",
+   "ipa": "/ˈfʊli ɪmˈplæntəbəl/",
+   "meaning_vi": "cấy toàn phần",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Toàn bộ thiết bị nằm dưới da, không có phần ngoài.",
+   "occurrences": [
+    {
+     "sentence_id": "s21",
+     "surface": "fully implantable"
+    }
+   ]
+  },
+  {
    "id": "endoscope",
    "term": "endoscope",
    "pos": "noun",

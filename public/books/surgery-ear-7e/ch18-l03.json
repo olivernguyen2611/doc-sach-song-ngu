@@ -1,0 +1,755 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch18",
+ "lesson_id": "ch18-l03",
+ "title_en": "Implant Design: Microstructure and Macrostructure",
+ "title_vi": "Thiết kế thiết bị cấy: cấu trúc vi thể và đại thể",
+ "specialty": "ent",
+ "source": {
+  "pages": "262-264"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "262"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "page_marker",
+   "page": "263"
+  },
+  {
+   "id": "b5",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s10"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s18"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s19",
+    "s20",
+    "s21"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s42"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s43",
+    "s44",
+    "s45",
+    "s46"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "page_marker",
+   "page": "264"
+  },
+  {
+   "id": "b14",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s47"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s48",
+    "s49",
+    "s50",
+    "s51",
+    "s52",
+    "s53",
+    "s54",
+    "s55",
+    "s56",
+    "s57",
+    "s58",
+    "s59",
+    "s60"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s61",
+    "s62",
+    "s63",
+    "s64",
+    "s65",
+    "s66"
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s67"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Implant Design: Microstructure and Macrostructure",
+   "vi": "Thiết kế thiết bị cấy: cấu trúc vi thể và đại thể"
+  },
+  {
+   "id": "s2",
+   "en": "Implant micro-and macrostructure are also determinants of successful osseointegration.",
+   "vi": "Cấu trúc vi thể và đại thể của thiết bị cấy cũng quyết định sự tích hợp xương thành công."
+  },
+  {
+   "id": "s3",
+   "en": "Though a rough porous surface may be advantageous from a load distribution perspective, this considerable increase in surface area would also confer an increased risk of corrosion or an adverse reaction to the implant, even with a relatively corrosion-free material like titanium.",
+   "vi": "Tuy bề mặt xốp, thô có thể có lợi về phân bố tải trọng, việc tăng đáng kể diện tích bề mặt cũng làm tăng nguy cơ ăn mòn hoặc phản ứng bất lợi với thiết bị, ngay cả với vật liệu gần như không ăn mòn như titan."
+  },
+  {
+   "id": "s4",
+   "en": "According to Eriksson and Brånemark, the microarchitecture of the implant surface should ideally have a topography with micropits that fit the dimensions of the cell membrane and large biomolecules [13].",
+   "vi": "Theo Eriksson và Brånemark, cấu trúc vi thể của bề mặt thiết bị cấy lý tưởng nên có địa hình với các hốc nhỏ vừa kích thước màng tế bào và các phân tử sinh học lớn [ 13 ]."
+  },
+  {
+   "id": "s5",
+   "en": "This enables direct bonding of the implant’s oxide layer with bone tissue.",
+   "vi": "Nhờ đó lớp oxit của thiết bị liên kết trực tiếp được với mô xương."
+  },
+  {
+   "id": "s6",
+   "en": "The macrostructure of the implant also heavily influences establishment and maintenance of osseointegration, as well as effective distribution of load.",
+   "vi": "Cấu trúc đại thể của thiết bị cũng ảnh hưởng lớn tới việc thiết lập và duy trì tích hợp xương, cũng như phân bố tải trọng hiệu quả."
+  },
+  {
+   "id": "s7",
+   "en": "Studies have demonstrated that osseointegration is more easily achieved with threaded, screwshaped implants, which provide maximal contact between bone and implant, and distribute stress more effectively than smooth implants.",
+   "vi": "Các nghiên cứu cho thấy tích hợp xương dễ đạt được hơn với thiết bị dạng vít có ren, vì tạo được diện tiếp xúc tối đa giữa xương và thiết bị, đồng thời phân tán lực tốt hơn thiết bị trơn nhẵn."
+  },
+  {
+   "id": "s8",
+   "en": "Threaded implants are also more effective at maintaining stability during initial stages of healing.",
+   "vi": "Thiết bị có ren cũng hiệu quả hơn trong việc duy trì độ vững ở giai đoạn liền thương ban đầu."
+  },
+  {
+   "id": "s9",
+   "en": "If the implant is not absolutely stable after placement, fibrous connective tissue may form instead of bone at the contact surface, preventing effective osseointegration [13, 14].",
+   "vi": "Nếu thiết bị không hoàn toàn vững sau khi đặt, mô liên kết xơ có thể hình thành thay cho xương tại mặt tiếp xúc, ngăn cản tích hợp xương hiệu quả [ 13 , 14 ]."
+  },
+  {
+   "id": "s10",
+   "en": "Other Considerations",
+   "vi": "Các yếu tố khác"
+  },
+  {
+   "id": "s11",
+   "en": "Healthy living bone is essential for osseointegration.",
+   "vi": "Xương sống khỏe mạnh là điều thiết yếu cho tích hợp xương."
+  },
+  {
+   "id": "s12",
+   "en": "Conditions such as osteoporosis and previous exposure to ionizing radiation may yield suboptimal healing conditions; dental and craniofacial implants in previously irradiated bone in patients with head and neck cancer have been shown to have increased failure and complication rates [16–18].",
+   "vi": "Những tình trạng như loãng xương và tiền sử chiếu xạ ion hóa có thể làm điều kiện liền thương không tối ưu; các thiết bị cấy ghép nha khoa và sọ mặt đặt vào xương đã chiếu xạ ở bệnh nhân ung thư đầu cổ được ghi nhận có tỷ lệ thất bại và biến chứng cao hơn [ 16 – 18 ]."
+  },
+  {
+   "id": "s13",
+   "en": "The comparatively small number of studies on BCIs in patients with previous history of radiation to the temporal bone have demonstrated mixed results with respect to implant failure and complication rates [19, 20].",
+   "vi": "Số lượng nghiên cứu còn ít về BCI ở bệnh nhân có tiền sử xạ trị vùng xương thái dương cho kết quả không thống nhất về tỷ lệ thất bại và biến chứng [ 19 , 20 ]."
+  },
+  {
+   "id": "s14",
+   "en": "The rate and severity of complications from BCI placement may be minimized by implanting the device prior to irradiation, ideally at the time of primary oncologic surgery [19].",
+   "vi": "Có thể giảm thiểu tỷ lệ và mức độ nặng của biến chứng do đặt BCI bằng cách cấy thiết bị trước khi chiếu xạ, lý tưởng là ngay trong lần mổ ung thư đầu tiên [ 19 ]."
+  },
+  {
+   "id": "s15",
+   "en": "A stable healing environment is also required for osseointegration.",
+   "vi": "Tích hợp xương cũng đòi hỏi môi trường liền thương ổn định."
+  },
+  {
+   "id": "s16",
+   "en": "If the implant is not stable during the first few months of healing, connective tissue rather than the bone may form at the implant surface.",
+   "vi": "Nếu thiết bị không vững trong vài tháng đầu liền thương, mô liên kết chứ không phải xương sẽ hình thành ở bề mặt thiết bị."
+  },
+  {
+   "id": "s17",
+   "en": "Even micromovements of the implant during this healing phase have been found to inhibit osteogenesis [14].",
+   "vi": "Ngay cả những vi chuyển động của thiết bị trong giai đoạn liền thương này cũng đã được chứng minh là ức chế quá trình tạo xương [ 14 ]."
+  },
+  {
+   "id": "s18",
+   "en": "Operative Technique: Percutaneous BCI",
+   "vi": "Kỹ thuật mổ: BCI xuyên da"
+  },
+  {
+   "id": "s19",
+   "en": "Proper operative technique is another key determinant for successful osseointegration, and perhaps the one factor over which the surgeon has greatest control.",
+   "vi": "Kỹ thuật mổ đúng là một yếu tố quyết định nữa đối với tích hợp xương thành công, và có lẽ là yếu tố mà phẫu thuật viên kiểm soát được nhiều nhất."
+  },
+  {
+   "id": "s20",
+   "en": "Insertion of an osseointegrated implant for a BCI typically takes place as a single-stage procedure for adults and children over the age of 5. The surgery is typically an outpatient procedure performed in the operating room using local anesthesia with intravenous sedation or general anesthesia.",
+   "vi": "Việc đặt thiết bị cấy tích hợp xương cho BCI thường được thực hiện trong một thì ở người lớn và trẻ trên 5 tuổi. Phẫu thuật thường là thủ thuật ngoại trú tiến hành trong phòng mổ dưới gây tê tại chỗ kèm an thần tĩnh mạch hoặc gây mê toàn thân."
+  },
+  {
+   "id": "s21",
+   "en": "However, some surgeons prefer performing the procedure in an outpatient clinic setting because it may be more cost-effective for the patient and the surgeon [21].",
+   "vi": "Tuy nhiên, một số phẫu thuật viên thích làm tại phòng khám ngoại trú vì có thể tiết kiệm chi phí hơn cho cả người bệnh lẫn phẫu thuật viên [ 21 ]."
+  },
+  {
+   "id": "s22",
+   "en": "The surgery was originally based on the same principles seen in nature, after trial and error ensured successful osseointegration.",
+   "vi": "Phẫu thuật ban đầu được xây dựng dựa trên chính những nguyên lý quan sát được trong tự nhiên, sau quá trình thử nghiệm và điều chỉnh để bảo đảm tích hợp xương thành công."
+  },
+  {
+   "id": "s23",
+   "en": "While many aspects of the original surgery are not typically used today, occasionally, these same principles must be reemployed, and thus, they are described here.",
+   "vi": "Tuy nhiều khía cạnh của kỹ thuật ban đầu nay không còn được dùng thường quy, đôi khi vẫn phải áp dụng lại chính những nguyên lý ấy, nên chúng được mô tả ở đây."
+  },
+  {
+   "id": "s24",
+   "en": "The goal of this form of surgery was to create a thin, immobile, dry, hairless, ~1 cm rim of skin adjacent to the planned implant site, with a gradual increase in soft tissue thickness back to undisturbed tissues ~3 cm from the implant.",
+   "vi": "Mục tiêu của dạng phẫu thuật này là tạo ra một viền da mỏng, bất động, khô, không có lông, rộng khoảng 1 cm quanh vị trí dự kiến đặt thiết bị, với độ dày mô mềm tăng dần trở lại mức mô nguyên vẹn ở cách thiết bị khoảng 3 cm."
+  },
+  {
+   "id": "s25",
+   "en": "This skin-implant interface is analogous to biological principles found elsewhere in humans and other species—teeth, nails, tusks, and claws all interface with a thin, firmly attached cutaneous or mucosal border with little or no hair.",
+   "vi": "Mặt tiếp giáp da – thiết bị này tương tự những nguyên lý sinh học thấy ở nơi khác trên người và các loài khác: răng, móng, ngà và vuốt đều tiếp giáp với một viền da hoặc niêm mạc mỏng, bám chắc, ít hoặc không có lông."
+  },
+  {
+   "id": "s26",
+   "en": "This arrangement increases stability of the area and minimizes tissue mobility, reducing the risk of inflammation or infection [22, 23].",
+   "vi": "Cách sắp xếp này làm tăng độ vững của vùng đó và giảm thiểu độ di động của mô, nhờ đó giảm nguy cơ viêm hoặc nhiễm khuẩn [ 22 , 23 ]."
+  },
+  {
+   "id": "s27",
+   "en": "The implant site is typically chosen 50–60 mm posterior to the ear canal, preferably on—or just inferior to—the linea temporalis.",
+   "vi": "Vị trí cấy thường được chọn cách ống tai 50–60 mm về phía sau, tốt nhất là ngay trên hoặc ngay dưới đường thái dương (linea temporalis)."
+  },
+  {
+   "id": "s28",
+   "en": "The linea temporalis is well suited for screw placement because it has relatively thick bone, avoids the mastoid air cells, and avoids the thinner squamous temporal bone superiorly.",
+   "vi": "Đường thái dương rất phù hợp để đặt vít vì xương ở đây tương đối dày, tránh được các thông bào chũm và tránh phần xương thái dương vảy mỏng hơn ở phía trên."
+  },
+  {
+   "id": "s29",
+   "en": "The ideal location is in a region of thin, relatively immobile skin, sufficiently posterior so that subsequent attachment of the Baha processor will not cause it to touch the pinna.",
+   "vi": "Vị trí lý tưởng là vùng da mỏng, tương đối ít di động, đủ ra sau để khi gắn bộ xử lý Baha thì bộ xử lý không chạm vào vành tai."
+  },
+  {
+   "id": "s30",
+   "en": "Traditionally, it has been believed that two conditions should be met to create a reaction-free cutaneousimplant interface.",
+   "vi": "Theo quan niệm truyền thống, cần đạt hai điều kiện để tạo được mặt tiếp giáp da – thiết bị không phản ứng."
+  },
+  {
+   "id": "s31",
+   "en": "First, the skin to be penetrated by the implant must be hairless so the implant site is easily kept clean.",
+   "vi": "Thứ nhất, vùng da mà thiết bị xuyên qua phải không có lông để dễ giữ sạch vị trí cấy."
+  },
+  {
+   "id": "s32",
+   "en": "Second, subcutaneous tissue should be aggressively thinned to minimize skin mobility against the implant, which allows the dermal layer to heal directly over the mastoid periosteum.",
+   "vi": "Thứ hai, mô dưới da phải được làm mỏng triệt để nhằm giảm thiểu độ di động của da so với thiết bị, nhờ đó lớp bì liền trực tiếp trên màng xương chũm."
+  },
+  {
+   "id": "s33",
+   "en": "This creates a solid, fixed foundation for the implant [24].",
+   "vi": "Cách này tạo nền vững chắc, cố định cho thiết bị [ 24 ]."
+  },
+  {
+   "id": "s34",
+   "en": "Some authors previously advocated for removal of the skin and replacement with a full-thickness skin graft, but this measure was found to be associated with a high rate of skin graft loss [25].",
+   "vi": "Một số tác giả trước đây chủ trương cắt bỏ da và thay bằng mảnh ghép da toàn phần, nhưng biện pháp này lại đi kèm tỷ lệ mất mảnh ghép cao [ 25 ]."
+  },
+  {
+   "id": "s35",
+   "en": "To achieve these conditions, hair is shaved from the site and an adhesive drape is applied after skin preparation.",
+   "vi": "Để đạt được những điều kiện trên, tóc được cạo khỏi vùng mổ và dán săng dính sau khi sát khuẩn da."
+  },
+  {
+   "id": "s36",
+   "en": "A ~0.6-mm-thick, ~2.5 × 2.5 cm skin flap is elevated using either a dermatome or scalpel.",
+   "vi": "Dùng dao lấy da (dermatome) hoặc dao mổ để bóc một vạt da dày khoảng 0,6 mm, kích thước khoảng 2,5 × 2,5 cm."
+  },
+  {
+   "id": "s37",
+   "en": "Of note, a dermatome has been designed specifically for use with the Baha and has been found to reduce the incidence of skin necrosis [26].",
+   "vi": "Đáng lưu ý, đã có loại dao lấy da được thiết kế riêng cho Baha và được ghi nhận làm giảm tỷ lệ hoại tử da [ 26 ]."
+  },
+  {
+   "id": "s38",
+   "en": "All soft tissue deep to this dissection, including hair follicles, is excised down to (but not including) periosteum.",
+   "vi": "Toàn bộ mô mềm nằm sâu hơn lớp bóc tách này, kể cả nang lông, đều được cắt bỏ tới sát (nhưng không bao gồm) màng xương."
+  },
+  {
+   "id": "s39",
+   "en": "An additional ring of subcutaneous tissue is then excised for ~2.5 cm in all directions around the skin wound edges.",
+   "vi": "Sau đó cắt bỏ thêm một vòng mô dưới da rộng khoảng 2,5 cm theo mọi hướng quanh mép vết mổ."
+  },
+  {
+   "id": "s40",
+   "en": "The final skin flap should be less than 1 mm thick at the site of the implant and surrounding area.",
+   "vi": "Vạt da cuối cùng phải dày dưới 1 mm tại vị trí cấy và vùng xung quanh."
+  },
+  {
+   "id": "s41",
+   "en": "The edges of the surrounding skin flaps are then sutured down to the mastoid periosteum to reduce tension on the flap.",
+   "vi": "Mép các vạt da xung quanh sau đó được khâu xuống màng xương chũm để giảm căng cho vạt."
+  },
+  {
+   "id": "s42",
+   "en": "The “Punch” Technique Variation",
+   "vi": "Biến thể kỹ thuật \"bấm lỗ\""
+  },
+  {
+   "id": "s43",
+   "en": "An alternative cutaneous technique that has grown in popularity in recent years is the performance of a 4 or 5 mm skin punch to the level of the periosteum at the designated site.",
+   "vi": "Một kỹ thuật xử lý da khác ngày càng phổ biến trong những năm gần đây là bấm một lỗ da đường kính 4 hoặc 5 mm tới lớp màng xương tại vị trí đã định."
+  },
+  {
+   "id": "s44",
+   "en": "This is followed by removal of the resulting skin plug and obtainment of hemostasis if necessary.",
+   "vi": "Sau đó lấy bỏ nút da và cầm máu nếu cần."
+  },
+  {
+   "id": "s45",
+   "en": "This technique is much quicker, though it will require a longer abutment depending on skin thickness.",
+   "vi": "Kỹ thuật này nhanh hơn nhiều, tuy có thể cần trụ neo dài hơn tùy độ dày da."
+  },
+  {
+   "id": "s46",
+   "en": "A method used by one of the manufacturers (Oticon Medical), termed “MIPS” (Minimally Invasive Ponto Surgery), employs a cannula inserted into the cutaneous punch site that protects soft tissue during drilling.",
+   "vi": "Một phương pháp do một nhà sản xuất (Oticon Medical) đưa ra, gọi là \"MIPS\" (phẫu thuật Ponto xâm lấn tối thiểu), dùng một ống thông đặt vào lỗ bấm để bảo vệ mô mềm trong lúc khoan."
+  },
+  {
+   "id": "s47",
+   "en": "Bone Drilling",
+   "vi": "Khoan xương"
+  },
+  {
+   "id": "s48",
+   "en": "After cutaneous work is performed, attention turns toward drilling.",
+   "vi": "Sau khi xử lý xong phần da, phẫu thuật viên chuyển sang khoan."
+  },
+  {
+   "id": "s49",
+   "en": "A 3-mm-deep pilot hole is drilled at the planned implant site with or without the use of a cannula; if the floor of the hole is solid, the hole is extended to a 4 mm depth.",
+   "vi": "Khoan một lỗ dẫn đường sâu 3 mm tại vị trí đã định, có hoặc không dùng ống thông; nếu đáy lỗ là xương đặc, mở rộng lỗ tới độ sâu 4 mm."
+  },
+  {
+   "id": "s50",
+   "en": "The pilot hole is used to align a countersink burr, which widens the pilot hole and creates a shallow countersink in the adjacent bone surface.",
+   "vi": "Lỗ dẫn đường được dùng để định tâm mũi khoan loe, giúp mở rộng lỗ và tạo một hố loe nông trên bề mặt xương liền kề."
+  },
+  {
+   "id": "s51",
+   "en": "The titanium implant with the attached abutment (the percutaneous post to which a processor will be secured 2–3 months postoperatively) is then advanced at a slow revolution rate and constant torque until secured.",
+   "vi": "Thiết bị cấy titan kèm trụ neo (trụ xuyên da để gắn bộ xử lý sau mổ 2–3 tháng) sau đó được vặn vào với tốc độ quay chậm và lực xoắn không đổi cho tới khi cố định."
+  },
+  {
+   "id": "s52",
+   "en": "The implant insertion must be performed with meticulous attention to technique because minimizing surrounding tissue damage is essential for osseointegration.",
+   "vi": "Việc đặt thiết bị phải hết sức chú ý kỹ thuật, vì giảm thiểu tổn thương mô xung quanh là điều thiết yếu cho tích hợp xương."
+  },
+  {
+   "id": "s53",
+   "en": "Insertion of the implant should be performed precisely and as delicately as possible to minimize thermal injury to the surrounding bone.",
+   "vi": "Thao tác phải chính xác và nhẹ nhàng hết mức để giảm tổn thương nhiệt cho xương xung quanh."
+  },
+  {
+   "id": "s54",
+   "en": "Employing a high-torque drill at slow speeds (1500–3000 rpm) with sharp drill bits can help the surgeon achieve this goal.",
+   "vi": "Dùng mũi khoan sắc, máy khoan lực xoắn lớn ở tốc độ chậm (1500–3000 vòng/phút) giúp phẫu thuật viên đạt mục tiêu này."
+  },
+  {
+   "id": "s55",
+   "en": "Using new, disposable drill bits can help prevent the possibility of worn cutting surfaces damaging the implant bed.",
+   "vi": "Dùng mũi khoan mới, loại dùng một lần, giúp tránh tình trạng lưỡi cắt mòn làm hỏng giường đặt thiết bị."
+  },
+  {
+   "id": "s56",
+   "en": "Drilling and implant insertion should occur along the same axis to prevent premature thread locking of the screw.",
+   "vi": "Khoan và đặt thiết bị phải theo cùng một trục để tránh ren vít bị kẹt sớm."
+  },
+  {
+   "id": "s57",
+   "en": "Copious irrigation should be used to keep bone clean and cool while drilling.",
+   "vi": "Cần tưới rửa nhiều để giữ xương sạch và mát trong lúc khoan."
+  },
+  {
+   "id": "s58",
+   "en": "Studies have shown that heating tissue to temperatures as little as 47 °C for 1 minute can cause osteocyte death and hinder proper osseointegration.",
+   "vi": "Các nghiên cứu cho thấy chỉ cần làm nóng mô tới 47 °C trong 1 phút đã có thể gây chết tế bào xương và cản trở tích hợp xương."
+  },
+  {
+   "id": "s59",
+   "en": "High-speed drilling typically used in otologic surgery without adequate irrigation can also cause temperature elevations as high as 89 °C [27].",
+   "vi": "Khoan tốc độ cao như thường dùng trong phẫu thuật tai mà không tưới rửa đầy đủ cũng có thể làm nhiệt độ tăng tới 89 °C [ 27 ]."
+  },
+  {
+   "id": "s60",
+   "en": "That being said, it is generally recommended that irrigation not be used during the actual implant insertion until the threads of the implant are engaged within the bone of the countersink hole.",
+   "vi": "Dù vậy, nói chung khuyến cáo không tưới rửa trong lúc đang vặn thiết bị cho tới khi phần ren của thiết bị đã ăn vào xương của hố loe."
+  },
+  {
+   "id": "s61",
+   "en": "After the implant is secured, a hole is then punched into the flap directly over the implant site, allowing it to slip around the abutment down to the bone.",
+   "vi": "Sau khi thiết bị đã được cố định, bấm một lỗ trên vạt da ngay trên vị trí cấy để vạt luồn quanh trụ neo và áp xuống xương."
+  },
+  {
+   "id": "s62",
+   "en": "This step is not required for the skin punch technique, as a hole in the skin already exists.",
+   "vi": "Bước này không cần với kỹ thuật bấm lỗ da, vì lỗ da đã có sẵn."
+  },
+  {
+   "id": "s63",
+   "en": "The abutment is screwed into the implant if it is not already pre-attached.",
+   "vi": "Trụ neo được vặn vào thiết bị nếu chưa được gắn sẵn."
+  },
+  {
+   "id": "s64",
+   "en": "A plastic healing cap is snapped onto the abutment, and a gently compressive antibioticsoaked dressing is applied to prevent hematoma formation.",
+   "vi": "Một nắp liền thương bằng nhựa được bấm vào trụ neo, rồi băng ép nhẹ với gạc tẩm kháng sinh để tránh tụ máu."
+  },
+  {
+   "id": "s65",
+   "en": "After 5–7 days, the compressive dressing is removed.",
+   "vi": "Sau 5–7 ngày, tháo băng ép."
+  },
+  {
+   "id": "s66",
+   "en": "After waiting 12 (for adults) or 16 weeks (for children >5 years old) for osseointegration, the processor can be placed onto the abutment.",
+   "vi": "Sau khi chờ 12 tuần (người lớn) hoặc 16 tuần (trẻ trên 5 tuổi) để tích hợp xương, có thể gắn bộ xử lý lên trụ neo."
+  },
+  {
+   "id": "s67",
+   "en": "Variations in operative technique continue to evolve— most are centered on methods to minimize soft tissue complications. These include use of stellate and linear incisions, use of full-thickness skin flaps, choice of dermatome or knife for flap elevation, various dressings, and early postoperative loading of the hearing device [28–30].",
+   "vi": "Các biến thể kỹ thuật mổ vẫn tiếp tục phát triển, phần lớn xoay quanh cách giảm thiểu biến chứng mô mềm, gồm dùng đường rạch hình sao và đường rạch thẳng, dùng vạt da toàn phần, chọn dao lấy da hay dao mổ để bóc vạt, các kiểu băng khác nhau, và việc lắp thiết bị trợ thính sớm sau mổ [ 28 – 30 ]."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "osseointegration",
+   "term": "osseointegration",
+   "pos": "noun",
+   "ipa": "/ˌɒsioʊˌɪntɪˈɡreɪʃən/",
+   "meaning_vi": "tích hợp xương",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Xương gắn chặt trực tiếp với bề mặt titan.",
+   "morphology": [
+    {
+     "part": "osseo-",
+     "type": "root",
+     "meaning_vi": "xương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "osseointegration",
+     "vi_surface": "tích hợp xương"
+    },
+    {
+     "sentence_id": "s6",
+     "surface": "osseointegration",
+     "vi_surface": "tích hợp xương"
+    },
+    {
+     "sentence_id": "s7",
+     "surface": "osseointegration",
+     "vi_surface": "tích hợp xương"
+    }
+   ]
+  },
+  {
+   "id": "temporal-bone",
+   "term": "temporal bone",
+   "pos": "noun phrase",
+   "ipa": "/ˈtɛmpərəl boʊn/",
+   "meaning_vi": "xương thái dương",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Xương ở hai bên nền sọ, chứa tai giữa và tai trong.",
+   "morphology": [
+    {
+     "part": "tempor-",
+     "type": "root",
+     "meaning_vi": "thái dương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    },
+    {
+     "sentence_id": "s28",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    }
+   ]
+  },
+  {
+   "id": "percutaneous",
+   "term": "percutaneous",
+   "pos": "adjective",
+   "ipa": "/ˌpɜːrkjuːˈteɪniəs/",
+   "meaning_vi": "xuyên da",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Có trụ nối xuyên qua da.",
+   "morphology": [
+    {
+     "part": "per-",
+     "type": "prefix",
+     "meaning_vi": "xuyên"
+    },
+    {
+     "part": "cutane-",
+     "type": "root",
+     "meaning_vi": "da"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s18",
+     "surface": "Percutaneous",
+     "vi_surface": "xuyên da"
+    },
+    {
+     "sentence_id": "s51",
+     "surface": "percutaneous",
+     "vi_surface": "xuyên da"
+    }
+   ]
+  },
+  {
+   "id": "mastoid",
+   "term": "mastoid",
+   "pos": "noun",
+   "ipa": "/ˈmæstɔɪd/",
+   "meaning_vi": "xương chũm",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần xương thái dương sau tai, chứa các tế bào khí.",
+   "morphology": [
+    {
+     "part": "mast-",
+     "type": "root",
+     "meaning_vi": "vú"
+    },
+    {
+     "part": "-oid",
+     "type": "suffix",
+     "meaning_vi": "giống như"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "mastoid",
+     "vi_surface": "chũm"
+    },
+    {
+     "sentence_id": "s32",
+     "surface": "mastoid",
+     "vi_surface": "xương chũm"
+    },
+    {
+     "sentence_id": "s41",
+     "surface": "mastoid",
+     "vi_surface": "xương chũm"
+    }
+   ]
+  },
+  {
+   "id": "squamous",
+   "term": "squamous",
+   "pos": "adjective",
+   "ipa": "/ˈskweɪməs/",
+   "meaning_vi": "trai",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Phần dẹt hình vảy của xương thái dương.",
+   "morphology": [
+    {
+     "part": "squam-",
+     "type": "root",
+     "meaning_vi": "vảy"
+    },
+    {
+     "part": "-ous",
+     "type": "suffix",
+     "meaning_vi": "thuộc về"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "squamous"
+    }
+   ]
+  },
+  {
+   "id": "graft",
+   "term": "graft",
+   "pos": "noun",
+   "ipa": "/ɡræft/",
+   "meaning_vi": "mảnh ghép",
+   "category": "procedure",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s34",
+     "surface": "graft",
+     "vi_surface": "mảnh ghép"
+    }
+   ]
+  },
+  {
+   "id": "abutment",
+   "term": "abutment",
+   "pos": "noun",
+   "ipa": "/əˈbʌtmənt/",
+   "meaning_vi": "trụ neo",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Trụ titan xuyên da nối vít cấy với bộ xử lý âm.",
+   "occurrences": [
+    {
+     "sentence_id": "s45",
+     "surface": "abutment",
+     "vi_surface": "trụ neo"
+    },
+    {
+     "sentence_id": "s51",
+     "surface": "abutment",
+     "vi_surface": "trụ neo"
+    },
+    {
+     "sentence_id": "s61",
+     "surface": "abutment",
+     "vi_surface": "trụ neo"
+    }
+   ]
+  },
+  {
+   "id": "postoperative",
+   "term": "postoperative",
+   "pos": "adjective",
+   "ipa": "/poʊstˈɑːpərətɪv/",
+   "meaning_vi": "hậu phẫu",
+   "category": "academic",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "post-",
+     "type": "prefix",
+     "meaning_vi": "sau"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s67",
+     "surface": "postoperative",
+     "vi_surface": "sau mổ"
+    }
+   ]
+  }
+ ]
+}

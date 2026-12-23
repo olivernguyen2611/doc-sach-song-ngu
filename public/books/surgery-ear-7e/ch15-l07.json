@@ -562,6 +562,29 @@
    ]
   },
   {
+   "id": "asymmetric-hearing-loss",
+   "term": "asymmetric hearing loss",
+   "pos": "noun phrase",
+   "ipa": "/ˌeɪsɪˈmɛtrɪk ˈhɪərɪŋ lɒs/",
+   "meaning_vi": "nghe kém không đối xứng",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Hai tai nghe kém mức độ khác nhau rõ.",
+   "abbreviation": "AHL",
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "asymmetric hearing loss",
+     "vi_surface": "nghe kém không đối xứng"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "asymmetric hearing loss",
+     "vi_surface": "nghe kém không đối xứng"
+    }
+   ]
+  },
+  {
    "id": "tinnitus",
    "term": "tinnitus",
    "pos": "noun",

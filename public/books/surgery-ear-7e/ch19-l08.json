@@ -1,0 +1,744 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch19",
+ "lesson_id": "ch19-l08",
+ "title_en": "Postoperative Complications",
+ "title_vi": "Biến chứng sau mổ",
+ "specialty": "ent",
+ "source": {
+  "pages": "282-283"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "282"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s11",
+    "s12",
+    "s13"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "page_marker",
+   "page": "283"
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s14",
+    "s15",
+    "s16",
+    "s17"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s18",
+    "s19",
+    "s20",
+    "s21"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s22",
+    "s23",
+    "s24",
+    "s25"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s26",
+    "s27",
+    "s28"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s29",
+    "s30",
+    "s31"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38",
+    "s39"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "figure",
+   "image": "images/ch19-l08-fig1.webp",
+   "alt_vi": "Hình 19.8 Nam châm ốc tai điện tử bị di lệch. Phim X-quang sọ định vị bên trái ( a ) cho thấy nam châm ốc tai điện tử cò",
+   "caption_sentence_ids": [
+    "s40",
+    "s41",
+    "s42"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Postoperative Complications",
+   "vi": "Biến chứng sau mổ"
+  },
+  {
+   "id": "s2",
+   "en": "While complications can be characterized as early and late based on their time course relative to the procedure, most literature dichotomizes complications between minor and major.",
+   "vi": "Tuy biến chứng có thể chia thành sớm và muộn theo thời điểm xuất hiện so với cuộc mổ, phần lớn y văn chia thành biến chứng nhẹ và nặng."
+  },
+  {
+   "id": "s3",
+   "en": "In most cases, the former are managed with conservative measures, which may include minimal surgery, and the latter most often require surgical revision or hospital admission.",
+   "vi": "Nhìn chung, loại trước được xử trí bảo tồn, có thể gồm một can thiệp ngoại khoa tối thiểu, còn loại sau thường phải mổ lại hoặc nhập viện."
+  },
+  {
+   "id": "s4",
+   "en": "Early complications include infection, wound dehiscence, device failure, CSF leak, balance disturbance, facial palsy, and meningitis.",
+   "vi": "Biến chứng sớm gồm nhiễm khuẩn, toác vết mổ, hỏng thiết bị, rò dịch não tủy, rối loạn thăng bằng, liệt mặt và viêm màng não."
+  },
+  {
+   "id": "s5",
+   "en": "Late complications include pain, displacement, device failure, otitis media, and meningitis.",
+   "vi": "Biến chứng muộn gồm đau, di lệch thiết bị, hỏng thiết bị, viêm tai giữa và viêm màng não."
+  },
+  {
+   "id": "s6",
+   "en": "While the chorda tympani nerve is injured in 20% of cases, and device failure occurs in about 2% of all cases, it is understood that inner ear malformations are associated with increased risk of complications [126–130].",
+   "vi": "Tuy dây thừng nhĩ bị tổn thương trong 20% số ca và hỏng thiết bị xảy ra ở khoảng 2% tổng số ca, người ta hiểu rằng dị dạng tai trong làm tăng nguy cơ biến chứng [ 126 – 130 ]."
+  },
+  {
+   "id": "s7",
+   "en": "Nonetheless, the most common immediate complications tend to be related to dizziness and or nausea and vomiting.",
+   "vi": "Dù vậy, các biến chứng ngay sau mổ hay gặp nhất thường liên quan tới chóng mặt và/hoặc buồn nôn, nôn."
+  },
+  {
+   "id": "s8",
+   "en": "Sivam et al. reviewed 579 pediatric cochlear implants, 1–17 years of age, with nausea/vomiting (50%) and dizziness (32%) being the most common complications [131].",
+   "vi": "Sivam và cộng sự xem xét 579 ca cấy ốc tai điện tử ở trẻ 1–17 tuổi, với buồn nôn/nôn (50%) và chóng mặt (32%) là các biến chứng hay gặp nhất [ 131 ]."
+  },
+  {
+   "id": "s9",
+   "en": "While patients between 1 and 3 years of age did not demonstrate greater complications compared to older patients, those who received bilateral CI were significantly more likely to develop a complication (30%) compared to those who were unilaterally implanted (19%) [131].",
+   "vi": "Tuy trẻ 1–3 tuổi không có nhiều biến chứng hơn trẻ lớn, những trẻ được cấy hai bên có khả năng xuất hiện biến chứng cao hơn có ý nghĩa (30%) so với trẻ cấy một bên (19%) [ 131 ]."
+  },
+  {
+   "id": "s10",
+   "en": "Surprisingly, patients 13–15 years of age had the highest rate of complications when comparing age groups (36%) [131].",
+   "vi": "Đáng ngạc nhiên, bệnh nhân 13–15 tuổi có tỷ lệ biến chứng cao nhất khi so sánh giữa các nhóm tuổi (36%) [ 131 ]."
+  },
+  {
+   "id": "s11",
+   "en": "In another single institutional experience, Farinetti and colleagues reviewed 235 children who received a cochlear implant [132].",
+   "vi": "Trong một kinh nghiệm đơn trung tâm khác, Farinetti và cộng sự xem xét 235 trẻ được cấy ốc tai điện tử [ 132 ]."
+  },
+  {
+   "id": "s12",
+   "en": "While some question defining otitis media as a complication, they found that 10.2% experienced minor complications, with acute otitis media being the most frequent minor complication (58.3%, 14/24), while 4.7% of patients had major complications, the most frequent being mastoiditis (36.4%, 4/11) [132].",
+   "vi": "Tuy một số người đặt vấn đề về việc coi viêm tai giữa là biến chứng, họ nhận thấy 10,2% có biến chứng nhẹ, trong đó viêm tai giữa cấp là biến chứng nhẹ hay gặp nhất (58,3%, 14/24), còn 4,7% bệnh nhân có biến chứng nặng, hay gặp nhất là viêm xương chũm (36,4%, 4/11) [ 132 ]."
+  },
+  {
+   "id": "s13",
+   "en": "They also reviewed 168 adults who received a cochlear implant, observing that the global complication rate was significantly higher in the adult population (26.8% versus 14.9%; <i>P</i> = 0.002), though no significant difference was found in the major complication rate between adults and children [132].",
+   "vi": "Họ cũng xem xét 168 người lớn được cấy ốc tai điện tử và nhận thấy tỷ lệ biến chứng chung cao hơn có ý nghĩa ở người lớn (26,8% so với 14,9%; <i>P</i> = 0,002), tuy không thấy khác biệt có ý nghĩa về tỷ lệ biến chứng nặng giữa người lớn và trẻ em [ 132 ]."
+  },
+  {
+   "id": "s14",
+   "en": "With the increased incidence of otitis media in the pediatric population, several studies have looked at the role of tympanostomy tubes in patients with a cochlear implant.",
+   "vi": "Vì tỷ lệ viêm tai giữa cao ở trẻ em, nhiều nghiên cứu đã xem xét vai trò của ống thông khí màng nhĩ ở bệnh nhân cấy ốc tai điện tử."
+  },
+  {
+   "id": "s15",
+   "en": "Javia and colleagues studied 557 pediatric cochlear implant patients, with 24.2% having a ventilation tube at some point with their cochlear implant, and found there was no difference in complication rates between those with and without a ventilation tube [133].",
+   "vi": "Javia và cộng sự nghiên cứu 557 bệnh nhi cấy ốc tai điện tử, trong đó 24,2% có đặt ống thông khí ở một thời điểm nào đó, và nhận thấy không có khác biệt về tỷ lệ biến chứng giữa nhóm có và không có ống thông khí [ 133 ]."
+  },
+  {
+   "id": "s16",
+   "en": "Similarly, Googe and Carron reviewed a single institutional experience of 248 cochlear implants, with major and minor complication rates of 5.2% and 11.3%, respectively [134].",
+   "vi": "Tương tự, Googe và Carron xem xét kinh nghiệm đơn trung tâm với 248 ca cấy ốc tai điện tử, tỷ lệ biến chứng nặng và nhẹ lần lượt là 5,2% và 11,3% [ 134 ]."
+  },
+  {
+   "id": "s17",
+   "en": "They reported that a history of tympanostomy tubes did not affect the complication rate, with the most common major complication rate being device failure (2.4%) [134].",
+   "vi": "Họ báo cáo tiền sử đặt ống thông khí không ảnh hưởng tới tỷ lệ biến chứng, với biến chứng nặng hay gặp nhất là hỏng thiết bị (2,4%) [ 134 ]."
+  },
+  {
+   "id": "s18",
+   "en": "However, patients with otitis media can go on to develop mastoiditis.",
+   "vi": "Tuy nhiên, bệnh nhân viêm tai giữa có thể tiến triển thành viêm xương chũm."
+  },
+  {
+   "id": "s19",
+   "en": "Raveh et al. reviewed 490 pediatric CI surgeries, with 3.5% developing acute mastoiditis.",
+   "vi": "Raveh và cộng sự xem xét 490 ca mổ cấy ốc tai điện tử ở trẻ em, với 3,5% xuất hiện viêm xương chũm cấp [ 135 ]."
+  },
+  {
+   "id": "s20",
+   "en": "[135] All patients were treated with a myringotomy and intravenous broadspectrum antibiotics, though surgical drainage was required in 8/13 patients for subperiosteal abscesses or lack of symptomatic improvement, seven of which required a tympanostomy tube [135].",
+   "vi": "Tất cả được điều trị bằng chích rạch màng nhĩ và kháng sinh phổ rộng đường tĩnh mạch, tuy 8/13 bệnh nhân phải dẫn lưu ngoại khoa vì áp xe dưới màng xương hoặc không cải thiện triệu chứng, trong đó bảy trường hợp phải đặt ống thông khí [ 135 ]."
+  },
+  {
+   "id": "s21",
+   "en": "However, there was no need for a wider surgical approach, with no intracranial complications or middle ear pathology with a mean follow-up of 3.8 years [135].",
+   "vi": "Tuy nhiên, không trường hợp nào cần mở rộng phẫu thuật, không có biến chứng nội sọ hay bệnh lý tai giữa với thời gian theo dõi trung bình 3,8 năm [ 135 ]."
+  },
+  {
+   "id": "s22",
+   "en": "For management of postoperative otitis media and/or meningitis, the American Academy of Pediatrics recommends intravenous antibiotics if acute otitis media or meningitis develops within 60 days following CI.",
+   "vi": "Để xử trí viêm tai giữa và/hoặc viêm màng não sau mổ, Viện Hàn lâm Nhi khoa Hoa Kỳ khuyến cáo dùng kháng sinh đường tĩnh mạch nếu viêm tai giữa cấp hoặc viêm màng não xuất hiện trong vòng 60 ngày sau cấy ốc tai điện tử."
+  },
+  {
+   "id": "s23",
+   "en": "Specifically, intravenous vancomycin and Gram-negative bacilli coverage, such as meropenem, is recommended for meningitis, while ceftriaxone or cefotaxime is recommended for acute otitis media [136].",
+   "vi": "Cụ thể, khuyến cáo vancomycin tĩnh mạch kèm thuốc phủ trực khuẩn Gram âm như meropenem cho viêm màng não, còn ceftriaxon hoặc cefotaxim cho viêm tai giữa cấp [ 136 ]."
+  },
+  {
+   "id": "s24",
+   "en": "Beyond 60 days, oral antibiotics are an acceptable treatment option for uncomplicated acute otitis media, while a standard bacterial meningitis regimen is recommended for meningitis (e.g., ceftriaxone plus vancomycin) [136].",
+   "vi": "Sau 60 ngày, kháng sinh uống là lựa chọn chấp nhận được cho viêm tai giữa cấp không biến chứng, còn viêm màng não thì dùng phác đồ chuẩn cho viêm màng não do vi khuẩn (ví dụ ceftriaxon kèm vancomycin) [ 136 ]."
+  },
+  {
+   "id": "s25",
+   "en": "Currently it is thought that if meningitis develops between 30 days and 2 years postoperatively, it is most likely the result of acute otitis media [9].",
+   "vi": "Hiện nay người ta cho rằng nếu viêm màng não xuất hiện trong khoảng từ 30 ngày tới 2 năm sau mổ thì nhiều khả năng là hậu quả của viêm tai giữa cấp [ 9 ]."
+  },
+  {
+   "id": "s26",
+   "en": "Additional complications include CSF leaks, which can occur as the result of dural tears, either the result of drilling a bony well in young children, placement of drill holes for tie-down sutures, or CSF gushers in the presence of a modiolar defect and cochleovestibular anomalies.",
+   "vi": "Các biến chứng khác gồm rò dịch não tủy, có thể xảy ra do rách màng cứng, do khoan hố xương ở trẻ nhỏ, do khoan lỗ để buộc chỉ cố định, hoặc do phụt dịch não tủy khi có khuyết trụ ốc và dị dạng ốc tai – tiền đình."
+  },
+  {
+   "id": "s27",
+   "en": "For the latter, these can generally be managed by head of bed elevation, passive suctioning, and, once slowed, occluding the opening.",
+   "vi": "Với trường hợp sau, nhìn chung có thể xử trí bằng cách nâng đầu giường, hút thụ động và bịt lỗ mở khi dòng chảy đã chậm lại."
+  },
+  {
+   "id": "s28",
+   "en": "However, occasionally oversewing the external auditory canal and filling the middle ear and mastoid with fat is needed.",
+   "vi": "Tuy nhiên, đôi khi cần khâu kín ống tai ngoài và lấp tai giữa cùng xương chũm bằng mỡ."
+  },
+  {
+   "id": "s29",
+   "en": "Rarely one may encounter an exposed electrode array.",
+   "vi": "Hiếm gặp hơn, có thể gặp tình trạng dải điện cực bị lộ."
+  },
+  {
+   "id": "s30",
+   "en": "Walgama and colleagues described their experience with seven patients who had exposed electrodes, five of which were children [137].",
+   "vi": "Walgama và cộng sự mô tả kinh nghiệm với bảy bệnh nhân lộ điện cực, trong đó năm trẻ em [ 137 ]."
+  },
+  {
+   "id": "s31",
+   "en": "While two children required revision surgery, both of which demonstrated destructive otologic comorbidities, the three remaining children were managed conservatively with a combination of oral and topical antibiotics and careful observation.",
+   "vi": "Hai trẻ phải mổ lại, cả hai đều có bệnh tai đồng mắc có tính phá hủy; ba trẻ còn lại được xử trí bảo tồn bằng phối hợp kháng sinh uống và tại chỗ kèm theo dõi sát."
+  },
+  {
+   "id": "s32",
+   "en": "Occasionally the magnet may become displaced secondary to trauma or MR imaging (Fig. 19.8).",
+   "vi": "Đôi khi nam châm có thể bị di lệch do chấn thương hoặc do chụp cộng hưởng từ (Hình 19.8 )."
+  },
+  {
+   "id": "s33",
+   "en": "Young and colleagues evaluated their experience with 11 pediatric patients who underwent MRI studies with the cochlear implant magnet in place [138].",
+   "vi": "Young và cộng sự đánh giá kinh nghiệm với 11 bệnh nhi được chụp MRI khi vẫn còn nam châm ốc tai điện tử tại chỗ [ 138 ]."
+  },
+  {
+   "id": "s34",
+   "en": "With a total of 13 MRI studies, with all but one patient receiving a compression head wrap, as well as sedation or general anesthesia, complications occurred in 30.8% of studies: the magnet polarity was reversed in three cases, while the magnet strength was reduced and the magnet displaced in one case each.",
+   "vi": "Trong tổng số 13 lần chụp MRI, với tất cả trừ một bệnh nhân đều được băng ép đầu cùng an thần hoặc gây mê toàn thân, biến chứng xảy ra ở 30,8% số lần chụp: ba trường hợp nam châm bị đảo cực, một trường hợp nam châm giảm lực từ và một trường hợp nam châm bị di lệch."
+  },
+  {
+   "id": "s35",
+   "en": "Some of these complications occurred even when the imaging directed at body regions inferior to the head [138].",
+   "vi": "Một số biến chứng này xảy ra ngay cả khi vùng chụp nằm thấp hơn đầu [ 138 ]."
+  },
+  {
+   "id": "s36",
+   "en": "Only one of these complications required surgery, but they concluded that complications do arise.",
+   "vi": "Chỉ một trong các biến chứng này phải mổ, nhưng họ kết luận rằng biến chứng là có thật."
+  },
+  {
+   "id": "s37",
+   "en": "However, obtaining the imaging study with the magnet in situ avoids multiple surgeries to remove and replace the implant, as well as the associated costs [138].",
+   "vi": "Tuy nhiên, chụp hình ảnh khi vẫn giữ nam châm tại chỗ giúp tránh phải mổ nhiều lần để tháo và đặt lại thiết bị, cũng như tránh các chi phí kèm theo [ 138 ]."
+  },
+  {
+   "id": "s38",
+   "en": "In cases when the magnet becomes displaced, depending on its position, it can rarely be repositioned at the bedside manually; however, usually this situation requires surgery with a C-shaped incision posterior-superior to the receiver-stimulator, identification of a fibrous capsule, and replacement of the magnet.",
+   "vi": "Khi nam châm bị di lệch, tùy vị trí, có thể hiếm khi nắn lại được bằng tay tại giường; tuy nhiên, thường tình huống này đòi hỏi mổ với đường rạch hình chữ C ở phía sau trên bộ thu – kích thích, xác định bao xơ và đặt lại nam châm."
+  },
+  {
+   "id": "s39",
+   "en": "If future MRI studies are needed, a non-magnet plug can be placed in lieu of the magnet to facilitate placement of a magnet at a later date.",
+   "vi": "Nếu sau này còn cần chụp MRI, có thể đặt một nút không từ tính thay cho nam châm để sau này dễ đặt lại nam châm."
+  },
+  {
+   "id": "s40",
+   "en": "<b>Fig. 19.8</b> Displaced cochlear implant magnet.",
+   "vi": "<b>Hình 19.8</b> Nam châm ốc tai điện tử bị di lệch."
+  },
+  {
+   "id": "s41",
+   "en": "Scout head x-ray on the left (<b>a</b>) demonstrates a cochlear implant magnet in place.",
+   "vi": "Phim X-quang sọ định vị bên trái ( <b>a</b> ) cho thấy nam châm ốc tai điện tử còn đúng vị trí."
+  },
+  {
+   "id": "s42",
+   "en": "Follow-up head x-ray on the right (<b>b</b>) demonstrates a dislodged cochlear implant magnet (arrow)",
+   "vi": "Phim X-quang sọ chụp lại bên phải ( <b>b</b> ) cho thấy nam châm ốc tai điện tử đã bị bật ra (mũi tên)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "postoperative",
+   "term": "postoperative",
+   "pos": "adjective",
+   "ipa": "/poʊstˈɑːpərətɪv/",
+   "meaning_vi": "hậu phẫu",
+   "category": "academic",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "post-",
+     "type": "prefix",
+     "meaning_vi": "sau"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "Postoperative",
+     "vi_surface": "sau mổ"
+    },
+    {
+     "sentence_id": "s22",
+     "surface": "postoperative",
+     "vi_surface": "sau mổ"
+    }
+   ]
+  },
+  {
+   "id": "meningitis",
+   "term": "meningitis",
+   "pos": "noun",
+   "ipa": "/ˌmɛnɪnˈdʒaɪtɪs/",
+   "meaning_vi": "viêm màng não",
+   "category": "disease",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "mening-",
+     "type": "root",
+     "meaning_vi": "màng não"
+    },
+    {
+     "part": "-itis",
+     "type": "suffix",
+     "meaning_vi": "viêm"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "meningitis",
+     "vi_surface": "viêm màng não"
+    },
+    {
+     "sentence_id": "s5",
+     "surface": "meningitis",
+     "vi_surface": "viêm màng não"
+    },
+    {
+     "sentence_id": "s22",
+     "surface": "meningitis",
+     "vi_surface": "viêm màng não"
+    }
+   ]
+  },
+  {
+   "id": "device-failure",
+   "term": "device failure",
+   "pos": "noun phrase",
+   "ipa": "/dɪˈvaɪs ˈfeɪljər/",
+   "meaning_vi": "hỏng thiết bị",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Thiết bị cấy ngừng hoạt động hoặc hoạt động kém.",
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "device failure",
+     "vi_surface": "hỏng thiết bị"
+    },
+    {
+     "sentence_id": "s5",
+     "surface": "device failure",
+     "vi_surface": "hỏng thiết bị"
+    },
+    {
+     "sentence_id": "s6",
+     "surface": "device failure",
+     "vi_surface": "hỏng thiết bị"
+    }
+   ]
+  },
+  {
+   "id": "dehiscence",
+   "term": "dehiscence",
+   "pos": "noun",
+   "ipa": "/dɪˈhɪsəns/",
+   "meaning_vi": "hở (vỏ xương)",
+   "category": "sign",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "dehiscence"
+    }
+   ]
+  },
+  {
+   "id": "malformation",
+   "term": "malformation",
+   "pos": "noun",
+   "ipa": "/ˌmælfɔːrˈmeɪʃən/",
+   "meaning_vi": "dị dạng",
+   "category": "disease",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "mal-",
+     "type": "prefix",
+     "meaning_vi": "xấu, sai"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "malformations",
+     "vi_surface": "dị dạng"
+    }
+   ]
+  },
+  {
+   "id": "chorda-tympani",
+   "term": "chorda tympani",
+   "pos": "noun phrase",
+   "ipa": "/ˈkɔːrdə ˈtɪmpəni/",
+   "meaning_vi": "dây thừng nhĩ",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "chorda tympani",
+     "vi_surface": "dây thừng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "dizziness",
+   "term": "dizziness",
+   "pos": "noun",
+   "ipa": "/ˈdɪzinəs/",
+   "meaning_vi": "chóng mặt",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Cảm giác mất thăng bằng hoặc choáng váng.",
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "dizziness",
+     "vi_surface": "chóng mặt"
+    },
+    {
+     "sentence_id": "s8",
+     "surface": "dizziness",
+     "vi_surface": "chóng mặt"
+    }
+   ]
+  },
+  {
+   "id": "cochlear-implant",
+   "term": "cochlear implant",
+   "pos": "noun phrase",
+   "ipa": "/ˈkoʊkliər ˈɪmplænt/",
+   "meaning_vi": "ốc tai điện tử",
+   "category": "instrument",
+   "level": 1,
+   "abbreviation": "CI",
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "cochlear implants",
+     "vi_surface": "ốc tai điện tử"
+    },
+    {
+     "sentence_id": "s11",
+     "surface": "cochlear implant",
+     "vi_surface": "ốc tai điện tử"
+    },
+    {
+     "sentence_id": "s13",
+     "surface": "cochlear implant",
+     "vi_surface": "ốc tai điện tử"
+    }
+   ]
+  },
+  {
+   "id": "mastoiditis",
+   "term": "mastoiditis",
+   "pos": "noun",
+   "ipa": "/ˌmæstɔɪˈdaɪtɪs/",
+   "meaning_vi": "viêm xương chũm",
+   "category": "disease",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "mastoid",
+     "type": "root",
+     "meaning_vi": "xương chũm"
+    },
+    {
+     "part": "-itis",
+     "type": "suffix",
+     "meaning_vi": "viêm"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "mastoiditis",
+     "vi_surface": "viêm xương chũm"
+    },
+    {
+     "sentence_id": "s18",
+     "surface": "mastoiditis",
+     "vi_surface": "viêm xương chũm"
+    },
+    {
+     "sentence_id": "s19",
+     "surface": "mastoiditis",
+     "vi_surface": "viêm xương chũm"
+    }
+   ]
+  },
+  {
+   "id": "abscess",
+   "term": "abscess",
+   "pos": "noun",
+   "ipa": "/ˈæbsɛs/",
+   "meaning_vi": "áp xe",
+   "category": "disease",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s20",
+     "surface": "abscesses",
+     "vi_surface": "áp xe"
+    }
+   ]
+  },
+  {
+   "id": "anomaly",
+   "term": "anomaly",
+   "pos": "noun",
+   "ipa": "/əˈnɑːməli/",
+   "meaning_vi": "dị tật",
+   "category": "disease",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s26",
+     "surface": "anomalies"
+    }
+   ]
+  },
+  {
+   "id": "gusher",
+   "term": "gusher",
+   "pos": "noun",
+   "ipa": "/ˈɡʌʃər/",
+   "meaning_vi": "phụt dịch não tủy",
+   "category": "sign",
+   "level": 3,
+   "definition_vi": "Dịch não tủy trào mạnh khi mở tai trong dị dạng.",
+   "occurrences": [
+    {
+     "sentence_id": "s26",
+     "surface": "gushers",
+     "vi_surface": "phụt dịch não tủy"
+    }
+   ]
+  },
+  {
+   "id": "external-auditory-canal",
+   "term": "external auditory canal",
+   "pos": "noun phrase",
+   "ipa": "/ɪkˈstɜːrnəl ˈɔːdɪtɔːri kəˈnæl/",
+   "meaning_vi": "ống tai ngoài",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "EAC",
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "external auditory canal",
+     "vi_surface": "ống tai ngoài"
+    }
+   ]
+  },
+  {
+   "id": "mastoid",
+   "term": "mastoid",
+   "pos": "noun",
+   "ipa": "/ˈmæstɔɪd/",
+   "meaning_vi": "xương chũm",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần xương thái dương sau tai, chứa các tế bào khí.",
+   "morphology": [
+    {
+     "part": "mast-",
+     "type": "root",
+     "meaning_vi": "vú"
+    },
+    {
+     "part": "-oid",
+     "type": "suffix",
+     "meaning_vi": "giống như"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "mastoid",
+     "vi_surface": "xương chũm"
+    }
+   ]
+  },
+  {
+   "id": "electrode-array",
+   "term": "electrode array",
+   "pos": "noun phrase",
+   "ipa": "/ɪˈlɛktroʊd əˈreɪ/",
+   "meaning_vi": "dải điện cực",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Dãy điện cực luồn vào ốc tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s29",
+     "surface": "electrode array",
+     "vi_surface": "dải điện cực"
+    }
+   ]
+  },
+  {
+   "id": "electrode",
+   "term": "electrode",
+   "pos": "noun",
+   "ipa": "/ɪˈlɛktroʊd/",
+   "meaning_vi": "điện cực",
+   "category": "instrument",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s30",
+     "surface": "electrodes",
+     "vi_surface": "điện cực"
+    }
+   ]
+  },
+  {
+   "id": "compression",
+   "term": "compression",
+   "pos": "noun",
+   "ipa": "/kəmˈprɛʃən/",
+   "meaning_vi": "nén",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Khuếch đại âm nhỏ nhiều hơn âm lớn để vừa dải nghe còn lại.",
+   "occurrences": [
+    {
+     "sentence_id": "s34",
+     "surface": "compression"
+    }
+   ]
+  },
+  {
+   "id": "receiver-stimulator",
+   "term": "receiver-stimulator",
+   "pos": "noun phrase",
+   "ipa": "/rɪˈsiːvər ˈstɪmjʊleɪtər/",
+   "meaning_vi": "bộ thu – kích thích",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Phần cấy dưới da nhận tín hiệu và phát xung điện tới điện cực.",
+   "occurrences": [
+    {
+     "sentence_id": "s38",
+     "surface": "receiver-stimulator",
+     "vi_surface": "bộ thu – kích thích"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1133 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch17",
+ "lesson_id": "ch17-l05",
+ "title_en": "Complications",
+ "title_vi": "Biến chứng",
+ "specialty": "ent",
+ "source": {
+  "pages": "255-256"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "255"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "page_marker",
+   "page": "256"
+  },
+  {
+   "id": "b5",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s15"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s16"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s17"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s18",
+    "s19",
+    "s20",
+    "s21"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s22"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "references",
+   "items": [
+    {
+     "sentence_ids": [
+      "s23"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s24"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s25"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s26"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s27"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s28"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s29"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s30"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s31"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s32"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s33"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s34"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s35"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s36"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s37"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s38"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s39"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s40"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s41"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s42"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s43"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s44"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s45"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s46"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s47"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s48"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s49"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s50"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s51"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s52"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s53"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s54"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s55"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s56"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s57"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s58"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s59"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s60"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s61"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s62"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s63"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s64"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s65"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s66"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s67"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s68"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s69"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s70"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s71"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s72"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s73"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s74"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s75"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s76"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s77"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s78"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s79"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s80"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s81"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s82"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s83"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s84"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s85"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s86"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s87"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s88"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s89"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s90"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s91"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s92"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s93"
+     ]
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Complications",
+   "vi": "Biến chứng"
+  },
+  {
+   "id": "s2",
+   "en": "In the phase I clinical trial, four of seven devices (57%) malfunctioned and required explantation due to failure of the hermetic seal [64].",
+   "vi": "Trong thử nghiệm lâm sàng pha I, bốn trong bảy thiết bị (57%) bị trục trặc và phải tháo bỏ do hỏng lớp hàn kín [ 64 ]."
+  },
+  {
+   "id": "s3",
+   "en": "Two other studies reported explantations for device malfunction, including 3 of 13 devices (23%) in the series by Gerard and 3 of 57 devices (5%) in the phase II clinical trial [63, 66].",
+   "vi": "Hai nghiên cứu khác báo cáo việc tháo thiết bị do trục trặc, gồm 3 trong 13 thiết bị (23%) trong loạt ca của Gerard và 3 trong 57 thiết bị (5%) trong thử nghiệm lâm sàng pha II [ 63 , 66 ]."
+  },
+  {
+   "id": "s4",
+   "en": "Wound infections requiring explantation occurred in 1 of 7 patients (14%) in the phase I trial, 1 of 57 patients (2%) in the phase II trial, and 2 of 13 patients (15%) in the series by Gerard and colleagues.[636466]",
+   "vi": "Nhiễm khuẩn vết mổ phải tháo thiết bị xảy ra ở 1 trong 7 bệnh nhân (14%) trong thử nghiệm pha I, 1 trong 57 bệnh nhân (2%) trong thử nghiệm pha II và 2 trong 13 bệnh nhân (15%) trong loạt ca của Gerard và cộng sự.[63 64 66]"
+  },
+  {
+   "id": "s5",
+   "en": "Walsh et al. reported explantation in 6 of 116 patients (13.8%) due to device exposure or infection.",
+   "vi": "Walsh và cộng sự báo cáo tháo thiết bị ở 6 trong 116 bệnh nhân (13,8%) do lộ thiết bị hoặc nhiễm khuẩn."
+  },
+  {
+   "id": "s6",
+   "en": "This case series also reported lower complication rates with increasing surgeon experience [69].",
+   "vi": "Loạt ca này cũng ghi nhận tỷ lệ biến chứng giảm dần khi phẫu thuật viên có thêm kinh nghiệm [ 69 ]."
+  },
+  {
+   "id": "s7",
+   "en": "Facial paresis occurred in several studies, including permanent paralysis reported in 2 of 57 patients (4%) in the phase II trial and 1 of 10 patients (10%) in a study by Memari [66, 67].",
+   "vi": "Liệt nhẹ dây thần kinh mặt gặp trong một số nghiên cứu, trong đó liệt vĩnh viễn được báo cáo ở 2 trong 57 bệnh nhân (4%) trong thử nghiệm pha II và 1 trong 10 bệnh nhân (10%) trong nghiên cứu của Memari [ 66 , 67 ]."
+  },
+  {
+   "id": "s8",
+   "en": "However, in the 5-year follow-up study for the phase II trial, the previous reported permanent facial paralysis had resolved [65].",
+   "vi": "Tuy nhiên, trong nghiên cứu theo dõi 5 năm của thử nghiệm pha II, trường hợp liệt mặt vĩnh viễn từng được báo cáo trước đó đã hồi phục [ 65 ]."
+  },
+  {
+   "id": "s9",
+   "en": "Temporary paresis has been reported in 1 of 13 patients (8%) by Gerard, 2 of 57 (4%) in the phase II trial, 1 of 10 (10%) by Memari, and in 3 of 34 (9%) and 5 of 41 (12%) patients in two studies by Barbara and colleagues [61, 63, 66, 67, 70].",
+   "vi": "Liệt nhẹ tạm thời được báo cáo ở 1 trong 13 bệnh nhân (8%) của Gerard, 2 trong 57 (4%) trong thử nghiệm pha II, 1 trong 10 (10%) của Memari, và ở 3 trong 34 (9%) cùng 5 trong 41 (12%) bệnh nhân trong hai nghiên cứu của Barbara và cộng sự [ 61 , 63 , 66 , 67 , 70 ]."
+  },
+  {
+   "id": "s10",
+   "en": "Possible contributors to the higher likelihood of delayed facial paresis in Esteem surgery have included thermal damage from the drill during the extended facial recess approach, required resection of the chorda tympani nerve, postoperative swelling of the nerve secondary to the laser, or sustained elevated temperature from cement curing [70].",
+   "vi": "Những yếu tố có thể góp phần làm tăng khả năng liệt mặt muộn trong phẫu thuật Esteem gồm tổn thương nhiệt do mũi khoan khi mở rộng ngách mặt, việc buộc phải cắt dây thừng nhĩ, phù nề dây thần kinh sau mổ do laser, hoặc nhiệt độ tăng kéo dài khi xi măng đông cứng [ 70 ]."
+  },
+  {
+   "id": "s11",
+   "en": "Other complications reported included pain, tinnitus, taste disturbance, and wound complications not requiring explantation [60, 63, 64, 66, 67].",
+   "vi": "Các biến chứng khác được báo cáo gồm đau, ù tai, rối loạn vị giác và biến chứng vết mổ không phải tháo thiết bị [ 60 , 63 , 64 , 66 , 67 ]."
+  },
+  {
+   "id": "s12",
+   "en": "A recent publication by Shohet and colleagues reports exclusively on revision procedures for the Envoy Esteem.",
+   "vi": "Một công bố gần đây của Shohet và cộng sự báo cáo riêng về các lần mổ lại với Envoy Esteem."
+  },
+  {
+   "id": "s13",
+   "en": "Included are 60 revisions, with 27% due to wound issues, although most patients were noted to have risk factors predisposing them to their complication.",
+   "vi": "Nghiên cứu gồm 60 lần mổ lại, trong đó 27% do vấn đề vết mổ, tuy phần lớn bệnh nhân đều có yếu tố nguy cơ dẫn tới biến chứng đó."
+  },
+  {
+   "id": "s14",
+   "en": "Another 73% were due to device issues, notably device dysfunction and adverse body reactions to the device (i.e., middle ear adhesions) [71].",
+   "vi": "73% còn lại do vấn đề của thiết bị, đáng chú ý là thiết bị hoạt động bất thường và phản ứng bất lợi của cơ thể với thiết bị (ví dụ dính trong tai giữa) [ 71 ]."
+  },
+  {
+   "id": "s15",
+   "en": "MRI Compatibility",
+   "vi": "Tương thích MRI"
+  },
+  {
+   "id": "s16",
+   "en": "As of 2018, the Envoy Esteem is MRI conditional for 1.5 T and 3.0 T scanning environments per the FDA.",
+   "vi": "Từ năm 2018, Envoy Esteem được FDA xếp loại MRI có điều kiện với môi trường chụp 1,5 T và 3,0 T."
+  },
+  {
+   "id": "s17",
+   "en": "Summary",
+   "vi": "Tóm tắt"
+  },
+  {
+   "id": "s18",
+   "en": "The field of active middle ear implants is rapidly evolving, and these devices represent an important hearing rehabilitation option for patients who do not benefit from conventional hearing aids.",
+   "vi": "Lĩnh vực cấy ghép tai giữa chủ động đang phát triển nhanh chóng, và những thiết bị này là một lựa chọn phục hồi chức năng nghe quan trọng cho bệnh nhân không thu được lợi ích từ máy trợ thính thông thường."
+  },
+  {
+   "id": "s19",
+   "en": "There is tremendous potential to overcome the limitations of conventional amplification, and patientreported outcomes are positive.",
+   "vi": "Tiềm năng khắc phục các hạn chế của khuếch đại thông thường là rất lớn, và kết quả do người bệnh tự đánh giá cũng tích cực."
+  },
+  {
+   "id": "s20",
+   "en": "Nonetheless, the lack of insurance coverage for these devices poses a significant barrier to widespread adoption of their use in hearing rehabilitation.",
+   "vi": "Tuy nhiên, việc bảo hiểm không chi trả cho những thiết bị này là rào cản đáng kể đối với việc ứng dụng rộng rãi trong phục hồi chức năng nghe."
+  },
+  {
+   "id": "s21",
+   "en": "With time, introduction of technological and surgical advances have the potential to decrease costs and make these devices more cost-effective and widely available.",
+   "vi": "Theo thời gian, những tiến bộ về công nghệ và kỹ thuật mổ có tiềm năng làm giảm chi phí, giúp các thiết bị này hiệu quả hơn về chi phí và phổ biến hơn."
+  },
+  {
+   "id": "s22",
+   "en": "References",
+   "vi": "Tài liệu tham khảo"
+  },
+  {
+   "id": "s23",
+   "en": "Goman AM, Lin FR. Prevalence of hearing loss by severity in the United States. Am J Public Health. 2016;106(10):1820–2. https:// doi.org/10.2105/AJPH.2016.303299. [published Online First: 20160823]. PMID: 27552261 PMC5024365",
+   "vi": "Goman AM, Lin FR. Prevalence of hearing loss by severity in the United States. Am J Public Health. 2016;106(10):1820–2. https:// doi.org/10.2105/AJPH.2016.303299. [published Online First: 20160823]. PMID: 27552261 PMC5024365",
+   "no_translate": true
+  },
+  {
+   "id": "s24",
+   "en": "Reed NS, Garcia-Morales E, Willink A. Trends in hearing aid ownership among older adults in the United States from 2011 to 2018. JAMA Intern Med. 2021;181(3):383–5.",
+   "vi": "Reed NS, Garcia-Morales E, Willink A. Trends in hearing aid ownership among older adults in the United States from 2011 to 2018. JAMA Intern Med. 2021;181(3):383–5.",
+   "no_translate": true
+  },
+  {
+   "id": "s25",
+   "en": "Kochkin S. MarkeTrak V:“why my hearing aids are in the drawer”: the consumers' perspective. Hear J. 2000;53(2):34–6.",
+   "vi": "Kochkin S. MarkeTrak V:“why my hearing aids are in the drawer”: the consumers' perspective. Hear J. 2000;53(2):34–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s26",
+   "en": "Emmett SD, Francis HW. The socioeconomic impact of hearing loss in U.S. adults. Otol Neurotol. 2015;36(3):545–50. https://doi. org/10.1097/mao.0000000000000562. [published Online First: 2014/08/28]. PMID: 25158616 PMC4466103",
+   "vi": "Emmett SD, Francis HW. The socioeconomic impact of hearing loss in U.S. adults. Otol Neurotol. 2015;36(3):545–50. https://doi. org/10.1097/mao.0000000000000562. [published Online First: 2014/08/28]. PMID: 25158616 PMC4466103",
+   "no_translate": true
+  },
+  {
+   "id": "s27",
+   "en": "Jung D, Bhattacharyya N. Association of hearing loss with decreased employment and income among adults in the United States. Ann Otol Rhinol Laryngol. 2012;121(12):771–5. https:// doi.org/10.1177/000348941212101201. [published Online First: 2013/01/25]. PMID: 23342548",
+   "vi": "Jung D, Bhattacharyya N. Association of hearing loss with decreased employment and income among adults in the United States. Ann Otol Rhinol Laryngol. 2012;121(12):771–5. https:// doi.org/10.1177/000348941212101201. [published Online First: 2013/01/25]. PMID: 23342548",
+   "no_translate": true
+  },
+  {
+   "id": "s28",
+   "en": "Mick P, Kawachi I, Lin FR. The association between hearing loss and social isolation in older adults. Otolaryngol Head Neck Surg. 2014;150(3):378–84. https://doi.org/10.1177/0194599813518021. [published Online First: 20140102]. PMID: 24384545",
+   "vi": "Mick P, Kawachi I, Lin FR. The association between hearing loss and social isolation in older adults. Otolaryngol Head Neck Surg. 2014;150(3):378–84. https://doi.org/10.1177/0194599813518021. [published Online First: 20140102]. PMID: 24384545",
+   "no_translate": true
+  },
+  {
+   "id": "s29",
+   "en": "Chen DS, Betz J, Yaffe K, et al. Association of hearing impairment with declines in physical functioning and the risk of disability in older adults. J Gerontol A Biol Sci Med Sci. 2015;70(5):654–61. https://doi.org/10.1093/gerona/glu207. [published Online First: 20141203]. PMID: 25477427. PMC4400396",
+   "vi": "Chen DS, Betz J, Yaffe K, et al. Association of hearing impairment with declines in physical functioning and the risk of disability in older adults. J Gerontol A Biol Sci Med Sci. 2015;70(5):654–61. https://doi.org/10.1093/gerona/glu207. [published Online First: 20141203]. PMID: 25477427. PMC4400396",
+   "no_translate": true
+  },
+  {
+   "id": "s30",
+   "en": "Lin FR, Yaffe K, Xia J, et al. Hearing loss and cognitive decline in older adults. JAMA Intern Med. 2013;173(4):293–9. https:// doi.org/10.1001/jamainternmed.2013.1868. PMID: 23337978. PMC3869227",
+   "vi": "Lin FR, Yaffe K, Xia J, et al. Hearing loss and cognitive decline in older adults. JAMA Intern Med. 2013;173(4):293–9. https:// doi.org/10.1001/jamainternmed.2013.1868. PMID: 23337978. PMC3869227",
+   "no_translate": true
+  },
+  {
+   "id": "s31",
+   "en": "Lin FR, Metter EJ, O'Brien RJ, Resnick SM, Zonderman AB, Ferrucci L. Hearing loss and incident dementia. Arch Neurol. 2011;68(2):214–20. https://doi.org/10.1001/archneurol.2010.362. PMID: 21320988. PMC3277836",
+   "vi": "Lin FR, Metter EJ, O'Brien RJ, Resnick SM, Zonderman AB, Ferrucci L. Hearing loss and incident dementia. Arch Neurol. 2011;68(2):214–20. https://doi.org/10.1001/archneurol.2010.362. PMID: 21320988. PMC3277836",
+   "no_translate": true
+  },
+  {
+   "id": "s32",
+   "en": "Snik AF, van Duijnhoven NT, Mylanus EA, Cremers CW. Estimated cost-effectiveness of active middle-ear implantation in hearingimpaired patients with severe external otitis. Arch Otolaryngol",
+   "vi": "Snik AF, van Duijnhoven NT, Mylanus EA, Cremers CW. Estimated cost-effectiveness of active middle-ear implantation in hearingimpaired patients with severe external otitis. Arch Otolaryngol",
+   "no_translate": true
+  },
+  {
+   "id": "s33",
+   "en": "Edfeldt L, Stromback K, Grendin J, et al. Evaluation of cost-utility in middle ear implantation in the 'Nordic School': a multicenter study in Sweden and Norway. Acta Otolaryngol. 2014;134(1):19–25. https://doi.org/10.3109/00016489.2013.834459. [published Online First: 20131121]. PMID: 24256038.",
+   "vi": "Edfeldt L, Stromback K, Grendin J, et al. Evaluation of cost-utility in middle ear implantation in the 'Nordic School': a multicenter study in Sweden and Norway. Acta Otolaryngol. 2014;134(1):19–25. https://doi.org/10.3109/00016489.2013.834459. [published Online First: 20131121]. PMID: 24256038.",
+   "no_translate": true
+  },
+  {
+   "id": "s34",
+   "en": "Carlson ML, Pelosi S, Haynes DS. Historical development of active middle ear implants. Otolaryngol Clin N Am. 2014;47(6):893–914. https://doi.org/10.1016/j.otc.2014.08.004. [published Online First: 20141001]. PMID: 25282038",
+   "vi": "Carlson ML, Pelosi S, Haynes DS. Historical development of active middle ear implants. Otolaryngol Clin N Am. 2014;47(6):893–914. https://doi.org/10.1016/j.otc.2014.08.004. [published Online First: 20141001]. PMID: 25282038",
+   "no_translate": true
+  },
+  {
+   "id": "s35",
+   "en": "Haynes DS, Young JA, Wanna GB, Glasscock ME 3rd. Middle ear implantable hearing devices: an overview. Trends Amplif. 2009;13(3):206–14. https://doi.org/10.1177/1084713809346262. PMID: 19762429. PMC4111438",
+   "vi": "Haynes DS, Young JA, Wanna GB, Glasscock ME 3rd. Middle ear implantable hearing devices: an overview. Trends Amplif. 2009;13(3):206–14. https://doi.org/10.1177/1084713809346262. PMID: 19762429. PMC4111438",
+   "no_translate": true
+  },
+  {
+   "id": "s36",
+   "en": "Banakis Hartl RM, Jenkins HA. Implantable hearing aids: where are we in 2020? Laryngoscope Investig Otolaryngol. 2020;5(6):1184–91. https://doi.org/10.1002/lio2.495. [published Online First: 20201106]. PMID: 33364411. PMC7752069",
+   "vi": "Banakis Hartl RM, Jenkins HA. Implantable hearing aids: where are we in 2020? Laryngoscope Investig Otolaryngol. 2020;5(6):1184–91. https://doi.org/10.1002/lio2.495. [published Online First: 20201106]. PMID: 33364411. PMC7752069",
+   "no_translate": true
+  },
+  {
+   "id": "s37",
+   "en": "Colletti V, Soli SD, Carner M, Colletti L. Treatment of mixed hearing losses via implantation of a vibratory transducer on the round window. Int J Audiol. 2006;45(10):600–8. https://doi. org/10.1080/14992020600840903. PMID: 17062502",
+   "vi": "Colletti V, Soli SD, Carner M, Colletti L. Treatment of mixed hearing losses via implantation of a vibratory transducer on the round window. Int J Audiol. 2006;45(10):600–8. https://doi. org/10.1080/14992020600840903. PMID: 17062502",
+   "no_translate": true
+  },
+  {
+   "id": "s38",
+   "en": "Colletti L, Mandala M, Colletti V. Long-term outcome of round window Vibrant SoundBridge implantation in extensive ossicular chain defects. Otolaryngol Head Neck Surg. 2013;149(1):134–41. https://doi.org/10.1177/0194599813486255. [published Online First: 20130412]. PMID: 23585147",
+   "vi": "Colletti L, Mandala M, Colletti V. Long-term outcome of round window Vibrant SoundBridge implantation in extensive ossicular chain defects. Otolaryngol Head Neck Surg. 2013;149(1):134–41. https://doi.org/10.1177/0194599813486255. [published Online First: 20130412]. PMID: 23585147",
+   "no_translate": true
+  },
+  {
+   "id": "s39",
+   "en": "Luers JC, Huttenbrink KB. Vibrant Soundbridge rehabilitation of conductive and mixed hearing loss. Otolaryngol Clin N Am. 2014;47(6):915–26. https://doi.org/10.1016/j.otc.2014.08.002. [published Online First: 20141003]. PMID: 25282039",
+   "vi": "Luers JC, Huttenbrink KB. Vibrant Soundbridge rehabilitation of conductive and mixed hearing loss. Otolaryngol Clin N Am. 2014;47(6):915–26. https://doi.org/10.1016/j.otc.2014.08.002. [published Online First: 20141003]. PMID: 25282039",
+   "no_translate": true
+  },
+  {
+   "id": "s40",
+   "en": "Streitberger C, Perotti M, Beltrame MA, Giarbini N. Vibrant Soundbridge for hearing restoration after chronic ear surgery. Rev Laryngol Otol Rhinol (Bord). 2009;130(2):83–8. PMID: 19813469",
+   "vi": "Streitberger C, Perotti M, Beltrame MA, Giarbini N. Vibrant Soundbridge for hearing restoration after chronic ear surgery. Rev Laryngol Otol Rhinol (Bord). 2009;130(2):83–8. PMID: 19813469",
+   "no_translate": true
+  },
+  {
+   "id": "s41",
+   "en": "Coordes A, Jahreiss L, Schonfeld U, Lenarz M. Active middle ear implant coupled bilaterally to the round window despite bilateral implanted stapes prostheses. Laryngoscope. 2017;127(2):500–3. https://doi.org/10.1002/lary.26087. [published Online First: 20160627]. PMID: 27346704",
+   "vi": "Coordes A, Jahreiss L, Schonfeld U, Lenarz M. Active middle ear implant coupled bilaterally to the round window despite bilateral implanted stapes prostheses. Laryngoscope. 2017;127(2):500–3. https://doi.org/10.1002/lary.26087. [published Online First: 20160627]. PMID: 27346704",
+   "no_translate": true
+  },
+  {
+   "id": "s42",
+   "en": "Claros P, Pujol MC. Active middle ear implants: Vibroplasty in children and adolescents with acquired or congenital middle ear disorders. Acta Otolaryngol. 2013;133(6):612–9. https://doi.org/10.3109/00016489.2013.765969. PMID: 23675812",
+   "vi": "Claros P, Pujol MC. Active middle ear implants: Vibroplasty in children and adolescents with acquired or congenital middle ear disorders. Acta Otolaryngol. 2013;133(6):612–9. https://doi.org/10.3109/00016489.2013.765969. PMID: 23675812",
+   "no_translate": true
+  },
+  {
+   "id": "s43",
+   "en": "Cremers CW, O'Connor AF, Helms J, et al. International consensus on Vibrant Soundbridge(R) implantation in children and adolescents. Int J Pediatr Otorhinolaryngol. 2010;74(11):1267–9. https:// doi.org/10.1016/j.ijporl.2010.07.028. [published Online First: 20100915]. PMID: 20828837.",
+   "vi": "Cremers CW, O'Connor AF, Helms J, et al. International consensus on Vibrant Soundbridge(R) implantation in children and adolescents. Int J Pediatr Otorhinolaryngol. 2010;74(11):1267–9. https:// doi.org/10.1016/j.ijporl.2010.07.028. [published Online First: 20100915]. PMID: 20828837.",
+   "no_translate": true
+  },
+  {
+   "id": "s44",
+   "en": "Ihler F, Kohler S, Meyer AC, et al. Mastoid cavity obliteration and Vibrant Soundbridge implantation for patients with mixed hearing loss. Laryngoscope. 2014;124(2):531–7. https://doi.org/10.1002/ lary.24180. [published Online First: 20130805]. PMID: 23918587",
+   "vi": "Ihler F, Kohler S, Meyer AC, et al. Mastoid cavity obliteration and Vibrant Soundbridge implantation for patients with mixed hearing loss. Laryngoscope. 2014;124(2):531–7. https://doi.org/10.1002/ lary.24180. [published Online First: 20130805]. PMID: 23918587",
+   "no_translate": true
+  },
+  {
+   "id": "s45",
+   "en": "Linder T, Schlegel C, DeMin N, van der Westhuizen S. Active middle ear implants in patients undergoing subtotal petrosectomy: new application for the Vibrant Soundbridge device and its implication for lateral cranium base surgery. Otol Neurotol. 2009;30(1):41–7. https://doi.org/10.1097/MAO.0b013e31818be812. PMID: 18849883",
+   "vi": "Linder T, Schlegel C, DeMin N, van der Westhuizen S. Active middle ear implants in patients undergoing subtotal petrosectomy: new application for the Vibrant Soundbridge device and its implication for lateral cranium base surgery. Otol Neurotol. 2009;30(1):41–7. https://doi.org/10.1097/MAO.0b013e31818be812. PMID: 18849883",
+   "no_translate": true
+  },
+  {
+   "id": "s46",
+   "en": "Henseler MA, Polanski JF, Schlegel C, Linder T. Active middle ear implants in patients undergoing subtotal petrosectomy: longterm follow-up. Otol Neurotol. 2014;35(3):437–41. https://doi. org/10.1097/MAO.0b013e31829e8391. PMID: 24492140",
+   "vi": "Henseler MA, Polanski JF, Schlegel C, Linder T. Active middle ear implants in patients undergoing subtotal petrosectomy: longterm follow-up. Otol Neurotol. 2014;35(3):437–41. https://doi. org/10.1097/MAO.0b013e31829e8391. PMID: 24492140",
+   "no_translate": true
+  },
+  {
+   "id": "s47",
+   "en": "Schraven SP, Gromann W, Rak K, Shehata-Dieler W, Hagen R, Mlynski R. Long-term stability of the active middle-ear implant with floating-mass transducer technology: a single-center study. Otol Neurotol. 2016;37(3):252–66. https://doi.org/10.1097/ MAO.0000000000000943. PMID: 26796211",
+   "vi": "Schraven SP, Gromann W, Rak K, Shehata-Dieler W, Hagen R, Mlynski R. Long-term stability of the active middle-ear implant with floating-mass transducer technology: a single-center study. Otol Neurotol. 2016;37(3):252–66. https://doi.org/10.1097/ MAO.0000000000000943. PMID: 26796211",
+   "no_translate": true
+  },
+  {
+   "id": "s48",
+   "en": "Kahue CN, Carlson ML, Daugherty JA, Haynes DS, Glasscock ME 3rd. Middle ear implants for rehabilitation of sensorineural hearing loss: a systematic review of FDA approved devices. Otol Neurotol. 2014;35(7):1228–37. https://doi.org/10.1097/ MAO.0000000000000341. PMID: 24643033",
+   "vi": "Kahue CN, Carlson ML, Daugherty JA, Haynes DS, Glasscock ME 3rd. Middle ear implants for rehabilitation of sensorineural hearing loss: a systematic review of FDA approved devices. Otol Neurotol. 2014;35(7):1228–37. https://doi.org/10.1097/ MAO.0000000000000341. PMID: 24643033",
+   "no_translate": true
+  },
+  {
+   "id": "s49",
+   "en": "Spiegel JL, Kutsch L, Jakob M, Weiss BG, Canis M, Ihler F. Longterm stability and functional outcome of an active middle ear implant regarding different coupling sites. Otol Neurotol. 2020;41(1):60–7. https://doi.org/10.1097/MAO.0000000000002418. PMID: 31746816",
+   "vi": "Spiegel JL, Kutsch L, Jakob M, Weiss BG, Canis M, Ihler F. Longterm stability and functional outcome of an active middle ear implant regarding different coupling sites. Otol Neurotol. 2020;41(1):60–7. https://doi.org/10.1097/MAO.0000000000002418. PMID: 31746816",
+   "no_translate": true
+  },
+  {
+   "id": "s50",
+   "en": "Schmuziger N, Schimmann F, aWengen D, Patscheke J, Probst R. Long-term assessment after implantation of the Vibrant Soundbridge device. Otol Neurotol. 2006;27(2):183–8. https://doi. org/10.1097/01.mao.0000199754.51815.70. PMID: 16436987",
+   "vi": "Schmuziger N, Schimmann F, aWengen D, Patscheke J, Probst R. Long-term assessment after implantation of the Vibrant Soundbridge device. Otol Neurotol. 2006;27(2):183–8. https://doi. org/10.1097/01.mao.0000199754.51815.70. PMID: 16436987",
+   "no_translate": true
+  },
+  {
+   "id": "s51",
+   "en": "Sziklai I, Szilvássy J. Functional gain and speech understanding obtained by Vibrant Soundbridge or by open-fit hearing aid. Acta Otolaryngol. 2011;131(4):428–33.",
+   "vi": "Sziklai I, Szilvássy J. Functional gain and speech understanding obtained by Vibrant Soundbridge or by open-fit hearing aid. Acta Otolaryngol. 2011;131(4):428–33.",
+   "no_translate": true
+  },
+  {
+   "id": "s52",
+   "en": "Todt I, Seidl RO, Gross M, Ernst A. Comparison of different vibrant soundbridge audioprocessors with conventional hearing AIDS. Otol Neurotol. 2002;23(5):669–73. https://doi.org/10.1097/00129492-200209000-00012. PMID: 12218618",
+   "vi": "Todt I, Seidl RO, Gross M, Ernst A. Comparison of different vibrant soundbridge audioprocessors with conventional hearing AIDS. Otol Neurotol. 2002;23(5):669–73. https://doi.org/10.1097/00129492-200209000-00012. PMID: 12218618",
+   "no_translate": true
+  },
+  {
+   "id": "s53",
+   "en": "Uziel A, Mondain M, Hagen P, Dejean F, Doucet G. Rehabilitation for high-frequency sensorineural hearing impairment in adults with the symphonix vibrant soundbridge: a comparative study. Otol Neurotol. 2003;24(5):775–83. https://doi.org/10.1097/00129492-200309000-00015. PMID: 14501456",
+   "vi": "Uziel A, Mondain M, Hagen P, Dejean F, Doucet G. Rehabilitation for high-frequency sensorineural hearing impairment in adults with the symphonix vibrant soundbridge: a comparative study. Otol Neurotol. 2003;24(5):775–83. https://doi.org/10.1097/00129492-200309000-00015. PMID: 14501456",
+   "no_translate": true
+  },
+  {
+   "id": "s54",
+   "en": "Fraysse B, Lavieille JP, Schmerber S, et al. A multicenter study of the Vibrant Soundbridge middle ear implant: early clinical results and experience. Otol Neurotol. 2001;22(6):952–61. https://doi. org/10.1097/00129492-200111000-00041. PMID: 11698825.",
+   "vi": "Fraysse B, Lavieille JP, Schmerber S, et al. A multicenter study of the Vibrant Soundbridge middle ear implant: early clinical results and experience. Otol Neurotol. 2001;22(6):952–61. https://doi. org/10.1097/00129492-200111000-00041. PMID: 11698825.",
+   "no_translate": true
+  },
+  {
+   "id": "s55",
+   "en": "Truy E, Philibert B, Vesson JF, Labassi S, Collet L. Vibrant soundbridge versus conventional hearing aid in sensorineural high-frequency hearing loss: a prospective study. Otol Neurotol. 2008;29(5):684–7. https://doi.org/10.1097/ MAO.0b013e31817156df. PMID: 18434928",
+   "vi": "Truy E, Philibert B, Vesson JF, Labassi S, Collet L. Vibrant soundbridge versus conventional hearing aid in sensorineural high-frequency hearing loss: a prospective study. Otol Neurotol. 2008;29(5):684–7. https://doi.org/10.1097/ MAO.0b013e31817156df. PMID: 18434928",
+   "no_translate": true
+  },
+  {
+   "id": "s56",
+   "en": "Luetje CM, Brackman D, Balkany TJ, et al. Phase III clinical trial results with the Vibrant Soundbridge implantable middle ear hearing device: a prospective controlled multicenter study. Otolaryngol Head Neck Surg. 2002;126(2):97–107. https://doi.org/10.1067/ mhn.2002.122182. PMID: 11870337",
+   "vi": "Luetje CM, Brackman D, Balkany TJ, et al. Phase III clinical trial results with the Vibrant Soundbridge implantable middle ear hearing device: a prospective controlled multicenter study. Otolaryngol Head Neck Surg. 2002;126(2):97–107. https://doi.org/10.1067/ mhn.2002.122182. PMID: 11870337",
+   "no_translate": true
+  },
+  {
+   "id": "s57",
+   "en": "Boeheim K, Pok SM, Schloegel M, Filzmoser P. Active middle ear implant compared with open-fit hearing aid in sloping high-frequency sensorineural hearing loss. Otol Neurotol. https://doi.org/10.1097/ MAO.0b013e3181cabd42. PMID: 20042907. 2010;31(3):424–9.",
+   "vi": "Boeheim K, Pok SM, Schloegel M, Filzmoser P. Active middle ear implant compared with open-fit hearing aid in sloping high-frequency sensorineural hearing loss. Otol Neurotol. https://doi.org/10.1097/ MAO.0b013e3181cabd42. PMID: 20042907. 2010;31(3):424–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s58",
+   "en": "Pok SM, Schlogel M, Boheim K. Clinical experience with the active middle ear implant Vibrant Soundbridge in sensorineural hearing loss. Adv Otorhinolaryngol. 2010;69:51–8. https://doi. org/10.1159/000318522. [published Online First: 20100705]. PMID: 20610914",
+   "vi": "Pok SM, Schlogel M, Boheim K. Clinical experience with the active middle ear implant Vibrant Soundbridge in sensorineural hearing loss. Adv Otorhinolaryngol. 2010;69:51–8. https://doi. org/10.1159/000318522. [published Online First: 20100705]. PMID: 20610914",
+   "no_translate": true
+  },
+  {
+   "id": "s59",
+   "en": "Snik AF, Cremers CW. Vibrant semi-implantable hearing device with digital sound processing: effective gain and speech perception. Arch Otolaryngol Head Neck Surg. 2001;127(12):1433–7. https:// doi.org/10.1001/archotol.127.12.1433. PMID: 11735810",
+   "vi": "Snik AF, Cremers CW. Vibrant semi-implantable hearing device with digital sound processing: effective gain and speech perception. Arch Otolaryngol Head Neck Surg. 2001;127(12):1433–7. https:// doi.org/10.1001/archotol.127.12.1433. PMID: 11735810",
+   "no_translate": true
+  },
+  {
+   "id": "s60",
+   "en": "Ernst A, Todt I, Wagner J. Safety and effectiveness of the Vibrant Soundbridge in treating conductive and mixed hearing loss: a systematic review. Laryngoscope. 2016;126(6):1451–7. https:// doi.org/10.1002/lary.25670. [published Online First: 20151015]. PMID: 26468033",
+   "vi": "Ernst A, Todt I, Wagner J. Safety and effectiveness of the Vibrant Soundbridge in treating conductive and mixed hearing loss: a systematic review. Laryngoscope. 2016;126(6):1451–7. https:// doi.org/10.1002/lary.25670. [published Online First: 20151015]. PMID: 26468033",
+   "no_translate": true
+  },
+  {
+   "id": "s61",
+   "en": "Monini S, Bianchi A, Talamonti R, Atturo F, Filippi C, Barbara M. Patient satisfaction after auditory implant surgery: ten-year experience from a single implanting unit center. Acta Otolaryngol. 2017;137(4):389–97. https://doi.org/10.1080/00016489.2016.1258 733. [published Online First: 20161205]. PMID: 27918233",
+   "vi": "Monini S, Bianchi A, Talamonti R, Atturo F, Filippi C, Barbara M. Patient satisfaction after auditory implant surgery: ten-year experience from a single implanting unit center. Acta Otolaryngol. 2017;137(4):389–97. https://doi.org/10.1080/00016489.2016.1258 733. [published Online First: 20161205]. PMID: 27918233",
+   "no_translate": true
+  },
+  {
+   "id": "s62",
+   "en": "Bruchhage KL, Leichtle A, Schonweiler R, et al. Systematic review to evaluate the safety, efficacy and economical outcomes of the Vibrant Soundbridge for the treatment of sensorineural hearing loss. Eur Arch Otorhinolaryngol. 2017;274(4):1797–806. https:// doi.org/10.1007/s00405-016-4361-2. [published Online First: 20161031]. PMID: 27796557",
+   "vi": "Bruchhage KL, Leichtle A, Schonweiler R, et al. Systematic review to evaluate the safety, efficacy and economical outcomes of the Vibrant Soundbridge for the treatment of sensorineural hearing loss. Eur Arch Otorhinolaryngol. 2017;274(4):1797–806. https:// doi.org/10.1007/s00405-016-4361-2. [published Online First: 20161031]. PMID: 27796557",
+   "no_translate": true
+  },
+  {
+   "id": "s63",
+   "en": "Zwartenkot JW, Hashemi J, Cremers CW, Mulder JJ, Snik AF. Active middle ear implantation for patients with sensorineural hearing loss and external otitis: long-term outcome in patient satisfaction. Otol Neurotol. 2013;34(5):855–61. https://doi.org/10.1097/ MAO.0b013e31828f47c2. PMID: 23739560",
+   "vi": "Zwartenkot JW, Hashemi J, Cremers CW, Mulder JJ, Snik AF. Active middle ear implantation for patients with sensorineural hearing loss and external otitis: long-term outcome in patient satisfaction. Otol Neurotol. 2013;34(5):855–61. https://doi.org/10.1097/ MAO.0b013e31828f47c2. PMID: 23739560",
+   "no_translate": true
+  },
+  {
+   "id": "s64",
+   "en": "Seebacher J, Weichbold V, Schorg P, et al. Subjective hearing impression and quality of life in patients with bilateral active middle ear implants. Otol Neurotol. 2020;41(6):e641–e47. https://doi. org/10.1097/MAO.0000000000002630. PMID: 32569243",
+   "vi": "Seebacher J, Weichbold V, Schorg P, et al. Subjective hearing impression and quality of life in patients with bilateral active middle ear implants. Otol Neurotol. 2020;41(6):e641–e47. https://doi. org/10.1097/MAO.0000000000002630. PMID: 32569243",
+   "no_translate": true
+  },
+  {
+   "id": "s65",
+   "en": "Zwartenkot JW, Mulder JJ, Snik AF, Cremers CW, Mylanus EA. Active middle ear implantation: long-term medical and technical follow-up, implant survival, and complications. Otol Neurotol. 2016;37(5):513–9. https://doi.org/10.1097/ MAO.0000000000001015. PMID: 27023016",
+   "vi": "Zwartenkot JW, Mulder JJ, Snik AF, Cremers CW, Mylanus EA. Active middle ear implantation: long-term medical and technical follow-up, implant survival, and complications. Otol Neurotol. 2016;37(5):513–9. https://doi.org/10.1097/ MAO.0000000000001015. PMID: 27023016",
+   "no_translate": true
+  },
+  {
+   "id": "s66",
+   "en": "Wagner JH, Ernst A, Todt I. Magnet resonance imaging safety of the Vibrant Soundbridge system: a review. Otol Neurotol. 2011;32(7):1040–6. https://doi.org/10.1097/ MAO.0b013e31822a9816. PMID: 21844783",
+   "vi": "Wagner JH, Ernst A, Todt I. Magnet resonance imaging safety of the Vibrant Soundbridge system: a review. Otol Neurotol. 2011;32(7):1040–6. https://doi.org/10.1097/ MAO.0b013e31822a9816. PMID: 21844783",
+   "no_translate": true
+  },
+  {
+   "id": "s67",
+   "en": "Renninger D, Ernst A, Todt I. MRI scanning in patients implanted with a round window or stapes coupled floating mass transducer of the Vibrant Soundbridge. Acta Otolaryngol. 2016;136(3):241–4. https://doi.org/10.3109/00016489.2015.1115552. [published Online First: 20151201]. PMID: 26624271",
+   "vi": "Renninger D, Ernst A, Todt I. MRI scanning in patients implanted with a round window or stapes coupled floating mass transducer of the Vibrant Soundbridge. Acta Otolaryngol. 2016;136(3):241–4. https://doi.org/10.3109/00016489.2015.1115552. [published Online First: 20151201]. PMID: 26624271",
+   "no_translate": true
+  },
+  {
+   "id": "s68",
+   "en": "MED-EL. Secondary Magnetic Resonance Imaging with the SOUNDBRIDGE VORP 503. https://s3.medel.com/pdf/VSB_ relaunch/29079EN_r1_0_VSBmriFS%20%28AUS%29.pdf. Accessed 6/2026.",
+   "vi": "MED-EL. Secondary Magnetic Resonance Imaging with the SOUNDBRIDGE VORP 503. https://s3.medel.com/pdf/VSB_ relaunch/29079EN_r1_0_VSBmriFS%20%28AUS%29.pdf. Accessed 6/2026.",
+   "no_translate": true
+  },
+  {
+   "id": "s69",
+   "en": "Schnabl J, Wolf-Magele A, Pok SM, Hirtler L, Heinz G, Sprinzl GM. Magnetic resonance imaging compatibility of a new generation of active middle ear implant: a clinically relevant temporal bone laboratory study. Otol Neurotol. 2016;37(7):e222–7. https://doi.org/10.1097/MAO.0000000000001097. PMID: 27273396",
+   "vi": "Schnabl J, Wolf-Magele A, Pok SM, Hirtler L, Heinz G, Sprinzl GM. Magnetic resonance imaging compatibility of a new generation of active middle ear implant: a clinically relevant temporal bone laboratory study. Otol Neurotol. 2016;37(7):e222–7. https://doi.org/10.1097/MAO.0000000000001097. PMID: 27273396",
+   "no_translate": true
+  },
+  {
+   "id": "s70",
+   "en": "Hough JV, Dyer RK Jr, Matthews P, Wood MW. Semiimplantable electromagnetic middle ear hearing device for moderate to severe sensorineural hearing loss. Otolaryngol Clin N Am. 2001;34(2):401–16. https://doi.org/10.1016/s0030-6665(05)70339-x. PMID: 11382578",
+   "vi": "Hough JV, Dyer RK Jr, Matthews P, Wood MW. Semiimplantable electromagnetic middle ear hearing device for moderate to severe sensorineural hearing loss. Otolaryngol Clin N Am. 2001;34(2):401–16. https://doi.org/10.1016/s0030-6665(05)70339-x. PMID: 11382578",
+   "no_translate": true
+  },
+  {
+   "id": "s71",
+   "en": "Hough JV, Matthews P, Wood MW, Dyer RK Jr. Middle ear electromagnetic semi-implantable hearing device: results of the phase II SOUNDTEC direct system clinical trial. Otol Neurotol. 2002;23(6):895–903. https://doi.org/10.1097/00129492-200211000-00015. PMID: 12438853",
+   "vi": "Hough JV, Matthews P, Wood MW, Dyer RK Jr. Middle ear electromagnetic semi-implantable hearing device: results of the phase II SOUNDTEC direct system clinical trial. Otol Neurotol. 2002;23(6):895–903. https://doi.org/10.1097/00129492-200211000-00015. PMID: 12438853",
+   "no_translate": true
+  },
+  {
+   "id": "s72",
+   "en": "Pelosi S, Carlson ML, Glasscock ME 3rd. Implantable hearing devices: the Ototronix MAXUM system. Otolaryngol Clin N Am. 2014;47(6):953–65. https://doi.org/10.1016/j.otc.2014.08.003. [published Online First: 20141005]. PMID: 25293787",
+   "vi": "Pelosi S, Carlson ML, Glasscock ME 3rd. Implantable hearing devices: the Ototronix MAXUM system. Otolaryngol Clin N Am. 2014;47(6):953–65. https://doi.org/10.1016/j.otc.2014.08.003. [published Online First: 20141005]. PMID: 25293787",
+   "no_translate": true
+  },
+  {
+   "id": "s73",
+   "en": "Shohet JA, Gende DM, Bibee J, Patzkowski G, Tanita C. Speech perception gap is predictive of an active middle ear implant advantage. Otol Neurotol. 2020;41(5):663–8. https://doi.org/10.1097/ MAO.0000000000002589. PMID: 32412724",
+   "vi": "Shohet JA, Gende DM, Bibee J, Patzkowski G, Tanita C. Speech perception gap is predictive of an active middle ear implant advantage. Otol Neurotol. 2020;41(5):663–8. https://doi.org/10.1097/ MAO.0000000000002589. PMID: 32412724",
+   "no_translate": true
+  },
+  {
+   "id": "s74",
+   "en": "Chang CYJ, Spearman M, Spearman B, McCraney A, Glasscock ME 3rd. Comparison of an electromagnetic middle ear implant and hearing aid word recognition performance to word recognition performance obtained under earphones. Otol Neurotol. 2017;38(9):1308–14. https://doi.org/10.1097/ MAO.0000000000001554. PMID: 28885481.",
+   "vi": "Chang CYJ, Spearman M, Spearman B, McCraney A, Glasscock ME 3rd. Comparison of an electromagnetic middle ear implant and hearing aid word recognition performance to word recognition performance obtained under earphones. Otol Neurotol. 2017;38(9):1308–14. https://doi.org/10.1097/ MAO.0000000000001554. PMID: 28885481.",
+   "no_translate": true
+  },
+  {
+   "id": "s75",
+   "en": "Dyer RK, Spearman M, Spearman B, McCraney A. Evaluating speech perception of the MAXUM middle ear implant versus speech perception under inserts. Laryngoscope. 2018;128(2):456–60. https://doi.org/10.1002/lary.26605. [published Online First: 20170605]. PMID: 28581120",
+   "vi": "Dyer RK, Spearman M, Spearman B, McCraney A. Evaluating speech perception of the MAXUM middle ear implant versus speech perception under inserts. Laryngoscope. 2018;128(2):456–60. https://doi.org/10.1002/lary.26605. [published Online First: 20170605]. PMID: 28581120",
+   "no_translate": true
+  },
+  {
+   "id": "s76",
+   "en": "McRackan TR, Clinkscales WB, Ahlstrom JB, Nguyen SA, Dubno JR. Factors associated with benefit of active middle ear implants compared to conventional hearing aids. Laryngoscope. 2018;128(9):2133–8. https://doi.org/10.1002/lary.27109. [published Online First: 20180226]. PMID: 29481695. PMC6109627",
+   "vi": "McRackan TR, Clinkscales WB, Ahlstrom JB, Nguyen SA, Dubno JR. Factors associated with benefit of active middle ear implants compared to conventional hearing aids. Laryngoscope. 2018;128(9):2133–8. https://doi.org/10.1002/lary.27109. [published Online First: 20180226]. PMID: 29481695. PMC6109627",
+   "no_translate": true
+  },
+  {
+   "id": "s77",
+   "en": "Silverstein H, Atkins J, Thompson JH Jr, Gilman N. Experience with the SOUNDTEC implantable hearing aid. Otol Neurotol. 2005;26(2):211–7. https://doi.org/10.1097/00129492-200503000-00014. PMID: 15793407",
+   "vi": "Silverstein H, Atkins J, Thompson JH Jr, Gilman N. Experience with the SOUNDTEC implantable hearing aid. Otol Neurotol. 2005;26(2):211–7. https://doi.org/10.1097/00129492-200503000-00014. PMID: 15793407",
+   "no_translate": true
+  },
+  {
+   "id": "s78",
+   "en": "Roland PS, Shoup AG, Shea MC, Richey HS, Jones DB. Verification of improved patient outcomes with a partially implantable hearing aid, The SOUNDTEC direct hearing system. Laryngoscope. 2001;111(10):1682–6. https://doi.org/10.1097/00005537-200110000-00002. PMID: 11801925",
+   "vi": "Roland PS, Shoup AG, Shea MC, Richey HS, Jones DB. Verification of improved patient outcomes with a partially implantable hearing aid, The SOUNDTEC direct hearing system. Laryngoscope. 2001;111(10):1682–6. https://doi.org/10.1097/00005537-200110000-00002. PMID: 11801925",
+   "no_translate": true
+  },
+  {
+   "id": "s79",
+   "en": "Hunter JB, Carlson ML, Glasscock ME 3rd. The ototronix MAXUM middle ear implant for severe high-frequency sensorineural hearing loss: preliminary results. Laryngoscope. 2016;126(9):2124–7. https://doi.org/10.1002/lary.25872. [published Online First: 20160312]. PMID: 26972428",
+   "vi": "Hunter JB, Carlson ML, Glasscock ME 3rd. The ototronix MAXUM middle ear implant for severe high-frequency sensorineural hearing loss: preliminary results. Laryngoscope. 2016;126(9):2124–7. https://doi.org/10.1002/lary.25872. [published Online First: 20160312]. PMID: 26972428",
+   "no_translate": true
+  },
+  {
+   "id": "s80",
+   "en": "Dyer RK Jr, Nakmali D, Dormer KJ. Magnetic resonance imaging compatibility and safety of the SOUNDTEC direct system. Laryngoscope. 2006;116(8):1321–33. https://doi.org/10.1097/01. mlg.0000230479.39551.4a. PMID: 16885731",
+   "vi": "Dyer RK Jr, Nakmali D, Dormer KJ. Magnetic resonance imaging compatibility and safety of the SOUNDTEC direct system. Laryngoscope. 2006;116(8):1321–33. https://doi.org/10.1097/01. mlg.0000230479.39551.4a. PMID: 16885731",
+   "no_translate": true
+  },
+  {
+   "id": "s81",
+   "en": "Klein K, Nardelli A, Stafinski T. A systematic review of the safety and effectiveness of fully implantable middle ear hearing devices: the carina and esteem systems. Otol Neurotol. 2012;33(6):916–21. https://doi.org/10.1097/MAO.0b013e31825f230d. PMID: 22772013",
+   "vi": "Klein K, Nardelli A, Stafinski T. A systematic review of the safety and effectiveness of fully implantable middle ear hearing devices: the carina and esteem systems. Otol Neurotol. 2012;33(6):916–21. https://doi.org/10.1097/MAO.0b013e31825f230d. PMID: 22772013",
+   "no_translate": true
+  },
+  {
+   "id": "s82",
+   "en": "Shohet JA, Gende DM, Tanita CS. Totally implantable active middle ear implant: hearing and safety results in a large series. Laryngoscope. 2018;128(12):2872–8. https://doi.org/10.1002/ lary.27246. [published Online First: 20180908]. PMID: 30194720",
+   "vi": "Shohet JA, Gende DM, Tanita CS. Totally implantable active middle ear implant: hearing and safety results in a large series. Laryngoscope. 2018;128(12):2872–8. https://doi.org/10.1002/ lary.27246. [published Online First: 20180908]. PMID: 30194720",
+   "no_translate": true
+  },
+  {
+   "id": "s83",
+   "en": "Barbara M, Filippi C, Covelli E, Volpini L, Monini S. Ten years of active middle ear implantation for sensorineural hearing loss. Acta Otolaryngol. 2018;138(9):807–14. https://doi.org/10.1080/00 016489.2018.1472807. [published Online First: 20180531]. PMID: 29852816",
+   "vi": "Barbara M, Filippi C, Covelli E, Volpini L, Monini S. Ten years of active middle ear implantation for sensorineural hearing loss. Acta Otolaryngol. 2018;138(9):807–14. https://doi.org/10.1080/00 016489.2018.1472807. [published Online First: 20180531]. PMID: 29852816",
+   "no_translate": true
+  },
+  {
+   "id": "s84",
+   "en": "Marzo SJ. The envoy esteem implantable hearing aid system. In: de Souza CRP, Tucci DL, editors. Implantable hearing devices. San Diego: Plural Publishing; 2017.",
+   "vi": "Marzo SJ. The envoy esteem implantable hearing aid system. In: de Souza CRP, Tucci DL, editors. Implantable hearing devices. San Diego: Plural Publishing; 2017.",
+   "no_translate": true
+  },
+  {
+   "id": "s85",
+   "en": "Gerard JM, Thill MP, Chantrain G, Gersdorff M, Deggouj N. Esteem 2 middle ear implant: our experience. Audiol Neurootol. 2012;17(4):267–74. https://doi.org/10.1159/000338689. [published Online First: 20120522]. PMID: 22627489",
+   "vi": "Gerard JM, Thill MP, Chantrain G, Gersdorff M, Deggouj N. Esteem 2 middle ear implant: our experience. Audiol Neurootol. 2012;17(4):267–74. https://doi.org/10.1159/000338689. [published Online First: 20120522]. PMID: 22627489",
+   "no_translate": true
+  },
+  {
+   "id": "s86",
+   "en": "Chen DA, Backous DD, Arriaga MA, et al. Phase 1 clinical trial results of the envoy system: a totally implantable middle ear device for sensorineural hearing loss. Otolaryngol Head Neck Surg. 2004;131(6):904–16. https://doi.org/10.1016/j.otohns.2004.05.027. PMID: 15577788",
+   "vi": "Chen DA, Backous DD, Arriaga MA, et al. Phase 1 clinical trial results of the envoy system: a totally implantable middle ear device for sensorineural hearing loss. Otolaryngol Head Neck Surg. 2004;131(6):904–16. https://doi.org/10.1016/j.otohns.2004.05.027. PMID: 15577788",
+   "no_translate": true
+  },
+  {
+   "id": "s87",
+   "en": "Shohet JA, Kraus EM, Catalano PJ, Toh E. Totally implantable hearing system: five-year hearing results. Laryngoscope. 2018;128(1):210–6. https://doi.org/10.1002/lary.26602. [published Online First: 20170413]. PMID: 28407310",
+   "vi": "Shohet JA, Kraus EM, Catalano PJ, Toh E. Totally implantable hearing system: five-year hearing results. Laryngoscope. 2018;128(1):210–6. https://doi.org/10.1002/lary.26602. [published Online First: 20170413]. PMID: 28407310",
+   "no_translate": true
+  },
+  {
+   "id": "s88",
+   "en": "Kraus EM, Shohet JA, Catalano PJ. Envoy esteem totally implantable hearing system: phase 2 trial, 1-year hearing results. Otolaryngol Head Neck Surg. 2011;145(1):100–9. https://doi. org/10.1177/0194599811401709. PMID: 21493292",
+   "vi": "Kraus EM, Shohet JA, Catalano PJ. Envoy esteem totally implantable hearing system: phase 2 trial, 1-year hearing results. Otolaryngol Head Neck Surg. 2011;145(1):100–9. https://doi. org/10.1177/0194599811401709. PMID: 21493292",
+   "no_translate": true
+  },
+  {
+   "id": "s89",
+   "en": "Memari F, Asghari A, Daneshi A, Jalali A. Safety and patient selection of totally implantable hearing aid surgery: envoy system. Esteem Eur Arch Otorhinolaryngol. 2011;268(10):1421–5. https:// doi.org/10.1007/s00405-011-1507-0. [published Online First: 20110217]. PMID: 21328002 ®",
+   "vi": "Memari F, Asghari A, Daneshi A, Jalali A. Safety and patient selection of totally implantable hearing aid surgery: envoy system. Esteem Eur Arch Otorhinolaryngol. 2011;268(10):1421–5. https:// doi.org/10.1007/s00405-011-1507-0. [published Online First: 20110217]. PMID: 21328002 ®",
+   "no_translate": true
+  },
+  {
+   "id": "s90",
+   "en": "Monini S, Biagini M, Atturo F, Barbara M. Esteem middle ear device versus conventional hearing aids for rehabilitation of bilateral sensorineural hearing loss. Eur Arch Otorhinolaryngol. 2013;270(7):2027–33. https://doi.org/10.1007/s00405-012-2252-8. [published Online First: 20121110]. PMID: 23143506",
+   "vi": "Monini S, Biagini M, Atturo F, Barbara M. Esteem middle ear device versus conventional hearing aids for rehabilitation of bilateral sensorineural hearing loss. Eur Arch Otorhinolaryngol. 2013;270(7):2027–33. https://doi.org/10.1007/s00405-012-2252-8. [published Online First: 20121110]. PMID: 23143506",
+   "no_translate": true
+  },
+  {
+   "id": "s91",
+   "en": "McCarty Walsh E, Morrison DR, McFeely WJ. Totally implantable active middle-ear implants: a large, single-surgeon cohort. J Laryngol Otol. 2021;135(4):304–9. https://doi.org/10.1017/ S0022215121000335. [published Online First: 20210322]. PMID: 33745469",
+   "vi": "McCarty Walsh E, Morrison DR, McFeely WJ. Totally implantable active middle-ear implants: a large, single-surgeon cohort. J Laryngol Otol. 2021;135(4):304–9. https://doi.org/10.1017/ S0022215121000335. [published Online First: 20210322]. PMID: 33745469",
+   "no_translate": true
+  },
+  {
+   "id": "s92",
+   "en": "Barbara M, Volpini L, Monini S. Delayed facial nerve palsy after surgery for the Esteem((R)) fully implantable middle ear hearing device. Acta Otolaryngol. 2014;134(4):429–32. https://doi.org/10. 3109/00016489.2013.868602. [published Online First: 20140117]. PMID: 24433055",
+   "vi": "Barbara M, Volpini L, Monini S. Delayed facial nerve palsy after surgery for the Esteem((R)) fully implantable middle ear hearing device. Acta Otolaryngol. 2014;134(4):429–32. https://doi.org/10. 3109/00016489.2013.868602. [published Online First: 20140117]. PMID: 24433055",
+   "no_translate": true
+  },
+  {
+   "id": "s93",
+   "en": "Shohet J, Bibee J, Gende D. Totally implantable hearing implant revision surgery indications and outcomes. Otol Neurotol. 2023;44(4):367–72. https://doi.org/10.1097/ MAO.0000000000003820. [published Online First: 20230210]. PMID: 36764704",
+   "vi": "Shohet J, Bibee J, Gende D. Totally implantable hearing implant revision surgery indications and outcomes. Otol Neurotol. 2023;44(4):367–72. https://doi.org/10.1097/ MAO.0000000000003820. [published Online First: 20230210]. PMID: 36764704",
+   "no_translate": true
+  }
+ ],
+ "vocab": [
+  {
+   "id": "explantation",
+   "term": "explantation",
+   "pos": "noun",
+   "ipa": "/ˌɛksplænˈteɪʃən/",
+   "meaning_vi": "tháo bỏ thiết bị",
+   "category": "procedure",
+   "level": 2,
+   "definition_vi": "Phẫu thuật lấy bỏ thiết bị đã cấy.",
+   "morphology": [
+    {
+     "part": "ex-",
+     "type": "prefix",
+     "meaning_vi": "ra"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "explantation"
+    },
+    {
+     "sentence_id": "s3",
+     "surface": "explantations"
+    },
+    {
+     "sentence_id": "s4",
+     "surface": "explantation"
+    }
+   ]
+  },
+  {
+   "id": "postoperative",
+   "term": "postoperative",
+   "pos": "adjective",
+   "ipa": "/poʊstˈɑːpərətɪv/",
+   "meaning_vi": "hậu phẫu",
+   "category": "academic",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "post-",
+     "type": "prefix",
+     "meaning_vi": "sau"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s10",
+     "surface": "postoperative",
+     "vi_surface": "sau mổ"
+    }
+   ]
+  },
+  {
+   "id": "chorda-tympani",
+   "term": "chorda tympani",
+   "pos": "noun phrase",
+   "ipa": "/ˈkɔːrdə ˈtɪmpəni/",
+   "meaning_vi": "dây thừng nhĩ",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s10",
+     "surface": "chorda tympani",
+     "vi_surface": "dây thừng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "facial-recess",
+   "term": "facial recess",
+   "pos": "noun phrase",
+   "ipa": "/ˈfeɪʃəl ˈriːsɛs/",
+   "meaning_vi": "ngách mặt",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Khoang giữa dây VII đoạn chũm và thừng nhĩ, đường vào hòm nhĩ từ chũm.",
+   "occurrences": [
+    {
+     "sentence_id": "s10",
+     "surface": "facial recess",
+     "vi_surface": "ngách mặt"
+    }
+   ]
+  },
+  {
+   "id": "tinnitus",
+   "term": "tinnitus",
+   "pos": "noun",
+   "ipa": "/ˈtɪnɪtəs/",
+   "meaning_vi": "ù tai",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Nghe tiếng kêu trong tai khi không có nguồn âm bên ngoài.",
+   "occurrences": [
+    {
+     "sentence_id": "s11",
+     "surface": "tinnitus",
+     "vi_surface": "ù tai"
+    }
+   ]
+  },
+  {
+   "id": "hearing-aid",
+   "term": "hearing aid",
+   "pos": "noun phrase",
+   "ipa": "/ˈhɪərɪŋ eɪd/",
+   "meaning_vi": "máy trợ thính",
+   "category": "instrument",
+   "level": 1,
+   "definition_vi": "Thiết bị khuếch đại âm đeo ở tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s18",
+     "surface": "hearing aids",
+     "vi_surface": "máy trợ thính"
+    }
+   ]
+  },
+  {
+   "id": "active-middle-ear-implant",
+   "term": "active middle ear implant",
+   "pos": "noun phrase",
+   "ipa": "/ˈæktɪv ˈmɪdəl ɪər ˈɪmplænt/",
+   "meaning_vi": "cấy ghép tai giữa chủ động",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Thiết bị cấy làm rung trực tiếp xương con hoặc cửa sổ tai trong.",
+   "abbreviation": "AMEI",
+   "occurrences": [
+    {
+     "sentence_id": "s18",
+     "surface": "active middle ear implants",
+     "vi_surface": "cấy ghép tai giữa chủ động"
+    }
+   ]
+  }
+ ]
+}

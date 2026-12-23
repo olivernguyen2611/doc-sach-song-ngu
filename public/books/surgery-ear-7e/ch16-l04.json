@@ -1,0 +1,785 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch16",
+ "lesson_id": "ch16-l04",
+ "title_en": "Dementia and Cognitive Decline",
+ "title_vi": "Sa sút trí tuệ và suy giảm nhận thức",
+ "specialty": "ent",
+ "source": {
+  "pages": "240-242"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "240"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "page_marker",
+   "page": "241"
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s6"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s12"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s13"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s14",
+    "s15",
+    "s16",
+    "s17"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s18",
+    "s19"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s20"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s21"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s22"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s23"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "sentence_ids": [
+      "s24",
+      "s25",
+      "s26",
+      "s27"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "page_marker",
+   "page": "242"
+  },
+  {
+   "id": "b17",
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "sentence_ids": [
+      "s28",
+      "s29",
+      "s30"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s31",
+      "s32"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s33",
+      "s34"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s35",
+      "s36",
+      "s37",
+      "s38"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s39",
+      "s40",
+      "s41"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s42",
+      "s43",
+      "s44"
+     ]
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Dementia and Cognitive Decline",
+   "vi": "Sa sút trí tuệ và suy giảm nhận thức"
+  },
+  {
+   "id": "s2",
+   "en": "The link between hearing impairment and cognitive function was formally reported as early as the 1980s.",
+   "vi": "Mối liên hệ giữa giảm sức nghe và chức năng nhận thức đã được báo cáo chính thức từ những năm 1980."
+  },
+  {
+   "id": "s3",
+   "en": "Since that time, untreated hearing loss has been reported as a strong predictor of early cognitive decline [36, 37].",
+   "vi": "Kể từ đó, nghe kém không được điều trị được ghi nhận là một yếu tố dự báo mạnh của suy giảm nhận thức sớm [ 36 , 37 ]."
+  },
+  {
+   "id": "s4",
+   "en": "Based on longitudinal studies of older adults, hearing loss has been implicated with not only accelerated cognitive decline but also an increased risk of all-cause dementia [38–42].",
+   "vi": "Dựa trên các nghiên cứu theo dõi dọc ở người lớn tuổi, nghe kém không chỉ liên quan tới suy giảm nhận thức nhanh hơn mà còn liên quan tới tăng nguy cơ sa sút trí tuệ do mọi nguyên nhân [ 38 – 42 ]."
+  },
+  {
+   "id": "s5",
+   "en": "The degree of hearing loss is also important, as those with greater amounts of hearing loss have been shown to have a higher risk of developing dementia compared to those with less hearing loss [36].",
+   "vi": "Mức độ nghe kém cũng quan trọng, vì người nghe kém nhiều hơn đã được chứng minh có nguy cơ sa sút trí tuệ cao hơn so với người nghe kém ít hơn [ 36 ]."
+  },
+  {
+   "id": "s6",
+   "en": "Several theories have been proposed to describe this functional relationship, citing the following influencing changes in response to untreated hearing loss: increased cognitive load, brain function and structure changes, and reduced social engagement [39].",
+   "vi": "Nhiều giả thuyết đã được đưa ra để mô tả mối liên hệ chức năng này, nêu các thay đổi sau đây xuất hiện đáp ứng với tình trạng nghe kém không được điều trị: tăng gánh nặng nhận thức, thay đổi chức năng và cấu trúc não, và giảm tham gia xã hội [ 39 ]."
+  },
+  {
+   "id": "s7",
+   "en": "In 2023, a landmark study on hearing and cognition was published in the Lancet journal.",
+   "vi": "Năm 2023, một nghiên cứu mang tính cột mốc về sức nghe và nhận thức đã được công bố trên tạp chí Lancet."
+  },
+  {
+   "id": "s8",
+   "en": "The ACHIEVE study is a multicenter, parallel-group, unmasked, randomized control trial of adults 70–84 years old with untreated hearing loss.",
+   "vi": "Nghiên cứu ACHIEVE là một thử nghiệm ngẫu nhiên có đối chứng, đa trung tâm, nhóm song song, không làm mù, trên người lớn 70–84 tuổi nghe kém chưa được điều trị."
+  },
+  {
+   "id": "s9",
+   "en": "The ACHIEVE study findings suggest that a hearing inter-vention might reduce cognitive change over 3 years in populations of older adults at increased risk for cognitive decline [43].",
+   "vi": "Kết quả nghiên cứu ACHIEVE gợi ý rằng can thiệp về sức nghe có thể làm giảm biến đổi nhận thức trong 3 năm ở nhóm người lớn tuổi có nguy cơ suy giảm nhận thức cao [ 43 ]."
+  },
+  {
+   "id": "s10",
+   "en": "This study aligns with the Lancet Commission on Dementia, which identified hearing loss as the largest modifiable dementia risk factor worldwide [55].",
+   "vi": "Nghiên cứu này phù hợp với Ủy ban Lancet về Sa sút trí tuệ, vốn đã xác định nghe kém là yếu tố nguy cơ sa sút trí tuệ có thể thay đổi được lớn nhất trên toàn cầu [ 55 ]."
+  },
+  {
+   "id": "s11",
+   "en": "It is, therefore, important to emphasize the role of hearing rehabilitation, including hearing aids, in this at-risk population.",
+   "vi": "Vì vậy, cần nhấn mạnh vai trò của phục hồi chức năng nghe, kể cả máy trợ thính, ở nhóm nguy cơ này."
+  },
+  {
+   "id": "s12",
+   "en": "Cost",
+   "vi": "Chi phí"
+  },
+  {
+   "id": "s13",
+   "en": "If cost is a barrier, patients can be provided with information about national and local financial assistance programs, lowcost hearing aids, over-the-counter (OTC) hearing aids, personal sound amplification products (PSAP), and other assistive listening devices.",
+   "vi": "Nếu chi phí là rào cản, có thể cung cấp cho bệnh nhân thông tin về các chương trình hỗ trợ tài chính quốc gia và địa phương, máy trợ thính giá thấp, máy trợ thính bán không cần đơn (over-the-counter – OTC), sản phẩm khuếch đại âm thanh cá nhân (personal sound amplification product – PSAP) và các thiết bị hỗ trợ nghe khác."
+  },
+  {
+   "id": "s14",
+   "en": "In 2022, the U.S. Food and Drug Administration established an over-the-counter (OTC) hearing aid category for adults with perceived mild to moderate hearing loss, allowing these devices to be purchased without a prescription, medical evaluation, or professional fitting.",
+   "vi": "Năm 2022, Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ đã lập ra nhóm máy trợ thính bán không cần đơn (OTC) dành cho người lớn tự thấy mình nghe kém mức nhẹ đến vừa, cho phép mua các thiết bị này mà không cần đơn, không cần khám y khoa hay lắp máy bởi chuyên viên."
+  },
+  {
+   "id": "s15",
+   "en": "Since their introduction, the OTC hearing aid market has expanded rapidly and continues to evolve, encompassing a wide range of device designs, technological features, and self-fitting approaches.",
+   "vi": "Kể từ khi ra đời, thị trường máy trợ thính OTC đã mở rộng nhanh chóng và tiếp tục phát triển, bao gồm rất nhiều thiết kế thiết bị, tính năng công nghệ và cách tự lắp máy khác nhau."
+  },
+  {
+   "id": "s16",
+   "en": "Although a detailed review of OTC devices is beyond the scope of this chapter, they should be considered for select patients, particularly those with financial limitations, reduced access to hearing health professionals, or an anticipated short-term need for amplification, such as individuals awaiting otologic or reconstructive surgery.",
+   "vi": "Tuy việc đánh giá chi tiết các thiết bị OTC nằm ngoài phạm vi chương này, vẫn nên cân nhắc chúng cho một số bệnh nhân chọn lọc, đặc biệt là người có khó khăn tài chính, khó tiếp cận nhân viên y tế chuyên về thính học, hoặc dự kiến chỉ cần khuếch đại trong thời gian ngắn, chẳng hạn người đang chờ mổ tai hay mổ tạo hình."
+  },
+  {
+   "id": "s17",
+   "en": "Clinicians should recognize that OTC hearing aids vary substantially in quality, electroacoustic performance, and suitability for individual hearing profiles, reinforcing the importance of careful patient counseling, appropriate medical screening, and individualized recommendations when considering OTC devices as part of a comprehensive hearing rehabilitation strategy (Table 16.2).",
+   "vi": "Thầy thuốc cần nhận thức rằng máy trợ thính OTC khác nhau rất nhiều về chất lượng, đặc tính điện – âm và mức phù hợp với từng dạng nghe kém, điều này càng nhấn mạnh tầm quan trọng của việc tư vấn kỹ cho bệnh nhân, sàng lọc y khoa phù hợp và đưa ra khuyến cáo riêng cho từng người khi cân nhắc thiết bị OTC như một phần của chiến lược phục hồi chức năng nghe toàn diện (Bảng 16.2 )."
+  },
+  {
+   "id": "s18",
+   "en": "<b>Table 16.2</b> Categories of hearing aids, per the United States Food and Drug Administration Adapted from the FDA, as published in “Hearing Aids,” 5/3/2023.",
+   "vi": "<b>Bảng 16.2</b> Các nhóm máy trợ thính theo Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ Phỏng theo tài liệu của FDA, công bố trong “Hearing Aids”, ngày 3/5/2023."
+  },
+  {
+   "id": "s19",
+   "en": "Accessible at https://www.fda.gov/medical-devices/consumerproducts/hearing-aids <sup>a</sup> Any hearing aid that does not meet OTC requirements",
+   "vi": "Xem tại https://www.fda.gov/medical- devices/consumerproducts/hearing- aids <sup>a</sup> Mọi máy trợ thính không đáp ứng yêu cầu của nhóm OTC"
+  },
+  {
+   "id": "s20",
+   "en": "Medical Clearance",
+   "vi": "Sàng lọc y khoa"
+  },
+  {
+   "id": "s21",
+   "en": "Patients with possible ear disease should be medically evaluated, treated, and cleared by a physician, preferably an otolaryngologist or otologist, prior to referral to an audiologist for hearing aids [54].",
+   "vi": "Bệnh nhân có khả năng mắc bệnh lý tai cần được bác sĩ, tốt nhất là bác sĩ tai mũi họng hoặc tai học, khám, điều trị và xác nhận đủ điều kiện trước khi chuyển tới chuyên viên thính học để lắp máy trợ thính [ 54 ]."
+  },
+  {
+   "id": "s22",
+   "en": "Medical Considerations and Relative Contraindications",
+   "vi": "Các cân nhắc y khoa và chống chỉ định tương đối"
+  },
+  {
+   "id": "s23",
+   "en": "From our clinical experience, we have noted that the following ear conditions often need extra attention when evaluating for amplification purposes.",
+   "vi": "Từ kinh nghiệm lâm sàng của chúng tôi, các bệnh lý tai sau đây thường cần chú ý thêm khi đánh giá để chỉ định khuếch đại."
+  },
+  {
+   "id": "s24",
+   "en": "<i>Actively draining</i> ears and those prone to chronic otitis can lead to clogged hearing aid receivers and tubing.",
+   "vi": "Tai <i>đang chảy dịch</i> và tai dễ bị viêm mạn có thể làm tắc bộ phát và ống dẫn của máy trợ thính."
+  },
+  {
+   "id": "s25",
+   "en": "The blockage results in no measurable output from the hearing aid and moisture damage to the electrical components.",
+   "vi": "Tắc nghẽn làm máy không có công suất ra đo được và gây hỏng các bộ phận điện tử do ẩm."
+  },
+  {
+   "id": "s26",
+   "en": "BTE-style hearing aids with a large fitting range and acoustically optimized venting are typically necessary for these patients.",
+   "vi": "Những bệnh nhân này thường cần máy kiểu BTE có dải chỉnh máy rộng và thông khí được tối ưu về mặt âm học."
+  },
+  {
+   "id": "s27",
+   "en": "Implantable devices are often a favorable alternative for these patients [25, 44].",
+   "vi": "Thiết bị cấy ghép thường là lựa chọn thay thế thuận lợi cho những bệnh nhân này [ 25 , 44 ]."
+  },
+  {
+   "id": "s28",
+   "en": "<i>Tympanic membrane perforations</i> can lead to excess moisture in the ear canal when a hearing aid occludes it.",
+   "vi": "<i>Thủng màng nhĩ</i> có thể làm ống tai ứ ẩm khi bị máy trợ thính bịt kín."
+  },
+  {
+   "id": "s29",
+   "en": "Excessive moisture buildup may lead to chronic otorrhea and damage to the hearing aid components.",
+   "vi": "Ẩm tích tụ quá mức có thể dẫn tới chảy tai mạn và làm hỏng các bộ phận của máy."
+  },
+  {
+   "id": "s30",
+   "en": "Appropriate venting is essential, and if the ear is not dry, a BTE-style hearing aid with traditional or slim tubing may be warranted.",
+   "vi": "Thông khí phù hợp là điều thiết yếu, và nếu tai không khô thì có thể cần máy kiểu BTE với ống truyền thống hoặc ống mảnh."
+  },
+  {
+   "id": "s31",
+   "en": "<i>Excessive cerumen</i> can clog hearing aid receivers and tubing.",
+   "vi": "<i>Ráy tai quá nhiều</i> có thể làm tắc bộ phát và ống dẫn của máy."
+  },
+  {
+   "id": "s32",
+   "en": "Depending on the amount and consistency of the cerumen, it may be necessary to use a BTE-style hearing aid with traditional or slim tubing.",
+   "vi": "Tùy lượng và độ đặc của ráy, có thể cần dùng máy kiểu BTE với ống truyền thống hoặc ống mảnh."
+  },
+  {
+   "id": "s33",
+   "en": "<i>Atresia, stenosis, or surgical closure of the ear canal</i> are often contraindications for hearing aids due to the physical limitations of fitting the devices.",
+   "vi": "<i>Tịt, hẹp hoặc đã đóng ống tai bằng phẫu thuật</i> thường là chống chỉ định của máy trợ thính do không thể lắp đặt thiết bị về mặt cơ học."
+  },
+  {
+   "id": "s34",
+   "en": "In these cases, implantable devices or a CROS/BiCROS should be considered.",
+   "vi": "Trong các trường hợp này, nên cân nhắc thiết bị cấy ghép hoặc hệ thống CROS/BiCROS."
+  },
+  {
+   "id": "s35",
+   "en": "<i>Mastoid cavities</i> can be more susceptible to recurrent infection when excess moisture is present in the surgical cavity.",
+   "vi": "<i>Hốc mổ chũm</i> dễ nhiễm trùng tái phát hơn khi hốc mổ bị ứ ẩm."
+  },
+  {
+   "id": "s36",
+   "en": "Large cavities require extra power from the hearing aid, which can be challenging to obtain with appropriate venting.",
+   "vi": "Hốc lớn đòi hỏi máy phải có thêm công suất, điều khó đạt được nếu vẫn bảo đảm thông khí phù hợp."
+  },
+  {
+   "id": "s37",
+   "en": "Here, BTE-style hearing aids with custom earmolds are often a good option.",
+   "vi": "Ở đây, máy kiểu BTE với núm tai đúc riêng thường là lựa chọn tốt."
+  },
+  {
+   "id": "s38",
+   "en": "Implantable devices may also be considered, especially if there is concern for recurrent infection.",
+   "vi": "Cũng có thể cân nhắc thiết bị cấy ghép, nhất là khi lo ngại nhiễm trùng tái phát."
+  },
+  {
+   "id": "s39",
+   "en": "<i>Ménière’s disease</i> can cause fluctuating hearing loss and sound distortion.",
+   "vi": "<i>Bệnh Ménière</i> có thể gây nghe kém dao động và méo âm."
+  },
+  {
+   "id": "s40",
+   "en": "The fluctuations in hearing may warrant a wide fitting range and patient access to multiple programs or volume control.",
+   "vi": "Sức nghe dao động có thể đòi hỏi dải chỉnh máy rộng và cho bệnh nhân truy cập nhiều chương trình hoặc chỉnh âm lượng."
+  },
+  {
+   "id": "s41",
+   "en": "If the hearing aids do not provide enough clarity due to distortion, they may benefit from a CROS/BiCROS system or an implantable device.",
+   "vi": "Nếu máy không đủ rõ do méo âm, bệnh nhân có thể hưởng lợi từ hệ thống CROS/BiCROS hoặc thiết bị cấy ghép."
+  },
+  {
+   "id": "s42",
+   "en": "<i>Sudden sensorineural hearing loss</i> is typically unilateral and can cause significant distortion.",
+   "vi": "<i>Điếc đột ngột tiếp nhận</i> thường xảy ra một bên và có thể gây méo âm đáng kể."
+  },
+  {
+   "id": "s43",
+   "en": "It is imperative that the hearing loss is stable and unlikely to recover before recommending amplification.",
+   "vi": "Nhất thiết phải chắc chắn sức nghe đã ổn định và khó hồi phục trước khi khuyến cáo đeo máy."
+  },
+  {
+   "id": "s44",
+   "en": "Some patients may report hearing aids do not provide enough clarity due to distortion, and they may be a better candidate for a CROS/ BiCROS or an implantable device.",
+   "vi": "Một số bệnh nhân có thể cho biết máy trợ thính không đủ rõ do méo âm, và họ có thể phù hợp hơn với CROS/BiCROS hoặc thiết bị cấy ghép."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "dementia",
+   "term": "dementia",
+   "pos": "noun",
+   "ipa": "/dɪˈmɛnʃə/",
+   "meaning_vi": "sa sút trí tuệ",
+   "category": "disease",
+   "level": 1,
+   "definition_vi": "Suy giảm nhận thức mạn tính ảnh hưởng sinh hoạt.",
+   "morphology": [
+    {
+     "part": "de-",
+     "type": "prefix",
+     "meaning_vi": "mất"
+    },
+    {
+     "part": "ment-",
+     "type": "root",
+     "meaning_vi": "trí óc"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "Dementia",
+     "vi_surface": "Sa sút trí tuệ"
+    },
+    {
+     "sentence_id": "s4",
+     "surface": "dementia",
+     "vi_surface": "sa sút trí tuệ"
+    },
+    {
+     "sentence_id": "s5",
+     "surface": "dementia",
+     "vi_surface": "sa sút trí tuệ"
+    }
+   ]
+  },
+  {
+   "id": "hearing-aid",
+   "term": "hearing aid",
+   "pos": "noun phrase",
+   "ipa": "/ˈhɪərɪŋ eɪd/",
+   "meaning_vi": "máy trợ thính",
+   "category": "instrument",
+   "level": 1,
+   "definition_vi": "Thiết bị khuếch đại âm đeo ở tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s11",
+     "surface": "hearing aids",
+     "vi_surface": "máy trợ thính"
+    },
+    {
+     "sentence_id": "s13",
+     "surface": "hearing aids",
+     "vi_surface": "máy trợ thính"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "hearing aid",
+     "vi_surface": "máy trợ thính"
+    }
+   ]
+  },
+  {
+   "id": "over-the-counter",
+   "term": "over-the-counter",
+   "pos": "adjective",
+   "ipa": "/ˌoʊvər ðə ˈkaʊntər/",
+   "meaning_vi": "bán không cần toa",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Mua trực tiếp, không cần chỉ định chuyên môn.",
+   "abbreviation": "OTC",
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "over-the-counter"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "over-the-counter"
+    }
+   ]
+  },
+  {
+   "id": "assistive-listening-device",
+   "term": "assistive listening device",
+   "pos": "noun phrase",
+   "ipa": "/əˈsɪstɪv ˈlɪsənɪŋ dɪˈvaɪs/",
+   "meaning_vi": "thiết bị hỗ trợ nghe",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Thiết bị đưa âm từ nguồn thẳng vào tai/máy, giảm tiếng ồn.",
+   "abbreviation": "ALD",
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "assistive listening devices",
+     "vi_surface": "thiết bị hỗ trợ nghe"
+    }
+   ]
+  },
+  {
+   "id": "otologist",
+   "term": "otologist",
+   "pos": "noun",
+   "ipa": "/oʊˈtɑːlədʒɪst/",
+   "meaning_vi": "bác sĩ tai học",
+   "category": "academic",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "ot(o)-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-logist",
+     "type": "suffix",
+     "meaning_vi": "người chuyên về"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s21",
+     "surface": "otologist"
+    }
+   ]
+  },
+  {
+   "id": "receiver",
+   "term": "receiver",
+   "pos": "noun",
+   "ipa": "/rɪˈsiːvər/",
+   "meaning_vi": "loa",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Bộ phận phát âm đã khuếch đại vào tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s24",
+     "surface": "receivers",
+     "vi_surface": "bộ phát"
+    },
+    {
+     "sentence_id": "s31",
+     "surface": "receivers",
+     "vi_surface": "bộ phát"
+    }
+   ]
+  },
+  {
+   "id": "tympanic-membrane",
+   "term": "tympanic membrane",
+   "pos": "noun phrase",
+   "ipa": "/tɪmˈpænɪk ˈmɛmbreɪn/",
+   "meaning_vi": "màng nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "TM",
+   "morphology": [
+    {
+     "part": "tympan(o)-",
+     "type": "root",
+     "meaning_vi": "trống, màng nhĩ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "Tympanic membrane",
+     "vi_surface": "màng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "perforation",
+   "term": "perforation",
+   "pos": "noun",
+   "ipa": "/ˌpɜːrfəˈreɪʃən/",
+   "meaning_vi": "lỗ thủng",
+   "category": "sign",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "per-",
+     "type": "prefix",
+     "meaning_vi": "xuyên qua"
+    },
+    {
+     "part": "for-",
+     "type": "root",
+     "meaning_vi": "khoan"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "perforations",
+     "vi_surface": "Thủng"
+    }
+   ]
+  },
+  {
+   "id": "otorrhea",
+   "term": "otorrhea",
+   "pos": "noun",
+   "ipa": "/ˌoʊtəˈriːə/",
+   "meaning_vi": "chảy mủ tai",
+   "category": "symptom",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "ot(o)-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-rrhea",
+     "type": "suffix",
+     "meaning_vi": "chảy"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s29",
+     "surface": "otorrhea"
+    }
+   ]
+  },
+  {
+   "id": "stenosis",
+   "term": "stenosis",
+   "pos": "noun",
+   "ipa": "/stəˈnoʊsɪs/",
+   "meaning_vi": "hẹp",
+   "category": "sign",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "sten-",
+     "type": "root",
+     "meaning_vi": "hẹp"
+    },
+    {
+     "part": "-osis",
+     "type": "suffix",
+     "meaning_vi": "tình trạng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s33",
+     "surface": "stenosis",
+     "vi_surface": "hẹp"
+    }
+   ]
+  },
+  {
+   "id": "atresia",
+   "term": "atresia",
+   "pos": "noun",
+   "ipa": "/əˈtriːʒə/",
+   "meaning_vi": "teo tịt",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "a-",
+     "type": "prefix",
+     "meaning_vi": "không"
+    },
+    {
+     "part": "tres-",
+     "type": "root",
+     "meaning_vi": "lỗ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s33",
+     "surface": "Atresia"
+    }
+   ]
+  },
+  {
+   "id": "mastoid",
+   "term": "mastoid",
+   "pos": "noun",
+   "ipa": "/ˈmæstɔɪd/",
+   "meaning_vi": "xương chũm",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần xương thái dương sau tai, chứa các tế bào khí.",
+   "morphology": [
+    {
+     "part": "mast-",
+     "type": "root",
+     "meaning_vi": "vú"
+    },
+    {
+     "part": "-oid",
+     "type": "suffix",
+     "meaning_vi": "giống như"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s35",
+     "surface": "Mastoid",
+     "vi_surface": "chũm"
+    }
+   ]
+  },
+  {
+   "id": "earmold",
+   "term": "earmold",
+   "pos": "noun",
+   "ipa": "/ˈɪərmoʊld/",
+   "meaning_vi": "núm tai đúc riêng",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Núm đúc theo khuôn ống tai từng người.",
+   "occurrences": [
+    {
+     "sentence_id": "s37",
+     "surface": "earmolds",
+     "vi_surface": "núm tai đúc riêng"
+    }
+   ]
+  },
+  {
+   "id": "meniere-s-disease",
+   "term": "Ménière's disease",
+   "pos": "noun phrase",
+   "ipa": "/meɪnˈjɛərz dɪˈziːz/",
+   "meaning_vi": "bệnh Ménière",
+   "category": "disease",
+   "level": 1,
+   "definition_vi": "Bệnh tai trong với cơn chóng mặt, nghe kém dao động, ù tai và đầy tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s39",
+     "surface": "Ménière’s disease",
+     "vi_surface": "Bệnh Ménière"
+    }
+   ]
+  },
+  {
+   "id": "sudden-sensorineural-hearing-loss",
+   "term": "sudden sensorineural hearing loss",
+   "pos": "noun phrase",
+   "ipa": "/ˈsʌdən ˌsɛnsəriˈnjʊərəl ˈhɪərɪŋ lɒs/",
+   "meaning_vi": "điếc đột ngột tiếp nhận",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Nghe kém tiếp nhận ≥30 dB ở 3 tần số liên tiếp trong ≤72 giờ.",
+   "abbreviation": "SSNHL",
+   "occurrences": [
+    {
+     "sentence_id": "s42",
+     "surface": "Sudden sensorineural hearing loss",
+     "vi_surface": "Điếc đột ngột tiếp nhận"
+    }
+   ]
+  }
+ ]
+}

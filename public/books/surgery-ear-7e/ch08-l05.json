@@ -960,6 +960,28 @@
    ]
   },
   {
+   "id": "gusher",
+   "term": "gusher",
+   "pos": "noun",
+   "ipa": "/ˈɡʌʃər/",
+   "meaning_vi": "phụt dịch não tủy",
+   "category": "sign",
+   "level": 3,
+   "definition_vi": "Dịch não tủy trào mạnh khi mở tai trong dị dạng.",
+   "occurrences": [
+    {
+     "sentence_id": "s24",
+     "surface": "Gusher",
+     "vi_surface": "trào dịch"
+    },
+    {
+     "sentence_id": "s28",
+     "surface": "gusher",
+     "vi_surface": "trào dịch"
+    }
+   ]
+  },
+  {
    "id": "stapes",
    "term": "stapes",
    "pos": "noun",

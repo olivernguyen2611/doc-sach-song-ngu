@@ -586,6 +586,27 @@
    ]
   },
   {
+   "id": "feedback",
+   "term": "feedback",
+   "pos": "noun",
+   "ipa": "/ˈfiːdbæk/",
+   "meaning_vi": "hú",
+   "category": "symptom",
+   "level": 2,
+   "definition_vi": "Tiếng rít do âm từ loa quay lại micro.",
+   "occurrences": [
+    {
+     "sentence_id": "s20",
+     "surface": "feedback",
+     "vi_surface": "hú"
+    },
+    {
+     "sentence_id": "s22",
+     "surface": "feedback"
+    }
+   ]
+  },
+  {
    "id": "heschl-s-gyrus",
    "term": "Heschl's gyrus",
    "pos": "noun phrase",

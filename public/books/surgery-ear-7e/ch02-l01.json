@@ -1004,23 +1004,6 @@
    ]
   },
   {
-   "id": "mastoid-antrum",
-   "term": "mastoid antrum",
-   "pos": "noun phrase",
-   "ipa": "/ˈmæstɔɪd ˈæntrəm/",
-   "meaning_vi": "sào bào chũm",
-   "category": "anatomy",
-   "level": 2,
-   "definition_vi": "Tế bào khí lớn nhất của xương chũm, thông với thượng nhĩ.",
-   "occurrences": [
-    {
-     "sentence_id": "s22",
-     "surface": "mastoid antrum",
-     "vi_surface": "sào bào chũm"
-    }
-   ]
-  },
-  {
    "id": "mastoid",
    "term": "mastoid",
    "pos": "noun",
@@ -1367,6 +1350,23 @@
      "sentence_id": "s44",
      "surface": "Ankylosis",
      "vi_surface": "Cứng khớp"
+    }
+   ]
+  },
+  {
+   "id": "hearing-aid",
+   "term": "hearing aid",
+   "pos": "noun phrase",
+   "ipa": "/ˈhɪərɪŋ eɪd/",
+   "meaning_vi": "máy trợ thính",
+   "category": "instrument",
+   "level": 1,
+   "definition_vi": "Thiết bị khuếch đại âm đeo ở tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s42",
+     "surface": "hearing aids",
+     "vi_surface": "máy trợ thính"
     }
    ]
   },

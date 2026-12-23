@@ -44,7 +44,7 @@
               "title_en": "Auditory Implants",
               "title_vi": "Cấy ghép thính giác",
               "file": "surgery-ear-7e/ch01-l05.json",
-              "vocab_count": 21
+              "vocab_count": 24
             }
           ]
         },
@@ -128,14 +128,14 @@
               "title_en": "Introduction",
               "title_vi": "Mở đầu",
               "file": "surgery-ear-7e/ch04-l01.json",
-              "vocab_count": 13
+              "vocab_count": 15
             },
             {
               "id": "ch04-l02",
               "title_en": "Mass-Spring Systems and Impedance",
               "title_vi": "Hệ khối lượng – lò xo và trở kháng",
               "file": "surgery-ear-7e/ch04-l02.json",
-              "vocab_count": 15
+              "vocab_count": 17
             },
             {
               "id": "ch04-l03",
@@ -149,7 +149,7 @@
               "title_en": "Atelectasis and Fluid in the Middle Ear",
               "title_vi": "Xẹp nhĩ và dịch trong tai giữa",
               "file": "surgery-ear-7e/ch04-l04.json",
-              "vocab_count": 22
+              "vocab_count": 23
             },
             {
               "id": "ch04-l05",
@@ -170,14 +170,14 @@
               "title_en": "Cochlear Anatomy",
               "title_vi": "Giải phẫu ốc tai",
               "file": "surgery-ear-7e/ch05-l01.json",
-              "vocab_count": 37
+              "vocab_count": 38
             },
             {
               "id": "ch05-l02",
               "title_en": "Hair Cell Function",
               "title_vi": "Chức năng tế bào lông",
               "file": "surgery-ear-7e/ch05-l02.json",
-              "vocab_count": 20
+              "vocab_count": 21
             }
           ]
         },
@@ -191,28 +191,28 @@
               "title_en": "Introduction",
               "title_vi": "Mở đầu",
               "file": "surgery-ear-7e/ch06-l01.json",
-              "vocab_count": 16
+              "vocab_count": 17
             },
             {
               "id": "ch06-l02",
               "title_en": "Neurophysiology: The Central Auditory System (Fig. 6.2)",
               "title_vi": "Sinh lý thần kinh: hệ thính giác trung ương (Hình 6.2)",
               "file": "surgery-ear-7e/ch06-l02.json",
-              "vocab_count": 22
+              "vocab_count": 25
             },
             {
               "id": "ch06-l03",
               "title_en": "Thalamus",
               "title_vi": "Đồi thị",
               "file": "surgery-ear-7e/ch06-l03.json",
-              "vocab_count": 7
+              "vocab_count": 8
             },
             {
               "id": "ch06-l04",
               "title_en": "Neurophysiology: The Central Auditory System (Fig. 6.3–6.4)",
               "title_vi": "Sinh lý thần kinh: hệ thính giác trung ương (Hình 6.3–6.4)",
               "file": "surgery-ear-7e/ch06-l04.json",
-              "vocab_count": 4
+              "vocab_count": 5
             }
           ]
         },
@@ -296,14 +296,14 @@
               "title_en": "Examination of Posture and Gait",
               "title_vi": "Khám tư thế và dáng đi",
               "file": "surgery-ear-7e/ch07-l11.json",
-              "vocab_count": 14
+              "vocab_count": 15
             },
             {
               "id": "ch07-l12",
               "title_en": "MRI-Induced Vertigo",
               "title_vi": "Chóng mặt do MRI",
               "file": "surgery-ear-7e/ch07-l12.json",
-              "vocab_count": 10
+              "vocab_count": 11
             }
           ]
         },
@@ -345,7 +345,7 @@
               "title_en": "Alport Syndrome",
               "title_vi": "Hội chứng Alport",
               "file": "surgery-ear-7e/ch08-l05.json",
-              "vocab_count": 23
+              "vocab_count": 24
             },
             {
               "id": "ch08-l06",
@@ -380,21 +380,21 @@
               "title_en": "Anatomic Consideration for Delivery",
               "title_vi": "Các cân nhắc giải phẫu khi đưa thuốc",
               "file": "surgery-ear-7e/ch09-l02.json",
-              "vocab_count": 22
+              "vocab_count": 24
             },
             {
               "id": "ch09-l03",
               "title_en": "Medications Currently Being Applied Using Local Delivery",
               "title_vi": "Các thuốc hiện đang được sử dụng bằng đường đưa tại chỗ",
               "file": "surgery-ear-7e/ch09-l03.json",
-              "vocab_count": 15
+              "vocab_count": 17
             },
             {
               "id": "ch09-l04",
               "title_en": "Antioxidants",
               "title_vi": "Các chất chống oxy hóa",
               "file": "surgery-ear-7e/ch09-l04.json",
-              "vocab_count": 15
+              "vocab_count": 16
             }
           ]
         },
@@ -443,7 +443,7 @@
               "title_en": "Potential Drug Treatments",
               "title_vi": "Các thuốc điều trị tiềm năng",
               "file": "surgery-ear-7e/ch10-l06.json",
-              "vocab_count": 9
+              "vocab_count": 10
             },
             {
               "id": "ch10-l07",
@@ -464,7 +464,7 @@
               "title_en": "Introduction",
               "title_vi": "Mở đầu",
               "file": "surgery-ear-7e/ch11-l01.json",
-              "vocab_count": 31
+              "vocab_count": 32
             },
             {
               "id": "ch11-l02",
@@ -478,14 +478,14 @@
               "title_en": "Physical Exam",
               "title_vi": "Thăm khám lâm sàng",
               "file": "surgery-ear-7e/ch11-l03.json",
-              "vocab_count": 35
+              "vocab_count": 36
             },
             {
               "id": "ch11-l04",
               "title_en": "Tuning Fork",
               "title_vi": "Âm thoa",
               "file": "surgery-ear-7e/ch11-l04.json",
-              "vocab_count": 28
+              "vocab_count": 30
             },
             {
               "id": "ch11-l05",
@@ -506,28 +506,28 @@
               "title_en": "Hearing Disorders",
               "title_vi": "Các rối loạn thính giác",
               "file": "surgery-ear-7e/ch12-l01.json",
-              "vocab_count": 17
+              "vocab_count": 20
             },
             {
               "id": "ch12-l02",
               "title_en": "The Audiological Evaluation of Otologic and Neurotologic Disease (Fig. 12.1–12.3)",
               "title_vi": "Đánh giá thính học trong bệnh lý tai và thần kinh tai (Hình 12.1–12.3)",
               "file": "surgery-ear-7e/ch12-l02.json",
-              "vocab_count": 16
+              "vocab_count": 19
             },
             {
               "id": "ch12-l03",
               "title_en": "The Audiological Evaluation of Otologic and Neurotologic Disease (Fig. 12.4–12.5)",
               "title_vi": "Đánh giá thính học trong bệnh lý tai và thần kinh tai (Hình 12.4–12.5)",
               "file": "surgery-ear-7e/ch12-l03.json",
-              "vocab_count": 25
+              "vocab_count": 26
             },
             {
               "id": "ch12-l04",
               "title_en": "Specialized Testing",
               "title_vi": "Các thăm dò chuyên biệt",
               "file": "surgery-ear-7e/ch12-l04.json",
-              "vocab_count": 13
+              "vocab_count": 14
             }
           ]
         },
@@ -569,7 +569,7 @@
               "title_en": "The Video Head Impulse Test",
               "title_vi": "Nghiệm pháp xung đầu có ghi hình",
               "file": "surgery-ear-7e/ch13-l05.json",
-              "vocab_count": 7
+              "vocab_count": 8
             },
             {
               "id": "ch13-l06",
@@ -604,7 +604,7 @@
               "title_en": "Introduction",
               "title_vi": "Mở đầu",
               "file": "surgery-ear-7e/ch14-l01.json",
-              "vocab_count": 15
+              "vocab_count": 16
             },
             {
               "id": "ch14-l02",
@@ -667,7 +667,7 @@
               "title_en": "Lipomas",
               "title_vi": "U mỡ",
               "file": "surgery-ear-7e/ch15-l07.json",
-              "vocab_count": 25
+              "vocab_count": 26
             },
             {
               "id": "ch15-l08",
@@ -675,6 +675,265 @@
               "title_vi": "U nhầy",
               "file": "surgery-ear-7e/ch15-l08.json",
               "vocab_count": 32
+            }
+          ]
+        },
+        {
+          "id": "ch16",
+          "title_en": "Hearing Aids and Assistive Listening Systems",
+          "title_vi": "Máy trợ thính và hệ thống hỗ trợ nghe",
+          "lessons": [
+            {
+              "id": "ch16-l01",
+              "title_en": "Introduction",
+              "title_vi": "Mở đầu",
+              "file": "surgery-ear-7e/ch16-l01.json",
+              "vocab_count": 9
+            },
+            {
+              "id": "ch16-l02",
+              "title_en": "Acoustic Coupling and Venting",
+              "title_vi": "Ghép nối âm học và thông khí",
+              "file": "surgery-ear-7e/ch16-l02.json",
+              "vocab_count": 12
+            },
+            {
+              "id": "ch16-l03",
+              "title_en": "Hearing Aid Candidacy",
+              "title_vi": "Chỉ định máy trợ thính",
+              "file": "surgery-ear-7e/ch16-l03.json",
+              "vocab_count": 12
+            },
+            {
+              "id": "ch16-l04",
+              "title_en": "Dementia and Cognitive Decline",
+              "title_vi": "Sa sút trí tuệ và suy giảm nhận thức",
+              "file": "surgery-ear-7e/ch16-l04.json",
+              "vocab_count": 15
+            },
+            {
+              "id": "ch16-l05",
+              "title_en": "Hearing Aid Fitting",
+              "title_vi": "Lắp máy trợ thính",
+              "file": "surgery-ear-7e/ch16-l05.json",
+              "vocab_count": 7
+            }
+          ]
+        },
+        {
+          "id": "ch17",
+          "title_en": "Active Middle Ear Implants",
+          "title_vi": "Cấy ghép tai giữa chủ động",
+          "lessons": [
+            {
+              "id": "ch17-l01",
+              "title_en": "Introduction",
+              "title_vi": "Mở đầu",
+              "file": "surgery-ear-7e/ch17-l01.json",
+              "vocab_count": 24
+            },
+            {
+              "id": "ch17-l02",
+              "title_en": "FDA-Approved Implants",
+              "title_vi": "Các thiết bị cấy ghép được FDA chấp thuận",
+              "file": "surgery-ear-7e/ch17-l02.json",
+              "vocab_count": 30
+            },
+            {
+              "id": "ch17-l03",
+              "title_en": "MRI Compatibility",
+              "title_vi": "Tương thích MRI",
+              "file": "surgery-ear-7e/ch17-l03.json",
+              "vocab_count": 14
+            },
+            {
+              "id": "ch17-l04",
+              "title_en": "Patient-Reported Outcomes",
+              "title_vi": "Kết quả do người bệnh tự đánh giá",
+              "file": "surgery-ear-7e/ch17-l04.json",
+              "vocab_count": 27
+            },
+            {
+              "id": "ch17-l05",
+              "title_en": "Complications",
+              "title_vi": "Biến chứng",
+              "file": "surgery-ear-7e/ch17-l05.json",
+              "vocab_count": 7
+            }
+          ]
+        },
+        {
+          "id": "ch18",
+          "title_en": "Bone-Anchored Hearing Implants",
+          "title_vi": "Thiết bị trợ thính cấy ghép neo xương",
+          "lessons": [
+            {
+              "id": "ch18-l01",
+              "title_en": "Introduction",
+              "title_vi": "Mở đầu",
+              "file": "surgery-ear-7e/ch18-l01.json",
+              "vocab_count": 19
+            },
+            {
+              "id": "ch18-l02",
+              "title_en": "Transcutaneous Bone-Conduction Implants",
+              "title_vi": "Thiết bị cấy ghép dẫn truyền xương qua da",
+              "file": "surgery-ear-7e/ch18-l02.json",
+              "vocab_count": 7
+            },
+            {
+              "id": "ch18-l03",
+              "title_en": "Implant Design: Microstructure and Macrostructure",
+              "title_vi": "Thiết kế thiết bị cấy: cấu trúc vi thể và đại thể",
+              "file": "surgery-ear-7e/ch18-l03.json",
+              "vocab_count": 8
+            },
+            {
+              "id": "ch18-l04",
+              "title_en": "Operative Technique: Active Transcutaneous Devices",
+              "title_vi": "Kỹ thuật mổ: các thiết bị qua da chủ động",
+              "file": "surgery-ear-7e/ch18-l04.json",
+              "vocab_count": 9
+            },
+            {
+              "id": "ch18-l05",
+              "title_en": "Osseointegrated Implants in Young Children",
+              "title_vi": "Thiết bị cấy tích hợp xương ở trẻ nhỏ",
+              "file": "surgery-ear-7e/ch18-l05.json",
+              "vocab_count": 12
+            },
+            {
+              "id": "ch18-l06",
+              "title_en": "Outcomes",
+              "title_vi": "Kết quả",
+              "file": "surgery-ear-7e/ch18-l06.json",
+              "vocab_count": 19
+            }
+          ]
+        },
+        {
+          "id": "ch19",
+          "title_en": "Pediatric Cochlear Implantation",
+          "title_vi": "Cấy ốc tai điện tử ở trẻ em",
+          "lessons": [
+            {
+              "id": "ch19-l01",
+              "title_en": "Introduction",
+              "title_vi": "Mở đầu",
+              "file": "surgery-ear-7e/ch19-l01.json",
+              "vocab_count": 17
+            },
+            {
+              "id": "ch19-l02",
+              "title_en": "Imaging Evaluation",
+              "title_vi": "Đánh giá hình ảnh",
+              "file": "surgery-ear-7e/ch19-l02.json",
+              "vocab_count": 26
+            },
+            {
+              "id": "ch19-l03",
+              "title_en": "Age of Implantation",
+              "title_vi": "Tuổi cấy ghép",
+              "file": "surgery-ear-7e/ch19-l03.json",
+              "vocab_count": 11
+            },
+            {
+              "id": "ch19-l04",
+              "title_en": "Cost-Effectiveness",
+              "title_vi": "Hiệu quả chi phí",
+              "file": "surgery-ear-7e/ch19-l04.json",
+              "vocab_count": 13
+            },
+            {
+              "id": "ch19-l05",
+              "title_en": "Prophylactic Antibiotics",
+              "title_vi": "Kháng sinh dự phòng",
+              "file": "surgery-ear-7e/ch19-l05.json",
+              "vocab_count": 14
+            },
+            {
+              "id": "ch19-l06",
+              "title_en": "Mastoidectomy",
+              "title_vi": "Khoét chũm",
+              "file": "surgery-ear-7e/ch19-l06.json",
+              "vocab_count": 25
+            },
+            {
+              "id": "ch19-l07",
+              "title_en": "Closure",
+              "title_vi": "Đóng vết mổ",
+              "file": "surgery-ear-7e/ch19-l07.json",
+              "vocab_count": 35
+            },
+            {
+              "id": "ch19-l08",
+              "title_en": "Postoperative Complications",
+              "title_vi": "Biến chứng sau mổ",
+              "file": "surgery-ear-7e/ch19-l08.json",
+              "vocab_count": 18
+            },
+            {
+              "id": "ch19-l09",
+              "title_en": "Results",
+              "title_vi": "Kết quả",
+              "file": "surgery-ear-7e/ch19-l09.json",
+              "vocab_count": 12
+            }
+          ]
+        },
+        {
+          "id": "ch20",
+          "title_en": "Cochlear Implants in Adults",
+          "title_vi": "Cấy ốc tai điện tử ở người lớn",
+          "lessons": [
+            {
+              "id": "ch20-l01",
+              "title_en": "Introduction",
+              "title_vi": "Mở đầu",
+              "file": "surgery-ear-7e/ch20-l01.json",
+              "vocab_count": 34
+            },
+            {
+              "id": "ch20-l02",
+              "title_en": "Deciding Which Ear to Implant",
+              "title_vi": "Chọn tai để cấy ghép",
+              "file": "surgery-ear-7e/ch20-l02.json",
+              "vocab_count": 28
+            },
+            {
+              "id": "ch20-l03",
+              "title_en": "Surgery",
+              "title_vi": "Phẫu thuật",
+              "file": "surgery-ear-7e/ch20-l03.json",
+              "vocab_count": 20
+            },
+            {
+              "id": "ch20-l04",
+              "title_en": "Electrode Placement",
+              "title_vi": "Đặt điện cực",
+              "file": "surgery-ear-7e/ch20-l04.json",
+              "vocab_count": 20
+            },
+            {
+              "id": "ch20-l05",
+              "title_en": "Complications",
+              "title_vi": "Biến chứng",
+              "file": "surgery-ear-7e/ch20-l05.json",
+              "vocab_count": 31
+            },
+            {
+              "id": "ch20-l06",
+              "title_en": "Outcomes",
+              "title_vi": "Kết quả",
+              "file": "surgery-ear-7e/ch20-l06.json",
+              "vocab_count": 26
+            },
+            {
+              "id": "ch20-l07",
+              "title_en": "Chronic Ear Disease",
+              "title_vi": "Bệnh tai mạn tính",
+              "file": "surgery-ear-7e/ch20-l07.json",
+              "vocab_count": 23
             }
           ]
         }

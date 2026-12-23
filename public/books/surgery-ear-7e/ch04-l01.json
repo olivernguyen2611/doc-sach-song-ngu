@@ -634,6 +634,23 @@
    ]
   },
   {
+   "id": "hearing-aid",
+   "term": "hearing aid",
+   "pos": "noun phrase",
+   "ipa": "/ˈhɪərɪŋ eɪd/",
+   "meaning_vi": "máy trợ thính",
+   "category": "instrument",
+   "level": 1,
+   "definition_vi": "Thiết bị khuếch đại âm đeo ở tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s26",
+     "surface": "hearing aid",
+     "vi_surface": "máy trợ thính"
+    }
+   ]
+  },
+  {
    "id": "cochlea",
    "term": "cochlea",
    "pos": "noun",
@@ -664,6 +681,23 @@
      "sentence_id": "s32",
      "surface": "compliance",
      "vi_surface": "độ thông thuận"
+    }
+   ]
+  },
+  {
+   "id": "bone-conduction",
+   "term": "bone conduction",
+   "pos": "noun phrase",
+   "ipa": "/boʊn kənˈdʌkʃən/",
+   "meaning_vi": "dẫn truyền xương",
+   "category": "physiology",
+   "level": 1,
+   "definition_vi": "Âm truyền qua xương sọ thẳng vào ốc tai.",
+   "abbreviation": "BC",
+   "occurrences": [
+    {
+     "sentence_id": "s43",
+     "surface": "bone conduction"
     }
    ]
   }

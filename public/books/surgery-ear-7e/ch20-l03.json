@@ -1,0 +1,966 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch20",
+ "lesson_id": "ch20-l03",
+ "title_en": "Surgery",
+ "title_vi": "Phẫu thuật",
+ "specialty": "ent",
+ "source": {
+  "pages": "294-296"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "294"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s2"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s3",
+    "s4",
+    "s5"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s6"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s7",
+    "s8",
+    "s9"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s10",
+    "s11"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s20"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "page_marker",
+   "page": "295"
+  },
+  {
+   "id": "b12",
+   "type": "figure",
+   "image": "images/ch20-l03-fig1.webp",
+   "alt_vi": "Hình 20.1 ( a ) Vị trí dự kiến đặt thiết bị được vẽ ra và ( b ) một đường rạch sau tai đơn giản được thiết kế cách nếp s",
+   "caption_sentence_ids": [
+    "s29"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s30"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s31",
+    "s32",
+    "s33",
+    "s34"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "figure",
+   "image": "images/ch20-l03-fig2.webp",
+   "alt_vi": "Hình 20.2 Khoét chũm vỏ xương cho thấy thành ống tai đã được làm mỏng thích hợp, với hang chũm (dấu sao), ống bán khuyên",
+   "caption_sentence_ids": [
+    "s35",
+    "s36"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s37"
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44",
+    "s45",
+    "s46",
+    "s47"
+   ]
+  },
+  {
+   "id": "b18",
+   "type": "page_marker",
+   "page": "296"
+  },
+  {
+   "id": "b19",
+   "type": "figure",
+   "image": "images/ch20-l03-fig3.webp",
+   "alt_vi": "Hình 20.3 Ngách mặt đã được mở ngay dưới dây chằng sau của xương đe. Dây thừng nhĩ được xác định ở phía trước (mũi tên t",
+   "caption_sentence_ids": [
+    "s48",
+    "s49",
+    "s50",
+    "s51",
+    "s52"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Surgery",
+   "vi": "Phẫu thuật"
+  },
+  {
+   "id": "s2",
+   "en": "Preoperative",
+   "vi": "Trước mổ"
+  },
+  {
+   "id": "s3",
+   "en": "CI surgery is almost universally performed on an outpatient basis, unless observation is indicated by the patient’s health condition(s), post-anesthetic concerns, or another complicating factor.",
+   "vi": "Phẫu thuật cấy ốc tai điện tử gần như luôn được thực hiện ngoại trú, trừ khi cần theo dõi do tình trạng sức khỏe của người bệnh, do lo ngại sau gây mê hoặc do yếu tố phức tạp khác."
+  },
+  {
+   "id": "s4",
+   "en": "In the preoperative area, the surgeon verifies any changes to the history and physical examination and marks the ear to be implanted.",
+   "vi": "Tại khu vực chuẩn bị trước mổ, phẫu thuật viên xác nhận lại mọi thay đổi trong hỏi bệnh và khám, rồi đánh dấu tai sẽ cấy."
+  },
+  {
+   "id": "s5",
+   "en": "In considering the placement of the CI, the surgeon should consider the position of a contralateral implant, if present, and discuss any occupational or recreational head-covering utilized by the patient.",
+   "vi": "Khi cân nhắc vị trí đặt thiết bị, phẫu thuật viên cần xét tới vị trí của thiết bị đối bên nếu có, và trao đổi về loại mũ, khăn trùm đầu mà người bệnh dùng trong công việc hay sinh hoạt."
+  },
+  {
+   "id": "s6",
+   "en": "Antibiotics",
+   "vi": "Kháng sinh"
+  },
+  {
+   "id": "s7",
+   "en": "Robust data regarding the utility of perioperative and postoperative antibiotics for CI surgery is lacking [69].",
+   "vi": "Còn thiếu dữ liệu vững chắc về lợi ích của kháng sinh quanh cuộc mổ và sau mổ trong phẫu thuật cấy ốc tai điện tử [ 69 ]."
+  },
+  {
+   "id": "s8",
+   "en": "The available data do not support the notion that prophylactic antibiotics decrease infection rates, which are approximately 1% [70, 71].",
+   "vi": "Dữ liệu hiện có không ủng hộ quan điểm cho rằng kháng sinh dự phòng làm giảm tỷ lệ nhiễm khuẩn, vốn vào khoảng 1% [ 70 , 71 ]."
+  },
+  {
+   "id": "s9",
+   "en": "There is limited evidence that more than 2 days of antibiotic treatment after surgery may be beneficial.",
+   "vi": "Bằng chứng về lợi ích của việc dùng kháng sinh quá 2 ngày sau mổ còn hạn chế."
+  },
+  {
+   "id": "s10",
+   "en": "In a large cohort study of 1180 patients of all ages, those receiving less than 48 hours of antibiotics were nearly three times more likely to have surgical site infection than those with more than 48 hours of antibiotics, although there were only 12 patients (1%) with this complication [72].",
+   "vi": "Trong một nghiên cứu thuần tập lớn gồm 1180 bệnh nhân ở mọi lứa tuổi, nhóm dùng kháng sinh dưới 48 giờ có khả năng nhiễm khuẩn vết mổ cao gần gấp ba lần nhóm dùng trên 48 giờ, tuy chỉ có 12 bệnh nhân (1%) gặp biến chứng này [ 72 ]."
+  },
+  {
+   "id": "s11",
+   "en": "In this cohort, children were much more likely to have postoperative infections than adults.",
+   "vi": "Trong nhóm này, trẻ em dễ nhiễm khuẩn sau mổ hơn người lớn rất nhiều."
+  },
+  {
+   "id": "s12",
+   "en": "Despite a paucity of high-level evidence, the authors favor prophylactic antibiotics for CI surgery to cover skin flora pathogens.",
+   "vi": "Dù bằng chứng mức cao còn ít, các tác giả vẫn ưa dùng kháng sinh dự phòng trong phẫu thuật cấy ốc tai điện tử để phủ các tác nhân thường trú trên da."
+  },
+  {
+   "id": "s13",
+   "en": "Typically, this involves cefazolin for patients without risk factors for methicillin-resistant <i>S. aureus</i> (MRSA) colonization and consideration of vancomycin for those at risk of MRSA infection or with colonization.",
+   "vi": "Thường dùng cefazolin cho bệnh nhân không có yếu tố nguy cơ mang tụ cầu vàng kháng methicillin ( <i>S. aureus</i> – MRSA), và cân nhắc vancomycin cho người có nguy cơ nhiễm hoặc đã mang MRSA."
+  },
+  {
+   "id": "s14",
+   "en": "Patients with a history of chronic ear disease or recent infection may warrant prophylactic and postoperative coverage of respiratory tract pathogens with ceftriaxone or amoxicillinclavulanic acid.",
+   "vi": "Bệnh nhân có tiền sử bệnh tai mạn tính hoặc mới nhiễm khuẩn gần đây có thể cần phủ thêm tác nhân đường hô hấp trước và sau mổ bằng ceftriaxon hoặc amoxicillin – acid clavulanic."
+  },
+  {
+   "id": "s15",
+   "en": "We typically utilize antibiotic irrigation during the surgery and may send a short course of postoperative antibiotics.",
+   "vi": "Chúng tôi thường dùng dung dịch kháng sinh để tưới rửa trong mổ và có thể kê một đợt kháng sinh ngắn sau mổ."
+  },
+  {
+   "id": "s16",
+   "en": "Arguments against routine postoperative antibiotic usage arise due to concerns of bacterial resistance, possible side effects/allergic reactions, and cost.",
+   "vi": "Các lập luận phản đối dùng kháng sinh sau mổ thường quy xuất phát từ lo ngại về kháng thuốc, tác dụng phụ/phản ứng dị ứng và chi phí."
+  },
+  {
+   "id": "s17",
+   "en": "[73] Standard surgical technique involves a transmastoid, facial recess approach to the round window and scala tympani.",
+   "vi": "[ 73 ] Kỹ thuật mổ chuẩn là đường xuyên xương chũm, qua ngách mặt tới cửa sổ tròn và thang nhĩ."
+  },
+  {
+   "id": "s18",
+   "en": "General anesthesia with continuous facial nerve monitoring is utilized, so paralysis for induction occurs either with a short-acting agent or with a longer-acting agent that has been adequately reversed.",
+   "vi": "Dùng gây mê toàn thân kèm theo dõi liên tục dây thần kinh mặt, nên thuốc giãn cơ khi khởi mê phải là loại tác dụng ngắn hoặc loại tác dụng dài đã được hóa giải đầy đủ."
+  },
+  {
+   "id": "s19",
+   "en": "Prophylactic antibiotics are administered, device position is marked, and a time-out is performed.",
+   "vi": "Dùng kháng sinh dự phòng, đánh dấu vị trí thiết bị và thực hiện quy trình kiểm tra trước rạch da."
+  },
+  {
+   "id": "s20",
+   "en": "Incision, Soft Tissue, and Device Positioning",
+   "vi": "Đường rạch, mô mềm và vị trí đặt thiết bị"
+  },
+  {
+   "id": "s21",
+   "en": "Over time, most surgeons have adopted a simple, routine postauricular incision for this procedure (Fig. 20.1).",
+   "vi": "Theo thời gian, phần lớn phẫu thuật viên đã chuyển sang dùng một đường rạch sau tai đơn giản, thường quy cho thủ thuật này (Hình 20.1 )."
+  },
+  {
+   "id": "s22",
+   "en": "Designs such as the large C-shaped, inferiorly based inverted U-shaped, or S-shaped incisions are mainly historical relics.",
+   "vi": "Các thiết kế như đường rạch chữ C lớn, chữ U lộn ngược có cuống phía dưới hay đường rạch chữ S chủ yếu chỉ còn là di sản lịch sử."
+  },
+  {
+   "id": "s23",
+   "en": "In practice, it is difficult to completely avoid the incision line crossing some portion of the CI electrode; more important is positioning the receiver-stimulator (RS) and fantail at least 1 cm from the skin incision.",
+   "vi": "Trên thực tế, rất khó tránh hoàn toàn việc đường rạch cắt qua một phần nào đó của dải điện cực; quan trọng hơn là đặt bộ thu – kích thích (receiver-stimulator – RS) và phần đuôi quạt cách đường rạch da ít nhất 1 cm."
+  },
+  {
+   "id": "s24",
+   "en": "After skin incision, the ear is raised forward under the temporoparietal fascia in an avascular plane.",
+   "vi": "Sau khi rạch da, lật tai ra trước dưới lớp cân thái dương – đỉnh theo một mặt phẳng vô mạch."
+  },
+  {
+   "id": "s25",
+   "en": "The Palva musculoperiosteal flap is elevated anteriorly to the spine of Henle to fully expose the mastoid cortex, and the posterior-superior elevation of a tight subperiosteal pocket is performed.",
+   "vi": "Vạt cơ – màng xương Palva được bóc ra trước tới gai Henle để bộc lộ hoàn toàn vỏ xương chũm, rồi bóc một túi dưới màng xương vừa khít ở phía sau trên."
+  },
+  {
+   "id": "s26",
+   "en": "Adequate elevation of the pocket is confirmed with a device-specific template, as the RS must be adequately positioned away from the incision line and as to not interfere with a behind-the-ear processor device.",
+   "vi": "Dùng khuôn mẫu riêng của từng thiết bị để xác nhận túi đã bóc đủ, vì bộ thu – kích thích phải nằm đủ xa đường rạch và không được vướng vào bộ xử lý đeo sau tai."
+  },
+  {
+   "id": "s27",
+   "en": "Given the low rate of clinically apparent device migration and decreased operative time for the tight subperiosteal pocket technique, we do not routinely advocate the use of a bony well, tie-down sutures, or other hardware to secure the device [74–76].",
+   "vi": "Vì tỷ lệ di lệch thiết bị có biểu hiện lâm sàng là thấp và kỹ thuật túi dưới màng xương vừa khít rút ngắn thời gian mổ, chúng tôi không chủ trương dùng hố xương, chỉ buộc cố định hay các phương tiện khác để giữ thiết bị một cách thường quy [ 74 – 76 ]."
+  },
+  {
+   "id": "s28",
+   "en": "We assert that avoidance of a bony well lowers the risk of intracranial or fixation hardware complications [77].",
+   "vi": "Chúng tôi cho rằng tránh khoan hố xương làm giảm nguy cơ biến chứng nội sọ hoặc biến chứng do phương tiện cố định [ 77 ]."
+  },
+  {
+   "id": "s29",
+   "en": "<b>Fig. 20.1</b> (<b>a</b>) Planned device position is outlined and (<b>b</b>) a simple postauricular incision is designed 5–10 mm behind the ear crease",
+   "vi": "<b>Hình 20.1</b> ( <b>a</b> ) Vị trí dự kiến đặt thiết bị được vẽ ra và ( <b>b</b> ) một đường rạch sau tai đơn giản được thiết kế cách nếp sau tai 5–10 mm"
+  },
+  {
+   "id": "s30",
+   "en": "Mastoidectomy",
+   "vi": "Khoét chũm"
+  },
+  {
+   "id": "s31",
+   "en": "Once the RS pocket has been confirmed, a standard mastoidectomy is performed with progressively smaller cutting burrs and suction-irrigators to identify the tegmen, sigmoid sinus, lateral semicircular canal, and incus (Fig. 20.2).",
+   "vi": "Sau khi đã xác nhận túi đặt bộ thu – kích thích, tiến hành khoét chũm chuẩn với các mũi khoan cắt nhỏ dần và ống hút – tưới để xác định trần hòm nhĩ, xoang sigma, ống bán khuyên ngang và xương đe (Hình 20.2 )."
+  },
+  {
+   "id": "s32",
+   "en": "Some surgeons advocate against wide saucerization of the mastoid cortex to allow retention of the electrode leads within the mastoid cavity; it is important that such a philosophy does not preclude adequate visualization of vital structures, especially for trainees.",
+   "vi": "Một số phẫu thuật viên chủ trương không mài rộng vỏ xương chũm để giữ được dây điện cực trong hốc chũm; điều quan trọng là quan điểm đó không được cản trở việc nhìn rõ các cấu trúc quan trọng, nhất là với học viên."
+  },
+  {
+   "id": "s33",
+   "en": "Adequate thinning of the bony ear canal without compromising its integrity is essential to allow proper visualization of the round window after the facial recess (posterior tympanotomy) has been opened.",
+   "vi": "Việc làm mỏng đủ thành xương ống tai mà không làm thủng là điều thiết yếu để nhìn rõ cửa sổ tròn sau khi đã mở ngách mặt (mở hòm nhĩ lối sau)."
+  },
+  {
+   "id": "s34",
+   "en": "Violation of the bony ear canal should be avoided to minimize the risk of exposed hardware postoperatively.",
+   "vi": "Cần tránh làm thủng thành xương ống tai để giảm thiểu nguy cơ lộ thiết bị sau mổ."
+  },
+  {
+   "id": "s35",
+   "en": "<b>Fig. 20.2</b> Cortical mastoidectomy demonstrates an appropriately thin ear canal with identification of the antrum (asterisk), lateral semicircular canal (black arrowhead), and incus (white arrow).",
+   "vi": "<b>Hình 20.2</b> Khoét chũm vỏ xương cho thấy thành ống tai đã được làm mỏng thích hợp, với hang chũm (dấu sao), ống bán khuyên ngang (đầu mũi tên đen) và xương đe (mũi tên trắng)."
+  },
+  {
+   "id": "s36",
+   "en": "The posterior ligament of the incus is demarcated by the black arrow",
+   "vi": "Dây chằng sau của xương đe được chỉ bằng mũi tên đen"
+  },
+  {
+   "id": "s37",
+   "en": "Facial Recess",
+   "vi": "Ngách mặt"
+  },
+  {
+   "id": "s38",
+   "en": "After the cortical mastoidectomy is completed, the facial recess is opened with diamond drill bits under continuous irrigation (Fig. 20.3).",
+   "vi": "Sau khi hoàn tất khoét chũm vỏ xương, mở ngách mặt bằng mũi khoan kim cương dưới dòng tưới liên tục (Hình 20.3 )."
+  },
+  {
+   "id": "s39",
+   "en": "This may be completed by carefully skeletonizing and thus discretely identifying the facial nerve and chorda tympani in the mastoid bone, although such an approach may create a greater risk of inadvertent injury or thermal damage to these structures.",
+   "vi": "Có thể thực hiện bằng cách bóc lộ cẩn thận để nhận diện rõ dây thần kinh mặt và dây thừng nhĩ trong xương chũm, tuy cách này có thể làm tăng nguy cơ tổn thương vô ý hoặc tổn thương nhiệt cho các cấu trúc đó."
+  },
+  {
+   "id": "s40",
+   "en": "Alternatively, identification of the posterior ligament of the short process of the incus (the “white dot”) as it attaches to the incus buttress is a reliable surgical landmark for both novice and advanced CI surgeons [78].",
+   "vi": "Cách khác là xác định dây chằng sau của mỏm ngắn xương đe (\"điểm trắng\") tại chỗ bám vào trụ đe, một mốc giải phẫu đáng tin cậy cho cả phẫu thuật viên mới vào nghề lẫn người giàu kinh nghiệm [ 78 ]."
+  },
+  {
+   "id": "s41",
+   "en": "Identification of this “white dot” allows the surgeon to open the facial recess directly at its widest point just inferior to the incus buttress.",
+   "vi": "Việc xác định \"điểm trắng\" này cho phép phẫu thuật viên mở ngách mặt ngay tại chỗ rộng nhất, ngay dưới trụ đe."
+  },
+  {
+   "id": "s42",
+   "en": "Methodical and judicious enlargement of the facial recess is performed anterior and parallel to the anticipated path of the facial nerve.",
+   "vi": "Tiến hành mở rộng ngách mặt một cách bài bản và thận trọng, về phía trước và song song với đường đi dự kiến của dây thần kinh mặt."
+  },
+  {
+   "id": "s43",
+   "en": "Rarely does the path of the chorda tympani nerve preclude visualization of the round window requiring sacrifice of this structure via an extended facial recess approach.",
+   "vi": "Rất hiếm khi đường đi của dây thừng nhĩ cản trở việc nhìn cửa sổ tròn đến mức phải hy sinh dây này qua đường ngách mặt mở rộng."
+  },
+  {
+   "id": "s44",
+   "en": "Removal of bone medial to the facial nerve is performed with progressively smaller burrs.",
+   "vi": "Lấy bỏ phần xương nằm trong so với dây thần kinh mặt bằng các mũi khoan nhỏ dần."
+  },
+  {
+   "id": "s45",
+   "en": "Careful attention must be taken to avoid resting the drill shaft on the facial nerve during this maneuver.",
+   "vi": "Phải hết sức chú ý tránh để thân mũi khoan tì lên dây thần kinh mặt trong thao tác này."
+  },
+  {
+   "id": "s46",
+   "en": "It is prudent to avoid rotating the burr while moving the tip of the drill through the facial recess corridor to access the middle ear space and bone medial to the facial nerve to avoid inadvertent contact with the facial and chorda tympani nerves.",
+   "vi": "Nên tránh xoay mũi khoan khi di chuyển đầu khoan qua hành lang ngách mặt để vào tai giữa và phần xương trong so với dây thần kinh mặt, nhằm tránh vô ý chạm vào dây thần kinh mặt và dây thừng nhĩ."
+  },
+  {
+   "id": "s47",
+   "en": "Identification of the stapes and the stapedius tendon is useful in identifying the location of the round window (RW) as this structure is reliably 2 mm inferior and posterior to the oval window [79].",
+   "vi": "Việc xác định xương bàn đạp và gân cơ bàn đạp giúp định vị cửa sổ tròn, vì cấu trúc này luôn nằm cách cửa sổ bầu dục 2 mm về phía dưới và sau [ 79 ]."
+  },
+  {
+   "id": "s48",
+   "en": "<b>Fig. 20.3</b> The facial recess has been opened immediately inferior to the posterior ligament of the incus.",
+   "vi": "<b>Hình 20.3</b> Ngách mặt đã được mở ngay dưới dây chằng sau của xương đe."
+  },
+  {
+   "id": "s49",
+   "en": "The chorda tympani nerve is identified anteriorly (white arrow).",
+   "vi": "Dây thừng nhĩ được xác định ở phía trước (mũi tên trắng)."
+  },
+  {
+   "id": "s50",
+   "en": "The path of the facial nerve is demarcated by the dashed lines.",
+   "vi": "Đường đi của dây thần kinh mặt được đánh dấu bằng đường nét đứt."
+  },
+  {
+   "id": "s51",
+   "en": "Through the facial recess, the stapes is identified (asterisk).",
+   "vi": "Qua ngách mặt, thấy được xương bàn đạp (dấu sao)."
+  },
+  {
+   "id": "s52",
+   "en": "The ridge of bone marked by the black arrow is medial to the facial nerve and will be drilled away to reveal the round window niche",
+   "vi": "Gờ xương được đánh dấu bằng mũi tên đen nằm trong so với dây thần kinh mặt và sẽ được khoan đi để lộ hố cửa sổ tròn"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "postoperative",
+   "term": "postoperative",
+   "pos": "adjective",
+   "ipa": "/poʊstˈɑːpərətɪv/",
+   "meaning_vi": "hậu phẫu",
+   "category": "academic",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "post-",
+     "type": "prefix",
+     "meaning_vi": "sau"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "postoperative",
+     "vi_surface": "sau mổ"
+    },
+    {
+     "sentence_id": "s11",
+     "surface": "postoperative",
+     "vi_surface": "sau mổ"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "postoperative",
+     "vi_surface": "sau mổ"
+    }
+   ]
+  },
+  {
+   "id": "facial-recess",
+   "term": "facial recess",
+   "pos": "noun phrase",
+   "ipa": "/ˈfeɪʃəl ˈriːsɛs/",
+   "meaning_vi": "ngách mặt",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Khoang giữa dây VII đoạn chũm và thừng nhĩ, đường vào hòm nhĩ từ chũm.",
+   "occurrences": [
+    {
+     "sentence_id": "s17",
+     "surface": "facial recess",
+     "vi_surface": "ngách mặt"
+    },
+    {
+     "sentence_id": "s33",
+     "surface": "facial recess",
+     "vi_surface": "ngách mặt"
+    },
+    {
+     "sentence_id": "s37",
+     "surface": "Facial Recess",
+     "vi_surface": "Ngách mặt"
+    }
+   ]
+  },
+  {
+   "id": "scala-tympani",
+   "term": "scala tympani",
+   "pos": "noun phrase",
+   "ipa": "/ˈskeɪlə ˈtɪmpənaɪ/",
+   "meaning_vi": "thang nhĩ",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Ngăn dưới của ốc tai, chứa ngoại dịch, kết thúc ở cửa sổ tròn.",
+   "occurrences": [
+    {
+     "sentence_id": "s17",
+     "surface": "scala tympani",
+     "vi_surface": "thang nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "facial-nerve",
+   "term": "facial nerve",
+   "pos": "noun phrase",
+   "ipa": "/ˈfeɪʃəl nɜːrv/",
+   "meaning_vi": "dây thần kinh mặt",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "CN VII",
+   "occurrences": [
+    {
+     "sentence_id": "s18",
+     "surface": "facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    },
+    {
+     "sentence_id": "s39",
+     "surface": "facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    },
+    {
+     "sentence_id": "s42",
+     "surface": "facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    }
+   ]
+  },
+  {
+   "id": "postauricular-incision",
+   "term": "postauricular incision",
+   "pos": "noun phrase",
+   "ipa": "/ˌpoʊstɔːˈrɪkjələr ɪnˈsɪʒən/",
+   "meaning_vi": "đường rạch sau tai",
+   "category": "procedure",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "post-",
+     "type": "prefix",
+     "meaning_vi": "sau"
+    },
+    {
+     "part": "auricul-",
+     "type": "root",
+     "meaning_vi": "vành tai"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s21",
+     "surface": "postauricular incision",
+     "vi_surface": "đường rạch sau tai"
+    },
+    {
+     "sentence_id": "s29",
+     "surface": "postauricular incision",
+     "vi_surface": "đường rạch sau tai"
+    }
+   ]
+  },
+  {
+   "id": "electrode",
+   "term": "electrode",
+   "pos": "noun",
+   "ipa": "/ɪˈlɛktroʊd/",
+   "meaning_vi": "điện cực",
+   "category": "instrument",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s23",
+     "surface": "electrode",
+     "vi_surface": "điện cực"
+    },
+    {
+     "sentence_id": "s32",
+     "surface": "electrode",
+     "vi_surface": "điện cực"
+    }
+   ]
+  },
+  {
+   "id": "receiver-stimulator",
+   "term": "receiver-stimulator",
+   "pos": "noun phrase",
+   "ipa": "/rɪˈsiːvər ˈstɪmjʊleɪtər/",
+   "meaning_vi": "bộ thu – kích thích",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Phần cấy dưới da nhận tín hiệu và phát xung điện tới điện cực.",
+   "occurrences": [
+    {
+     "sentence_id": "s23",
+     "surface": "receiver-stimulator",
+     "vi_surface": "bộ thu – kích thích"
+    }
+   ]
+  },
+  {
+   "id": "mastoid",
+   "term": "mastoid",
+   "pos": "noun",
+   "ipa": "/ˈmæstɔɪd/",
+   "meaning_vi": "xương chũm",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần xương thái dương sau tai, chứa các tế bào khí.",
+   "morphology": [
+    {
+     "part": "mast-",
+     "type": "root",
+     "meaning_vi": "vú"
+    },
+    {
+     "part": "-oid",
+     "type": "suffix",
+     "meaning_vi": "giống như"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s25",
+     "surface": "mastoid",
+     "vi_surface": "xương chũm"
+    },
+    {
+     "sentence_id": "s32",
+     "surface": "mastoid",
+     "vi_surface": "xương chũm"
+    },
+    {
+     "sentence_id": "s39",
+     "surface": "mastoid",
+     "vi_surface": "xương chũm"
+    }
+   ]
+  },
+  {
+   "id": "subperiosteal-pocket",
+   "term": "subperiosteal pocket",
+   "pos": "noun phrase",
+   "ipa": "/ˌsʌbpɛriˈɒstiəl ˈpɒkɪt/",
+   "meaning_vi": "túi dưới màng xương",
+   "category": "procedure",
+   "level": 3,
+   "definition_vi": "Túi bóc dưới màng xương để giữ bộ thu – kích thích.",
+   "morphology": [
+    {
+     "part": "sub-",
+     "type": "prefix",
+     "meaning_vi": "dưới"
+    },
+    {
+     "part": "peri-",
+     "type": "prefix",
+     "meaning_vi": "quanh"
+    },
+    {
+     "part": "oste-",
+     "type": "root",
+     "meaning_vi": "xương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s25",
+     "surface": "subperiosteal pocket",
+     "vi_surface": "túi dưới màng xương"
+    },
+    {
+     "sentence_id": "s27",
+     "surface": "subperiosteal pocket",
+     "vi_surface": "túi dưới màng xương"
+    }
+   ]
+  },
+  {
+   "id": "spine-of-henle",
+   "term": "spine of Henle",
+   "pos": "noun phrase",
+   "ipa": "/spaɪn əv ˈhɛnlə/",
+   "meaning_vi": "gai Henle",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Gai xương nhỏ ở bờ sau trên ống tai, mốc tìm sào bào.",
+   "occurrences": [
+    {
+     "sentence_id": "s25",
+     "surface": "spine of Henle",
+     "vi_surface": "gai Henle"
+    }
+   ]
+  },
+  {
+   "id": "behind-the-ear",
+   "term": "behind-the-ear",
+   "pos": "adjective",
+   "ipa": "/bɪˈhaɪnd ðə ɪər/",
+   "meaning_vi": "sau tai",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Kiểu máy trợ thính đặt sau vành tai.",
+   "abbreviation": "BTE",
+   "occurrences": [
+    {
+     "sentence_id": "s26",
+     "surface": "behind-the-ear",
+     "vi_surface": "sau tai"
+    }
+   ]
+  },
+  {
+   "id": "mastoidectomy",
+   "term": "mastoidectomy",
+   "pos": "noun",
+   "ipa": "/ˌmæstɔɪˈdɛktəmi/",
+   "meaning_vi": "khoét chũm",
+   "category": "procedure",
+   "level": 2,
+   "definition_vi": "Phẫu thuật khoan mở các tế bào khí xương chũm.",
+   "morphology": [
+    {
+     "part": "mastoid",
+     "type": "root",
+     "meaning_vi": "xương chũm"
+    },
+    {
+     "part": "-ectomy",
+     "type": "suffix",
+     "meaning_vi": "cắt bỏ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s30",
+     "surface": "Mastoidectomy",
+     "vi_surface": "Khoét chũm"
+    },
+    {
+     "sentence_id": "s31",
+     "surface": "mastoidectomy",
+     "vi_surface": "khoét chũm"
+    },
+    {
+     "sentence_id": "s35",
+     "surface": "mastoidectomy",
+     "vi_surface": "Khoét chũm"
+    }
+   ]
+  },
+  {
+   "id": "incus",
+   "term": "incus",
+   "pos": "noun",
+   "ipa": "/ˈɪŋkəs/",
+   "meaning_vi": "xương đe",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s31",
+     "surface": "incus",
+     "vi_surface": "xương đe"
+    },
+    {
+     "sentence_id": "s35",
+     "surface": "incus",
+     "vi_surface": "xương đe"
+    },
+    {
+     "sentence_id": "s36",
+     "surface": "incus",
+     "vi_surface": "xương đe"
+    }
+   ]
+  },
+  {
+   "id": "semicircular-canal",
+   "term": "semicircular canal",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛmiˈsɜːrkjələr kəˈnæl/",
+   "meaning_vi": "ống bán khuyên",
+   "category": "anatomy",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "semi-",
+     "type": "prefix",
+     "meaning_vi": "nửa"
+    },
+    {
+     "part": "circul-",
+     "type": "root",
+     "meaning_vi": "vòng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s31",
+     "surface": "semicircular canal",
+     "vi_surface": "ống bán khuyên"
+    },
+    {
+     "sentence_id": "s35",
+     "surface": "semicircular canal",
+     "vi_surface": "ống bán khuyên"
+    }
+   ]
+  },
+  {
+   "id": "sigmoid-sinus",
+   "term": "sigmoid sinus",
+   "pos": "noun phrase",
+   "ipa": "/ˈsɪɡmɔɪd ˈsaɪnəs/",
+   "meaning_vi": "xoang sigma",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Xoang tĩnh mạch hình chữ S sau xương chũm.",
+   "morphology": [
+    {
+     "part": "sigm-",
+     "type": "root",
+     "meaning_vi": "chữ S"
+    },
+    {
+     "part": "-oid",
+     "type": "suffix",
+     "meaning_vi": "giống"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s31",
+     "surface": "sigmoid sinus",
+     "vi_surface": "xoang sigma"
+    }
+   ]
+  },
+  {
+   "id": "tegmen",
+   "term": "tegmen",
+   "pos": "noun",
+   "ipa": "/ˈtɛɡmən/",
+   "meaning_vi": "trần",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Lá xương mỏng ngăn tai giữa/chũm với hố sọ giữa.",
+   "occurrences": [
+    {
+     "sentence_id": "s31",
+     "surface": "tegmen",
+     "vi_surface": "trần"
+    }
+   ]
+  },
+  {
+   "id": "chorda-tympani",
+   "term": "chorda tympani",
+   "pos": "noun phrase",
+   "ipa": "/ˈkɔːrdə ˈtɪmpəni/",
+   "meaning_vi": "dây thừng nhĩ",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s39",
+     "surface": "chorda tympani",
+     "vi_surface": "dây thừng nhĩ"
+    },
+    {
+     "sentence_id": "s43",
+     "surface": "chorda tympani",
+     "vi_surface": "dây thừng nhĩ"
+    },
+    {
+     "sentence_id": "s46",
+     "surface": "chorda tympani",
+     "vi_surface": "dây thừng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "stapes",
+   "term": "stapes",
+   "pos": "noun",
+   "ipa": "/ˈsteɪpiːz/",
+   "meaning_vi": "xương bàn đạp",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s47",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    },
+    {
+     "sentence_id": "s51",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    }
+   ]
+  },
+  {
+   "id": "oval-window",
+   "term": "oval window",
+   "pos": "noun phrase",
+   "ipa": "/ˈoʊvəl ˈwɪndoʊ/",
+   "meaning_vi": "cửa sổ bầu dục",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Lỗ ở tiền đình được đế xương bàn đạp đậy kín.",
+   "occurrences": [
+    {
+     "sentence_id": "s47",
+     "surface": "oval window",
+     "vi_surface": "cửa sổ bầu dục"
+    }
+   ]
+  },
+  {
+   "id": "round-window-niche",
+   "term": "round window niche",
+   "pos": "noun phrase",
+   "ipa": "/raʊnd ˈwɪndoʊ niːʃ/",
+   "meaning_vi": "hốc cửa sổ tròn",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Hốc xương che trước màng cửa sổ tròn.",
+   "occurrences": [
+    {
+     "sentence_id": "s52",
+     "surface": "round window niche"
+    }
+   ]
+  }
+ ]
+}

@@ -1360,6 +1360,24 @@
    ]
   },
   {
+   "id": "incudostapedial-joint",
+   "term": "incudostapedial joint",
+   "pos": "noun phrase",
+   "ipa": "/ˌɪŋkjʊdoʊstəˈpiːdiəl dʒɔɪnt/",
+   "meaning_vi": "khớp đe – bàn đạp",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Khớp giữa ngành xuống xương đe và chỏm xương bàn đạp.",
+   "abbreviation": "IS",
+   "occurrences": [
+    {
+     "sentence_id": "s44",
+     "surface": "incudostapedial joint",
+     "vi_surface": "khớp đe – bàn đạp"
+    }
+   ]
+  },
+  {
    "id": "umbo",
    "term": "umbo",
    "pos": "noun",

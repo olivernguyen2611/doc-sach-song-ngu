@@ -1946,6 +1946,22 @@
    ]
   },
   {
+   "id": "electrode-array",
+   "term": "electrode array",
+   "pos": "noun phrase",
+   "ipa": "/ɪˈlɛktroʊd əˈreɪ/",
+   "meaning_vi": "dải điện cực",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Dãy điện cực luồn vào ốc tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s29",
+     "surface": "electrode array"
+    }
+   ]
+  },
+  {
    "id": "autologous",
    "term": "autologous",
    "pos": "adjective",

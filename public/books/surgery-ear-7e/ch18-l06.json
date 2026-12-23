@@ -1,0 +1,1441 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch18",
+ "lesson_id": "ch18-l06",
+ "title_en": "Outcomes",
+ "title_vi": "Kết quả",
+ "specialty": "ent",
+ "source": {
+  "pages": "268-268"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "268"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s17",
+    "s18",
+    "s19"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s20",
+    "s21",
+    "s22"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s23"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s33"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s34",
+    "s35",
+    "s36"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s37"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "references",
+   "items": [
+    {
+     "sentence_ids": [
+      "s38"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s39"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s40"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s41"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s42"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s43"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s44"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s45"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s46"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s47"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s48"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s49"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s50"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s51"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s52"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s53"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s54"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s55"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s56"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s57"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s58"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s59"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s60"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s61"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s62"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s63"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s64"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s65"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s66"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s67"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s68"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s69"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s70"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s71"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s72"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s73"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s74"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s75"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s76"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s77"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s78"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s79"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s80"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s81"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s82"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s83"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s84"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s85"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s86"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s87"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s88"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s89"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s90"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s91"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s92"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s93"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s94"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s95"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s96"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s97"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s98"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s99"
+     ]
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Outcomes",
+   "vi": "Kết quả"
+  },
+  {
+   "id": "s2",
+   "en": "Håkansson et al. reported their 10-year experience with 147 adult patients who received the Baha [50].",
+   "vi": "Håkansson và cộng sự báo cáo kinh nghiệm 10 năm với 147 bệnh nhân người lớn được đặt Baha [ 50 ]."
+  },
+  {
+   "id": "s3",
+   "en": "Dividing patients into three groups [bone conduction pure tone average (PTA) between 0–45 dB, 46–60 dB, and >60 dB], the authors noted a strong relationship between PTA thresholds and successful outcome.",
+   "vi": "Chia bệnh nhân thành ba nhóm [trung bình đơn âm (pure tone average – PTA) đường xương 0–45 dB, 46–60 dB và >60 dB], các tác giả ghi nhận mối liên hệ chặt giữa ngưỡng PTA và kết quả thành công."
+  },
+  {
+   "id": "s4",
+   "en": "In the group with the best cochlear reserve (bone conduction PTA <45 db), 89% of patients reported subjective improvement with the implant, while 8% felt that their hearing was worse.",
+   "vi": "Ở nhóm có dự trữ ốc tai tốt nhất (PTA đường xương <45 dB), 89% bệnh nhân thấy chủ quan cải thiện với thiết bị, trong khi 8% thấy nghe kém đi."
+  },
+  {
+   "id": "s5",
+   "en": "By contrast, 61% and 22% of patients reported subjective hearing improvement, respectively, in the groups with 46–60 dB and >60 dB bone conduction PTA.",
+   "vi": "Ngược lại, chỉ 61% và 22% bệnh nhân thấy chủ quan cải thiện sức nghe, lần lượt ở nhóm PTA đường xương 46–60 dB và >60 dB."
+  },
+  {
+   "id": "s6",
+   "en": "Average speech discrimination scores were 14% unaided, 67% with a conventional hearing aid, and 81% with the Baha.",
+   "vi": "Điểm nghe rõ lời trung bình là 14% khi không trợ thính, 67% với máy trợ thính thông thường và 81% với Baha."
+  },
+  {
+   "id": "s7",
+   "en": "Excluding subjects >60 dB bone conduction PTA, mean discrimination improved to 85%; excluding 46 to 60 dB PTA, subjects raised mean discrimination to 89%.",
+   "vi": "Nếu loại các đối tượng có PTA đường xương >60 dB, điểm nghe rõ lời trung bình tăng lên 85%; nếu loại tiếp nhóm PTA 46–60 dB, con số này là 89%."
+  },
+  {
+   "id": "s8",
+   "en": "Based upon these results, the authors recommended a candidacy criterion of bone conduction PTA <45 dB for the standard Baha system.",
+   "vi": "Dựa trên kết quả đó, các tác giả khuyến cáo tiêu chuẩn chỉ định là PTA đường xương <45 dB cho hệ thống Baha chuẩn."
+  },
+  {
+   "id": "s9",
+   "en": "However, improvements in hearing should still be expected for a PTA of up to 60 dB, especially with development of more powerful Baha processors.",
+   "vi": "Tuy nhiên, vẫn có thể kỳ vọng cải thiện sức nghe với PTA tới 60 dB, nhất là khi các bộ xử lý Baha mạnh hơn ra đời."
+  },
+  {
+   "id": "s10",
+   "en": "The Baha has also been used successfully in children; studies have demonstrated increased aided PTAs, improved quality of life, and high level of patient compliance in the pediatric population [51–53].",
+   "vi": "Baha cũng đã được dùng thành công ở trẻ em; các nghiên cứu cho thấy PTA khi trợ thính tăng lên, chất lượng sống cải thiện và mức tuân thủ cao ở nhóm trẻ em [ 51 – 53 ]."
+  },
+  {
+   "id": "s11",
+   "en": "Overall, the Baha provides a high degree of hearing rehabilitation and excellent satisfaction to patients with a bone conduction PTA less than 45 dB.",
+   "vi": "Nhìn chung, Baha mang lại mức phục hồi chức năng nghe cao và sự hài lòng rất tốt cho bệnh nhân có PTA đường xương dưới 45 dB."
+  },
+  {
+   "id": "s12",
+   "en": "In the first review of the US experience with the Baha, the most common indications for implantation included chronic otitis media and/or draining ears and external auditory canal stenosis or aural atresia [38].",
+   "vi": "Trong tổng kết đầu tiên về kinh nghiệm sử dụng Baha tại Hoa Kỳ, các chỉ định cấy ghép hay gặp nhất gồm viêm tai giữa mạn tính và/hoặc tai chảy dịch, hẹp ống tai ngoài hoặc tịt ống tai [ 38 ]."
+  },
+  {
+   "id": "s13",
+   "en": "Patients who had undergone prior skull base surgery and had complete closure of the external auditory canal were also included.",
+   "vi": "Nghiên cứu cũng gồm những bệnh nhân từng mổ nền sọ và bị bít tắc hoàn toàn ống tai ngoài."
+  },
+  {
+   "id": "s14",
+   "en": "Overall, each patient had an average improvement of 32 dB ±19 dB with use of the Baha.",
+   "vi": "Nhìn chung, mỗi bệnh nhân cải thiện trung bình 32 dB ±19 dB khi dùng Baha."
+  },
+  {
+   "id": "s15",
+   "en": "Closure of the air-bone gap to within 10 dB of the preoperative bone conduction thresholds was observed in 80% of patients, while closure to within 5 dB occurred in 60%.",
+   "vi": "Khoảng trống khí – xương thu hẹp còn trong phạm vi 10 dB so với ngưỡng đường xương trước mổ ở 80% bệnh nhân, còn thu hẹp trong phạm vi 5 dB gặp ở 60%."
+  },
+  {
+   "id": "s16",
+   "en": "Nearly one-third of patients demonstrated “overclosure” of the preoperative bone conduction threshold of the better hearing ear.",
+   "vi": "Gần một phần ba bệnh nhân cho thấy hiện tượng \"vượt ngưỡng\" so với ngưỡng đường xương trước mổ của tai nghe tốt hơn."
+  },
+  {
+   "id": "s17",
+   "en": "BCIs have also been shown to be cost-effective.",
+   "vi": "BCI cũng được chứng minh là hiệu quả về chi phí."
+  },
+  {
+   "id": "s18",
+   "en": "Implantation in patients with chronic suppurative otitis media who previously used hearing aids in mastoid bowl resulted in fewer treatments and visits for mastoid debridement as well as a net cost savings [54].",
+   "vi": "Việc cấy ghép ở bệnh nhân viêm tai giữa mạn mủ vốn trước đây đeo máy trợ thính trong hốc mổ chũm đã giúp giảm số lần điều trị và số lần tới khám để làm sạch hốc chũm, đồng thời tiết kiệm chi phí ròng [ 54 ]."
+  },
+  {
+   "id": "s19",
+   "en": "A cost-benefit analysis of management options for external auditory canal atresia favored the osseointegrated implant over atresia repair [55].",
+   "vi": "Một phân tích chi phí – lợi ích về các phương án xử trí tịt ống tai ngoài cho thấy thiết bị tích hợp xương ưu thế hơn phẫu thuật tạo hình ống tai [ 55 ]."
+  },
+  {
+   "id": "s20",
+   "en": "The introduction of active transcutaneous BCIs has added new considerations for surgeons and patients.",
+   "vi": "Sự ra đời của BCI qua da chủ động đã đặt ra những vấn đề mới cho cả phẫu thuật viên lẫn người bệnh."
+  },
+  {
+   "id": "s21",
+   "en": "Evidence is emerging that these devices, though generally more involved from a surgical perspective, are able to offer significant benefit to eligible patients [56–60].",
+   "vi": "Ngày càng có bằng chứng cho thấy những thiết bị này, tuy nhìn chung phức tạp hơn về mặt phẫu thuật, lại mang lại lợi ích đáng kể cho bệnh nhân đủ tiêu chuẩn [ 56 – 60 ]."
+  },
+  {
+   "id": "s22",
+   "en": "Though passive percutaneous devices continue to be offered and utilized, active transcutaneous devices are promising systems that will likely continue to increase in popularity and become more common in the United States [8].",
+   "vi": "Tuy các thiết bị xuyên da thụ động vẫn tiếp tục được cung cấp và sử dụng, thiết bị qua da chủ động là những hệ thống đầy hứa hẹn, nhiều khả năng sẽ ngày càng phổ biến và trở nên thông dụng hơn tại Hoa Kỳ [ 8 ]."
+  },
+  {
+   "id": "s23",
+   "en": "Bone-Anchored Hearing Implants for Single-Sided Deafness",
+   "vi": "Thiết bị trợ thính neo xương cho điếc một bên"
+  },
+  {
+   "id": "s24",
+   "en": "Though originally designed for patients with CHL, the boneanchored hearing implant system has proven valuable in the rehabilitation of single-sided deafness (SSD), or severe\u0000to-profound unilateral SNHL.",
+   "vi": "Tuy ban đầu được thiết kế cho bệnh nhân nghe kém dẫn truyền, hệ thống trợ thính neo xương đã chứng tỏ giá trị trong phục hồi chức năng nghe ở điếc một bên (single-sided deafness – SSD), tức nghe kém tiếp nhận một bên mức nặng đến sâu."
+  },
+  {
+   "id": "s25",
+   "en": "Placing the device on the side with hearing loss can capture sound and convey it to the intact, contralateral cochlea via cranial vibration.",
+   "vi": "Đặt thiết bị ở bên nghe kém giúp thu âm thanh và truyền sang ốc tai lành đối bên qua rung động xương sọ."
+  },
+  {
+   "id": "s26",
+   "en": "This can hypothetically expand the sound field for the patient and improve speech understanding in noise, similar to a contralateral routing of signal (CROS) hearing aid.",
+   "vi": "Về lý thuyết, cách này mở rộng trường âm thanh cho người bệnh và cải thiện khả năng nghe hiểu lời trong tiếng ồn, tương tự máy trợ thính định tuyến tín hiệu sang bên đối diện (contralateral routing of signal – CROS)."
+  },
+  {
+   "id": "s27",
+   "en": "Indeed, several studies show that adults with SSD have increased satisfaction, increased speech discrimination (notably in background noise), and similarly poor sound localization with BCIs compared to the CROS [36, 61].",
+   "vi": "Thực tế, nhiều nghiên cứu cho thấy người lớn bị SSD khi dùng BCI thì hài lòng hơn, nghe rõ lời tốt hơn (nhất là trong tiếng ồn nền), còn khả năng định vị âm thanh vẫn kém tương tự so với CROS [ 36 , 61 ]."
+  },
+  {
+   "id": "s28",
+   "en": "Improved speech recognition provided by BCIs likely stems from averting the interference of speech signals delivery to the better ear, which typically occurs with CROS amplification [61].",
+   "vi": "Khả năng nhận biết lời nói tốt hơn mà BCI mang lại có lẽ bắt nguồn từ việc tránh được hiện tượng nhiễu tín hiệu lời nói đưa tới tai nghe tốt hơn, vốn thường gặp khi khuếch đại kiểu CROS [ 61 ]."
+  },
+  {
+   "id": "s29",
+   "en": "One study also demonstrated a reduction in informational masking when singlesided deafness is treated with a bone-anchored hearing device [62].",
+   "vi": "Một nghiên cứu cũng cho thấy giảm hiện tượng che lấp thông tin khi điếc một bên được điều trị bằng thiết bị trợ thính neo xương [ 62 ]."
+  },
+  {
+   "id": "s30",
+   "en": "Overall, BCIs are useful for rehabilitation of SSD and seem to outperform the only other available option: the CROS hearing aid.",
+   "vi": "Nhìn chung, BCI hữu ích trong phục hồi chức năng nghe cho SSD và có vẻ vượt trội hơn lựa chọn duy nhất còn lại là máy trợ thính CROS."
+  },
+  {
+   "id": "s31",
+   "en": "The main benefit appears to be improved speech perception in noise, with little to no benefit in sound localization.",
+   "vi": "Lợi ích chính dường như là cải thiện nhận thức lời nói trong tiếng ồn, còn lợi ích về định vị âm thanh rất ít hoặc không có."
+  },
+  {
+   "id": "s32",
+   "en": "For contemporary SSD patients, cochlear implantation may also be an option, though this subject is outside the scope of this chapter.",
+   "vi": "Với bệnh nhân SSD hiện nay, cấy ốc tai điện tử cũng là một lựa chọn, tuy chủ đề này nằm ngoài phạm vi chương này."
+  },
+  {
+   "id": "s33",
+   "en": "Conclusion",
+   "vi": "Kết luận"
+  },
+  {
+   "id": "s34",
+   "en": "BCIs have the potential to deliver improved sound quality, greater amplification, less distortion, better directional hearing, and better cosmetic appearance than conventional hearing aids.",
+   "vi": "BCI có tiềm năng mang lại chất lượng âm thanh tốt hơn, mức khuếch đại lớn hơn, ít méo tiếng hơn, nghe định hướng tốt hơn và thẩm mỹ đẹp hơn so với máy trợ thính thông thường."
+  },
+  {
+   "id": "s35",
+   "en": "However, these potential desirable benefits come with trade-offs including increased cost to the patient and insurer, surgical risks, postoperative complications, and dependence on the sometimes-uncertain long-term viability of manufacturers supporting these devices.",
+   "vi": "Tuy nhiên, những lợi ích tiềm năng đáng mong muốn này đi kèm cái giá phải trả, gồm chi phí cao hơn cho người bệnh và bên chi trả, nguy cơ phẫu thuật, biến chứng sau mổ, và sự phụ thuộc vào khả năng tồn tại lâu dài đôi khi không chắc chắn của các nhà sản xuất hỗ trợ những thiết bị này."
+  },
+  {
+   "id": "s36",
+   "en": "While conventional hearing aids continue to improve and cochlear implantation criteria continue to expand, implantable BCIs will continue to develop and ultimately play a critical role in the care of patients whose hearing loss is not adequately addressed by those competing technologies.",
+   "vi": "Trong khi máy trợ thính thông thường tiếp tục được cải tiến và tiêu chuẩn cấy ốc tai điện tử tiếp tục mở rộng, các BCI cấy ghép sẽ tiếp tục phát triển và cuối cùng đóng vai trò then chốt trong chăm sóc những bệnh nhân mà tình trạng nghe kém không được các công nghệ cạnh tranh kia giải quyết thỏa đáng."
+  },
+  {
+   "id": "s37",
+   "en": "References",
+   "vi": "Tài liệu tham khảo"
+  },
+  {
+   "id": "s38",
+   "en": "Chien W, Lin FR. Prevalence of hearing aid use among older adults in the United States. Arch Intern Med. 2012;172(3):292–3.",
+   "vi": "Chien W, Lin FR. Prevalence of hearing aid use among older adults in the United States. Arch Intern Med. 2012;172(3):292–3.",
+   "no_translate": true
+  },
+  {
+   "id": "s39",
+   "en": "Pliny the Elder. The Natural History. Translated by Bostock J, Riley H (London: Bohn, 1855), Perseus Digital Library. http://www.perseus.tufts.edu/hopper/text?doc=urn:cts:latinLit:phi0978.phi001. perseus-eng1:16.73. Accessed April 26, 2020.",
+   "vi": "Pliny the Elder. The Natural History. Translated by Bostock J, Riley H (London: Bohn, 1855), Perseus Digital Library. http://www.perseus.tufts.edu/hopper/text?doc=urn:cts:latinLit:phi0978.phi001. perseus-eng1:16.73. Accessed April 26, 2020.",
+   "no_translate": true
+  },
+  {
+   "id": "s40",
+   "en": "Mudry A, Tjellström A. Historical background of bone conduction hearing devices and bone conduction hearing aids. Adv Otorhinolaryngol. 2011;71:1–9.",
+   "vi": "Mudry A, Tjellström A. Historical background of bone conduction hearing devices and bone conduction hearing aids. Adv Otorhinolaryngol. 2011;71:1–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s41",
+   "en": "Cardano G. De subtilitate libri XXI. Parisiis [Paris]: Michaelis Fezendat et Roberti Granjon. 1550., liber XIII. p. 234.",
+   "vi": "Cardano G. De subtilitate libri XXI. Parisiis [Paris]: Michaelis Fezendat et Roberti Granjon. 1550., liber XIII. p. 234.",
+   "no_translate": true
+  },
+  {
+   "id": "s42",
+   "en": "Tjellström A, Lindström J, Hallén O, Albrektsson T, Brånemark PI. Osseointegrated titanium implants in the temporal bone. A clinical study on bone-anchored hearing aids. Am J Otol. 1981;2(4):304–10.",
+   "vi": "Tjellström A, Lindström J, Hallén O, Albrektsson T, Brånemark PI. Osseointegrated titanium implants in the temporal bone. A clinical study on bone-anchored hearing aids. Am J Otol. 1981;2(4):304–10.",
+   "no_translate": true
+  },
+  {
+   "id": "s43",
+   "en": "Albrektsson T, Brånemark PI, Jacobsson M, Tjellström A. Present clinical applications of osseointegrated percutaneous implants. Plast Reconstr Surg. 1987;79(5):721–31.",
+   "vi": "Albrektsson T, Brånemark PI, Jacobsson M, Tjellström A. Present clinical applications of osseointegrated percutaneous implants. Plast Reconstr Surg. 1987;79(5):721–31.",
+   "no_translate": true
+  },
+  {
+   "id": "s44",
+   "en": "Brånemark PI, Albrektsson T. Titanium implants permanently penetrating human skin. Scand J Plast Reconstr Surg. 1982;16(1):17–21.",
+   "vi": "Brånemark PI, Albrektsson T. Titanium implants permanently penetrating human skin. Scand J Plast Reconstr Surg. 1982;16(1):17–21.",
+   "no_translate": true
+  },
+  {
+   "id": "s45",
+   "en": "Reinfeldt S, Håkansson B, Taghavi H, Eeg-Olofsson M. New developments in bone-conduction hearing implants: a review. Med Devices (Auckl). 2015;8:79–93.",
+   "vi": "Reinfeldt S, Håkansson B, Taghavi H, Eeg-Olofsson M. New developments in bone-conduction hearing implants: a review. Med Devices (Auckl). 2015;8:79–93.",
+   "no_translate": true
+  },
+  {
+   "id": "s46",
+   "en": "Hol MK, Nelissen RC, Agterberg MJ, Cremers CW, Snik AF. Comparison between a new implantable transcutaneous bone conductor and percutaneous bone-conduction hearing implant. Otol Neurotol. 2013;34(6):1071–5.",
+   "vi": "Hol MK, Nelissen RC, Agterberg MJ, Cremers CW, Snik AF. Comparison between a new implantable transcutaneous bone conductor and percutaneous bone-conduction hearing implant. Otol Neurotol. 2013;34(6):1071–5.",
+   "no_translate": true
+  },
+  {
+   "id": "s47",
+   "en": "Briggs R, Van Hasselt A, Luntz M, et al. Clinical performance of a new magnetic bone conduction hearing implant system: results from a prospective, multicenter, clinical investigation. Otol Neurotol. 2015;36(5):834–41.",
+   "vi": "Briggs R, Van Hasselt A, Luntz M, et al. Clinical performance of a new magnetic bone conduction hearing implant system: results from a prospective, multicenter, clinical investigation. Otol Neurotol. 2015;36(5):834–41.",
+   "no_translate": true
+  },
+  {
+   "id": "s48",
+   "en": "Iseri M, Orhan KS, Tuncer U, et al. Transcutaneous bone-anchored hearing aids versus percutaneous ones: multicenter comparative clinical study. Otol Neurotol. 2015;36(5):849–53.",
+   "vi": "Iseri M, Orhan KS, Tuncer U, et al. Transcutaneous bone-anchored hearing aids versus percutaneous ones: multicenter comparative clinical study. Otol Neurotol. 2015;36(5):849–53.",
+   "no_translate": true
+  },
+  {
+   "id": "s49",
+   "en": "Brånemark PLJ, Ericson L, Thomsen P, Brånemark R, Skalak R. Anatomy of osseointegration and the transfer of load. In: Reconstructive preprosthetic oral and maxillofacial surgery; 1995. p. 165–224.",
+   "vi": "Brånemark PLJ, Ericson L, Thomsen P, Brånemark R, Skalak R. Anatomy of osseointegration and the transfer of load. In: Reconstructive preprosthetic oral and maxillofacial surgery; 1995. p. 165–224.",
+   "no_translate": true
+  },
+  {
+   "id": "s50",
+   "en": "Eriksson E, Brånemark PI. Osseointegration from the perspective of the plastic surgeon. Plast Reconstr Surg. 1994;93(3):626–37.",
+   "vi": "Eriksson E, Brånemark PI. Osseointegration from the perspective of the plastic surgeon. Plast Reconstr Surg. 1994;93(3):626–37.",
+   "no_translate": true
+  },
+  {
+   "id": "s51",
+   "en": "Albrektsson T, Brånemark PI, Hansson HA, Lindström J. Osseointegrated titanium implants. Requirements for ensuring a long-lasting, direct bone-to-implant anchorage in man. Acta Orthop Scand. 1981;52(2):155–70.",
+   "vi": "Albrektsson T, Brånemark PI, Hansson HA, Lindström J. Osseointegrated titanium implants. Requirements for ensuring a long-lasting, direct bone-to-implant anchorage in man. Acta Orthop Scand. 1981;52(2):155–70.",
+   "no_translate": true
+  },
+  {
+   "id": "s52",
+   "en": "Pazzaglia UE, Bernini F, Zatti G, Di Nucci A. Histology of the metal-bone interface: interpretation of plastic embedded slides. Biomaterials. 1994;15(4):273–7.",
+   "vi": "Pazzaglia UE, Bernini F, Zatti G, Di Nucci A. Histology of the metal-bone interface: interpretation of plastic embedded slides. Biomaterials. 1994;15(4):273–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s53",
+   "en": "Ihde S, Kopp S, Gundlach K, Konstantinovi VS. Effects of radiation therapy on craniofacial and dental implants: a review of the literature. Oral Surg Oral Med Oral Pathol Oral Radiol Endod. 2009;107(1):56–65. ć",
+   "vi": "Ihde S, Kopp S, Gundlach K, Konstantinovi VS. Effects of radiation therapy on craniofacial and dental implants: a review of the literature. Oral Surg Oral Med Oral Pathol Oral Radiol Endod. 2009;107(1):56–65. ć",
+   "no_translate": true
+  },
+  {
+   "id": "s54",
+   "en": "Granström G, Bergström K, Tjellström A, Brånemark P-I. A detailed analysis of titanium implants lost in irradiated tissues. Implant Dent. 1995;4(3):204.",
+   "vi": "Granström G, Bergström K, Tjellström A, Brånemark P-I. A detailed analysis of titanium implants lost in irradiated tissues. Implant Dent. 1995;4(3):204.",
+   "no_translate": true
+  },
+  {
+   "id": "s55",
+   "en": "Granström G, Tjellström A, Brånemark PI, Fornander J. Boneanchored reconstruction of the irradiated head and neck cancer patient. Otolaryngol Head Neck Surg. 1993;108(4):334–43.",
+   "vi": "Granström G, Tjellström A, Brånemark PI, Fornander J. Boneanchored reconstruction of the irradiated head and neck cancer patient. Otolaryngol Head Neck Surg. 1993;108(4):334–43.",
+   "no_translate": true
+  },
+  {
+   "id": "s56",
+   "en": "Nader ME, Beadle BM, Roberts DB, Gidley PW. Outcomes and complications of osseointegrated hearing aids in irradiated temporal bones. Laryngoscope. 2016;126(5):1187–92.",
+   "vi": "Nader ME, Beadle BM, Roberts DB, Gidley PW. Outcomes and complications of osseointegrated hearing aids in irradiated temporal bones. Laryngoscope. 2016;126(5):1187–92.",
+   "no_translate": true
+  },
+  {
+   "id": "s57",
+   "en": "Soo G, Tong MC, Tsang WS, et al. The BAHA hearing system for hearing-impaired postirradiated nasopharyngeal cancer patients: a new indication. Otol Neurotol. 2009;30(4):496–501.",
+   "vi": "Soo G, Tong MC, Tsang WS, et al. The BAHA hearing system for hearing-impaired postirradiated nasopharyngeal cancer patients: a new indication. Otol Neurotol. 2009;30(4):496–501.",
+   "no_translate": true
+  },
+  {
+   "id": "s58",
+   "en": "Catalano PJ, Choi E, Cohen N. Office versus operating room insertion of the bone-anchored hearing aid: a comparative analysis. Otol Neurotol. 2005;26(6):1182–5.",
+   "vi": "Catalano PJ, Choi E, Cohen N. Office versus operating room insertion of the bone-anchored hearing aid: a comparative analysis. Otol Neurotol. 2005;26(6):1182–5.",
+   "no_translate": true
+  },
+  {
+   "id": "s59",
+   "en": "Adell R, Lekholm U, Rockler B, et al. Marginal tissue reactions at osseointegrated titanium fixtures (I). A 3-year longitudinal prospective study. Int J Oral Maxillofac Surg. 1986;15(1):39–52.",
+   "vi": "Adell R, Lekholm U, Rockler B, et al. Marginal tissue reactions at osseointegrated titanium fixtures (I). A 3-year longitudinal prospective study. Int J Oral Maxillofac Surg. 1986;15(1):39–52.",
+   "no_translate": true
+  },
+  {
+   "id": "s60",
+   "en": "Lekholm U, Adell R, Lindhe J, et al. Marginal tissue reactions at osseointegrated titanium fixtures. (II) A cross-sectional retrospective study. Int J Oral Maxillofac Surg. 1986;15(1):53–61.",
+   "vi": "Lekholm U, Adell R, Lindhe J, et al. Marginal tissue reactions at osseointegrated titanium fixtures. (II) A cross-sectional retrospective study. Int J Oral Maxillofac Surg. 1986;15(1):53–61.",
+   "no_translate": true
+  },
+  {
+   "id": "s61",
+   "en": "Tjellström A, Håkansson B. The bone-anchored hearing aid. Design principles, indications, and long-term clinical results. Otolaryngol Clin N Am. 1995;28(1):53–72.",
+   "vi": "Tjellström A, Håkansson B. The bone-anchored hearing aid. Design principles, indications, and long-term clinical results. Otolaryngol Clin N Am. 1995;28(1):53–72.",
+   "no_translate": true
+  },
+  {
+   "id": "s62",
+   "en": "Snyder MC, Moore GF, Johnson PJ. The use of full-thickness skin grafts for the skin-abutment interface around bone-anchored hearing aids. Otol Neurotol. 2003;24(2):255–8.",
+   "vi": "Snyder MC, Moore GF, Johnson PJ. The use of full-thickness skin grafts for the skin-abutment interface around bone-anchored hearing aids. Otol Neurotol. 2003;24(2):255–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s63",
+   "en": "Tjellström A, Granström G. How we do it: frequency of skin necrosis after BAHA surgery. Clin Otolaryngol. 2006;31(3):216–20.",
+   "vi": "Tjellström A, Granström G. How we do it: frequency of skin necrosis after BAHA surgery. Clin Otolaryngol. 2006;31(3):216–20.",
+   "no_translate": true
+  },
+  {
+   "id": "s64",
+   "en": "Eriksson RA, Albrektsson T, Magnusson B. Assessment of bone viability after heat trauma. A histological, histochemical and vital microscopic study in the rabbit. Scand J Plast Reconstr Surg. 1984;18(3):261–8.",
+   "vi": "Eriksson RA, Albrektsson T, Magnusson B. Assessment of bone viability after heat trauma. A histological, histochemical and vital microscopic study in the rabbit. Scand J Plast Reconstr Surg. 1984;18(3):261–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s65",
+   "en": "Strijbos RM, Salameh S, Bezdjian A, Daniel SJ, Thomeer HG. The minimally invasive star-shaped incision technique and the linear incision technique with tissue preservation for percutaneous bone conduction devices: a retrospective cohort study. Front Surg. 2022;9:863997.",
+   "vi": "Strijbos RM, Salameh S, Bezdjian A, Daniel SJ, Thomeer HG. The minimally invasive star-shaped incision technique and the linear incision technique with tissue preservation for percutaneous bone conduction devices: a retrospective cohort study. Front Surg. 2022;9:863997.",
+   "no_translate": true
+  },
+  {
+   "id": "s66",
+   "en": "Stalfors J, Tjellström A. Skin reactions after BAHA surgery: a comparison between the U-graft technique and the BAHA dermatome. Otol Neurotol. 2008;29(8):1109–14.",
+   "vi": "Stalfors J, Tjellström A. Skin reactions after BAHA surgery: a comparison between the U-graft technique and the BAHA dermatome. Otol Neurotol. 2008;29(8):1109–14.",
+   "no_translate": true
+  },
+  {
+   "id": "s67",
+   "en": "de Wolf MJ, Hol MK, Huygen PL, Mylanus EA, Cremers CW. Clinical outcome of the simplified surgical technique for BAHA implantation. Otol Neurotol. 2008;29(8):1100–8.",
+   "vi": "de Wolf MJ, Hol MK, Huygen PL, Mylanus EA, Cremers CW. Clinical outcome of the simplified surgical technique for BAHA implantation. Otol Neurotol. 2008;29(8):1100–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s68",
+   "en": "Deep NL, Johnson BJ, Kay-Rivest E, et al. Modifications to implanting the OSIA® 2 bone conduction hearing implant: how I do it. Laryngoscope. 2022;132(9):1850–4.",
+   "vi": "Deep NL, Johnson BJ, Kay-Rivest E, et al. Modifications to implanting the OSIA® 2 bone conduction hearing implant: how I do it. Laryngoscope. 2022;132(9):1850–4.",
+   "no_translate": true
+  },
+  {
+   "id": "s69",
+   "en": "You P, Siegel LH, Kassam Z, et al. The middle fossa approach with self-drilling screws: a novel technique for BONEBRIDGE implantation. J Otolaryngol Head Neck Surg. 2019;48(1):35.",
+   "vi": "You P, Siegel LH, Kassam Z, et al. The middle fossa approach with self-drilling screws: a novel technique for BONEBRIDGE implantation. J Otolaryngol Head Neck Surg. 2019;48(1):35.",
+   "no_translate": true
+  },
+  {
+   "id": "s70",
+   "en": "Verhagen CV, Hol MK, Coppens-Schellekens W, Snik AF, Cremers CW. The Baha Softband. A new treatment for young children with bilateral congenital aural atresia. Int J Pediatr Otorhinolaryngol. 2008;72(10):1455–9.",
+   "vi": "Verhagen CV, Hol MK, Coppens-Schellekens W, Snik AF, Cremers CW. The Baha Softband. A new treatment for young children with bilateral congenital aural atresia. Int J Pediatr Otorhinolaryngol. 2008;72(10):1455–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s71",
+   "en": "Yellon RF. Bone anchored hearing aid in children--prevention of complications. Int J Pediatr Otorhinolaryngol. 2007;71(5):823–6.",
+   "vi": "Yellon RF. Bone anchored hearing aid in children--prevention of complications. Int J Pediatr Otorhinolaryngol. 2007;71(5):823–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s72",
+   "en": "Davids T, Gordon KA, Clutton D, Papsin BC. Bone-anchored hearing aids in infants and children younger than 5 years. Arch Otolaryngol Head Neck Surg. 2007;133(1):51–5.",
+   "vi": "Davids T, Gordon KA, Clutton D, Papsin BC. Bone-anchored hearing aids in infants and children younger than 5 years. Arch Otolaryngol Head Neck Surg. 2007;133(1):51–5.",
+   "no_translate": true
+  },
+  {
+   "id": "s73",
+   "en": "Niparko JK, Cox KM, Lustig LR. Comparison of the bone anchored hearing aid implantable hearing device with contralateral routing of offside signal amplification in the rehabilitation of unilateral deafness. Otol Neurotol. 2003;24(1):73–8.",
+   "vi": "Niparko JK, Cox KM, Lustig LR. Comparison of the bone anchored hearing aid implantable hearing device with contralateral routing of offside signal amplification in the rehabilitation of unilateral deafness. Otol Neurotol. 2003;24(1):73–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s74",
+   "en": "House JW, Kutz JW Jr. Bone-anchored hearing aids: incidence and management of postoperative complications. Otol Neurotol. 2007;28(2):213–7.",
+   "vi": "House JW, Kutz JW Jr. Bone-anchored hearing aids: incidence and management of postoperative complications. Otol Neurotol. 2007;28(2):213–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s75",
+   "en": "Lustig LR, Arts HA, Brackmann DE, et al. Hearing rehabilitation using the BAHA bone-anchored hearing aid: results in 40 patients. Otol Neurotol. 2001;22(3):328–34.",
+   "vi": "Lustig LR, Arts HA, Brackmann DE, et al. Hearing rehabilitation using the BAHA bone-anchored hearing aid: results in 40 patients. Otol Neurotol. 2001;22(3):328–34.",
+   "no_translate": true
+  },
+  {
+   "id": "s76",
+   "en": "Kiringoda R, Lustig LR. A meta-analysis of the complications associated with osseointegrated hearing aids. Otol Neurotol. 2013;34(5):790–4.",
+   "vi": "Kiringoda R, Lustig LR. A meta-analysis of the complications associated with osseointegrated hearing aids. Otol Neurotol. 2013;34(5):790–4.",
+   "no_translate": true
+  },
+  {
+   "id": "s77",
+   "en": "Granström G, Tjellström A, Brånemark PI. Osseointegrated implants in irradiated bone: a case-controlled study using adjunctive hyperbaric oxygen therapy. J Oral Maxillofac Surg. 1999;57(5):493–9.",
+   "vi": "Granström G, Tjellström A, Brånemark PI. Osseointegrated implants in irradiated bone: a case-controlled study using adjunctive hyperbaric oxygen therapy. J Oral Maxillofac Surg. 1999;57(5):493–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s78",
+   "en": "Dumon T, Medina M, Sperling NM. Punch and drill: implantation of bone anchored hearing device through a minimal skin punch incision versus implantation with dermatome and soft tissue reduction. Ann Otol Rhinol Laryngol. 2016;125(3):199–206.",
+   "vi": "Dumon T, Medina M, Sperling NM. Punch and drill: implantation of bone anchored hearing device through a minimal skin punch incision versus implantation with dermatome and soft tissue reduction. Ann Otol Rhinol Laryngol. 2016;125(3):199–206.",
+   "no_translate": true
+  },
+  {
+   "id": "s79",
+   "en": "Gordon SA, Coelho DH. Minimally invasive surgery for osseointegrated auditory implants: a comparison of linear versus punch techniques. Otolaryngol Head Neck Surg. 2015;152(6):1089–93.",
+   "vi": "Gordon SA, Coelho DH. Minimally invasive surgery for osseointegrated auditory implants: a comparison of linear versus punch techniques. Otolaryngol Head Neck Surg. 2015;152(6):1089–93.",
+   "no_translate": true
+  },
+  {
+   "id": "s80",
+   "en": "Høgsbro M, Agger A, Johansen LV. Bone-anchored hearing implant surgery: randomized trial of dermatome versus linear incision without soft tissue reduction--clinical measures. Otol Neurotol. 2015;36(5):805–11.",
+   "vi": "Høgsbro M, Agger A, Johansen LV. Bone-anchored hearing implant surgery: randomized trial of dermatome versus linear incision without soft tissue reduction--clinical measures. Otol Neurotol. 2015;36(5):805–11.",
+   "no_translate": true
+  },
+  {
+   "id": "s81",
+   "en": "Mohamad S, Khan I, Hey SY, Hussain SS. A systematic review on skin complications of bone-anchored hearing aids in relation to surgical techniques. Eur Arch Otorhinolaryngol. 2016;273(3):559–65.",
+   "vi": "Mohamad S, Khan I, Hey SY, Hussain SS. A systematic review on skin complications of bone-anchored hearing aids in relation to surgical techniques. Eur Arch Otorhinolaryngol. 2016;273(3):559–65.",
+   "no_translate": true
+  },
+  {
+   "id": "s82",
+   "en": "Husseman J, Szudek J, Monksfield P, Power D, O'Leary S, Briggs R. Simplified bone-anchored hearing aid insertion using a linear incision without soft tissue reduction. J Laryngol Otol. 2013;127(Suppl 2):S33–8.",
+   "vi": "Husseman J, Szudek J, Monksfield P, Power D, O'Leary S, Briggs R. Simplified bone-anchored hearing aid insertion using a linear incision without soft tissue reduction. J Laryngol Otol. 2013;127(Suppl 2):S33–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s83",
+   "en": "Verheij E, Bezdjian A, Grolman W, Thomeer HG. A systematic review on complications of tissue preservation surgical techniques in percutaneous bone conduction hearing devices. Otol Neurotol. 2016;37(7):829–37.",
+   "vi": "Verheij E, Bezdjian A, Grolman W, Thomeer HG. A systematic review on complications of tissue preservation surgical techniques in percutaneous bone conduction hearing devices. Otol Neurotol. 2016;37(7):829–37.",
+   "no_translate": true
+  },
+  {
+   "id": "s84",
+   "en": "Pross SE, Layton A, Tong K, Lustig LR. Cost of placement and complications associated with osseointegrated bone-conducting hearing prostheses: a retrospective analysis of medicare billing data. Otol Neurotol. 2014;35(3):476–81.",
+   "vi": "Pross SE, Layton A, Tong K, Lustig LR. Cost of placement and complications associated with osseointegrated bone-conducting hearing prostheses: a retrospective analysis of medicare billing data. Otol Neurotol. 2014;35(3):476–81.",
+   "no_translate": true
+  },
+  {
+   "id": "s85",
+   "en": "Fritsch MH, Naumann IC, Mosier KM. BAHA devices and magnetic resonance imaging scanners. Otol Neurotol. 2008;29(8):1095–9.",
+   "vi": "Fritsch MH, Naumann IC, Mosier KM. BAHA devices and magnetic resonance imaging scanners. Otol Neurotol. 2008;29(8):1095–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s86",
+   "en": "Nassiri AM, Messina SA, Benson JC, et al. Magnetic resonance imaging artifact associated with transcutaneous bone conduction implants: cholesteatoma and vestibular schwannoma surveillance. Otolaryngol Head Neck Surg. 2024;170(1):187–94.",
+   "vi": "Nassiri AM, Messina SA, Benson JC, et al. Magnetic resonance imaging artifact associated with transcutaneous bone conduction implants: cholesteatoma and vestibular schwannoma surveillance. Otolaryngol Head Neck Surg. 2024;170(1):187–94.",
+   "no_translate": true
+  },
+  {
+   "id": "s87",
+   "en": "Håkansson B, Lidén G, Tjellström A, et al. Ten years of experience with the Swedish bone-anchored hearing system. Ann Otol Rhinol Laryngol Suppl. 1990;151:1–16.",
+   "vi": "Håkansson B, Lidén G, Tjellström A, et al. Ten years of experience with the Swedish bone-anchored hearing system. Ann Otol Rhinol Laryngol Suppl. 1990;151:1–16.",
+   "no_translate": true
+  },
+  {
+   "id": "s88",
+   "en": "Stevenson DS, Proops DW, Wake MJ, Deadman MJ, Worrollo SJ, Hobson JA. Osseointegrated implants in the management of childhood ear abnormalities: the initial Birmingham experience. J Laryngol Otol. 1993;107(6):502–9.",
+   "vi": "Stevenson DS, Proops DW, Wake MJ, Deadman MJ, Worrollo SJ, Hobson JA. Osseointegrated implants in the management of childhood ear abnormalities: the initial Birmingham experience. J Laryngol Otol. 1993;107(6):502–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s89",
+   "en": "McDermott AL, Williams J, Kuo M, Reid A, Proops D. The Birmingham pediatric bone-anchored hearing aid program: a 15-year experience. Otol Neurotol. 2009;30(2):178–83.",
+   "vi": "McDermott AL, Williams J, Kuo M, Reid A, Proops D. The Birmingham pediatric bone-anchored hearing aid program: a 15-year experience. Otol Neurotol. 2009;30(2):178–83.",
+   "no_translate": true
+  },
+  {
+   "id": "s90",
+   "en": "McDermott AL, Williams J, Kuo M, Reid A, Proops D. Quality of life in children fitted with a bone-anchored hearing aid. Otol Neurotol. 2009;30(3):344–9.",
+   "vi": "McDermott AL, Williams J, Kuo M, Reid A, Proops D. Quality of life in children fitted with a bone-anchored hearing aid. Otol Neurotol. 2009;30(3):344–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s91",
+   "en": "Watson GJ, Silva S, Lawless T, Harling JL, Sheehan PZ. Bone anchored hearing aids: a preliminary assessment of the impact on outpatients and cost when rehabilitating hearing in chronic suppurative otitis media. Clin Otolaryngol. 2008;33(4):338–42.",
+   "vi": "Watson GJ, Silva S, Lawless T, Harling JL, Sheehan PZ. Bone anchored hearing aids: a preliminary assessment of the impact on outpatients and cost when rehabilitating hearing in chronic suppurative otitis media. Clin Otolaryngol. 2008;33(4):338–42.",
+   "no_translate": true
+  },
+  {
+   "id": "s92",
+   "en": "Evans AK, Kazahaya K. Canal atresia: \"surgery or implantable hearing devices? The expert's question is revisited\". Int J Pediatr Otorhinolaryngol. 2007;71(3):367–74.",
+   "vi": "Evans AK, Kazahaya K. Canal atresia: \"surgery or implantable hearing devices? The expert's question is revisited\". Int J Pediatr Otorhinolaryngol. 2007;71(3):367–74.",
+   "no_translate": true
+  },
+  {
+   "id": "s93",
+   "en": "Harris MK, Kaul VF, Bergman M, Dodson EE, Ren Y, Adunka OF. Outcomes after transcutaneous bone-conduction implantation in adults and children. Otol Neurotol. 2023;44(4):317–23.",
+   "vi": "Harris MK, Kaul VF, Bergman M, Dodson EE, Ren Y, Adunka OF. Outcomes after transcutaneous bone-conduction implantation in adults and children. Otol Neurotol. 2023;44(4):317–23.",
+   "no_translate": true
+  },
+  {
+   "id": "s94",
+   "en": "Miller ME. Osseointegrated auditory devices: Bonebridge. Otolaryngol Clin N Am. 2019;52(2):265–72.",
+   "vi": "Miller ME. Osseointegrated auditory devices: Bonebridge. Otolaryngol Clin N Am. 2019;52(2):265–72.",
+   "no_translate": true
+  },
+  {
+   "id": "s95",
+   "en": "Gerdes T, Salcher RB, Schwab B, Lenarz T, Maier H. Comparison of audiological results between a transcutaneous and a percutaneous bone conduction instrument in conductive hearing loss. Otol Neurotol. 2016;37(6):685–91.",
+   "vi": "Gerdes T, Salcher RB, Schwab B, Lenarz T, Maier H. Comparison of audiological results between a transcutaneous and a percutaneous bone conduction instrument in conductive hearing loss. Otol Neurotol. 2016;37(6):685–91.",
+   "no_translate": true
+  },
+  {
+   "id": "s96",
+   "en": "Lau K, Scotta G, Wright K, et al. First United Kingdom experience of the novel Osia active transcutaneous piezoelectric bone conduction implant. Eur Arch Otorhinolaryngol. 2020;277(11):2995–3002.",
+   "vi": "Lau K, Scotta G, Wright K, et al. First United Kingdom experience of the novel Osia active transcutaneous piezoelectric bone conduction implant. Eur Arch Otorhinolaryngol. 2020;277(11):2995–3002.",
+   "no_translate": true
+  },
+  {
+   "id": "s97",
+   "en": "Goycoolea M, Ribalta G, Tocornal F, et al. Clinical performance of the Osia™ system, a new active osseointegrated implant system. Results from a prospective clinical investigation. Acta Otolaryngol. 2020;140(3):212–9.",
+   "vi": "Goycoolea M, Ribalta G, Tocornal F, et al. Clinical performance of the Osia™ system, a new active osseointegrated implant system. Results from a prospective clinical investigation. Acta Otolaryngol. 2020;140(3):212–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s98",
+   "en": "Lin LM, Bowditch S, Anderson MJ, May B, Cox KM, Niparko JK. Amplification in the rehabilitation of unilateral deafness: speech in noise and directional hearing effects with bone-anchored hearing and contralateral routing of signal amplification. Otol Neurotol. 2006;27(2):172–82.",
+   "vi": "Lin LM, Bowditch S, Anderson MJ, May B, Cox KM, Niparko JK. Amplification in the rehabilitation of unilateral deafness: speech in noise and directional hearing effects with bone-anchored hearing and contralateral routing of signal amplification. Otol Neurotol. 2006;27(2):172–82.",
+   "no_translate": true
+  },
+  {
+   "id": "s99",
+   "en": "May BJ, Bowditch S, Liu Y, Eisen M, Niparko JK. Mitigation of informational masking in individuals with single-sided deafness by integrated bone conduction hearing aids. Ear Hear. 2014;35(1):41–8.",
+   "vi": "May BJ, Bowditch S, Liu Y, Eisen M, Niparko JK. Mitigation of informational masking in individuals with single-sided deafness by integrated bone conduction hearing aids. Ear Hear. 2014;35(1):41–8.",
+   "no_translate": true
+  }
+ ],
+ "vocab": [
+  {
+   "id": "bone-conduction",
+   "term": "bone conduction",
+   "pos": "noun phrase",
+   "ipa": "/boʊn kənˈdʌkʃən/",
+   "meaning_vi": "dẫn truyền xương",
+   "category": "physiology",
+   "level": 1,
+   "definition_vi": "Âm truyền qua xương sọ thẳng vào ốc tai.",
+   "abbreviation": "BC",
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "bone conduction"
+    },
+    {
+     "sentence_id": "s4",
+     "surface": "bone conduction"
+    },
+    {
+     "sentence_id": "s5",
+     "surface": "bone conduction"
+    }
+   ]
+  },
+  {
+   "id": "hearing-aid",
+   "term": "hearing aid",
+   "pos": "noun phrase",
+   "ipa": "/ˈhɪərɪŋ eɪd/",
+   "meaning_vi": "máy trợ thính",
+   "category": "instrument",
+   "level": 1,
+   "definition_vi": "Thiết bị khuếch đại âm đeo ở tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "hearing aid",
+     "vi_surface": "máy trợ thính"
+    },
+    {
+     "sentence_id": "s18",
+     "surface": "hearing aids",
+     "vi_surface": "máy trợ thính"
+    },
+    {
+     "sentence_id": "s26",
+     "surface": "hearing aid",
+     "vi_surface": "máy trợ thính"
+    }
+   ]
+  },
+  {
+   "id": "compliance",
+   "term": "compliance",
+   "pos": "noun",
+   "ipa": "/kəmˈplaɪəns/",
+   "meaning_vi": "độ thông thuận",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Mức dễ dịch chuyển của hệ màng nhĩ – xương con khi có áp lực.",
+   "occurrences": [
+    {
+     "sentence_id": "s10",
+     "surface": "compliance"
+    }
+   ]
+  },
+  {
+   "id": "external-auditory-canal",
+   "term": "external auditory canal",
+   "pos": "noun phrase",
+   "ipa": "/ɪkˈstɜːrnəl ˈɔːdɪtɔːri kəˈnæl/",
+   "meaning_vi": "ống tai ngoài",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "EAC",
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "external auditory canal",
+     "vi_surface": "ống tai ngoài"
+    },
+    {
+     "sentence_id": "s13",
+     "surface": "external auditory canal",
+     "vi_surface": "ống tai ngoài"
+    },
+    {
+     "sentence_id": "s19",
+     "surface": "external auditory canal",
+     "vi_surface": "ống tai ngoài"
+    }
+   ]
+  },
+  {
+   "id": "atresia",
+   "term": "atresia",
+   "pos": "noun",
+   "ipa": "/əˈtriːʒə/",
+   "meaning_vi": "teo tịt",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "a-",
+     "type": "prefix",
+     "meaning_vi": "không"
+    },
+    {
+     "part": "tres-",
+     "type": "root",
+     "meaning_vi": "lỗ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "atresia"
+    },
+    {
+     "sentence_id": "s19",
+     "surface": "atresia"
+    }
+   ]
+  },
+  {
+   "id": "chronic-otitis-media",
+   "term": "chronic otitis media",
+   "pos": "noun phrase",
+   "ipa": "/ˈkrɑːnɪk oʊˈtaɪtɪs ˈmiːdiə/",
+   "meaning_vi": "viêm tai giữa mạn tính",
+   "category": "disease",
+   "level": 1,
+   "abbreviation": "COM",
+   "morphology": [
+    {
+     "part": "ot-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-itis",
+     "type": "suffix",
+     "meaning_vi": "viêm"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "chronic otitis media",
+     "vi_surface": "viêm tai giữa mạn tính"
+    }
+   ]
+  },
+  {
+   "id": "indication",
+   "term": "indication",
+   "pos": "noun",
+   "ipa": "/ˌɪndɪˈkeɪʃən/",
+   "meaning_vi": "chỉ định",
+   "category": "academic",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "indications",
+     "vi_surface": "chỉ định"
+    }
+   ]
+  },
+  {
+   "id": "stenosis",
+   "term": "stenosis",
+   "pos": "noun",
+   "ipa": "/stəˈnoʊsɪs/",
+   "meaning_vi": "hẹp",
+   "category": "sign",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "sten-",
+     "type": "root",
+     "meaning_vi": "hẹp"
+    },
+    {
+     "part": "-osis",
+     "type": "suffix",
+     "meaning_vi": "tình trạng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "stenosis",
+     "vi_surface": "hẹp"
+    }
+   ]
+  },
+  {
+   "id": "skull-base",
+   "term": "skull base",
+   "pos": "noun phrase",
+   "ipa": "/skʌl beɪs/",
+   "meaning_vi": "nền sọ",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần đáy hộp sọ, nơi các mạch máu và dây thần kinh đi qua.",
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "skull base",
+     "vi_surface": "nền sọ"
+    }
+   ]
+  },
+  {
+   "id": "air-bone-gap",
+   "term": "air-bone gap",
+   "pos": "noun phrase",
+   "ipa": "/ɛər boʊn ɡæp/",
+   "meaning_vi": "khoảng trống khí – xương",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Chênh lệch ngưỡng đường khí và đường xương, biểu hiện nghe kém dẫn truyền.",
+   "occurrences": [
+    {
+     "sentence_id": "s15",
+     "surface": "air-bone gap",
+     "vi_surface": "Khoảng trống khí – xương"
+    }
+   ]
+  },
+  {
+   "id": "mastoid",
+   "term": "mastoid",
+   "pos": "noun",
+   "ipa": "/ˈmæstɔɪd/",
+   "meaning_vi": "xương chũm",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần xương thái dương sau tai, chứa các tế bào khí.",
+   "morphology": [
+    {
+     "part": "mast-",
+     "type": "root",
+     "meaning_vi": "vú"
+    },
+    {
+     "part": "-oid",
+     "type": "suffix",
+     "meaning_vi": "giống như"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s18",
+     "surface": "mastoid",
+     "vi_surface": "chũm"
+    }
+   ]
+  },
+  {
+   "id": "transcutaneous",
+   "term": "transcutaneous",
+   "pos": "adjective",
+   "ipa": "/ˌtrænskjuːˈteɪniəs/",
+   "meaning_vi": "qua da",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Truyền tín hiệu qua da nguyên vẹn, không có trụ.",
+   "morphology": [
+    {
+     "part": "trans-",
+     "type": "prefix",
+     "meaning_vi": "qua"
+    },
+    {
+     "part": "cutane-",
+     "type": "root",
+     "meaning_vi": "da"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s20",
+     "surface": "transcutaneous",
+     "vi_surface": "qua da"
+    },
+    {
+     "sentence_id": "s22",
+     "surface": "transcutaneous",
+     "vi_surface": "qua da"
+    }
+   ]
+  },
+  {
+   "id": "percutaneous",
+   "term": "percutaneous",
+   "pos": "adjective",
+   "ipa": "/ˌpɜːrkjuːˈteɪniəs/",
+   "meaning_vi": "xuyên da",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Có trụ nối xuyên qua da.",
+   "morphology": [
+    {
+     "part": "per-",
+     "type": "prefix",
+     "meaning_vi": "xuyên"
+    },
+    {
+     "part": "cutane-",
+     "type": "root",
+     "meaning_vi": "da"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s22",
+     "surface": "percutaneous",
+     "vi_surface": "xuyên da"
+    }
+   ]
+  },
+  {
+   "id": "single-sided-deafness",
+   "term": "single-sided deafness",
+   "pos": "noun phrase",
+   "ipa": "/ˈsɪŋɡəl ˈsaɪdɪd ˈdɛfnəs/",
+   "meaning_vi": "điếc một bên",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Một tai điếc nặng, tai kia nghe bình thường.",
+   "abbreviation": "SSD",
+   "occurrences": [
+    {
+     "sentence_id": "s23",
+     "surface": "Single-Sided Deafness",
+     "vi_surface": "điếc một bên"
+    },
+    {
+     "sentence_id": "s24",
+     "surface": "single-sided deafness",
+     "vi_surface": "điếc một bên"
+    }
+   ]
+  },
+  {
+   "id": "cochlea",
+   "term": "cochlea",
+   "pos": "noun",
+   "ipa": "/ˈkoʊkliə/",
+   "meaning_vi": "ốc tai",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần tai trong hình xoắn ốc, chứa cơ quan thính giác.",
+   "occurrences": [
+    {
+     "sentence_id": "s25",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "sound-localization",
+   "term": "sound localization",
+   "pos": "noun phrase",
+   "ipa": "/saʊnd ˌloʊkəlaɪˈzeɪʃən/",
+   "meaning_vi": "định vị âm",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Khả năng xác định hướng nguồn âm.",
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "sound localization",
+     "vi_surface": "định vị âm"
+    },
+    {
+     "sentence_id": "s31",
+     "surface": "sound localization",
+     "vi_surface": "định vị âm"
+    }
+   ]
+  },
+  {
+   "id": "deafness",
+   "term": "deafness",
+   "pos": "noun",
+   "ipa": "/ˈdɛfnəs/",
+   "meaning_vi": "điếc",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s29",
+     "surface": "deafness",
+     "vi_surface": "điếc"
+    }
+   ]
+  },
+  {
+   "id": "masking",
+   "term": "masking",
+   "pos": "noun",
+   "ipa": "/ˈmæskɪŋ/",
+   "meaning_vi": "che lấp",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Âm này làm khó nghe âm khác.",
+   "occurrences": [
+    {
+     "sentence_id": "s29",
+     "surface": "masking",
+     "vi_surface": "che lấp"
+    }
+   ]
+  },
+  {
+   "id": "postoperative",
+   "term": "postoperative",
+   "pos": "adjective",
+   "ipa": "/poʊstˈɑːpərətɪv/",
+   "meaning_vi": "hậu phẫu",
+   "category": "academic",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "post-",
+     "type": "prefix",
+     "meaning_vi": "sau"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s35",
+     "surface": "postoperative",
+     "vi_surface": "sau mổ"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,830 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch19",
+ "lesson_id": "ch19-l05",
+ "title_en": "Prophylactic Antibiotics",
+ "title_vi": "Kháng sinh dự phòng",
+ "specialty": "ent",
+ "source": {
+  "pages": "277-279"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "277"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s7"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "page_marker",
+   "page": "278"
+  },
+  {
+   "id": "b7",
+   "type": "figure",
+   "image": "images/ch19-l05-fig1.webp",
+   "alt_vi": "Hình 19.3 Đường rạch cấy ốc tai điện tử bên phải. (Phỏng theo Glasscock and Shambaugh's Surgery of the Ear. Tái bản lần ",
+   "caption_sentence_ids": [
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s25"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s26",
+    "s27",
+    "s28",
+    "s29"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "figure",
+   "image": "images/ch19-l05-fig2.webp",
+   "alt_vi": "Hình 19.4 Tạo một túi dưới màng xương vừa khít bằng cây bóc tách Freer. (Phỏng theo Glasscock and Shambaugh's Surgery of",
+   "caption_sentence_ids": [
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s35",
+    "s36",
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s42",
+    "s43"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "page_marker",
+   "page": "279"
+  },
+  {
+   "id": "b15",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s44",
+    "s45",
+    "s46",
+    "s47",
+    "s48"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s49",
+    "s50"
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s51",
+    "s52",
+    "s53",
+    "s54",
+    "s55"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Prophylactic Antibiotics",
+   "vi": "Kháng sinh dự phòng"
+  },
+  {
+   "id": "s2",
+   "en": "Though no double-blinded studies have assessed the role of perioperative antibiotics in otologic surgery, most cochlear implant surgeons administer at least one intravenous dose, typically an antistaphylococcal agent, 20 min before the incision is made.",
+   "vi": "Dù chưa có nghiên cứu mù đôi nào đánh giá vai trò của kháng sinh quanh cuộc mổ trong phẫu thuật tai, phần lớn phẫu thuật viên cấy ốc tai điện tử đều dùng ít nhất một liều tĩnh mạch, thường là thuốc chống tụ cầu, 20 phút trước khi rạch da."
+  },
+  {
+   "id": "s3",
+   "en": "Not surprisingly, the literature is inconclusive as to the role of perioperative antibiotics in CI.",
+   "vi": "Không có gì lạ khi y văn chưa thống nhất về vai trò của kháng sinh quanh cuộc mổ trong cấy ốc tai điện tử."
+  },
+  {
+   "id": "s4",
+   "en": "Basavaraj et al. retrospectively reviewed 292 adult and pediatric patients who underwent CI with 3 different surgical incisions and 3 different antibiotic prophylaxis regimens [101].",
+   "vi": "Basavaraj và cộng sự hồi cứu 292 bệnh nhân người lớn và trẻ em được cấy ốc tai điện tử với 3 kiểu đường rạch và 3 phác đồ kháng sinh dự phòng khác nhau [ 101 ]."
+  },
+  {
+   "id": "s5",
+   "en": "They not only found a statistical difference between the infection rate and incision type, with large c-shaped and extended endaural incisions having more infections than postauricular incisions; they also found that 5-and 7-day antibiotic regimes, most commonly involving a second\u0000gen-eration cephalosporin or amoxicillin with clavulanic acid, had statistically higher infection rates than a single antibiotic dose [101].",
+   "vi": "Họ không chỉ thấy khác biệt có ý nghĩa thống kê giữa tỷ lệ nhiễm khuẩn và kiểu đường rạch, với đường rạch chữ C lớn và đường rạch trong ống tai mở rộng nhiễm khuẩn nhiều hơn đường rạch sau tai; họ còn thấy các phác đồ kháng sinh 5 và 7 ngày, hay dùng nhất là cephalosporin thế hệ hai hoặc amoxicillin kèm acid clavulanic, lại có tỷ lệ nhiễm khuẩn cao hơn có ý nghĩa thống kê so với một liều kháng sinh duy nhất [ 101 ]."
+  },
+  {
+   "id": "s6",
+   "en": "More recently, Anne and colleagues performed a systematic review on the effects of perioperative antibiotics in CI and concluded there was insufficient evidence to make definitive conclusions regarding perioperative antibiotics [102].",
+   "vi": "Gần đây hơn, Anne và cộng sự thực hiện một tổng quan hệ thống về tác dụng của kháng sinh quanh cuộc mổ trong cấy ốc tai điện tử và kết luận bằng chứng chưa đủ để đưa ra kết luận dứt khoát [ 102 ]."
+  },
+  {
+   "id": "s7",
+   "en": "Incision and Skin Flap",
+   "vi": "Đường rạch và vạt da"
+  },
+  {
+   "id": "s8",
+   "en": "Over the years a number of different incisions have been used for CI.",
+   "vi": "Qua nhiều năm, đã có nhiều kiểu đường rạch khác nhau được dùng cho cấy ốc tai điện tử."
+  },
+  {
+   "id": "s9",
+   "en": "It is generally thought that the skin incision should not cross the receiver-stimulator.",
+   "vi": "Nhìn chung, người ta cho rằng đường rạch da không nên cắt ngang qua bộ thu – kích thích."
+  },
+  {
+   "id": "s10",
+   "en": "Early cochlear implant surgeons employed an inverted U-shaped incision thinking that the predominant blood supply to the postauricular skin originated inferiorly.",
+   "vi": "Các phẫu thuật viên cấy ốc tai điện tử thời kỳ đầu dùng đường rạch hình chữ U lộn ngược vì cho rằng nguồn cấp máu chính cho da sau tai đi từ phía dưới lên."
+  },
+  {
+   "id": "s11",
+   "en": "Other surgeons utilized large C-shaped incisions; however, rare cases of flap necrosis occurred in patients with previous mastoidectomy incisions.",
+   "vi": "Một số phẫu thuật viên khác dùng đường rạch chữ C lớn; tuy nhiên đã gặp những ca hiếm hoại tử vạt ở bệnh nhân từng có đường rạch khoét chũm."
+  },
+  {
+   "id": "s12",
+   "en": "With increased experience, the U-shaped incision was converted to an inverted “L” or inverted ‘J” incision.",
+   "vi": "Khi kinh nghiệm tăng lên, đường rạch chữ U được chuyển thành đường rạch chữ \"L\" hoặc chữ \"J\" lộn ngược."
+  },
+  {
+   "id": "s13",
+   "en": "And while some implant surgeons still employ the inverted “L” or “J” incisions, most high volume CI centers now implement a 3–4 cm postauricular incision, approximately 0.5 cm posterior to the sulcus (Fig. 19.3).",
+   "vi": "Và tuy một số phẫu thuật viên vẫn dùng đường rạch chữ \"L\" hoặc \"J\" lộn ngược, phần lớn các trung tâm lớn hiện nay dùng đường rạch sau tai dài 3–4 cm, cách rãnh sau tai khoảng 0,5 cm về phía sau (Hình 19.3 )."
+  },
+  {
+   "id": "s14",
+   "en": "<b>Fig. 19.3</b> Right cochlear implant incision.",
+   "vi": "<b>Hình 19.3</b> Đường rạch cấy ốc tai điện tử bên phải."
+  },
+  {
+   "id": "s15",
+   "en": "(Adapted from Glasscock and Shambaugh’s Surgery of the Ear.",
+   "vi": "(Phỏng theo Glasscock and Shambaugh's Surgery of the Ear."
+  },
+  {
+   "id": "s16",
+   "en": "6th edition. Eds. Gulya, Minor, Poe.",
+   "vi": "Tái bản lần 6. Chủ biên: Gulya, Minor, Poe."
+  },
+  {
+   "id": "s17",
+   "en": "PMPH.",
+   "vi": "PMPH."
+  },
+  {
+   "id": "s18",
+   "en": "2010)",
+   "vi": "2010)"
+  },
+  {
+   "id": "s19",
+   "en": "After the skin incision, a single-or double-layer flap, the latter of which consists of an anteriorly based Palva flap, is elevated.",
+   "vi": "Sau khi rạch da, bóc một vạt một lớp hoặc hai lớp, loại sau gồm thêm một vạt Palva có cuống ở phía trước."
+  },
+  {
+   "id": "s20",
+   "en": "For a single-layer flap, many surgeons carry the incision down through the periosteum to the bone, elevating the periosteum with the overlying soft tissue anteriorly.",
+   "vi": "Với vạt một lớp, nhiều phẫu thuật viên rạch thẳng qua màng xương tới xương, rồi bóc màng xương cùng mô mềm phủ lên trên ra phía trước."
+  },
+  {
+   "id": "s21",
+   "en": "For a double-layer flap, the superficial layer should be elevated first, leaving at minimum the mastoid periosteum intact.",
+   "vi": "Với vạt hai lớp, cần bóc lớp nông trước, tối thiểu phải giữ nguyên màng xương chũm."
+  },
+  {
+   "id": "s22",
+   "en": "Once the superficial layer is elevated anteriorly, the mastoid periosteum and any overlying tissue can be elevated as an anteriorly based Palva flap.",
+   "vi": "Sau khi bóc lớp nông ra trước, màng xương chũm và mọi mô phủ trên có thể được bóc thành một vạt Palva có cuống phía trước."
+  },
+  {
+   "id": "s23",
+   "en": "At the conclusion of the case, the periosteum can be sutured into its original position to protect the electrode array in the mastoid cavity.",
+   "vi": "Khi kết thúc cuộc mổ, màng xương có thể được khâu về vị trí ban đầu để bảo vệ dải điện cực trong hốc chũm."
+  },
+  {
+   "id": "s24",
+   "en": "The Palva flap should also be designed to cover at least the take off point of the cochlear implant electrodes.",
+   "vi": "Vạt Palva cũng cần được thiết kế để phủ ít nhất điểm dải điện cực đi ra khỏi thiết bị."
+  },
+  {
+   "id": "s25",
+   "en": "Receiver-Stimulator Pocket Versus Well",
+   "vi": "Túi hay hố đặt bộ thu – kích thích"
+  },
+  {
+   "id": "s26",
+   "en": "With an ear-level processor, it is generally thought the receiver-stimulator should be placed 2.5 cm posterior to the posterior border of the bony external auditory canal in order to prevent interference with the processor.",
+   "vi": "Với bộ xử lý đeo ngang tai, nhìn chung người ta cho rằng bộ thu – kích thích nên được đặt cách bờ sau ống tai ngoài xương 2,5 cm về phía sau để tránh gây nhiễu với bộ xử lý."
+  },
+  {
+   "id": "s27",
+   "en": "Historically, many surgeons would drill a depression in the skull, also known as a “well,” to accommodate the protrusion on the deep surface of the receiver-stimulator, to stabilize the receiver-stimulator position, and to prevent displacement.",
+   "vi": "Trước đây, nhiều phẫu thuật viên khoan một hố lõm trong xương sọ, còn gọi là \"hố\", để chứa phần nhô lên ở mặt sâu của bộ thu – kích thích, nhằm giữ ổn định vị trí bộ thu – kích thích và tránh di lệch."
+  },
+  {
+   "id": "s28",
+   "en": "However, in young children with thin calvarium, sometimes only 2–3 mm in thickness, drilling the well would result in the implant resting on exposed dura.",
+   "vi": "Tuy nhiên, ở trẻ nhỏ có vòm sọ mỏng, đôi khi chỉ dày 2–3 mm, việc khoan hố sẽ khiến thiết bị nằm trên màng cứng bị bộc lộ."
+  },
+  {
+   "id": "s29",
+   "en": "In addition to the well, a channel to the mastoid cavity would be required for the electrode array, avoiding sharp edges.",
+   "vi": "Ngoài hố này, còn cần tạo một rãnh dẫn tới hốc chũm cho dải điện cực, tránh để lại bờ sắc."
+  },
+  {
+   "id": "s30",
+   "en": "<b>Fig. 19.4</b> Creation of a tight subperiosteal pocket with a Freer elevator.",
+   "vi": "<b>Hình 19.4</b> Tạo một túi dưới màng xương vừa khít bằng cây bóc tách Freer."
+  },
+  {
+   "id": "s31",
+   "en": "(Adapted from Glasscock and Shambaugh’s Surgery of the Ear.",
+   "vi": "(Phỏng theo Glasscock and Shambaugh's Surgery of the Ear."
+  },
+  {
+   "id": "s32",
+   "en": "6th edition. Eds. Gulya, Minor, Poe.",
+   "vi": "Tái bản lần 6. Chủ biên: Gulya, Minor, Poe."
+  },
+  {
+   "id": "s33",
+   "en": "PMPH.",
+   "vi": "PMPH."
+  },
+  {
+   "id": "s34",
+   "en": "2010)",
+   "vi": "2010)"
+  },
+  {
+   "id": "s35",
+   "en": "Currently, many cochlear implant surgeons are omitting the well entirely.",
+   "vi": "Hiện nay, nhiều phẫu thuật viên cấy ốc tai điện tử bỏ hẳn việc khoan hố."
+  },
+  {
+   "id": "s36",
+   "en": "One modification is that some surgeons drill a slight depression, leading to a bony ridge.",
+   "vi": "Một cách cải biên là một số phẫu thuật viên chỉ khoan một chỗ lõm nhẹ tạo thành gờ xương."
+  },
+  {
+   "id": "s37",
+   "en": "Another option is creating a tight subperiosteal pocket and avoiding direct fixation (Fig. 19.4).",
+   "vi": "Lựa chọn khác là tạo một túi dưới màng xương vừa khít và không cố định trực tiếp (Hình 19.4 )."
+  },
+  {
+   "id": "s38",
+   "en": "This shortens operative times and still firmly secures the receiver-stimulator.",
+   "vi": "Cách này rút ngắn thời gian mổ mà vẫn giữ chắc bộ thu – kích thích."
+  },
+  {
+   "id": "s39",
+   "en": "Sweeney et al. reviewed 193 adult and pediatric patients who received 228 cochlear implants with creation of a tight postauricular subperiosteal pocket for the receiver-stimulator without drilling or fixation [103].",
+   "vi": "Sweeney và cộng sự xem xét 193 bệnh nhân người lớn và trẻ em được cấy 228 ốc tai điện tử với việc tạo túi dưới màng xương sau tai vừa khít cho bộ thu – kích thích mà không khoan hay cố định [ 103 ]."
+  },
+  {
+   "id": "s40",
+   "en": "Called the direct subperiosteal pocket technique (DSPT), an approximately 4 cm postauricular incision is made, carried directly to the mastoid periosteum, with use of a curved 7 mm square tip Lempert elevator to create a posterior-superior subperiosteal receiver-stimulator pocket, designed to be slightly larger than the receiver-stimulator [103].",
+   "vi": "Gọi là kỹ thuật túi dưới màng xương trực tiếp (direct subperiosteal pocket technique – DSPT), kỹ thuật này rạch một đường sau tai dài khoảng 4 cm, đi thẳng tới màng xương chũm, dùng cây bóc tách Lempert đầu vuông cong 7 mm để tạo một túi dưới màng xương ở phía sau trên cho bộ thu – kích thích, thiết kế hơi lớn hơn bộ thu – kích thích một chút [ 103 ]."
+  },
+  {
+   "id": "s41",
+   "en": "Not only did the DSPT lead to a mean 18.9% reduction in operative time, receiver-stimulator migration was not observed, with a mean follow-up time of 18.1 months (range, 6.1–45.3 months) [103].",
+   "vi": "DSPT không chỉ giúp giảm trung bình 18,9% thời gian mổ, mà còn không ghi nhận trường hợp nào bộ thu – kích thích di lệch, với thời gian theo dõi trung bình 18,1 tháng (khoảng 6,1–45,3 tháng) [ 103 ]."
+  },
+  {
+   "id": "s42",
+   "en": "Recognizing the concerns of drilling a well in the calvarium in children 12 months or younger, Cohen and colleagues reported on six children younger than 12 months of age who had the receiver-stimulator placed within a subperiosteal pocket [104].",
+   "vi": "Nhận thấy những lo ngại khi khoan hố vào vòm sọ ở trẻ từ 12 tháng tuổi trở xuống, Cohen và cộng sự báo cáo sáu trẻ dưới 12 tháng tuổi được đặt bộ thu – kích thích trong túi dưới màng xương [ 104 ]."
+  },
+  {
+   "id": "s43",
+   "en": "Emphasizing that the pocket was not much larger than the receiver-stimulator, no postoperative wound complications or observed device migration were noted [104].",
+   "vi": "Nhấn mạnh rằng túi này không lớn hơn bộ thu – kích thích bao nhiêu, họ không ghi nhận biến chứng vết mổ sau phẫu thuật hay di lệch thiết bị nào [ 104 ]."
+  },
+  {
+   "id": "s44",
+   "en": "However, some argue that device migration still occurs with a subperiosteal pocket.",
+   "vi": "Tuy nhiên, có ý kiến cho rằng thiết bị vẫn có thể di lệch dù dùng túi dưới màng xương."
+  },
+  {
+   "id": "s45",
+   "en": "Orhan and colleagues identified 8 out of 280 pediatric cochlear implant patients who required revision surgery because of device migration after using a subperiosteal technique.",
+   "vi": "Orhan và cộng sự ghi nhận 8 trong 280 bệnh nhi cấy ốc tai điện tử phải mổ lại vì thiết bị di lệch sau khi dùng kỹ thuật túi dưới màng xương."
+  },
+  {
+   "id": "s46",
+   "en": "Revision surgery was performed an average of 9 months following the primary surgery (5–54 months).",
+   "vi": "Mổ lại được thực hiện trung bình 9 tháng sau lần mổ đầu (5–54 tháng)."
+  },
+  {
+   "id": "s47",
+   "en": "Nonetheless, several groups have reported the presence of spontaneous bone formation around the bed of the receiver-stimulator when revision surgery, regardless of the indication, has been warranted [105–108].",
+   "vi": "Dù vậy, nhiều nhóm đã báo cáo hiện tượng xương tự hình thành quanh giường đặt bộ thu – kích thích khi phải mổ lại vì bất kỳ lý do gì [ 105 – 108 ]."
+  },
+  {
+   "id": "s48",
+   "en": "Thus surgeons performing revision cochlear implant surgeries should be prepared to use a drill when needed.",
+   "vi": "Vì vậy phẫu thuật viên mổ lại cấy ốc tai điện tử cần sẵn sàng dùng máy khoan khi cần."
+  },
+  {
+   "id": "s49",
+   "en": "As an adjunct to the subperiosteal technique, Papsin et al. describe the addition of a linear, silastic pedestal to the medial surface of the receiver-stimulator, which, per their report, significantly increases the force required to displace the implant [109].",
+   "vi": "Như một biện pháp hỗ trợ cho kỹ thuật dưới màng xương, Papsin và cộng sự mô tả việc gắn thêm một bệ silastic hình thanh vào mặt trong bộ thu – kích thích; theo báo cáo của họ, cách này làm tăng đáng kể lực cần thiết để làm di lệch thiết bị [ 109 ]."
+  },
+  {
+   "id": "s50",
+   "en": "Utilizing the same pedestal, Parkes and colleagues described drilling a 2.5-mm-wide linear groove into the calvarium for the silastic pedestal, allowing deliberate device placement [110].",
+   "vi": "Cũng dùng bệ này, Parkes và cộng sự mô tả việc khoan một rãnh thẳng rộng 2,5 mm vào vòm sọ cho bệ silastic, cho phép đặt thiết bị đúng chủ đích [ 110 ]."
+  },
+  {
+   "id": "s51",
+   "en": "The receiver-stimulator can also be secured with tie-down sutures secured to drilled holes or to small plating screws placed in the calvarium.",
+   "vi": "Bộ thu – kích thích cũng có thể được cố định bằng chỉ buộc vào các lỗ khoan hoặc vào các vít nẹp nhỏ đặt trong vòm sọ."
+  },
+  {
+   "id": "s52",
+   "en": "Many surgeons will drill two holes angled into the mastoid cavity on either side of where the electrode takes off the receiver-stimulator, with a single suture placed across the device through both drill holes.",
+   "vi": "Nhiều phẫu thuật viên khoan hai lỗ chếch vào hốc chũm ở hai bên vị trí dải điện cực đi ra khỏi bộ thu – kích thích, rồi luồn một sợi chỉ qua cả hai lỗ khoan, vắt ngang qua thiết bị."
+  },
+  {
+   "id": "s53",
+   "en": "Another option is to place 3 mm self-tapping, self-drilling screws on each side of the receiver stimulator and securing a suture to each screw. The suture is then tied over the top of the receiver stimulator.",
+   "vi": "Một lựa chọn khác là đặt các vít tự khoan, tự ta-rô 3 mm ở hai bên bộ thu – kích thích rồi buộc chỉ vào mỗi vít, sau đó buộc chỉ vắt qua mặt trên bộ thu – kích thích."
+  },
+  {
+   "id": "s54",
+   "en": "Other surgeons have employed a strip of material, such as a miniplate, Gortex, or AlloDerm, to secure the device.",
+   "vi": "Một số phẫu thuật viên dùng một dải vật liệu, như nẹp nhỏ, Gortex hoặc AlloDerm, để cố định thiết bị."
+  },
+  {
+   "id": "s55",
+   "en": "In patients with a thin calvarium, surgeons must be cautious in avoiding an intracranial and/or subdural injury, such as a CSF leak and or postoperative intracranial hemorrhage.",
+   "vi": "Ở bệnh nhân có vòm sọ mỏng, phẫu thuật viên phải thận trọng tránh gây tổn thương nội sọ và/hoặc dưới màng cứng, như rò dịch não tủy hoặc chảy máu nội sọ sau mổ."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "cochlear-implant",
+   "term": "cochlear implant",
+   "pos": "noun phrase",
+   "ipa": "/ˈkoʊkliər ˈɪmplænt/",
+   "meaning_vi": "ốc tai điện tử",
+   "category": "instrument",
+   "level": 1,
+   "abbreviation": "CI",
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "cochlear implant",
+     "vi_surface": "ốc tai điện tử"
+    },
+    {
+     "sentence_id": "s10",
+     "surface": "cochlear implant",
+     "vi_surface": "ốc tai điện tử"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "cochlear implant",
+     "vi_surface": "ốc tai điện tử"
+    }
+   ]
+  },
+  {
+   "id": "postauricular-incision",
+   "term": "postauricular incision",
+   "pos": "noun phrase",
+   "ipa": "/ˌpoʊstɔːˈrɪkjələr ɪnˈsɪʒən/",
+   "meaning_vi": "đường rạch sau tai",
+   "category": "procedure",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "post-",
+     "type": "prefix",
+     "meaning_vi": "sau"
+    },
+    {
+     "part": "auricul-",
+     "type": "root",
+     "meaning_vi": "vành tai"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "postauricular incisions",
+     "vi_surface": "đường rạch sau tai"
+    },
+    {
+     "sentence_id": "s13",
+     "surface": "postauricular incision",
+     "vi_surface": "đường rạch sau tai"
+    },
+    {
+     "sentence_id": "s40",
+     "surface": "postauricular incision"
+    }
+   ]
+  },
+  {
+   "id": "endaural",
+   "term": "endaural",
+   "pos": "adjective",
+   "ipa": "/ɛnˈdɔːrəl/",
+   "meaning_vi": "trong tai",
+   "category": "procedure",
+   "level": 3,
+   "morphology": [
+    {
+     "part": "end(o)-",
+     "type": "prefix",
+     "meaning_vi": "trong"
+    },
+    {
+     "part": "aur-",
+     "type": "root",
+     "meaning_vi": "tai"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "endaural"
+    }
+   ]
+  },
+  {
+   "id": "receiver-stimulator",
+   "term": "receiver-stimulator",
+   "pos": "noun phrase",
+   "ipa": "/rɪˈsiːvər ˈstɪmjʊleɪtər/",
+   "meaning_vi": "bộ thu – kích thích",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Phần cấy dưới da nhận tín hiệu và phát xung điện tới điện cực.",
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "receiver-stimulator",
+     "vi_surface": "bộ thu – kích thích"
+    },
+    {
+     "sentence_id": "s25",
+     "surface": "Receiver-Stimulator",
+     "vi_surface": "bộ thu – kích thích"
+    },
+    {
+     "sentence_id": "s26",
+     "surface": "receiver-stimulator",
+     "vi_surface": "bộ thu – kích thích"
+    }
+   ]
+  },
+  {
+   "id": "mastoidectomy",
+   "term": "mastoidectomy",
+   "pos": "noun",
+   "ipa": "/ˌmæstɔɪˈdɛktəmi/",
+   "meaning_vi": "khoét chũm",
+   "category": "procedure",
+   "level": 2,
+   "definition_vi": "Phẫu thuật khoan mở các tế bào khí xương chũm.",
+   "morphology": [
+    {
+     "part": "mastoid",
+     "type": "root",
+     "meaning_vi": "xương chũm"
+    },
+    {
+     "part": "-ectomy",
+     "type": "suffix",
+     "meaning_vi": "cắt bỏ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s11",
+     "surface": "mastoidectomy",
+     "vi_surface": "khoét chũm"
+    }
+   ]
+  },
+  {
+   "id": "mastoid",
+   "term": "mastoid",
+   "pos": "noun",
+   "ipa": "/ˈmæstɔɪd/",
+   "meaning_vi": "xương chũm",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần xương thái dương sau tai, chứa các tế bào khí.",
+   "morphology": [
+    {
+     "part": "mast-",
+     "type": "root",
+     "meaning_vi": "vú"
+    },
+    {
+     "part": "-oid",
+     "type": "suffix",
+     "meaning_vi": "giống như"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s21",
+     "surface": "mastoid",
+     "vi_surface": "xương chũm"
+    },
+    {
+     "sentence_id": "s22",
+     "surface": "mastoid",
+     "vi_surface": "xương chũm"
+    },
+    {
+     "sentence_id": "s23",
+     "surface": "mastoid",
+     "vi_surface": "chũm"
+    }
+   ]
+  },
+  {
+   "id": "electrode-array",
+   "term": "electrode array",
+   "pos": "noun phrase",
+   "ipa": "/ɪˈlɛktroʊd əˈreɪ/",
+   "meaning_vi": "dải điện cực",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Dãy điện cực luồn vào ốc tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s23",
+     "surface": "electrode array",
+     "vi_surface": "dải điện cực"
+    },
+    {
+     "sentence_id": "s29",
+     "surface": "electrode array",
+     "vi_surface": "dải điện cực"
+    }
+   ]
+  },
+  {
+   "id": "electrode",
+   "term": "electrode",
+   "pos": "noun",
+   "ipa": "/ɪˈlɛktroʊd/",
+   "meaning_vi": "điện cực",
+   "category": "instrument",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s24",
+     "surface": "electrodes",
+     "vi_surface": "điện cực"
+    },
+    {
+     "sentence_id": "s52",
+     "surface": "electrode",
+     "vi_surface": "điện cực"
+    }
+   ]
+  },
+  {
+   "id": "external-auditory-canal",
+   "term": "external auditory canal",
+   "pos": "noun phrase",
+   "ipa": "/ɪkˈstɜːrnəl ˈɔːdɪtɔːri kəˈnæl/",
+   "meaning_vi": "ống tai ngoài",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "EAC",
+   "occurrences": [
+    {
+     "sentence_id": "s26",
+     "surface": "external auditory canal",
+     "vi_surface": "ống tai ngoài"
+    }
+   ]
+  },
+  {
+   "id": "calvarium",
+   "term": "calvarium",
+   "pos": "noun",
+   "ipa": "/kælˈvɛəriəm/",
+   "meaning_vi": "vòm sọ",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Phần mái hộp sọ.",
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "calvarium",
+     "vi_surface": "vòm sọ"
+    },
+    {
+     "sentence_id": "s42",
+     "surface": "calvarium",
+     "vi_surface": "vòm sọ"
+    },
+    {
+     "sentence_id": "s50",
+     "surface": "calvarium",
+     "vi_surface": "vòm sọ"
+    }
+   ]
+  },
+  {
+   "id": "subperiosteal-pocket",
+   "term": "subperiosteal pocket",
+   "pos": "noun phrase",
+   "ipa": "/ˌsʌbpɛriˈɒstiəl ˈpɒkɪt/",
+   "meaning_vi": "túi dưới màng xương",
+   "category": "procedure",
+   "level": 3,
+   "definition_vi": "Túi bóc dưới màng xương để giữ bộ thu – kích thích.",
+   "morphology": [
+    {
+     "part": "sub-",
+     "type": "prefix",
+     "meaning_vi": "dưới"
+    },
+    {
+     "part": "peri-",
+     "type": "prefix",
+     "meaning_vi": "quanh"
+    },
+    {
+     "part": "oste-",
+     "type": "root",
+     "meaning_vi": "xương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s30",
+     "surface": "subperiosteal pocket",
+     "vi_surface": "túi dưới màng xương"
+    },
+    {
+     "sentence_id": "s37",
+     "surface": "subperiosteal pocket",
+     "vi_surface": "túi dưới màng xương"
+    },
+    {
+     "sentence_id": "s39",
+     "surface": "subperiosteal pocket",
+     "vi_surface": "túi dưới màng xương"
+    }
+   ]
+  },
+  {
+   "id": "indication",
+   "term": "indication",
+   "pos": "noun",
+   "ipa": "/ˌɪndɪˈkeɪʃən/",
+   "meaning_vi": "chỉ định",
+   "category": "academic",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s47",
+     "surface": "indication"
+    }
+   ]
+  },
+  {
+   "id": "receiver",
+   "term": "receiver",
+   "pos": "noun",
+   "ipa": "/rɪˈsiːvər/",
+   "meaning_vi": "loa",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Bộ phận phát âm đã khuếch đại vào tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s53",
+     "surface": "receiver"
+    }
+   ]
+  },
+  {
+   "id": "postoperative",
+   "term": "postoperative",
+   "pos": "adjective",
+   "ipa": "/poʊstˈɑːpərətɪv/",
+   "meaning_vi": "hậu phẫu",
+   "category": "academic",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "post-",
+     "type": "prefix",
+     "meaning_vi": "sau"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s43",
+     "surface": "postoperative"
+    },
+    {
+     "sentence_id": "s55",
+     "surface": "postoperative",
+     "vi_surface": "sau mổ"
+    }
+   ]
+  }
+ ]
+}

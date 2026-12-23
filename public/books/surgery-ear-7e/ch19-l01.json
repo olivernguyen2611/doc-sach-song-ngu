@@ -1,0 +1,728 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch19",
+ "lesson_id": "ch19-l01",
+ "title_en": "Introduction",
+ "title_vi": "Mở đầu",
+ "specialty": "ent",
+ "source": {
+  "pages": "271-272"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "271"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s5"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s6",
+    "s7",
+    "s8",
+    "s9"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s10",
+    "s11",
+    "s12",
+    "s13"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "page_marker",
+   "page": "272"
+  },
+  {
+   "id": "b9",
+   "type": "figure",
+   "image": "images/ch19-l01-fig1.webp",
+   "alt_vi": "Hình 19.1 Dị dạng ốc tai – tiền đình. Ảnh CT cắt ngang bên trái ( a ) và ảnh cộng hưởng từ T2 cắt ngang bên phải ( b ) c",
+   "caption_sentence_ids": [
+    "s23",
+    "s24"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s36",
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Introduction",
+   "vi": "Mở đầu"
+  },
+  {
+   "id": "s2",
+   "en": "Despite the general acceptance that cochlear implantation (CI) benefits bilateral severe to profound sensorineural hearing loss (SNHL) in children, pediatric utilization rates demonstrate regional differences.",
+   "vi": "Dù đã được thừa nhận rộng rãi rằng cấy ốc tai điện tử (cochlear implantation – CI) mang lại lợi ích cho trẻ nghe kém tiếp nhận (sensorineural hearing loss – SNHL) hai bên mức nặng đến sâu, tỷ lệ sử dụng ở trẻ em vẫn khác nhau giữa các vùng."
+  },
+  {
+   "id": "s3",
+   "en": "It is estimated that only 50% of children in the United States who qualify for a cochlear implant actually receive one, which is notably less than the 90+% found in European countries [1].",
+   "vi": "Ước tính chỉ 50% trẻ em tại Hoa Kỳ đủ tiêu chuẩn cấy ốc tai điện tử thực sự được cấy, thấp hơn rõ rệt so với mức trên 90% ở các nước châu Âu [ 1 ]."
+  },
+  {
+   "id": "s4",
+   "en": "In this chapter, we will discuss patient evaluation, candidacy criteria, the surgical procedure, and current outcomes in pediatric CI.",
+   "vi": "Trong chương này, chúng tôi bàn về đánh giá bệnh nhân, tiêu chuẩn chỉ định, kỹ thuật mổ và kết quả hiện nay của cấy ốc tai điện tử ở trẻ em."
+  },
+  {
+   "id": "s5",
+   "en": "Preoperative Evaluation",
+   "vi": "Đánh giá trước mổ"
+  },
+  {
+   "id": "s6",
+   "en": "Patients with severe-to-profound SNHL should be assessed to determine their candidacy from a medical, surgical, and audiological perspective.",
+   "vi": "Bệnh nhân nghe kém tiếp nhận mức nặng đến sâu cần được đánh giá để xác định có đủ tiêu chuẩn hay không, trên cả ba phương diện nội khoa, phẫu thuật và thính học."
+  },
+  {
+   "id": "s7",
+   "en": "The medical evaluation requires a complete history and physical, including discussion of the patient’s birth, immunization, family, and otologic history, which can assist in potentially identifying the hearing loss etiology.",
+   "vi": "Đánh giá nội khoa đòi hỏi hỏi bệnh và khám toàn diện, gồm khai thác tiền sử sinh đẻ, tiêm chủng, gia đình và bệnh lý tai, giúp có thể xác định được nguyên nhân nghe kém."
+  },
+  {
+   "id": "s8",
+   "en": "Prenatal exposure to teratogens, select infections, prematurity, low birth weight or APGAR scores, anoxia, intubation, aminoglycoside and/or furosemide administration, meningitis, mumps, sepsis, neonatal intensive care unit stay, and hyperbilirubinemia, such as drug abuse, alcohol, thalidomide, and methyl mercury, as well as (TORCH) infections (toxoplasmosis, other (varicella and syphilis), rubella, cytomegalovirus (CMV), and herpes), have all been associated with congenital SNHL.",
+   "vi": "Phơi nhiễm trước sinh với các tác nhân gây quái thai, một số nhiễm khuẩn, sinh non, cân nặng khi sinh thấp hoặc điểm APGAR thấp, thiếu oxy, đặt nội khí quản, dùng aminoglycosid và/hoặc furosemid, viêm màng não, quai bị, nhiễm khuẩn huyết, nằm đơn vị hồi sức sơ sinh và tăng bilirubin máu, cũng như các tác nhân như lạm dụng ma túy, rượu, thalidomid và methyl thủy ngân, cùng nhóm nhiễm khuẩn (TORCH) (toxoplasma, các tác nhân khác (thủy đậu và giang mai), rubella, cytomegalovirus (CMV) và herpes), tất cả đều liên quan tới nghe kém tiếp nhận bẩm sinh."
+  },
+  {
+   "id": "s9",
+   "en": "With CMV being the most common nongenetic cause of pediatric SNHL, universal targeted CMV screening with timely diagnostic evaluations for hearing loss in children may yield substantial benefits [2].",
+   "vi": "Vì CMV là nguyên nhân không do di truyền hay gặp nhất của nghe kém tiếp nhận ở trẻ em, việc sàng lọc CMV rộng rãi có trọng điểm kèm đánh giá chẩn đoán kịp thời tình trạng nghe kém ở trẻ có thể mang lại lợi ích đáng kể [ 2 ]."
+  },
+  {
+   "id": "s10",
+   "en": "It is recommended to obtain an immunization history given the high rates of meningitis in children with hearing loss, as well as in children with cochlear implants [3–5].",
+   "vi": "Nên khai thác tiền sử tiêm chủng vì tỷ lệ viêm màng não cao ở trẻ nghe kém cũng như ở trẻ đã cấy ốc tai điện tử [ 3 – 5 ]."
+  },
+  {
+   "id": "s11",
+   "en": "In 2003, Reefhuis et al. reported a 30-fold increased risk of pneumococcal meningitis following CI, which was more pronounced in those individuals where an electrode positioner was used [6].",
+   "vi": "Năm 2003, Reefhuis và cộng sự báo cáo nguy cơ viêm màng não do phế cầu tăng gấp 30 lần sau cấy ốc tai điện tử, rõ rệt hơn ở những trường hợp có dùng bộ định vị điện cực [ 6 ]."
+  },
+  {
+   "id": "s12",
+   "en": "This was the result of the posterior fossa communicating with the inner ear through the basal turn of the cochlea via the cochlear aqueduct and/or via microscopic canaliculi into the internal auditory canal.",
+   "vi": "Nguyên nhân là hố sọ sau thông với tai trong qua vòng đáy ốc tai theo cống ốc tai và/hoặc theo các vi quản đi vào ống tai trong."
+  },
+  {
+   "id": "s13",
+   "en": "Not surprisingly, cochleovestibular malformations lead to an increased risk of meningitis, as one study reported 32% of patients with inner ear malformations had cerebrospinal fluid (CSF) leaks noted at the time of CI (Fig. 19.1) [7].",
+   "vi": "Không có gì ngạc nhiên khi dị dạng ốc tai – tiền đình làm tăng nguy cơ viêm màng não: một nghiên cứu ghi nhận 32% bệnh nhân dị dạng tai trong có rò dịch não tủy (cerebrospinal fluid – CSF) phát hiện trong lúc cấy ốc tai điện tử (Hình 19.1 ) [ 7 ]."
+  },
+  {
+   "id": "s14",
+   "en": "As a result, the Centers for Disease Control and Prevention (CDC) Advisory Committee on Immunization Practices recommends that pediatric cochlear implant patients under 2 years of age who are unvaccinated or have received less than three pneumococcal conjugate vaccine (PCV) doses receive two doses of PCV15 or PCV20.",
+   "vi": "Do đó, Ủy ban Cố vấn về Thực hành Tiêm chủng của Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh Hoa Kỳ (CDC) khuyến cáo trẻ dưới 2 tuổi được cấy ốc tai điện tử mà chưa tiêm chủng hoặc đã tiêm dưới ba liều vắc-xin phế cầu cộng hợp (PCV) thì cần tiêm hai liều PCV15 hoặc PCV20."
+  },
+  {
+   "id": "s15",
+   "en": "If the patient has not received a dose of PCV20, and they are not immunocompromised, they should receive one dose of PCV20 or the pneumococcal polysaccharide vaccine (PPSV23) [8].",
+   "vi": "Nếu bệnh nhân chưa tiêm liều PCV20 nào và không bị suy giảm miễn dịch thì cần tiêm một liều PCV20 hoặc vắc-xin phế cầu polysaccharid (PPSV23) [ 8 ]."
+  },
+  {
+   "id": "s16",
+   "en": "Though the vaccines work via different mechanisms, there is a synergistic effect through carrier priming.",
+   "vi": "Tuy các vắc-xin hoạt động theo cơ chế khác nhau, chúng có tác dụng hiệp đồng nhờ hiệu ứng mồi của protein mang."
+  },
+  {
+   "id": "s17",
+   "en": "To achieve optimal results based on their mechanisms, there are guidelines on when each vaccine can be administered [9].",
+   "vi": "Để đạt kết quả tối ưu theo cơ chế của từng loại, đã có hướng dẫn về thời điểm tiêm mỗi vắc-xin [ 9 ]."
+  },
+  {
+   "id": "s18",
+   "en": "For patients who are immunocompromised and have not received PPSV23 should receive one dose of PCV20 or PPSV23.",
+   "vi": "Bệnh nhân suy giảm miễn dịch chưa tiêm PPSV23 cần được tiêm một liều PCV20 hoặc PPSV23."
+  },
+  {
+   "id": "s19",
+   "en": "When PCV20 is used, their pneumococcal vaccinations are complete, but when PPSV23 is used, they need another pneumococcal vaccine at least five years later.",
+   "vi": "Nếu dùng PCV20 thì coi như đã hoàn tất chương trình tiêm phế cầu, còn nếu dùng PPSV23 thì cần tiêm thêm một vắc-xin phế cầu nữa sau ít nhất năm năm [ 8 ]."
+  },
+  {
+   "id": "s20",
+   "en": "[8]. As for the <i>Haemophilus influenzae</i> type B (Hib) vaccine, only children under 5 years of age should receive the Hib series, since immunity is presumed in all older children [8].",
+   "vi": "Với vắc-xin <i>Haemophilus influenzae</i> type B (Hib), chỉ trẻ dưới 5 tuổi mới cần tiêm đủ phác đồ Hib, vì trẻ lớn hơn được coi là đã có miễn dịch [ 8 ]."
+  },
+  {
+   "id": "s21",
+   "en": "While the CDC recommends that all immunizations are completed at least 2 weeks prior to surgery, the Medicines and Healthcare Products Regulatory Agency of Great Britain states that CI should not be delayed secondary to immunizations [9, 10].",
+   "vi": "Trong khi CDC khuyến cáo hoàn tất mọi mũi tiêm ít nhất 2 tuần trước mổ, Cơ quan Quản lý Thuốc và Sản phẩm Y tế Anh lại nêu rằng không nên trì hoãn cấy ốc tai điện tử vì lý do tiêm chủng [ 9 , 10 ]."
+  },
+  {
+   "id": "s22",
+   "en": "Furthermore, there are no human studies correlating meningitis in cochlear implant patients and pneumococcal vaccination status.",
+   "vi": "Hơn nữa, chưa có nghiên cứu trên người nào cho thấy mối liên quan giữa viêm màng não ở bệnh nhân cấy ốc tai điện tử và tình trạng tiêm phòng phế cầu."
+  },
+  {
+   "id": "s23",
+   "en": "<b>Fig. 19.1</b> Cochleovestibular anomaly.",
+   "vi": "<b>Hình 19.1</b> Dị dạng ốc tai – tiền đình."
+  },
+  {
+   "id": "s24",
+   "en": "Axial CT image on the left (<b>a</b>) and an axial T2 MR image on the right (<b>b</b>), demonstrating an incomplete partition type II with a dilated vestibule and incomplete interscalar septum within the cochlea",
+   "vi": "Ảnh CT cắt ngang bên trái ( <b>a</b> ) và ảnh cộng hưởng từ T2 cắt ngang bên phải ( <b>b</b> ) cho thấy vách ngăn không hoàn toàn type II với tiền đình giãn rộng và vách gian thang trong ốc tai không hoàn chỉnh"
+  },
+  {
+   "id": "s25",
+   "en": "Approximately 50% of pediatric SNHL is genetic; therefore directed questions regarding early-onset and congenital SNHL is a key element of the preoperative evaluation.",
+   "vi": "Khoảng 50% nghe kém tiếp nhận ở trẻ em là do di truyền; vì vậy hỏi kỹ về nghe kém khởi phát sớm và nghe kém bẩm sinh là yếu tố then chốt trong đánh giá trước mổ."
+  },
+  {
+   "id": "s26",
+   "en": "Genetic hearing loss is associated with either syndromic or non-syndromic causes, with the latter being far more common.",
+   "vi": "Nghe kém di truyền liên quan tới nguyên nhân có hội chứng hoặc không hội chứng, trong đó loại không hội chứng hay gặp hơn nhiều."
+  },
+  {
+   "id": "s27",
+   "en": "Specifically, the most common genetic cause of nonsyndromic severe-to-profound autosomal recessive hearing loss is a gap junction protein B2 mutation (connexin 26) [11–15].",
+   "vi": "Cụ thể, nguyên nhân di truyền hay gặp nhất của nghe kém mức nặng đến sâu di truyền lặn trên nhiễm sắc thể thường không hội chứng là đột biến protein liên kết khe B2 (connexin 26) [ 11 – 15 ]."
+  },
+  {
+   "id": "s28",
+   "en": "These patients are excellent CI candidates, demonstrating significantly better outcomes as compared to those patients with acquired deafness via environmental etiologies [16, 17].",
+   "vi": "Những bệnh nhân này là ứng viên cấy ốc tai điện tử rất tốt, cho kết quả tốt hơn hẳn so với bệnh nhân điếc mắc phải do nguyên nhân môi trường [ 16 , 17 ]."
+  },
+  {
+   "id": "s29",
+   "en": "Syndromic SNHL etiologies that are associated with successful CI include Pendred, Waardenburg, Usher, branchio-oto-renal (BOR), and Jervell and Lange-Nielsen syndromes.",
+   "vi": "Các nguyên nhân nghe kém tiếp nhận có hội chứng mà cấy ốc tai điện tử thường thành công gồm hội chứng Pendred, Waardenburg, Usher, mang – tai – thận (branchio-oto-renal – BOR) và Jervell – Lange-Nielsen."
+  },
+  {
+   "id": "s30",
+   "en": "Patients with CHARGE (coloboma of the eye, congenital heart defects, choanal atresia, mental and/or growth retardation, genital hypoplasia, and ear anomalies and or deafness) association have variable outcomes due to associated developmental delays [18].",
+   "vi": "Bệnh nhân có liên hợp CHARGE (khuyết mống mắt, dị tật tim bẩm sinh, tịt lỗ mũi sau, chậm phát triển trí tuệ và/hoặc thể chất, thiểu sản sinh dục, dị dạng tai và/hoặc điếc) có kết quả thay đổi do kèm theo chậm phát triển [ 18 ]."
+  },
+  {
+   "id": "s31",
+   "en": "Usher syndrome and Refsum disease can lead to retinitis pigmentosa and progressive blindness.",
+   "vi": "Hội chứng Usher và bệnh Refsum có thể dẫn tới viêm võng mạc sắc tố và mù tiến triển."
+  },
+  {
+   "id": "s32",
+   "en": "Thus, CI should be completed in these patients prior to severe vision loss [19].",
+   "vi": "Vì vậy nên cấy ốc tai điện tử cho những bệnh nhân này trước khi thị lực giảm nặng [ 19 ]."
+  },
+  {
+   "id": "s33",
+   "en": "Since Jervell and Lange-Nielsen syndrome is associated with a prolonged QT interval, cardiac arrhythmias, and syncope, it is generally recommended that all patients with congenital SNHL undergo an electrocardiogram when no other etiology is identified.",
+   "vi": "Vì hội chứng Jervell – Lange-Nielsen đi kèm khoảng QT kéo dài, loạn nhịp tim và ngất, nói chung khuyến cáo mọi bệnh nhân nghe kém tiếp nhận bẩm sinh đều nên đo điện tâm đồ khi chưa xác định được nguyên nhân nào khác."
+  },
+  {
+   "id": "s34",
+   "en": "If confirmed, a cardiology consultation and complete family testing should be completed before CI, as many consider a defibrillator or pacemaker before surgery, along with perioperative beta-blockade [20].",
+   "vi": "Nếu xác nhận, cần hội chẩn tim mạch và làm xét nghiệm đầy đủ cho cả gia đình trước khi cấy ốc tai điện tử, vì nhiều người chủ trương đặt máy phá rung hoặc máy tạo nhịp trước mổ, kèm chẹn beta quanh cuộc mổ [ 20 ]."
+  },
+  {
+   "id": "s35",
+   "en": "Regardless of the family history, children should undergo a speech and language evaluation prior to CI to determine if other factors contribute to their auditory development [21].",
+   "vi": "Dù tiền sử gia đình thế nào, trẻ cũng cần được đánh giá ngôn ngữ và lời nói trước khi cấy ốc tai điện tử để xác định có yếu tố nào khác ảnh hưởng tới phát triển thính giác hay không [ 21 ]."
+  },
+  {
+   "id": "s36",
+   "en": "Developmental disabilities are an important factor to consider and affect approximately 30% of children with hearing loss [22].",
+   "vi": "Khuyết tật phát triển là yếu tố quan trọng cần cân nhắc, gặp ở khoảng 30% trẻ nghe kém [ 22 ]."
+  },
+  {
+   "id": "s37",
+   "en": "Corrales and Oghalai highlight that many centers are resistant to implanting patients who may never develop speech and language [23].",
+   "vi": "Corrales và Oghalai nhấn mạnh rằng nhiều trung tâm e ngại cấy ghép cho những bệnh nhân có thể không bao giờ phát triển được lời nói và ngôn ngữ [ 23 ]."
+  },
+  {
+   "id": "s38",
+   "en": "While Boons and colleagues found that the presence of an additional learning disability led to lower receptive language scores 1, 2, and 3 years following CI, studies have shown that CI increases acquisition of language skills, speech intelligibility, social interaction, environmental awareness, and development of adaptive behavior in patients with disabilities [24–28].",
+   "vi": "Tuy Boons và cộng sự nhận thấy khuyết tật học tập đi kèm làm giảm điểm ngôn ngữ tiếp nhận ở thời điểm 1, 2 và 3 năm sau cấy ốc tai điện tử, các nghiên cứu vẫn cho thấy cấy ốc tai điện tử giúp tăng khả năng tiếp thu ngôn ngữ, độ rõ lời nói, tương tác xã hội, nhận thức môi trường và phát triển hành vi thích ứng ở bệnh nhân khuyết tật [ 24 – 28 ]."
+  },
+  {
+   "id": "s39",
+   "en": "Palmieri and colleagues utilized the Deafness and Additional Disabilities Questionnaire (DADQ) in 50 children who were CI candidates with additional disabilities and demonstrated quality of life improvements in physical, neuropsychological, and social domains following CI [29].",
+   "vi": "Palmieri và cộng sự dùng Bộ câu hỏi Điếc và Khuyết tật kèm theo (DADQ) trên 50 trẻ đủ tiêu chuẩn cấy ốc tai điện tử có kèm khuyết tật khác và cho thấy chất lượng sống cải thiện ở các lĩnh vực thể chất, tâm thần kinh và xã hội sau cấy [ 29 ]."
+  },
+  {
+   "id": "s40",
+   "en": "Gerard and colleagues used the Acceptance, Perception, Comprehension, Expression, Intelligibility (APCEI) scale in 89 children with cochlear implants, and while an associated disability was linked with slower progress in APCEI scores after CI, children still derived substantial improvement [30].",
+   "vi": "Gerard và cộng sự dùng thang Chấp nhận, Tri giác, Hiểu, Diễn đạt, Độ rõ lời (APCEI) trên 89 trẻ đã cấy ốc tai điện tử; tuy khuyết tật kèm theo liên quan tới tiến bộ chậm hơn về điểm APCEI sau cấy, trẻ vẫn cải thiện đáng kể [ 30 ]."
+  },
+  {
+   "id": "s41",
+   "en": "In conclusion, while parents with children with additional disabilities should be counseled that development of oral communication skills may not occur, they can expect increased sound awareness, improved family activity, social and personal interactions, environmental connectivity, and improvement in quality of life [23].",
+   "vi": "Tóm lại, dù cha mẹ của trẻ có khuyết tật kèm theo cần được tư vấn rằng kỹ năng giao tiếp bằng lời có thể không phát triển, họ vẫn có thể kỳ vọng trẻ nhận biết âm thanh tốt hơn, sinh hoạt gia đình cải thiện, tương tác xã hội và cá nhân tốt hơn, kết nối với môi trường tốt hơn và chất lượng sống được cải thiện [ 23 ]."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "sensorineural-hearing-loss",
+   "term": "sensorineural hearing loss",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛnsəriˈnjʊərəl ˈhɪərɪŋ lɒs/",
+   "meaning_vi": "nghe kém tiếp nhận",
+   "category": "disease",
+   "level": 1,
+   "definition_vi": "Nghe kém do tổn thương ốc tai hoặc dây thần kinh thính giác.",
+   "abbreviation": "SNHL",
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "sensorineural hearing loss",
+     "vi_surface": "nghe kém tiếp nhận"
+    }
+   ]
+  },
+  {
+   "id": "cochlear-implant",
+   "term": "cochlear implant",
+   "pos": "noun phrase",
+   "ipa": "/ˈkoʊkliər ˈɪmplænt/",
+   "meaning_vi": "ốc tai điện tử",
+   "category": "instrument",
+   "level": 1,
+   "abbreviation": "CI",
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "cochlear implant",
+     "vi_surface": "ốc tai điện tử"
+    },
+    {
+     "sentence_id": "s10",
+     "surface": "cochlear implants",
+     "vi_surface": "ốc tai điện tử"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "cochlear implant",
+     "vi_surface": "ốc tai điện tử"
+    }
+   ]
+  },
+  {
+   "id": "meningitis",
+   "term": "meningitis",
+   "pos": "noun",
+   "ipa": "/ˌmɛnɪnˈdʒaɪtɪs/",
+   "meaning_vi": "viêm màng não",
+   "category": "disease",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "mening-",
+     "type": "root",
+     "meaning_vi": "màng não"
+    },
+    {
+     "part": "-itis",
+     "type": "suffix",
+     "meaning_vi": "viêm"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "meningitis",
+     "vi_surface": "viêm màng não"
+    },
+    {
+     "sentence_id": "s10",
+     "surface": "meningitis",
+     "vi_surface": "viêm màng não"
+    },
+    {
+     "sentence_id": "s11",
+     "surface": "meningitis",
+     "vi_surface": "viêm màng não"
+    }
+   ]
+  },
+  {
+   "id": "congenital",
+   "term": "congenital",
+   "pos": "adjective",
+   "ipa": "/kənˈdʒɛnɪtəl/",
+   "meaning_vi": "bẩm sinh",
+   "category": "academic",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "con-",
+     "type": "prefix",
+     "meaning_vi": "cùng"
+    },
+    {
+     "part": "genit-",
+     "type": "root",
+     "meaning_vi": "sinh ra"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "congenital",
+     "vi_surface": "bẩm sinh"
+    },
+    {
+     "sentence_id": "s25",
+     "surface": "congenital",
+     "vi_surface": "bẩm sinh"
+    },
+    {
+     "sentence_id": "s30",
+     "surface": "congenital",
+     "vi_surface": "bẩm sinh"
+    }
+   ]
+  },
+  {
+   "id": "electrode",
+   "term": "electrode",
+   "pos": "noun",
+   "ipa": "/ɪˈlɛktroʊd/",
+   "meaning_vi": "điện cực",
+   "category": "instrument",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s11",
+     "surface": "electrode",
+     "vi_surface": "điện cực"
+    }
+   ]
+  },
+  {
+   "id": "cochlea",
+   "term": "cochlea",
+   "pos": "noun",
+   "ipa": "/ˈkoʊkliə/",
+   "meaning_vi": "ốc tai",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần tai trong hình xoắn ốc, chứa cơ quan thính giác.",
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    },
+    {
+     "sentence_id": "s24",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "internal-auditory-canal",
+   "term": "internal auditory canal",
+   "pos": "noun phrase",
+   "ipa": "/ɪnˈtɜːrnəl ˈɔːdɪtɔːri kəˈnæl/",
+   "meaning_vi": "ống tai trong",
+   "category": "anatomy",
+   "level": 2,
+   "abbreviation": "IAC",
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "internal auditory canal",
+     "vi_surface": "ống tai trong"
+    }
+   ]
+  },
+  {
+   "id": "cochlear-aqueduct",
+   "term": "cochlear aqueduct",
+   "pos": "noun phrase",
+   "ipa": "/ˈkɒkliər ˈækwɪdʌkt/",
+   "meaning_vi": "cống ốc tai",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Ống nối khoang ngoại dịch ốc tai với khoang dưới nhện.",
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "cochlear aqueduct",
+     "vi_surface": "cống ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "malformation",
+   "term": "malformation",
+   "pos": "noun",
+   "ipa": "/ˌmælfɔːrˈmeɪʃən/",
+   "meaning_vi": "dị dạng",
+   "category": "disease",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "mal-",
+     "type": "prefix",
+     "meaning_vi": "xấu, sai"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "malformations",
+     "vi_surface": "dị dạng"
+    }
+   ]
+  },
+  {
+   "id": "vestibule",
+   "term": "vestibule",
+   "pos": "noun",
+   "ipa": "/ˈvɛstɪbjuːl/",
+   "meaning_vi": "tiền đình",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s24",
+     "surface": "vestibule",
+     "vi_surface": "tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "incomplete-partition",
+   "term": "incomplete partition",
+   "pos": "noun phrase",
+   "ipa": "/ˌɪnkəmˈpliːt pɑːrˈtɪʃən/",
+   "meaning_vi": "phân vách không hoàn toàn",
+   "category": "disease",
+   "level": 3,
+   "abbreviation": "IP",
+   "occurrences": [
+    {
+     "sentence_id": "s24",
+     "surface": "incomplete partition"
+    }
+   ]
+  },
+  {
+   "id": "syndromic",
+   "term": "syndromic",
+   "pos": "adjective",
+   "ipa": "/sɪnˈdroʊmɪk/",
+   "meaning_vi": "hội chứng",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Nghe kém kèm bất thường ở cơ quan khác.",
+   "occurrences": [
+    {
+     "sentence_id": "s26",
+     "surface": "syndromic",
+     "vi_surface": "hội chứng"
+    },
+    {
+     "sentence_id": "s29",
+     "surface": "Syndromic",
+     "vi_surface": "hội chứng"
+    }
+   ]
+  },
+  {
+   "id": "non-syndromic",
+   "term": "non-syndromic",
+   "pos": "adjective",
+   "ipa": "/ˌnɒnsɪnˈdroʊmɪk/",
+   "meaning_vi": "không hội chứng",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Nghe kém đơn độc, không kèm bất thường khác.",
+   "morphology": [
+    {
+     "part": "non-",
+     "type": "prefix",
+     "meaning_vi": "không"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s26",
+     "surface": "non-syndromic",
+     "vi_surface": "không hội chứng"
+    }
+   ]
+  },
+  {
+   "id": "autosomal-recessive",
+   "term": "autosomal recessive",
+   "pos": "adjective phrase",
+   "ipa": "/ˌɔːtəˈsoʊməl rɪˈsɛsɪv/",
+   "meaning_vi": "lặn nhiễm sắc thể thường",
+   "category": "academic",
+   "level": 2,
+   "definition_vi": "Kiểu di truyền cần hai alen bệnh mới biểu hiện.",
+   "morphology": [
+    {
+     "part": "auto-",
+     "type": "prefix",
+     "meaning_vi": "tự"
+    },
+    {
+     "part": "som-",
+     "type": "root",
+     "meaning_vi": "thể"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "autosomal recessive"
+    }
+   ]
+  },
+  {
+   "id": "deafness",
+   "term": "deafness",
+   "pos": "noun",
+   "ipa": "/ˈdɛfnəs/",
+   "meaning_vi": "điếc",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "deafness",
+     "vi_surface": "điếc"
+    },
+    {
+     "sentence_id": "s30",
+     "surface": "deafness",
+     "vi_surface": "điếc"
+    },
+    {
+     "sentence_id": "s39",
+     "surface": "Deafness",
+     "vi_surface": "Điếc"
+    }
+   ]
+  },
+  {
+   "id": "anomaly",
+   "term": "anomaly",
+   "pos": "noun",
+   "ipa": "/əˈnɑːməli/",
+   "meaning_vi": "dị tật",
+   "category": "disease",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s23",
+     "surface": "anomaly"
+    },
+    {
+     "sentence_id": "s30",
+     "surface": "anomalies",
+     "vi_surface": "dị tật"
+    }
+   ]
+  },
+  {
+   "id": "atresia",
+   "term": "atresia",
+   "pos": "noun",
+   "ipa": "/əˈtriːʒə/",
+   "meaning_vi": "teo tịt",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "a-",
+     "type": "prefix",
+     "meaning_vi": "không"
+    },
+    {
+     "part": "tres-",
+     "type": "root",
+     "meaning_vi": "lỗ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s30",
+     "surface": "atresia"
+    }
+   ]
+  }
+ ]
+}

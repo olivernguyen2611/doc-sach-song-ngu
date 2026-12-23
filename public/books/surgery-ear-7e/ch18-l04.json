@@ -1,0 +1,641 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch18",
+ "lesson_id": "ch18-l04",
+ "title_en": "Operative Technique: Active Transcutaneous Devices",
+ "title_vi": "Kỹ thuật mổ: các thiết bị qua da chủ động",
+ "specialty": "ent",
+ "source": {
+  "pages": "264-265"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "264"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s5"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s6",
+    "s7",
+    "s8"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s9",
+    "s10",
+    "s11",
+    "s12"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s18"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s19",
+    "s20"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "page_marker",
+   "page": "265"
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s30"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44",
+    "s45",
+    "s46",
+    "s47"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Operative Technique: Active Transcutaneous Devices",
+   "vi": "Kỹ thuật mổ: các thiết bị qua da chủ động"
+  },
+  {
+   "id": "s2",
+   "en": "Active transcutaneous implants, such as the Cochlear™ Osia, the Oticon Medical Sentio™ and the MED-EL BONEBRIDGE, have become increasingly popular over time.",
+   "vi": "Các thiết bị cấy qua da chủ động, như Osia của Cochlear™, Sentio™ của Oticon Medical và BONEBRIDGE của MED-EL, ngày càng phổ biến theo thời gian."
+  },
+  {
+   "id": "s3",
+   "en": "As noted below, performance with these devices appears to be relatively good, and the transcutaneous nature of the device mitigates some of the soft tissue risks associated with a percutaneous implant.",
+   "vi": "Như trình bày dưới đây, hiệu năng của những thiết bị này có vẻ khá tốt, và bản chất qua da giúp giảm một số nguy cơ về mô mềm vốn đi kèm thiết bị xuyên da."
+  },
+  {
+   "id": "s4",
+   "en": "However, to accommodate the larger size of the implant, a larger incision generally needs to be made.",
+   "vi": "Tuy nhiên, để đặt vừa thiết bị có kích thước lớn hơn, thường phải rạch một đường dài hơn."
+  },
+  {
+   "id": "s5",
+   "en": "Cochlear™ Osia®",
+   "vi": "Cochlear™ Osia®"
+  },
+  {
+   "id": "s6",
+   "en": "Prior to making an incision, it is recommended that a template be used to ensure that the device position is designed to accommodate the actuator of the implant as close as possible to the ear canal and in vertical alignment with the ear canal, if possible.",
+   "vi": "Trước khi rạch da, nên dùng khuôn mẫu để bảo đảm vị trí thiết bị cho phép đặt bộ truyền động của thiết bị càng gần ống tai càng tốt và, nếu được, thẳng hàng theo chiều dọc với ống tai."
+  },
+  {
+   "id": "s7",
+   "en": "A superior placement is also permitted.",
+   "vi": "Cũng có thể đặt ở vị trí cao hơn."
+  },
+  {
+   "id": "s8",
+   "en": "Care should be taken to ensure that the placement of the processor will not come into contact with the external ear.",
+   "vi": "Cần chú ý để bộ xử lý khi lắp vào không chạm vào tai ngoài."
+  },
+  {
+   "id": "s9",
+   "en": "Different incisions have been utilized for the Osia device.",
+   "vi": "Nhiều kiểu đường rạch đã được dùng cho thiết bị Osia."
+  },
+  {
+   "id": "s10",
+   "en": "The manufacturer recommends using a standard postauricular incision with superior or inferior extension vs. a “C-shape” incision posterior to the device placement.",
+   "vi": "Nhà sản xuất khuyến cáo dùng đường rạch sau tai kinh điển có mở rộng lên trên hoặc xuống dưới, hoặc đường rạch hình chữ C nằm sau vị trí đặt thiết bị."
+  },
+  {
+   "id": "s11",
+   "en": "Keeping 1.5 cm of distance between the incision and the edge of the implant is recommended, though some centers have advocated for an incision immediately over the mid portion of the Osia or over the site of the implant and screw [31].",
+   "vi": "Nên giữ khoảng cách 1,5 cm giữa đường rạch và mép thiết bị, tuy một số trung tâm chủ trương rạch ngay trên phần giữa của Osia hoặc trên vị trí đặt thiết bị và vít [ 31 ]."
+  },
+  {
+   "id": "s12",
+   "en": "A subperiosteal pocket is generally developed for the placement of the entire Osia device.",
+   "vi": "Thường tạo một túi dưới màng xương để đặt toàn bộ thiết bị Osia."
+  },
+  {
+   "id": "s13",
+   "en": "Inserting the implant onto which the Osia will be placed, which is the same style of implant used in Baha Connect surgery, proceeds as described above in terms of drilling and insertion.",
+   "vi": "Việc đặt thiết bị cấy làm nền cho Osia, vốn cùng kiểu với thiết bị dùng trong mổ Baha Connect, được tiến hành như mô tả ở trên về khoan và vặn thiết bị."
+  },
+  {
+   "id": "s14",
+   "en": "After the implant has been placed, care is taken to ensure that the surface of the surrounding bone will not interfere with the Osia.",
+   "vi": "Sau khi đặt xong thiết bị, cần kiểm tra để bề mặt xương xung quanh không cản trở Osia."
+  },
+  {
+   "id": "s15",
+   "en": "If concerns of this sort exist, a conventional Otologic drill can be used to lower the bone height.",
+   "vi": "Nếu có lo ngại như vậy, có thể dùng máy khoan tai kinh điển để hạ thấp bờ xương."
+  },
+  {
+   "id": "s16",
+   "en": "Thereafter, the Osia is placed into the tight pocket and secured into place on the implant.",
+   "vi": "Sau đó đặt Osia vào túi đã tạo và cố định vào thiết bị cấy."
+  },
+  {
+   "id": "s17",
+   "en": "The surgical site is then irrigated and closed in a multilayer fashion.",
+   "vi": "Cuối cùng tưới rửa vết mổ và đóng theo nhiều lớp."
+  },
+  {
+   "id": "s18",
+   "en": "MED-EL BONEBRIDGE",
+   "vi": "MED-EL BONEBRIDGE"
+  },
+  {
+   "id": "s19",
+   "en": "Similar to the Osia, prior to making an incision, it is recommended that a template be used to ensure that the device position is designed to accommodate the implant and avoid the external ear.",
+   "vi": "Tương tự Osia, trước khi rạch da nên dùng khuôn mẫu để bảo đảm vị trí thiết bị phù hợp và tránh tai ngoài."
+  },
+  {
+   "id": "s20",
+   "en": "Also similar to the Osia, different incisions and techniques have been described over time [32].",
+   "vi": "Cũng giống Osia, nhiều kiểu đường rạch và kỹ thuật khác nhau đã được mô tả theo thời gian [ 32 ]."
+  },
+  {
+   "id": "s21",
+   "en": "Following exposure of the bone into which the Bone Conduction-Floating Mass Transducer (BC-FMT) will be placed, a subperiosteal pocket is created to allow for placement of the remainder of the implant.",
+   "vi": "Sau khi bộc lộ vùng xương dự kiến đặt bộ chuyển đổi khối lượng nổi dẫn truyền xương (Bone Conduction-Floating Mass Transducer – BC-FMT), tạo một túi dưới màng xương để đặt phần còn lại của thiết bị."
+  },
+  {
+   "id": "s22",
+   "en": "A template for the BC-FMT is provided by the manufacturer to allow for a size match between the device and the countersink hole.",
+   "vi": "Nhà sản xuất cung cấp khuôn mẫu cho BC-FMT để kích thước thiết bị khớp với hố loe."
+  },
+  {
+   "id": "s23",
+   "en": "The latter can be created with a conventional otologic drill and irrigation.",
+   "vi": "Có thể tạo hố này bằng máy khoan tai kinh điển kèm tưới rửa."
+  },
+  {
+   "id": "s24",
+   "en": "Both dura and venous sinus compression may be necessary for placement of the device, depending on the location of the hole.",
+   "vi": "Tùy vị trí của hố, có thể phải ép màng cứng và xoang tĩnh mạch để đặt được thiết bị."
+  },
+  {
+   "id": "s25",
+   "en": "It is important that the countersink hole has edges that are perpendicular to the floor of the hole so that the BC-FMT will fit.",
+   "vi": "Điều quan trọng là bờ hố loe phải vuông góc với đáy hố thì BC-FMT mới vừa."
+  },
+  {
+   "id": "s26",
+   "en": "In cases where the BC-FMT cannot be fully seated into the depth of the hole, 1 mm “lifts” are provided to allow the device to function without being completely recessed.",
+   "vi": "Trong trường hợp BC-FMT không lọt hết vào độ sâu của hố, nhà sản xuất có cung cấp các miếng \"kê\" dày 1 mm để thiết bị vẫn hoạt động được dù không chìm hoàn toàn."
+  },
+  {
+   "id": "s27",
+   "en": "Specifically, the lifts can be placed under the screw ports on the side of the implant to “lift” the implant off the bone slightly.",
+   "vi": "Cụ thể, các miếng kê được đặt dưới các lỗ bắt vít ở cạnh thiết bị để nâng thiết bị lên khỏi xương một chút."
+  },
+  {
+   "id": "s28",
+   "en": "The BC-FMT is secured with self-tapping screws, which are provided by the manufacturer.",
+   "vi": "BC-FMT được cố định bằng vít tự ta-rô do nhà sản xuất cung cấp."
+  },
+  {
+   "id": "s29",
+   "en": "Once the device has been secured in place, the surgical site is irrigated and closed in multiple layers.",
+   "vi": "Sau khi thiết bị đã được cố định, tưới rửa vết mổ và đóng theo nhiều lớp."
+  },
+  {
+   "id": "s30",
+   "en": "Oticon Medical Sentio™",
+   "vi": "Oticon Medical Sentio™"
+  },
+  {
+   "id": "s31",
+   "en": "As a newer device, less literature exists for the Sentio™ regarding variations on the manufacturer’s surgical technique.",
+   "vi": "Là thiết bị mới hơn, Sentio™ còn ít tài liệu về các biến thể so với kỹ thuật mổ của nhà sản xuất."
+  },
+  {
+   "id": "s32",
+   "en": "Similar to the BONEBRIDGE and Osia, however, template use for surgical planning is important to ensure that the device avoids the auricle.",
+   "vi": "Tuy nhiên, tương tự BONEBRIDGE và Osia, việc dùng khuôn mẫu để lập kế hoạch mổ là quan trọng nhằm bảo đảm thiết bị tránh được vành tai."
+  },
+  {
+   "id": "s33",
+   "en": "Distinct from the other devices, the Sentio™ is secured in place using a fixation band, which is packaged with the implant.",
+   "vi": "Khác với các thiết bị kia, Sentio™ được cố định bằng một dải cố định đóng gói kèm thiết bị cấy."
+  },
+  {
+   "id": "s34",
+   "en": "Once the appropriate location for the implant has been determined, the procedure begins with an incision that is large enough to accommodate the implant as well as the fixation band.",
+   "vi": "Sau khi đã xác định được vị trí phù hợp, phẫu thuật bắt đầu bằng một đường rạch đủ rộng để đặt vừa cả thiết bị lẫn dải cố định."
+  },
+  {
+   "id": "s35",
+   "en": "It is important to consider that the latter is wider than the actual footprint of the implant.",
+   "vi": "Cần lưu ý rằng dải cố định rộng hơn diện tích thực của thiết bị."
+  },
+  {
+   "id": "s36",
+   "en": "Once the incision is made, it is carried down to bone.",
+   "vi": "Sau khi rạch, đưa đường rạch xuống tới xương."
+  },
+  {
+   "id": "s37",
+   "en": "Next, a subperiosteal pocket is dissected to house the receiver coil of the implant.",
+   "vi": "Tiếp đó bóc một túi dưới màng xương để chứa cuộn thu của thiết bị."
+  },
+  {
+   "id": "s38",
+   "en": "The site of the transducer is planned using a template, and additionally, dissection is used to free the periosteum from around the planned site of the transducer in order to create room for the fixation band.",
+   "vi": "Vị trí đặt bộ chuyển đổi được lập kế hoạch bằng khuôn mẫu; ngoài ra còn bóc tách để giải phóng màng xương quanh vị trí dự kiến đặt bộ chuyển đổi nhằm tạo chỗ cho dải cố định."
+  },
+  {
+   "id": "s39",
+   "en": "A drill is then used to create a recess in the planned location of the transducer.",
+   "vi": "Sau đó dùng máy khoan tạo một hố lõm tại vị trí dự kiến của bộ chuyển đổi."
+  },
+  {
+   "id": "s40",
+   "en": "It is important that the recess not exceed 3 mm in depth because a deeper recess may prevent device fixation.",
+   "vi": "Hố lõm không được sâu quá 3 mm, vì sâu hơn có thể khiến không cố định được thiết bị."
+  },
+  {
+   "id": "s41",
+   "en": "A gentle slope can be drilled in the planned location of the implant neck.",
+   "vi": "Có thể khoan một mặt dốc thoải tại vị trí dự kiến của cổ thiết bị."
+  },
+  {
+   "id": "s42",
+   "en": "Once the transducer site is prepared, the surgical site, including the subperiosteal pocket, should be irrigated.",
+   "vi": "Sau khi chuẩn bị xong vị trí bộ chuyển đổi, cần tưới rửa vết mổ, kể cả túi dưới màng xương."
+  },
+  {
+   "id": "s43",
+   "en": "The device is then placed into the recess (transducer) and pocket (receiver coil).",
+   "vi": "Sau đó đặt thiết bị vào hố lõm (bộ chuyển đổi) và túi (cuộn thu)."
+  },
+  {
+   "id": "s44",
+   "en": "The implant can be bent up to 30 degrees to accommodate the curvature of the skull.",
+   "vi": "Thiết bị có thể bẻ cong tới 30 độ để phù hợp với độ cong của xương sọ."
+  },
+  {
+   "id": "s45",
+   "en": "Horizontal bending of up to 30 degrees is also permitted twice.",
+   "vi": "Cũng cho phép bẻ ngang tới 30 độ, tối đa hai lần."
+  },
+  {
+   "id": "s46",
+   "en": "The fixation band is then placed over the center of the transducer and secured into place with 2.7mm screws.",
+   "vi": "Dải cố định sau đó được đặt lên trên tâm bộ chuyển đổi và cố định bằng vít 2,7 mm."
+  },
+  {
+   "id": "s47",
+   "en": "The surgical site is then irrigated and closed in multiple layers.",
+   "vi": "Cuối cùng tưới rửa vết mổ và đóng theo nhiều lớp."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "transcutaneous",
+   "term": "transcutaneous",
+   "pos": "adjective",
+   "ipa": "/ˌtrænskjuːˈteɪniəs/",
+   "meaning_vi": "qua da",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Truyền tín hiệu qua da nguyên vẹn, không có trụ.",
+   "morphology": [
+    {
+     "part": "trans-",
+     "type": "prefix",
+     "meaning_vi": "qua"
+    },
+    {
+     "part": "cutane-",
+     "type": "root",
+     "meaning_vi": "da"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "Transcutaneous",
+     "vi_surface": "qua da"
+    },
+    {
+     "sentence_id": "s2",
+     "surface": "transcutaneous",
+     "vi_surface": "qua da"
+    },
+    {
+     "sentence_id": "s3",
+     "surface": "transcutaneous",
+     "vi_surface": "qua da"
+    }
+   ]
+  },
+  {
+   "id": "percutaneous",
+   "term": "percutaneous",
+   "pos": "adjective",
+   "ipa": "/ˌpɜːrkjuːˈteɪniəs/",
+   "meaning_vi": "xuyên da",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Có trụ nối xuyên qua da.",
+   "morphology": [
+    {
+     "part": "per-",
+     "type": "prefix",
+     "meaning_vi": "xuyên"
+    },
+    {
+     "part": "cutane-",
+     "type": "root",
+     "meaning_vi": "da"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "percutaneous",
+     "vi_surface": "xuyên da"
+    }
+   ]
+  },
+  {
+   "id": "actuator",
+   "term": "actuator",
+   "pos": "noun",
+   "ipa": "/ˈæktʃueɪtər/",
+   "meaning_vi": "bộ truyền động",
+   "category": "instrument",
+   "level": 3,
+   "definition_vi": "Phần tạo chuyển động của thiết bị.",
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "actuator",
+     "vi_surface": "bộ truyền động"
+    }
+   ]
+  },
+  {
+   "id": "postauricular-incision",
+   "term": "postauricular incision",
+   "pos": "noun phrase",
+   "ipa": "/ˌpoʊstɔːˈrɪkjələr ɪnˈsɪʒən/",
+   "meaning_vi": "đường rạch sau tai",
+   "category": "procedure",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "post-",
+     "type": "prefix",
+     "meaning_vi": "sau"
+    },
+    {
+     "part": "auricul-",
+     "type": "root",
+     "meaning_vi": "vành tai"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s10",
+     "surface": "postauricular incision",
+     "vi_surface": "đường rạch sau tai"
+    }
+   ]
+  },
+  {
+   "id": "subperiosteal-pocket",
+   "term": "subperiosteal pocket",
+   "pos": "noun phrase",
+   "ipa": "/ˌsʌbpɛriˈɒstiəl ˈpɒkɪt/",
+   "meaning_vi": "túi dưới màng xương",
+   "category": "procedure",
+   "level": 3,
+   "definition_vi": "Túi bóc dưới màng xương để giữ bộ thu – kích thích.",
+   "morphology": [
+    {
+     "part": "sub-",
+     "type": "prefix",
+     "meaning_vi": "dưới"
+    },
+    {
+     "part": "peri-",
+     "type": "prefix",
+     "meaning_vi": "quanh"
+    },
+    {
+     "part": "oste-",
+     "type": "root",
+     "meaning_vi": "xương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "subperiosteal pocket",
+     "vi_surface": "túi dưới màng xương"
+    },
+    {
+     "sentence_id": "s21",
+     "surface": "subperiosteal pocket",
+     "vi_surface": "túi dưới màng xương"
+    },
+    {
+     "sentence_id": "s37",
+     "surface": "subperiosteal pocket",
+     "vi_surface": "túi dưới màng xương"
+    }
+   ]
+  },
+  {
+   "id": "transducer",
+   "term": "transducer",
+   "pos": "noun",
+   "ipa": "/trænzˈdjuːsər/",
+   "meaning_vi": "bộ chuyển đổi",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Bộ phận đổi tín hiệu điện thành rung cơ học.",
+   "morphology": [
+    {
+     "part": "trans-",
+     "type": "prefix",
+     "meaning_vi": "qua"
+    },
+    {
+     "part": "duc-",
+     "type": "root",
+     "meaning_vi": "dẫn"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s21",
+     "surface": "Transducer",
+     "vi_surface": "bộ chuyển đổi"
+    },
+    {
+     "sentence_id": "s38",
+     "surface": "transducer",
+     "vi_surface": "bộ chuyển đổi"
+    },
+    {
+     "sentence_id": "s39",
+     "surface": "transducer",
+     "vi_surface": "bộ chuyển đổi"
+    }
+   ]
+  },
+  {
+   "id": "compression",
+   "term": "compression",
+   "pos": "noun",
+   "ipa": "/kəmˈprɛʃən/",
+   "meaning_vi": "nén",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Khuếch đại âm nhỏ nhiều hơn âm lớn để vừa dải nghe còn lại.",
+   "occurrences": [
+    {
+     "sentence_id": "s24",
+     "surface": "compression"
+    }
+   ]
+  },
+  {
+   "id": "auricle",
+   "term": "auricle",
+   "pos": "noun",
+   "ipa": "/ˈɔːrɪkəl/",
+   "meaning_vi": "vành tai",
+   "category": "anatomy",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "auri-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-cle",
+     "type": "suffix",
+     "meaning_vi": "nhỏ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s32",
+     "surface": "auricle",
+     "vi_surface": "vành tai"
+    }
+   ]
+  },
+  {
+   "id": "receiver",
+   "term": "receiver",
+   "pos": "noun",
+   "ipa": "/rɪˈsiːvər/",
+   "meaning_vi": "loa",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Bộ phận phát âm đã khuếch đại vào tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s37",
+     "surface": "receiver"
+    },
+    {
+     "sentence_id": "s43",
+     "surface": "receiver"
+    }
+   ]
+  }
+ ]
+}

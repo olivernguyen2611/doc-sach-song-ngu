@@ -1,0 +1,2685 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch20",
+ "lesson_id": "ch20-l07",
+ "title_en": "Chronic Ear Disease",
+ "title_vi": "Bệnh tai mạn tính",
+ "specialty": "ent",
+ "source": {
+  "pages": "302-303"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "302"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "figure",
+   "image": "images/ch20-l07-fig1.webp",
+   "alt_vi": "Hình 20.12 MRI ở một bệnh nhân nghe kém tiếp nhận hai bên mức sâu sau viêm màng não cho thấy ( a ) tai trong bên trái bắ",
+   "caption_sentence_ids": [
+    "s11",
+    "s12"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "page_marker",
+   "page": "303"
+  },
+  {
+   "id": "b6",
+   "type": "figure",
+   "image": "images/ch20-l07-fig2.webp",
+   "alt_vi": "Hình 20.13 Một bệnh nhân điếc một bên do viêm tai giữa tái diễn bên trái. ( a ) CT cửa sổ xương của xương thái dương trá",
+   "caption_sentence_ids": [
+    "s13",
+    "s14",
+    "s15"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s16"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s17",
+    "s18",
+    "s19"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s30"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s31",
+    "s32"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s33"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "references",
+   "items": [
+    {
+     "sentence_ids": [
+      "s34"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s35"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s36"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s37"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s38"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s39"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s40"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s41"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s42"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s43"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s44"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s45"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s46"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s47"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s48"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s49"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s50"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s51"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s52"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s53"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s54"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s55"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s56"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s57"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s58"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s59"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s60"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s61"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s62"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s63"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s64"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s65"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s66"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s67"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s68"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s69"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s70"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s71"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s72"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s73"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s74"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s75"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s76"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s77"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s78"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s79"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s80"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s81"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s82"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s83"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s84"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s85"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s86"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s87"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s88"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s89"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s90"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s91"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s92"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s93"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s94"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s95"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s96"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s97"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s98"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s99"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s100"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s101"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s102"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s103"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s104"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s105"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s106"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s107"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s108"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s109"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s110"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s111"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s112"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s113"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s114"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s115"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s116"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s117"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s118"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s119"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s120"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s121"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s122"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s123"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s124"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s125"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s126"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s127"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s128"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s129"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s130"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s131"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s132"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s133"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s134"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s135"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s136"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s137"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s138"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s139"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s140"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s141"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s142"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s143"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s144"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s145"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s146"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s147"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s148"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s149"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s150"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s151"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s152"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s153"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s154"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s155"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s156"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s157"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s158"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s159"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s160"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s161"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s162"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s163"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s164"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s165"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s166"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s167"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s168"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s169"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s170"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s171"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s172"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s173"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s174"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s175"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s176"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s177"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s178"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s179"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s180"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s181"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s182"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s183"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s184"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s185"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s186"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s187"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s188"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s189"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s190"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s191"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s192"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s193"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s194"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s195"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s196"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s197"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s198"
+     ]
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Chronic Ear Disease",
+   "vi": "Bệnh tai mạn tính"
+  },
+  {
+   "id": "s2",
+   "en": "CI is an excellent, albeit usually more difficult, management strategy for patients with sensorineural hearing loss and chronic ear disease [166].",
+   "vi": "Cấy ốc tai điện tử là một chiến lược xử trí rất tốt, tuy thường khó khăn hơn, cho bệnh nhân nghe kém tiếp nhận kèm bệnh tai mạn tính [ 166 ]."
+  },
+  {
+   "id": "s3",
+   "en": "For patients with stable disease and favorable facial recess approach, standard placement may be performed.",
+   "vi": "Với bệnh nhân bệnh ổn định và đường vào ngách mặt thuận lợi, có thể đặt thiết bị theo cách chuẩn."
+  },
+  {
+   "id": "s4",
+   "en": "The strategy of subtotal petrosectomy with blind sac closure of the external auditory canal (EAC) with or without abdominal fat graft and eustachian tube obliteration may be useful for patients with difficult anatomy, chronic inflammation, cerebrospinal fluid leak, or recurrent meningitis [167].",
+   "vi": "Chiến lược cắt xương đá bán phần kèm đóng kín ống tai ngoài kiểu túi cùng, có hoặc không ghép mỡ bụng và bít vòi nhĩ, có thể hữu ích cho bệnh nhân có giải phẫu khó, viêm mạn tính, rò dịch não tủy hoặc viêm màng não tái diễn [ 167 ]."
+  },
+  {
+   "id": "s5",
+   "en": "CI surgery in a prior canal wall down (CWD) cavity may be performed via EAC overclosure or while maintaining an open mastoid cavity [168].",
+   "vi": "Phẫu thuật cấy ốc tai điện tử trên hốc mổ chũm hạ thành ống tai có sẵn có thể thực hiện bằng cách đóng kín ống tai ngoài hoặc vẫn giữ hốc chũm hở [ 168 ]."
+  },
+  {
+   "id": "s6",
+   "en": "While maintenance of the open CWD cavity for patients undergoing CI may be necessary for patients with unusually large prior meatoplasties, EAC overclosure is associated with significantly fewer global complications [169].",
+   "vi": "Tuy việc giữ hốc mổ hạ thành hở có thể cần thiết với bệnh nhân từng được mở rộng cửa tai quá lớn, việc đóng kín ống tai ngoài lại đi kèm tỷ lệ biến chứng chung thấp hơn đáng kể [ 169 ]."
+  },
+  {
+   "id": "s7",
+   "en": "These patients undergoing subtotal petrosectomy and EAC closure in a CWD cavity may undergo concomitant or staged CI placement [170].",
+   "vi": "Những bệnh nhân được cắt xương đá bán phần kèm đóng kín ống tai ngoài trên hốc mổ hạ thành có thể được cấy ốc tai điện tử cùng lúc hoặc chia thì [ 170 ]."
+  },
+  {
+   "id": "s8",
+   "en": "With either strategy, patients should be monitored for breakdown of the blind sac closure and recidivistic cholesteatoma.",
+   "vi": "Với cả hai chiến lược, cần theo dõi bệnh nhân để phát hiện bục chỗ đóng kín túi cùng và cholesteatoma tái phát."
+  },
+  {
+   "id": "s9",
+   "en": "Inherently, a staged procedure for CI placement in these patients allows a functional second-look procedure as well.",
+   "vi": "Về bản chất, việc chia thì khi cấy ốc tai điện tử ở những bệnh nhân này cũng cho phép thực hiện một cuộc mổ kiểm tra lần hai có ý nghĩa."
+  },
+  {
+   "id": "s10",
+   "en": "Either way, these patients often require long-term surveillance, which is now possible with the latest generation of MRI-conditional implants in the form of non– echo-planar diffusion-weighted sequences on MRI though magnet artifact is a concern as well.",
+   "vi": "Dù theo cách nào, những bệnh nhân này thường cần theo dõi lâu dài, điều nay đã khả thi với thế hệ thiết bị tương thích MRI mới nhất dưới dạng chuỗi xung khuếch tán không phẳng (non–echo-planar), tuy nhiễu ảnh do nam châm vẫn là một vấn đề."
+  },
+  {
+   "id": "s11",
+   "en": "<b>Fig. 20.12</b> MRI for a patient with profound bilateral SNHL after meningitis demonstrates (<b>a</b>) enhancement of the left inner ear on postcontrast T1-weighted sequences including the basal turn of the cochlea (white arrow), semicircular canals, and vestibule as well as (<b>b</b>) decreased fluid signal within the left labyrinthine on T2-weighted sequences. CT scan performed the same day demonstrated no abnormalities aside from scatter right-sided opacification of the mastoid.",
+   "vi": "<b>Hình 20.12</b> MRI ở một bệnh nhân nghe kém tiếp nhận hai bên mức sâu sau viêm màng não cho thấy ( <b>a</b> ) tai trong bên trái bắt thuốc trên chuỗi xung T1 sau tiêm, gồm vòng đáy ốc tai (mũi tên trắng), các ống bán khuyên và tiền đình, cũng như ( <b>b</b> ) giảm tín hiệu dịch trong mê nhĩ trái trên chuỗi xung T2 Chụp CT cùng ngày không thấy bất thường nào ngoài hình mờ rải rác xương chũm bên phải."
+  },
+  {
+   "id": "s12",
+   "en": "This patient ultimately underwent bilateral simultaneous CI placement, with intraoperative findings notable for fibrosis of the membranous labyrinth",
+   "vi": "Bệnh nhân này cuối cùng được cấy ốc tai điện tử hai bên đồng thời, với phát hiện trong mổ đáng chú ý là xơ hóa mê nhĩ màng"
+  },
+  {
+   "id": "s13",
+   "en": "<b>Fig. 20.13</b> A patient presented with single-sided deafness from recurrent left otitis media.",
+   "vi": "<b>Hình 20.13</b> Một bệnh nhân điếc một bên do viêm tai giữa tái diễn bên trái."
+  },
+  {
+   "id": "s14",
+   "en": "(<b>a</b>) bone-window CT scan of the left temporal bone demonstrates labyrinthine ossification of the left cochlea, semicircular canals, and vestibule.",
+   "vi": "( <b>a</b> ) CT cửa sổ xương của xương thái dương trái cho thấy cốt hóa mê nhĩ ở ốc tai trái, các ống bán khuyên và tiền đình."
+  },
+  {
+   "id": "s15",
+   "en": "(<b>b</b>) The MRI of the temporal bones with a thin-cut T2-weighted protocol demonstrates normal fluid signal on the right and absent fluid signal in the left labyrinth",
+   "vi": "( <b>b</b> ) MRI xương thái dương với chuỗi xung T2 lát mỏng cho thấy tín hiệu dịch bình thường bên phải và mất tín hiệu dịch ở mê nhĩ trái"
+  },
+  {
+   "id": "s16",
+   "en": "Revision Surgery",
+   "vi": "Mổ lại"
+  },
+  {
+   "id": "s17",
+   "en": "Like most implantable devices, CIs come with a low but inherent rate of revision surgery.",
+   "vi": "Như phần lớn thiết bị cấy ghép, ốc tai điện tử có một tỷ lệ mổ lại thấp nhưng tất yếu."
+  },
+  {
+   "id": "s18",
+   "en": "Reasons for replacement include hard device failure, soft or inconclusive failure, upgrade of a legacy device, as well as medical/surgical issues such as infection or extrusion [105].",
+   "vi": "Lý do phải thay gồm hỏng cứng, hỏng mềm hoặc hỏng chưa rõ, nâng cấp thiết bị đời cũ, cũng như các vấn đề nội – ngoại khoa như nhiễm khuẩn hoặc thiết bị trồi ra [ 105 ]."
+  },
+  {
+   "id": "s19",
+   "en": "Fortunately, revision surgery will often yield restoration of original speech recognition outcomes [104, 171].",
+   "vi": "May mắn là mổ lại thường khôi phục được kết quả nhận biết lời nói ban đầu [ 104 , 171 ]."
+  },
+  {
+   "id": "s20",
+   "en": "Put simply, revision CI surgery is defined by removal of the original device, placement of the new device, and correct positioning of the electrode array within the cochlea.",
+   "vi": "Nói đơn giản, mổ lại cấy ốc tai điện tử gồm tháo bỏ thiết bị cũ, đặt thiết bị mới và đưa dải điện cực vào đúng vị trí trong ốc tai."
+  },
+  {
+   "id": "s21",
+   "en": "In practice, the CI surgeon must avoid certain pitfalls to ensure completion of these tasks.",
+   "vi": "Trên thực tế, phẫu thuật viên phải tránh một số sai lầm để hoàn tất những việc này."
+  },
+  {
+   "id": "s22",
+   "en": "Removal of the original device should be performed in such a manner to avoid prematurely withdrawing the electrode array from the inner ear.",
+   "vi": "Việc tháo thiết bị cũ phải được thực hiện sao cho không rút dải điện cực ra khỏi tai trong quá sớm."
+  },
+  {
+   "id": "s23",
+   "en": "Thus, we recommend severing the electrode just lateral to the facial recess prior to removing the RS.",
+   "vi": "Vì vậy, chúng tôi khuyến cáo cắt đứt dải điện cực ngay phía ngoài ngách mặt trước khi tháo bộ thu – kích thích."
+  },
+  {
+   "id": "s24",
+   "en": "This maneuver allows 1) the device to be delivered to pathology and the manufacturer in just two pieces and 2) keeps the fibrous tract surrounding the electrode patent until the moment the surgeon is ready to reinsert the new device.",
+   "vi": "Thao tác này cho phép (1) gửi thiết bị tới khoa giải phẫu bệnh và nhà sản xuất chỉ dưới dạng hai mảnh và (2) giữ cho đường hầm xơ bao quanh dải điện cực còn thông cho tới đúng lúc phẫu thuật viên sẵn sàng đặt thiết bị mới vào."
+  },
+  {
+   "id": "s25",
+   "en": "The soft tissue of the facial recess is dissected free to allow clear visualization of the electrode entering the RW/cochleostomy.",
+   "vi": "Mô mềm ở ngách mặt được bóc tách giải phóng để nhìn rõ chỗ điện cực đi vào cửa sổ tròn/lỗ mở ốc tai."
+  },
+  {
+   "id": "s26",
+   "en": "Occasionally, drilling of the cortical mastoid, ear canal, or facial recess is needed to improve visualization.",
+   "vi": "Đôi khi cần khoan thêm vỏ xương chũm, ống tai hoặc ngách mặt để nhìn rõ hơn."
+  },
+  {
+   "id": "s27",
+   "en": "The RS pocket is irrigated, and the new device is placed.",
+   "vi": "Túi đặt bộ thu – kích thích được tưới rửa rồi đặt thiết bị mới vào."
+  },
+  {
+   "id": "s28",
+   "en": "Removal of the cut electrode array is performed immediately prior to insertion of the new electrode to avoid collapse of the fibrous sheath surrounding the device; loss of visualization of this tract may make reinsertion difficult.",
+   "vi": "Việc rút bỏ đoạn dải điện cực đã cắt chỉ được thực hiện ngay trước khi đưa điện cực mới vào, để tránh bao xơ quanh thiết bị bị xẹp; nếu mất đường hầm này thì việc đưa điện cực vào lại sẽ khó khăn."
+  },
+  {
+   "id": "s29",
+   "en": "Closure and intraoperative testing proceed as in a primary CI surgery.",
+   "vi": "Việc đóng vết mổ và thăm dò trong mổ được tiến hành như trong một cuộc mổ cấy ốc tai điện tử lần đầu."
+  },
+  {
+   "id": "s30",
+   "en": "Conclusion",
+   "vi": "Kết luận"
+  },
+  {
+   "id": "s31",
+   "en": "Cochlear implantation has become an integral part of otologic surgery.",
+   "vi": "Cấy ốc tai điện tử đã trở thành một phần không thể thiếu của phẫu thuật tai."
+  },
+  {
+   "id": "s32",
+   "en": "Though the majority of these surgeries are straightforward, the potential for—and implications of— complexity necessitate a robust knowledge of ear anatomy and physiology.",
+   "vi": "Tuy phần lớn các cuộc mổ này là đơn giản, khả năng gặp tình huống phức tạp và hệ quả của nó đòi hỏi kiến thức vững chắc về giải phẫu và sinh lý tai."
+  },
+  {
+   "id": "s33",
+   "en": "References",
+   "vi": "Tài liệu tham khảo"
+  },
+  {
+   "id": "s34",
+   "en": "Wilson BS, Dorman MF, Woldorff MG, Tucci DL. Cochlear implants: matching the prosthesis to the brain and facilitating desired plastic changes in brain function. Prog Brain Res. 2011;194:117–29. https://doi.org/10.1016/ B978-0- 444-53815-4.00012-1.",
+   "vi": "Wilson BS, Dorman MF, Woldorff MG, Tucci DL. Cochlear implants: matching the prosthesis to the brain and facilitating desired plastic changes in brain function. Prog Brain Res. 2011;194:117–29. https://doi.org/10.1016/ B978-0- 444-53815-4.00012-1.",
+   "no_translate": true
+  },
+  {
+   "id": "s35",
+   "en": "Carlson ML. Cochlear implantation in adults. N Engl J Med. 2020;382:1531–42. https://doi.org/10.1056/NEJMra1904407.",
+   "vi": "Carlson ML. Cochlear implantation in adults. N Engl J Med. 2020;382:1531–42. https://doi.org/10.1056/NEJMra1904407.",
+   "no_translate": true
+  },
+  {
+   "id": "s36",
+   "en": "Hainarosie M, Zainea V, Hainarosie R. The evolution of cochlear implant technology and its clinical relevance. J Med Life. 2014;7:1–4.",
+   "vi": "Hainarosie M, Zainea V, Hainarosie R. The evolution of cochlear implant technology and its clinical relevance. J Med Life. 2014;7:1–4.",
+   "no_translate": true
+  },
+  {
+   "id": "s37",
+   "en": "Mudry A, Mills M. The early history of the Cochlear implant: a retrospective. JAMA Otolaryngol. 2013;139:446–53. https://doi. org/10.1001/jamaoto.2013.293.",
+   "vi": "Mudry A, Mills M. The early history of the Cochlear implant: a retrospective. JAMA Otolaryngol. 2013;139:446–53. https://doi. org/10.1001/jamaoto.2013.293.",
+   "no_translate": true
+  },
+  {
+   "id": "s38",
+   "en": "Eisenberg LS. The contributions of William F. House to the field of implantable auditory devices. Hear Res. 2015;322:52–6. https://doi.org/10.1016/j.heares.2014.08.003.",
+   "vi": "Eisenberg LS. The contributions of William F. House to the field of implantable auditory devices. Hear Res. 2015;322:52–6. https://doi.org/10.1016/j.heares.2014.08.003.",
+   "no_translate": true
+  },
+  {
+   "id": "s39",
+   "en": "Völter C, Götze L, Haubitz I, et al. Benefits of cochlear implantation in middle-aged and older adults. Clin Interv Aging. 2020;15:1555–68. https://doi.org/10.2147/CIA.S255363.",
+   "vi": "Völter C, Götze L, Haubitz I, et al. Benefits of cochlear implantation in middle-aged and older adults. Clin Interv Aging. 2020;15:1555–68. https://doi.org/10.2147/CIA.S255363.",
+   "no_translate": true
+  },
+  {
+   "id": "s40",
+   "en": "Andries E, Gilles A, Topsakal V, et al. Systematic review of quality of life assessments after cochlear implantation in older adults. Audiol Neurootol. 2021;26:61–75. https://doi. org/10.1159/000508433.",
+   "vi": "Andries E, Gilles A, Topsakal V, et al. Systematic review of quality of life assessments after cochlear implantation in older adults. Audiol Neurootol. 2021;26:61–75. https://doi. org/10.1159/000508433.",
+   "no_translate": true
+  },
+  {
+   "id": "s41",
+   "en": "Mertens G, Andries E, Claes AJ, et al. Cognitive improvement after cochlear implantation in older adults with severe or profound hearing impairment: a prospective, longitudinal, controlled, multicenter study. Ear Hear. 2021;42:606–14. https://doi.org/10.1097/ AUD.0000000000000962.",
+   "vi": "Mertens G, Andries E, Claes AJ, et al. Cognitive improvement after cochlear implantation in older adults with severe or profound hearing impairment: a prospective, longitudinal, controlled, multicenter study. Ear Hear. 2021;42:606–14. https://doi.org/10.1097/ AUD.0000000000000962.",
+   "no_translate": true
+  },
+  {
+   "id": "s42",
+   "en": "Nassiri AM, Sorkin DL, Carlson ML. Current estimates of cochlear implant utilization in the United States. Otol Neurotol. 2022;43:e558. https://doi.org/10.1097/MAO.0000000000003513.",
+   "vi": "Nassiri AM, Sorkin DL, Carlson ML. Current estimates of cochlear implant utilization in the United States. Otol Neurotol. 2022;43:e558. https://doi.org/10.1097/MAO.0000000000003513.",
+   "no_translate": true
+  },
+  {
+   "id": "s43",
+   "en": "Arnoldner C, Lin VYW. Expanded selection criteria in adult cochlear implantation. Cochlear Implants Int. 2013;14(Suppl 4):S10–3. https://doi.org/10.1179/1467010013Z.000000000123.",
+   "vi": "Arnoldner C, Lin VYW. Expanded selection criteria in adult cochlear implantation. Cochlear Implants Int. 2013;14(Suppl 4):S10–3. https://doi.org/10.1179/1467010013Z.000000000123.",
+   "no_translate": true
+  },
+  {
+   "id": "s44",
+   "en": "Varadarajan VV, Sydlowski SA, Li MM, et al. Evolving criteria for adult and pediatric cochlear implantation. Ear Nose Throat J. 2021;100:31–7. https://doi.org/10.1177/0145561320947258.",
+   "vi": "Varadarajan VV, Sydlowski SA, Li MM, et al. Evolving criteria for adult and pediatric cochlear implantation. Ear Nose Throat J. 2021;100:31–7. https://doi.org/10.1177/0145561320947258.",
+   "no_translate": true
+  },
+  {
+   "id": "s45",
+   "en": "Buchman CA, Gifford RH, Haynes DS, et al. Unilateral cochlear implants for severe, profound, or moderate sloping to profound bilateral sensorineural hearing loss: a systematic review and consensus statements. JAMA Otolaryngol Head Neck Surg. 2020;146:942–53. https://doi.org/10.1001/jamaoto.2020.0998.",
+   "vi": "Buchman CA, Gifford RH, Haynes DS, et al. Unilateral cochlear implants for severe, profound, or moderate sloping to profound bilateral sensorineural hearing loss: a systematic review and consensus statements. JAMA Otolaryngol Head Neck Surg. 2020;146:942–53. https://doi.org/10.1001/jamaoto.2020.0998.",
+   "no_translate": true
+  },
+  {
+   "id": "s46",
+   "en": "Roland JT, Gantz BJ, Waltzman SB, et al. United States multicenter clinical trial of the cochlear nucleus hybrid implant system. Laryngoscope. 2016;126:175–81. https://doi.org/10.1002/ lary.25451.",
+   "vi": "Roland JT, Gantz BJ, Waltzman SB, et al. United States multicenter clinical trial of the cochlear nucleus hybrid implant system. Laryngoscope. 2016;126:175–81. https://doi.org/10.1002/ lary.25451.",
+   "no_translate": true
+  },
+  {
+   "id": "s47",
+   "en": "Friedmann DR, Ahmed OH, McMenomey SO, et al. Single-sided deafness cochlear implantation: candidacy, evaluation, and outcomes in children and adults. Otol Neurotol. 2016;37:e154–60. https://doi.org/10.1097/MAO.0000000000000951.",
+   "vi": "Friedmann DR, Ahmed OH, McMenomey SO, et al. Single-sided deafness cochlear implantation: candidacy, evaluation, and outcomes in children and adults. Otol Neurotol. 2016;37:e154–60. https://doi.org/10.1097/MAO.0000000000000951.",
+   "no_translate": true
+  },
+  {
+   "id": "s48",
+   "en": "Deep NL, Spitzer ER, Shapiro WH, et al. Cochlear implantation in adults with single-sided deafness: outcomes and device use. Otol Neurotol. 2021;42:414–23. https://doi.org/10.1097/ MAO.0000000000002955.",
+   "vi": "Deep NL, Spitzer ER, Shapiro WH, et al. Cochlear implantation in adults with single-sided deafness: outcomes and device use. Otol Neurotol. 2021;42:414–23. https://doi.org/10.1097/ MAO.0000000000002955.",
+   "no_translate": true
+  },
+  {
+   "id": "s49",
+   "en": "Lindquist NR, Holder JT, Patro A, et al. Cochlear implants for single-sided deafness: quality of life, daily usage, and duration of deafness. Laryngoscope. 2022; https://doi.org/10.1002/ lary.30452.",
+   "vi": "Lindquist NR, Holder JT, Patro A, et al. Cochlear implants for single-sided deafness: quality of life, daily usage, and duration of deafness. Laryngoscope. 2022; https://doi.org/10.1002/ lary.30452.",
+   "no_translate": true
+  },
+  {
+   "id": "s50",
+   "en": "Patro A, Lindquist NR, Holder JT, et al. Further evidence for individual ear consideration in cochlear implant candidacy evaluation. Otol Neurotol. 2022;43:1033–40. https://doi.org/10.1097/ MAO.0000000000003677.",
+   "vi": "Patro A, Lindquist NR, Holder JT, et al. Further evidence for individual ear consideration in cochlear implant candidacy evaluation. Otol Neurotol. 2022;43:1033–40. https://doi.org/10.1097/ MAO.0000000000003677.",
+   "no_translate": true
+  },
+  {
+   "id": "s51",
+   "en": "Dillon MT, Buss E, Rooth MA, et al. Cochlear implantation in cases of asymmetric hearing loss: subjective benefit, word recognition, and spatial hearing. Trends Hear. 2020;24:2331216520945524. https://doi.org/10.1177/2331216520945524.",
+   "vi": "Dillon MT, Buss E, Rooth MA, et al. Cochlear implantation in cases of asymmetric hearing loss: subjective benefit, word recognition, and spatial hearing. Trends Hear. 2020;24:2331216520945524. https://doi.org/10.1177/2331216520945524.",
+   "no_translate": true
+  },
+  {
+   "id": "s52",
+   "en": "Chweya CM, Smith AJ, May MM, et al. Prevalence of surgical, anesthetic, and device-related complications among infants implanted before 9 and 12 months of age versus older children: evidence for the continued expansion of pediatric cochlear implant candidacy criteria. Otol Neurotol. 2021;42:e666–74. https://doi. org/10.1097/MAO.0000000000003060.",
+   "vi": "Chweya CM, Smith AJ, May MM, et al. Prevalence of surgical, anesthetic, and device-related complications among infants implanted before 9 and 12 months of age versus older children: evidence for the continued expansion of pediatric cochlear implant candidacy criteria. Otol Neurotol. 2021;42:e666–74. https://doi. org/10.1097/MAO.0000000000003060.",
+   "no_translate": true
+  },
+  {
+   "id": "s53",
+   "en": "Chweya CM, May MM, DeJong MD, et al. Language and audiological outcomes among infants implanted before 9 and 12 months of age versus older children: a continuum of benefit associated with cochlear implantation at successively younger ages. Otol Neurotol. 2021;42:686–93. https://doi.org/10.1097/ MAO.0000000000003011.",
+   "vi": "Chweya CM, May MM, DeJong MD, et al. Language and audiological outcomes among infants implanted before 9 and 12 months of age versus older children: a continuum of benefit associated with cochlear implantation at successively younger ages. Otol Neurotol. 2021;42:686–93. https://doi.org/10.1097/ MAO.0000000000003011.",
+   "no_translate": true
+  },
+  {
+   "id": "s54",
+   "en": "Brown C, Gifford RH. Expansion of audiologic criteria for pediatric cochlear implantation. Otolaryngol Clin N Am. 2021;54:1181–91. https://doi.org/10.1016/j.otc.2021.08.002.",
+   "vi": "Brown C, Gifford RH. Expansion of audiologic criteria for pediatric cochlear implantation. Otolaryngol Clin N Am. 2021;54:1181–91. https://doi.org/10.1016/j.otc.2021.08.002.",
+   "no_translate": true
+  },
+  {
+   "id": "s55",
+   "en": "Carlson ML, Sladen DP, Haynes DS, et al. Evidence for the expansion of pediatric cochlear implant candidacy. Otol Neurotol. 2015;36:43–50. https://doi.org/10.1097/ MAO.0000000000000607.",
+   "vi": "Carlson ML, Sladen DP, Haynes DS, et al. Evidence for the expansion of pediatric cochlear implant candidacy. Otol Neurotol. 2015;36:43–50. https://doi.org/10.1097/ MAO.0000000000000607.",
+   "no_translate": true
+  },
+  {
+   "id": "s56",
+   "en": "Sorkin DL. Cochlear implantation in the world’s largest medical device market: utilization and awareness of cochlear implants in the United States. Cochlear Implants Int. 2013;14:S4–S12. https:// doi.org/10.1179/1467010013Z.00000000076.",
+   "vi": "Sorkin DL. Cochlear implantation in the world’s largest medical device market: utilization and awareness of cochlear implants in the United States. Cochlear Implants Int. 2013;14:S4–S12. https:// doi.org/10.1179/1467010013Z.00000000076.",
+   "no_translate": true
+  },
+  {
+   "id": "s57",
+   "en": "Carlson ML, Sladen DP, Gurgel RK, et al. Survey of the American Neurotology Society on Cochlear implantation: part 1, candidacy assessment and expanding indications. Otol Neurotol. 2018;39:e12. https://doi.org/10.1097/ MAO.0000000000001632.",
+   "vi": "Carlson ML, Sladen DP, Gurgel RK, et al. Survey of the American Neurotology Society on Cochlear implantation: part 1, candidacy assessment and expanding indications. Otol Neurotol. 2018;39:e12. https://doi.org/10.1097/ MAO.0000000000001632.",
+   "no_translate": true
+  },
+  {
+   "id": "s58",
+   "en": "Zwolan TA, Basura G. Determining cochlear implant candidacy in adults: limitations, expansions, and opportunities for improvement. Semin Hear. 2021;42:331–41. https://doi. org/10.1055/s-0041-1739283.",
+   "vi": "Zwolan TA, Basura G. Determining cochlear implant candidacy in adults: limitations, expansions, and opportunities for improvement. Semin Hear. 2021;42:331–41. https://doi. org/10.1055/s-0041-1739283.",
+   "no_translate": true
+  },
+  {
+   "id": "s59",
+   "en": "Hunter JB, Carlson ML, Sweeney AD, et al. Cochlear implantation in the setting of perioperative anticoagulation and antiplatelet therapy. Otolaryngol Head Neck Surg. 2016;154:513–7. https:// doi.org/10.1177/0194599815621738.",
+   "vi": "Hunter JB, Carlson ML, Sweeney AD, et al. Cochlear implantation in the setting of perioperative anticoagulation and antiplatelet therapy. Otolaryngol Head Neck Surg. 2016;154:513–7. https:// doi.org/10.1177/0194599815621738.",
+   "no_translate": true
+  },
+  {
+   "id": "s60",
+   "en": "Prentiss S, Snapp H, Zwolan T. Audiology practices in the preoperative evaluation and Management of Adult Cochlear Implant Candidates. JAMA Otolaryngol Head Neck Surg. 2020;146:136–42. https://doi.org/10.1001/jamaoto.2019.3760.",
+   "vi": "Prentiss S, Snapp H, Zwolan T. Audiology practices in the preoperative evaluation and Management of Adult Cochlear Implant Candidates. JAMA Otolaryngol Head Neck Surg. 2020;146:136–42. https://doi.org/10.1001/jamaoto.2019.3760.",
+   "no_translate": true
+  },
+  {
+   "id": "s61",
+   "en": "Auditory Potential, LLC. Minimum Speech Test Battery (MSTB) For Adult Cochlear Implant Users 2011. Accessed at https:// www.auditorypotential.com/MSTBfiles/MSTBManual2011-06-20%20.pdf. Accessed 6/2026.",
+   "vi": "Auditory Potential, LLC. Minimum Speech Test Battery (MSTB) For Adult Cochlear Implant Users 2011. Accessed at https:// www.auditorypotential.com/MSTBfiles/MSTBManual2011-06-20%20.pdf. Accessed 6/2026.",
+   "no_translate": true
+  },
+  {
+   "id": "s62",
+   "en": "Peterson GE, Lehiste I. Revised CNC lists for auditory tests. J Speech Hear Disord. 1962;27:62–70. https://doi.org/10.1044/ jshd.2701.62.",
+   "vi": "Peterson GE, Lehiste I. Revised CNC lists for auditory tests. J Speech Hear Disord. 1962;27:62–70. https://doi.org/10.1044/ jshd.2701.62.",
+   "no_translate": true
+  },
+  {
+   "id": "s63",
+   "en": "Spahr AJ, Dorman MF, Litvak LM, et al. Development and validation of the AzBio sentence lists. Ear Hear. 2012;33:112–7. https:// doi.org/10.1097/AUD.0b013e31822c2549.",
+   "vi": "Spahr AJ, Dorman MF, Litvak LM, et al. Development and validation of the AzBio sentence lists. Ear Hear. 2012;33:112–7. https:// doi.org/10.1097/AUD.0b013e31822c2549.",
+   "no_translate": true
+  },
+  {
+   "id": "s64",
+   "en": "Haynes DS, Gifford RH, Wanna GB, Rivas AC. Cochlear implants: from principles to practice. 1st ed. Jaypee Brothers Medical Pub; 2020.",
+   "vi": "Haynes DS, Gifford RH, Wanna GB, Rivas AC. Cochlear implants: from principles to practice. 1st ed. Jaypee Brothers Medical Pub; 2020.",
+   "no_translate": true
+  },
+  {
+   "id": "s65",
+   "en": "Cass ND, Totten DJ, Ross JD, O’Malley MR. Characterizing cochlear implant magnet-related MRI artifact. Ann Otol Rhinol Laryngol. 2022;00034894221089143 https://doi. org/10.1177/00034894221089143.",
+   "vi": "Cass ND, Totten DJ, Ross JD, O’Malley MR. Characterizing cochlear implant magnet-related MRI artifact. Ann Otol Rhinol Laryngol. 2022;00034894221089143 https://doi. org/10.1177/00034894221089143.",
+   "no_translate": true
+  },
+  {
+   "id": "s66",
+   "en": "Edmonson HA, Carlson ML, Patton AC, Watson RE. MR imaging and cochlear implants with retained internal magnets: reducing artifacts near highly inhomogeneous magnetic fields. Radiographics. 2018;38:94–106. https://doi.org/10.1148/rg.2018170135.",
+   "vi": "Edmonson HA, Carlson ML, Patton AC, Watson RE. MR imaging and cochlear implants with retained internal magnets: reducing artifacts near highly inhomogeneous magnetic fields. Radiographics. 2018;38:94–106. https://doi.org/10.1148/rg.2018170135.",
+   "no_translate": true
+  },
+  {
+   "id": "s67",
+   "en": "Digge P, Solanki RN, Shah DC, et al. Imaging modality of choice for pre-operative cochlear imaging: HRCT vs. MRI temporal bone. J Clin Diagn Res. 2016;10:TC01–4. https://doi.org/10.7860/ JCDR/2016/18033.8592.",
+   "vi": "Digge P, Solanki RN, Shah DC, et al. Imaging modality of choice for pre-operative cochlear imaging: HRCT vs. MRI temporal bone. J Clin Diagn Res. 2016;10:TC01–4. https://doi.org/10.7860/ JCDR/2016/18033.8592.",
+   "no_translate": true
+  },
+  {
+   "id": "s68",
+   "en": "Francis HW, Yeagle JD, Bowditch S, Niparko JK. Cochlear implant outcome is not influenced by the choice of ear. Ear Hear. 2005;26:7S–16S. https://doi. org/10.1097/00003446-200508001-00003.",
+   "vi": "Francis HW, Yeagle JD, Bowditch S, Niparko JK. Cochlear implant outcome is not influenced by the choice of ear. Ear Hear. 2005;26:7S–16S. https://doi. org/10.1097/00003446-200508001-00003.",
+   "no_translate": true
+  },
+  {
+   "id": "s69",
+   "en": "Chen JM, Shipp D, Al-Abidi A, et al. Does choosing the “worse” ear for cochlear implantation affect outcome? Otol Neurotol. 2001;22:335–9. https://doi. org/10.1097/00129492-200105000-00011.",
+   "vi": "Chen JM, Shipp D, Al-Abidi A, et al. Does choosing the “worse” ear for cochlear implantation affect outcome? Otol Neurotol. 2001;22:335–9. https://doi. org/10.1097/00129492-200105000-00011.",
+   "no_translate": true
+  },
+  {
+   "id": "s70",
+   "en": "Lazard DS, Vincent C, Venail F, et al. Pre-, per-and postoperative factors affecting performance of postlinguistically deaf adults using cochlear implants: a new conceptual model over time. PLoS One. 2012;7:e48739. https://doi.org/10.1371/journal. pone.0048739.",
+   "vi": "Lazard DS, Vincent C, Venail F, et al. Pre-, per-and postoperative factors affecting performance of postlinguistically deaf adults using cochlear implants: a new conceptual model over time. PLoS One. 2012;7:e48739. https://doi.org/10.1371/journal. pone.0048739.",
+   "no_translate": true
+  },
+  {
+   "id": "s71",
+   "en": "Friedland DR, Venick HS, Niparko JK. Choice of ear for cochlear implantation: the effect of history and residual hearing on predicted postoperative performance. Otol Neurotol. 2003;24:582–9.",
+   "vi": "Friedland DR, Venick HS, Niparko JK. Choice of ear for cochlear implantation: the effect of history and residual hearing on predicted postoperative performance. Otol Neurotol. 2003;24:582–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s72",
+   "en": "Gantz BJ, Tyler RS, Rubinstein JT, et al. Binaural cochlear implants placed during the same operation. Otol Neurotol. 2002;23:169–80. https://doi.org/10.1097/00129492-200203000-00012.",
+   "vi": "Gantz BJ, Tyler RS, Rubinstein JT, et al. Binaural cochlear implants placed during the same operation. Otol Neurotol. 2002;23:169–80. https://doi.org/10.1097/00129492-200203000-00012.",
+   "no_translate": true
+  },
+  {
+   "id": "s73",
+   "en": "Boisvert I, Lyxell B, Mäki-Torkko E, et al. Choice of ear for cochlear implantation in adults with monaural sound-deprivation and unilateral hearing aid. Otol Neurotol. 2012;33:572–9. https:// doi.org/10.1097/MAO.0b013e3182544cdb.",
+   "vi": "Boisvert I, Lyxell B, Mäki-Torkko E, et al. Choice of ear for cochlear implantation in adults with monaural sound-deprivation and unilateral hearing aid. Otol Neurotol. 2012;33:572–9. https:// doi.org/10.1097/MAO.0b013e3182544cdb.",
+   "no_translate": true
+  },
+  {
+   "id": "s74",
+   "en": "Firszt JB, Reeder RM, Holden LK, Dwyer NY. Results in adult cochlear implant recipients with varied asymmetric hearing: a prospective longitudinal study of speech recognition, localization and participant report. Ear Hear. 2018;39:845–62. https://doi. org/10.1097/AUD.0000000000000548.",
+   "vi": "Firszt JB, Reeder RM, Holden LK, Dwyer NY. Results in adult cochlear implant recipients with varied asymmetric hearing: a prospective longitudinal study of speech recognition, localization and participant report. Ear Hear. 2018;39:845–62. https://doi. org/10.1097/AUD.0000000000000548.",
+   "no_translate": true
+  },
+  {
+   "id": "s75",
+   "en": "Kelsall D, Lupo J, Biever A. Longitudinal outcomes of cochlear implantation and bimodal hearing in a large group of adults: a multicenter clinical study. Am J Otolaryngol. 2021;42:102773. https://doi.org/10.1016/j.amjoto.2020.102773.",
+   "vi": "Kelsall D, Lupo J, Biever A. Longitudinal outcomes of cochlear implantation and bimodal hearing in a large group of adults: a multicenter clinical study. Am J Otolaryngol. 2021;42:102773. https://doi.org/10.1016/j.amjoto.2020.102773.",
+   "no_translate": true
+  },
+  {
+   "id": "s76",
+   "en": "Cochlear implants and vaccination recommendations: information for public. CDC. 2022. https://www.cdc.gov/vaccines/vpd/ mening/public/dis-cochlear-faq-gen.html. Accessed 11 Dec 2022.",
+   "vi": "Cochlear implants and vaccination recommendations: information for public. CDC. 2022. https://www.cdc.gov/vaccines/vpd/ mening/public/dis-cochlear-faq-gen.html. Accessed 11 Dec 2022.",
+   "no_translate": true
+  },
+  {
+   "id": "s77",
+   "en": "Wanna GB, Noble JH, Carlson ML, et al. Impact of electrode design and surgical approach on scalar location and cochlear implant outcomes. Laryngoscope. 2014;124(Suppl 6):S1–7. https://doi.org/10.1002/lary.24728.",
+   "vi": "Wanna GB, Noble JH, Carlson ML, et al. Impact of electrode design and surgical approach on scalar location and cochlear implant outcomes. Laryngoscope. 2014;124(Suppl 6):S1–7. https://doi.org/10.1002/lary.24728.",
+   "no_translate": true
+  },
+  {
+   "id": "s78",
+   "en": "Holden LK, Finley CC, Firszt JB, et al. Factors affecting open-set word recognition in adults with cochlear implants. Ear Hear. 2013;34:342–60. https://doi.org/10.1097/ AUD.0b013e3182741aa7.",
+   "vi": "Holden LK, Finley CC, Firszt JB, et al. Factors affecting open-set word recognition in adults with cochlear implants. Ear Hear. 2013;34:342–60. https://doi.org/10.1097/ AUD.0b013e3182741aa7.",
+   "no_translate": true
+  },
+  {
+   "id": "s79",
+   "en": "Jwair S, Prins A, Wegner I, et al. Scalar translocation comparison between lateral wall and perimodiolar cochlear implant arrays - a meta-analysis. Laryngoscope. 2021;131:1358–68. https://doi. org/10.1002/lary.29224.",
+   "vi": "Jwair S, Prins A, Wegner I, et al. Scalar translocation comparison between lateral wall and perimodiolar cochlear implant arrays - a meta-analysis. Laryngoscope. 2021;131:1358–68. https://doi. org/10.1002/lary.29224.",
+   "no_translate": true
+  },
+  {
+   "id": "s80",
+   "en": "Nassiri AM, Yawn RJ, Holder JT, et al. Hearing preservation outcomes using a precurved electrode array inserted with an external sheath. Otol Neurotol. 2020;41:33–8. https://doi.org/10.1097/ MAO.0000000000002426.",
+   "vi": "Nassiri AM, Yawn RJ, Holder JT, et al. Hearing preservation outcomes using a precurved electrode array inserted with an external sheath. Otol Neurotol. 2020;41:33–8. https://doi.org/10.1097/ MAO.0000000000002426.",
+   "no_translate": true
+  },
+  {
+   "id": "s81",
+   "en": "Buchman CA, Dillon MT, King ER, et al. Influence of cochlear implant insertion depth on performance: a prospective randomized trial. Otol Neurotol. 2014;35:1773–9. https://doi.org/10.1097/ MAO.0000000000000541.",
+   "vi": "Buchman CA, Dillon MT, King ER, et al. Influence of cochlear implant insertion depth on performance: a prospective randomized trial. Otol Neurotol. 2014;35:1773–9. https://doi.org/10.1097/ MAO.0000000000000541.",
+   "no_translate": true
+  },
+  {
+   "id": "s82",
+   "en": "O’Connell BP, Hunter JB, Haynes DS, et al. Insertion depth impacts speech perception and hearing preservation for lateral wall electrodes. Laryngoscope. 2017;127:2352–7. https://doi. org/10.1002/lary.26467.",
+   "vi": "O’Connell BP, Hunter JB, Haynes DS, et al. Insertion depth impacts speech perception and hearing preservation for lateral wall electrodes. Laryngoscope. 2017;127:2352–7. https://doi. org/10.1002/lary.26467.",
+   "no_translate": true
+  },
+  {
+   "id": "s83",
+   "en": "Canfarotta MW, Dillon MT, Brown KD, et al. Insertion depth and cochlear implant speech recognition outcomes: a comparative study of 28-and 31.5-mm lateral wall arrays. Otol Neurotol. 2022;43:183. https://doi.org/10.1097/MAO.0000000000003416.",
+   "vi": "Canfarotta MW, Dillon MT, Brown KD, et al. Insertion depth and cochlear implant speech recognition outcomes: a comparative study of 28-and 31.5-mm lateral wall arrays. Otol Neurotol. 2022;43:183. https://doi.org/10.1097/MAO.0000000000003416.",
+   "no_translate": true
+  },
+  {
+   "id": "s84",
+   "en": "Hochmair I, Arnold W, Nopp P, et al. Deep electrode insertion in cochlear implants: apical morphology, electrodes and speech perception results. Acta Otolaryngol. 2003;123:612–7.",
+   "vi": "Hochmair I, Arnold W, Nopp P, et al. Deep electrode insertion in cochlear implants: apical morphology, electrodes and speech perception results. Acta Otolaryngol. 2003;123:612–7.",
+   "no_translate": true
+  },
+  {
+   "id": "s85",
+   "en": "Yukawa K, Cohen L, Blamey P, et al. Effects of insertion depth of cochlear implant electrodes upon speech perception. AUD. 2004;9:163–72. https://doi.org/10.1159/000077267.",
+   "vi": "Yukawa K, Cohen L, Blamey P, et al. Effects of insertion depth of cochlear implant electrodes upon speech perception. AUD. 2004;9:163–72. https://doi.org/10.1159/000077267.",
+   "no_translate": true
+  },
+  {
+   "id": "s86",
+   "en": "Morrel WG, Holder JT, Dawant BM, et al. Effect of Scala tympani height on insertion depth of straight cochlear implant electrodes. Otolaryngol Head Neck Surg. 2020;162:718–24. https:// doi.org/10.1177/0194599820904941.",
+   "vi": "Morrel WG, Holder JT, Dawant BM, et al. Effect of Scala tympani height on insertion depth of straight cochlear implant electrodes. Otolaryngol Head Neck Surg. 2020;162:718–24. https:// doi.org/10.1177/0194599820904941.",
+   "no_translate": true
+  },
+  {
+   "id": "s87",
+   "en": "Gifford RH, Dorman MF, Skarzynski H, et al. Cochlear implantation with hearing preservation yields significant benefit for speech recognition in complex listening environ-ments. Ear Hear. 2013;34:413–25. https://doi.org/10.1097/ AUD.0b013e31827e8163.",
+   "vi": "Gifford RH, Dorman MF, Skarzynski H, et al. Cochlear implantation with hearing preservation yields significant benefit for speech recognition in complex listening environ-ments. Ear Hear. 2013;34:413–25. https://doi.org/10.1097/ AUD.0b013e31827e8163.",
+   "no_translate": true
+  },
+  {
+   "id": "s88",
+   "en": "Gantz BJ, Dunn C, Oleson J, et al. Multicenter clinical trial of the Nucleus Hybrid S8 cochlear implant: final outcomes. Laryngoscope. 2016;126:962–73. https://doi.org/10.1002/ lary.25572.",
+   "vi": "Gantz BJ, Dunn C, Oleson J, et al. Multicenter clinical trial of the Nucleus Hybrid S8 cochlear implant: final outcomes. Laryngoscope. 2016;126:962–73. https://doi.org/10.1002/ lary.25572.",
+   "no_translate": true
+  },
+  {
+   "id": "s89",
+   "en": "Lorens A, Polak M, Piotrowska A, Skarzynski H. Outcomes of treatment of partial deafness with cochlear implantation: a DUET study. Laryngoscope. 2008;118:288–94. https://doi.org/10.1097/ MLG.0b013e3181598887.",
+   "vi": "Lorens A, Polak M, Piotrowska A, Skarzynski H. Outcomes of treatment of partial deafness with cochlear implantation: a DUET study. Laryngoscope. 2008;118:288–94. https://doi.org/10.1097/ MLG.0b013e3181598887.",
+   "no_translate": true
+  },
+  {
+   "id": "s90",
+   "en": "Pillsbury HC, Dillon MT, Buchman CA, et al. Multicenter US clinical trial with an electric-acoustic stimulation (EAS) system in adults: final outcomes. Otol Neurotol. 2018;39:299–305. https:// doi.org/10.1097/MAO.0000000000001691.",
+   "vi": "Pillsbury HC, Dillon MT, Buchman CA, et al. Multicenter US clinical trial with an electric-acoustic stimulation (EAS) system in adults: final outcomes. Otol Neurotol. 2018;39:299–305. https:// doi.org/10.1097/MAO.0000000000001691.",
+   "no_translate": true
+  },
+  {
+   "id": "s91",
+   "en": "Helbig S, Adel Y, Rader T, et al. Long-term hearing preservation outcomes after cochlear implantation for electric-acoustic stimulation. Otol Neurotol. 2016;37:e353–9. https://doi.org/10.1097/ MAO.0000000000001066.",
+   "vi": "Helbig S, Adel Y, Rader T, et al. Long-term hearing preservation outcomes after cochlear implantation for electric-acoustic stimulation. Otol Neurotol. 2016;37:e353–9. https://doi.org/10.1097/ MAO.0000000000001066.",
+   "no_translate": true
+  },
+  {
+   "id": "s92",
+   "en": "O’Connell BP, Hunter JB, Wanna GB. The importance of electrode location in cochlear implantation. Laryngosc Investig Otolaryngol. 2016;1:169–74. https://doi.org/10.1002/lio2.42.",
+   "vi": "O’Connell BP, Hunter JB, Wanna GB. The importance of electrode location in cochlear implantation. Laryngosc Investig Otolaryngol. 2016;1:169–74. https://doi.org/10.1002/lio2.42.",
+   "no_translate": true
+  },
+  {
+   "id": "s93",
+   "en": "Sweeney AD, Carlson ML, Zuniga MG, et al. Impact of perioperative oral steroid use on low-frequency hearing preservation after cochlear implantation. Otol Neurotol. 2015;36:1480–5. https:// doi.org/10.1097/MAO.0000000000000847.",
+   "vi": "Sweeney AD, Carlson ML, Zuniga MG, et al. Impact of perioperative oral steroid use on low-frequency hearing preservation after cochlear implantation. Otol Neurotol. 2015;36:1480–5. https:// doi.org/10.1097/MAO.0000000000000847.",
+   "no_translate": true
+  },
+  {
+   "id": "s94",
+   "en": "Skar ż y ń ska MB, Ko ł odziejak A, Gos E, et al. The clinical effect of steroids for hearing preservation in cochlear implantation: conclusions based on three cochlear implant systems and two administration regimes. Pharmaceuticals (Basel). 2022;15:1176. https:// doi.org/10.3390/ph15101176.",
+   "vi": "Skar ż y ń ska MB, Ko ł odziejak A, Gos E, et al. The clinical effect of steroids for hearing preservation in cochlear implantation: conclusions based on three cochlear implant systems and two administration regimes. Pharmaceuticals (Basel). 2022;15:1176. https:// doi.org/10.3390/ph15101176.",
+   "no_translate": true
+  },
+  {
+   "id": "s95",
+   "en": "Shaul C, Venkatagiri PK, Lo J, et al. Glucocorticoid for hearing preservation after cochlear implantation: a systemic review and meta-analysis of animal studies. Otol Neurotol. 2019;40:1178–85. https://doi.org/10.1097/MAO.0000000000002383.",
+   "vi": "Shaul C, Venkatagiri PK, Lo J, et al. Glucocorticoid for hearing preservation after cochlear implantation: a systemic review and meta-analysis of animal studies. Otol Neurotol. 2019;40:1178–85. https://doi.org/10.1097/MAO.0000000000002383.",
+   "no_translate": true
+  },
+  {
+   "id": "s96",
+   "en": "Rajan GP, Kuthubutheen J, Hedne N, Krishnaswamy J. The role of preoperative, intratympanic glucocorticoids for hearing preservation in cochlear implantation: a prospective clinical study. Laryngoscope. 2012;122:190–5. https://doi.org/10.1002/ lary.22142.",
+   "vi": "Rajan GP, Kuthubutheen J, Hedne N, Krishnaswamy J. The role of preoperative, intratympanic glucocorticoids for hearing preservation in cochlear implantation: a prospective clinical study. Laryngoscope. 2012;122:190–5. https://doi.org/10.1002/ lary.22142.",
+   "no_translate": true
+  },
+  {
+   "id": "s97",
+   "en": "Laszig R, Ridder GJ, Fradis M. Intracochlear insertion of electrodes using hyaluronic acid in cochlear implant surgery. J Laryngol Otol. 2002;116:371–2. https://doi.org/10.1258/0022215021910816.",
+   "vi": "Laszig R, Ridder GJ, Fradis M. Intracochlear insertion of electrodes using hyaluronic acid in cochlear implant surgery. J Laryngol Otol. 2002;116:371–2. https://doi.org/10.1258/0022215021910816.",
+   "no_translate": true
+  },
+  {
+   "id": "s98",
+   "en": "Torres R, Daoudi H, Lahlou G, et al. Restoration of high frequency auditory perception after robot-assisted or manual cochlear implantation in profoundly deaf adults improves speech recognition. Front Surg. 2021;10:8:729736.",
+   "vi": "Torres R, Daoudi H, Lahlou G, et al. Restoration of high frequency auditory perception after robot-assisted or manual cochlear implantation in profoundly deaf adults improves speech recognition. Front Surg. 2021;10:8:729736.",
+   "no_translate": true
+  },
+  {
+   "id": "s99",
+   "en": "Tarabichi O, Jensen M, Hansen MR. Advances in hearing preservation in cochlear implant surgery. Curr Opin Otolaryngol Head Neck Surg. 2021;29:385–90. https://doi.org/10.1097/ MOO.0000000000000742.",
+   "vi": "Tarabichi O, Jensen M, Hansen MR. Advances in hearing preservation in cochlear implant surgery. Curr Opin Otolaryngol Head Neck Surg. 2021;29:385–90. https://doi.org/10.1097/ MOO.0000000000000742.",
+   "no_translate": true
+  },
+  {
+   "id": "s100",
+   "en": "Van de Heyning PH, Dazert S, Gavilan J, et al. Systematic literature review of hearing preservation rates in cochlear implantation associated with medium-and longer-length flexible lateral wall electrode arrays. Front Surg. 2022;9:893839. https://doi. org/10.3389/fsurg.2022.893839.",
+   "vi": "Van de Heyning PH, Dazert S, Gavilan J, et al. Systematic literature review of hearing preservation rates in cochlear implantation associated with medium-and longer-length flexible lateral wall electrode arrays. Front Surg. 2022;9:893839. https://doi. org/10.3389/fsurg.2022.893839.",
+   "no_translate": true
+  },
+  {
+   "id": "s101",
+   "en": "Bruce IA, Bates JEHM, Melling C, et al. Hearing preservation via a cochleostomy approach and deep insertion of a standard length cochlear implant electrode. Otol Neurotol. 2011;32:1444–7. https://doi.org/10.1097/MAO.0b013e3182355824.",
+   "vi": "Bruce IA, Bates JEHM, Melling C, et al. Hearing preservation via a cochleostomy approach and deep insertion of a standard length cochlear implant electrode. Otol Neurotol. 2011;32:1444–7. https://doi.org/10.1097/MAO.0b013e3182355824.",
+   "no_translate": true
+  },
+  {
+   "id": "s102",
+   "en": "Anne S, Ishman SL, Schwartz S. A systematic review of perioperative versus prophylactic antibiotics for cochlear implantation. Ann Otol Rhinol Laryngol. 2016;125:893–9. https://doi. org/10.1177/0003489416660113.",
+   "vi": "Anne S, Ishman SL, Schwartz S. A systematic review of perioperative versus prophylactic antibiotics for cochlear implantation. Ann Otol Rhinol Laryngol. 2016;125:893–9. https://doi. org/10.1177/0003489416660113.",
+   "no_translate": true
+  },
+  {
+   "id": "s103",
+   "en": "Ko š ec A, Ž ivko J, Markovi ć S, et al. Impact of preoperative antibiotic use in preventing complications of cochlear implantation surgery. Cochlear Implants Int. 2022;23:134–8. https://doi.org/10. 1080/14670100.2021.2013586.",
+   "vi": "Ko š ec A, Ž ivko J, Markovi ć S, et al. Impact of preoperative antibiotic use in preventing complications of cochlear implantation surgery. Cochlear Implants Int. 2022;23:134–8. https://doi.org/10. 1080/14670100.2021.2013586.",
+   "no_translate": true
+  },
+  {
+   "id": "s104",
+   "en": "Hirsch BE, Blikas A, Whitaker M. Antibiotic prophylaxis in cochlear implant surgery. Laryngoscope. 2007;117:864–7. https:// doi.org/10.1097/MLG.0b013e318033c2f9.",
+   "vi": "Hirsch BE, Blikas A, Whitaker M. Antibiotic prophylaxis in cochlear implant surgery. Laryngoscope. 2007;117:864–7. https:// doi.org/10.1097/MLG.0b013e318033c2f9.",
+   "no_translate": true
+  },
+  {
+   "id": "s105",
+   "en": "Sayed-Hassan A, Hermann R, Chidiac F, et al. Association of the duration of antibiotic therapy with major surgical site infection in cochlear implantation. JAMA Otolaryngol Head Neck Surg. 2019;145:14–20. https://doi.org/10.1001/jamaoto.2018.1998.",
+   "vi": "Sayed-Hassan A, Hermann R, Chidiac F, et al. Association of the duration of antibiotic therapy with major surgical site infection in cochlear implantation. JAMA Otolaryngol Head Neck Surg. 2019;145:14–20. https://doi.org/10.1001/jamaoto.2018.1998.",
+   "no_translate": true
+  },
+  {
+   "id": "s106",
+   "en": "Almosnino G, Zeitler DM, Schwartz SR. Postoperative antibiotics following cochlear implantation: are they necessary? Ann Otol Rhinol Laryngol. 2018;127:266–9. https://doi. org/10.1177/0003489418758101.",
+   "vi": "Almosnino G, Zeitler DM, Schwartz SR. Postoperative antibiotics following cochlear implantation: are they necessary? Ann Otol Rhinol Laryngol. 2018;127:266–9. https://doi. org/10.1177/0003489418758101.",
+   "no_translate": true
+  },
+  {
+   "id": "s107",
+   "en": "Sweeney AD, Carlson ML, Valenzuela CV, et al. 228 cases of cochlear implant receiver-stimulator placement in a tight subperiosteal pocket without fixation. Otolaryngol Head Neck Surg. 2015;152:712–7. https://doi.org/10.1177/0194599814567111.",
+   "vi": "Sweeney AD, Carlson ML, Valenzuela CV, et al. 228 cases of cochlear implant receiver-stimulator placement in a tight subperiosteal pocket without fixation. Otolaryngol Head Neck Surg. 2015;152:712–7. https://doi.org/10.1177/0194599814567111.",
+   "no_translate": true
+  },
+  {
+   "id": "s108",
+   "en": "Jethanamest D, Channer GA, Moss WJ, et al. Cochlear implant fixation using a subperiosteal tight pocket without either suture or bone-recess technique. Laryngoscope. 2014;124:1674–7. https:// doi.org/10.1002/lary.24426.",
+   "vi": "Jethanamest D, Channer GA, Moss WJ, et al. Cochlear implant fixation using a subperiosteal tight pocket without either suture or bone-recess technique. Laryngoscope. 2014;124:1674–7. https:// doi.org/10.1002/lary.24426.",
+   "no_translate": true
+  },
+  {
+   "id": "s109",
+   "en": "Maxwell AK, Cass SP. Cochlear implant receiver-stimulator migration using the subperiosteal pocket technique: objective measurements of early and late positioning. Otol Neurotol. 2019;40:328. https://doi.org/10.1097/MAO.0000000000002117.",
+   "vi": "Maxwell AK, Cass SP. Cochlear implant receiver-stimulator migration using the subperiosteal pocket technique: objective measurements of early and late positioning. Otol Neurotol. 2019;40:328. https://doi.org/10.1097/MAO.0000000000002117.",
+   "no_translate": true
+  },
+  {
+   "id": "s110",
+   "en": "Dodson KM, Maiberger PG, Sismanis A. Intracranial complications of cochlear implantation. Otol Neurotol. 2007;28:459. https://doi.org/10.1097/mao.0b013e31802fba94.",
+   "vi": "Dodson KM, Maiberger PG, Sismanis A. Intracranial complications of cochlear implantation. Otol Neurotol. 2007;28:459. https://doi.org/10.1097/mao.0b013e31802fba94.",
+   "no_translate": true
+  },
+  {
+   "id": "s111",
+   "en": "McMillan RA, Nassiri AM, Leonel LC, et al. The posterior ligament of the incus (“white dot”): a reliable surgical landmark for the facial recess. Am J Otolaryngol. 2022;43:103304. https://doi. org/10.1016/j.amjoto.2021.103304.",
+   "vi": "McMillan RA, Nassiri AM, Leonel LC, et al. The posterior ligament of the incus (“white dot”): a reliable surgical landmark for the facial recess. Am J Otolaryngol. 2022;43:103304. https://doi. org/10.1016/j.amjoto.2021.103304.",
+   "no_translate": true
+  },
+  {
+   "id": "s112",
+   "en": "Jain S, Gaurkar S, Deshmukh PT, et al. Applied anatomy of round window and adjacent structures of tympanum related to cochlear implantation. Braz J Otorhinolaryngol. 2019;85:435–46. https:// doi.org/10.1016/j.bjorl.2018.03.009.",
+   "vi": "Jain S, Gaurkar S, Deshmukh PT, et al. Applied anatomy of round window and adjacent structures of tympanum related to cochlear implantation. Braz J Otorhinolaryngol. 2019;85:435–46. https:// doi.org/10.1016/j.bjorl.2018.03.009.",
+   "no_translate": true
+  },
+  {
+   "id": "s113",
+   "en": "Richard C, Fayad JN, Doherty J, Linthicum FH. Round window versus cochleostomy technique in cochlear implantation: histological findings. Otol Neurotol. 2012;33:1181–7. https://doi. org/10.1097/MAO.0b013e318263d56d.",
+   "vi": "Richard C, Fayad JN, Doherty J, Linthicum FH. Round window versus cochleostomy technique in cochlear implantation: histological findings. Otol Neurotol. 2012;33:1181–7. https://doi. org/10.1097/MAO.0b013e318263d56d.",
+   "no_translate": true
+  },
+  {
+   "id": "s114",
+   "en": "Jiam NT, Jiradejvong P, Pearl MS, Limb CJ. The effect of round window vs cochleostomy surgical approaches on Cochlear implant electrode position: a flat-panel computed tomography study. JAMA Otolaryngol. 2016;142:873–80. https://doi.org/10.1001/ jamaoto.2016.1512.",
+   "vi": "Jiam NT, Jiradejvong P, Pearl MS, Limb CJ. The effect of round window vs cochleostomy surgical approaches on Cochlear implant electrode position: a flat-panel computed tomography study. JAMA Otolaryngol. 2016;142:873–80. https://doi.org/10.1001/ jamaoto.2016.1512.",
+   "no_translate": true
+  },
+  {
+   "id": "s115",
+   "en": "Avasarala VS, Jinka SK, Jeyakumar A. Complications of cochleostomy versus round window surgical approaches: a systematic review and meta-analysis. Cureus. 2022;14(5):e25451. https://doi. org/10.7759/cureus.25451.",
+   "vi": "Avasarala VS, Jinka SK, Jeyakumar A. Complications of cochleostomy versus round window surgical approaches: a systematic review and meta-analysis. Cureus. 2022;14(5):e25451. https://doi. org/10.7759/cureus.25451.",
+   "no_translate": true
+  },
+  {
+   "id": "s116",
+   "en": "Dedmon MM, O’Connell BP, Yawn RJ, Rivas A. Cochleostomy and facial recess packing alter cochlear implant electrode location in a human cochlea model. Am J Otolaryngol. 2018;39:489–92. https://doi.org/10.1016/j.amjoto.2018.05.008.",
+   "vi": "Dedmon MM, O’Connell BP, Yawn RJ, Rivas A. Cochleostomy and facial recess packing alter cochlear implant electrode location in a human cochlea model. Am J Otolaryngol. 2018;39:489–92. https://doi.org/10.1016/j.amjoto.2018.05.008.",
+   "no_translate": true
+  },
+  {
+   "id": "s117",
+   "en": "Gallant S, Friedmann DR, Hagiwara M, et al. Comparison of skull radiograph and computed tomography measurements of cochlear implant insertion angles. Otol Neurotol. 2019;40:e298–303. https://doi.org/10.1097/MAO.0000000000002121.",
+   "vi": "Gallant S, Friedmann DR, Hagiwara M, et al. Comparison of skull radiograph and computed tomography measurements of cochlear implant insertion angles. Otol Neurotol. 2019;40:e298–303. https://doi.org/10.1097/MAO.0000000000002121.",
+   "no_translate": true
+  },
+  {
+   "id": "s118",
+   "en": "Cooper T, Hildrew D, McAfee JS, et al. Optimization of intraoperative imaging protocol to confirm placement of cochlear implant electrodes. Otol Neurotol. 2019;40:625–9. https://doi. org/10.1097/MAO.0000000000002200.",
+   "vi": "Cooper T, Hildrew D, McAfee JS, et al. Optimization of intraoperative imaging protocol to confirm placement of cochlear implant electrodes. Otol Neurotol. 2019;40:625–9. https://doi. org/10.1097/MAO.0000000000002200.",
+   "no_translate": true
+  },
+  {
+   "id": "s119",
+   "en": "Hagr A, Garadat SN, Al-Momani M, et al. Feasibility of oneday activation in cochlear implant recipients. Int J Audiol. 2015;54:323–8. https://doi.org/10.3109/14992027.2014.996824.",
+   "vi": "Hagr A, Garadat SN, Al-Momani M, et al. Feasibility of oneday activation in cochlear implant recipients. Int J Audiol. 2015;54:323–8. https://doi.org/10.3109/14992027.2014.996824.",
+   "no_translate": true
+  },
+  {
+   "id": "s120",
+   "en": "Carlson ML, Neff BA, Link MJ, et al. Magnetic resonance imaging with cochlear implant magnet in place: safety and imaging quality. Otol Neurotol. 2015;36:965–71. https://doi.org/10.1097/ MAO.0000000000000666.",
+   "vi": "Carlson ML, Neff BA, Link MJ, et al. Magnetic resonance imaging with cochlear implant magnet in place: safety and imaging quality. Otol Neurotol. 2015;36:965–71. https://doi.org/10.1097/ MAO.0000000000000666.",
+   "no_translate": true
+  },
+  {
+   "id": "s121",
+   "en": "Todt I, Rademacher G, Mittmann P, et al. MRI artifacts and cochlear implant positioning at 3 T in vivo. Otol Neurotol. 2015;36:972. https://doi.org/10.1097/MAO.0000000000000720.",
+   "vi": "Todt I, Rademacher G, Mittmann P, et al. MRI artifacts and cochlear implant positioning at 3 T in vivo. Otol Neurotol. 2015;36:972. https://doi.org/10.1097/MAO.0000000000000720.",
+   "no_translate": true
+  },
+  {
+   "id": "s122",
+   "en": "Tien DA, Woodson EA, Anne S. Safety of monopolar electrocautery in patients with cochlear implants. Ann Otol Rhinol Laryngol. 2016;125:701–3. https://doi.org/10.1177/0003489416646792.",
+   "vi": "Tien DA, Woodson EA, Anne S. Safety of monopolar electrocautery in patients with cochlear implants. Ann Otol Rhinol Laryngol. 2016;125:701–3. https://doi.org/10.1177/0003489416646792.",
+   "no_translate": true
+  },
+  {
+   "id": "s123",
+   "en": "Poetker DM, Runge-Samuelson CL, Firszt JB, Wackym PA. Electrosurgery after cochlear implantation: eighth nerve electrophysiology. Laryngoscope. 2004;114:2252–4. https://doi. org/10.1097/01.mlg.0000149469.03575.91.",
+   "vi": "Poetker DM, Runge-Samuelson CL, Firszt JB, Wackym PA. Electrosurgery after cochlear implantation: eighth nerve electrophysiology. Laryngoscope. 2004;114:2252–4. https://doi. org/10.1097/01.mlg.0000149469.03575.91.",
+   "no_translate": true
+  },
+  {
+   "id": "s124",
+   "en": "Page JC, Chapel AC, Silva RC, et al. Monopolar cautery use in pediatric cochlear implant users. Otolaryngol Head Neck Surg. 2022;1945998221108051 https://doi. org/10.1177/01945998221108051.",
+   "vi": "Page JC, Chapel AC, Silva RC, et al. Monopolar cautery use in pediatric cochlear implant users. Otolaryngol Head Neck Surg. 2022;1945998221108051 https://doi. org/10.1177/01945998221108051.",
+   "no_translate": true
+  },
+  {
+   "id": "s125",
+   "en": "Cass ND, Lindquist NR, Bennett ML, Haynes DS. Monopolar electrosurgery with cochlear implants. Laryngoscope. 2023; 133(4):933–37. https://doi.org/10.1002/lary.30323.",
+   "vi": "Cass ND, Lindquist NR, Bennett ML, Haynes DS. Monopolar electrosurgery with cochlear implants. Laryngoscope. 2023; 133(4):933–37. https://doi.org/10.1002/lary.30323.",
+   "no_translate": true
+  },
+  {
+   "id": "s126",
+   "en": "Ikeya J, Kawano A, Nishiyama N, et al. Long-term complications after cochlear implantation. Auris Nasus Larynx. 2013;40:525–9. https://doi.org/10.1016/j.anl.2013.04.012.",
+   "vi": "Ikeya J, Kawano A, Nishiyama N, et al. Long-term complications after cochlear implantation. Auris Nasus Larynx. 2013;40:525–9. https://doi.org/10.1016/j.anl.2013.04.012.",
+   "no_translate": true
+  },
+  {
+   "id": "s127",
+   "en": "Alzhrani F, Lenarz T, Teschner M. Taste sensation following cochlear implantation surgery. Cochlear Implants Int. 2013;14:200–6. https://doi.org/10.1179/17547628 12Y.0000000018.",
+   "vi": "Alzhrani F, Lenarz T, Teschner M. Taste sensation following cochlear implantation surgery. Cochlear Implants Int. 2013;14:200–6. https://doi.org/10.1179/17547628 12Y.0000000018.",
+   "no_translate": true
+  },
+  {
+   "id": "s128",
+   "en": "Bianchin G, Polizzi V, Formigoni P, et al. Cerebrospinal fluid leak in cochlear implantation: enlarged cochlear versus enlarged vestibular aqueduct (common cavity excluded). Int J Otolaryngol. 2016;2016:6591684. https://doi.org/10.1155/2016/6591684.",
+   "vi": "Bianchin G, Polizzi V, Formigoni P, et al. Cerebrospinal fluid leak in cochlear implantation: enlarged cochlear versus enlarged vestibular aqueduct (common cavity excluded). Int J Otolaryngol. 2016;2016:6591684. https://doi.org/10.1155/2016/6591684.",
+   "no_translate": true
+  },
+  {
+   "id": "s129",
+   "en": "Filipo R, D’Elia C, Covelli E, et al. Haematoma after cochlear implantation: management of a minor complication. Acta Otolaryngol. 2010;130:108–13. https://doi. org/10.3109/00016480902939657.",
+   "vi": "Filipo R, D’Elia C, Covelli E, et al. Haematoma after cochlear implantation: management of a minor complication. Acta Otolaryngol. 2010;130:108–13. https://doi. org/10.3109/00016480902939657.",
+   "no_translate": true
+  },
+  {
+   "id": "s130",
+   "en": "Zaubitzer L, Schaefer E, Wallhaeuser-Franke E, et al. Methods for measuring pre-, intra-, and postoperative skin thickness for cochlear implants. J Otol. 2022;17:72–7. https://doi.org/10.1016/j. joto.2021.12.001.",
+   "vi": "Zaubitzer L, Schaefer E, Wallhaeuser-Franke E, et al. Methods for measuring pre-, intra-, and postoperative skin thickness for cochlear implants. J Otol. 2022;17:72–7. https://doi.org/10.1016/j. joto.2021.12.001.",
+   "no_translate": true
+  },
+  {
+   "id": "s131",
+   "en": "Günther S, Baumann U, Stöver T. Early fitting in cochlear implantation: benefits and limits. Otol Neurotol. 2018;39:e250. https:// doi.org/10.1097/MAO.0000000000001745.",
+   "vi": "Günther S, Baumann U, Stöver T. Early fitting in cochlear implantation: benefits and limits. Otol Neurotol. 2018;39:e250. https:// doi.org/10.1097/MAO.0000000000001745.",
+   "no_translate": true
+  },
+  {
+   "id": "s132",
+   "en": "Davids T, Ramsden JD, Gordon KA, et al. Soft tissue complications after small incision pediatric cochlear implantation. Laryngoscope. 2009;119:980–3. https://doi.org/10.1002/ lary.20204.",
+   "vi": "Davids T, Ramsden JD, Gordon KA, et al. Soft tissue complications after small incision pediatric cochlear implantation. Laryngoscope. 2009;119:980–3. https://doi.org/10.1002/ lary.20204.",
+   "no_translate": true
+  },
+  {
+   "id": "s133",
+   "en": "Gawecki W, Karlik M, Borucki L, et al. Skin flap complica-tions after cochlear implantations. Eur Arch Otorhinolaryngol. 2016;273:4175–83. https://doi.org/10.1007/s00405-016-4107-1. 101. Geraghty M, Fagan P, Moisidis E. Management of cochlear implant device extrusion: case series and literature review. J Laryngol Otol. 2014;128(Suppl):S55–8. https://doi.org/10.1017/ S002221511300323X.",
+   "vi": "Gawecki W, Karlik M, Borucki L, et al. Skin flap complica-tions after cochlear implantations. Eur Arch Otorhinolaryngol. 2016;273:4175–83. https://doi.org/10.1007/s00405-016-4107-1. 101. Geraghty M, Fagan P, Moisidis E. Management of cochlear implant device extrusion: case series and literature review. J Laryngol Otol. 2014;128(Suppl):S55–8. https://doi.org/10.1017/ S002221511300323X.",
+   "no_translate": true
+  },
+  {
+   "id": "s134",
+   "en": "Lindquist NR, Vinh DB, Appelbaum EN, et al. Microvascular free tissue transfer and cochlear implants: a case series and literature review. Laryngoscope. 2020;130:1552–7. https://doi.org/10.1002/ lary.28300.",
+   "vi": "Lindquist NR, Vinh DB, Appelbaum EN, et al. Microvascular free tissue transfer and cochlear implants: a case series and literature review. Laryngoscope. 2020;130:1552–7. https://doi.org/10.1002/ lary.28300.",
+   "no_translate": true
+  },
+  {
+   "id": "s135",
+   "en": "Dietz A, Wennström M, Lehtimäki A, et al. Electrode migration after cochlear implant surgery: more common than expected? Eur Arch Otorhinolaryngol. 2016;273:1411–8. https://doi. org/10.1007/s00405-015-3716-4.",
+   "vi": "Dietz A, Wennström M, Lehtimäki A, et al. Electrode migration after cochlear implant surgery: more common than expected? Eur Arch Otorhinolaryngol. 2016;273:1411–8. https://doi. org/10.1007/s00405-015-3716-4.",
+   "no_translate": true
+  },
+  {
+   "id": "s136",
+   "en": "Lindquist NR, Cass ND, Patro A, et al. HiRes ultra series recall: failure rates and revision speech recognition outcomes. Otol Neurotol. 2022;43:e738–45. https://doi.org/10.1097/ MAO.0000000000003598.",
+   "vi": "Lindquist NR, Cass ND, Patro A, et al. HiRes ultra series recall: failure rates and revision speech recognition outcomes. Otol Neurotol. 2022;43:e738–45. https://doi.org/10.1097/ MAO.0000000000003598.",
+   "no_translate": true
+  },
+  {
+   "id": "s137",
+   "en": "Lane C, Zimmerman K, Agrawal S, Parnes L. Cochlear implant failures and reimplantation: a 30-year analysis and literature review. Laryngoscope. 2020;130:782–9. https://doi.org/10.1002/ lary.28071.",
+   "vi": "Lane C, Zimmerman K, Agrawal S, Parnes L. Cochlear implant failures and reimplantation: a 30-year analysis and literature review. Laryngoscope. 2020;130:782–9. https://doi.org/10.1002/ lary.28071.",
+   "no_translate": true
+  },
+  {
+   "id": "s138",
+   "en": "Wang JT, Wang AY, Psarros C, et al. Rates of revision and device failure in cochlear implant surgery: A 30-year experience. Laryngoscope. 2014;124(10):2393–9. https://doi.org/10.1002/ lary.24649.",
+   "vi": "Wang JT, Wang AY, Psarros C, et al. Rates of revision and device failure in cochlear implant surgery: A 30-year experience. Laryngoscope. 2014;124(10):2393–9. https://doi.org/10.1002/ lary.24649.",
+   "no_translate": true
+  },
+  {
+   "id": "s139",
+   "en": "Stevens SM, Dougherty H, Wenstrup L, et al. Is hard failure still a common indication for revision surgery in adult cochlear implant recipients? Otol Neurotol. 2019;40:321. https://doi.org/10.1097/ MAO.0000000000002118.",
+   "vi": "Stevens SM, Dougherty H, Wenstrup L, et al. Is hard failure still a common indication for revision surgery in adult cochlear implant recipients? Otol Neurotol. 2019;40:321. https://doi.org/10.1097/ MAO.0000000000002118.",
+   "no_translate": true
+  },
+  {
+   "id": "s140",
+   "en": "Balkany TJ, Hodges AV, Buchman CA, et al. Cochlear implant soft failures consensus development conference statement. Otol Neurotol. 2005;26:815–8. https://doi.org/10.1097/01. mao.0000178150.44505.52.",
+   "vi": "Balkany TJ, Hodges AV, Buchman CA, et al. Cochlear implant soft failures consensus development conference statement. Otol Neurotol. 2005;26:815–8. https://doi.org/10.1097/01. mao.0000178150.44505.52.",
+   "no_translate": true
+  },
+  {
+   "id": "s141",
+   "en": "Enticott JC, Tari S, Koh SM, et al. Cochlear implant and vestibular function. Otol Neurotol. 2006;27:824. https://doi.org/10.1097/01. mao.0000227903.47483.a6.",
+   "vi": "Enticott JC, Tari S, Koh SM, et al. Cochlear implant and vestibular function. Otol Neurotol. 2006;27:824. https://doi.org/10.1097/01. mao.0000227903.47483.a6.",
+   "no_translate": true
+  },
+  {
+   "id": "s142",
+   "en": "Hänsel T, Gauger U, Bernhard N, et al. Meta-analysis of subjective complaints of vertigo and vestibular tests after cochlear implantation. Laryngoscope. 2018;128:2110–23. https://doi.org/10.1002/ lary.27071.",
+   "vi": "Hänsel T, Gauger U, Bernhard N, et al. Meta-analysis of subjective complaints of vertigo and vestibular tests after cochlear implantation. Laryngoscope. 2018;128:2110–23. https://doi.org/10.1002/ lary.27071.",
+   "no_translate": true
+  },
+  {
+   "id": "s143",
+   "en": "Melvin T-AN, Della Santina CC, Carey JP, Migliaccio AA. The effects of cochlear implantation on vestibular function. Otol Neurotol. 2009;30:87–94.",
+   "vi": "Melvin T-AN, Della Santina CC, Carey JP, Migliaccio AA. The effects of cochlear implantation on vestibular function. Otol Neurotol. 2009;30:87–94.",
+   "no_translate": true
+  },
+  {
+   "id": "s144",
+   "en": "Buchman CA, Joy J, Hodges A, Telischi FF, Balkany TJ. Vestibular effects of cochlear implantation. Laryngoscope. 2004;114 https:// doi.org/10.1097/00005537-200410001-00001.",
+   "vi": "Buchman CA, Joy J, Hodges A, Telischi FF, Balkany TJ. Vestibular effects of cochlear implantation. Laryngoscope. 2004;114 https:// doi.org/10.1097/00005537-200410001-00001.",
+   "no_translate": true
+  },
+  {
+   "id": "s145",
+   "en": "Woodson EA, Aaron K, Nguyen-Huynh A, et al. Mythbusters! The truth about common misconceptions in cochlear implantation. Semin Hear. 2021;42:352–64. https://doi. org/10.1055/s-0041-1739368.",
+   "vi": "Woodson EA, Aaron K, Nguyen-Huynh A, et al. Mythbusters! The truth about common misconceptions in cochlear implantation. Semin Hear. 2021;42:352–64. https://doi. org/10.1055/s-0041-1739368.",
+   "no_translate": true
+  },
+  {
+   "id": "s146",
+   "en": "Ibrahim I, da Silva SD, Segal B, Zeitouni A. Effect of cochlear implant surgery on vestibular function: meta-analysis study. J Otolaryngol Head Neck Surg. 2017;46:44. https://doi.org/10.1186/ s40463-017-0224-0.",
+   "vi": "Ibrahim I, da Silva SD, Segal B, Zeitouni A. Effect of cochlear implant surgery on vestibular function: meta-analysis study. J Otolaryngol Head Neck Surg. 2017;46:44. https://doi.org/10.1186/ s40463-017-0224-0.",
+   "no_translate": true
+  },
+  {
+   "id": "s147",
+   "en": "Bigelow DC, Kay DJ, Rafter KO, et al. Facial nerve stimulation from cochlear implants. Am J Otol. 1998;19:163–9.",
+   "vi": "Bigelow DC, Kay DJ, Rafter KO, et al. Facial nerve stimulation from cochlear implants. Am J Otol. 1998;19:163–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s148",
+   "en": "Espahbodi M, Sweeney AD, Lennon KJ, Wanna GB. Facial nerve stimulation associated with cochlear implant use following temporal bone fractures. Am J Otolaryngol. 2015;36:578–82. https:// doi.org/10.1016/j.amjoto.2015.04.003.",
+   "vi": "Espahbodi M, Sweeney AD, Lennon KJ, Wanna GB. Facial nerve stimulation associated with cochlear implant use following temporal bone fractures. Am J Otolaryngol. 2015;36:578–82. https:// doi.org/10.1016/j.amjoto.2015.04.003.",
+   "no_translate": true
+  },
+  {
+   "id": "s149",
+   "en": "Berrettini S, Vito A, Bruschini L, et al. Facial nerve stimulation after cochlear implantation: our experience. Acta Otorhinolaryngol Ital. 2011;31:11–6.",
+   "vi": "Berrettini S, Vito A, Bruschini L, et al. Facial nerve stimulation after cochlear implantation: our experience. Acta Otorhinolaryngol Ital. 2011;31:11–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s150",
+   "en": "Hoppe U, Hocke T, Hast A, Iro H. Maximum preimplanta-tion monosyllabic score as predictor of cochlear implant outcome. HNO. 2019;67:62–8. https://doi.org/10.1007/ s00106-019-0648-0.",
+   "vi": "Hoppe U, Hocke T, Hast A, Iro H. Maximum preimplanta-tion monosyllabic score as predictor of cochlear implant outcome. HNO. 2019;67:62–8. https://doi.org/10.1007/ s00106-019-0648-0.",
+   "no_translate": true
+  },
+  {
+   "id": "s151",
+   "en": "NIH consensus conference. Cochlear implants in adults and chil-dren. JAMA. 1995;274:1955–61.",
+   "vi": "NIH consensus conference. Cochlear implants in adults and chil-dren. JAMA. 1995;274:1955–61.",
+   "no_translate": true
+  },
+  {
+   "id": "s152",
+   "en": "McRackan TR, Hand BN, Cochlear Implant Quality of Life Development Consortium, et al. Cochlear implant quality of life (CIQOL): development of a profile instrument (CIQOL-35 profile) and a global measure (CIQOL-10 global). J Speech Lang Hear Res. 2019;62:3554–63. https://doi. org/10.1044/2019_JSLHR-H- 19-0142.",
+   "vi": "McRackan TR, Hand BN, Cochlear Implant Quality of Life Development Consortium, et al. Cochlear implant quality of life (CIQOL): development of a profile instrument (CIQOL-35 profile) and a global measure (CIQOL-10 global). J Speech Lang Hear Res. 2019;62:3554–63. https://doi. org/10.1044/2019_JSLHR-H- 19-0142.",
+   "no_translate": true
+  },
+  {
+   "id": "s153",
+   "en": "McRackan TR, Hand BN, Velozo CA, et al. Development of the cochlear implant quality of life item bank. Ear Hear. 2019;40:1016–24. https://doi.org/10.1097/ AUD.0000000000000684.",
+   "vi": "McRackan TR, Hand BN, Velozo CA, et al. Development of the cochlear implant quality of life item bank. Ear Hear. 2019;40:1016–24. https://doi.org/10.1097/ AUD.0000000000000684.",
+   "no_translate": true
+  },
+  {
+   "id": "s154",
+   "en": "Goudey B, Plant K, Kiral I, et al. A multi-center analysis of factors associated with hearing outcome for 2,735 adults with cochlear implants. Trends Hear. 2021;25:23312165211037525. https://doi. org/10.1177/23312165211037525.",
+   "vi": "Goudey B, Plant K, Kiral I, et al. A multi-center analysis of factors associated with hearing outcome for 2,735 adults with cochlear implants. Trends Hear. 2021;25:23312165211037525. https://doi. org/10.1177/23312165211037525.",
+   "no_translate": true
+  },
+  {
+   "id": "s155",
+   "en": "Zhao EE, Dornhoffer JR, Loftus C, et al. Association of patient-related factors with adult cochlear implant speech recognition outcomes: a meta-analysis. JAMA Otolaryngol. 2020;146:613–20. https://doi.org/10.1001/jamaoto.2020.0662.",
+   "vi": "Zhao EE, Dornhoffer JR, Loftus C, et al. Association of patient-related factors with adult cochlear implant speech recognition outcomes: a meta-analysis. JAMA Otolaryngol. 2020;146:613–20. https://doi.org/10.1001/jamaoto.2020.0662.",
+   "no_translate": true
+  },
+  {
+   "id": "s156",
+   "en": "Cheng Y-S, Svirsky MA. Meta-analysis—correlation between spiral ganglion cell counts and speech perception with a cochlear implant. Audiol Res. 2021;11:220–6. https://doi.org/10.3390/ audiolres11020020.",
+   "vi": "Cheng Y-S, Svirsky MA. Meta-analysis—correlation between spiral ganglion cell counts and speech perception with a cochlear implant. Audiol Res. 2021;11:220–6. https://doi.org/10.3390/ audiolres11020020.",
+   "no_translate": true
+  },
+  {
+   "id": "s157",
+   "en": "Kramer S, Vasil KJ, Adunka OF, et al. Cognitive functions in adult Cochlear implant users, Cochlear implant candidates, and Normal-hearing listeners. Laryngosc Investig Otolaryngol. 2018;3:304–10. https://doi.org/10.1002/lio2.172.",
+   "vi": "Kramer S, Vasil KJ, Adunka OF, et al. Cognitive functions in adult Cochlear implant users, Cochlear implant candidates, and Normal-hearing listeners. Laryngosc Investig Otolaryngol. 2018;3:304–10. https://doi.org/10.1002/lio2.172.",
+   "no_translate": true
+  },
+  {
+   "id": "s158",
+   "en": "Moberly AC. A surgeon-scientist’s perspective and review of cognitive-linguistic contributions to adult cochlear implant outcomes. Laryngosc Investig Otolaryngol. 2020;5:1176–83. https:// doi.org/10.1002/lio2.494.",
+   "vi": "Moberly AC. A surgeon-scientist’s perspective and review of cognitive-linguistic contributions to adult cochlear implant outcomes. Laryngosc Investig Otolaryngol. 2020;5:1176–83. https:// doi.org/10.1002/lio2.494.",
+   "no_translate": true
+  },
+  {
+   "id": "s159",
+   "en": "Finley CC, Holden TA, Holden LK, et al. Role of electrode placement as a contributor to variability in cochlear implant outcomes. Otol Neurotol. 2008;29:920–8. https://doi.org/10.1097/ MAO.0b013e318184f492.",
+   "vi": "Finley CC, Holden TA, Holden LK, et al. Role of electrode placement as a contributor to variability in cochlear implant outcomes. Otol Neurotol. 2008;29:920–8. https://doi.org/10.1097/ MAO.0b013e318184f492.",
+   "no_translate": true
+  },
+  {
+   "id": "s160",
+   "en": "Incerti PV, Ching TYC, Cowan R. A systematic review of electric-acoustic stimulation: device fitting ranges, outcomes, and clinical fitting practices. Trends Amplif. 2013;17:3–26. https://doi. org/10.1177/1084713813480857.",
+   "vi": "Incerti PV, Ching TYC, Cowan R. A systematic review of electric-acoustic stimulation: device fitting ranges, outcomes, and clinical fitting practices. Trends Amplif. 2013;17:3–26. https://doi. org/10.1177/1084713813480857.",
+   "no_translate": true
+  },
+  {
+   "id": "s161",
+   "en": "Gifford RH, Davis TJ, Sunderhaus LW, et al. Combined elec-tric and acoustic stimulation with hearing preservation: effect of Cochlear implant low-frequency Cutoff on speech understanding and perceived listening difficulty. Ear Hear. 2017;38:539–53. https://doi.org/10.1097/AUD.0000000000000418.",
+   "vi": "Gifford RH, Davis TJ, Sunderhaus LW, et al. Combined elec-tric and acoustic stimulation with hearing preservation: effect of Cochlear implant low-frequency Cutoff on speech understanding and perceived listening difficulty. Ear Hear. 2017;38:539–53. https://doi.org/10.1097/AUD.0000000000000418.",
+   "no_translate": true
+  },
+  {
+   "id": "s162",
+   "en": "Dornhoffer JR, Reddy P, Ma C, et al. Use of auditory train-ing and its influence on early Cochlear implant outcomes in adults. Otol Neurotol. 2022;43:e165. https://doi.org/10.1097/ MAO.0000000000003417.",
+   "vi": "Dornhoffer JR, Reddy P, Ma C, et al. Use of auditory train-ing and its influence on early Cochlear implant outcomes in adults. Otol Neurotol. 2022;43:e165. https://doi.org/10.1097/ MAO.0000000000003417.",
+   "no_translate": true
+  },
+  {
+   "id": "s163",
+   "en": "Chow K, Kaul VF, Levine-Madoff J, et al. Does auditory envi-ronment predict speech perception outcomes in elderly Cochlear implant patients? Audiol Neurootol. 2021;26:378–86. https://doi. org/10.1159/000513637.",
+   "vi": "Chow K, Kaul VF, Levine-Madoff J, et al. Does auditory envi-ronment predict speech perception outcomes in elderly Cochlear implant patients? Audiol Neurootol. 2021;26:378–86. https://doi. org/10.1159/000513637.",
+   "no_translate": true
+  },
+  {
+   "id": "s164",
+   "en": "Holder JT, Gifford RH. Effect of increased daily Cochlear implant use on auditory perception in adults. J Speech Lang Hear Res. 2021;64:4044–55. https://doi. org/10.1044/2021_JSLHR-21-00066.",
+   "vi": "Holder JT, Gifford RH. Effect of increased daily Cochlear implant use on auditory perception in adults. J Speech Lang Hear Res. 2021;64:4044–55. https://doi. org/10.1044/2021_JSLHR-21-00066.",
+   "no_translate": true
+  },
+  {
+   "id": "s165",
+   "en": "Holder JT, Dwyer NC, Gifford RH. Duration of processor use per day is significantly correlated with speech recognition abilities in adults with Cochlear implants. Otol Neurotol. 2020;41:e227–31. https://doi.org/10.1097/MAO.0000000000002477.",
+   "vi": "Holder JT, Dwyer NC, Gifford RH. Duration of processor use per day is significantly correlated with speech recognition abilities in adults with Cochlear implants. Otol Neurotol. 2020;41:e227–31. https://doi.org/10.1097/MAO.0000000000002477.",
+   "no_translate": true
+  },
+  {
+   "id": "s166",
+   "en": "Shearer AE, Hansen MR. Auditory synaptopathy, auditory neurop-athy, and cochlear implantation. Laryngosc Investig Otolaryngol. 2019;4:429–40. https://doi.org/10.1002/lio2.288.",
+   "vi": "Shearer AE, Hansen MR. Auditory synaptopathy, auditory neurop-athy, and cochlear implantation. Laryngosc Investig Otolaryngol. 2019;4:429–40. https://doi.org/10.1002/lio2.288.",
+   "no_translate": true
+  },
+  {
+   "id": "s167",
+   "en": "De Siati RD, Rosenzweig F, Gersdorff G, et al. Auditory neurop-athy spectrum disorders: from diagnosis to treatment: literature review and case reports. J Clin Med. 2020;9:1074. https://doi. org/10.3390/jcm9041074.",
+   "vi": "De Siati RD, Rosenzweig F, Gersdorff G, et al. Auditory neurop-athy spectrum disorders: from diagnosis to treatment: literature review and case reports. J Clin Med. 2020;9:1074. https://doi. org/10.3390/jcm9041074.",
+   "no_translate": true
+  },
+  {
+   "id": "s168",
+   "en": "Lubner RJ, Knoll RM, Trakimas DR, et al. Long-term cochlear implantation outcomes in patients following head injury. Laryngosc Investig Otolaryngol. 2020;5:485–96. https://doi. org/10.1002/lio2.378.",
+   "vi": "Lubner RJ, Knoll RM, Trakimas DR, et al. Long-term cochlear implantation outcomes in patients following head injury. Laryngosc Investig Otolaryngol. 2020;5:485–96. https://doi. org/10.1002/lio2.378.",
+   "no_translate": true
+  },
+  {
+   "id": "s169",
+   "en": "Lindquist NR, Stapp M, Choi JS, et al. Cochlear implantation after traumatic brain injury without otic capsule fracture: a case report and literature review. Am J Otolaryngol. 2020;41:102512. https:// doi.org/10.1016/j.amjoto.2020.102512.",
+   "vi": "Lindquist NR, Stapp M, Choi JS, et al. Cochlear implantation after traumatic brain injury without otic capsule fracture: a case report and literature review. Am J Otolaryngol. 2020;41:102512. https:// doi.org/10.1016/j.amjoto.2020.102512.",
+   "no_translate": true
+  },
+  {
+   "id": "s170",
+   "en": "Carlson ML, Breen JT, Driscoll CL, et al. Cochlear implantation in patients with neurofibromatosis type 2: variables affecting auditory performance. Otol Neurotol. 2012;33:853–62. https://doi. org/10.1097/MAO.0b013e318254fba5.",
+   "vi": "Carlson ML, Breen JT, Driscoll CL, et al. Cochlear implantation in patients with neurofibromatosis type 2: variables affecting auditory performance. Otol Neurotol. 2012;33:853–62. https://doi. org/10.1097/MAO.0b013e318254fba5.",
+   "no_translate": true
+  },
+  {
+   "id": "s171",
+   "en": "Lustig LR, Yeagle J, Driscoll CLW, et al. Cochlear implanta-tion in patients with neurofibromatosis type 2 and bilateral vestibular schwannoma. Otol Neurotol. 2006;27:512. https://doi. org/10.1097/01.mao.0000217351.86925.51.",
+   "vi": "Lustig LR, Yeagle J, Driscoll CLW, et al. Cochlear implanta-tion in patients with neurofibromatosis type 2 and bilateral vestibular schwannoma. Otol Neurotol. 2006;27:512. https://doi. org/10.1097/01.mao.0000217351.86925.51.",
+   "no_translate": true
+  },
+  {
+   "id": "s172",
+   "en": "Patel NS, Carlson ML, Link MJ, et al. Cochlear implantation after radiosurgery for vestibular schwannoma. J Neurosurg. 2021;135:126–35. https://doi.org/10.3171/2020.4.JNS201069. 141. Longino ES, Manzoor NF, Cass ND, et al. Cochlear implanta-tion outcomes in observed vestibular schwannoma: a preliminary report. Otolaryngol Head Neck Surg. 2022;167:149–54. https:// doi.org/10.1177/01945998211045903.",
+   "vi": "Patel NS, Carlson ML, Link MJ, et al. Cochlear implantation after radiosurgery for vestibular schwannoma. J Neurosurg. 2021;135:126–35. https://doi.org/10.3171/2020.4.JNS201069. 141. Longino ES, Manzoor NF, Cass ND, et al. Cochlear implanta-tion outcomes in observed vestibular schwannoma: a preliminary report. Otolaryngol Head Neck Surg. 2022;167:149–54. https:// doi.org/10.1177/01945998211045903.",
+   "no_translate": true
+  },
+  {
+   "id": "s173",
+   "en": "Singhal K, Singhal J, Muzaffar J, et al. Outcomes of Cochlear implantation in patients with post-meningitis deafness: a systematic review and narrative synthesis. J Int Adv Otol. 2020;16:395–410. https://doi.org/10.5152/iao.2020.9040.",
+   "vi": "Singhal K, Singhal J, Muzaffar J, et al. Outcomes of Cochlear implantation in patients with post-meningitis deafness: a systematic review and narrative synthesis. J Int Adv Otol. 2020;16:395–410. https://doi.org/10.5152/iao.2020.9040.",
+   "no_translate": true
+  },
+  {
+   "id": "s174",
+   "en": "Teoh SW, Pisoni DB, Miyamoto RT. Cochlear implan-tation in adults with prelingual deafness. Part I clinical results. Laryngoscope. 2004;114:1536–40. https://doi. org/10.1097/00005537-200409000-00006.",
+   "vi": "Teoh SW, Pisoni DB, Miyamoto RT. Cochlear implan-tation in adults with prelingual deafness. Part I clinical results. Laryngoscope. 2004;114:1536–40. https://doi. org/10.1097/00005537-200409000-00006.",
+   "no_translate": true
+  },
+  {
+   "id": "s175",
+   "en": "Chao TN, Levi J, O’Reilly RC. How old is too old for cochlear implantation for congenital bilateral sensorineural hearing loss? Laryngoscope. 2018;128:2221–2. https://doi.org/10.1002/ lary.27134.",
+   "vi": "Chao TN, Levi J, O’Reilly RC. How old is too old for cochlear implantation for congenital bilateral sensorineural hearing loss? Laryngoscope. 2018;128:2221–2. https://doi.org/10.1002/ lary.27134.",
+   "no_translate": true
+  },
+  {
+   "id": "s176",
+   "en": "Straatman LV, Huinck WJ, Langereis MC, et al. Cochlear implan-tation in late-implanted prelingually deafened adults: changes in quality of life. Otol Neurotol. 2014;35:253–9. https://doi. org/10.1097/MAO.0b013e3182a4758e.",
+   "vi": "Straatman LV, Huinck WJ, Langereis MC, et al. Cochlear implan-tation in late-implanted prelingually deafened adults: changes in quality of life. Otol Neurotol. 2014;35:253–9. https://doi. org/10.1097/MAO.0b013e3182a4758e.",
+   "no_translate": true
+  },
+  {
+   "id": "s177",
+   "en": "Ovari A, Hühnlein L, Nguyen-Dalinger D, et al. Functional out-comes and quality of life after cochlear implantation in patients with long-term deafness. J Clin Med. 2022;11:5156. https://doi. org/10.3390/jcm11175156.",
+   "vi": "Ovari A, Hühnlein L, Nguyen-Dalinger D, et al. Functional out-comes and quality of life after cochlear implantation in patients with long-term deafness. J Clin Med. 2022;11:5156. https://doi. org/10.3390/jcm11175156.",
+   "no_translate": true
+  },
+  {
+   "id": "s178",
+   "en": "Brown KD, Balkany TJ. Benefits of bilateral cochlear implantation: a review. Curr Opin Otolaryngol Head Neck Surg. 2007;15:315–8. https://doi.org/10.1097/MOO.0b013e3282ef3d3e.",
+   "vi": "Brown KD, Balkany TJ. Benefits of bilateral cochlear implantation: a review. Curr Opin Otolaryngol Head Neck Surg. 2007;15:315–8. https://doi.org/10.1097/MOO.0b013e3282ef3d3e.",
+   "no_translate": true
+  },
+  {
+   "id": "s179",
+   "en": "Wanna GB, Gifford RH, McRackan TR, et al. Bilateral cochlear implantation. Otolaryngol Clin N Am. 2012;45:81–9. https://doi. org/10.1016/j.otc.2011.08.018.",
+   "vi": "Wanna GB, Gifford RH, McRackan TR, et al. Bilateral cochlear implantation. Otolaryngol Clin N Am. 2012;45:81–9. https://doi. org/10.1016/j.otc.2011.08.018.",
+   "no_translate": true
+  },
+  {
+   "id": "s180",
+   "en": "Gifford RH, Dorman MF. Bimodal hearing or bilateral cochlear implants? Ask the patient. Ear Hear. 2019;40:501. https://doi. org/10.1097/AUD.0000000000000657.",
+   "vi": "Gifford RH, Dorman MF. Bimodal hearing or bilateral cochlear implants? Ask the patient. Ear Hear. 2019;40:501. https://doi. org/10.1097/AUD.0000000000000657.",
+   "no_translate": true
+  },
+  {
+   "id": "s181",
+   "en": "Misztal C, Peña S, Martinez D, et al. Comparison of speech test outcomes after Cochlear implantation in patients with and without asymmetric hearing loss. Otol Neurotol. 2022;43:559–66. https:// doi.org/10.1097/MAO.0000000000003515.",
+   "vi": "Misztal C, Peña S, Martinez D, et al. Comparison of speech test outcomes after Cochlear implantation in patients with and without asymmetric hearing loss. Otol Neurotol. 2022;43:559–66. https:// doi.org/10.1097/MAO.0000000000003515.",
+   "no_translate": true
+  },
+  {
+   "id": "s182",
+   "en": "Sydlowski SA, Farrokhian N, Carrozza M, et al. (Even off-label) cochlear implantation in single-sided deafness and asymmetric hearing loss results in measurable objective and subjective benefit. Otol Neurotol. 2022;43:e895–902. https://doi.org/10.1097/ MAO.0000000000003623.",
+   "vi": "Sydlowski SA, Farrokhian N, Carrozza M, et al. (Even off-label) cochlear implantation in single-sided deafness and asymmetric hearing loss results in measurable objective and subjective benefit. Otol Neurotol. 2022;43:e895–902. https://doi.org/10.1097/ MAO.0000000000003623.",
+   "no_translate": true
+  },
+  {
+   "id": "s183",
+   "en": "Spitzer ER, Waltzman SB, Landsberger DM, Friedmann DR. Acceptance and benefits of electro-acoustic stimulation for conventional-length electrode arrays. AUD. 2021;26:17–26. https://doi.org/10.1159/000507975.",
+   "vi": "Spitzer ER, Waltzman SB, Landsberger DM, Friedmann DR. Acceptance and benefits of electro-acoustic stimulation for conventional-length electrode arrays. AUD. 2021;26:17–26. https://doi.org/10.1159/000507975.",
+   "no_translate": true
+  },
+  {
+   "id": "s184",
+   "en": "Gifford RH, Grantham DW, Sheffield SW, et al. Localization and interaural time difference (ITD) thresholds for cochlear implant recipients with preserved acoustic hearing in the implanted ear. Hear Res. 2014;312:28–37. https://doi.org/10.1016/j. heares.2014.02.007.",
+   "vi": "Gifford RH, Grantham DW, Sheffield SW, et al. Localization and interaural time difference (ITD) thresholds for cochlear implant recipients with preserved acoustic hearing in the implanted ear. Hear Res. 2014;312:28–37. https://doi.org/10.1016/j. heares.2014.02.007.",
+   "no_translate": true
+  },
+  {
+   "id": "s185",
+   "en": "Perkins E, Lee J, Manzoor N, et al. The reality of hear-ing preservation in cochlear implantation: who is utilizing EAS? Otol Neurotol. 2021;42:832–7. https://doi.org/10.1097/ MAO.0000000000003074.",
+   "vi": "Perkins E, Lee J, Manzoor N, et al. The reality of hear-ing preservation in cochlear implantation: who is utilizing EAS? Otol Neurotol. 2021;42:832–7. https://doi.org/10.1097/ MAO.0000000000003074.",
+   "no_translate": true
+  },
+  {
+   "id": "s186",
+   "en": "Van de Heyning P, Vermeire K, Diebl M, et al. Incapacitating unilateral tinnitus in single-sided deafness treated by cochlear implantation. Ann Otol Rhinol Laryngol. 2008;117:645–52. https://doi.org/10.1177/000348940811700903.",
+   "vi": "Van de Heyning P, Vermeire K, Diebl M, et al. Incapacitating unilateral tinnitus in single-sided deafness treated by cochlear implantation. Ann Otol Rhinol Laryngol. 2008;117:645–52. https://doi.org/10.1177/000348940811700903.",
+   "no_translate": true
+  },
+  {
+   "id": "s187",
+   "en": "Peter N, Liyanage N, Pfiffner F, et al. The influence of cochlear implantation on tinnitus in patients with single-sided deafness: a systematic review. Otolaryngol Head Neck Surg. 2019;161:576–88. https://doi.org/10.1177/0194599819846084. 157. Levy DA, Lee JA, Nguyen SA, et al. Cochlear implantation for treatment of tinnitus in single-sided deafness: a systematic review and meta-analysis. Otol Neurotol. 2020;41:e1004–12. https://doi. org/10.1097/MAO.0000000000002711.",
+   "vi": "Peter N, Liyanage N, Pfiffner F, et al. The influence of cochlear implantation on tinnitus in patients with single-sided deafness: a systematic review. Otolaryngol Head Neck Surg. 2019;161:576–88. https://doi.org/10.1177/0194599819846084. 157. Levy DA, Lee JA, Nguyen SA, et al. Cochlear implantation for treatment of tinnitus in single-sided deafness: a systematic review and meta-analysis. Otol Neurotol. 2020;41:e1004–12. https://doi. org/10.1097/MAO.0000000000002711.",
+   "no_translate": true
+  },
+  {
+   "id": "s188",
+   "en": "Ramakers GGJ, van Zon A, Stegeman I, Grolman W. The effect of cochlear implantation on tinnitus in patients with bilateral hearing loss: a systematic review. Laryngoscope. 2015;125:2584–92. https://doi.org/10.1002/lary.25370.",
+   "vi": "Ramakers GGJ, van Zon A, Stegeman I, Grolman W. The effect of cochlear implantation on tinnitus in patients with bilateral hearing loss: a systematic review. Laryngoscope. 2015;125:2584–92. https://doi.org/10.1002/lary.25370.",
+   "no_translate": true
+  },
+  {
+   "id": "s189",
+   "en": "van Zon A, Smulders YE, Ramakers GGJ, et al. Effect of unilat-eral and simultaneous bilateral cochlear implantation on tinnitus: a prospective study. Laryngoscope. 2016;126:956–61. https://doi. org/10.1002/lary.25493.",
+   "vi": "van Zon A, Smulders YE, Ramakers GGJ, et al. Effect of unilat-eral and simultaneous bilateral cochlear implantation on tinnitus: a prospective study. Laryngoscope. 2016;126:956–61. https://doi. org/10.1002/lary.25493.",
+   "no_translate": true
+  },
+  {
+   "id": "s190",
+   "en": "Cowan B, Oska S, Arianpour K, et al. A systematic review of cochlear implantation in temporal bone fractures and the significance of otic capsule involvement. Otol Neurotol. 2020;41:1309. https://doi.org/10.1097/MAO.0000000000002779.",
+   "vi": "Cowan B, Oska S, Arianpour K, et al. A systematic review of cochlear implantation in temporal bone fractures and the significance of otic capsule involvement. Otol Neurotol. 2020;41:1309. https://doi.org/10.1097/MAO.0000000000002779.",
+   "no_translate": true
+  },
+  {
+   "id": "s191",
+   "en": "Caye-Thomasen P, Dam MS, Omland SH, Mantoni M. Cochlear ossification in patients with profound hearing loss following bacterial meningitis. Acta Otolaryngol. 2012;132:720–5. https://doi. org/10.3109/00016489.2012.656323.",
+   "vi": "Caye-Thomasen P, Dam MS, Omland SH, Mantoni M. Cochlear ossification in patients with profound hearing loss following bacterial meningitis. Acta Otolaryngol. 2012;132:720–5. https://doi. org/10.3109/00016489.2012.656323.",
+   "no_translate": true
+  },
+  {
+   "id": "s192",
+   "en": "Isaacson B, Roland PS, Wright CG. Anatomy of the middle-turn cochleostomy. Laryngoscope. 2008;118:2200–4. https://doi. org/10.1097/MLG.0b013e318182ee1c.",
+   "vi": "Isaacson B, Roland PS, Wright CG. Anatomy of the middle-turn cochleostomy. Laryngoscope. 2008;118:2200–4. https://doi. org/10.1097/MLG.0b013e318182ee1c.",
+   "no_translate": true
+  },
+  {
+   "id": "s193",
+   "en": "Millar DA, Hillman TA, Shelton C. Implantation of the ossi-fied cochlear: management with the split electrode array. Laryngoscope. 2005;115:2155–60. https://doi.org/10.1097/01. MLG.0000181494.21654.5E.",
+   "vi": "Millar DA, Hillman TA, Shelton C. Implantation of the ossi-fied cochlear: management with the split electrode array. Laryngoscope. 2005;115:2155–60. https://doi.org/10.1097/01. MLG.0000181494.21654.5E.",
+   "no_translate": true
+  },
+  {
+   "id": "s194",
+   "en": "Kiefer J, Weber A, Pfennigdorff T, von Ilberg C. Scala vestibuli insertion in cochlear implantation: a valuable alternative for cases with obstructed scalar tympani. ORL J Otorhinolaryngol Relat Spec. 2000;62:251–6. https://doi.org/10.1159/000027755.",
+   "vi": "Kiefer J, Weber A, Pfennigdorff T, von Ilberg C. Scala vestibuli insertion in cochlear implantation: a valuable alternative for cases with obstructed scalar tympani. ORL J Otorhinolaryngol Relat Spec. 2000;62:251–6. https://doi.org/10.1159/000027755.",
+   "no_translate": true
+  },
+  {
+   "id": "s195",
+   "en": "Balkany T, Bird PA, Hodges AV, et al. Surgical tech-nique for implantation of the totally ossified cochlear. Laryngoscope. 1998;108:988–92. org/10.1097/00005537-199807000-00007. 166. El-Kashlan HK, Telian SA. Cochlear implantation in the https://doi. chronically diseased ear. Curr Opin Otolaryngol Head Neck Surg. 2004;12:384–6. https://doi.org/10.1097/01. moo.0000134439.99357.c9.",
+   "vi": "Balkany T, Bird PA, Hodges AV, et al. Surgical tech-nique for implantation of the totally ossified cochlear. Laryngoscope. 1998;108:988–92. org/10.1097/00005537-199807000-00007. 166. El-Kashlan HK, Telian SA. Cochlear implantation in the https://doi. chronically diseased ear. Curr Opin Otolaryngol Head Neck Surg. 2004;12:384–6. https://doi.org/10.1097/01. moo.0000134439.99357.c9.",
+   "no_translate": true
+  },
+  {
+   "id": "s196",
+   "en": "Free RH, Falcioni M, Di Trapani G, et al. The role of subtotal petrosectomy in cochlear implant surgery–a report of 32 cases and review on indications. Otol Neurotol. 2013;34:1033. https://doi. org/10.1097/MAO.0b013e318289841b.",
+   "vi": "Free RH, Falcioni M, Di Trapani G, et al. The role of subtotal petrosectomy in cochlear implant surgery–a report of 32 cases and review on indications. Otol Neurotol. 2013;34:1033. https://doi. org/10.1097/MAO.0b013e318289841b.",
+   "no_translate": true
+  },
+  {
+   "id": "s197",
+   "en": "Hunter JB, Fernando SJ, Bennett ML, et al. Cochlear implantation in canal wall down mastoid cavities. Otolaryngol Head Neck Surg. 2016;155:312–6. https://doi.org/10.1177/0194599816641064. 169. Hunter JB, O’Connell BP, Wanna GB. Systematic review and meta-analysis of surgical complications following cochlear implantation in canal wall down mastoid cavities. Otolaryngol Head Neck Surg. 2016;155:555–63. https://doi.org/10.1177/0194599816651239. 170. Szyma ń ski M, Ataide A, Linder T. The use of subtotal petrosec-tomy in cochlear implant candidates with chronic otitis media. Eur Arch Otorhinolaryngol. 2016;273:363–70. https://doi. org/10.1007/s00405-015-3573-1.",
+   "vi": "Hunter JB, Fernando SJ, Bennett ML, et al. Cochlear implantation in canal wall down mastoid cavities. Otolaryngol Head Neck Surg. 2016;155:312–6. https://doi.org/10.1177/0194599816641064. 169. Hunter JB, O’Connell BP, Wanna GB. Systematic review and meta-analysis of surgical complications following cochlear implantation in canal wall down mastoid cavities. Otolaryngol Head Neck Surg. 2016;155:555–63. https://doi.org/10.1177/0194599816651239. 170. Szyma ń ski M, Ataide A, Linder T. The use of subtotal petrosec-tomy in cochlear implant candidates with chronic otitis media. Eur Arch Otorhinolaryngol. 2016;273:363–70. https://doi. org/10.1007/s00405-015-3573-1.",
+   "no_translate": true
+  },
+  {
+   "id": "s198",
+   "en": "Reis M, Boisvert I, Looi V, da Cruz M. Speech recog-nition outcomes after Cochlear reimplantation surgery. Trends Hear. 2017;21:2331216517706398. https://doi. org/10.1177/2331216517706398.",
+   "vi": "Reis M, Boisvert I, Looi V, da Cruz M. Speech recog-nition outcomes after Cochlear reimplantation surgery. Trends Hear. 2017;21:2331216517706398. https://doi. org/10.1177/2331216517706398.",
+   "no_translate": true
+  }
+ ],
+ "vocab": [
+  {
+   "id": "sensorineural-hearing-loss",
+   "term": "sensorineural hearing loss",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛnsəriˈnjʊərəl ˈhɪərɪŋ lɒs/",
+   "meaning_vi": "nghe kém tiếp nhận",
+   "category": "disease",
+   "level": 1,
+   "definition_vi": "Nghe kém do tổn thương ốc tai hoặc dây thần kinh thính giác.",
+   "abbreviation": "SNHL",
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "sensorineural hearing loss",
+     "vi_surface": "nghe kém tiếp nhận"
+    }
+   ]
+  },
+  {
+   "id": "facial-recess",
+   "term": "facial recess",
+   "pos": "noun phrase",
+   "ipa": "/ˈfeɪʃəl ˈriːsɛs/",
+   "meaning_vi": "ngách mặt",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Khoang giữa dây VII đoạn chũm và thừng nhĩ, đường vào hòm nhĩ từ chũm.",
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "facial recess",
+     "vi_surface": "ngách mặt"
+    },
+    {
+     "sentence_id": "s23",
+     "surface": "facial recess",
+     "vi_surface": "ngách mặt"
+    },
+    {
+     "sentence_id": "s25",
+     "surface": "facial recess",
+     "vi_surface": "ngách mặt"
+    }
+   ]
+  },
+  {
+   "id": "meningitis",
+   "term": "meningitis",
+   "pos": "noun",
+   "ipa": "/ˌmɛnɪnˈdʒaɪtɪs/",
+   "meaning_vi": "viêm màng não",
+   "category": "disease",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "mening-",
+     "type": "root",
+     "meaning_vi": "màng não"
+    },
+    {
+     "part": "-itis",
+     "type": "suffix",
+     "meaning_vi": "viêm"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "meningitis",
+     "vi_surface": "viêm màng não"
+    },
+    {
+     "sentence_id": "s11",
+     "surface": "meningitis",
+     "vi_surface": "viêm màng não"
+    }
+   ]
+  },
+  {
+   "id": "subtotal-petrosectomy",
+   "term": "subtotal petrosectomy",
+   "pos": "noun phrase",
+   "ipa": "/sʌbˈtoʊtəl ˌpɛtroʊˈsɛktəmi/",
+   "meaning_vi": "cắt xương đá bán phần",
+   "category": "procedure",
+   "level": 3,
+   "definition_vi": "Lấy bỏ các tế bào khí xương thái dương, bít ống tai và vòi nhĩ.",
+   "morphology": [
+    {
+     "part": "petr-",
+     "type": "root",
+     "meaning_vi": "đá"
+    },
+    {
+     "part": "-ectomy",
+     "type": "suffix",
+     "meaning_vi": "cắt bỏ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "subtotal petrosectomy",
+     "vi_surface": "cắt xương đá bán phần"
+    },
+    {
+     "sentence_id": "s7",
+     "surface": "subtotal petrosectomy",
+     "vi_surface": "cắt xương đá bán phần"
+    }
+   ]
+  },
+  {
+   "id": "external-auditory-canal",
+   "term": "external auditory canal",
+   "pos": "noun phrase",
+   "ipa": "/ɪkˈstɜːrnəl ˈɔːdɪtɔːri kəˈnæl/",
+   "meaning_vi": "ống tai ngoài",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "EAC",
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "external auditory canal",
+     "vi_surface": "ống tai ngoài"
+    }
+   ]
+  },
+  {
+   "id": "graft",
+   "term": "graft",
+   "pos": "noun",
+   "ipa": "/ɡræft/",
+   "meaning_vi": "mảnh ghép",
+   "category": "procedure",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "graft",
+     "vi_surface": "ghép"
+    }
+   ]
+  },
+  {
+   "id": "mastoid",
+   "term": "mastoid",
+   "pos": "noun",
+   "ipa": "/ˈmæstɔɪd/",
+   "meaning_vi": "xương chũm",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần xương thái dương sau tai, chứa các tế bào khí.",
+   "morphology": [
+    {
+     "part": "mast-",
+     "type": "root",
+     "meaning_vi": "vú"
+    },
+    {
+     "part": "-oid",
+     "type": "suffix",
+     "meaning_vi": "giống như"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "mastoid",
+     "vi_surface": "chũm"
+    },
+    {
+     "sentence_id": "s11",
+     "surface": "mastoid",
+     "vi_surface": "xương chũm"
+    },
+    {
+     "sentence_id": "s26",
+     "surface": "mastoid",
+     "vi_surface": "xương chũm"
+    }
+   ]
+  },
+  {
+   "id": "meatoplasty",
+   "term": "meatoplasty",
+   "pos": "noun",
+   "ipa": "/miˈætəˌplæsti/",
+   "meaning_vi": "tạo hình cửa tai",
+   "category": "procedure",
+   "level": 3,
+   "morphology": [
+    {
+     "part": "meat(us)",
+     "type": "root",
+     "meaning_vi": "ống, lỗ"
+    },
+    {
+     "part": "-plasty",
+     "type": "suffix",
+     "meaning_vi": "tạo hình"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "meatoplasties"
+    }
+   ]
+  },
+  {
+   "id": "cholesteatoma",
+   "term": "cholesteatoma",
+   "pos": "noun",
+   "ipa": "/koʊˌlɛstiəˈtoʊmə/",
+   "meaning_vi": "cholesteatoma",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Khối biểu mô sừng hóa phát triển trong tai giữa, phá hủy xương.",
+   "morphology": [
+    {
+     "part": "chole-",
+     "type": "root",
+     "meaning_vi": "mật"
+    },
+    {
+     "part": "steat-",
+     "type": "root",
+     "meaning_vi": "mỡ"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "cholesteatoma",
+     "vi_surface": "cholesteatoma"
+    }
+   ]
+  },
+  {
+   "id": "cochlea",
+   "term": "cochlea",
+   "pos": "noun",
+   "ipa": "/ˈkoʊkliə/",
+   "meaning_vi": "ốc tai",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần tai trong hình xoắn ốc, chứa cơ quan thính giác.",
+   "occurrences": [
+    {
+     "sentence_id": "s11",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    },
+    {
+     "sentence_id": "s20",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "semicircular-canal",
+   "term": "semicircular canal",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛmiˈsɜːrkjələr kəˈnæl/",
+   "meaning_vi": "ống bán khuyên",
+   "category": "anatomy",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "semi-",
+     "type": "prefix",
+     "meaning_vi": "nửa"
+    },
+    {
+     "part": "circul-",
+     "type": "root",
+     "meaning_vi": "vòng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s11",
+     "surface": "semicircular canals",
+     "vi_surface": "ống bán khuyên"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "semicircular canals",
+     "vi_surface": "ống bán khuyên"
+    }
+   ]
+  },
+  {
+   "id": "vestibule",
+   "term": "vestibule",
+   "pos": "noun",
+   "ipa": "/ˈvɛstɪbjuːl/",
+   "meaning_vi": "tiền đình",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s11",
+     "surface": "vestibule",
+     "vi_surface": "tiền đình"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "vestibule",
+     "vi_surface": "tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "t2-weighted",
+   "term": "T2-weighted",
+   "pos": "adjective",
+   "ipa": "/tiː tuː ˈweɪtɪd/",
+   "meaning_vi": "ảnh T2",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Chuỗi xung MRI trong đó dịch có tín hiệu cao.",
+   "occurrences": [
+    {
+     "sentence_id": "s11",
+     "surface": "T2-weighted"
+    },
+    {
+     "sentence_id": "s15",
+     "surface": "T2-weighted"
+    }
+   ]
+  },
+  {
+   "id": "enhancement",
+   "term": "enhancement",
+   "pos": "noun",
+   "ipa": "/ɪnˈhænsmənt/",
+   "meaning_vi": "ngấm thuốc",
+   "category": "sign",
+   "level": 2,
+   "definition_vi": "Tăng tín hiệu sau tiêm thuốc cản quang.",
+   "occurrences": [
+    {
+     "sentence_id": "s11",
+     "surface": "enhancement"
+    }
+   ]
+  },
+  {
+   "id": "membranous-labyrinth",
+   "term": "membranous labyrinth",
+   "pos": "noun phrase",
+   "ipa": "/ˈmɛmbrənəs ˈlæbərɪnθ/",
+   "meaning_vi": "mê nhĩ màng",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "membranous labyrinth",
+     "vi_surface": "mê nhĩ màng"
+    }
+   ]
+  },
+  {
+   "id": "single-sided-deafness",
+   "term": "single-sided deafness",
+   "pos": "noun phrase",
+   "ipa": "/ˈsɪŋɡəl ˈsaɪdɪd ˈdɛfnəs/",
+   "meaning_vi": "điếc một bên",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Một tai điếc nặng, tai kia nghe bình thường.",
+   "abbreviation": "SSD",
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "single-sided deafness",
+     "vi_surface": "điếc một bên"
+    }
+   ]
+  },
+  {
+   "id": "temporal-bone",
+   "term": "temporal bone",
+   "pos": "noun phrase",
+   "ipa": "/ˈtɛmpərəl boʊn/",
+   "meaning_vi": "xương thái dương",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Xương ở hai bên nền sọ, chứa tai giữa và tai trong.",
+   "morphology": [
+    {
+     "part": "tempor-",
+     "type": "root",
+     "meaning_vi": "thái dương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s14",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    },
+    {
+     "sentence_id": "s15",
+     "surface": "temporal bones",
+     "vi_surface": "xương thái dương"
+    }
+   ]
+  },
+  {
+   "id": "ossification",
+   "term": "ossification",
+   "pos": "noun",
+   "ipa": "/ˌɑːsɪfɪˈkeɪʃən/",
+   "meaning_vi": "cốt hóa",
+   "category": "physiology",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "oss-",
+     "type": "root",
+     "meaning_vi": "xương"
+    },
+    {
+     "part": "-fication",
+     "type": "suffix",
+     "meaning_vi": "sự tạo thành"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s14",
+     "surface": "ossification",
+     "vi_surface": "cốt hóa"
+    }
+   ]
+  },
+  {
+   "id": "labyrinth",
+   "term": "labyrinth",
+   "pos": "noun",
+   "ipa": "/ˈlæbərɪnθ/",
+   "meaning_vi": "mê nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Tai trong, gồm ốc tai và hệ tiền đình.",
+   "occurrences": [
+    {
+     "sentence_id": "s15",
+     "surface": "labyrinth",
+     "vi_surface": "mê nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "device-failure",
+   "term": "device failure",
+   "pos": "noun phrase",
+   "ipa": "/dɪˈvaɪs ˈfeɪljər/",
+   "meaning_vi": "hỏng thiết bị",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Thiết bị cấy ngừng hoạt động hoặc hoạt động kém.",
+   "occurrences": [
+    {
+     "sentence_id": "s18",
+     "surface": "device failure",
+     "vi_surface": "hỏng cứng"
+    }
+   ]
+  },
+  {
+   "id": "electrode-array",
+   "term": "electrode array",
+   "pos": "noun phrase",
+   "ipa": "/ɪˈlɛktroʊd əˈreɪ/",
+   "meaning_vi": "dải điện cực",
+   "category": "instrument",
+   "level": 2,
+   "definition_vi": "Dãy điện cực luồn vào ốc tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s20",
+     "surface": "electrode array",
+     "vi_surface": "dải điện cực"
+    },
+    {
+     "sentence_id": "s22",
+     "surface": "electrode array",
+     "vi_surface": "dải điện cực"
+    },
+    {
+     "sentence_id": "s28",
+     "surface": "electrode array",
+     "vi_surface": "dải điện cực"
+    }
+   ]
+  },
+  {
+   "id": "electrode",
+   "term": "electrode",
+   "pos": "noun",
+   "ipa": "/ɪˈlɛktroʊd/",
+   "meaning_vi": "điện cực",
+   "category": "instrument",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s23",
+     "surface": "electrode",
+     "vi_surface": "điện cực"
+    },
+    {
+     "sentence_id": "s24",
+     "surface": "electrode",
+     "vi_surface": "điện cực"
+    },
+    {
+     "sentence_id": "s25",
+     "surface": "electrode",
+     "vi_surface": "điện cực"
+    }
+   ]
+  },
+  {
+   "id": "cochleostomy",
+   "term": "cochleostomy",
+   "pos": "noun",
+   "ipa": "/ˌkɒkliˈɒstəmi/",
+   "meaning_vi": "mở ốc tai",
+   "category": "procedure",
+   "level": 2,
+   "definition_vi": "Khoan lỗ vào thang nhĩ để luồn điện cực.",
+   "morphology": [
+    {
+     "part": "cochle-",
+     "type": "root",
+     "meaning_vi": "ốc tai"
+    },
+    {
+     "part": "-ostomy",
+     "type": "suffix",
+     "meaning_vi": "mở lỗ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s25",
+     "surface": "cochleostomy",
+     "vi_surface": "mở ốc tai"
+    }
+   ]
+  }
+ ]
+}

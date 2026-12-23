@@ -650,6 +650,31 @@
    ]
   },
   {
+   "id": "feedback",
+   "term": "feedback",
+   "pos": "noun",
+   "ipa": "/ˈfiːdbæk/",
+   "meaning_vi": "hú",
+   "category": "symptom",
+   "level": 2,
+   "definition_vi": "Tiếng rít do âm từ loa quay lại micro.",
+   "occurrences": [
+    {
+     "sentence_id": "s16",
+     "surface": "feedback",
+     "vi_surface": "hú"
+    },
+    {
+     "sentence_id": "s18",
+     "surface": "feedback"
+    },
+    {
+     "sentence_id": "s20",
+     "surface": "feedback"
+    }
+   ]
+  },
+  {
    "id": "cochlea",
    "term": "cochlea",
    "pos": "noun",
@@ -790,6 +815,23 @@
      "sentence_id": "s32",
      "surface": "cochlear implants",
      "vi_surface": "ốc tai điện tử"
+    }
+   ]
+  },
+  {
+   "id": "hearing-aid",
+   "term": "hearing aid",
+   "pos": "noun phrase",
+   "ipa": "/ˈhɪərɪŋ eɪd/",
+   "meaning_vi": "máy trợ thính",
+   "category": "instrument",
+   "level": 1,
+   "definition_vi": "Thiết bị khuếch đại âm đeo ở tai.",
+   "occurrences": [
+    {
+     "sentence_id": "s32",
+     "surface": "hearing aids",
+     "vi_surface": "máy trợ thính"
     }
    ]
   },
@@ -959,6 +1001,35 @@
      "sentence_id": "s51",
      "surface": "recruitment",
      "vi_surface": "hiện tượng hồi thính"
+    }
+   ]
+  },
+  {
+   "id": "presbycusis",
+   "term": "presbycusis",
+   "pos": "noun",
+   "ipa": "/ˌprɛzbɪˈkjuːsɪs/",
+   "meaning_vi": "lão thính",
+   "category": "disease",
+   "level": 1,
+   "definition_vi": "Nghe kém tiếp nhận do tuổi già.",
+   "morphology": [
+    {
+     "part": "presby-",
+     "type": "root",
+     "meaning_vi": "già"
+    },
+    {
+     "part": "acus-",
+     "type": "root",
+     "meaning_vi": "nghe"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s53",
+     "surface": "presbycusis",
+     "vi_surface": "lão thính"
     }
    ]
   }

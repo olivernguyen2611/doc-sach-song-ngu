@@ -1609,6 +1609,22 @@
    ]
   },
   {
+   "id": "feedback",
+   "term": "feedback",
+   "pos": "noun",
+   "ipa": "/ˈfiːdbæk/",
+   "meaning_vi": "hú",
+   "category": "symptom",
+   "level": 2,
+   "definition_vi": "Tiếng rít do âm từ loa quay lại micro.",
+   "occurrences": [
+    {
+     "sentence_id": "s14",
+     "surface": "feedback"
+    }
+   ]
+  },
+  {
    "id": "otologist",
    "term": "otologist",
    "pos": "noun",

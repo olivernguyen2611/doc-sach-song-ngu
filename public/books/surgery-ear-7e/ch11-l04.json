@@ -405,6 +405,31 @@
    ]
   },
   {
+   "id": "bone-conduction",
+   "term": "bone conduction",
+   "pos": "noun phrase",
+   "ipa": "/boʊn kənˈdʌkʃən/",
+   "meaning_vi": "dẫn truyền xương",
+   "category": "physiology",
+   "level": 1,
+   "definition_vi": "Âm truyền qua xương sọ thẳng vào ốc tai.",
+   "abbreviation": "BC",
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "bone conduction"
+    },
+    {
+     "sentence_id": "s9",
+     "surface": "bone conduction"
+    },
+    {
+     "sentence_id": "s10",
+     "surface": "bone conduction"
+    }
+   ]
+  },
+  {
    "id": "weber-test",
    "term": "Weber test",
    "pos": "noun phrase",
@@ -652,6 +677,22 @@
      "sentence_id": "s20",
      "surface": "pulsatile tinnitus",
      "vi_surface": "ù tai theo nhịp mạch"
+    }
+   ]
+  },
+  {
+   "id": "compression",
+   "term": "compression",
+   "pos": "noun",
+   "ipa": "/kəmˈprɛʃən/",
+   "meaning_vi": "nén",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Khuếch đại âm nhỏ nhiều hơn âm lớn để vừa dải nghe còn lại.",
+   "occurrences": [
+    {
+     "sentence_id": "s21",
+     "surface": "compression"
     }
    ]
   },
