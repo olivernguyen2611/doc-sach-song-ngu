@@ -1,0 +1,1081 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch04",
+ "lesson_id": "ch04-l03",
+ "title_en": "Impedance Matching",
+ "title_vi": "Phối hợp trở kháng",
+ "specialty": "ent",
+ "source": {
+  "pages": "60-62"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "60"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s7",
+    "s8",
+    "s9"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s10",
+    "s11",
+    "s12"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s13",
+    "s14",
+    "s15"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s16",
+    "s17",
+    "s18"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "page_marker",
+   "page": "61"
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s19",
+    "s20",
+    "s21",
+    "s22"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s23",
+    "s24",
+    "s25"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s26"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s27",
+    "s28"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "figure",
+   "image": "images/ch04-l03-fig1.webp",
+   "alt_vi": "Hình 4.8 Ốc tai được biểu diễn dưới dạng sơ đồ như một ống được duỗi thẳng. Kích thước các sóng hình sin biểu thị áp suấ",
+   "caption_sentence_ids": [
+    "s34",
+    "s35",
+    "s36",
+    "s37"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "page_marker",
+   "page": "62"
+  },
+  {
+   "id": "b16",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s38"
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s39"
+   ]
+  },
+  {
+   "id": "b18",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44",
+    "s45"
+   ]
+  },
+  {
+   "id": "b19",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s46",
+    "s47",
+    "s48"
+   ]
+  },
+  {
+   "id": "b20",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s49"
+   ]
+  },
+  {
+   "id": "b21",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s50",
+    "s51",
+    "s52",
+    "s53",
+    "s54",
+    "s55",
+    "s56",
+    "s57",
+    "s58",
+    "s59",
+    "s60"
+   ]
+  },
+  {
+   "id": "b22",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s61",
+    "s62",
+    "s63",
+    "s64",
+    "s65"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Impedance Matching",
+   "vi": "Phối hợp trở kháng"
+  },
+  {
+   "id": "s2",
+   "en": "When trying to transfer energy from one medium to another, the amount of energy being transferred depends on the relative properties of the two mediums.",
+   "vi": "Khi truyền năng lượng từ môi trường này sang môi trường khác, lượng năng lượng được truyền phụ thuộc vào tính chất tương đối của hai môi trường."
+  },
+  {
+   "id": "s3",
+   "en": "Acoustic energy can only be propagated, reflected or changed into heat, and better matching of acoustic impedances between two mediums leads to more efficient energy transfer.",
+   "vi": "Năng lượng âm chỉ có thể được lan truyền, phản xạ hoặc biến thành nhiệt, và trở kháng âm học giữa hai môi trường càng phù hợp thì truyền năng lượng càng hiệu quả."
+  },
+  {
+   "id": "s4",
+   "en": "A fundamental problem with the ear is that acoustic energy in air is not well matched to drive the impedance load of cochlear fluids and membranes.",
+   "vi": "Một vấn đề cơ bản của tai là năng lượng âm trong không khí không phù hợp tốt để kích thích tải trở kháng của dịch và các màng ốc tai."
+  },
+  {
+   "id": "s5",
+   "en": "Most energy would reflect off the oval window without some kind of lever to increase pressure.",
+   "vi": "Phần lớn năng lượng sẽ phản xạ khỏi cửa sổ bầu dục nếu không có một dạng đòn bẩy nào đó làm tăng áp suất."
+  },
+  {
+   "id": "s6",
+   "en": "Levers or transformers exchange one parameter for another, but no energy is added, such that the gain made possible by the middle ear is a gain in pressure at the footplate or inner ear, rather than a gain in total energy.",
+   "vi": "Đòn bẩy hay bộ biến đổi hoán đổi một thông số lấy một thông số khác, nhưng không thêm năng lượng, vì vậy mức khuếch đại mà tai giữa tạo ra là khuếch đại áp suất tại đế xương bàn đạp hay tai trong, chứ không phải khuếch đại tổng năng lượng."
+  },
+  {
+   "id": "s7",
+   "en": "In the middle ear, the most important impedance matching function (although not perfect) is the area ratio between the size of the tympanic membrane and oval window (a variation on the hydraulic press principle) seen in Fig. 4.5.",
+   "vi": "Ở tai giữa, chức năng phối hợp trở kháng quan trọng nhất (dù không hoàn hảo) là tỉ lệ diện tích giữa màng nhĩ và cửa sổ bầu dục (một biến thể của nguyên lý máy ép thủy lực), như thấy ở Hình 4.5."
+  },
+  {
+   "id": "s8",
+   "en": "While other types of levers, such as the “ossicular lever” due to different lengths of the incus and malleus [6] and the catenary lever [7] due to the curved shape of the TM, may exist, they are not important contributors to pressure gain in the human middle ear.",
+   "vi": "Dù các loại đòn bẩy khác có thể tồn tại, như “đòn bẩy xương con” do chiều dài khác nhau của xương đe và xương búa [6] và đòn bẩy dây treo (catenary lever) [7] do hình dạng cong của màng nhĩ, chúng không phải là yếu tố đóng góp quan trọng vào khuếch đại áp suất ở tai giữa người."
+  },
+  {
+   "id": "s9",
+   "en": "In this area ratio kind of lever, large volume velocity and low pressure at the TM are exchanged for large pressure and low volume velocity at the oval window (Fig. 4.5).",
+   "vi": "Trong kiểu đòn bẩy tỉ lệ diện tích này, vận tốc thể tích lớn và áp suất thấp tại màng nhĩ được hoán đổi thành áp suất lớn và vận tốc thể tích thấp tại cửa sổ bầu dục (Hình 4.5)."
+  },
+  {
+   "id": "s10",
+   "en": "The TM area in humans is about 66 mm, and the footplate area is about 3.2 mm [8], which creates a ratio of about 20:1, correlating with a roughly 26 dB increase in pressure.",
+   "vi": "Diện tích màng nhĩ ở người khoảng 66 mm<sup>2</sup>, và diện tích đế xương bàn đạp khoảng 3,2 mm<sup>2</sup> [8], tạo ra tỉ lệ khoảng 20:1, tương ứng mức tăng áp suất khoảng 26 dB."
+  },
+  {
+   "id": "s11",
+   "en": "However, the TM is not an ideal piston at high frequencies, because it breaks up into multimodal vibrations as seen in Fig. 4.5, so that the effective lever ratio is much less than 26 dB at higher frequencies.",
+   "vi": "Tuy nhiên, màng nhĩ không phải là một piston lý tưởng ở tần số cao, vì nó tách thành dao động đa kiểu như thấy ở Hình 4.5, khiến tỉ lệ đòn bẩy hiệu dụng thấp hơn nhiều so với 26 dB ở tần số cao."
+  },
+  {
+   "id": "s12",
+   "en": "In a classic experiment, Kurokawa and Goode [9] measured how much extra sound pressure was needed to vibrate the stapes footplate at equivalent amplitudes with and without the middle ear (Fig. 4.6) and found that the gain provided by the middle ear was roughly 20–25 dB at lower frequencies (which is almost exactly what we might predict from the area ratios) but was much less at higher frequencies where the TM breaks up into multimodal vibrations.",
+   "vi": "Trong một thực nghiệm kinh điển, Kurokawa và Goode [9] đã đo lượng áp suất âm tăng thêm cần để làm rung đế xương bàn đạp với biên độ tương đương khi có và không có tai giữa (Hình 4.6), và thấy rằng mức khuếch đại do tai giữa tạo ra vào khoảng 20–25 dB ở tần số thấp (gần như đúng bằng mức dự đoán từ tỉ lệ diện tích) nhưng thấp hơn nhiều ở tần số cao, nơi màng nhĩ tách thành dao động đa kiểu."
+  },
+  {
+   "id": "s13",
+   "en": "<b>Fig. 4.6</b> Pressure gain in 6 fresh temporal bones provided at the footplate by the middle ear, as determined by the increase in EAC pressure required to achieve the same stapes displacement with and without the middle ear in place.",
+   "vi": "<b>Hình 4.6</b> Khuếch đại áp suất do tai giữa tạo ra tại đế xương bàn đạp ở 6 xương thái dương tươi, được xác định bằng mức tăng áp suất EAC cần thiết để đạt cùng độ dịch chuyển xương bàn đạp khi có và không có tai giữa."
+  },
+  {
+   "id": "s14",
+   "en": "It can be seen that the middle ear adds substantial gain at low frequencies below about 800 Hz, but above this frequency, the efficiency of the pressure gain transformer drops rapidly.",
+   "vi": "Có thể thấy tai giữa tạo khuếch đại đáng kể ở tần số thấp dưới khoảng 800 Hz, nhưng trên tần số này hiệu suất của bộ biến đổi khuếch đại áp suất giảm nhanh."
+  },
+  {
+   "id": "s15",
+   "en": "(Adapted with permission from Kurokawa and Goode [9])",
+   "vi": "(Adapted with permission from Kurokawa and Goode [9])"
+  },
+  {
+   "id": "s16",
+   "en": "Aibara et al. [10] actually measured the pressure in the vestibule and calculated the pressure gain from the external ear canal to the inner ear (Fig. 4.7).",
+   "vi": "Aibara và cs. [10] đã thực sự đo áp suất trong tiền đình và tính mức khuếch đại áp suất từ ống tai ngoài đến tai trong (Hình 4.7)."
+  },
+  {
+   "id": "s17",
+   "en": "The pressure transfer function in the inner ear is a bandpass that is best between 1 and 3 kHz, where the middle ear is most efficient.",
+   "vi": "Hàm truyền áp suất ở tai trong có dạng thông dải, tốt nhất trong khoảng 1 đến 3 kHz, nơi tai giữa hiệu quả nhất."
+  },
+  {
+   "id": "s18",
+   "en": "While it might be expected that the gain would be 20 dB lower in the lower frequencies in Fig. 4.7 without the middle ear, based on Fig. 4.6, some of the annular ligament impedance impacts the low frequency pressure gain from the middle ear to the vestibule.",
+   "vi": "Dù có thể nghĩ rằng, dựa trên Hình 4.6, khi không có tai giữa mức khuếch đại ở Hình 4.7 sẽ thấp hơn 20 dB ở các tần số thấp, một phần trở kháng của dây chằng vòng có ảnh hưởng đến khuếch đại áp suất tần số thấp từ tai giữa vào tiền đình."
+  },
+  {
+   "id": "s19",
+   "en": "<b>Fig. 4.7</b> Actual pressure gain measured in the vestibule relative to EAC pressure.",
+   "vi": "<b>Hình 4.7</b> Khuếch đại áp suất thực tế đo trong tiền đình so với áp suất EAC."
+  },
+  {
+   "id": "s20",
+   "en": "The pressure gain is a bandpass between 0.5 and about 3 kHz.",
+   "vi": "Khuếch đại áp suất có dạng thông dải trong khoảng 0,5 đến khoảng 3 kHz."
+  },
+  {
+   "id": "s21",
+   "en": "The upper panel is the magnitude, and the lower panel the phase of the gain.",
+   "vi": "Khung trên là độ lớn, khung dưới là pha của mức khuếch đại."
+  },
+  {
+   "id": "s22",
+   "en": "(Adapted from Aibara et al. with permission [10])",
+   "vi": "(Adapted from Aibara et al. with permission [10])"
+  },
+  {
+   "id": "s23",
+   "en": "No middle ear surgery can restore normal hearing without recreating this lever ratio.",
+   "vi": "Không phẫu thuật tai giữa nào có thể phục hồi sức nghe bình thường nếu không tái tạo được tỉ lệ đòn bẩy này."
+  },
+  {
+   "id": "s24",
+   "en": "It is important to appreciate that a vibrating TM is the engine of impedance matching.",
+   "vi": "Cần hiểu rằng một màng nhĩ dao động được là động cơ của phối hợp trở kháng."
+  },
+  {
+   "id": "s25",
+   "en": "If there is middle ear fluid, the TM is thickened, or the TM has a perforation which acts as a pressure shunt, then normal hearing is impossible.",
+   "vi": "Nếu có dịch tai giữa, màng nhĩ dày lên, hoặc màng nhĩ thủng tạo đường tắt áp suất (pressure shunt), thì không thể có sức nghe bình thường."
+  },
+  {
+   "id": "s26",
+   "en": "Oval Window (OW) and Round Window (RW) Pressure Difference",
+   "vi": "Chênh lệch áp suất giữa cửa sổ bầu dục (OW) và cửa sổ tròn (RW)"
+  },
+  {
+   "id": "s27",
+   "en": "The driving force for basilar membrane vibration is not pressure at the OW, but the difference between OW and RW pressure (Fig. 4.8).",
+   "vi": "Lực dẫn động làm rung màng đáy không phải là áp suất tại OW mà là chênh lệch giữa áp suất OW và RW (Hình 4.8)."
+  },
+  {
+   "id": "s28",
+   "en": "Thus, we can manipulate this driving force by either increasing pressure at the oval window or by decreasing pressure at the round window.",
+   "vi": "Do đó, ta có thể điều chỉnh lực dẫn động này bằng cách tăng áp suất tại cửa sổ bầu dục hoặc giảm áp suất tại cửa sổ tròn."
+  },
+  {
+   "id": "s29",
+   "en": "Since the normal middle ear increases external canal pressure (ECP) by about 20–26 dB (10 to 20×) at the oval window relative to ECP, this factor dominates the OW-RW pressure difference.",
+   "vi": "Vì tai giữa bình thường làm tăng áp suất ống tai ngoài (external canal pressure – ECP) khoảng 20–26 dB (10 đến 20×) tại cửa sổ bầu dục so với ECP, yếu tố này chi phối chênh lệch áp suất OW–RW."
+  },
+  {
+   "id": "s30",
+   "en": "Dropping the pressure at the round window to a 1/10 of the ECP wouldn’t change the absolute pressure difference much.",
+   "vi": "Giảm áp suất tại cửa sổ tròn xuống còn 1/10 ECP sẽ không làm thay đổi nhiều chênh lệch áp suất tuyệt đối."
+  },
+  {
+   "id": "s31",
+   "en": "For instance, if the ECP was 100 pressure units (PU), and middle ear pressure gain increased it to 2000 PU (+26 dB), then the difference between the OW and RW pressure wouldn’t be much affected if we dropped the pressure at round window to 10 PU or left it at 100 PU.",
+   "vi": "Chẳng hạn, nếu ECP là 100 đơn vị áp suất (PU), và khuếch đại áp suất của tai giữa nâng lên 2000 PU (+26 dB), thì chênh lệch giữa áp suất OW và RW sẽ không bị ảnh hưởng nhiều dù ta giảm áp suất tại cửa sổ tròn xuống 10 PU hay để nguyên 100 PU."
+  },
+  {
+   "id": "s32",
+   "en": "Hence, in the normal ear, hearing is dominated by the pressure gain at the oval window, and shielding at the round window is not very important.",
+   "vi": "Do đó, ở tai bình thường, sức nghe được chi phối bởi khuếch đại áp suất tại cửa sổ bầu dục, và việc che chắn cửa sổ tròn không mấy quan trọng."
+  },
+  {
+   "id": "s33",
+   "en": "This has been termed ossicular coupling [11].",
+   "vi": "Điều này được gọi là ghép nối xương con (ossicular coupling) [11]."
+  },
+  {
+   "id": "s34",
+   "en": "<b>Fig. 4.8</b> The cochlea is represented schematically as a rolled-out tube.",
+   "vi": "<b>Hình 4.8</b> Ốc tai được biểu diễn dưới dạng sơ đồ như một ống được duỗi thẳng."
+  },
+  {
+   "id": "s35",
+   "en": "The size of the sinusoids represents the pressure.",
+   "vi": "Kích thước các sóng hình sin biểu thị áp suất."
+  },
+  {
+   "id": "s36",
+   "en": "The EAC pressure is augmented at the oval window (OW), by about 20 dB, and attenuated at the round window (RW), by the middle ear.",
+   "vi": "Áp suất EAC được tai giữa tăng cường tại cửa sổ bầu dục (OW) khoảng 20 dB và giảm bớt tại cửa sổ tròn (RW)."
+  },
+  {
+   "id": "s37",
+   "en": "The pressure difference between these two windows drives the basilar membrane vibrations",
+   "vi": "Chênh lệch áp suất giữa hai cửa sổ này làm rung màng đáy"
+  },
+  {
+   "id": "s38",
+   "en": "Middle Ear Pathology and Reconstruction",
+   "vi": "Bệnh lý tai giữa và tái tạo"
+  },
+  {
+   "id": "s39",
+   "en": "Acoustic Coupling",
+   "vi": "Ghép nối âm học"
+  },
+  {
+   "id": "s40",
+   "en": "If we were to lose the middle ear totally, we might expect a loss of about 20–30 dB (the gain of the middle ear).",
+   "vi": "Nếu mất hoàn toàn tai giữa, ta có thể dự đoán mất khoảng 20–30 dB (mức khuếch đại của tai giữa)."
+  },
+  {
+   "id": "s41",
+   "en": "In fact, we get a hearing loss of about 60 dB.",
+   "vi": "Thực tế, nghe kém khoảng 60 dB."
+  },
+  {
+   "id": "s42",
+   "en": "Again, this is because we need to consider not just the loss of pressure gain at the OW but the change in the difference of pressures between the OW and RW.",
+   "vi": "Một lần nữa, đó là vì ta cần xét không chỉ việc mất khuếch đại áp suất tại OW mà cả sự thay đổi chênh lệch áp suất giữa OW và RW."
+  },
+  {
+   "id": "s43",
+   "en": "With the middle ear missing, the pressure is almost the same at the oval and round windows.",
+   "vi": "Khi không có tai giữa, áp suất tại cửa sổ bầu dục và cửa sổ tròn gần như bằng nhau."
+  },
+  {
+   "id": "s44",
+   "en": "Actually, there is a small difference, which is about 1/100th of the external canal pressure (40 dB).",
+   "vi": "Thực ra có một chênh lệch nhỏ, khoảng 1/100 áp suất ống tai ngoài (−40 dB)."
+  },
+  {
+   "id": "s45",
+   "en": "So instead of the windows pressure difference in normal ears being ECP +20 dB, it is actually ECP 40 dB, a difference of 60 dB from the normal OW-RW pressure difference, hence the hearing loss in this range.",
+   "vi": "Như vậy, thay vì chênh lệch áp suất giữa hai cửa sổ ở tai bình thường là ECP +20 dB, nó thực tế là ECP −40 dB, chênh 60 dB so với chênh lệch áp suất OW–RW bình thường, do đó nghe kém ở mức này."
+  },
+  {
+   "id": "s46",
+   "en": "If we shielded the round window and dropped pressure here substantially relative to ECP (classic type IV Wullstein tympanoplasty [12]), then the entire ECP can drive the inner ear, and we would only lose the middle ear gain, perhaps leading to hearing to within 20 dB of normal (called acoustic coupling [8]).",
+   "vi": "Nếu ta che chắn cửa sổ tròn và giảm đáng kể áp suất tại đây so với ECP (chỉnh hình tai giữa Wullstein typ IV kinh điển [12]), thì toàn bộ ECP có thể dẫn động tai trong, và ta chỉ mất mức khuếch đại của tai giữa, có thể đưa sức nghe về trong vòng 20 dB so với bình thường (gọi là ghép nối âm học [8])."
+  },
+  {
+   "id": "s47",
+   "en": "This reconstruction requires that there is unimpeded access to the oval window (no attenuation from overlying scarring etc.) and that the round window can vibrate because there is actually air next to it via a connection to the eustachian tube (cavum minor).",
+   "vi": "Kiểu tái tạo này đòi hỏi đường tới cửa sổ bầu dục không bị cản trở (không bị sẹo phủ bên trên làm giảm áp suất, v.v.) và cửa sổ tròn có thể rung được nhờ thực sự có không khí cạnh nó qua đường thông với vòi nhĩ (hòm nhĩ nhỏ – cavum minor)."
+  },
+  {
+   "id": "s48",
+   "en": "In practice, scarring over the OW can attenuate pressure here, and it can be difficult to ventilate the RW region.",
+   "vi": "Trong thực hành, sẹo phủ OW có thể làm giảm áp suất tại đây, và có thể khó thông khí được vùng RW."
+  },
+  {
+   "id": "s49",
+   "en": "TM Perforations",
+   "vi": "Thủng màng nhĩ"
+  },
+  {
+   "id": "s50",
+   "en": "A hole in the TM decreases the area ratio for the lever in Fig. 4.5, but even in the low frequency region where the TM is actually an efficient piston, halving the area would only decrease the pressure gain by 6 dB.",
+   "vi": "Lỗ thủng màng nhĩ làm giảm tỉ lệ diện tích của đòn bẩy ở Hình 4.5, nhưng ngay cả ở vùng tần số thấp, nơi màng nhĩ thực sự là một piston hiệu quả, giảm một nửa diện tích cũng chỉ làm giảm khuếch đại áp suất 6 dB."
+  },
+  {
+   "id": "s51",
+   "en": "In practice, we get 20–30 dB hearing losses from a perforation of this size [13].",
+   "vi": "Trong thực tế, lỗ thủng cỡ này gây nghe kém 20–30 dB [13]."
+  },
+  {
+   "id": "s52",
+   "en": "Much of the hearing loss is because the perforation creates a pressure shunt that decreases trans-membrane pressure, particularly at the lower frequencies where wavelengths are very long.",
+   "vi": "Phần lớn mức nghe kém là do lỗ thủng tạo một đường tắt áp suất làm giảm áp suất xuyên màng, nhất là ở tần số thấp, nơi bước sóng rất dài."
+  },
+  {
+   "id": "s53",
+   "en": "The consequence is similar pressure on both sides of the TM.",
+   "vi": "Hệ quả là áp suất hai bên màng nhĩ gần như nhau."
+  },
+  {
+   "id": "s54",
+   "en": "The larger the hole, the bigger the pressure shunt, and the bigger the hearing loss [13–15].",
+   "vi": "Lỗ càng lớn, đường tắt áp suất càng lớn, và nghe kém càng nặng [13–15]."
+  },
+  {
+   "id": "s55",
+   "en": "Smaller holes tend to cause more low frequency hearing loss, which spreads into higher frequencies with increasing perforation size.",
+   "vi": "Lỗ nhỏ thường gây nghe kém tần số thấp nhiều hơn, lan dần sang tần số cao khi kích thước lỗ thủng tăng."
+  },
+  {
+   "id": "s56",
+   "en": "The size of the mastoid cavity also affects the degree of hearing loss [16] by decreasing the transmembrane pressure difference, as well.",
+   "vi": "Kích thước hốc chũm cũng ảnh hưởng đến mức độ nghe kém [16] do cũng làm giảm chênh lệch áp suất xuyên màng."
+  },
+  {
+   "id": "s57",
+   "en": "Smaller cavities have larger hearing losses for the same size of perforation.",
+   "vi": "Hốc nhỏ hơn gây nghe kém nhiều hơn với cùng kích thước lỗ thủng."
+  },
+  {
+   "id": "s58",
+   "en": "Interestingly, because of middle ear resonances, there is less hearing loss at 2 kHZ than at higher and lower frequencies [13].",
+   "vi": "Điều thú vị là, do các cộng hưởng của tai giữa, nghe kém ở 2 kHz ít hơn so với ở các tần số cao hơn và thấp hơn [13]."
+  },
+  {
+   "id": "s59",
+   "en": "The location of the perforation does not matter.",
+   "vi": "Vị trí lỗ thủng không quan trọng."
+  },
+  {
+   "id": "s60",
+   "en": "Round window phase protection does not effectively exist when considering the effects of perforations because the wavelengths of relevant auditory stimuli are too long for there to be much difference in pressure between OW and RW regardless of the site of the perforation.",
+   "vi": "Khi xét tác động của lỗ thủng, sự bảo vệ pha cửa sổ tròn trên thực tế không tồn tại, vì bước sóng của các kích thích thính giác liên quan quá dài để có thể tạo chênh lệch áp suất đáng kể giữa OW và RW, bất kể vị trí lỗ thủng."
+  },
+  {
+   "id": "s61",
+   "en": "The TM pressure difference can be restored with any kind of baffle that plugs the hole in the TM.",
+   "vi": "Chênh lệch áp suất qua màng nhĩ có thể được phục hồi bằng bất kỳ loại vách chắn nào bịt lỗ thủng."
+  },
+  {
+   "id": "s62",
+   "en": "In theory, if we could use native TM for tympanoplasty, perhaps it would restore normal hearing.",
+   "vi": "Về lý thuyết, nếu có thể dùng màng nhĩ tự thân để chỉnh hình tai giữa, có lẽ sẽ phục hồi được sức nghe bình thường."
+  },
+  {
+   "id": "s63",
+   "en": "However, in reality, the material we choose for repair doesn’t just create a baffle, it also loads the TM and changes the function of the rest of the TM.",
+   "vi": "Tuy nhiên, trên thực tế, vật liệu ta chọn để sửa chữa không chỉ tạo một vách chắn mà còn tạo tải lên màng nhĩ và làm thay đổi chức năng của phần màng nhĩ còn lại."
+  },
+  {
+   "id": "s64",
+   "en": "Our own work suggests that higher frequencies are more affected by massive and stiff reconstructions, such as cartilage, than the low frequencies.",
+   "vi": "Nghiên cứu của chính chúng tôi cho thấy tần số cao bị ảnh hưởng bởi các vật liệu tái tạo nặng và cứng như sụn nhiều hơn so với tần số thấp."
+  },
+  {
+   "id": "s65",
+   "en": "Clinical studies, however, seem to show similar hearing results with cartilage and fascia reconstructions [17], but there are many confounding factors in clinical outcomes, making it difficult to analyse this one variable.",
+   "vi": "Tuy nhiên, các nghiên cứu lâm sàng dường như cho thấy kết quả thính lực tương tự giữa tái tạo bằng sụn và bằng cân [17], nhưng có nhiều yếu tố gây nhiễu trong kết quả lâm sàng, khiến khó phân tích riêng một biến số này."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "impedance-matching",
+   "term": "impedance matching",
+   "pos": "noun phrase",
+   "ipa": "/ɪmˈpiːdəns ˈmætʃɪŋ/",
+   "meaning_vi": "phối hợp trở kháng",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Vai trò tai giữa chuyển âm từ không khí vào dịch tai trong ít hao tổn.",
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "Impedance Matching",
+     "vi_surface": "Phối hợp trở kháng"
+    },
+    {
+     "sentence_id": "s7",
+     "surface": "impedance matching",
+     "vi_surface": "phối hợp trở kháng"
+    },
+    {
+     "sentence_id": "s24",
+     "surface": "impedance matching",
+     "vi_surface": "phối hợp trở kháng"
+    }
+   ]
+  },
+  {
+   "id": "impedance",
+   "term": "impedance",
+   "pos": "noun",
+   "ipa": "/ɪmˈpiːdəns/",
+   "meaning_vi": "trở kháng",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Mức cản trở dòng năng lượng âm, gồm trở và kháng.",
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "impedances",
+     "vi_surface": "trở kháng"
+    },
+    {
+     "sentence_id": "s4",
+     "surface": "impedance",
+     "vi_surface": "trở kháng"
+    },
+    {
+     "sentence_id": "s18",
+     "surface": "impedance",
+     "vi_surface": "trở kháng"
+    }
+   ]
+  },
+  {
+   "id": "oval-window",
+   "term": "oval window",
+   "pos": "noun phrase",
+   "ipa": "/ˈoʊvəl ˈwɪndoʊ/",
+   "meaning_vi": "cửa sổ bầu dục",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Lỗ ở tiền đình được đế xương bàn đạp đậy kín.",
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "oval window",
+     "vi_surface": "cửa sổ bầu dục"
+    },
+    {
+     "sentence_id": "s7",
+     "surface": "oval window",
+     "vi_surface": "cửa sổ bầu dục"
+    },
+    {
+     "sentence_id": "s9",
+     "surface": "oval window",
+     "vi_surface": "cửa sổ bầu dục"
+    }
+   ]
+  },
+  {
+   "id": "footplate",
+   "term": "footplate",
+   "pos": "noun",
+   "ipa": "/ˈfʊtˌpleɪt/",
+   "meaning_vi": "đế xương bàn đạp",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "footplate",
+     "vi_surface": "đế xương bàn đạp"
+    },
+    {
+     "sentence_id": "s10",
+     "surface": "footplate",
+     "vi_surface": "đế xương bàn đạp"
+    },
+    {
+     "sentence_id": "s12",
+     "surface": "footplate",
+     "vi_surface": "đế xương bàn đạp"
+    }
+   ]
+  },
+  {
+   "id": "area-ratio",
+   "term": "area ratio",
+   "pos": "noun phrase",
+   "ipa": "/ˈɛəriə ˈreɪʃioʊ/",
+   "meaning_vi": "tỉ lệ diện tích",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Tỉ lệ diện tích màng nhĩ so với đế đạp, tăng áp lực khoảng 20 lần.",
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "area ratio",
+     "vi_surface": "tỉ lệ diện tích"
+    },
+    {
+     "sentence_id": "s9",
+     "surface": "area ratio",
+     "vi_surface": "tỉ lệ diện tích"
+    },
+    {
+     "sentence_id": "s12",
+     "surface": "area ratios",
+     "vi_surface": "tỉ lệ diện tích"
+    }
+   ]
+  },
+  {
+   "id": "tympanic-membrane",
+   "term": "tympanic membrane",
+   "pos": "noun phrase",
+   "ipa": "/tɪmˈpænɪk ˈmɛmbreɪn/",
+   "meaning_vi": "màng nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "TM",
+   "morphology": [
+    {
+     "part": "tympan(o)-",
+     "type": "root",
+     "meaning_vi": "trống, màng nhĩ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "tympanic membrane",
+     "vi_surface": "màng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "malleus",
+   "term": "malleus",
+   "pos": "noun",
+   "ipa": "/ˈmæliəs/",
+   "meaning_vi": "xương búa",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "malleus",
+     "vi_surface": "xương búa"
+    }
+   ]
+  },
+  {
+   "id": "incus",
+   "term": "incus",
+   "pos": "noun",
+   "ipa": "/ˈɪŋkəs/",
+   "meaning_vi": "xương đe",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "incus",
+     "vi_surface": "xương đe"
+    }
+   ]
+  },
+  {
+   "id": "volume-velocity",
+   "term": "volume velocity",
+   "pos": "noun phrase",
+   "ipa": "/ˈvɒljuːm vəˈlɒsɪti/",
+   "meaning_vi": "vận tốc thể tích",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Thể tích chất lỏng/khí dịch chuyển mỗi giây qua một bề mặt.",
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "volume velocity",
+     "vi_surface": "vận tốc thể tích"
+    }
+   ]
+  },
+  {
+   "id": "stapes",
+   "term": "stapes",
+   "pos": "noun",
+   "ipa": "/ˈsteɪpiːz/",
+   "meaning_vi": "xương bàn đạp",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    },
+    {
+     "sentence_id": "s13",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    }
+   ]
+  },
+  {
+   "id": "temporal-bone",
+   "term": "temporal bone",
+   "pos": "noun phrase",
+   "ipa": "/ˈtɛmpərəl boʊn/",
+   "meaning_vi": "xương thái dương",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Xương ở hai bên nền sọ, chứa tai giữa và tai trong.",
+   "morphology": [
+    {
+     "part": "tempor-",
+     "type": "root",
+     "meaning_vi": "thái dương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "temporal bones",
+     "vi_surface": "xương thái dương"
+    }
+   ]
+  },
+  {
+   "id": "vestibule",
+   "term": "vestibule",
+   "pos": "noun",
+   "ipa": "/ˈvɛstɪbjuːl/",
+   "meaning_vi": "tiền đình",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s16",
+     "surface": "vestibule",
+     "vi_surface": "tiền đình"
+    },
+    {
+     "sentence_id": "s18",
+     "surface": "vestibule",
+     "vi_surface": "tiền đình"
+    },
+    {
+     "sentence_id": "s19",
+     "surface": "vestibule",
+     "vi_surface": "tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "transfer-function",
+   "term": "transfer function",
+   "pos": "noun phrase",
+   "ipa": "/ˈtrænsfɜːr ˈfʌŋkʃən/",
+   "meaning_vi": "hàm truyền",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Quan hệ giữa đầu ra và đầu vào của hệ theo tần số.",
+   "occurrences": [
+    {
+     "sentence_id": "s17",
+     "surface": "transfer function",
+     "vi_surface": "Hàm truyền"
+    }
+   ]
+  },
+  {
+   "id": "annular-ligament",
+   "term": "annular ligament",
+   "pos": "noun phrase",
+   "ipa": "/ˈænjələr ˈlɪɡəmənt/",
+   "meaning_vi": "dây chằng vòng",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "annul-",
+     "type": "root",
+     "meaning_vi": "vòng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s18",
+     "surface": "annular ligament",
+     "vi_surface": "dây chằng vòng"
+    }
+   ]
+  },
+  {
+   "id": "perforation",
+   "term": "perforation",
+   "pos": "noun",
+   "ipa": "/ˌpɜːrfəˈreɪʃən/",
+   "meaning_vi": "lỗ thủng",
+   "category": "sign",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "per-",
+     "type": "prefix",
+     "meaning_vi": "xuyên qua"
+    },
+    {
+     "part": "for-",
+     "type": "root",
+     "meaning_vi": "khoan"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s25",
+     "surface": "perforation",
+     "vi_surface": "thủng"
+    },
+    {
+     "sentence_id": "s49",
+     "surface": "Perforations",
+     "vi_surface": "Thủng"
+    },
+    {
+     "sentence_id": "s51",
+     "surface": "perforation",
+     "vi_surface": "lỗ thủng"
+    }
+   ]
+  },
+  {
+   "id": "basilar-membrane",
+   "term": "basilar membrane",
+   "pos": "noun phrase",
+   "ipa": "/ˈbæsɪlər ˈmɛmbreɪn/",
+   "meaning_vi": "màng đáy",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Màng mang cơ quan Corti, dao động theo tần số âm.",
+   "occurrences": [
+    {
+     "sentence_id": "s27",
+     "surface": "basilar membrane",
+     "vi_surface": "màng đáy"
+    },
+    {
+     "sentence_id": "s37",
+     "surface": "basilar membrane",
+     "vi_surface": "màng đáy"
+    }
+   ]
+  },
+  {
+   "id": "ossicular-coupling",
+   "term": "ossicular coupling",
+   "pos": "noun phrase",
+   "ipa": "/ɒˈsɪkjʊlər ˈkʌplɪŋ/",
+   "meaning_vi": "ghép nối xương con",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Truyền âm từ màng nhĩ qua chuỗi xương con vào cửa sổ bầu dục.",
+   "occurrences": [
+    {
+     "sentence_id": "s33",
+     "surface": "ossicular coupling",
+     "vi_surface": "ghép nối xương con"
+    }
+   ]
+  },
+  {
+   "id": "cochlea",
+   "term": "cochlea",
+   "pos": "noun",
+   "ipa": "/ˈkoʊkliə/",
+   "meaning_vi": "ốc tai",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần tai trong hình xoắn ốc, chứa cơ quan thính giác.",
+   "occurrences": [
+    {
+     "sentence_id": "s34",
+     "surface": "cochlea",
+     "vi_surface": "Ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "reconstruction",
+   "term": "reconstruction",
+   "pos": "noun",
+   "ipa": "/ˌriːkənˈstrʌkʃən/",
+   "meaning_vi": "tái tạo",
+   "category": "procedure",
+   "level": 1,
+   "definition_vi": "Phục hồi cấu trúc dẫn truyền của tai giữa.",
+   "morphology": [
+    {
+     "part": "re-",
+     "type": "prefix",
+     "meaning_vi": "lại"
+    },
+    {
+     "part": "construct",
+     "type": "root",
+     "meaning_vi": "dựng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s38",
+     "surface": "Reconstruction",
+     "vi_surface": "tái tạo"
+    },
+    {
+     "sentence_id": "s47",
+     "surface": "reconstruction",
+     "vi_surface": "tái tạo"
+    },
+    {
+     "sentence_id": "s64",
+     "surface": "reconstructions",
+     "vi_surface": "tái tạo"
+    }
+   ]
+  },
+  {
+   "id": "acoustic-coupling",
+   "term": "acoustic coupling",
+   "pos": "noun phrase",
+   "ipa": "/əˈkuːstɪk ˈkʌplɪŋ/",
+   "meaning_vi": "ghép nối âm học",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Âm truyền trực tiếp qua khí tai giữa tới hai cửa sổ.",
+   "occurrences": [
+    {
+     "sentence_id": "s39",
+     "surface": "Acoustic Coupling",
+     "vi_surface": "Ghép nối âm học"
+    },
+    {
+     "sentence_id": "s46",
+     "surface": "acoustic coupling",
+     "vi_surface": "ghép nối âm học"
+    }
+   ]
+  },
+  {
+   "id": "tympanoplasty",
+   "term": "tympanoplasty",
+   "pos": "noun",
+   "ipa": "/ˈtɪmpənoʊˌplæsti/",
+   "meaning_vi": "chỉnh hình tai giữa",
+   "category": "procedure",
+   "level": 2,
+   "definition_vi": "Phẫu thuật tái tạo màng nhĩ và hệ truyền âm tai giữa.",
+   "morphology": [
+    {
+     "part": "tympan(o)-",
+     "type": "root",
+     "meaning_vi": "màng nhĩ, hòm nhĩ"
+    },
+    {
+     "part": "-plasty",
+     "type": "suffix",
+     "meaning_vi": "tạo hình"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s46",
+     "surface": "tympanoplasty",
+     "vi_surface": "chỉnh hình tai giữa"
+    },
+    {
+     "sentence_id": "s62",
+     "surface": "tympanoplasty",
+     "vi_surface": "chỉnh hình tai giữa"
+    }
+   ]
+  },
+  {
+   "id": "mastoid",
+   "term": "mastoid",
+   "pos": "noun",
+   "ipa": "/ˈmæstɔɪd/",
+   "meaning_vi": "xương chũm",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần xương thái dương sau tai, chứa các tế bào khí.",
+   "morphology": [
+    {
+     "part": "mast-",
+     "type": "root",
+     "meaning_vi": "vú"
+    },
+    {
+     "part": "-oid",
+     "type": "suffix",
+     "meaning_vi": "giống như"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s56",
+     "surface": "mastoid",
+     "vi_surface": "chũm"
+    }
+   ]
+  }
+ ]
+}

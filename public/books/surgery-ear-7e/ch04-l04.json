@@ -1,0 +1,1116 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch04",
+ "lesson_id": "ch04-l04",
+ "title_en": "Atelectasis and Fluid in the Middle Ear",
+ "title_vi": "Xẹp nhĩ và dịch trong tai giữa",
+ "specialty": "ent",
+ "source": {
+  "pages": "62-65"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "62"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s6"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s7",
+    "s8",
+    "s9",
+    "s10"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "page_marker",
+   "page": "63"
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s11"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s12"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s13"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s14",
+    "s15",
+    "s16",
+    "s17"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s18"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "figure",
+   "image": "images/ch04-l04-fig1.webp",
+   "alt_vi": "Hình 4.9 Minh họa hai tình huống. Bên trái, trụ dẫn gập góc rõ trên chỏm xương bàn đạp, tạo mô-men xoay lớn hơn và véc-t",
+   "caption_sentence_ids": [
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "page_marker",
+   "page": "64"
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s31",
+    "s32"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s38",
+    "s39",
+    "s40",
+    "s41"
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s42"
+   ]
+  },
+  {
+   "id": "b18",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s43",
+    "s44",
+    "s45",
+    "s46",
+    "s47"
+   ]
+  },
+  {
+   "id": "b19",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s48",
+    "s49",
+    "s50",
+    "s51",
+    "s52",
+    "s53"
+   ]
+  },
+  {
+   "id": "b20",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s54",
+    "s55",
+    "s56",
+    "s57",
+    "s58"
+   ]
+  },
+  {
+   "id": "b21",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s59",
+    "s60"
+   ]
+  },
+  {
+   "id": "b22",
+   "type": "page_marker",
+   "page": "65"
+  },
+  {
+   "id": "b23",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s61",
+    "s62",
+    "s63",
+    "s64",
+    "s65"
+   ]
+  },
+  {
+   "id": "b24",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s66",
+    "s67",
+    "s68"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Atelectasis and Fluid in the Middle Ear",
+   "vi": "Xẹp nhĩ và dịch trong tai giữa"
+  },
+  {
+   "id": "s2",
+   "en": "The normal middle ear has enough compliant air in the middle ear cleft (mean of 6 ml, with about 2 ml in the middle ear space [18]) to limit its effect on the impedance of the middle ear.",
+   "vi": "Tai giữa bình thường có đủ không khí đàn hồi trong hệ thống khí tai giữa (trung bình 6 ml, với khoảng 2 ml trong khoang tai giữa [18]) để hạn chế ảnh hưởng của nó lên trở kháng tai giữa."
+  },
+  {
+   "id": "s3",
+   "en": "The amount of air can be substantially reduced by mastoid obliteration, etc., with little effect on hearing.",
+   "vi": "Lượng không khí có thể giảm đáng kể do lấp hốc chũm, v.v., mà ít ảnh hưởng đến sức nghe."
+  },
+  {
+   "id": "s4",
+   "en": "Models suggest that this volume has to fall by 90% or so to have an effect on hearing [19, 20].",
+   "vi": "Các mô hình cho thấy thể tích này phải giảm khoảng 90% mới ảnh hưởng đến sức nghe [19, 20]."
+  },
+  {
+   "id": "s5",
+   "en": "The effect of fluid can affect hearing in two ways: first, by decreasing the volume of middle ear air, and thus increasing stiffness, which causes low frequency hearing loss; second, by mass loading, the TM as fluid volume increases, causing high frequency hearing loss [19].",
+   "vi": "Dịch có thể ảnh hưởng đến sức nghe theo hai cách: thứ nhất, làm giảm thể tích không khí tai giữa và do đó làm tăng độ cứng, gây nghe kém tần số thấp; thứ hai, tạo tải khối lượng lên màng nhĩ khi thể tích dịch tăng, gây nghe kém tần số cao [19]."
+  },
+  {
+   "id": "s6",
+   "en": "Middle Ear Ossicular Reconstruction",
+   "vi": "Tái tạo chuỗi xương con"
+  },
+  {
+   "id": "s7",
+   "en": "It is difficult to talk about middle ear reconstruction without specifying exactly where one end of the connector is compared to the other end in the middle ear, and one of the confusing aspects of middle ear reconstruction is that its classification is varied, inconsistent, and imprecise.",
+   "vi": "Khó bàn về tái tạo tai giữa mà không xác định chính xác vị trí của một đầu bộ phận nối so với đầu kia trong tai giữa, và một trong những khía cạnh gây nhầm lẫn của tái tạo tai giữa là cách phân loại rất đa dạng, không thống nhất và thiếu chính xác."
+  },
+  {
+   "id": "s8",
+   "en": "The literature is full of various meanings from terms such as Type III ossiculoplasty, Partial Ossicular Replacement Prosthesis (PORP) and Total Ossicular Replacement Prosthesis (TORP), which don’t specify where the connection is laterally.",
+   "vi": "Y văn đầy rẫy những cách hiểu khác nhau của các thuật ngữ như chỉnh hình xương con Type III, trụ dẫn thay thế một phần xương con (PORP) và trụ dẫn thay thế toàn bộ xương con (TORP), vốn không xác định điểm nối ở phía ngoài."
+  },
+  {
+   "id": "s9",
+   "en": "Essentially, middle ear reconstruction can also be classified along a scheme similar to the distinction between ossicular coupling and acoustic coupling described above.",
+   "vi": "Về bản chất, tái tạo tai giữa cũng có thể được phân loại theo sơ đồ tương tự sự phân biệt giữa ghép nối xương con và ghép nối âm học đã mô tả ở trên."
+  },
+  {
+   "id": "s10",
+   "en": "The main distinguishing feature is whether the attempt is to increase pressure at the OW or just provide access to the OW and protect the RW (i.e., pressure reduction RW).",
+   "vi": "Đặc điểm phân biệt chính là mục tiêu tăng áp suất tại OW, hay chỉ tạo đường tới OW và bảo vệ RW (tức là giảm áp suất tại RW)."
+  },
+  {
+   "id": "s11",
+   "en": "Based on this, Table 4.1 is a schema for classifying ossicular reconstruction.",
+   "vi": "Dựa trên điều này, Bảng 4.1 là một sơ đồ phân loại tái tạo xương con."
+  },
+  {
+   "id": "s12",
+   "en": "Vector of Reconstruction",
+   "vi": "Véc-tơ của tái tạo"
+  },
+  {
+   "id": "s13",
+   "en": "At any joint, there can be forces causing translation or rotation (Fig. 4.9).",
+   "vi": "Tại bất kỳ khớp nào cũng có thể có các lực gây tịnh tiến hoặc xoay (Hình 4.9)."
+  },
+  {
+   "id": "s14",
+   "en": "Efficient transduction through the middle ear primarily requires piston-like translations of the stapes footplate.",
+   "vi": "Dẫn truyền hiệu quả qua tai giữa chủ yếu đòi hỏi đế xương bàn đạp tịnh tiến kiểu piston."
+  },
+  {
+   "id": "s15",
+   "en": "If the joint between a prosthesis and remaining ear structures favours a rotational moment over the piston-like movement, and movement is not constrained, then the prosthesis is likely to “rock” on the medial structures rather than cause pistonlike movements.",
+   "vi": "Nếu khớp giữa trụ dẫn và các cấu trúc còn lại của tai lại tạo thuận lợi cho mô-men xoay hơn là chuyển động kiểu piston, và chuyển động không bị giới hạn, thì trụ dẫn dễ “bập bênh” trên các cấu trúc phía trong thay vì tạo chuyển động kiểu piston."
+  },
+  {
+   "id": "s16",
+   "en": "Angular vectors are also constrained by the cosine rule so that the vector in Fig. 4.9 directed towards the stapes is decreased by the cosine of the angle of the prosthesis to the force (specifically, the cosine squared).",
+   "vi": "Các véc-tơ chéo góc cũng bị chi phối bởi quy tắc cosin, khiến véc-tơ hướng về xương bàn đạp ở Hình 4.9 bị giảm theo cosin của góc giữa trụ dẫn và lực (cụ thể là bình phương cosin)."
+  },
+  {
+   "id": "s17",
+   "en": "Anything that constrains the rocking, such as a deep clip on the prosthesis in Fig. 4.9, is likely to result in more piston-like and less rocking movements of the prosthesis.",
+   "vi": "Bất cứ yếu tố nào hạn chế sự bập bênh, như kẹp sâu trên trụ dẫn ở Hình 4.9, đều có khả năng tạo chuyển động kiểu piston nhiều hơn và ít bập bênh hơn."
+  },
+  {
+   "id": "s18",
+   "en": "<b>Table 4.1</b> Classification of middle ear hearing reconstruction techniques",
+   "vi": "<b>Bảng 4.1</b> Phân loại các kỹ thuật tái tạo thính lực tai giữa"
+  },
+  {
+   "id": "s19",
+   "en": "<b>Fig. 4.9</b> Two situations are represented.",
+   "vi": "<b>Hình 4.9</b> Minh họa hai tình huống."
+  },
+  {
+   "id": "s20",
+   "en": "On the left, there is marked angulation of the prosthesis on the stapes head, resulting in more rotational moment, and less of a piston-like force vector transmitted by the prosthesis.",
+   "vi": "Bên trái, trụ dẫn gập góc rõ trên chỏm xương bàn đạp, tạo mô-men xoay lớn hơn và véc-tơ lực kiểu piston truyền qua trụ dẫn nhỏ hơn."
+  },
+  {
+   "id": "s21",
+   "en": "This causes rocking and rotation of the prosthesis, rather than driving the stapes into the vestibule.",
+   "vi": "Điều này làm trụ dẫn bập bênh và xoay thay vì đẩy xương bàn đạp vào tiền đình."
+  },
+  {
+   "id": "s22",
+   "en": "The force in the direction of the stapes footplate is determined by the cosine of the angle to the force vector.",
+   "vi": "Lực theo hướng đế xương bàn đạp được xác định bởi cosin của góc so với véc-tơ lực."
+  },
+  {
+   "id": "s23",
+   "en": "On the right, a more in-line reconstruction is represented, with much larger piston-like force transmission, and less rotational movements.",
+   "vi": "Bên phải là một kiểu tái tạo thẳng hàng hơn, với lực truyền kiểu piston lớn hơn nhiều và ít chuyển động xoay hơn."
+  },
+  {
+   "id": "s24",
+   "en": "Also, the rotational movement is constrained by the cup which grasps the head of the stapes A. Pressure Gain Reconstruction to OW (PGROW): Area Ratio Pressure Gain Reconstructed This reconstruction type tries to regain ossicular coupling.",
+   "vi": "Ngoài ra, chuyển động xoay còn bị hạn chế bởi chén ôm lấy chỏm xương bàn đạp A. Tái tạo khuếch đại áp suất tới OW (PGROW): tái tạo khuếch đại áp suất theo tỉ lệ diện tích Kiểu tái tạo này nhằm lấy lại ghép nối xương con."
+  },
+  {
+   "id": "s25",
+   "en": "It requires an intact and vibrating TM, ventilated middle ear, and good coupling from the TM to medial structures connected to the inner ear.",
+   "vi": "Nó đòi hỏi màng nhĩ nguyên vẹn và dao động được, tai giữa được thông khí, và ghép nối tốt từ màng nhĩ tới các cấu trúc phía trong nối với tai trong."
+  },
+  {
+   "id": "s26",
+   "en": "In general, the lateral and medial and mid prosthesis interface/stabilizers should be specified, e.g., medial +/ footplate shoe, lateral +/ − cartilage overlay, mid-shaft +/ cartilage, or other stabilizers.",
+   "vi": "Nhìn chung, cần ghi rõ giao diện/bộ phận ổn định ở đầu ngoài, đầu trong và đoạn giữa trụ dẫn, ví dụ đầu trong +/− giày đế bàn đạp, đầu ngoài +/− tấm sụn phủ, thân +/− sụn, hoặc bộ phận ổn định khác."
+  },
+  {
+   "id": "s27",
+   "en": "The most commonly used are in bold face.",
+   "vi": "Các kiểu dùng phổ biến nhất in đậm."
+  },
+  {
+   "id": "s28",
+   "en": "(I) Direct connection TM to residual ossicles a) Direct connection incus onto TM b) Direct connection stapes head onto TM (II) Connectors between TM and residual ossicles Connecting Stapes Head onto TM Stapes Head onto Malleus Stapes Head onto Incus Stapes Head onto Both TM and Malleus Stapes Head to Artificial or Relocated Malleus Stapes Footplate onto TM Stapes Footplate onto Malleus Stapes Footplate onto Incus Stapes Footplate onto Both TM and Malleus Stapes Footplate onto relocated or artificial malleus Vestibule to TM Vestibule to Malleus Vestibule to Incus Vestibule to Both TM and Malleus Vestibule to Artificial or Relocated Malleus Incus to TM Incus to Malleus B. Planned Drop Round Window Pressure (PDRoWP) (D-IOT-Wullstein type 2) (D-SHOT-Wullstein type 3) Acronym C urrent terminology or examples E.g. Cement, Applebaum PORP PORP to relocated malleus E.g. stapes piston on mobile footplate E.g. TORP to relocated malleus TORP with stapedotomy Malleostapediopexy Standard stapedotomy Rarely used Rarely used E.g. cementing IM joint, rarely used This is similar to acoustic coupling.",
+   "vi": "(I) Nối trực tiếp màng nhĩ với xương con còn lại a) Nối trực tiếp xương đe lên màng nhĩ b) Nối trực tiếp chỏm xương bàn đạp lên màng nhĩ (II) Bộ phận nối giữa màng nhĩ và xương con còn lại Nối Chỏm bàn đạp lên màng nhĩ Chỏm bàn đạp lên xương búa Chỏm bàn đạp lên xương đe Chỏm bàn đạp lên cả hai màng nhĩ và xương búa Chỏm bàn đạp tới xương búa nhân tạo hoặc được chuyển chỗ Đế bàn đạp lên màng nhĩ Đế bàn đạp lên xương búa Đế bàn đạp lên xương đe Đế bàn đạp lên cả màng nhĩ và xương búa Đế bàn đạp lên xương búa được chuyển chỗ hoặc nhân tạo Tiền đình tới màng nhĩ Tiền đình tới xương búa Tiền đình tới xương đe Tiền đình tới cả màng nhĩ và xương búa Tiền đình tới xương búa nhân tạo hoặc được chuyển chỗ Xương đe tới màng nhĩ Xương đe tới xương búa B. Chủ động giảm áp suất cửa sổ tròn (PDRoWP) (D-IOT – Wullstein typ 2) (D-SHOT – Wullstein typ 3) Viết tắt Thuật ngữ hiện dùng hoặc ví dụ VD: xi măng, PORP Applebaum PORP PORP tới xương búa được chuyển chỗ VD: piston xương bàn đạp trên đế di động VD: TORP tới xương búa được chuyển chỗ TORP kèm mở lỗ đế bàn đạp Cố định xương búa – xương bàn đạp Mở lỗ đế bàn đạp tiêu chuẩn Hiếm dùng Hiếm dùng VD: gắn xi măng khớp búa – đe, hiếm dùng Kiểu này tương tự ghép nối âm học."
+  },
+  {
+   "id": "s29",
+   "en": "It requires unimpeded access without scarring to the OW and a ventilated RW niche, so that the RW membrane can vibrate.",
+   "vi": "Nó đòi hỏi đường tới OW không bị cản trở, không có sẹo, và hốc cửa sổ tròn được thông khí để màng cửa sổ tròn có thể rung."
+  },
+  {
+   "id": "s30",
+   "en": "PDRoWP-FP: Stapes footplate access (Wullstein type 4) PDRoWP -V: Inner ear access with removal of stapes footplate (Wullstein type 5b)",
+   "vi": "PDRoWP-FP: tiếp cận đế xương bàn đạp (Wullstein typ 4) PDRoWP -V: tiếp cận tai trong kèm lấy bỏ đế xương bàn đạp (Wullstein typ 5b)"
+  },
+  {
+   "id": "s31",
+   "en": "The following is a brief review of prosthesis factors that can affect hearing results.",
+   "vi": "Sau đây là điểm lại ngắn gọn các yếu tố của trụ dẫn có thể ảnh hưởng đến kết quả thính lực."
+  },
+  {
+   "id": "s32",
+   "en": "In this discussion, the term prosthesis also includes biologic materials such as cartilage and bone, as well as allografts.",
+   "vi": "Trong phần bàn luận này, thuật ngữ trụ dẫn bao gồm cả vật liệu sinh học như sụn và xương, cũng như mảnh ghép đồng loại."
+  },
+  {
+   "id": "s33",
+   "en": "<b><i>Rigidity</b></i> As mentioned earlier, compliances can attenuate transmission of high frequencies.",
+   "vi": "<b><i>Độ cứng vững</b></i> Như đã đề cập, các thành phần thông thuận có thể làm giảm truyền tần số cao."
+  },
+  {
+   "id": "s34",
+   "en": "Almost all prostheses are rigid enough to transmit the vibration forces applied to them accurately without dissipating them in flexion or compression within the material, which is more of a concern with prostheses such as cartilage that might soften with time.",
+   "vi": "Hầu hết trụ dẫn đều đủ cứng vững để truyền chính xác lực dao động tác dụng lên chúng mà không làm tiêu tán do uốn hay nén trong vật liệu; điều này đáng lo hơn với các trụ dẫn như sụn, có thể mềm đi theo thời gian."
+  },
+  {
+   "id": "s35",
+   "en": "As mentioned earlier, when trying to drive a load through a spring, compliances tend to absorb higher frequencies, so that we might expect a reduction in the high frequency function with a very soft prosthesis.",
+   "vi": "Như đã đề cập, khi dẫn động một tải qua một lò xo, các thành phần thông thuận có xu hướng hấp thụ tần số cao, nên có thể dự đoán chức năng tần số cao giảm với trụ dẫn rất mềm."
+  },
+  {
+   "id": "s36",
+   "en": "We previously demonstrated that placing a very soft material between the prosthesis and the TM could have a similar slight reduction in high frequency responses [21].",
+   "vi": "Trước đây chúng tôi đã chứng minh rằng đặt một vật liệu rất mềm giữa trụ dẫn và màng nhĩ có thể gây giảm nhẹ tương tự đáp ứng tần số cao [21]."
+  },
+  {
+   "id": "s37",
+   "en": "However, even soft materials are likely to transmit low frequencies relatively well, which might account for the anecdotal reports of “cholesteatoma” conduction in which pathology bridges the gap between the stapes head and the TM.",
+   "vi": "Tuy nhiên, ngay cả vật liệu mềm cũng có khả năng truyền tần số thấp tương đối tốt, điều này có thể giải thích các báo cáo đơn lẻ về dẫn truyền qua “cholesteatoma”, khi tổn thương bắc cầu khoảng trống giữa chỏm xương bàn đạp và màng nhĩ."
+  },
+  {
+   "id": "s38",
+   "en": "<b><i>Mass</b></i> The middle ear is not clearly mass dominated in any part of the normal auditory range.",
+   "vi": "<b><i>Khối lượng</b></i> Tai giữa không bị chi phối rõ rệt bởi khối lượng ở bất kỳ phần nào của dải nghe bình thường."
+  },
+  {
+   "id": "s39",
+   "en": "However, masses that are in this range and are used for reconstruction can have a small effect on frequencies above 4 kHz, as we [22] and others [23] have shown.",
+   "vi": "Tuy nhiên, các khối lượng trong phạm vi này khi dùng để tái tạo có thể có ảnh hưởng nhỏ lên các tần số trên 4 kHz, như chúng tôi [22] và các tác giả khác [23] đã chứng minh."
+  },
+  {
+   "id": "s40",
+   "en": "This means that mass is not a large factor in prosthesis design, or in using sculpted bone, etc., but larger prostheses designs are likely to contact other structures in the middle ear and experience damping.",
+   "vi": "Điều này có nghĩa là khối lượng không phải là yếu tố lớn trong thiết kế trụ dẫn hay khi dùng xương được tạo hình, v.v., nhưng các thiết kế trụ dẫn lớn hơn dễ tiếp xúc với các cấu trúc khác trong tai giữa và bị tắt dần."
+  },
+  {
+   "id": "s41",
+   "en": "With time, they may actually adhere to the structures they contact.",
+   "vi": "Theo thời gian, chúng thực sự có thể dính vào các cấu trúc mà chúng tiếp xúc."
+  },
+  {
+   "id": "s42",
+   "en": "Another factor to consider with larger masses is that they may be more easily dislodged by the inertial forces caused by head trauma or high accelerations.",
+   "vi": "Một yếu tố khác cần cân nhắc với khối lượng lớn hơn là chúng có thể dễ bị bật ra hơn do lực quán tính khi chấn thương đầu hoặc gia tốc cao."
+  },
+  {
+   "id": "s43",
+   "en": "<b><i>Tension</b></i> Tension has a large effect on low frequency transmission in the middle ear, as we [24, 25] and others [26] have consistently shown.",
+   "vi": "<b><i>Lực căng</b></i> Lực căng có ảnh hưởng lớn đến truyền tần số thấp ở tai giữa, như chúng tôi [24, 25] và các tác giả khác [26] đã nhiều lần chứng minh."
+  },
+  {
+   "id": "s44",
+   "en": "Tension increases stiffness of the tympanic membrane and the annular ligament and decreases the low frequency response of the middle ear.",
+   "vi": "Lực căng làm tăng độ cứng của màng nhĩ và dây chằng vòng, và làm giảm đáp ứng tần số thấp của tai giữa."
+  },
+  {
+   "id": "s45",
+   "en": "As mentioned earlier (Fig. 4.3), the middle ear is almost completely stiffness dominated in the low frequencies, and it is not surprising that tension has a major effect in this frequency range.",
+   "vi": "Như đã đề cập (Hình 4.3), tai giữa gần như hoàn toàn chi phối bởi độ cứng ở tần số thấp, nên không ngạc nhiên khi lực căng có ảnh hưởng lớn trong dải tần này."
+  },
+  {
+   "id": "s46",
+   "en": "When reading the literature, care has to be taken when considering comparisons between prostheses of different shapes, as many differences are dominated by the effect the shape has on tension when placed in the ear, rather than the prosthesis itself.",
+   "vi": "Khi đọc y văn, cần thận trọng khi xem xét các so sánh giữa những trụ dẫn có hình dạng khác nhau, vì nhiều khác biệt bị chi phối bởi ảnh hưởng của hình dạng lên lực căng khi đặt vào tai, hơn là bởi bản thân trụ dẫn."
+  },
+  {
+   "id": "s47",
+   "en": "In practice, the least amount of tension can lead to the prosthesis being unstable, and some tension is needed to hold the prosthesis firmly in place.",
+   "vi": "Trong thực hành, lực căng quá ít có thể làm trụ dẫn không vững, và cần một mức căng nhất định để giữ trụ dẫn chắc tại chỗ."
+  },
+  {
+   "id": "s48",
+   "en": "<b><i>Prosthesis Head Size</b></i> We have shown [27] that prosthesis head size had little effects on function of a PORP type prosthesis, within the range tested.",
+   "vi": "<b><i>Kích thước đầu trụ dẫn</b></i> Chúng tôi đã chứng minh [27] rằng kích thước đầu trụ dẫn ít ảnh hưởng đến chức năng của trụ dẫn kiểu PORP, trong phạm vi đã thử nghiệm."
+  },
+  {
+   "id": "s49",
+   "en": "Too big a head size will increase tension in the TM if it has to be “wedged,” which can affect the low frequency response.",
+   "vi": "Đầu quá lớn sẽ làm tăng lực căng màng nhĩ nếu phải “chèn” vào, có thể ảnh hưởng đến đáp ứng tần số thấp."
+  },
+  {
+   "id": "s50",
+   "en": "Too small of a head size might only sample one area of the TM that has decreased motion when the TM undergoes multimodal vibration at high frequencies (Fig. 4.4).",
+   "vi": "Đầu quá nhỏ có thể chỉ tiếp nhận một vùng của màng nhĩ có chuyển động giảm khi màng nhĩ dao động đa kiểu ở tần số cao (Hình 4.4)."
+  },
+  {
+   "id": "s51",
+   "en": "Therefore, it would be useful to have a head size large enough to average over many vibration modes (much as the malleus does normally).",
+   "vi": "Do đó, nên có đầu đủ lớn để lấy trung bình trên nhiều kiểu dao động (giống như xương búa vẫn làm bình thường)."
+  },
+  {
+   "id": "s52",
+   "en": "Essentially, a head size over 3–4 mm accomplishes this task.",
+   "vi": "Về cơ bản, đầu có kích thước trên 3–4 mm đáp ứng được điều này."
+  },
+  {
+   "id": "s53",
+   "en": "Much larger sizes can be used to stabilize the TM, but also may be difficult to place.",
+   "vi": "Có thể dùng kích thước lớn hơn nhiều để ổn định màng nhĩ, nhưng có thể khó đặt."
+  },
+  {
+   "id": "s54",
+   "en": "Stapes Head Versus Footplate Connection A recurring debate occurs around whether it is best to reconstruct to the stapes head or to the footplate, with at least some of the clinical literature favouring the stapes head [3].",
+   "vi": "<b><i>Nối với chỏm hay với đế xương bàn đạp</b></i> Một cuộc tranh luận lặp lại là nên tái tạo tới chỏm hay tới đế xương bàn đạp, với ít nhất một phần y văn lâm sàng nghiêng về chỏm xương bàn đạp [3]."
+  },
+  {
+   "id": "s55",
+   "en": "This perception is likely confounded by the more advanced pathology that is often associated with loss of the stapes suprastructure.",
+   "vi": "Nhận định này có lẽ bị nhiễu bởi bệnh lý tiến triển hơn thường đi kèm với mất cấu trúc trên của xương bàn đạp."
+  },
+  {
+   "id": "s56",
+   "en": "However, middle ear experiments, including those done by our group, do not seem to show any mechanical advantage between a reconstruction from the TM to the footplate (FOT in Table 4.1), versus the TM to the stapes head (SHOT in Table 4.1) [28].",
+   "vi": "Tuy nhiên, các thực nghiệm tai giữa, kể cả các thực nghiệm của nhóm chúng tôi, dường như không cho thấy lợi thế cơ học nào giữa tái tạo từ màng nhĩ tới đế xương bàn đạp (FOT trong Bảng 4.1) so với từ màng nhĩ tới chỏm xương bàn đạp (SHOT trong Bảng 4.1) [28]."
+  },
+  {
+   "id": "s57",
+   "en": "Experiments were carefully designed to keep the FOT and SHOT in the same vertical vector.",
+   "vi": "Các thực nghiệm được thiết kế cẩn thận để giữ FOT và SHOT trên cùng một véc-tơ thẳng đứng."
+  },
+  {
+   "id": "s58",
+   "en": "Clinically, reconstructions to the footplate may have different angulations than those to the stapes head, and rotational vectors (Fig. 4.9) are easier to constrain on the stapes head than on the footplate, by putting deep clips or drilling an acetabulum into the prosthesis, which may account for the variability in clinically reported outcome measures between SHOT and FOT reconstructions.",
+   "vi": "Trên lâm sàng, tái tạo tới đế xương bàn đạp có thể có góc khác với tái tạo tới chỏm, và các véc-tơ xoay (Hình 4.9) dễ khống chế trên chỏm xương bàn đạp hơn trên đế, bằng cách dùng kẹp sâu hoặc khoan một hõm (acetabulum) vào trụ dẫn, điều này có thể giải thích sự khác biệt trong các kết quả lâm sàng được báo cáo giữa tái tạo SHOT và FOT."
+  },
+  {
+   "id": "s59",
+   "en": "When reconstructing to the malleus rather than to the TM (FOM and SHOM in Table 4.1), some investigators [29]) have actually found worse results in reconstructing to the stapes head (SHOM) than to the footplate (FOM), but the results of these reconstructions are confounded by the large differences in angulation between these two types of reconstruction when connecting to the malleus, unlike in FOT and SHOT reconstructions.",
+   "vi": "Khi tái tạo tới xương búa thay vì tới màng nhĩ (FOM và SHOM trong Bảng 4.1), một số nhà nghiên cứu [29] thực tế thấy kết quả tái tạo tới chỏm xương bàn đạp (SHOM) kém hơn so với tới đế (FOM), nhưng kết quả của các kiểu tái tạo này bị nhiễu bởi khác biệt lớn về góc giữa hai kiểu khi nối với xương búa, không như ở tái tạo FOT và SHOT."
+  },
+  {
+   "id": "s60",
+   "en": "Differences may well be dominated by this angulation, which varies from ear to ear.",
+   "vi": "Khác biệt có thể bị chi phối chủ yếu bởi góc này, vốn thay đổi giữa các tai."
+  },
+  {
+   "id": "s61",
+   "en": "Reconstruction to the TM Versus to the Malleus Again, there is substantial clinical debate around this issue.",
+   "vi": "<b><i>Tái tạo tới màng nhĩ hay tới xương búa</b></i> Một lần nữa, vấn đề này còn nhiều tranh luận trên lâm sàng."
+  },
+  {
+   "id": "s62",
+   "en": "While there may be a role for the malleus as a pressure gain device [7] through the catenary lever principle, its role in the human ear is not clear.",
+   "vi": "Dù xương búa có thể đóng vai trò thiết bị khuếch đại áp suất [7] qua nguyên lý đòn bẩy dây treo, vai trò của nó ở tai người chưa rõ."
+  },
+  {
+   "id": "s63",
+   "en": "Certainly, it is possible that better results are seen clinically in reconstructions to the malleus (FOM or SHOM) than to the TM (FOT OR SHOT) because the malleus acts as a stabilizer in the long term, rather than any mechanical advantage.",
+   "vi": "Chắc chắn, có thể kết quả lâm sàng tốt hơn ở các kiểu tái tạo tới xương búa (FOM hoặc SHOM) so với tới màng nhĩ (FOT hoặc SHOT) là do xương búa đóng vai trò bộ phận ổn định lâu dài, hơn là do lợi thế cơ học."
+  },
+  {
+   "id": "s64",
+   "en": "We compared reconstructions from the stapes head to the TM and to the malleus (SHOM and SHOT) and found a slight advantage to the SHOM below 2 kHz [24], although it is quite possible that this was confounded by the changes in angulation and tension that reconstruction to the malleus and tympanic membrane incur.",
+   "vi": "Chúng tôi đã so sánh tái tạo từ chỏm xương bàn đạp tới màng nhĩ và tới xương búa (SHOM và SHOT) và thấy SHOM có lợi thế nhẹ dưới 2 kHz [24], dù rất có thể điều này bị nhiễu bởi những thay đổi về góc và lực căng mà tái tạo tới xương búa và màng nhĩ gây ra."
+  },
+  {
+   "id": "s65",
+   "en": "Others have tried to reconstruct with cement [30] from the footplate to the malleus or TM to remove tension effects and have found no difference in transfer function of the middle ear from these two types of reconstruction.",
+   "vi": "Các tác giả khác đã thử tái tạo bằng xi măng [30] từ đế xương bàn đạp tới xương búa hoặc màng nhĩ để loại bỏ ảnh hưởng của lực căng và không thấy khác biệt về hàm truyền tai giữa giữa hai kiểu tái tạo này."
+  },
+  {
+   "id": "s66",
+   "en": "Placement on the Footplate The optimal location of the prosthesis on the footplate has been sparsely studied.",
+   "vi": "<b><i>Vị trí đặt trên đế xương bàn đạp</b></i> Vị trí tối ưu của trụ dẫn trên đế xương bàn đạp còn ít được nghiên cứu."
+  },
+  {
+   "id": "s67",
+   "en": "Vlaming and Feenstra [31] found no difference between anterior and central footplate sites, whereas another study [32] showed that the footplate centre was the best site, with the anterior not quite as good and posterior footplate least effective.",
+   "vi": "Vlaming và Feenstra [31] không thấy khác biệt giữa vị trí trước và vị trí trung tâm của đế, trong khi một nghiên cứu khác [32] cho thấy trung tâm đế là vị trí tốt nhất, phía trước kém hơn một chút và phía sau đế kém hiệu quả nhất."
+  },
+  {
+   "id": "s68",
+   "en": "In general, the centre is likely to cause the least amount of rocking movements of the footplate, which are less effective at generating inner ear fluid pressure.",
+   "vi": "Nhìn chung, vị trí trung tâm có lẽ gây ít chuyển động bập bênh của đế nhất, vốn là kiểu chuyển động kém hiệu quả trong việc tạo áp suất dịch tai trong."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "atelectasis",
+   "term": "atelectasis",
+   "pos": "noun",
+   "ipa": "/ˌætəˈlɛktəsɪs/",
+   "meaning_vi": "xẹp nhĩ",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Màng nhĩ bị kéo lõm vào hòm nhĩ do áp lực âm.",
+   "morphology": [
+    {
+     "part": "a-",
+     "type": "prefix",
+     "meaning_vi": "không"
+    },
+    {
+     "part": "tel-",
+     "type": "root",
+     "meaning_vi": "hoàn toàn"
+    },
+    {
+     "part": "ectasis",
+     "type": "suffix",
+     "meaning_vi": "giãn"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "Atelectasis",
+     "vi_surface": "Xẹp nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "impedance",
+   "term": "impedance",
+   "pos": "noun",
+   "ipa": "/ɪmˈpiːdəns/",
+   "meaning_vi": "trở kháng",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Mức cản trở dòng năng lượng âm, gồm trở và kháng.",
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "impedance",
+     "vi_surface": "trở kháng"
+    }
+   ]
+  },
+  {
+   "id": "mastoid",
+   "term": "mastoid",
+   "pos": "noun",
+   "ipa": "/ˈmæstɔɪd/",
+   "meaning_vi": "xương chũm",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần xương thái dương sau tai, chứa các tế bào khí.",
+   "morphology": [
+    {
+     "part": "mast-",
+     "type": "root",
+     "meaning_vi": "vú"
+    },
+    {
+     "part": "-oid",
+     "type": "suffix",
+     "meaning_vi": "giống như"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "mastoid",
+     "vi_surface": "chũm"
+    }
+   ]
+  },
+  {
+   "id": "stiffness",
+   "term": "stiffness",
+   "pos": "noun",
+   "ipa": "/ˈstɪfnəs/",
+   "meaning_vi": "độ cứng",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Tính chống biến dạng; chi phối đáp ứng ở tần số thấp.",
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "stiffness",
+     "vi_surface": "độ cứng"
+    },
+    {
+     "sentence_id": "s44",
+     "surface": "stiffness",
+     "vi_surface": "độ cứng"
+    },
+    {
+     "sentence_id": "s45",
+     "surface": "stiffness",
+     "vi_surface": "độ cứng"
+    }
+   ]
+  },
+  {
+   "id": "reconstruction",
+   "term": "reconstruction",
+   "pos": "noun",
+   "ipa": "/ˌriːkənˈstrʌkʃən/",
+   "meaning_vi": "tái tạo",
+   "category": "procedure",
+   "level": 1,
+   "definition_vi": "Phục hồi cấu trúc dẫn truyền của tai giữa.",
+   "morphology": [
+    {
+     "part": "re-",
+     "type": "prefix",
+     "meaning_vi": "lại"
+    },
+    {
+     "part": "construct",
+     "type": "root",
+     "meaning_vi": "dựng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "Reconstruction",
+     "vi_surface": "Tái tạo"
+    },
+    {
+     "sentence_id": "s7",
+     "surface": "reconstruction",
+     "vi_surface": "tái tạo"
+    },
+    {
+     "sentence_id": "s9",
+     "surface": "reconstruction",
+     "vi_surface": "tái tạo"
+    }
+   ]
+  },
+  {
+   "id": "prosthesis",
+   "term": "prosthesis",
+   "pos": "noun",
+   "ipa": "/prɑːsˈθiːsɪs/",
+   "meaning_vi": "trụ dẫn",
+   "category": "instrument",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "Prosthesis",
+     "vi_surface": "trụ dẫn"
+    },
+    {
+     "sentence_id": "s15",
+     "surface": "prosthesis",
+     "vi_surface": "trụ dẫn"
+    },
+    {
+     "sentence_id": "s16",
+     "surface": "prosthesis",
+     "vi_surface": "trụ dẫn"
+    }
+   ]
+  },
+  {
+   "id": "ossicular-coupling",
+   "term": "ossicular coupling",
+   "pos": "noun phrase",
+   "ipa": "/ɒˈsɪkjʊlər ˈkʌplɪŋ/",
+   "meaning_vi": "ghép nối xương con",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Truyền âm từ màng nhĩ qua chuỗi xương con vào cửa sổ bầu dục.",
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "ossicular coupling",
+     "vi_surface": "ghép nối xương con"
+    },
+    {
+     "sentence_id": "s24",
+     "surface": "ossicular coupling",
+     "vi_surface": "ghép nối xương con"
+    }
+   ]
+  },
+  {
+   "id": "acoustic-coupling",
+   "term": "acoustic coupling",
+   "pos": "noun phrase",
+   "ipa": "/əˈkuːstɪk ˈkʌplɪŋ/",
+   "meaning_vi": "ghép nối âm học",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Âm truyền trực tiếp qua khí tai giữa tới hai cửa sổ.",
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "acoustic coupling",
+     "vi_surface": "ghép nối âm học"
+    },
+    {
+     "sentence_id": "s28",
+     "surface": "acoustic coupling",
+     "vi_surface": "ghép nối âm học"
+    }
+   ]
+  },
+  {
+   "id": "stapes",
+   "term": "stapes",
+   "pos": "noun",
+   "ipa": "/ˈsteɪpiːz/",
+   "meaning_vi": "xương bàn đạp",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s14",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    },
+    {
+     "sentence_id": "s16",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    },
+    {
+     "sentence_id": "s20",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    }
+   ]
+  },
+  {
+   "id": "footplate",
+   "term": "footplate",
+   "pos": "noun",
+   "ipa": "/ˈfʊtˌpleɪt/",
+   "meaning_vi": "đế xương bàn đạp",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s14",
+     "surface": "footplate",
+     "vi_surface": "đế xương bàn đạp"
+    },
+    {
+     "sentence_id": "s22",
+     "surface": "footplate",
+     "vi_surface": "đế xương bàn đạp"
+    },
+    {
+     "sentence_id": "s26",
+     "surface": "footplate",
+     "vi_surface": "đế"
+    }
+   ]
+  },
+  {
+   "id": "vestibule",
+   "term": "vestibule",
+   "pos": "noun",
+   "ipa": "/ˈvɛstɪbjuːl/",
+   "meaning_vi": "tiền đình",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s21",
+     "surface": "vestibule",
+     "vi_surface": "tiền đình"
+    },
+    {
+     "sentence_id": "s28",
+     "surface": "Vestibule",
+     "vi_surface": "Tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "area-ratio",
+   "term": "area ratio",
+   "pos": "noun phrase",
+   "ipa": "/ˈɛəriə ˈreɪʃioʊ/",
+   "meaning_vi": "tỉ lệ diện tích",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Tỉ lệ diện tích màng nhĩ so với đế đạp, tăng áp lực khoảng 20 lần.",
+   "occurrences": [
+    {
+     "sentence_id": "s24",
+     "surface": "Area Ratio",
+     "vi_surface": "tỉ lệ diện tích"
+    }
+   ]
+  },
+  {
+   "id": "malleus",
+   "term": "malleus",
+   "pos": "noun",
+   "ipa": "/ˈmæliəs/",
+   "meaning_vi": "xương búa",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "Malleus",
+     "vi_surface": "xương búa"
+    },
+    {
+     "sentence_id": "s51",
+     "surface": "malleus",
+     "vi_surface": "xương búa"
+    },
+    {
+     "sentence_id": "s59",
+     "surface": "malleus",
+     "vi_surface": "xương búa"
+    }
+   ]
+  },
+  {
+   "id": "ossicle",
+   "term": "ossicle",
+   "pos": "noun",
+   "ipa": "/ˈɑːsɪkəl/",
+   "meaning_vi": "xương con",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Ba xương nhỏ của tai giữa: búa, đe, bàn đạp.",
+   "morphology": [
+    {
+     "part": "oss-",
+     "type": "root",
+     "meaning_vi": "xương"
+    },
+    {
+     "part": "-icle",
+     "type": "suffix",
+     "meaning_vi": "nhỏ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "ossicles",
+     "vi_surface": "xương con"
+    }
+   ]
+  },
+  {
+   "id": "incus",
+   "term": "incus",
+   "pos": "noun",
+   "ipa": "/ˈɪŋkəs/",
+   "meaning_vi": "xương đe",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "incus",
+     "vi_surface": "xương đe"
+    }
+   ]
+  },
+  {
+   "id": "stapedotomy",
+   "term": "stapedotomy",
+   "pos": "noun",
+   "ipa": "/ˌsteɪpəˈdɑːtəmi/",
+   "meaning_vi": "mở lỗ đế xương bàn đạp",
+   "category": "procedure",
+   "level": 3,
+   "morphology": [
+    {
+     "part": "staped-",
+     "type": "root",
+     "meaning_vi": "xương bàn đạp"
+    },
+    {
+     "part": "-tomy",
+     "type": "suffix",
+     "meaning_vi": "rạch, mở"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "stapedotomy"
+    }
+   ]
+  },
+  {
+   "id": "compliance",
+   "term": "compliance",
+   "pos": "noun",
+   "ipa": "/kəmˈplaɪəns/",
+   "meaning_vi": "độ thông thuận",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Mức dễ dịch chuyển của hệ màng nhĩ – xương con khi có áp lực.",
+   "occurrences": [
+    {
+     "sentence_id": "s33",
+     "surface": "compliances"
+    },
+    {
+     "sentence_id": "s35",
+     "surface": "compliances"
+    }
+   ]
+  },
+  {
+   "id": "cholesteatoma",
+   "term": "cholesteatoma",
+   "pos": "noun",
+   "ipa": "/koʊˌlɛstiəˈtoʊmə/",
+   "meaning_vi": "cholesteatoma",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Khối biểu mô sừng hóa phát triển trong tai giữa, phá hủy xương.",
+   "morphology": [
+    {
+     "part": "chole-",
+     "type": "root",
+     "meaning_vi": "mật"
+    },
+    {
+     "part": "steat-",
+     "type": "root",
+     "meaning_vi": "mỡ"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s37",
+     "surface": "cholesteatoma",
+     "vi_surface": "cholesteatoma"
+    }
+   ]
+  },
+  {
+   "id": "tympanic-membrane",
+   "term": "tympanic membrane",
+   "pos": "noun phrase",
+   "ipa": "/tɪmˈpænɪk ˈmɛmbreɪn/",
+   "meaning_vi": "màng nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "TM",
+   "morphology": [
+    {
+     "part": "tympan(o)-",
+     "type": "root",
+     "meaning_vi": "trống, màng nhĩ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s44",
+     "surface": "tympanic membrane",
+     "vi_surface": "màng nhĩ"
+    },
+    {
+     "sentence_id": "s64",
+     "surface": "tympanic membrane",
+     "vi_surface": "màng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "annular-ligament",
+   "term": "annular ligament",
+   "pos": "noun phrase",
+   "ipa": "/ˈænjələr ˈlɪɡəmənt/",
+   "meaning_vi": "dây chằng vòng",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "annul-",
+     "type": "root",
+     "meaning_vi": "vòng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s44",
+     "surface": "annular ligament",
+     "vi_surface": "dây chằng vòng"
+    }
+   ]
+  },
+  {
+   "id": "vibration-mode",
+   "term": "vibration mode",
+   "pos": "noun phrase",
+   "ipa": "/vaɪˈbreɪʃən moʊd/",
+   "meaning_vi": "kiểu dao động",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Cách dao động riêng của một cấu trúc ở một tần số.",
+   "occurrences": [
+    {
+     "sentence_id": "s51",
+     "surface": "vibration modes",
+     "vi_surface": "kiểu dao động"
+    }
+   ]
+  },
+  {
+   "id": "transfer-function",
+   "term": "transfer function",
+   "pos": "noun phrase",
+   "ipa": "/ˈtrænsfɜːr ˈfʌŋkʃən/",
+   "meaning_vi": "hàm truyền",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Quan hệ giữa đầu ra và đầu vào của hệ theo tần số.",
+   "occurrences": [
+    {
+     "sentence_id": "s65",
+     "surface": "transfer function",
+     "vi_surface": "hàm truyền"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,611 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch06",
+ "lesson_id": "ch06-l03",
+ "title_en": "Thalamus",
+ "title_vi": "Đồi thị",
+ "specialty": "ent",
+ "source": {
+  "pages": "80-82"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "80"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "page_marker",
+   "page": "81"
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s27"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44",
+    "s45",
+    "s46",
+    "s47",
+    "s48",
+    "s49",
+    "s50",
+    "s51",
+    "s52"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "page_marker",
+   "page": "82"
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s53",
+    "s54",
+    "s55",
+    "s56",
+    "s57",
+    "s58"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s59",
+    "s60",
+    "s61",
+    "s62",
+    "s63"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Thalamus",
+   "vi": "Đồi thị"
+  },
+  {
+   "id": "s2",
+   "en": "The auditory thalamus, otherwise known as the MGB, receives input from the central nucleus of the ICC.",
+   "vi": "Đồi thị thính giác, còn gọi là MGB, nhận đường vào từ nhân trung tâm của ICC."
+  },
+  {
+   "id": "s3",
+   "en": "Based on cytoarchitectural structure and patterns of neural connectivity, the MGB is frequently referred to as three different regions: a ventral principal cell area, a medial magnocellular area, and a structurally diverse dorsal area [62, 63].",
+   "vi": "Dựa trên cấu trúc kiến trúc tế bào và kiểu kết nối thần kinh, MGB thường được chia thành ba vùng khác nhau: vùng tế bào chính phía bụng, vùng tế bào lớn phía trong và vùng phía lưng đa dạng về cấu trúc [62, 63]."
+  },
+  {
+   "id": "s4",
+   "en": "The ventral division of the MGB receives most of its input from the large tufted cells from the ICC, local inhibitory neurons (e.g. small stellate cells) [64], and descending projections from the auditory cortex.",
+   "vi": "Phân khu bụng của MGB nhận phần lớn đường vào từ các tế bào chùm lớn từ ICC, các nơron ức chế tại chỗ (ví dụ tế bào hình sao nhỏ) [64] và các đường chiếu đi xuống từ vỏ não thính giác."
+  },
+  {
+   "id": "s5",
+   "en": "The dorsal and medial regions of the MGB receive diffusely tuned and polysensory inputs from multiple brainstem nuclei.",
+   "vi": "Các vùng lưng và trong của MGB nhận đường vào điều hưởng lan tỏa và đa giác quan từ nhiều nhân thân não."
+  },
+  {
+   "id": "s6",
+   "en": "Like the midbrain, tonotopy is preserved within the ventral region of the MGB.",
+   "vi": "Giống não giữa, tổ chức theo tần số được bảo tồn trong vùng bụng của MGB."
+  },
+  {
+   "id": "s7",
+   "en": "Physiological properties found in the midbrain are also reflected in the MGB.",
+   "vi": "Các đặc tính sinh lý ở não giữa cũng được phản ánh ở MGB."
+  },
+  {
+   "id": "s8",
+   "en": "For example, many neurons in the ventral division are tuned in frequency, level, and time.",
+   "vi": "Chẳng hạn, nhiều nơron ở phân khu bụng được điều hưởng theo tần số, mức và thời gian."
+  },
+  {
+   "id": "s9",
+   "en": "Although the MGB responds to acoustic stimuli presented to either ear, there seems to be preference for one ear.",
+   "vi": "Dù MGB đáp ứng với kích thích âm đưa vào tai nào cũng được, dường như có sự ưu tiên một tai."
+  },
+  {
+   "id": "s10",
+   "en": "Similar to the midbrain, low-frequency neurons are sensitive to ITD cues in binaural sounds, and high-frequency neurons are particularly responsive to ILD information [65].",
+   "vi": "Tương tự não giữa, các nơron tần số thấp nhạy với tín hiệu ITD trong âm hai tai, còn các nơron tần số cao đặc biệt đáp ứng với thông tin ILD [65]."
+  },
+  {
+   "id": "s11",
+   "en": "Anatomical and functional abnormalities of the MGB have deleterious effects on an individual’s ability to process rapidly changing speech sounds [66].",
+   "vi": "Bất thường giải phẫu và chức năng của MGB có tác động bất lợi lên khả năng xử lý các âm lời nói thay đổi nhanh của một người [66]."
+  },
+  {
+   "id": "s12",
+   "en": "These deficits have been implicated by studying aberrant thalamic anatomy in cadaveric dyslexic brains [67].",
+   "vi": "Các thiếu hụt này đã được gợi ý qua nghiên cứu giải phẫu đồi thị bất thường ở não tử thi người mắc chứng khó đọc [67]."
+  },
+  {
+   "id": "s13",
+   "en": "Normal brains typically have symmetrically sized MGBs, whereas the left MGB is often smaller in dyslexic brains because of a decrease in large projection neurons.",
+   "vi": "Não bình thường thường có MGB hai bên kích thước cân xứng, trong khi MGB trái thường nhỏ hơn ở não người khó đọc do giảm các nơron chiếu lớn."
+  },
+  {
+   "id": "s14",
+   "en": "Of note, the left ventral MGB has been shown to be largely involved with recognizing speech in noisy environments as opposed to quiet environments [68] and its cortical target is an important player in speech processing - the left hemisphere of the cerebral cortex [69].",
+   "vi": "Đáng chú ý, MGB bụng bên trái được chứng minh tham gia chủ yếu vào nhận biết lời nói trong môi trường ồn hơn là môi trường yên tĩnh [68], và đích vỏ não của nó là một thành phần quan trọng trong xử lý lời nói – bán cầu não trái [69]."
+  },
+  {
+   "id": "s15",
+   "en": "Thalamic abnormalities among people with language impairments have also been reported in electrophysiological studies [70].",
+   "vi": "Bất thường đồi thị ở người có rối loạn ngôn ngữ cũng đã được báo cáo trong các nghiên cứu điện sinh lý [70]."
+  },
+  {
+   "id": "s16",
+   "en": "People with dyslexia generally demonstrate less mismatch negativity in tasks involving rapid speech changes.",
+   "vi": "Người mắc chứng khó đọc thường có sóng âm tính bất tương hợp (mismatch negativity) thấp hơn trong các nhiệm vụ liên quan đến thay đổi lời nói nhanh."
+  },
+  {
+   "id": "s17",
+   "en": "It has been suggested that this observation arises from an inability to process rapid change and detection of a deviant stimulus from a repeating background.",
+   "vi": "Người ta cho rằng quan sát này xuất phát từ việc không có khả năng xử lý thay đổi nhanh và phát hiện một kích thích lệch chuẩn trên nền lặp lại."
+  },
+  {
+   "id": "s18",
+   "en": "In a prior animal study, implanted electrodes demonstrated the association between the observed mismatch negativity and activity in the extralemniscal divisions of the MGB [71].",
+   "vi": "Trong một nghiên cứu trên động vật trước đây, điện cực cấy ghép cho thấy mối liên quan giữa sóng âm tính bất tương hợp quan sát được và hoạt động ở các phân khu ngoài dải cảm giác (extralemniscal) của MGB [71]."
+  },
+  {
+   "id": "s19",
+   "en": "Most of the excitatory outputs from this region are directed towards the cellular layer IV of A1 (the primary auditory field) [72].",
+   "vi": "Phần lớn đường ra kích thích từ vùng này hướng tới lớp tế bào IV của A1 (vùng thính giác nguyên phát) [72]."
+  },
+  {
+   "id": "s20",
+   "en": "Additionally, the ventral region of the MGB receives descending feedback arising from the cortex and limbic systems to condition ascending representations before they reach the auditory cortex.",
+   "vi": "Ngoài ra, vùng bụng của MGB nhận phản hồi đi xuống từ vỏ não và hệ viền để điều chỉnh các biểu diễn đi lên trước khi chúng tới vỏ não thính giác."
+  },
+  {
+   "id": "s21",
+   "en": "This complex circuitry also allows cognitive factors such as learning, attention, and state of arousal to stimulate a subpopulation of thalamic neurons while suppressing others [65, 73].",
+   "vi": "Mạch phức tạp này cũng cho phép các yếu tố nhận thức như học tập, chú ý và trạng thái thức tỉnh kích thích một tiểu quần thể nơron đồi thị trong khi ức chế các nơron khác [65, 73]."
+  },
+  {
+   "id": "s22",
+   "en": "The impact of corticofugal feedback on sound processing has been studied in anesthetized cats using single-unit activity recordings in the ventral division of the MGB [74].",
+   "vi": "Tác động của phản hồi ly tâm từ vỏ não (corticofugal) lên xử lý âm thanh đã được nghiên cứu ở mèo gây mê bằng ghi hoạt động đơn vị đơn lẻ ở phân khu bụng của MGB [74]."
+  },
+  {
+   "id": "s23",
+   "en": "When large areas of A1 are silenced by cryogenic blockade, neurons in the ventral division of the MGB have reduced spontaneous rates, increased signal-to-noise ratios, and changes in frequency tuning.",
+   "vi": "Khi các vùng lớn của A1 bị làm im lặng bằng phong bế lạnh, nơron ở phân khu bụng của MGB có tần số tự phát giảm, tỉ số tín hiệu/nhiễu tăng và thay đổi điều hưởng tần số."
+  },
+  {
+   "id": "s24",
+   "en": "These findings suggest that the primary auditory cortex has both excitatory and inhibitory effects on the auditory thalamus.",
+   "vi": "Các phát hiện này gợi ý rằng vỏ não thính giác nguyên phát có cả tác dụng kích thích và ức chế lên đồi thị thính giác."
+  },
+  {
+   "id": "s25",
+   "en": "A similar study involving the MGB of mustached bats found that neural responses to frequencies are heightened in both magnitude and selectivity when frequency-related regions in the auditory cortex are stimulated.",
+   "vi": "Một nghiên cứu tương tự liên quan đến MGB của dơi râu (mustached bat) thấy đáp ứng thần kinh với các tần số được tăng cường cả về độ lớn lẫn tính chọn lọc khi kích thích các vùng liên quan đến tần số ở vỏ não thính giác."
+  },
+  {
+   "id": "s26",
+   "en": "Pharmacological inhibition of the auditory cortex, however, prevents the effect [75].",
+   "vi": "Tuy nhiên, ức chế bằng thuốc vỏ não thính giác ngăn chặn tác dụng này [75]."
+  },
+  {
+   "id": "s27",
+   "en": "Auditory Cortex",
+   "vi": "Vỏ não thính giác"
+  },
+  {
+   "id": "s28",
+   "en": "The auditory cortex receives all its acoustic information from the thalamus and is responsible for integrating parallel streams of information into fully enriched auditory representations.",
+   "vi": "Vỏ não thính giác nhận toàn bộ thông tin âm học từ đồi thị và chịu trách nhiệm tích hợp các luồng thông tin song song thành các biểu diễn thính giác phong phú đầy đủ."
+  },
+  {
+   "id": "s29",
+   "en": "This is in direct contrast to the auditory brainstem where complex sounds are extracted and distilled into individual features.",
+   "vi": "Điều này hoàn toàn trái ngược với thân não thính giác, nơi âm phức hợp được trích xuất và chắt lọc thành các đặc điểm riêng lẻ."
+  },
+  {
+   "id": "s30",
+   "en": "The final higher order transformations are acoustic representations that are shaped not only by its perceptual inputs but also by a listener’s experience, the biological context, and the behavioral state.",
+   "vi": "Các biến đổi bậc cao cuối cùng là những biểu diễn âm học được định hình không chỉ bởi đường vào tri giác mà còn bởi kinh nghiệm của người nghe, bối cảnh sinh học và trạng thái hành vi."
+  },
+  {
+   "id": "s31",
+   "en": "Although our understanding of the auditory system remains relatively limited, it is fairly established that much of the human auditory cortex is centered along the superior temporal gyrus (planum polare, Heschl’s gyrus, and planum temporale).",
+   "vi": "Dù hiểu biết về hệ thính giác còn tương đối hạn chế, khá chắc chắn rằng phần lớn vỏ não thính giác người tập trung dọc hồi thái dương trên (mặt cực – planum polare, hồi Heschl và mặt thái dương – planum temporale)."
+  },
+  {
+   "id": "s32",
+   "en": "The primary auditory field (A1) is the first region involved in cortical processing for sound and receives much of its input directly from the ventral subdivision of the thalamus [76, 77].",
+   "vi": "Vùng thính giác nguyên phát (A1) là vùng đầu tiên tham gia xử lý âm ở vỏ não và nhận phần lớn đường vào trực tiếp từ phân khu bụng của đồi thị [76, 77]."
+  },
+  {
+   "id": "s33",
+   "en": "Functionally, the A1 appears to play an important role in auditory identification and integration of the spectral and temporal qualities of sound.",
+   "vi": "Về chức năng, A1 dường như giữ vai trò quan trọng trong nhận diện thính giác và tích hợp các đặc tính phổ và thời gian của âm thanh."
+  },
+  {
+   "id": "s34",
+   "en": "Histologically, the A1 is comprised of densely packed small cells in layer IV, heavily myelinated fibers, and abundant levels of cytochrome oxidase [78].",
+   "vi": "Về mô học, A1 gồm các tế bào nhỏ xếp dày đặc ở lớp IV, các sợi myelin dày và lượng cytochrome oxidase dồi dào [78]."
+  },
+  {
+   "id": "s35",
+   "en": "There are three main areas—A1, rostral (R), and rostrotemporal (RT) regions—that comprise the auditory core [78].",
+   "vi": "Có ba vùng chính – A1, vùng mỏ (R) và vùng mỏ – thái dương (RT) – tạo nên lõi thính giác [78]."
+  },
+  {
+   "id": "s36",
+   "en": "Each of these areas are activated in a parallel fashion and possess distinctive neural connections to other areas of the cortex.",
+   "vi": "Mỗi vùng này được hoạt hóa song song và có các kết nối thần kinh riêng tới các vùng khác của vỏ não."
+  },
+  {
+   "id": "s37",
+   "en": "In fact, much of the transverse temporal gyrus, also known as Heschl’s gyrus, consists of the auditory core.",
+   "vi": "Thực tế, phần lớn hồi thái dương ngang, còn gọi là hồi Heschl, là lõi thính giác."
+  },
+  {
+   "id": "s38",
+   "en": "There is a cytoarchitecturally distinct belt that surrounds the auditory core.",
+   "vi": "Có một vùng đai khác biệt về kiến trúc tế bào bao quanh lõi thính giác."
+  },
+  {
+   "id": "s39",
+   "en": "This region of the auditory cortex receives much of its input from the dorsal (MGD) and medial nuclei (MGM) of the thalamus.",
+   "vi": "Vùng này của vỏ não thính giác nhận phần lớn đường vào từ nhân lưng (MGD) và nhân trong (MGM) của đồi thị."
+  },
+  {
+   "id": "s40",
+   "en": "Ventral to the belt lies the parabelt [79].",
+   "vi": "Phía bụng của vùng đai là vùng cận đai (parabelt) [79]."
+  },
+  {
+   "id": "s41",
+   "en": "Its main function is to process polysensory information.",
+   "vi": "Chức năng chính của nó là xử lý thông tin đa giác quan."
+  },
+  {
+   "id": "s42",
+   "en": "Like the belt, the parabelt receives input from the MGD, MGM, and nonauditory regions near the superior temporal sulcus.",
+   "vi": "Giống vùng đai, vùng cận đai nhận đường vào từ MGD, MGM và các vùng không thính giác gần rãnh thái dương trên."
+  },
+  {
+   "id": "s43",
+   "en": "Processed auditory information from the parabelt and belt regions is sent to the temporal, parietal, and frontal lobes—which suggests a role in auditory memory and visuospatial representation [80].",
+   "vi": "Thông tin thính giác đã xử lý từ vùng cận đai và vùng đai được gửi tới thùy thái dương, thùy đỉnh và thùy trán – gợi ý vai trò trong trí nhớ thính giác và biểu diễn thị giác – không gian [80]."
+  },
+  {
+   "id": "s44",
+   "en": "Where there is dysfunction between non-auditory and auditory connectivity, however, auditory disorders may arise.",
+   "vi": "Tuy nhiên, khi có rối loạn kết nối giữa vùng không thính giác và vùng thính giác, các rối loạn thính giác có thể xuất hiện."
+  },
+  {
+   "id": "s45",
+   "en": "An auditory hallucination is a paracusia that involves perceiving sounds in the absence of an auditory stimulus.",
+   "vi": "Ảo thanh là một dạng loạn thính (paracusia), cảm nhận âm thanh khi không có kích thích thính giác."
+  },
+  {
+   "id": "s46",
+   "en": "In 1978, Feinberg [81] suggested that the malfunctioning of a basic feed-forward system, otherwise known as the corollary discharge mechanism [82, 83], may underlie auditory hallucinations.",
+   "vi": "Năm 1978, Feinberg [81] cho rằng sự trục trặc của một hệ tiến (feed-forward) cơ bản, còn gọi là cơ chế phóng điện hệ quả (corollary discharge) [82, 83], có thể là nền tảng của ảo thanh."
+  },
+  {
+   "id": "s47",
+   "en": "Several EEG studies in schizophrenic patients and healthy controls have supported this line of thought by demonstrating a smaller N100 amplitude during talking than listening in healthy controls— demonstrating aberrations in the corollary discharge system [84–87].",
+   "vi": "Một số nghiên cứu EEG ở bệnh nhân tâm thần phân liệt và người khỏe đối chứng ủng hộ hướng suy nghĩ này khi cho thấy biên độ N100 nhỏ hơn khi nói so với khi nghe ở người khỏe đối chứng – cho thấy bất thường trong hệ phóng điện hệ quả [84–87]."
+  },
+  {
+   "id": "s48",
+   "en": "Relatedly, functional connectivity, as measured by EEG coherence between frontal and temporal lobes in the gamma band, was significantly higher during talking than listening in healthy controls versus unaffected in schizophrenic patients [88].",
+   "vi": "Liên quan đến điều này, kết nối chức năng, đo bằng độ kết hợp EEG giữa thùy trán và thùy thái dương ở dải gamma, cao hơn rõ rệt khi nói so với khi nghe ở người khỏe đối chứng, trong khi không thay đổi ở bệnh nhân tâm thần phân liệt [88]."
+  },
+  {
+   "id": "s49",
+   "en": "These findings again suggest that there is failure to dampen auditory responsiveness to self-generated speech in patients who hallucinate [85].",
+   "vi": "Các phát hiện này một lần nữa gợi ý rằng có sự thất bại trong việc làm giảm đáp ứng thính giác với lời nói tự tạo ở bệnh nhân có ảo thanh [85]."
+  },
+  {
+   "id": "s50",
+   "en": "Although there is little consistency among the current literature regarding the frequency of neural activity invoked by auditory hallucinations and the mechanisms behind these auditory disorders, there is relatively more certainty regarding the location of the activity invoked.",
+   "vi": "Dù y văn hiện nay ít thống nhất về tần số hoạt động thần kinh do ảo thanh gây ra và cơ chế của các rối loạn thính giác này, vị trí của hoạt động được gợi ra thì tương đối chắc chắn hơn."
+  },
+  {
+   "id": "s51",
+   "en": "Event-related potentials (ERPs) elicited by probes during auditory hallucination compared to nonhallucination have demonstrated left temporal lobe activation [89].",
+   "vi": "Các điện thế liên quan sự kiện (ERP) được gợi ra bởi các kích thích thăm dò trong lúc có ảo thanh so với lúc không có ảo thanh cho thấy hoạt hóa thùy thái dương trái [89]."
+  },
+  {
+   "id": "s52",
+   "en": "Similarly, a number of structural and functional magnetic resonance imaging studies have identified the left superior temporal cortex as an important player in auditory hallucinations [90–93].",
+   "vi": "Tương tự, một số nghiên cứu cộng hưởng từ cấu trúc và chức năng đã xác định vỏ não thái dương trên bên trái là thành phần quan trọng trong ảo thanh [90–93]."
+  },
+  {
+   "id": "s53",
+   "en": "On the other end of the spectrum, high levels of multisensory connectivity can result in remarkable feats in sound processing and production.",
+   "vi": "Ở đầu kia của phổ, mức kết nối đa giác quan cao có thể tạo ra những thành tựu đáng kinh ngạc trong xử lý và tạo âm thanh."
+  },
+  {
+   "id": "s54",
+   "en": "In an fMRI study of jazz improvisation, a high-level task requiring spontaneous activity, there were increased medial prefrontal and temporal activities and a decrease in dorsolateral prefrontal activity among professional musicians [94].",
+   "vi": "Trong một nghiên cứu fMRI về ứng tác nhạc jazz, một nhiệm vụ bậc cao đòi hỏi hoạt động tự phát, có sự tăng hoạt động vùng trước trán trong và thái dương, và giảm hoạt động vùng trước trán lưng – bên ở các nhạc công chuyên nghiệp [94]."
+  },
+  {
+   "id": "s55",
+   "en": "Later, McPherson et al. [95] used fMRI to study piano improvisation among 12 professional jazz pianists in response to emotional cues.",
+   "vi": "Sau đó, McPherson và cs. [95] dùng fMRI nghiên cứu ứng tác piano ở 12 nghệ sĩ piano jazz chuyên nghiệp đáp ứng với các gợi ý cảm xúc."
+  },
+  {
+   "id": "s56",
+   "en": "The study demonstrated that activity in the prefrontal cortex and other brain networks associated with creativity is highly modulated by emotional context (Fig. 6.3) [95].",
+   "vi": "Nghiên cứu cho thấy hoạt động ở vỏ não trước trán và các mạng não khác liên quan đến sáng tạo được điều biến mạnh bởi bối cảnh cảm xúc (Hình 6.3) [95]."
+  },
+  {
+   "id": "s57",
+   "en": "More recently, an fMRI study on music-evoked fear and joy demonstrated that fear stimuli evoked higher network centrality in the auditory association cortex as compared to joy stimuli—highlighting emotion-characteristic hubs within the auditory cortex and the role it plays in the emotional processing of sounds [96].",
+   "vi": "Gần đây hơn, một nghiên cứu fMRI về sợ hãi và vui sướng do âm nhạc gợi ra cho thấy kích thích gây sợ hãi tạo tính trung tâm mạng lưới cao hơn ở vỏ não liên hợp thính giác so với kích thích gây vui sướng – làm nổi bật các trung tâm đặc trưng cảm xúc trong vỏ não thính giác và vai trò của nó trong xử lý cảm xúc của âm thanh [96]."
+  },
+  {
+   "id": "s58",
+   "en": "Altogether, these findings suggest that creative states of sound production and processing may involve multisensory processes that span both auditory and non-auditory regions.",
+   "vi": "Nhìn chung, các phát hiện này gợi ý rằng các trạng thái sáng tạo trong tạo và xử lý âm thanh có thể liên quan đến các quá trình đa giác quan trải rộng cả vùng thính giác và không thính giác."
+  },
+  {
+   "id": "s59",
+   "en": "In many ways, music serves as an excellent tool to advance our understanding of higher level auditory function.",
+   "vi": "Theo nhiều cách, âm nhạc là công cụ tuyệt vời để thúc đẩy hiểu biết về chức năng thính giác bậc cao."
+  },
+  {
+   "id": "s60",
+   "en": "This complex acoustic stimulus is arguably the most difficult auditory percept for a listener to perceive, derive meaning, and experience emotions.",
+   "vi": "Kích thích âm học phức tạp này có lẽ là tri giác thính giác khó nhất để người nghe cảm nhận, rút ra ý nghĩa và trải nghiệm cảm xúc."
+  },
+  {
+   "id": "s61",
+   "en": "Additionally, it is well established that the human cortex is uniquely specialized for the processing of music.",
+   "vi": "Ngoài ra, đã được xác lập rõ rằng vỏ não người được chuyên biệt hóa độc đáo cho việc xử lý âm nhạc."
+  },
+  {
+   "id": "s62",
+   "en": "This discernment stems from a number of observations including a population code within the human auditory cortex that can differentiate between changes in pitch and timbre [97, 98], an exquisite sensitivity to spectral versus temporal context and processing [99], and dual-pitch processing mechanisms [100].",
+   "vi": "Sự phân biệt này xuất phát từ một số quan sát, bao gồm mã quần thể trong vỏ não thính giác người có thể phân biệt thay đổi cao độ và âm sắc [97, 98], độ nhạy tinh tế với bối cảnh và xử lý phổ so với thời gian [99], và các cơ chế xử lý cao độ kép [100]."
+  },
+  {
+   "id": "s63",
+   "en": "As such, elucidating the processing mechanisms and basic auditory circuitry by which the brain is able to achieve the remarkable feat will lend itself to a much more comprehensive and deeper understanding of multimodal interactions between the brainstem, temporal lobe, and nonauditory centers behind sound.",
+   "vi": "Do đó, làm sáng tỏ các cơ chế xử lý và mạch thính giác cơ bản giúp não đạt được thành tựu đáng kinh ngạc này sẽ mang lại hiểu biết toàn diện và sâu sắc hơn nhiều về các tương tác đa phương thức giữa thân não, thùy thái dương và các trung khu không thính giác đứng sau âm thanh."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "ventral",
+   "term": "ventral",
+   "pos": "adjective",
+   "ipa": "/ˈvɛntrəl/",
+   "meaning_vi": "bụng",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "ventr-",
+     "type": "root",
+     "meaning_vi": "bụng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "ventral",
+     "vi_surface": "bụng"
+    },
+    {
+     "sentence_id": "s4",
+     "surface": "ventral",
+     "vi_surface": "bụng"
+    },
+    {
+     "sentence_id": "s6",
+     "surface": "ventral",
+     "vi_surface": "bụng"
+    }
+   ]
+  },
+  {
+   "id": "auditory-cortex",
+   "term": "auditory cortex",
+   "pos": "noun phrase",
+   "ipa": "/ˈɔːdɪtɔːri ˈkɔːrtɛks/",
+   "meaning_vi": "vỏ não thính giác",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Vùng vỏ não thái dương xử lý âm thanh.",
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "auditory cortex",
+     "vi_surface": "vỏ não thính giác"
+    },
+    {
+     "sentence_id": "s20",
+     "surface": "auditory cortex",
+     "vi_surface": "vỏ não thính giác"
+    },
+    {
+     "sentence_id": "s24",
+     "surface": "auditory cortex",
+     "vi_surface": "vỏ não thính giác"
+    }
+   ]
+  },
+  {
+   "id": "aberrant",
+   "term": "aberrant",
+   "pos": "adjective",
+   "ipa": "/æˈbɛrənt/",
+   "meaning_vi": "lạc chỗ",
+   "category": "academic",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "ab-",
+     "type": "prefix",
+     "meaning_vi": "rời xa"
+    },
+    {
+     "part": "err-",
+     "type": "root",
+     "meaning_vi": "đi lạc"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "aberrant",
+     "vi_surface": "bất thường"
+    }
+   ]
+  },
+  {
+   "id": "mismatch-negativity",
+   "term": "mismatch negativity",
+   "pos": "noun phrase",
+   "ipa": "/ˈmɪsmætʃ ˌnɛɡəˈtɪvɪti/",
+   "meaning_vi": "sóng âm tính bất tương hợp",
+   "category": "investigation",
+   "level": 3,
+   "definition_vi": "Đáp ứng điện não khi chuỗi âm lặp bị thay đổi.",
+   "abbreviation": "MMN",
+   "occurrences": [
+    {
+     "sentence_id": "s16",
+     "surface": "mismatch negativity",
+     "vi_surface": "sóng âm tính bất tương hợp"
+    },
+    {
+     "sentence_id": "s18",
+     "surface": "mismatch negativity",
+     "vi_surface": "sóng âm tính bất tương hợp"
+    }
+   ]
+  },
+  {
+   "id": "electrode",
+   "term": "electrode",
+   "pos": "noun",
+   "ipa": "/ɪˈlɛktroʊd/",
+   "meaning_vi": "điện cực",
+   "category": "instrument",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s18",
+     "surface": "electrodes",
+     "vi_surface": "điện cực"
+    }
+   ]
+  },
+  {
+   "id": "heschl-s-gyrus",
+   "term": "Heschl's gyrus",
+   "pos": "noun phrase",
+   "ipa": "/ˈhɛʃəlz ˈdʒaɪrəs/",
+   "meaning_vi": "hồi Heschl",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Hồi thái dương ngang chứa vỏ thính giác sơ cấp.",
+   "occurrences": [
+    {
+     "sentence_id": "s31",
+     "surface": "Heschl’s gyrus",
+     "vi_surface": "hồi Heschl"
+    },
+    {
+     "sentence_id": "s37",
+     "surface": "Heschl’s gyrus",
+     "vi_surface": "hồi Heschl"
+    }
+   ]
+  }
+ ]
+}

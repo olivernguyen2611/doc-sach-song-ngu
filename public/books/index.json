@@ -16,35 +16,35 @@
               "title_en": "The History of Modern Otologic and Neurotologic Surgery",
               "title_vi": "Lịch sử phẫu thuật tai và thần kinh tai hiện đại",
               "file": "surgery-ear-7e/ch01-l01.json",
-              "vocab_count": 25
+              "vocab_count": 26
             },
             {
               "id": "ch01-l02",
               "title_en": "Myringoplasty",
               "title_vi": "Vá màng nhĩ",
               "file": "surgery-ear-7e/ch01-l02.json",
-              "vocab_count": 32
+              "vocab_count": 34
             },
             {
               "id": "ch01-l03",
               "title_en": "Surgery for Menière’s Disease",
               "title_vi": "Phẫu thuật điều trị bệnh Menière",
               "file": "surgery-ear-7e/ch01-l03.json",
-              "vocab_count": 32
+              "vocab_count": 34
             },
             {
               "id": "ch01-l04",
               "title_en": "Stapedectomy and Stapedotomy",
               "title_vi": "Cắt bỏ xương bàn đạp và mở lỗ đế xương bàn đạp",
               "file": "surgery-ear-7e/ch01-l04.json",
-              "vocab_count": 30
+              "vocab_count": 34
             },
             {
               "id": "ch01-l05",
               "title_en": "Auditory Implants",
               "title_vi": "Cấy ghép thính giác",
               "file": "surgery-ear-7e/ch01-l05.json",
-              "vocab_count": 20
+              "vocab_count": 21
             }
           ]
         },
@@ -65,7 +65,7 @@
               "title_en": "Inner Ear",
               "title_vi": "Tai trong",
               "file": "surgery-ear-7e/ch02-l02.json",
-              "vocab_count": 33
+              "vocab_count": 40
             },
             {
               "id": "ch02-l03",
@@ -73,6 +73,328 @@
               "title_vi": "Sự phát triển của dây thần kinh mặt",
               "file": "surgery-ear-7e/ch02-l03.json",
               "vocab_count": 40
+            }
+          ]
+        },
+        {
+          "id": "ch03",
+          "title_en": "Anatomy of the Temporal Bone and Skull Base with Surgical Implications",
+          "title_vi": "Giải phẫu xương thái dương và nền sọ, ứng dụng trong phẫu thuật",
+          "lessons": [
+            {
+              "id": "ch03-l01",
+              "title_en": "Introduction",
+              "title_vi": "Mở đầu",
+              "file": "surgery-ear-7e/ch03-l01.json",
+              "vocab_count": 26
+            },
+            {
+              "id": "ch03-l02",
+              "title_en": "Anatomy of the Temporal Bone and Skull Base with Surgical Implications (Fig. 3.9–3.18)",
+              "title_vi": "Giải phẫu xương thái dương và nền sọ, ứng dụng trong phẫu thuật (Hình 3.9–3.18)",
+              "file": "surgery-ear-7e/ch03-l02.json",
+              "vocab_count": 40
+            },
+            {
+              "id": "ch03-l03",
+              "title_en": "Anatomy of the Temporal Bone and Skull Base with Surgical Implications (Fig. 3.19–3.29)",
+              "title_vi": "Giải phẫu xương thái dương và nền sọ, ứng dụng trong phẫu thuật (Hình 3.19–3.29)",
+              "file": "surgery-ear-7e/ch03-l03.json",
+              "vocab_count": 38
+            },
+            {
+              "id": "ch03-l04",
+              "title_en": "Anatomy of the Temporal Bone and Skull Base with Surgical Implications (Fig. 3.30–3.43)",
+              "title_vi": "Giải phẫu xương thái dương và nền sọ, ứng dụng trong phẫu thuật (Hình 3.30–3.43)",
+              "file": "surgery-ear-7e/ch03-l04.json",
+              "vocab_count": 30
+            },
+            {
+              "id": "ch03-l05",
+              "title_en": "Anatomy of the Temporal Bone and Skull Base with Surgical Implications (Fig. 3.44–3.55)",
+              "title_vi": "Giải phẫu xương thái dương và nền sọ, ứng dụng trong phẫu thuật (Hình 3.44–3.55)",
+              "file": "surgery-ear-7e/ch03-l05.json",
+              "vocab_count": 19
+            }
+          ]
+        },
+        {
+          "id": "ch04",
+          "title_en": "Middle Ear Mechanics in Otology",
+          "title_vi": "Cơ học tai giữa trong tai học",
+          "lessons": [
+            {
+              "id": "ch04-l01",
+              "title_en": "Introduction",
+              "title_vi": "Mở đầu",
+              "file": "surgery-ear-7e/ch04-l01.json",
+              "vocab_count": 11
+            },
+            {
+              "id": "ch04-l02",
+              "title_en": "Mass-Spring Systems and Impedance",
+              "title_vi": "Hệ khối lượng – lò xo và trở kháng",
+              "file": "surgery-ear-7e/ch04-l02.json",
+              "vocab_count": 15
+            },
+            {
+              "id": "ch04-l03",
+              "title_en": "Impedance Matching",
+              "title_vi": "Phối hợp trở kháng",
+              "file": "surgery-ear-7e/ch04-l03.json",
+              "vocab_count": 22
+            },
+            {
+              "id": "ch04-l04",
+              "title_en": "Atelectasis and Fluid in the Middle Ear",
+              "title_vi": "Xẹp nhĩ và dịch trong tai giữa",
+              "file": "surgery-ear-7e/ch04-l04.json",
+              "vocab_count": 22
+            },
+            {
+              "id": "ch04-l05",
+              "title_en": "Stapedotomy",
+              "title_vi": "Mở lỗ đế xương bàn đạp",
+              "file": "surgery-ear-7e/ch04-l05.json",
+              "vocab_count": 13
+            }
+          ]
+        },
+        {
+          "id": "ch05",
+          "title_en": "Auditory Physiology: Inner Ear",
+          "title_vi": "Sinh lý thính giác: tai trong",
+          "lessons": [
+            {
+              "id": "ch05-l01",
+              "title_en": "Cochlear Anatomy",
+              "title_vi": "Giải phẫu ốc tai",
+              "file": "surgery-ear-7e/ch05-l01.json",
+              "vocab_count": 37
+            },
+            {
+              "id": "ch05-l02",
+              "title_en": "Hair Cell Function",
+              "title_vi": "Chức năng tế bào lông",
+              "file": "surgery-ear-7e/ch05-l02.json",
+              "vocab_count": 20
+            }
+          ]
+        },
+        {
+          "id": "ch06",
+          "title_en": "Neurophysiology: The Central Auditory System",
+          "title_vi": "Sinh lý thần kinh: hệ thính giác trung ương",
+          "lessons": [
+            {
+              "id": "ch06-l01",
+              "title_en": "Introduction",
+              "title_vi": "Mở đầu",
+              "file": "surgery-ear-7e/ch06-l01.json",
+              "vocab_count": 15
+            },
+            {
+              "id": "ch06-l02",
+              "title_en": "Neurophysiology: The Central Auditory System (Fig. 6.2)",
+              "title_vi": "Sinh lý thần kinh: hệ thính giác trung ương (Hình 6.2)",
+              "file": "surgery-ear-7e/ch06-l02.json",
+              "vocab_count": 22
+            },
+            {
+              "id": "ch06-l03",
+              "title_en": "Thalamus",
+              "title_vi": "Đồi thị",
+              "file": "surgery-ear-7e/ch06-l03.json",
+              "vocab_count": 6
+            },
+            {
+              "id": "ch06-l04",
+              "title_en": "Neurophysiology: The Central Auditory System (Fig. 6.3–6.4)",
+              "title_vi": "Sinh lý thần kinh: hệ thính giác trung ương (Hình 6.3–6.4)",
+              "file": "surgery-ear-7e/ch06-l04.json",
+              "vocab_count": 3
+            }
+          ]
+        },
+        {
+          "id": "ch07",
+          "title_en": "Vestibular Physiology",
+          "title_vi": "Sinh lý tiền đình",
+          "lessons": [
+            {
+              "id": "ch07-l01",
+              "title_en": "Introduction",
+              "title_vi": "Mở đầu",
+              "file": "surgery-ear-7e/ch07-l01.json",
+              "vocab_count": 23
+            },
+            {
+              "id": "ch07-l02",
+              "title_en": "Vestibular Physiology (Fig. 7.3–7.6)",
+              "title_vi": "Sinh lý tiền đình (Hình 7.3–7.6)",
+              "file": "surgery-ear-7e/ch07-l02.json",
+              "vocab_count": 14
+            },
+            {
+              "id": "ch07-l03",
+              "title_en": "Neurophysiology",
+              "title_vi": "Sinh lý thần kinh",
+              "file": "surgery-ear-7e/ch07-l03.json",
+              "vocab_count": 21
+            },
+            {
+              "id": "ch07-l04",
+              "title_en": "Vestibular Physiology (Fig. 7.8–7.9)",
+              "title_vi": "Sinh lý tiền đình (Hình 7.8–7.9)",
+              "file": "surgery-ear-7e/ch07-l04.json",
+              "vocab_count": 13
+            },
+            {
+              "id": "ch07-l05",
+              "title_en": "Vestibular Physiology (Fig. 7.10–7.12)",
+              "title_vi": "Sinh lý tiền đình (Hình 7.10–7.12)",
+              "file": "surgery-ear-7e/ch07-l05.json",
+              "vocab_count": 6
+            },
+            {
+              "id": "ch07-l06",
+              "title_en": "Central Labyrinthine Projections",
+              "title_vi": "Các đường chiếu trung ương của mê nhĩ",
+              "file": "surgery-ear-7e/ch07-l06.json",
+              "vocab_count": 11
+            },
+            {
+              "id": "ch07-l07",
+              "title_en": "Evaluating the Dizzy Patient",
+              "title_vi": "Đánh giá bệnh nhân chóng mặt",
+              "file": "surgery-ear-7e/ch07-l07.json",
+              "vocab_count": 18
+            },
+            {
+              "id": "ch07-l08",
+              "title_en": "Other Medical Conditions",
+              "title_vi": "Các bệnh lý nội khoa khác",
+              "file": "surgery-ear-7e/ch07-l08.json",
+              "vocab_count": 11
+            },
+            {
+              "id": "ch07-l09",
+              "title_en": "Alexander’s Law",
+              "title_vi": "Định luật Alexander",
+              "file": "surgery-ear-7e/ch07-l09.json",
+              "vocab_count": 10
+            },
+            {
+              "id": "ch07-l10",
+              "title_en": "Assessing Dynamic Vestibular Imbalance",
+              "title_vi": "Đánh giá mất cân bằng tiền đình động",
+              "file": "surgery-ear-7e/ch07-l10.json",
+              "vocab_count": 13
+            },
+            {
+              "id": "ch07-l11",
+              "title_en": "Examination of Posture and Gait",
+              "title_vi": "Khám tư thế và dáng đi",
+              "file": "surgery-ear-7e/ch07-l11.json",
+              "vocab_count": 13
+            },
+            {
+              "id": "ch07-l12",
+              "title_en": "MRI-Induced Vertigo",
+              "title_vi": "Chóng mặt do MRI",
+              "file": "surgery-ear-7e/ch07-l12.json",
+              "vocab_count": 9
+            }
+          ]
+        },
+        {
+          "id": "ch08",
+          "title_en": "Genetics in Otology and Neurotology",
+          "title_vi": "Di truyền học trong tai học và thần kinh tai học",
+          "lessons": [
+            {
+              "id": "ch08-l01",
+              "title_en": "Foundations of Human Hearing Genetics",
+              "title_vi": "Nền tảng di truyền học thính giác ở người",
+              "file": "surgery-ear-7e/ch08-l01.json",
+              "vocab_count": 16
+            },
+            {
+              "id": "ch08-l02",
+              "title_en": "Hearing Genetics: The Big Picture",
+              "title_vi": "Di truyền học thính giác: bức tranh tổng thể",
+              "file": "surgery-ear-7e/ch08-l02.json",
+              "vocab_count": 13
+            },
+            {
+              "id": "ch08-l03",
+              "title_en": "Mitochondria and Hearing Loss",
+              "title_vi": "Ty thể và nghe kém",
+              "file": "surgery-ear-7e/ch08-l03.json",
+              "vocab_count": 19
+            },
+            {
+              "id": "ch08-l04",
+              "title_en": "Hearing Loss Associated with SLC26A4",
+              "title_vi": "Nghe kém liên quan đến SLC26A4",
+              "file": "surgery-ear-7e/ch08-l04.json",
+              "vocab_count": 16
+            },
+            {
+              "id": "ch08-l05",
+              "title_en": "Alport Syndrome",
+              "title_vi": "Hội chứng Alport",
+              "file": "surgery-ear-7e/ch08-l05.json",
+              "vocab_count": 20
+            },
+            {
+              "id": "ch08-l06",
+              "title_en": "Importance of Setting Phase",
+              "title_vi": "Tầm quan trọng của xác định pha",
+              "file": "surgery-ear-7e/ch08-l06.json",
+              "vocab_count": 10
+            },
+            {
+              "id": "ch08-l07",
+              "title_en": "Paraganglioma-Pheochromocytoma Syndrome",
+              "title_vi": "Hội chứng u cận hạch – u tủy thượng thận",
+              "file": "surgery-ear-7e/ch08-l07.json",
+              "vocab_count": 8
+            }
+          ]
+        },
+        {
+          "id": "ch09",
+          "title_en": "Local Drug Delivery to the Inner Ear",
+          "title_vi": "Đưa thuốc tại chỗ vào tai trong",
+          "lessons": [
+            {
+              "id": "ch09-l01",
+              "title_en": "Introduction",
+              "title_vi": "Mở đầu",
+              "file": "surgery-ear-7e/ch09-l01.json",
+              "vocab_count": 14
+            },
+            {
+              "id": "ch09-l02",
+              "title_en": "Anatomic Consideration for Delivery",
+              "title_vi": "Các cân nhắc giải phẫu khi đưa thuốc",
+              "file": "surgery-ear-7e/ch09-l02.json",
+              "vocab_count": 22
+            },
+            {
+              "id": "ch09-l03",
+              "title_en": "Medications Currently Being Applied Using Local Delivery",
+              "title_vi": "Các thuốc hiện đang được sử dụng bằng đường đưa tại chỗ",
+              "file": "surgery-ear-7e/ch09-l03.json",
+              "vocab_count": 15
+            },
+            {
+              "id": "ch09-l04",
+              "title_en": "Antioxidants",
+              "title_vi": "Các chất chống oxy hóa",
+              "file": "surgery-ear-7e/ch09-l04.json",
+              "vocab_count": 15
             }
           ]
         }

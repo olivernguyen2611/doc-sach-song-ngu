@@ -659,6 +659,50 @@
    ]
   },
   {
+   "id": "hair-cell",
+   "term": "hair cell",
+   "pos": "noun phrase",
+   "ipa": "/hɛər sɛl/",
+   "meaning_vi": "tế bào lông",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Tế bào cảm giác chuyển dao động cơ học thành tín hiệu điện.",
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "hair cells",
+     "vi_surface": "tế bào lông"
+    },
+    {
+     "sentence_id": "s27",
+     "surface": "hair cells",
+     "vi_surface": "tế bào lông"
+    }
+   ]
+  },
+  {
+   "id": "organ-of-corti",
+   "term": "organ of Corti",
+   "pos": "noun phrase",
+   "ipa": "/ˈɔːrɡən əv ˈkɔːrti/",
+   "meaning_vi": "cơ quan Corti",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Cơ quan cảm thụ âm nằm trên màng đáy.",
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "organ of Corti",
+     "vi_surface": "cơ quan Corti"
+    },
+    {
+     "sentence_id": "s30",
+     "surface": "organ of Corti",
+     "vi_surface": "cơ quan Corti"
+    }
+   ]
+  },
+  {
    "id": "otic-capsule",
    "term": "otic capsule",
    "pos": "noun phrase",
@@ -736,6 +780,40 @@
    ]
   },
   {
+   "id": "scala-vestibuli",
+   "term": "scala vestibuli",
+   "pos": "noun phrase",
+   "ipa": "/ˈskeɪlə vɛˈstɪbjʊlaɪ/",
+   "meaning_vi": "thang tiền đình",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Ngăn trên của ốc tai, chứa ngoại dịch, nối cửa sổ bầu dục.",
+   "occurrences": [
+    {
+     "sentence_id": "s11",
+     "surface": "scala vestibuli",
+     "vi_surface": "thang tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "scala-tympani",
+   "term": "scala tympani",
+   "pos": "noun phrase",
+   "ipa": "/ˈskeɪlə ˈtɪmpənaɪ/",
+   "meaning_vi": "thang nhĩ",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Ngăn dưới của ốc tai, chứa ngoại dịch, kết thúc ở cửa sổ tròn.",
+   "occurrences": [
+    {
+     "sentence_id": "s11",
+     "surface": "scala tympani",
+     "vi_surface": "thang nhĩ"
+    }
+   ]
+  },
+  {
    "id": "labyrinth",
    "term": "labyrinth",
    "pos": "noun",
@@ -797,6 +875,23 @@
      "sentence_id": "s19",
      "surface": "ossification",
      "vi_surface": "cốt hóa"
+    }
+   ]
+  },
+  {
+   "id": "oval-window",
+   "term": "oval window",
+   "pos": "noun phrase",
+   "ipa": "/ˈoʊvəl ˈwɪndoʊ/",
+   "meaning_vi": "cửa sổ bầu dục",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Lỗ ở tiền đình được đế xương bàn đạp đậy kín.",
+   "occurrences": [
+    {
+     "sentence_id": "s14",
+     "surface": "oval window",
+     "vi_surface": "cửa sổ bầu dục"
     }
    ]
   },
@@ -1054,6 +1149,30 @@
    ]
   },
   {
+   "id": "stria-vascularis",
+   "term": "stria vascularis",
+   "pos": "noun phrase",
+   "ipa": "/ˈstraɪə ˌvæskjʊˈlɛərɪs/",
+   "meaning_vi": "vân mạch",
+   "category": "anatomy",
+   "level": 3,
+   "definition_vi": "Biểu mô nhiều mạch ở thành ngoài ống ốc tai, tạo nội dịch.",
+   "morphology": [
+    {
+     "part": "vascul-",
+     "type": "root",
+     "meaning_vi": "mạch"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s30",
+     "surface": "stria vascularis",
+     "vi_surface": "vân mạch"
+    }
+   ]
+  },
+  {
    "id": "internal-auditory-canal",
    "term": "internal auditory canal",
    "pos": "noun phrase",
@@ -1216,6 +1335,35 @@
      "sentence_id": "s41",
      "surface": "Incomplete partition",
      "vi_surface": "Phân vách không hoàn toàn"
+    }
+   ]
+  },
+  {
+   "id": "vestibular-aqueduct",
+   "term": "vestibular aqueduct",
+   "pos": "noun phrase",
+   "ipa": "/vɛˈstɪbjʊlər ˈækwɪdʌkt/",
+   "meaning_vi": "cống tiền đình",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Ống xương chứa ống nội dịch, từ tiền đình đến mặt sau xương đá.",
+   "morphology": [
+    {
+     "part": "aque-",
+     "type": "root",
+     "meaning_vi": "nước"
+    },
+    {
+     "part": "duct",
+     "type": "root",
+     "meaning_vi": "ống"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s41",
+     "surface": "vestibular aqueduct",
+     "vi_surface": "cống tiền đình"
     }
    ]
   },

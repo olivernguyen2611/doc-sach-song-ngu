@@ -1,0 +1,1120 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch03",
+ "lesson_id": "ch03-l01",
+ "title_en": "Introduction",
+ "title_vi": "Mở đầu",
+ "specialty": "ent",
+ "source": {
+  "pages": "25-29"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "25"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s16"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "page_marker",
+   "page": "26"
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s23"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s24",
+    "s25"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s26",
+    "s27",
+    "s28"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "page_marker",
+   "page": "27"
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s35",
+    "s36",
+    "s37",
+    "s38",
+    "s39"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "page_marker",
+   "page": "28"
+  },
+  {
+   "id": "b15",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44",
+    "s45",
+    "s46",
+    "s47"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s48",
+    "s49",
+    "s50",
+    "s51",
+    "s52",
+    "s53",
+    "s54",
+    "s55",
+    "s56"
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "page_marker",
+   "page": "29"
+  },
+  {
+   "id": "b18",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s57",
+    "s58",
+    "s59",
+    "s60",
+    "s61"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Introduction",
+   "vi": "Mở đầu"
+  },
+  {
+   "id": "s2",
+   "en": "While the temporal bone is a highly complex anatomical structure because its viscera are locked rigidly in bone, its surgically crucial relationships tend to be more predictable than for most other organs.",
+   "vi": "Xương thái dương là một cấu trúc giải phẫu rất phức tạp vì các tạng của nó bị khóa chặt trong xương, nhưng các liên quan có ý nghĩa sống còn về phẫu thuật lại có xu hướng dễ dự đoán hơn so với phần lớn các cơ quan khác."
+  },
+  {
+   "id": "s3",
+   "en": "Mastery of these relationships is central to safe and effective surgery of the ear and skull base.",
+   "vi": "Nắm vững các liên quan này là điều cốt lõi để phẫu thuật tai và nền sọ an toàn và hiệu quả."
+  },
+  {
+   "id": "s4",
+   "en": "In this chapter, our goal is to overview the relevant temporal bone anatomy as this knowledge is fundamental to subsequent mastery of procedural anatomy involving step-wise surgical technique.",
+   "vi": "Trong chương này, mục tiêu của chúng tôi là trình bày tổng quan giải phẫu xương thái dương liên quan, vì kiến thức này là nền tảng để sau đó nắm vững giải phẫu thủ thuật gắn với kỹ thuật phẫu thuật từng bước."
+  },
+  {
+   "id": "s5",
+   "en": "Contrary to common belief, the temporal bone got its name not because the “temple” is the seat of the soul but rather the passage of time.",
+   "vi": "Trái với quan niệm phổ biến, xương thái dương (temporal bone) có tên gọi không phải vì “thái dương” (temple) là nơi trú ngụ của linh hồn mà vì sự trôi qua của thời gian."
+  },
+  {
+   "id": "s6",
+   "en": "The name derives from the observation that aging of a man is first noted by the appearance of gray hair in this region.",
+   "vi": "Tên gọi xuất phát từ quan sát rằng sự lão hóa của con người được nhận thấy đầu tiên qua sự xuất hiện tóc bạc ở vùng này."
+  },
+  {
+   "id": "s7",
+   "en": "Petrous refers to “stony hard,” a description which refers to the density and hardness of the structure, especially its deeper structures.",
+   "vi": "Từ “đá” (petrous) có nghĩa là “cứng như đá”, mô tả mật độ và độ cứng của cấu trúc này, đặc biệt là các cấu trúc ở sâu."
+  },
+  {
+   "id": "s8",
+   "en": "The term petrous pyramid is a misnomer as the structure does not possess four surfaces converging to a point but is rather a roughly triangular shaped elongated ridge.",
+   "vi": "Thuật ngữ tháp đá (petrous pyramid) là một cách gọi sai, vì cấu trúc này không có bốn mặt hội tụ về một điểm mà đúng hơn là một gờ dài có hình gần tam giác."
+  },
+  {
+   "id": "s9",
+   "en": "The mastoid got its name from the “breast-like” shape of its tip.",
+   "vi": "Xương chũm (mastoid) được đặt tên theo hình dạng “giống bầu vú” của mỏm chũm."
+  },
+  {
+   "id": "s10",
+   "en": "The naming conventions of structures of the temple bone and its viscera reveal the colorful history of discovery and discoverers, over many centuries [12, 13].",
+   "vi": "Các quy ước đặt tên cấu trúc của xương thái dương và các tạng của nó phản ánh lịch sử đầy màu sắc của những khám phá và những nhà khám phá qua nhiều thế kỷ [12, 13]."
+  },
+  {
+   "id": "s11",
+   "en": "In our original illustrations, we build upon the work of the many anatomists and surgeons before us who have described and illustrated the ear through careful observation and dissection.",
+   "vi": "Trong các hình minh họa gốc của chúng tôi, chúng tôi kế thừa công trình của nhiều nhà giải phẫu và phẫu thuật viên đi trước, những người đã mô tả và minh họa tai qua quan sát và phẫu tích cẩn thận."
+  },
+  {
+   "id": "s12",
+   "en": "Notable works in surgical anatomy of the ear include those of Albert Tuttle [17], Arthur Cheatle [4], Barry Anson and James Donaldson [6], Aina Julianna Gulya and Harold Schuknecht [7], and Albert Rhoton [14].",
+   "vi": "Các công trình nổi bật về giải phẫu phẫu thuật tai gồm công trình của Albert Tuttle [17], Arthur Cheatle [4], Barry Anson và James Donaldson [6], Aina Julianna Gulya và Harold Schuknecht [7], và Albert Rhoton [14]."
+  },
+  {
+   "id": "s13",
+   "en": "Our illustrations are enriched by the modern ability to visualize the threedimensional relationships of the temporal bone through high-resolution imaging.",
+   "vi": "Các hình minh họa của chúng tôi được làm phong phú thêm nhờ khả năng hiện đại hình dung các liên quan ba chiều của xương thái dương qua chẩn đoán hình ảnh độ phân giải cao."
+  },
+  {
+   "id": "s14",
+   "en": "Close collaboration between artist and surgeon, in this instance over a three-decade period, has been critical for achieving informative and accurate illustrations of important anatomical features and their complex relationships.",
+   "vi": "Sự hợp tác chặt chẽ giữa họa sĩ và phẫu thuật viên, trong trường hợp này kéo dài ba thập kỷ, là yếu tố then chốt để có được những hình minh họa giàu thông tin và chính xác về các đặc điểm giải phẫu quan trọng và các liên quan phức tạp của chúng."
+  },
+  {
+   "id": "s15",
+   "en": "We are grateful to medical illustrator Christine Gralapp for the excellence of her craft.",
+   "vi": "Chúng tôi cảm ơn họa sĩ y học Christine Gralapp vì tay nghề xuất sắc của bà."
+  },
+  {
+   "id": "s16",
+   "en": "The original illustrations which appear in this chapter (Figs. 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8, 3.9, 3.10, 3.11, 3.12, 3.13, 3.14, 3.15, 3.16, 3.17, 3.18, 3.19, 3.20, 3.21, 3.22, 3.23, 3.24, 3.25, 3.26, 3.27, 3.28, 3.29, 3.30, 3.31, 3.32, 3.33, 3.34, 3.35, 3.36, 3.37, 3.38, 3.39, 3.40, 3.41, 3.42, 3.43, 3.44, 3.45, 3.46, 3.47, 3.48, 3.49, 3.50, 3.51, 3.52, 3.53, 3.54, and 3.55) are available online for non-commercial, educational use as part of an atlases of otology and neurotology maintained by Stanford Otolaryngology-Head & Neck Surgery (https://skullbasesurgeryatlas.stanford.edu, https://otosurgeryatlas.stanford.edu) Many of the illustrations are also available in print form [10].",
+   "vi": "Các hình minh họa gốc xuất hiện trong chương này (Hình 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8, 3.9, 3.10, 3.11, 3.12, 3.13, 3.14, 3.15, 3.16, 3.17, 3.18, 3.19, 3.20, 3.21, 3.22, 3.23, 3.24, 3.25, 3.26, 3.27, 3.28, 3.29, 3.30, 3.31, 3.32, 3.33, 3.34, 3.35, 3.36, 3.37, 3.38, 3.39, 3.40, 3.41, 3.42, 3.43, 3.44, 3.45, 3.46, 3.47, 3.48, 3.49, 3.50, 3.51, 3.52, 3.53, 3.54 và 3.55) được cung cấp trực tuyến cho mục đích giáo dục phi thương mại, thuộc bộ atlas tai học và thần kinh tai do Khoa Tai Mũi Họng – Phẫu thuật Đầu Cổ Stanford quản lý (https://skullbasesurgeryatlas.stanford.edu, https://otosurgeryatlas.stanford.edu). Nhiều hình minh họa cũng có ở dạng sách in [10]."
+  },
+  {
+   "id": "s17",
+   "en": "The ear is composed of three components: the external, middle, and inner ear.",
+   "vi": "Tai gồm ba phần: tai ngoài, tai giữa và tai trong."
+  },
+  {
+   "id": "s18",
+   "en": "The external ear includes the pinna and external auditory canal.",
+   "vi": "Tai ngoài gồm vành tai và ống tai ngoài."
+  },
+  {
+   "id": "s19",
+   "en": "The middle ear includes the tympanic cavity and ossicles and is connected to the nasopharynx through the Eustachian tube.",
+   "vi": "Tai giữa gồm hòm nhĩ và các xương con, thông với vòm mũi họng qua vòi nhĩ (vòi Eustache)."
+  },
+  {
+   "id": "s20",
+   "en": "The inner ear includes the cochlea, semicircular canals, and vestibule.",
+   "vi": "Tai trong gồm ốc tai, các ống bán khuyên và tiền đình."
+  },
+  {
+   "id": "s21",
+   "en": "The temporomandibular joint (TMJ) is a synovial articulation between the temporal bone and mandible, located anterior to the ear canal [11].",
+   "vi": "Khớp thái dương – hàm dưới (TMJ) là khớp hoạt dịch giữa xương thái dương và xương hàm dưới, nằm phía trước ống tai [11]."
+  },
+  {
+   "id": "s22",
+   "en": "Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use.",
+   "vi": "Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use."
+  },
+  {
+   "id": "s23",
+   "en": "<b>Fig. 3.1</b> Coronal schematic of the ear",
+   "vi": "<b>Hình 3.1</b> Sơ đồ cắt đứng ngang của tai"
+  },
+  {
+   "id": "s24",
+   "en": "<b>Fig. 3.2</b> Axial schematic of the ear.",
+   "vi": "<b>Hình 3.2</b> Sơ đồ cắt ngang của tai."
+  },
+  {
+   "id": "s25",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  },
+  {
+   "id": "s26",
+   "en": "<b>Fig. 3.3</b> Lateral schematic of the ear.",
+   "vi": "<b>Hình 3.3</b> Sơ đồ nhìn bên của tai."
+  },
+  {
+   "id": "s27",
+   "en": "LSCC Lateral semicircular canal, PSCC posterior semicircular canal, SSCC superior semicircular canal, RW round window.",
+   "vi": "LSCC: ống bán khuyên ngoài; PSCC: ống bán khuyên sau; SSCC: ống bán khuyên trên; RW: cửa sổ tròn."
+  },
+  {
+   "id": "s28",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  },
+  {
+   "id": "s29",
+   "en": "<b>Fig. 3.4</b> External surface (<b>a</b>) and cartilaginous anatomy (<b>b</b>) of the pinna.",
+   "vi": "<b>Hình 3.4</b> Mặt ngoài (<b>a</b>) và giải phẫu sụn (<b>b</b>) của vành tai."
+  },
+  {
+   "id": "s30",
+   "en": "The pinna aids in sound amplification and localization.",
+   "vi": "Vành tai giúp khuếch đại và định vị âm thanh."
+  },
+  {
+   "id": "s31",
+   "en": "Its shape is determined by the configuration of the underlying elastic cartilage framework.",
+   "vi": "Hình dạng của nó được quyết định bởi cấu hình của khung sụn chun bên dưới."
+  },
+  {
+   "id": "s32",
+   "en": "The incisura, important in meatoplasty and endaural approaches, is the interval between the anterior crus of the helix and the superior aspect of the tragus.",
+   "vi": "Khuyết bình luân (incisura), quan trọng trong tạo hình cửa tai và đường vào trong tai, là khoảng giữa trụ trước của luân và bờ trên của bình tai."
+  },
+  {
+   "id": "s33",
+   "en": "(<b>c</b>) Note the axis of the pinna is not in the vertical plane, as is the tympanic membrane, but 15–20° rotated posteriorly.",
+   "vi": "(<b>c</b>) Lưu ý trục của vành tai không nằm trong mặt phẳng thẳng đứng như màng nhĩ, mà xoay ra sau 15–20°."
+  },
+  {
+   "id": "s34",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  },
+  {
+   "id": "s35",
+   "en": "<b>Fig. 3.5</b> Sensory innervation to the pinna (<b>a</b>) and ear canal (<b>b</b>) is provided by the auriculotemporal nerve (V3), lesser occipital nerve (C2), greater auricular nerve (C2, C3), auricular branch of the vagus nerve (Arnold’s nerve), and sensory branches of the facial nerve.",
+   "vi": "<b>Hình 3.5</b> Chi phối cảm giác cho vành tai (<b>a</b>) và ống tai (<b>b</b>) do dây thần kinh tai – thái dương (V3), dây thần kinh chẩm nhỏ (C2), dây thần kinh tai lớn (C2, C3), nhánh tai của dây thần kinh lang thang (dây Arnold) và các nhánh cảm giác của dây thần kinh mặt đảm nhận."
+  },
+  {
+   "id": "s36",
+   "en": "Hitselberger sign, or hypesthesia of the concha, results from dysfunction of the sensory branches of the facial nerve [8].",
+   "vi": "Dấu hiệu Hitselberger, hay giảm cảm giác xoăn tai, là hậu quả của rối loạn chức năng các nhánh cảm giác của dây thần kinh mặt [8]."
+  },
+  {
+   "id": "s37",
+   "en": "Arnold’s reflex, or cough with manipulation of the external auditory canal, results from stimulation of the auricular branch of the vagus nerve [2].",
+   "vi": "Phản xạ Arnold, tức ho khi thao tác trong ống tai ngoài, là do kích thích nhánh tai của dây thần kinh lang thang [2]."
+  },
+  {
+   "id": "s38",
+   "en": "The tympanic branch of the glossophyangeal nerve (Jacobsen’s nerve) provides sensation to the middle ear.",
+   "vi": "Nhánh nhĩ của dây thần kinh thiệt hầu (dây Jacobson) chi phối cảm giác cho tai giữa."
+  },
+  {
+   "id": "s39",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  },
+  {
+   "id": "s40",
+   "en": "<b>Fig. 3.6</b> Temporal bone surface anatomy (<b>a</b>) and attachment of the temporalis muscle (<b>b</b>).",
+   "vi": "<b>Hình 3.6</b> Giải phẫu bề mặt xương thái dương (<b>a</b>) và chỗ bám của cơ thái dương (<b>b</b>)."
+  },
+  {
+   "id": "s41",
+   "en": "The temporalis muscle is one of the muscles of mastication.",
+   "vi": "Cơ thái dương là một trong các cơ nhai."
+  },
+  {
+   "id": "s42",
+   "en": "Fan-shaped, it spans the temporal squamosa and extends medial to the zygomatic arch, before inserting on the coronoid process of the mandible.",
+   "vi": "Có hình rẻ quạt, cơ trải trên phần trai xương thái dương và đi vào trong cung gò má, trước khi bám tận vào mỏm vẹt xương hàm dưới."
+  },
+  {
+   "id": "s43",
+   "en": "The linea temporalis serves as the attachment of the temporalis fascia and serves as a landmark for the tegmen mastoideum during mastoidectomy.",
+   "vi": "Đường thái dương (linea temporalis) là nơi bám của cân cơ thái dương và là mốc của trần chũm (tegmen mastoideum) khi khoét chũm."
+  },
+  {
+   "id": "s44",
+   "en": "The cribiform area, also known as the fossa mastoidea or Macewen’s triangle, is defined by the linea temporalis and the posterosuperior margin of the ear canal.",
+   "vi": "Vùng sàng (cribriform area), còn gọi là hố chũm hay tam giác Macewen, được giới hạn bởi đường thái dương và bờ trên – sau của ống tai."
+  },
+  {
+   "id": "s45",
+   "en": "The mastoid process serves as the attachment for the sternocleidomastoid, splenius capitus, longissimus capitis, and posterior belly of the digastric muscles.",
+   "vi": "Mỏm chũm là nơi bám của các cơ ức đòn chũm, gối đầu, dài đầu và bụng sau cơ hai bụng."
+  },
+  {
+   "id": "s46",
+   "en": "The styloid process arises anterior to the stylomastoid foramen and gives attachment to the stylohyoid and stylomandibular ligaments as well as the styloglossus and stylopharyngeus muscles.",
+   "vi": "Mỏm trâm xuất phát ở phía trước lỗ trâm chũm và là nơi bám của dây chằng trâm móng và trâm hàm cũng như cơ trâm lưỡi và trâm hầu."
+  },
+  {
+   "id": "s47",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  },
+  {
+   "id": "s48",
+   "en": "<b>Fig. 3.7</b> Lateral (<b>a</b>) and medial (<b>b</b>) views of the temporal bone.",
+   "vi": "<b>Hình 3.7</b> Mặt ngoài (<b>a</b>) và mặt trong (<b>b</b>) của xương thái dương."
+  },
+  {
+   "id": "s49",
+   "en": "The temporal bone is composed of squamous, petromastoid, tympanic, and styloid portions.",
+   "vi": "Xương thái dương gồm các phần trai, đá – chũm, nhĩ và trâm."
+  },
+  {
+   "id": "s50",
+   "en": "The tympanic portion forms the anterior, inferior, and posterior walls of the external auditory canal; it is an incomplete ring such that it is open superiorly.",
+   "vi": "Phần nhĩ tạo nên thành trước, thành dưới và thành sau của ống tai ngoài; đây là một vòng không hoàn chỉnh, hở ở phía trên."
+  },
+  {
+   "id": "s51",
+   "en": "The squamous portion serves as the lateral wall of the middle fossa and interfaces with the parietal bone superiorly along the squamosal suture.",
+   "vi": "Phần trai là thành ngoài của hố sọ giữa và tiếp giáp với xương đỉnh ở phía trên dọc theo khớp trai."
+  },
+  {
+   "id": "s52",
+   "en": "This suture continues anteriorly as the sphenosquamosal suture where the squamous portion interfaces with the sphenoid bone.",
+   "vi": "Khớp này tiếp tục ra trước thành khớp bướm – trai, nơi phần trai tiếp giáp với xương bướm."
+  },
+  {
+   "id": "s53",
+   "en": "The zygomatic process arises from the inferolateral squamous portion to interface with the zygomatic bone along the temporozygomatic suture.",
+   "vi": "Mỏm gò má xuất phát từ phần dưới – ngoài của phần trai để tiếp giáp với xương gò má dọc theo khớp thái dương – gò má."
+  },
+  {
+   "id": "s54",
+   "en": "The occipitomastoid suture runs between the mastoid portion of the temporal bone and the occipital bone.",
+   "vi": "Khớp chẩm – chũm chạy giữa phần chũm của xương thái dương và xương chẩm."
+  },
+  {
+   "id": "s55",
+   "en": "A sulcus for the middle meningeal artery can be seen along the medial surface of the squamous portion.",
+   "vi": "Có thể thấy rãnh động mạch màng não giữa dọc mặt trong phần trai."
+  },
+  {
+   "id": "s56",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  },
+  {
+   "id": "s57",
+   "en": "<b>Fig. 3.8</b> The tympanic portion of the temporal bone forms two suture lines: the tympanosquamous suture anterosuperiorly and the tympanomastoid suture posteroinferiorly.",
+   "vi": "<b>Hình 3.8</b> Phần nhĩ của xương thái dương tạo nên hai đường khớp: khớp nhĩ – trai ở trên trước và khớp nhĩ – chũm ở dưới sau."
+  },
+  {
+   "id": "s58",
+   "en": "The scroll is a curled edge of the tympanic bone at the tympanosquamous suture line.",
+   "vi": "Gờ cuộn (scroll) là một bờ cong của xương nhĩ ở đường khớp nhĩ – trai."
+  },
+  {
+   "id": "s59",
+   "en": "Elevation of the ear canal skin and periosteum at these suture lines often requires sharp dissection.",
+   "vi": "Bóc da và màng xương ống tai ở các đường khớp này thường phải phẫu tích sắc."
+  },
+  {
+   "id": "s60",
+   "en": "Removal of the scroll is needed to provide an unobscured view of the epitympanum.",
+   "vi": "Cần lấy bỏ gờ cuộn để quan sát thượng nhĩ không bị che khuất."
+  },
+  {
+   "id": "s61",
+   "en": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)",
+   "vi": "(Published with permission from Robert Jackler, MD who maintains copyright ownership and right to future use)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "temporal-bone",
+   "term": "temporal bone",
+   "pos": "noun phrase",
+   "ipa": "/ˈtɛmpərəl boʊn/",
+   "meaning_vi": "xương thái dương",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Xương ở hai bên nền sọ, chứa tai giữa và tai trong.",
+   "morphology": [
+    {
+     "part": "tempor-",
+     "type": "root",
+     "meaning_vi": "thái dương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "temporal bone",
+     "vi_surface": "Xương thái dương"
+    },
+    {
+     "sentence_id": "s4",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    },
+    {
+     "sentence_id": "s5",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    }
+   ]
+  },
+  {
+   "id": "skull-base",
+   "term": "skull base",
+   "pos": "noun phrase",
+   "ipa": "/skʌl beɪs/",
+   "meaning_vi": "nền sọ",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần đáy hộp sọ, nơi các mạch máu và dây thần kinh đi qua.",
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "skull base",
+     "vi_surface": "nền sọ"
+    }
+   ]
+  },
+  {
+   "id": "mastoid",
+   "term": "mastoid",
+   "pos": "noun",
+   "ipa": "/ˈmæstɔɪd/",
+   "meaning_vi": "xương chũm",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần xương thái dương sau tai, chứa các tế bào khí.",
+   "morphology": [
+    {
+     "part": "mast-",
+     "type": "root",
+     "meaning_vi": "vú"
+    },
+    {
+     "part": "-oid",
+     "type": "suffix",
+     "meaning_vi": "giống như"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "mastoid",
+     "vi_surface": "Xương chũm"
+    },
+    {
+     "sentence_id": "s45",
+     "surface": "mastoid",
+     "vi_surface": "chũm"
+    },
+    {
+     "sentence_id": "s54",
+     "surface": "mastoid",
+     "vi_surface": "chũm"
+    }
+   ]
+  },
+  {
+   "id": "otology",
+   "term": "otology",
+   "pos": "noun",
+   "ipa": "/oʊˈtɑːlədʒi/",
+   "meaning_vi": "tai học",
+   "category": "academic",
+   "level": 1,
+   "definition_vi": "Chuyên ngành nghiên cứu và điều trị bệnh tai.",
+   "morphology": [
+    {
+     "part": "ot(o)-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-logy",
+     "type": "suffix",
+     "meaning_vi": "môn học"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s16",
+     "surface": "otology",
+     "vi_surface": "tai học"
+    }
+   ]
+  },
+  {
+   "id": "neurotology",
+   "term": "neurotology",
+   "pos": "noun",
+   "ipa": "/ˌnʊroʊˈtɑːlədʒi/",
+   "meaning_vi": "thần kinh tai",
+   "category": "academic",
+   "level": 2,
+   "definition_vi": "Chuyên ngành về bệnh tai trong, dây VIII và nền sọ bên.",
+   "morphology": [
+    {
+     "part": "neur(o)-",
+     "type": "root",
+     "meaning_vi": "thần kinh"
+    },
+    {
+     "part": "ot(o)-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-logy",
+     "type": "suffix",
+     "meaning_vi": "môn học"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s16",
+     "surface": "neurotology",
+     "vi_surface": "thần kinh tai"
+    }
+   ]
+  },
+  {
+   "id": "external-auditory-canal",
+   "term": "external auditory canal",
+   "pos": "noun phrase",
+   "ipa": "/ɪkˈstɜːrnəl ˈɔːdɪtɔːri kəˈnæl/",
+   "meaning_vi": "ống tai ngoài",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "EAC",
+   "occurrences": [
+    {
+     "sentence_id": "s18",
+     "surface": "external auditory canal",
+     "vi_surface": "ống tai ngoài"
+    },
+    {
+     "sentence_id": "s37",
+     "surface": "external auditory canal",
+     "vi_surface": "ống tai ngoài"
+    },
+    {
+     "sentence_id": "s50",
+     "surface": "external auditory canal",
+     "vi_surface": "ống tai ngoài"
+    }
+   ]
+  },
+  {
+   "id": "tympanic-cavity",
+   "term": "tympanic cavity",
+   "pos": "noun phrase",
+   "ipa": "/tɪmˈpænɪk ˈkævəti/",
+   "meaning_vi": "hòm nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s19",
+     "surface": "tympanic cavity",
+     "vi_surface": "hòm nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "ossicle",
+   "term": "ossicle",
+   "pos": "noun",
+   "ipa": "/ˈɑːsɪkəl/",
+   "meaning_vi": "xương con",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Ba xương nhỏ của tai giữa: búa, đe, bàn đạp.",
+   "morphology": [
+    {
+     "part": "oss-",
+     "type": "root",
+     "meaning_vi": "xương"
+    },
+    {
+     "part": "-icle",
+     "type": "suffix",
+     "meaning_vi": "nhỏ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s19",
+     "surface": "ossicles",
+     "vi_surface": "xương con"
+    }
+   ]
+  },
+  {
+   "id": "semicircular-canal",
+   "term": "semicircular canal",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛmiˈsɜːrkjələr kəˈnæl/",
+   "meaning_vi": "ống bán khuyên",
+   "category": "anatomy",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "semi-",
+     "type": "prefix",
+     "meaning_vi": "nửa"
+    },
+    {
+     "part": "circul-",
+     "type": "root",
+     "meaning_vi": "vòng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s20",
+     "surface": "semicircular canals",
+     "vi_surface": "ống bán khuyên"
+    },
+    {
+     "sentence_id": "s27",
+     "surface": "semicircular canal",
+     "vi_surface": "ống bán khuyên"
+    }
+   ]
+  },
+  {
+   "id": "vestibule",
+   "term": "vestibule",
+   "pos": "noun",
+   "ipa": "/ˈvɛstɪbjuːl/",
+   "meaning_vi": "tiền đình",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s20",
+     "surface": "vestibule",
+     "vi_surface": "tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "cochlea",
+   "term": "cochlea",
+   "pos": "noun",
+   "ipa": "/ˈkoʊkliə/",
+   "meaning_vi": "ốc tai",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần tai trong hình xoắn ốc, chứa cơ quan thính giác.",
+   "occurrences": [
+    {
+     "sentence_id": "s20",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "tragus",
+   "term": "tragus",
+   "pos": "noun",
+   "ipa": "/ˈtreɪɡəs/",
+   "meaning_vi": "bình tai",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s32",
+     "surface": "tragus",
+     "vi_surface": "bình tai"
+    }
+   ]
+  },
+  {
+   "id": "helix",
+   "term": "helix",
+   "pos": "noun",
+   "ipa": "/ˈhiːlɪks/",
+   "meaning_vi": "luân",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s32",
+     "surface": "helix",
+     "vi_surface": "luân"
+    }
+   ]
+  },
+  {
+   "id": "meatoplasty",
+   "term": "meatoplasty",
+   "pos": "noun",
+   "ipa": "/miˈætəˌplæsti/",
+   "meaning_vi": "tạo hình cửa tai",
+   "category": "procedure",
+   "level": 3,
+   "morphology": [
+    {
+     "part": "meat(us)",
+     "type": "root",
+     "meaning_vi": "ống, lỗ"
+    },
+    {
+     "part": "-plasty",
+     "type": "suffix",
+     "meaning_vi": "tạo hình"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s32",
+     "surface": "meatoplasty",
+     "vi_surface": "tạo hình cửa tai"
+    }
+   ]
+  },
+  {
+   "id": "endaural",
+   "term": "endaural",
+   "pos": "adjective",
+   "ipa": "/ɛnˈdɔːrəl/",
+   "meaning_vi": "trong tai",
+   "category": "procedure",
+   "level": 3,
+   "morphology": [
+    {
+     "part": "end(o)-",
+     "type": "prefix",
+     "meaning_vi": "trong"
+    },
+    {
+     "part": "aur-",
+     "type": "root",
+     "meaning_vi": "tai"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s32",
+     "surface": "endaural",
+     "vi_surface": "trong tai"
+    }
+   ]
+  },
+  {
+   "id": "tympanic-membrane",
+   "term": "tympanic membrane",
+   "pos": "noun phrase",
+   "ipa": "/tɪmˈpænɪk ˈmɛmbreɪn/",
+   "meaning_vi": "màng nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "TM",
+   "morphology": [
+    {
+     "part": "tympan(o)-",
+     "type": "root",
+     "meaning_vi": "trống, màng nhĩ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s33",
+     "surface": "tympanic membrane",
+     "vi_surface": "màng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "facial-nerve",
+   "term": "facial nerve",
+   "pos": "noun phrase",
+   "ipa": "/ˈfeɪʃəl nɜːrv/",
+   "meaning_vi": "dây thần kinh mặt",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "CN VII",
+   "occurrences": [
+    {
+     "sentence_id": "s35",
+     "surface": "facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    },
+    {
+     "sentence_id": "s36",
+     "surface": "facial nerve",
+     "vi_surface": "dây thần kinh mặt"
+    }
+   ]
+  },
+  {
+   "id": "innervation",
+   "term": "innervation",
+   "pos": "noun",
+   "ipa": "/ˌɪnərˈveɪʃən/",
+   "meaning_vi": "chi phối thần kinh",
+   "category": "physiology",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "in-",
+     "type": "prefix",
+     "meaning_vi": "vào trong"
+    },
+    {
+     "part": "nerv-",
+     "type": "root",
+     "meaning_vi": "thần kinh"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s35",
+     "surface": "innervation",
+     "vi_surface": "Chi phối"
+    }
+   ]
+  },
+  {
+   "id": "concha",
+   "term": "concha",
+   "pos": "noun",
+   "ipa": "/ˈkɑːŋkə/",
+   "meaning_vi": "xoăn tai",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s36",
+     "surface": "concha",
+     "vi_surface": "xoăn tai"
+    }
+   ]
+  },
+  {
+   "id": "temporalis-fascia",
+   "term": "temporalis fascia",
+   "pos": "noun phrase",
+   "ipa": "/ˌtɛmpəˈreɪlɪs ˈfæʃə/",
+   "meaning_vi": "cân cơ thái dương",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s43",
+     "surface": "temporalis fascia",
+     "vi_surface": "cân cơ thái dương"
+    }
+   ]
+  },
+  {
+   "id": "mastoidectomy",
+   "term": "mastoidectomy",
+   "pos": "noun",
+   "ipa": "/ˌmæstɔɪˈdɛktəmi/",
+   "meaning_vi": "khoét chũm",
+   "category": "procedure",
+   "level": 2,
+   "definition_vi": "Phẫu thuật khoan mở các tế bào khí xương chũm.",
+   "morphology": [
+    {
+     "part": "mastoid",
+     "type": "root",
+     "meaning_vi": "xương chũm"
+    },
+    {
+     "part": "-ectomy",
+     "type": "suffix",
+     "meaning_vi": "cắt bỏ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s43",
+     "surface": "mastoidectomy",
+     "vi_surface": "khoét chũm"
+    }
+   ]
+  },
+  {
+   "id": "tegmen",
+   "term": "tegmen",
+   "pos": "noun",
+   "ipa": "/ˈtɛɡmən/",
+   "meaning_vi": "trần",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Lá xương mỏng ngăn tai giữa/chũm với hố sọ giữa.",
+   "occurrences": [
+    {
+     "sentence_id": "s43",
+     "surface": "tegmen",
+     "vi_surface": "trần"
+    }
+   ]
+  },
+  {
+   "id": "stylomastoid-foramen",
+   "term": "stylomastoid foramen",
+   "pos": "noun phrase",
+   "ipa": "/ˌstaɪloʊˈmæstɔɪd fəˈreɪmən/",
+   "meaning_vi": "lỗ trâm chũm",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s46",
+     "surface": "stylomastoid foramen",
+     "vi_surface": "lỗ trâm chũm"
+    }
+   ]
+  },
+  {
+   "id": "squamous",
+   "term": "squamous",
+   "pos": "adjective",
+   "ipa": "/ˈskweɪməs/",
+   "meaning_vi": "trai",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Phần dẹt hình vảy của xương thái dương.",
+   "morphology": [
+    {
+     "part": "squam-",
+     "type": "root",
+     "meaning_vi": "vảy"
+    },
+    {
+     "part": "-ous",
+     "type": "suffix",
+     "meaning_vi": "thuộc về"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s49",
+     "surface": "squamous",
+     "vi_surface": "trai"
+    },
+    {
+     "sentence_id": "s51",
+     "surface": "squamous",
+     "vi_surface": "trai"
+    },
+    {
+     "sentence_id": "s52",
+     "surface": "squamous",
+     "vi_surface": "trai"
+    }
+   ]
+  },
+  {
+   "id": "middle-meningeal-artery",
+   "term": "middle meningeal artery",
+   "pos": "noun phrase",
+   "ipa": "/ˈmɪdəl məˈnɪndʒiəl ˈɑːrtəri/",
+   "meaning_vi": "động mạch màng não giữa",
+   "category": "anatomy",
+   "level": 2,
+   "abbreviation": "MMA",
+   "occurrences": [
+    {
+     "sentence_id": "s55",
+     "surface": "middle meningeal artery",
+     "vi_surface": "động mạch màng não giữa"
+    }
+   ]
+  },
+  {
+   "id": "epitympanum",
+   "term": "epitympanum",
+   "pos": "noun",
+   "ipa": "/ˌɛpɪˈtɪmpənəm/",
+   "meaning_vi": "thượng nhĩ",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "epi-",
+     "type": "prefix",
+     "meaning_vi": "trên"
+    },
+    {
+     "part": "tympan-",
+     "type": "root",
+     "meaning_vi": "hòm nhĩ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s60",
+     "surface": "epitympanum",
+     "vi_surface": "thượng nhĩ"
+    }
+   ]
+  }
+ ]
+}

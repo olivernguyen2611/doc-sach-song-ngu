@@ -674,6 +674,33 @@
    ]
   },
   {
+   "id": "oval-window",
+   "term": "oval window",
+   "pos": "noun phrase",
+   "ipa": "/ˈoʊvəl ˈwɪndoʊ/",
+   "meaning_vi": "cửa sổ bầu dục",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Lỗ ở tiền đình được đế xương bàn đạp đậy kín.",
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "oval window",
+     "vi_surface": "cửa sổ bầu dục"
+    },
+    {
+     "sentence_id": "s29",
+     "surface": "oval window",
+     "vi_surface": "cửa sổ bầu dục"
+    },
+    {
+     "sentence_id": "s30",
+     "surface": "oval window",
+     "vi_surface": "cửa sổ bầu dục"
+    }
+   ]
+  },
+  {
    "id": "labyrinthectomy",
    "term": "labyrinthectomy",
    "pos": "noun",
@@ -1313,6 +1340,40 @@
      "sentence_id": "s56",
      "surface": "ossicles",
      "vi_surface": "xương con"
+    }
+   ]
+  },
+  {
+   "id": "reconstruction",
+   "term": "reconstruction",
+   "pos": "noun",
+   "ipa": "/ˌriːkənˈstrʌkʃən/",
+   "meaning_vi": "tái tạo",
+   "category": "procedure",
+   "level": 1,
+   "definition_vi": "Phục hồi cấu trúc dẫn truyền của tai giữa.",
+   "morphology": [
+    {
+     "part": "re-",
+     "type": "prefix",
+     "meaning_vi": "lại"
+    },
+    {
+     "part": "construct",
+     "type": "root",
+     "meaning_vi": "dựng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s52",
+     "surface": "reconstruction",
+     "vi_surface": "tái tạo"
+    },
+    {
+     "sentence_id": "s55",
+     "surface": "reconstruction",
+     "vi_surface": "tái tạo"
     }
    ]
   },

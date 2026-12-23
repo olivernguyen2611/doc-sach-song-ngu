@@ -1,0 +1,555 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch07",
+ "lesson_id": "ch07-l05",
+ "title_en": "Vestibular Physiology (Fig. 7.10–7.12)",
+ "title_vi": "Sinh lý tiền đình (Hình 7.10–7.12)",
+ "specialty": "ent",
+ "source": {
+  "pages": "98-100"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "98"
+  },
+  {
+   "id": "b2",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "page_marker",
+   "page": "99"
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s36"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "page_marker",
+   "page": "100"
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s43",
+    "s44",
+    "s45",
+    "s46"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s47",
+    "s48",
+    "s49",
+    "s50"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "<b>Fig. 7.10</b> Eye muscle-semicircular canal alignment.",
+   "vi": "<b>Hình 7.10</b> Sự thẳng hàng giữa cơ vận nhãn và ống bán khuyên."
+  },
+  {
+   "id": "s2",
+   "en": "For each semicircular canal plane (lateral, LARP and RALP), the extraocular muscles are approximately aligned in corresponding planes to facilitate rapid Right Anterior/Left Posterior eye rotation in response to head rotation and supporting Ewald’s first law holds that stimulation of a semicircular canal causes an eye movement in the plane of that canal.",
+   "vi": "Với mỗi mặt phẳng ống bán khuyên (ngoài, LARP và RALP), các cơ vận nhãn ngoài gần như thẳng hàng trong các mặt phẳng tương ứng để tạo thuận lợi cho cử động xoay mắt nhanh Right Anterior/Left Posterior đáp ứng với xoay đầu, và ủng hộ định luật thứ nhất của Ewald, theo đó kích thích một ống bán khuyên gây cử động mắt trong mặt phẳng của ống đó."
+  },
+  {
+   "id": "s3",
+   "en": "(©Bryan Ward.",
+   "vi": "(©Bryan Ward."
+  },
+  {
+   "id": "s4",
+   "en": "Used with permission)",
+   "vi": "Used with permission)"
+  },
+  {
+   "id": "s5",
+   "en": "<b>Fig. 7.11</b> Angular VOR in response to a horizontal head rotation.",
+   "vi": "<b>Hình 7.11</b> VOR góc đáp ứng với xoay đầu theo chiều ngang."
+  },
+  {
+   "id": "s6",
+   "en": "During an angular acceleration to the right in the plane of the lateral semicircular canals, the right lateral semicircular canal is excited and the left inhibited.",
+   "vi": "Khi có gia tốc góc sang phải trong mặt phẳng của các ống bán khuyên ngoài, ống bán khuyên ngoài bên phải bị kích thích và bên trái bị ức chế."
+  },
+  {
+   "id": "s7",
+   "en": "Vestibular afferents on the right increase their discharge in the medial vestibular nucleus, activating the contralateral abducens nucleus and the contralateral lateral rectus muscle.",
+   "vi": "Sợi hướng tâm tiền đình bên phải tăng phóng điện ở nhân tiền đình trong, hoạt hóa nhân vận nhãn ngoài (dây VI) đối bên và cơ thẳng ngoài đối bên."
+  },
+  {
+   "id": "s8",
+   "en": "Crossed excitatory projections (via the medial longitudinal fasciculus, MLF) synapse in the ipsilateral oculomotor nucleus and trigger contraction of the ipsilateral medial rectus muscle.",
+   "vi": "Các đường chiếu kích thích bắt chéo (qua bó dọc giữa, MLF) tạo synap ở nhân vận nhãn chung cùng bên và gây co cơ thẳng trong cùng bên."
+  },
+  {
+   "id": "s9",
+   "en": "Inhibitory projections are sent to the contralateral medial rectus and ipsilateral lateral rectus (not shown).",
+   "vi": "Các đường chiếu ức chế được gửi tới cơ thẳng trong đối bên và cơ thẳng ngoài cùng bên (không trình bày)."
+  },
+  {
+   "id": "s10",
+   "en": "On the contralateral side, afferent discharge is decreased in the medial vestibular nucleus and the opposite pattern of activation and inhibition occurs, reinforcing a slow-phase vestibular eye movement to the left.",
+   "vi": "Ở bên đối diện, phóng điện hướng tâm giảm ở nhân tiền đình trong và xảy ra kiểu hoạt hóa và ức chế ngược lại, củng cố cử động mắt pha chậm tiền đình sang trái."
+  },
+  {
+   "id": "s11",
+   "en": "This is the classic 3-neuron arc intended to keep the eyes on a target during a horizontal head rotation.",
+   "vi": "Đây là cung 3 nơron kinh điển nhằm giữ mắt vào mục tiêu khi xoay đầu theo chiều ngang."
+  },
+  {
+   "id": "s12",
+   "en": "(©Bryan Ward.",
+   "vi": "(©Bryan Ward."
+  },
+  {
+   "id": "s13",
+   "en": "Used with permission)",
+   "vi": "Used with permission)"
+  },
+  {
+   "id": "s14",
+   "en": "The most common way clinicians assess vestibular function in patients with balance and dizziness disorders is by quantifying the VOR.",
+   "vi": "Cách phổ biến nhất để bác sĩ đánh giá chức năng tiền đình ở bệnh nhân rối loạn thăng bằng và chóng mặt là định lượng VOR."
+  },
+  {
+   "id": "s15",
+   "en": "The <i>gain</i> of the VOR is a ratio of the amount of eye movement relative to the amount of head movement.",
+   "vi": "<i>Độ khuếch đại</i> (gain) của VOR là tỉ số giữa lượng cử động mắt và lượng cử động đầu."
+  },
+  {
+   "id": "s16",
+   "en": "If the VOR is functioning perfectly, this value should be 1.0, i.e., the eye movement should perfectly account for the head movement.",
+   "vi": "Nếu VOR hoạt động hoàn hảo, giá trị này bằng 1,0, tức là cử động mắt bù trừ hoàn toàn cử động đầu."
+  },
+  {
+   "id": "s17",
+   "en": "Normally the VOR performs well (with a gain close to 1.0) over a broad frequency range between 0.02 and 25 Hz.",
+   "vi": "Bình thường VOR hoạt động tốt (độ khuếch đại gần 1,0) trên một dải tần rộng từ 0,02 đến 25 Hz."
+  },
+  {
+   "id": "s18",
+   "en": "Even small time delays of the VOR (more than 2–3° per second) can lead to an unstable image on the retina [15].",
+   "vi": "Ngay cả những độ trễ nhỏ của VOR (trên 2–3° mỗi giây) cũng có thể làm hình ảnh không ổn định trên võng mạc [15]."
+  },
+  {
+   "id": "s19",
+   "en": "When a patient has bilateral loss of vestibular function, objects in his vision can appear to bounce during head movements.",
+   "vi": "Khi bệnh nhân mất chức năng tiền đình hai bên, các vật trong tầm nhìn có thể như nảy lên khi cử động đầu."
+  },
+  {
+   "id": "s20",
+   "en": "This movement of the visual scene during head movements is called oscillopsia and is a common complaint of patients who have lost inner ear balance function on both sides.",
+   "vi": "Sự chuyển động của cảnh vật khi cử động đầu này gọi là dao động thị giác (oscillopsia) và là than phiền thường gặp ở bệnh nhân mất chức năng thăng bằng của tai trong cả hai bên."
+  },
+  {
+   "id": "s21",
+   "en": "This occurs because visually triggered eye movements are too slow to adequately compensate for any mismatch between the visual scene and the fovea.",
+   "vi": "Điều này xảy ra vì các cử động mắt do thị giác khởi phát quá chậm để bù đủ cho sự lệch giữa cảnh vật và hố trung tâm."
+  },
+  {
+   "id": "s22",
+   "en": "Oscillopsia is less common in patients with vestibular loss on one side, but can occur during high velocity head rotations toward the deficient side.",
+   "vi": "Dao động thị giác ít gặp hơn ở bệnh nhân mất chức năng tiền đình một bên, nhưng có thể xảy ra khi xoay đầu vận tốc cao về phía bên thiếu hụt."
+  },
+  {
+   "id": "s23",
+   "en": "<b>Fig. 7.12</b> Linear vestibuloocular reflex.",
+   "vi": "<b>Hình 7.12</b> Phản xạ tiền đình – mắt thẳng."
+  },
+  {
+   "id": "s24",
+   "en": "The linear VOR is mediated by the otoconial organs and depends on both target distance and location within the visual field.",
+   "vi": "VOR thẳng qua trung gian các cơ quan sỏi tai và phụ thuộc cả khoảng cách mục tiêu lẫn vị trí trong thị trường."
+  },
+  {
+   "id": "s25",
+   "en": "When the head translates to the right while viewing a near target (<b>a</b>) the eyes must rotate by a greater amount than for a distant target (<b>b</b>) near the horizon where little eye rotation is needed to keep the target on the fovea.",
+   "vi": "Khi đầu tịnh tiến sang phải trong lúc nhìn một mục tiêu gần ( <b>a</b> ), mắt phải xoay một lượng lớn hơn so với mục tiêu xa ( <b>b</b> ) gần đường chân trời, nơi chỉ cần xoay mắt rất ít để giữ mục tiêu trên hố trung tâm."
+  },
+  {
+   "id": "s26",
+   "en": "Similarly, when moving forward nearer a target, the eyes must rotate in a disconjugate way (i.e., each eye rotates by a different amount).",
+   "vi": "Tương tự, khi tiến về phía trước gần mục tiêu, mắt phải xoay theo kiểu không liên hợp (tức là mỗi mắt xoay một lượng khác nhau)."
+  },
+  {
+   "id": "s27",
+   "en": "(©Bryan Ward.",
+   "vi": "(©Bryan Ward."
+  },
+  {
+   "id": "s28",
+   "en": "Used with permission) Translation - Near Target Translation - Distant Target",
+   "vi": "Used with permission) Translation - Near Target Translation - Distant Target"
+  },
+  {
+   "id": "s29",
+   "en": "In addition to responding to angular rotations, the eyes must be able to respond to translational or linear movements and head tilt.",
+   "vi": "Ngoài đáp ứng với xoay góc, mắt còn phải đáp ứng được với chuyển động tịnh tiến hay thẳng và nghiêng đầu."
+  },
+  {
+   "id": "s30",
+   "en": "The linear VOR compensates for these movements and is mediated by responses initially sensed by the otoconial organs.",
+   "vi": "VOR thẳng bù trừ các chuyển động này và qua trung gian các đáp ứng ban đầu được cảm nhận bởi cơ quan sỏi tai."
+  },
+  {
+   "id": "s31",
+   "en": "When tilting or rolling the head to the side, the eyes make a compensatory rotation or torsional movement in the opposite direction called ocular counter roll.",
+   "vi": "Khi nghiêng hay lăn đầu sang bên, mắt thực hiện một cử động xoay hay xoắn bù trừ theo chiều ngược lại gọi là phản xạ xoay ngược nhãn cầu (ocular counter roll)."
+  },
+  {
+   "id": "s32",
+   "en": "When the head translates, both target distance and location of the target in the visual field are important for the eye movement response.",
+   "vi": "Khi đầu tịnh tiến, cả khoảng cách mục tiêu lẫn vị trí mục tiêu trong thị trường đều quan trọng đối với đáp ứng cử động mắt."
+  },
+  {
+   "id": "s33",
+   "en": "The closer the target of interest, the larger the eye movement must be in order to compensate for the head movement (Fig. 7.12).",
+   "vi": "Mục tiêu cần nhìn càng gần, cử động mắt càng phải lớn để bù cho cử động đầu (Hình 7.12)."
+  },
+  {
+   "id": "s34",
+   "en": "For near targets, the eyes also must move in a disconjugate manner to keep the target fixed on the fovea during the movement.",
+   "vi": "Với mục tiêu gần, mắt còn phải chuyển động không liên hợp để giữ mục tiêu cố định trên hố trung tâm trong khi chuyển động."
+  },
+  {
+   "id": "s35",
+   "en": "The translational VOR is slightly slower than the angular VOR, but still faster than visually induced eye movements [73].",
+   "vi": "VOR tịnh tiến chậm hơn một chút so với VOR góc, nhưng vẫn nhanh hơn các cử động mắt do thị giác khởi phát [73]."
+  },
+  {
+   "id": "s36",
+   "en": "Vestibulo-Spinal Reflexes",
+   "vi": "Phản xạ tiền đình – tủy sống"
+  },
+  {
+   "id": "s37",
+   "en": "Information from the vestibular, visual, and proprioceptive systems are combined to keep us upright.",
+   "vi": "Thông tin từ hệ tiền đình, thị giác và cảm giác bản thể được kết hợp để giữ chúng ta đứng thẳng."
+  },
+  {
+   "id": "s38",
+   "en": "The vestibular system drives vestibulospinal reflexes and postural control strategies to compensate for perturbations to posture.",
+   "vi": "Hệ tiền đình điều khiển các phản xạ tiền đình – tủy sống và các chiến lược kiểm soát tư thế để bù cho các nhiễu loạn tư thế."
+  },
+  {
+   "id": "s39",
+   "en": "The pioneering studies of the vestibular physiologists Flourens [30] and Ewald [24] first identified the core principles of vestibular physiology by studying the vestibulocollic reflexes in pigeons.",
+   "vi": "Các nghiên cứu tiên phong của các nhà sinh lý tiền đình Flourens [30] và Ewald [24] lần đầu xác định các nguyên lý cốt lõi của sinh lý tiền đình bằng cách nghiên cứu phản xạ tiền đình – cổ ở chim bồ câu."
+  },
+  {
+   "id": "s40",
+   "en": "They observed head movements in the planes of the stimulated semicircular canals.",
+   "vi": "Họ quan sát thấy cử động đầu trong mặt phẳng của các ống bán khuyên bị kích thích."
+  },
+  {
+   "id": "s41",
+   "en": "We sometimes see this phenomenon in patients with superior canal dehiscence syndrome where head movements occasionally occur in the plane of the superior semicircular canal in response to tones or pressure changes.",
+   "vi": "Đôi khi ta thấy hiện tượng này ở bệnh nhân hội chứng hở ống bán khuyên trên, khi cử động đầu thỉnh thoảng xảy ra trong mặt phẳng của ống bán khuyên trên để đáp ứng với âm thanh hoặc thay đổi áp suất."
+  },
+  {
+   "id": "s42",
+   "en": "Vestibulocollic and other vestibulospinal reflexes help to keep the head and body steady in space during movements such as walking [35].",
+   "vi": "Phản xạ tiền đình – cổ và các phản xạ tiền đình – tủy sống khác giúp giữ đầu và cơ thể ổn định trong không gian khi cử động như đi bộ [35]."
+  },
+  {
+   "id": "s43",
+   "en": "The vestibular system helps maintain postural tone [14].",
+   "vi": "Hệ tiền đình giúp duy trì trương lực tư thế [14]."
+  },
+  {
+   "id": "s44",
+   "en": "Drop attacks in Menière’s disease are thought to be related to sudden changes in postural tone due to altered input from the otolith organs [81].",
+   "vi": "Các cơn ngã đột ngột (drop attacks) trong bệnh Ménière được cho là liên quan đến thay đổi đột ngột trương lực tư thế do đường vào từ cơ quan sỏi tai bị thay đổi [81]."
+  },
+  {
+   "id": "s45",
+   "en": "The cervical vestibular-evoked myogenic potential (VEMP) relies on a vestibulospinal reflex in which inhibitory projections are activated when the saccule is stimulated by a loud low-frequency sound.",
+   "vi": "Điện thế cơ gợi tiền đình (VEMP) cổ dựa vào một phản xạ tiền đình – tủy sống, trong đó các đường chiếu ức chế được hoạt hóa khi cầu nang bị kích thích bởi âm tần số thấp cường độ lớn."
+  },
+  {
+   "id": "s46",
+   "en": "VEMPs are most commonly recorded from the sternocleidomastoid muscle, but these inhibitory reflexes can also be recorded in more distal extensors including the triceps and soleus muscles, among others.",
+   "vi": "VEMP thường được ghi nhất ở cơ ức đòn chũm, nhưng các phản xạ ức chế này cũng có thể ghi được ở các cơ duỗi xa hơn như cơ tam đầu và cơ dép, cùng các cơ khác."
+  },
+  {
+   "id": "s47",
+   "en": "The vestibular system also assists in regulating autonomic function.",
+   "vi": "Hệ tiền đình cũng góp phần điều hòa chức năng tự chủ."
+  },
+  {
+   "id": "s48",
+   "en": "Patients often develop transient autonomic abnormalities after vestibular lesions including nausea, vomiting, and sometimes sweating, diarrhea, and palpitations [88].",
+   "vi": "Bệnh nhân thường có các bất thường tự chủ thoáng qua sau tổn thương tiền đình như buồn nôn, nôn, đôi khi vã mồ hôi, tiêu chảy và hồi hộp [88]."
+  },
+  {
+   "id": "s49",
+   "en": "While orthostatic hypotension is believed to be most commonly of cardiovascular origin, growing evidence supports that otolithic inputs contribute to the control of blood pressure during changes in posture, prior to the initiation of baroreceptor responses [87].",
+   "vi": "Dù hạ huyết áp tư thế đứng được cho là thường có nguồn gốc tim mạch nhất, ngày càng có bằng chứng cho thấy đường vào từ sỏi tai góp phần kiểm soát huyết áp khi thay đổi tư thế, trước khi các đáp ứng thụ thể áp lực khởi phát [87]."
+  },
+  {
+   "id": "s50",
+   "en": "In humans, otolith dysfunction may impair a vestibulo-sympathetic reflex in which vestibular input activates the cardiovascular system [6, 37].",
+   "vi": "Ở người, rối loạn chức năng sỏi tai có thể làm suy giảm phản xạ tiền đình – giao cảm, trong đó đường vào tiền đình hoạt hóa hệ tim mạch [6, 37]."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "semicircular-canal",
+   "term": "semicircular canal",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛmiˈsɜːrkjələr kəˈnæl/",
+   "meaning_vi": "ống bán khuyên",
+   "category": "anatomy",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "semi-",
+     "type": "prefix",
+     "meaning_vi": "nửa"
+    },
+    {
+     "part": "circul-",
+     "type": "root",
+     "meaning_vi": "vòng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "semicircular canal",
+     "vi_surface": "ống bán khuyên"
+    },
+    {
+     "sentence_id": "s6",
+     "surface": "semicircular canals",
+     "vi_surface": "ống bán khuyên"
+    },
+    {
+     "sentence_id": "s40",
+     "surface": "semicircular canals",
+     "vi_surface": "ống bán khuyên"
+    }
+   ]
+  },
+  {
+   "id": "afferent",
+   "term": "afferent",
+   "pos": "adjective",
+   "ipa": "/ˈæfərənt/",
+   "meaning_vi": "hướng tâm",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Dẫn tín hiệu từ ngoại vi về trung ương.",
+   "morphology": [
+    {
+     "part": "af-",
+     "type": "prefix",
+     "meaning_vi": "về phía"
+    },
+    {
+     "part": "fer-",
+     "type": "root",
+     "meaning_vi": "mang"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "afferents",
+     "vi_surface": "hướng tâm"
+    },
+    {
+     "sentence_id": "s10",
+     "surface": "afferent",
+     "vi_surface": "hướng tâm"
+    }
+   ]
+  },
+  {
+   "id": "dizziness",
+   "term": "dizziness",
+   "pos": "noun",
+   "ipa": "/ˈdɪzinəs/",
+   "meaning_vi": "chóng mặt",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Cảm giác mất thăng bằng hoặc choáng váng.",
+   "occurrences": [
+    {
+     "sentence_id": "s14",
+     "surface": "dizziness",
+     "vi_surface": "chóng mặt"
+    }
+   ]
+  },
+  {
+   "id": "oscillopsia",
+   "term": "oscillopsia",
+   "pos": "noun",
+   "ipa": "/ˌɒsɪˈlɒpsiə/",
+   "meaning_vi": "dao động thị giác",
+   "category": "symptom",
+   "level": 2,
+   "definition_vi": "Cảm giác cảnh vật rung lắc khi cử động đầu.",
+   "morphology": [
+    {
+     "part": "oscill-",
+     "type": "root",
+     "meaning_vi": "dao động"
+    },
+    {
+     "part": "-opsia",
+     "type": "suffix",
+     "meaning_vi": "nhìn"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s20",
+     "surface": "oscillopsia",
+     "vi_surface": "dao động thị giác"
+    },
+    {
+     "sentence_id": "s22",
+     "surface": "Oscillopsia",
+     "vi_surface": "Dao động thị giác"
+    }
+   ]
+  },
+  {
+   "id": "dehiscence",
+   "term": "dehiscence",
+   "pos": "noun",
+   "ipa": "/dɪˈhɪsəns/",
+   "meaning_vi": "hở (vỏ xương)",
+   "category": "sign",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s41",
+     "surface": "dehiscence"
+    }
+   ]
+  },
+  {
+   "id": "saccule",
+   "term": "saccule",
+   "pos": "noun",
+   "ipa": "/ˈsækjuːl/",
+   "meaning_vi": "cầu nang",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "sacc-",
+     "type": "root",
+     "meaning_vi": "túi"
+    },
+    {
+     "part": "-ule",
+     "type": "suffix",
+     "meaning_vi": "nhỏ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s45",
+     "surface": "saccule",
+     "vi_surface": "cầu nang"
+    }
+   ]
+  }
+ ]
+}

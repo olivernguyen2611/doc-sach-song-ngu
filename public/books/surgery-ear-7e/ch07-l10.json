@@ -1,0 +1,827 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch07",
+ "lesson_id": "ch07-l10",
+ "title_en": "Assessing Dynamic Vestibular Imbalance",
+ "title_vi": "Đánh giá mất cân bằng tiền đình động",
+ "specialty": "ent",
+ "source": {
+  "pages": "107-109"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "107"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s2"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s13"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s14",
+    "s15",
+    "s16",
+    "s17"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "page_marker",
+   "page": "108"
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s31"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "page_marker",
+   "page": "109"
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s42",
+    "s43",
+    "s44"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s45",
+    "s46",
+    "s47",
+    "s48",
+    "s49",
+    "s50",
+    "s51",
+    "s52",
+    "s53",
+    "s54"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s55",
+    "s56",
+    "s57",
+    "s58",
+    "s59",
+    "s60",
+    "s61",
+    "s62",
+    "s63"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Assessing Dynamic Vestibular Imbalance",
+   "vi": "Đánh giá mất cân bằng tiền đình động"
+  },
+  {
+   "id": "s2",
+   "en": "Bedside Clinical Head Impulse Test (HIT)",
+   "vi": "Nghiệm pháp lắc đầu nhanh (HIT) lâm sàng tại giường"
+  },
+  {
+   "id": "s3",
+   "en": "Described in greater detail above, the clinical head impulse test (or head thrust test) has emerged in recent years as a highly valuable clinical test of vestibular function that is easy to adopt and should be used routinely by otolaryngologists as a screen of vestibular function [39].",
+   "vi": "Như đã mô tả chi tiết ở trên, nghiệm pháp lắc đầu nhanh lâm sàng (hay nghiệm pháp đẩy đầu – head thrust test) những năm gần đây đã trở thành một nghiệm pháp lâm sàng rất có giá trị đánh giá chức năng tiền đình, dễ áp dụng và nên được bác sĩ tai mũi họng dùng thường quy để sàng lọc chức năng tiền đình [39]."
+  },
+  {
+   "id": "s4",
+   "en": "The test allows the examiner to isolate the function of each of the six semicircular canals [21].",
+   "vi": "Nghiệm pháp cho phép người khám tách riêng chức năng của từng ống trong sáu ống bán khuyên [21]."
+  },
+  {
+   "id": "s5",
+   "en": "To perform the test, the examiner has the patient look at a target (for instance, the tip of her nose) while performing a brief, high acceleration rotation in the plane of the semicircular canal being tested.",
+   "vi": "Để thực hiện, người khám yêu cầu bệnh nhân nhìn vào một mục tiêu (ví dụ chóp mũi người khám) trong khi thực hiện một cú xoay ngắn, gia tốc cao trong mặt phẳng của ống bán khuyên cần kiểm tra."
+  },
+  {
+   "id": "s6",
+   "en": "In a patient with intact vestibular function, his eyes should remain fixed on the examiner’s nose during the entire head movement.",
+   "vi": "Ở bệnh nhân có chức năng tiền đình nguyên vẹn, mắt sẽ giữ cố định vào mũi người khám trong suốt cử động đầu."
+  },
+  {
+   "id": "s7",
+   "en": "If the patient’s eyes drift off the target during the head movement and make a quick saccade back to the target, this indicates a deficiency of vestibular function for the semicircular canal in the plane that is being tested (Fig. 7.19).",
+   "vi": "Nếu mắt bệnh nhân trôi khỏi mục tiêu trong khi cử động đầu và thực hiện một saccade nhanh trở lại mục tiêu, điều này chỉ ra thiếu hụt chức năng tiền đình của ống bán khuyên trong mặt phẳng đang được kiểm tra (Hình 7.19)."
+  },
+  {
+   "id": "s8",
+   "en": "For example, if a patient is unable to maintain his gaze on the target during a rapid head impulse rotating to the right, it suggests failure of the vestibulo-ocular reflex of the right lateral semicircular canal.",
+   "vi": "Ví dụ, nếu bệnh nhân không giữ được ánh nhìn vào mục tiêu trong cú xoay đầu nhanh sang phải, điều đó gợi ý thất bại phản xạ tiền đình – mắt của ống bán khuyên ngoài bên phải."
+  },
+  {
+   "id": "s9",
+   "en": "For clinical head impulse testing of the vertical canals, we recommend rotating the patient’s head 45° to align the vertical semicircular canals with the plane being assessed and to rotate the head up and down to assess either the RALP (right anterior-left posterior) canal planes or the LARP (left anterior-right posterior) canal planes, respectively.",
+   "vi": "Để làm nghiệm pháp lắc đầu nhanh lâm sàng cho các ống đứng, chúng tôi khuyến nghị xoay đầu bệnh nhân 45° để các ống bán khuyên đứng thẳng hàng với mặt phẳng cần đánh giá, rồi xoay đầu lên và xuống để đánh giá lần lượt mặt phẳng ống RALP (trước phải – sau trái) hoặc LARP (trước trái – sau phải)."
+  },
+  {
+   "id": "s10",
+   "en": "When the head is aligned in the RALP plane, a downward head rotation will assess function of the right anterior semicircular canal and an upward rotation will assess function of the left posterior semicircular canal.",
+   "vi": "Khi đầu thẳng hàng trong mặt phẳng RALP, xoay đầu xuống sẽ đánh giá chức năng ống bán khuyên trước phải và xoay lên sẽ đánh giá chức năng ống bán khuyên sau trái."
+  },
+  {
+   "id": "s11",
+   "en": "If the patient was instructed to maintain his gaze on a target during an unpredictable head movement, the eyes should remain fixed upon that target, so long as vestibular sensation is intact.",
+   "vi": "Nếu bệnh nhân được yêu cầu giữ ánh nhìn vào mục tiêu trong một cử động đầu không đoán trước được, mắt sẽ giữ cố định vào mục tiêu đó miễn là cảm giác tiền đình còn nguyên vẹn."
+  },
+  {
+   "id": "s12",
+   "en": "While this clinical head impulse test is a useful screening tool, newer quantitative tests (video head impulse testing) are also available and becoming widely adopted.",
+   "vi": "Dù nghiệm pháp lắc đầu nhanh lâm sàng là công cụ sàng lọc hữu ích, các xét nghiệm định lượng mới hơn (nghiệm pháp lắc đầu nhanh có ghi video – video head impulse test) cũng đã có và ngày càng được áp dụng rộng rãi."
+  },
+  {
+   "id": "s13",
+   "en": "Post Head-Shaking Nystagmus",
+   "vi": "Rung giật nhãn cầu sau lắc đầu"
+  },
+  {
+   "id": "s14",
+   "en": "When patients have an imbalance in dynamic vestibular function, a post head-shaking nystagmus can develop when the eyes are observed without visual fixation (using Frenzel lenses or video-oculography with infrared lighting).",
+   "vi": "Khi bệnh nhân có mất cân bằng chức năng tiền đình động, rung giật nhãn cầu sau lắc đầu có thể xuất hiện khi quan sát mắt không có nhìn cố định (dùng kính Frenzel hoặc ghi động mắt video với ánh sáng hồng ngoại)."
+  },
+  {
+   "id": "s15",
+   "en": "To perform the test, the examiner positions the patient’s head with nose pitched downward (chin-to-chest) approximately 20° to align the lateral semicircular canal parallel with the Earth.",
+   "vi": "Để thực hiện nghiệm pháp, người khám đặt đầu bệnh nhân với mũi cúi xuống (cằm về ngực) khoảng 20° để ống bán khuyên ngoài song song với mặt đất."
+  },
+  {
+   "id": "s16",
+   "en": "The examiner then shakes the patient’s head horizontally for 20 cycles (approximately 30° and a rate of 2 Hz), abruptly stops, and observes the eyes for nystagmus.",
+   "vi": "Sau đó người khám lắc đầu bệnh nhân theo chiều ngang 20 chu kỳ (khoảng 30° với tần số 2 Hz), dừng đột ngột và quan sát mắt tìm rung giật nhãn cầu."
+  },
+  {
+   "id": "s17",
+   "en": "In patients with intact, symmetric vestibular function, no nystagmus (or one or two beats) should be observed; however, in patients with asymmetric vestibular function, a brisk nystagmus is observed after completing the head rotations [29].",
+   "vi": "Ở bệnh nhân có chức năng tiền đình nguyên vẹn, đối xứng, không thấy rung giật nhãn cầu (hoặc chỉ một hai nhịp); tuy nhiên, ở bệnh nhân có chức năng tiền đình bất đối xứng, sẽ thấy rung giật nhãn cầu mạnh sau khi hoàn tất các cú xoay đầu [29]."
+  },
+  {
+   "id": "s18",
+   "en": "<b>Fig. 7.19</b> Clinical head impulse test.",
+   "vi": "<b>Hình 7.19</b> Nghiệm pháp lắc đầu nhanh lâm sàng."
+  },
+  {
+   "id": "s19",
+   "en": "The upper panels demonstrate a normal functioning left lateral semicircular canal and the lower panels a hypofunctioning right lateral semicircular canal.",
+   "vi": "Các khung trên minh họa ống bán khuyên ngoài bên trái hoạt động bình thường và các khung dưới minh họa ống bán khuyên ngoài bên phải giảm chức năng."
+  },
+  {
+   "id": "s20",
+   "en": "The patient is asked to keep their gaze fixed on the examiner’s nose (<b>a</b>).",
+   "vi": "Bệnh nhân được yêu cầu giữ ánh nhìn cố định vào mũi người khám ( <b>a</b> )."
+  },
+  {
+   "id": "s21",
+   "en": "With brief, high acceleration, low-amplitude head rotations to the left, the eyes remain fixed on the target (<b>b</b>).",
+   "vi": "Với các cú xoay đầu sang trái ngắn, gia tốc cao, biên độ nhỏ, mắt vẫn cố định vào mục tiêu ( <b>b</b> )."
+  },
+  {
+   "id": "s22",
+   "en": "With rapid head rotation to the right (<b>c</b>), however, the eyes drift off target with the head movement (<b>d</b>) and quickly refix on the examiner’s nose (<b>e</b>), demonstrating a ‘refixation saccade’ and indicating weakness of the right lateral semicircular canal.",
+   "vi": "Tuy nhiên, với cú xoay đầu nhanh sang phải ( <b>c</b> ), mắt trôi khỏi mục tiêu theo cử động đầu ( <b>d</b> ) và nhanh chóng cố định lại vào mũi người khám ( <b>e</b> ), biểu hiện một “saccade hồi định thị” (refixation saccade) và cho thấy yếu ống bán khuyên ngoài bên phải."
+  },
+  {
+   "id": "s23",
+   "en": "(©Bryan Ward.",
+   "vi": "(©Bryan Ward."
+  },
+  {
+   "id": "s24",
+   "en": "Used with permission)",
+   "vi": "Used with permission)"
+  },
+  {
+   "id": "s25",
+   "en": "When the head is rotated with high velocity to both sides in patients with asymmetric vestibular function, there is an asymmetry in the peripheral input.",
+   "vi": "Khi đầu được xoay với vận tốc cao sang hai bên ở bệnh nhân có chức năng tiền đình bất đối xứng, có sự bất đối xứng ở đường vào ngoại biên."
+  },
+  {
+   "id": "s26",
+   "en": "It is thought that the activity accumulates centrally within the velocity storage mechanism and that the nystagmus observed reflects discharge of that accumulated activity [29].",
+   "vi": "Người ta cho rằng hoạt động tích tụ ở trung ương trong cơ chế tích trữ vận tốc, và rung giật nhãn cầu quan sát được phản ánh sự phóng thích hoạt động đã tích tụ đó [29]."
+  },
+  {
+   "id": "s27",
+   "en": "For instance, in a patient with a compensated right unilateral vestibular loss, a brisk horizontal nystagmus should be observed with slowphases directed to the right (i.e., beating to the intact left ear).",
+   "vi": "Chẳng hạn, ở bệnh nhân mất chức năng tiền đình một bên phải đã bù trừ, sẽ thấy rung giật nhãn cầu ngang mạnh với pha chậm hướng sang phải (tức là đập về phía tai trái lành)."
+  },
+  {
+   "id": "s28",
+   "en": "During the test, each head rotation stimulates the remaining left lateral semicircular canal (with little stimulation on the right).",
+   "vi": "Trong nghiệm pháp, mỗi cú xoay đầu kích thích ống bán khuyên ngoài bên trái còn lại (với rất ít kích thích ở bên phải)."
+  },
+  {
+   "id": "s29",
+   "en": "When the head suddenly stops moving, the velocity storage perseverates the signal, and the clinician observes eye movements consistent with a rotation toward the intact ear.",
+   "vi": "Khi đầu dừng đột ngột, cơ chế tích trữ vận tốc duy trì tín hiệu, và bác sĩ quan sát thấy cử động mắt phù hợp với xoay về phía tai lành."
+  },
+  {
+   "id": "s30",
+   "en": "Post head-shaking nystagmus is a useful clinical adjunct and is often observed in patients with vestibular schwannoma, but is not sensitive enough to be used diagnostically [43].",
+   "vi": "Rung giật nhãn cầu sau lắc đầu là một dấu hiệu hỗ trợ lâm sàng hữu ích và thường gặp ở bệnh nhân u bao sợi thần kinh tiền đình, nhưng không đủ nhạy để dùng chẩn đoán [43]."
+  },
+  {
+   "id": "s31",
+   "en": "Positional Nystagmus",
+   "vi": "Rung giật nhãn cầu tư thế"
+  },
+  {
+   "id": "s32",
+   "en": "Placing the patient in different head and body positions to observe nystagmus is important for the diagnosis of BPPV, the most common cause of vertigo.",
+   "vi": "Đặt bệnh nhân ở các tư thế đầu và thân khác nhau để quan sát rung giật nhãn cầu là quan trọng để chẩn đoán BPPV, nguyên nhân thường gặp nhất của chóng mặt quay."
+  },
+  {
+   "id": "s33",
+   "en": "The diagnosis and treatment of BPPV will be discussed in more detail later, however, there are a few points worth mentioning pertaining to the bedside examination.",
+   "vi": "Chẩn đoán và điều trị BPPV sẽ được bàn chi tiết hơn ở phần sau, tuy nhiên có một vài điểm đáng nói liên quan đến khám tại giường."
+  },
+  {
+   "id": "s34",
+   "en": "The Dix-Hallpike maneuver is designed to assess the most common form of BPPV (that affects the posterior semicircular canal).",
+   "vi": "Nghiệm pháp Dix-Hallpike được thiết kế để đánh giá dạng BPPV thường gặp nhất (ảnh hưởng ống bán khuyên sau)."
+  },
+  {
+   "id": "s35",
+   "en": "It is performed by rotating the patient’s head 45° toward the side being tested and placing the patient supine with the head hanging off the head of the table, below the plane of the table by about 20°.",
+   "vi": "Nghiệm pháp được thực hiện bằng cách xoay đầu bệnh nhân 45° về phía bên cần kiểm tra và đặt bệnh nhân nằm ngửa với đầu thõng ra ngoài đầu bàn, thấp hơn mặt phẳng bàn khoảng 20°."
+  },
+  {
+   "id": "s36",
+   "en": "The eyes are examined for an upbeat and torsional nystagmus [52].",
+   "vi": "Quan sát mắt tìm rung giật nhãn cầu đập lên và xoay [52]."
+  },
+  {
+   "id": "s37",
+   "en": "The nystagmus is often robust enough to observe in visible light, however, removing fixation can assist in making the eye movements more apparent.",
+   "vi": "Rung giật nhãn cầu thường đủ mạnh để thấy dưới ánh sáng thường, tuy nhiên loại bỏ nhìn cố định có thể giúp cử động mắt rõ hơn."
+  },
+  {
+   "id": "s38",
+   "en": "The nystagmus observed as a result of BPPV has some characteristic features [9].",
+   "vi": "Rung giật nhãn cầu do BPPV có một số đặc điểm đặc trưng [9]."
+  },
+  {
+   "id": "s39",
+   "en": "There is a latency of up to 30 s (typically less than 10 s) after placing the patient in the position before the onset of nystagmus and vertigo, the nystagmus is transient (about 15 s), and it decreases with repeat testing.",
+   "vi": "Có thời gian tiềm tới 30 giây (thường dưới 10 giây) sau khi đặt bệnh nhân vào tư thế trước khi khởi phát rung giật nhãn cầu và chóng mặt, rung giật nhãn cầu thoáng qua (khoảng 15 giây), và giảm khi làm lại nghiệm pháp."
+  },
+  {
+   "id": "s40",
+   "en": "Some patients can have positional nystagmus that does not obey these characteristic features. The vertigo occurs during the head movement, not after, the nystagmus has no latency or persists while the patient is in the tested position.",
+   "vi": "Một số bệnh nhân có thể có rung giật nhãn cầu tư thế không tuân theo các đặc điểm điển hình này: chóng mặt xảy ra trong khi cử động đầu chứ không phải sau đó, rung giật nhãn cầu không có thời gian tiềm hoặc kéo dài suốt thời gian bệnh nhân ở tư thế kiểm tra."
+  },
+  {
+   "id": "s41",
+   "en": "This can indicate that the positional nystagmus has a central origin.",
+   "vi": "Điều này có thể chỉ ra rung giật nhãn cầu tư thế có nguồn gốc trung ương."
+  },
+  {
+   "id": "s42",
+   "en": "Importantly, if the nystagmus has the characteristic latency and transient nystagmus of BPPV, understanding the peripheral vestibular physiology can identify the affected canal, as the eyes move in the plane of the canal being stimulated, regardless of the patient’s gaze direction.",
+   "vi": "Quan trọng là, nếu rung giật nhãn cầu có thời gian tiềm và tính thoáng qua đặc trưng của BPPV, hiểu sinh lý tiền đình ngoại biên có thể giúp xác định ống bị ảnh hưởng, vì mắt chuyển động trong mặt phẳng của ống đang bị kích thích, bất kể hướng nhìn của bệnh nhân."
+  },
+  {
+   "id": "s43",
+   "en": "If the patient looks toward the ear that is being tested (the down ear), the nystagmus will be more torsional, if they look toward the ear that is up, the nystagmus will be more vertical, and in central gaze it will be a mixture of horizontal and vertical.",
+   "vi": "Nếu bệnh nhân nhìn về phía tai đang được kiểm tra (tai ở dưới), rung giật nhãn cầu sẽ xoay nhiều hơn; nếu nhìn về phía tai ở trên, rung giật nhãn cầu sẽ dọc nhiều hơn; và khi nhìn thẳng nó sẽ là hỗn hợp ngang và dọc."
+  },
+  {
+   "id": "s44",
+   "en": "No matter the direction of gaze, the eye is attempting to rotate in the plane of the posterior semicircular canal being stimulated.",
+   "vi": "Bất kể hướng nhìn, mắt luôn cố xoay trong mặt phẳng của ống bán khuyên sau đang bị kích thích."
+  },
+  {
+   "id": "s45",
+   "en": "BPPV can also affect the other semicircular canals.",
+   "vi": "BPPV cũng có thể ảnh hưởng các ống bán khuyên khác."
+  },
+  {
+   "id": "s46",
+   "en": "The lateral semicircular canal is the second most common and can be tested by placing the patient supine and rolling their head 90° to the right and observing for a horizontal nystagmus and then rolling their head to the left and observing for nystagmus.",
+   "vi": "Ống bán khuyên ngoài đứng hàng thứ hai về tần suất và có thể kiểm tra bằng cách đặt bệnh nhân nằm ngửa, lăn đầu 90° sang phải và quan sát rung giật nhãn cầu ngang, rồi lăn đầu sang trái và quan sát rung giật nhãn cầu."
+  },
+  {
+   "id": "s47",
+   "en": "Characteristically, nystagmus will be observed in both positions, with the fast phases either beating toward the Earth (geotropic) or beating away from the Earth (apogeotropic).",
+   "vi": "Điển hình, rung giật nhãn cầu sẽ thấy ở cả hai tư thế, với pha nhanh đập về phía mặt đất (hướng đất – geotropic) hoặc đập ra xa mặt đất (ngược đất – apogeotropic)."
+  },
+  {
+   "id": "s48",
+   "en": "The nystagmus can last longer than for posterior canal BPPV.",
+   "vi": "Rung giật nhãn cầu có thể kéo dài hơn so với BPPV ống sau."
+  },
+  {
+   "id": "s49",
+   "en": "The direction reflects which limb of the lateral semicircular canal the debris is occupying.",
+   "vi": "Hướng rung giật phản ánh mảnh vụn nằm ở nhánh nào của ống bán khuyên ngoài."
+  },
+  {
+   "id": "s50",
+   "en": "To determine which ear is affected, when the patient is lying on the side in which the nystagmus is most intense, the fast phase will be directed toward the affected ear.",
+   "vi": "Để xác định tai bị ảnh hưởng, khi bệnh nhân nằm nghiêng về phía có rung giật nhãn cầu mạnh nhất, pha nhanh sẽ hướng về tai bệnh."
+  },
+  {
+   "id": "s51",
+   "en": "So for geotropic lateral canal BPPV, on the side with strongest nystagmus, the affected ear is the one that is closer to the Earth.",
+   "vi": "Vì vậy, với BPPV ống ngoài thể hướng đất, ở bên có rung giật nhãn cầu mạnh nhất, tai bệnh là tai gần mặt đất hơn."
+  },
+  {
+   "id": "s52",
+   "en": "For apogeotropic lateral canal BPPV, on the side with the stronger nystagmus, the affected ear is the ear that is up.",
+   "vi": "Với BPPV ống ngoài thể ngược đất, ở bên có rung giật nhãn cầu mạnh hơn, tai bệnh là tai ở trên."
+  },
+  {
+   "id": "s53",
+   "en": "Due to Ewald’s second law, nystagmus will be more intense for the lateral canal for ampullopetal flow (i.e., toward the ampulla or cupula), and we can use the intensity of the nystagmus to determine the side affected.",
+   "vi": "Theo định luật thứ hai của Ewald, rung giật nhãn cầu sẽ mạnh hơn với ống ngoài khi dòng hướng về bóng (tức là về phía bóng hay vòm), và ta có thể dùng cường độ rung giật nhãn cầu để xác định bên bệnh."
+  },
+  {
+   "id": "s54",
+   "en": "Treatment for lateral canal BPPV will be discussed in Chap. 54.",
+   "vi": "Điều trị BPPV ống ngoài sẽ được bàn ở Chương 54."
+  },
+  {
+   "id": "s55",
+   "en": "Rarely the superior semicircular canal is affected by BPPV and can be diagnosed in the Dix-Hallpike position.",
+   "vi": "Hiếm khi ống bán khuyên trên bị BPPV, và có thể chẩn đoán ở tư thế Dix-Hallpike."
+  },
+  {
+   "id": "s56",
+   "en": "This is likely uncommon because the otoconial debris is gravity-dependent, and any debris in the superior semicircular canal is likely to fall to a more dependent canal with head movements.",
+   "vi": "Điều này có lẽ hiếm vì mảnh vụn sỏi tai phụ thuộc trọng lực, và mọi mảnh vụn trong ống bán khuyên trên có khả năng rơi vào một ống ở thấp hơn khi cử động đầu."
+  },
+  {
+   "id": "s57",
+   "en": "The direction of the eye movements should determine whether the superior or posterior semicircular canal is involved.",
+   "vi": "Hướng của cử động mắt sẽ quyết định ống bán khuyên trên hay sau bị ảnh hưởng."
+  },
+  {
+   "id": "s58",
+   "en": "The eyes should rotate in the direction of the affected superior semicircular canal, regardless of gaze direction (slow phase up and down beating, with a torsional component).",
+   "vi": "Mắt sẽ xoay theo hướng của ống bán khuyên trên bị ảnh hưởng, bất kể hướng nhìn (pha chậm lên và đập xuống, kèm thành phần xoay)."
+  },
+  {
+   "id": "s59",
+   "en": "Due to the rarity of superior (or anterior) canal BPPV and to the more likely possibility that downbeat nystagmus represents a central finding, a central source of positional downbeat nystagmus should be sought before assuming this diagnosis.",
+   "vi": "Do BPPV ống trên (hay trước) hiếm gặp và khả năng cao hơn là rung giật nhãn cầu đập xuống là một dấu hiệu trung ương, cần tìm nguồn gốc trung ương của rung giật nhãn cầu đập xuống theo tư thế trước khi đặt chẩn đoán này."
+  },
+  {
+   "id": "s60",
+   "en": "Central downbeating nystagmus will be downbeat in all directions of gaze.",
+   "vi": "Rung giật nhãn cầu đập xuống trung ương sẽ đập xuống ở mọi hướng nhìn."
+  },
+  {
+   "id": "s61",
+   "en": "Some potential causes include Chiari malformation, vertebrobasilar insufficiency, multiple sclerosis, lithium, and anticonvulsants.",
+   "vi": "Một số nguyên nhân có thể gồm dị dạng Chiari, thiểu năng động mạch sống – nền, xơ cứng rải rác, lithi và thuốc chống co giật."
+  },
+  {
+   "id": "s62",
+   "en": "Central positional nystagmus can be seen in asymptomatic humans [61], as well as in vestibular migraine [71].",
+   "vi": "Rung giật nhãn cầu tư thế trung ương có thể gặp ở người không triệu chứng [61], cũng như trong migraine tiền đình [71]."
+  },
+  {
+   "id": "s63",
+   "en": "If downbeat nystagmus is observed, otolaryngologists should refer the patient to a neurologist.",
+   "vi": "Nếu quan sát thấy rung giật nhãn cầu đập xuống, bác sĩ tai mũi họng nên chuyển bệnh nhân tới bác sĩ thần kinh."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "imbalance",
+   "term": "imbalance",
+   "pos": "noun",
+   "ipa": "/ɪmˈbæləns/",
+   "meaning_vi": "mất thăng bằng",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Khó giữ tư thế, dễ ngã.",
+   "morphology": [
+    {
+     "part": "im-",
+     "type": "prefix",
+     "meaning_vi": "không"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "Imbalance"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "imbalance"
+    }
+   ]
+  },
+  {
+   "id": "head-impulse-test",
+   "term": "head impulse test",
+   "pos": "noun phrase",
+   "ipa": "/hɛd ˈɪmpʌls tɛst/",
+   "meaning_vi": "nghiệm pháp lắc đầu nhanh",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Xoay đầu nhanh để phát hiện saccade hồi định thị do giảm phản xạ tiền đình – mắt.",
+   "abbreviation": "HIT",
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "Head Impulse Test",
+     "vi_surface": "Nghiệm pháp lắc đầu nhanh"
+    },
+    {
+     "sentence_id": "s3",
+     "surface": "head impulse test",
+     "vi_surface": "nghiệm pháp lắc đầu nhanh"
+    },
+    {
+     "sentence_id": "s12",
+     "surface": "head impulse test",
+     "vi_surface": "nghiệm pháp lắc đầu nhanh"
+    }
+   ]
+  },
+  {
+   "id": "semicircular-canal",
+   "term": "semicircular canal",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛmiˈsɜːrkjələr kəˈnæl/",
+   "meaning_vi": "ống bán khuyên",
+   "category": "anatomy",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "semi-",
+     "type": "prefix",
+     "meaning_vi": "nửa"
+    },
+    {
+     "part": "circul-",
+     "type": "root",
+     "meaning_vi": "vòng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "semicircular canals",
+     "vi_surface": "ống bán khuyên"
+    },
+    {
+     "sentence_id": "s5",
+     "surface": "semicircular canal",
+     "vi_surface": "ống bán khuyên"
+    },
+    {
+     "sentence_id": "s7",
+     "surface": "semicircular canal",
+     "vi_surface": "ống bán khuyên"
+    }
+   ]
+  },
+  {
+   "id": "saccade",
+   "term": "saccade",
+   "pos": "noun",
+   "ipa": "/səˈkɑːd/",
+   "meaning_vi": "saccade",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Cử động mắt nhanh chuyển điểm nhìn.",
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "saccade",
+     "vi_surface": "saccade"
+    },
+    {
+     "sentence_id": "s22",
+     "surface": "saccade",
+     "vi_surface": "saccade"
+    }
+   ]
+  },
+  {
+   "id": "vestibulo-ocular-reflex",
+   "term": "vestibulo-ocular reflex",
+   "pos": "noun phrase",
+   "ipa": "/vɛˌstɪbjʊloʊˈɒkjʊlər ˈriːflɛks/",
+   "meaning_vi": "phản xạ tiền đình – mắt",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Phản xạ giữ ảnh ổn định trên võng mạc khi đầu chuyển động.",
+   "abbreviation": "VOR",
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "vestibulo-ocular reflex",
+     "vi_surface": "phản xạ tiền đình – mắt"
+    }
+   ]
+  },
+  {
+   "id": "nystagmus",
+   "term": "nystagmus",
+   "pos": "noun",
+   "ipa": "/nɪˈstæɡməs/",
+   "meaning_vi": "rung giật nhãn cầu",
+   "category": "sign",
+   "level": 1,
+   "definition_vi": "Cử động mắt nhịp nhàng, không tự chủ.",
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "Nystagmus",
+     "vi_surface": "Rung giật nhãn cầu"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "nystagmus",
+     "vi_surface": "rung giật nhãn cầu"
+    },
+    {
+     "sentence_id": "s16",
+     "surface": "nystagmus",
+     "vi_surface": "rung giật nhãn cầu"
+    }
+   ]
+  },
+  {
+   "id": "velocity-storage",
+   "term": "velocity storage",
+   "pos": "noun phrase",
+   "ipa": "/vəˈlɒsɪti ˈstɔːrɪdʒ/",
+   "meaning_vi": "tích trữ vận tốc",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Cơ chế thân não kéo dài tín hiệu quay của ống bán khuyên.",
+   "occurrences": [
+    {
+     "sentence_id": "s26",
+     "surface": "velocity storage",
+     "vi_surface": "tích trữ vận tốc"
+    },
+    {
+     "sentence_id": "s29",
+     "surface": "velocity storage",
+     "vi_surface": "tích trữ vận tốc"
+    }
+   ]
+  },
+  {
+   "id": "vestibular-schwannoma",
+   "term": "vestibular schwannoma",
+   "pos": "noun phrase",
+   "ipa": "/vɛˈstɪbjələr ʃwɑːˈnoʊmə/",
+   "meaning_vi": "u bao sợi thần kinh tiền đình",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "schwann",
+     "type": "root",
+     "meaning_vi": "tế bào Schwann"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s30",
+     "surface": "vestibular schwannoma",
+     "vi_surface": "u bao sợi thần kinh tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "vertigo",
+   "term": "vertigo",
+   "pos": "noun",
+   "ipa": "/ˈvɜːrtɪɡoʊ/",
+   "meaning_vi": "chóng mặt",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s32",
+     "surface": "vertigo",
+     "vi_surface": "chóng mặt"
+    },
+    {
+     "sentence_id": "s39",
+     "surface": "vertigo",
+     "vi_surface": "chóng mặt"
+    },
+    {
+     "sentence_id": "s40",
+     "surface": "vertigo",
+     "vi_surface": "chóng mặt"
+    }
+   ]
+  },
+  {
+   "id": "geotropic",
+   "term": "geotropic",
+   "pos": "adjective",
+   "ipa": "/ˌdʒiːoʊˈtrɒpɪk/",
+   "meaning_vi": "hướng đất",
+   "category": "sign",
+   "level": 3,
+   "definition_vi": "Rung giật nhãn cầu đập về phía mặt đất.",
+   "morphology": [
+    {
+     "part": "geo-",
+     "type": "root",
+     "meaning_vi": "đất"
+    },
+    {
+     "part": "-tropic",
+     "type": "suffix",
+     "meaning_vi": "hướng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s47",
+     "surface": "geotropic",
+     "vi_surface": "hướng đất"
+    },
+    {
+     "sentence_id": "s51",
+     "surface": "geotropic",
+     "vi_surface": "hướng đất"
+    }
+   ]
+  },
+  {
+   "id": "cupula",
+   "term": "cupula",
+   "pos": "noun",
+   "ipa": "/ˈkjuːpjʊlə/",
+   "meaning_vi": "vòm",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Khối gel trên mào bóng, bị nội dịch đẩy lệch khi quay đầu.",
+   "occurrences": [
+    {
+     "sentence_id": "s53",
+     "surface": "cupula",
+     "vi_surface": "vòm"
+    }
+   ]
+  },
+  {
+   "id": "ampullopetal",
+   "term": "ampullopetal",
+   "pos": "adjective",
+   "ipa": "/ˌæmpəˈlɒpɪtəl/",
+   "meaning_vi": "hướng về bóng",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Dòng nội dịch chảy về phía bóng.",
+   "morphology": [
+    {
+     "part": "ampull-",
+     "type": "root",
+     "meaning_vi": "bóng"
+    },
+    {
+     "part": "-petal",
+     "type": "suffix",
+     "meaning_vi": "hướng về"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s53",
+     "surface": "ampullopetal",
+     "vi_surface": "hướng về bóng"
+    }
+   ]
+  },
+  {
+   "id": "malformation",
+   "term": "malformation",
+   "pos": "noun",
+   "ipa": "/ˌmælfɔːrˈmeɪʃən/",
+   "meaning_vi": "dị dạng",
+   "category": "disease",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "mal-",
+     "type": "prefix",
+     "meaning_vi": "xấu, sai"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s61",
+     "surface": "malformation",
+     "vi_surface": "dị dạng"
+    }
+   ]
+  }
+ ]
+}

@@ -516,6 +516,33 @@
    ]
   },
   {
+   "id": "oval-window",
+   "term": "oval window",
+   "pos": "noun phrase",
+   "ipa": "/ˈoʊvəl ˈwɪndoʊ/",
+   "meaning_vi": "cửa sổ bầu dục",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Lỗ ở tiền đình được đế xương bàn đạp đậy kín.",
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "oval window",
+     "vi_surface": "cửa sổ bầu dục"
+    },
+    {
+     "sentence_id": "s9",
+     "surface": "oval window",
+     "vi_surface": "cửa sổ bầu dục"
+    },
+    {
+     "sentence_id": "s11",
+     "surface": "oval window",
+     "vi_surface": "cửa sổ bầu dục"
+    }
+   ]
+  },
+  {
    "id": "stapes-mobilization",
    "term": "stapes mobilization",
    "pos": "noun phrase",
@@ -1011,6 +1038,23 @@
    ]
   },
   {
+   "id": "jugular-bulb",
+   "term": "jugular bulb",
+   "pos": "noun phrase",
+   "ipa": "/ˈdʒʌɡjʊlər bʌlb/",
+   "meaning_vi": "hành tĩnh mạch cảnh",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Chỗ phình đầu tĩnh mạch cảnh trong, nằm dưới hòm nhĩ.",
+   "occurrences": [
+    {
+     "sentence_id": "s34",
+     "surface": "jugular bulb",
+     "vi_surface": "hành tĩnh mạch cảnh"
+    }
+   ]
+  },
+  {
    "id": "facial-nerve",
    "term": "facial nerve",
    "pos": "noun phrase",
@@ -1105,6 +1149,35 @@
    ]
   },
   {
+   "id": "temporal-bone",
+   "term": "temporal bone",
+   "pos": "noun phrase",
+   "ipa": "/ˈtɛmpərəl boʊn/",
+   "meaning_vi": "xương thái dương",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Xương ở hai bên nền sọ, chứa tai giữa và tai trong.",
+   "morphology": [
+    {
+     "part": "tempor-",
+     "type": "root",
+     "meaning_vi": "thái dương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s40",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    },
+    {
+     "sentence_id": "s48",
+     "surface": "temporal bones",
+     "vi_surface": "xương thái dương"
+    }
+   ]
+  },
+  {
    "id": "middle-cranial-fossa",
    "term": "middle cranial fossa",
    "pos": "noun phrase",
@@ -1151,6 +1224,23 @@
      "sentence_id": "s46",
      "surface": "operating microscope",
      "vi_surface": "kính hiển vi phẫu thuật"
+    }
+   ]
+  },
+  {
+   "id": "skull-base",
+   "term": "skull base",
+   "pos": "noun phrase",
+   "ipa": "/skʌl beɪs/",
+   "meaning_vi": "nền sọ",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần đáy hộp sọ, nơi các mạch máu và dây thần kinh đi qua.",
+   "occurrences": [
+    {
+     "sentence_id": "s61",
+     "surface": "skull base",
+     "vi_surface": "nền sọ"
     }
    ]
   },

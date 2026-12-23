@@ -1149,6 +1149,23 @@
    ]
   },
   {
+   "id": "pars-tensa",
+   "term": "pars tensa",
+   "pos": "noun phrase",
+   "ipa": "/pɑːrz ˈtɛnsə/",
+   "meaning_vi": "phần căng",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Phần lớn của màng nhĩ, căng và có lớp sợi.",
+   "occurrences": [
+    {
+     "sentence_id": "s46",
+     "surface": "pars tensa",
+     "vi_surface": "phần căng"
+    }
+   ]
+  },
+  {
    "id": "chronic-otitis-media",
    "term": "chronic otitis media",
    "pos": "noun phrase",

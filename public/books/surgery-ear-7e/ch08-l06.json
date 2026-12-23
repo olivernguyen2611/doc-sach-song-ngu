@@ -1,0 +1,906 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch08",
+ "lesson_id": "ch08-l06",
+ "title_en": "Importance of Setting Phase",
+ "title_vi": "Tầm quan trọng của xác định pha",
+ "specialty": "ent",
+ "source": {
+  "pages": "124-126"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "124"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "page_marker",
+   "page": "125"
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s14"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s15",
+    "s16",
+    "s17",
+    "s18"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s29"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s36"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s37",
+    "s38"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s39",
+    "s40",
+    "s41"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s42",
+    "s43"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "page_marker",
+   "page": "126"
+  },
+  {
+   "id": "b16",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s44"
+   ]
+  },
+  {
+   "id": "b17",
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "sentence_ids": [
+      "s45"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s46"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s47"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s48"
+   ]
+  },
+  {
+   "id": "b19",
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "sentence_ids": [
+      "s49"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s50"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s51"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b20",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s52"
+   ]
+  },
+  {
+   "id": "b21",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s53"
+   ]
+  },
+  {
+   "id": "b22",
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "sentence_ids": [
+      "s54"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s55"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b23",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s56",
+    "s57",
+    "s58",
+    "s59"
+   ]
+  },
+  {
+   "id": "b24",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s60",
+    "s61",
+    "s62"
+   ]
+  },
+  {
+   "id": "b25",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s63",
+    "s64",
+    "s65"
+   ]
+  },
+  {
+   "id": "b26",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s66",
+    "s67",
+    "s68",
+    "s69",
+    "s70",
+    "s71",
+    "s72"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Importance of Setting Phase",
+   "vi": "Tầm quan trọng của xác định pha"
+  },
+  {
+   "id": "s2",
+   "en": "For a recessive condition, a patient must have two pathogenic variants in a specific gene, each variant must occur in each individual copy of the gene.",
+   "vi": "Với một bệnh lặn, bệnh nhân phải có hai biến thể gây bệnh ở một gen cụ thể, mỗi biến thể phải nằm ở mỗi bản sao riêng của gen."
+  },
+  {
+   "id": "s3",
+   "en": "Thus, each variant must come from each parent.",
+   "vi": "Như vậy, mỗi biến thể phải đến từ mỗi bố mẹ."
+  },
+  {
+   "id": "s4",
+   "en": "If both variants are on the same copy of the gene, yet the patient has another copy with a normal sequence, then this is not the same as a recessive condition.",
+   "vi": "Nếu cả hai biến thể nằm trên cùng một bản sao của gen, trong khi bệnh nhân có bản sao kia với trình tự bình thường, thì đây không phải là một bệnh lặn."
+  },
+  {
+   "id": "s5",
+   "en": "For most sequencing strategies, the technology that is used for sequencing cannot determine whether variants come from one parent or both parents, unless the variants are very close together in the DNA sequence, within tens of basepairs.",
+   "vi": "Với hầu hết các chiến lược giải trình tự, công nghệ được dùng không thể xác định các biến thể đến từ một bố mẹ hay cả hai, trừ khi các biến thể rất gần nhau trên trình tự DNA, trong phạm vi vài chục cặp base."
+  },
+  {
+   "id": "s6",
+   "en": "Thus, for many genetic testing results, the laboratory may request parental testing before providing a conclusive result.",
+   "vi": "Do đó, với nhiều kết quả xét nghiệm di truyền, phòng xét nghiệm có thể yêu cầu xét nghiệm bố mẹ trước khi trả kết quả kết luận."
+  },
+  {
+   "id": "s7",
+   "en": "Other laboratories will provide a result but suggest that “segregation analysis,” which is a synonym for “setting phase” is performed.",
+   "vi": "Các phòng xét nghiệm khác sẽ trả kết quả nhưng đề nghị thực hiện “phân tích phân ly” (segregation analysis), một từ đồng nghĩa với “xác định pha” (setting phase)."
+  },
+  {
+   "id": "s8",
+   "en": "In situations where only one parent is available, demonstrating that one variant comes from that parent is sufficient.",
+   "vi": "Trong tình huống chỉ có một bố hoặc mẹ, chứng minh một biến thể đến từ người đó là đủ."
+  },
+  {
+   "id": "s9",
+   "en": "If neither variant nor both variants come from the same parent, then the variants in each gene can be ruled out as causative.",
+   "vi": "Nếu không biến thể nào hoặc cả hai biến thể đều đến từ cùng một bố hoặc mẹ, thì có thể loại trừ các biến thể ở gen đó là nguyên nhân."
+  },
+  {
+   "id": "s10",
+   "en": "For example, a patient with bilateral moderate sensorineural hearing loss was found to have two variants in <i>MYO15A</i>.",
+   "vi": "Ví dụ, một bệnh nhân nghe kém tiếp nhận hai bên mức trung bình được phát hiện có hai biến thể ở <i>MYO15A</i>."
+  },
+  {
+   "id": "s11",
+   "en": "Testing both parents for the variants identified both variants coming from the father.",
+   "vi": "Xét nghiệm cả bố lẫn mẹ cho thấy cả hai biến thể đều đến từ người bố."
+  },
+  {
+   "id": "s12",
+   "en": "The mother had neither variant.",
+   "vi": "Người mẹ không có biến thể nào."
+  },
+  {
+   "id": "s13",
+   "en": "Thus, the variants in <i>MYO15A</i> could be ruled out as the cause of the child’s hearing loss.",
+   "vi": "Do đó, có thể loại trừ các biến thể ở <i>MYO15A</i> là nguyên nhân nghe kém của trẻ."
+  },
+  {
+   "id": "s14",
+   "en": "Variants of Unknown Significance",
+   "vi": "Biến thể chưa rõ ý nghĩa"
+  },
+  {
+   "id": "s15",
+   "en": "It is common to receive a genetic testing report from a targeted hearing loss exome panel that only identified several “variants of unknown significance” commonly referred to as a “VUS” or a “VOUS” [10, 128].",
+   "vi": "Thường gặp trường hợp nhận được một báo cáo xét nghiệm di truyền từ một panel exome nghe kém có định hướng chỉ phát hiện một số “biến thể chưa rõ ý nghĩa”, thường gọi là “VUS” hoặc “VOUS” [10, 128]."
+  },
+  {
+   "id": "s16",
+   "en": "In this situation, the variant in DNA sequence cannot be interpreted to be pathogenic or benign and further effort or time is needed to disambiguate the interpretation.",
+   "vi": "Trong tình huống này, biến thể trình tự DNA không thể được diễn giải là gây bệnh hay lành tính và cần thêm nỗ lực hoặc thời gian để làm rõ diễn giải."
+  },
+  {
+   "id": "s17",
+   "en": "In a clinical setting, variant interpretation may include testing other affected family members if available and if the testing is covered or paid for by the laboratory.",
+   "vi": "Trong bối cảnh lâm sàng, diễn giải biến thể có thể bao gồm xét nghiệm các thành viên gia đình bị bệnh khác nếu có và nếu xét nghiệm được chi trả hoặc do phòng xét nghiệm chịu phí."
+  },
+  {
+   "id": "s18",
+   "en": "If a variant of unknown significance segregates with the affected individuals only, then the likelihood of the variant being pathogenic is more likely.",
+   "vi": "Nếu một biến thể chưa rõ ý nghĩa chỉ phân ly cùng những người bị bệnh, khả năng biến thể đó gây bệnh sẽ cao hơn."
+  },
+  {
+   "id": "s19",
+   "en": "Other evaluations typically include the frequency of a given variant in known databases of apparently “normal” individuals gnomAD [129].",
+   "vi": "Các đánh giá khác thường bao gồm tần suất của một biến thể trong các cơ sở dữ liệu đã biết của những người có vẻ “bình thường” gnomAD [129]."
+  },
+  {
+   "id": "s20",
+   "en": "If a variant is found commonly in a population, then the likelihood of the variant being pathogenic is low.",
+   "vi": "Nếu một biến thể gặp phổ biến trong quần thể, khả năng biến thể đó gây bệnh là thấp."
+  },
+  {
+   "id": "s21",
+   "en": "However, there are certain recessive variants, such as those in <i>GJB2</i>, that have high population frequencies.",
+   "vi": "Tuy nhiên, có một số biến thể lặn, như các biến thể ở <i>GJB2</i>, có tần suất trong quần thể cao."
+  },
+  {
+   "id": "s22",
+   "en": "Other analysis may include impact on protein function or mRNA splicing using programs such as SIFT [130], Polyphen [131], Mutation Taster [132] SpliceAI (https://spliceailookup. broadinstitute.org/), and REVEL [158] to name a few of the more commonly used software packages.",
+   "vi": "Các phân tích khác có thể bao gồm ảnh hưởng đến chức năng protein hoặc cắt nối mRNA bằng các chương trình như SIFT [130], Polyphen [131], Mutation Taster [132], SpliceAI (https://spliceailookup.broadinstitute.org/) và REVEL [158], đó là một vài trong số các phần mềm thường dùng hơn."
+  },
+  {
+   "id": "s23",
+   "en": "While these programs may provide conflicting results, they can be helpful in determining pathogenicity.",
+   "vi": "Dù các chương trình này có thể cho kết quả mâu thuẫn, chúng có thể hữu ích để xác định khả năng gây bệnh."
+  },
+  {
+   "id": "s24",
+   "en": "Evaluations for the evolutionary conservation of a missense variant or the tolerance of a given gene to variation are also helpful adjuncts [10].",
+   "vi": "Các đánh giá về tính bảo tồn tiến hóa của một biến thể sai nghĩa hoặc khả năng dung nạp biến đổi của một gen cũng là những công cụ hỗ trợ hữu ích [10]."
+  },
+  {
+   "id": "s25",
+   "en": "Curated lists of variants such as ClinVar [2] or the Deafness Variation Database [4] can also be used to identify whether a variant is pathogenic or not.",
+   "vi": "Các danh sách biến thể đã thẩm định như ClinVar [2] hoặc Deafness Variation Database [4] cũng có thể được dùng để xác định một biến thể có gây bệnh hay không."
+  },
+  {
+   "id": "s26",
+   "en": "A clinical report will frequently cite the bioinformatics tools used in the process of variant interpretation.",
+   "vi": "Báo cáo lâm sàng thường trích dẫn các công cụ tin sinh học được dùng trong quá trình diễn giải biến thể."
+  },
+  {
+   "id": "s27",
+   "en": "On a research basis, efforts to interpret variants can include protein modeling [133] or functional modeling in a cell or animal model [134].",
+   "vi": "Ở mức nghiên cứu, các nỗ lực diễn giải biến thể có thể bao gồm mô hình hóa protein [133] hoặc mô hình chức năng trên tế bào hoặc động vật [134]."
+  },
+  {
+   "id": "s28",
+   "en": "Keeping in mind the high frequency of some hearing loss variants in the population, the ClinGen working group has set specific parameters for variant interpretation [24, 135, 136].",
+   "vi": "Lưu ý tần suất cao của một số biến thể nghe kém trong quần thể, nhóm công tác ClinGen đã đặt ra các thông số cụ thể cho việc diễn giải biến thể [24, 135, 136]."
+  },
+  {
+   "id": "s29",
+   "en": "Genetic Counseling and the Dynamic Nature of Our Understanding of Genomic Results",
+   "vi": "Tư vấn di truyền và bản chất luôn thay đổi của hiểu biết về kết quả bộ gen"
+  },
+  {
+   "id": "s30",
+   "en": "Genetic counseling is an integral part of genetic testing for hearing loss.",
+   "vi": "Tư vấn di truyền là một phần không thể tách rời của xét nghiệm di truyền cho nghe kém."
+  },
+  {
+   "id": "s31",
+   "en": "Ideally, genetic counseling should consist of both pre-test and post-test counseling.",
+   "vi": "Lý tưởng nhất, tư vấn di truyền nên gồm cả tư vấn trước và sau xét nghiệm."
+  },
+  {
+   "id": "s32",
+   "en": "Pre-test counseling should include the types of results that a patient could reasonably expect from genetic testing (positive, negative, ambiguous, or indeterminate) and that a negative test does not rule out a genetic cause.",
+   "vi": "Tư vấn trước xét nghiệm nên bao gồm các loại kết quả mà bệnh nhân có thể dự kiến hợp lý từ xét nghiệm di truyền (dương tính, âm tính, không rõ ràng hoặc chưa xác định) và rằng xét nghiệm âm tính không loại trừ nguyên nhân di truyền."
+  },
+  {
+   "id": "s33",
+   "en": "Post-test counseling is tailored to the type of result obtained.",
+   "vi": "Tư vấn sau xét nghiệm được điều chỉnh theo loại kết quả nhận được."
+  },
+  {
+   "id": "s34",
+   "en": "For example, if a recessive form of hearing loss is identified, then the parents should be made aware that they have a 1-in-4 chance with each pregnancy of having an affected child in the future [137].",
+   "vi": "Ví dụ, nếu xác định được một dạng nghe kém lặn, bố mẹ cần được biết rằng mỗi lần mang thai họ có 1/4 khả năng sinh con mắc bệnh trong tương lai [137]."
+  },
+  {
+   "id": "s35",
+   "en": "Patients with negative or ambiguous results should also be informed that they should undergo genetic evaluation in the future as result interpretation may change or newer testing becomes available.",
+   "vi": "Bệnh nhân có kết quả âm tính hoặc không rõ ràng cũng nên được thông báo rằng họ nên được đánh giá di truyền lại trong tương lai vì diễn giải kết quả có thể thay đổi hoặc có xét nghiệm mới hơn."
+  },
+  {
+   "id": "s36",
+   "en": "Neurofibromatosis Type 2-related Schwannomatosis",
+   "vi": "U xơ thần kinh type 2 – bệnh u bao sợi thần kinh liên quan NF2"
+  },
+  {
+   "id": "s37",
+   "en": "Neurofibromatosis Type 2-related schwannomatosis (NF2) is a genetically distinct condition separate from Neurofibromatosis Type 1. Originally described in the nineteenth century, early twentieth-century clinicians reported both Neurofibromatosis Type 1 and Type 2 to be the same condition.",
+   "vi": "Bệnh u bao sợi thần kinh liên quan u xơ thần kinh type 2 (NF2) là một bệnh riêng biệt về mặt di truyền, tách biệt với u xơ thần kinh type 1. Được mô tả lần đầu vào thế kỷ XIX, các nhà lâm sàng đầu thế kỷ XX đã báo cáo u xơ thần kinh type 1 và type 2 là cùng một bệnh."
+  },
+  {
+   "id": "s38",
+   "en": "This confusion was not resolved until the middle of the 1980s, when it became clear that both conditions were distinct [138] with establishment of unique clinical criteria for each condition in the late 1980s [139], linkage of NF2 to chromosome 22 and the discovery of the <i>NF2</i> gene encoding the protein Merlin in the early 1990s [140].",
+   "vi": "Sự nhầm lẫn này mãi tới giữa những năm 1980 mới được giải quyết, khi đã rõ hai bệnh là riêng biệt [138], với việc xây dựng tiêu chuẩn lâm sàng riêng cho mỗi bệnh vào cuối những năm 1980 [139], xác định liên kết NF2 với nhiễm sắc thể 22 và phát hiện gen <i>NF2</i> mã hóa protein Merlin vào đầu những năm 1990 [140]."
+  },
+  {
+   "id": "s39",
+   "en": "Individuals with NF2 may present with unilateral or bilateral hearing loss, tinnitus, ear fullness, and balance difficulty followed by identification of enhancing lesions of the eighth nerve identified by MRI.",
+   "vi": "Người bệnh NF2 có thể biểu hiện nghe kém một hoặc hai bên, ù tai, đầy tai và khó giữ thăng bằng, sau đó phát hiện các tổn thương ngấm thuốc của dây thần kinh số VIII trên MRI."
+  },
+  {
+   "id": "s40",
+   "en": "Additional findings can include cranial meningioma, schwannomas of other cranial nerves, spinal meningioma, spinal cord ependymoma, peripheral nerve tumor, spinal schwannoma, subcutaneous tumors, skin plaques, and eye findings consisting of cortical wedge cataracts, thickened optic nerves, retinal hamartomas, and epiretinal membrane [141].",
+   "vi": "Các biểu hiện khác có thể bao gồm u màng não nội sọ, u bao sợi thần kinh ở các dây thần kinh sọ khác, u màng não tủy sống, u màng não thất tủy sống, u thần kinh ngoại biên, u bao sợi thần kinh tủy sống, u dưới da, mảng da, và các biểu hiện ở mắt gồm đục thể thủy tinh hình chêm vỏ, dày dây thần kinh thị giác, hamartoma võng mạc và màng trước võng mạc [141]."
+  },
+  {
+   "id": "s41",
+   "en": "Neurofibromas are rarely reported as well as malignancy, yet malignant peripheral nerve sheath tumors have been reported [142].",
+   "vi": "U xơ thần kinh hiếm khi được báo cáo, cũng như ác tính, tuy nhiên đã có báo cáo u bao dây thần kinh ngoại biên ác tính [142]."
+  },
+  {
+   "id": "s42",
+   "en": "In studies from the United Kingdom, the current prevalence is estimated to be 1 in 25,000 individuals [143].",
+   "vi": "Trong các nghiên cứu từ Vương quốc Anh, tỉ lệ hiện mắc hiện nay ước tính 1 trên 25.000 người [143]."
+  },
+  {
+   "id": "s43",
+   "en": "Age of onset can be anywhere from birth through old age with 60 years as the median age of onset with nearly 100% penetrance [138].",
+   "vi": "Tuổi khởi phát có thể từ lúc sinh đến tuổi già, tuổi khởi phát trung vị 60 tuổi, với độ thấm gần 100% [138]."
+  },
+  {
+   "id": "s44",
+   "en": "The Revised International 2022 Criteria derived from the previous Manchester diagnostic criteria for NF2 consists of any one of the following [139, 141, 144, 145]:",
+   "vi": "Tiêu chuẩn quốc tế sửa đổi 2022, xây dựng từ tiêu chuẩn chẩn đoán Manchester trước đây cho NF2, gồm bất kỳ một trong các tiêu chuẩn sau [139, 141, 144, 145]:"
+  },
+  {
+   "id": "s45",
+   "en": "1. Bilateral vestibular schwannomas.",
+   "vi": "1. U bao sợi thần kinh tiền đình hai bên."
+  },
+  {
+   "id": "s46",
+   "en": "2. An identical <i>NF2</i> pathogenic variant in at least two anatomically distinct NF2-related meningiomas and/or ependymomas.",
+   "vi": "2. Cùng một biến thể gây bệnh <i>NF2</i> ở ít nhất hai u màng não và/hoặc u màng não thất liên quan NF2 khác biệt về giải phẫu."
+  },
+  {
+   "id": "s47",
+   "en": "3. Either two Major or one Major and two Minor criteria as follows:",
+   "vi": "3. Hoặc hai tiêu chuẩn chính, hoặc một tiêu chuẩn chính và hai tiêu chuẩn phụ như sau:"
+  },
+  {
+   "id": "s48",
+   "en": "Major criteria:",
+   "vi": "Tiêu chuẩn chính:"
+  },
+  {
+   "id": "s49",
+   "en": "Unilateral Vestibular Schwannoma (VS)",
+   "vi": "U bao sợi thần kinh tiền đình (VS) một bên"
+  },
+  {
+   "id": "s50",
+   "en": "First-degree relative other than sibling with <i>NF2</i> -related schwannomatosis • Two or more meningiomas (note: single meningioma qualifies as minor criteria)",
+   "vi": "Người thân bậc một không phải anh chị em ruột mắc bệnh u bao sợi thần kinh liên quan <i>NF2</i> • Hai u màng não trở lên (lưu ý: một u màng não đơn độc được tính là tiêu chuẩn phụ)"
+  },
+  {
+   "id": "s51",
+   "en": "<i>NF2</i> pathogenic variant in an unaffected tissue such as blood (Note: if the variants allele frequency (in blood) is significantly less than 50%, the diagnosis is mosaic <i>NF2</i> - related schwannomatosis).",
+   "vi": "Biến thể gây bệnh <i>NF2</i> ở một mô không bị bệnh như máu (Lưu ý: nếu tần suất alen biến thể (trong máu) thấp hơn đáng kể so với 50%, chẩn đoán là bệnh u bao sợi thần kinh liên quan <i>NF2</i> thể khảm)."
+  },
+  {
+   "id": "s52",
+   "en": "Minor criteria:",
+   "vi": "Tiêu chuẩn phụ:"
+  },
+  {
+   "id": "s53",
+   "en": "Can count more than one of a type (e.g., two distinct schwannomas would count as two minor criteria)",
+   "vi": "Có thể tính nhiều hơn một tiêu chuẩn cùng loại (ví dụ: hai u bao sợi thần kinh riêng biệt được tính là hai tiêu chuẩn phụ)"
+  },
+  {
+   "id": "s54",
+   "en": "Ependymoma, Meningioma (Note: multiple meningiomas qualify as a major criteria), Schwannoma (Note: if the major criterion is unilateral VS, at least one schwannoma must be dermal in location).",
+   "vi": "U màng não thất, u màng não (Lưu ý: nhiều u màng não được tính là tiêu chuẩn chính), u bao sợi thần kinh (Lưu ý: nếu tiêu chuẩn chính là VS một bên, ít nhất một u bao sợi thần kinh phải nằm ở da)."
+  },
+  {
+   "id": "s55",
+   "en": "Juvenile subcapsular or cortical cataract; Retinal hamartoma; Epiretinal membrane aged less than 40 years, meningioma.",
+   "vi": "Đục thể thủy tinh dưới bao hoặc vỏ ở người trẻ; hamartoma võng mạc; màng trước võng mạc ở tuổi dưới 40, u màng não."
+  },
+  {
+   "id": "s56",
+   "en": "Genetic testing for NF2 consists of sequencing the <i>NF2</i> gene as well as deletion/duplication analysis as patients meeting diagnostic criteria can have either missense pathogenic variants or deletions/duplications of all or part of the gene (copy number variant).",
+   "vi": "Xét nghiệm di truyền cho NF2 gồm giải trình tự gen <i>NF2</i> cũng như phân tích mất đoạn/lặp đoạn, vì bệnh nhân đạt tiêu chuẩn chẩn đoán có thể có các biến thể gây bệnh sai nghĩa hoặc mất đoạn/lặp đoạn toàn bộ hay một phần gen (biến thể số lượng bản sao)."
+  },
+  {
+   "id": "s57",
+   "en": "In patients with developmental disabilities, consideration of chromosome testing to detect ring 22q should also be considered [146].",
+   "vi": "Ở bệnh nhân khuyết tật phát triển, cũng nên cân nhắc xét nghiệm nhiễm sắc thể để phát hiện nhiễm sắc thể 22 vòng (ring 22q) [146]."
+  },
+  {
+   "id": "s58",
+   "en": "In children and young adults, Manchester criteria should be relaxed; a child presenting with any schwannoma should be offered genetic testing.",
+   "vi": "Ở trẻ em và người trẻ, tiêu chuẩn Manchester nên được nới lỏng; một trẻ có bất kỳ u bao sợi thần kinh nào nên được đề nghị xét nghiệm di truyền."
+  },
+  {
+   "id": "s59",
+   "en": "However, in clinical practice, testing for variants in <i>NF2</i> is accompanied by testing for variants in <i>LZTR1</i> and <i>SMARCB1</i> as a panel.",
+   "vi": "Tuy nhiên, trong thực hành lâm sàng, xét nghiệm biến thể ở <i>NF2</i> đi kèm xét nghiệm biến thể ở <i>LZTR1</i> và <i>SMARCB1</i> dưới dạng một panel."
+  },
+  {
+   "id": "s60",
+   "en": "Phenotypic overlap of NF2 and Schwannomatosis has become only recently apparent [147].",
+   "vi": "Sự chồng lấp kiểu hình giữa NF2 và bệnh u bao sợi thần kinh (schwannomatosis) chỉ mới được nhận thấy gần đây [147]."
+  },
+  {
+   "id": "s61",
+   "en": "In a recent study of 155 isolated schwannoma patients presenting under age 25, 30 (15%) had germline pathogenic variants in <i>NF2</i>, 7 (6%) had germline pathogenic variants in <i>SMARCB1,</i> and 10 (6%) had pathogenic variants in <i>LZTR1</i>.",
+   "vi": "Trong một nghiên cứu gần đây trên 155 bệnh nhân u bao sợi thần kinh đơn độc biểu hiện trước 25 tuổi, 30 người (15%) có biến thể gây bệnh dòng mầm ở <i>NF2</i>, 7 người (6%) có biến thể gây bệnh dòng mầm ở <i>SMARCB1,</i> và 10 người (6%) có biến thể gây bệnh ở <i>LZTR1</i>."
+  },
+  {
+   "id": "s62",
+   "en": "These data support evaluation of all three genes in young patients presenting with isolated schwannomas.",
+   "vi": "Các dữ liệu này ủng hộ việc đánh giá cả ba gen ở bệnh nhân trẻ biểu hiện u bao sợi thần kinh đơn độc."
+  },
+  {
+   "id": "s63",
+   "en": "While it is true that schwannomatosis is a condition distinct both clinically and genetically from NF2, there is considerable phenotypic overlap.",
+   "vi": "Dù đúng là bệnh u bao sợi thần kinh là một bệnh khác biệt cả về lâm sàng lẫn di truyền với NF2, vẫn có sự chồng lấp kiểu hình đáng kể."
+  },
+  {
+   "id": "s64",
+   "en": "It was originally thought that patients with schwannomatosis and variants in <i>SMARCB1</i> or <i>LZTR1</i> did not have vestibular schwannomas [148], however very recent evidence has demonstrated that vestibular schwannomas can occur in patients with <i>SMARCB1</i> or <i>LZTR1</i> pathogenic variants [147, 149].",
+   "vi": "Ban đầu người ta cho rằng bệnh nhân u bao sợi thần kinh mang biến thể ở <i>SMARCB1</i> hoặc <i>LZTR1</i> không có u bao sợi thần kinh tiền đình [148], tuy nhiên bằng chứng rất gần đây đã cho thấy u bao sợi thần kinh tiền đình có thể xảy ra ở bệnh nhân có biến thể gây bệnh ở <i>SMARCB1</i> hoặc <i>LZTR1</i> [147, 149]."
+  },
+  {
+   "id": "s65",
+   "en": "Thus, for patients with schwannomas who present under age 30 and have tested negative for <i>NF2</i> pathogenic variants, consideration should be given of additional testing for pathogenic variants in <i>SMARCB1</i> and <i>LZTR1</i> [147] or testing as a panel.",
+   "vi": "Do đó, ở bệnh nhân u bao sợi thần kinh biểu hiện trước 30 tuổi và xét nghiệm âm tính với biến thể gây bệnh <i>NF2</i>, nên cân nhắc xét nghiệm bổ sung biến thể gây bệnh ở <i>SMARCB1</i> và <i>LZTR1</i> [147] hoặc xét nghiệm dưới dạng panel."
+  },
+  {
+   "id": "s66",
+   "en": "Twenty-five to fifty percent of individuals with NF2 will have mosaic pathogenic variants rather than germline pathogenic variants.",
+   "vi": "Hai mươi lăm đến năm mươi phần trăm người bệnh NF2 có biến thể gây bệnh thể khảm thay vì biến thể gây bệnh dòng mầm."
+  },
+  {
+   "id": "s67",
+   "en": "For these individuals, a genetic variant occurred post-conception and the variant is only present in a sub-set of cells.",
+   "vi": "Ở những người này, một biến thể di truyền xảy ra sau thụ thai và biến thể chỉ có mặt ở một phần tế bào."
+  },
+  {
+   "id": "s68",
+   "en": "In these individuals, blood studies are often negative, yet testing the tumor will identify two <i>NF2</i> variants, typically a deletion on one copy of chromosome 22 and a pathogenic variant within the <i>NF2</i> coding region on the other.",
+   "vi": "Ở những người này, xét nghiệm máu thường âm tính, nhưng xét nghiệm khối u sẽ phát hiện hai biến thể <i>NF2</i>, điển hình là một mất đoạn trên một bản sao nhiễm sắc thể 22 và một biến thể gây bệnh trong vùng mã hóa <i>NF2</i> trên bản sao kia."
+  },
+  {
+   "id": "s69",
+   "en": "Thus, simultaneous testing of both blood and tumor can help provide a diagnosis of mosaicism [147].",
+   "vi": "Do đó, xét nghiệm đồng thời cả máu và khối u có thể giúp chẩn đoán thể khảm [147]."
+  },
+  {
+   "id": "s70",
+   "en": "Ideally, if possible, testing of two tumors, to identify the mosaic germline variant is best practice if blood studies are negative.",
+   "vi": "Lý tưởng nhất, nếu có thể, xét nghiệm hai khối u để xác định biến thể dòng mầm thể khảm là thực hành tốt nhất nếu xét nghiệm máu âm tính."
+  },
+  {
+   "id": "s71",
+   "en": "Testing should be performed in a laboratory where depth of read on nextgeneration sequencing is in the thousands to be able to identify mosaicism.",
+   "vi": "Xét nghiệm nên được thực hiện ở phòng xét nghiệm có độ sâu đọc trên giải trình tự thế hệ mới ở mức hàng nghìn lần để có thể xác định thể khảm."
+  },
+  {
+   "id": "s72",
+   "en": "Standard next-generation sequencing depth of read is typically 30x and will miss low-level mosaicism.",
+   "vi": "Độ sâu đọc của giải trình tự thế hệ mới tiêu chuẩn thường là 30x và sẽ bỏ sót thể khảm mức thấp."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "variant",
+   "term": "variant",
+   "pos": "noun",
+   "ipa": "/ˈvɛəriənt/",
+   "meaning_vi": "biến thể",
+   "category": "academic",
+   "level": 1,
+   "definition_vi": "Thay đổi trong trình tự ADN so với trình tự tham chiếu.",
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "variants",
+     "vi_surface": "biến thể"
+    },
+    {
+     "sentence_id": "s3",
+     "surface": "variant",
+     "vi_surface": "biến thể"
+    },
+    {
+     "sentence_id": "s4",
+     "surface": "variants",
+     "vi_surface": "biến thể"
+    }
+   ]
+  },
+  {
+   "id": "pathogenic",
+   "term": "pathogenic",
+   "pos": "adjective",
+   "ipa": "/ˌpæθəˈdʒɛnɪk/",
+   "meaning_vi": "gây bệnh",
+   "category": "academic",
+   "level": 2,
+   "definition_vi": "Được xếp loại là gây bệnh.",
+   "morphology": [
+    {
+     "part": "path-",
+     "type": "root",
+     "meaning_vi": "bệnh"
+    },
+    {
+     "part": "-genic",
+     "type": "suffix",
+     "meaning_vi": "sinh ra"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "pathogenic",
+     "vi_surface": "gây bệnh"
+    },
+    {
+     "sentence_id": "s16",
+     "surface": "pathogenic",
+     "vi_surface": "gây bệnh"
+    },
+    {
+     "sentence_id": "s18",
+     "surface": "pathogenic",
+     "vi_surface": "gây bệnh"
+    }
+   ]
+  },
+  {
+   "id": "missense",
+   "term": "missense",
+   "pos": "adjective",
+   "ipa": "/ˈmɪsˌsɛns/",
+   "meaning_vi": "sai nghĩa",
+   "category": "academic",
+   "level": 3,
+   "definition_vi": "Biến thể đổi một axit amin.",
+   "morphology": [
+    {
+     "part": "mis-",
+     "type": "prefix",
+     "meaning_vi": "sai"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s24",
+     "surface": "missense",
+     "vi_surface": "sai nghĩa"
+    },
+    {
+     "sentence_id": "s56",
+     "surface": "missense",
+     "vi_surface": "sai nghĩa"
+    }
+   ]
+  },
+  {
+   "id": "deafness",
+   "term": "deafness",
+   "pos": "noun",
+   "ipa": "/ˈdɛfnəs/",
+   "meaning_vi": "điếc",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s25",
+     "surface": "Deafness"
+    }
+   ]
+  },
+  {
+   "id": "schwannomatosis",
+   "term": "schwannomatosis",
+   "pos": "noun",
+   "ipa": "/ˌʃwɒnəməˈtoʊsɪs/",
+   "meaning_vi": "bệnh u bao sợi thần kinh nhiều nơi",
+   "category": "disease",
+   "level": 3,
+   "definition_vi": "Bệnh có nhiều u bao sợi thần kinh, ví dụ liên quan NF2.",
+   "morphology": [
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    },
+    {
+     "part": "-osis",
+     "type": "suffix",
+     "meaning_vi": "bệnh"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s36",
+     "surface": "Schwannomatosis"
+    },
+    {
+     "sentence_id": "s37",
+     "surface": "schwannomatosis"
+    },
+    {
+     "sentence_id": "s50",
+     "surface": "schwannomatosis"
+    }
+   ]
+  },
+  {
+   "id": "tinnitus",
+   "term": "tinnitus",
+   "pos": "noun",
+   "ipa": "/ˈtɪnɪtəs/",
+   "meaning_vi": "ù tai",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Nghe tiếng kêu trong tai khi không có nguồn âm bên ngoài.",
+   "occurrences": [
+    {
+     "sentence_id": "s39",
+     "surface": "tinnitus",
+     "vi_surface": "ù tai"
+    }
+   ]
+  },
+  {
+   "id": "penetrance",
+   "term": "penetrance",
+   "pos": "noun",
+   "ipa": "/ˈpɛnɪtrəns/",
+   "meaning_vi": "độ thấm",
+   "category": "academic",
+   "level": 3,
+   "definition_vi": "Tỉ lệ người mang biến thể có biểu hiện bệnh.",
+   "occurrences": [
+    {
+     "sentence_id": "s43",
+     "surface": "penetrance",
+     "vi_surface": "độ thấm"
+    }
+   ]
+  },
+  {
+   "id": "vestibular-schwannoma",
+   "term": "vestibular schwannoma",
+   "pos": "noun phrase",
+   "ipa": "/vɛˈstɪbjələr ʃwɑːˈnoʊmə/",
+   "meaning_vi": "u bao sợi thần kinh tiền đình",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "schwann",
+     "type": "root",
+     "meaning_vi": "tế bào Schwann"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s45",
+     "surface": "vestibular schwannomas",
+     "vi_surface": "U bao sợi thần kinh tiền đình"
+    },
+    {
+     "sentence_id": "s49",
+     "surface": "Vestibular Schwannoma",
+     "vi_surface": "U bao sợi thần kinh tiền đình"
+    },
+    {
+     "sentence_id": "s64",
+     "surface": "vestibular schwannomas",
+     "vi_surface": "u bao sợi thần kinh tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "mosaicism",
+   "term": "mosaicism",
+   "pos": "noun",
+   "ipa": "/moʊˈzeɪɪsɪzəm/",
+   "meaning_vi": "thể khảm",
+   "category": "academic",
+   "level": 3,
+   "definition_vi": "Cơ thể có hai dòng tế bào khác nhau về di truyền.",
+   "occurrences": [
+    {
+     "sentence_id": "s69",
+     "surface": "mosaicism",
+     "vi_surface": "thể khảm"
+    },
+    {
+     "sentence_id": "s71",
+     "surface": "mosaicism",
+     "vi_surface": "thể khảm"
+    },
+    {
+     "sentence_id": "s72",
+     "surface": "mosaicism",
+     "vi_surface": "thể khảm"
+    }
+   ]
+  },
+  {
+   "id": "next-generation-sequencing",
+   "term": "next-generation sequencing",
+   "pos": "noun phrase",
+   "ipa": "/nɛkst ˌdʒɛnəˈreɪʃən ˈsiːkwənsɪŋ/",
+   "meaning_vi": "giải trình tự thế hệ mới",
+   "category": "investigation",
+   "level": 2,
+   "definition_vi": "Giải trình tự song song nhiều gen cùng lúc.",
+   "abbreviation": "NGS",
+   "occurrences": [
+    {
+     "sentence_id": "s72",
+     "surface": "next-generation sequencing",
+     "vi_surface": "giải trình tự thế hệ mới"
+    }
+   ]
+  }
+ ]
+}

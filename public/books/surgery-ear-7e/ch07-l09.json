@@ -1,0 +1,681 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch07",
+ "lesson_id": "ch07-l09",
+ "title_en": "Alexander’s Law",
+ "title_vi": "Định luật Alexander",
+ "specialty": "ent",
+ "source": {
+  "pages": "105-107"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "105"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s18",
+    "s19"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "page_marker",
+   "page": "106"
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s37",
+    "s38",
+    "s39"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s40"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s41",
+    "s42",
+    "s43",
+    "s44",
+    "s45",
+    "s46",
+    "s47",
+    "s48"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "page_marker",
+   "page": "107"
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s49",
+    "s50",
+    "s51",
+    "s52",
+    "s53",
+    "s54"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s55",
+    "s56",
+    "s57",
+    "s58",
+    "s59",
+    "s60"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Alexander’s Law",
+   "vi": "Định luật Alexander"
+  },
+  {
+   "id": "s2",
+   "en": "A unique pattern of nystagmus occurs in patients with an acute unilateral vestibular loss in which the intensity of the nystagmus varies depending on whether the patient is looking toward or away from the direction of the nystagmus quick phase.",
+   "vi": "Một kiểu rung giật nhãn cầu đặc biệt xảy ra ở bệnh nhân mất chức năng tiền đình cấp một bên, trong đó cường độ rung giật nhãn cầu thay đổi tùy theo bệnh nhân nhìn về phía hay ra xa hướng pha nhanh."
+  },
+  {
+   "id": "s3",
+   "en": "If the nystagmus intensifies when looking in the direction of the quick phase and is relatively suppressed when looking in the direction of the slow phase, the nystagmus obeys Alexander’s law (Fig. 7.17).",
+   "vi": "Nếu rung giật nhãn cầu tăng khi nhìn theo hướng pha nhanh và bị ức chế tương đối khi nhìn theo hướng pha chậm, rung giật nhãn cầu tuân theo định luật Alexander (Hình 7.17)."
+  },
+  {
+   "id": "s4",
+   "en": "When attempting to maintain the gaze eccentrically, the eye needs a signal to keep the eye in place.",
+   "vi": "Khi cố duy trì nhìn lệch tâm, mắt cần một tín hiệu để giữ nguyên vị trí."
+  },
+  {
+   "id": "s5",
+   "en": "The brain integrates the saccade velocity in order to maintain a position signal and overcome the elastic recoil of the extraocular muscles.",
+   "vi": "Não tích phân vận tốc saccade để duy trì tín hiệu vị trí và thắng lực đàn hồi kéo về của các cơ vận nhãn ngoài."
+  },
+  {
+   "id": "s6",
+   "en": "The anatomic substrate in the brain that does this calculation to maintain eccentric eye position is called the neural integrator.",
+   "vi": "Cấu trúc giải phẫu trong não thực hiện phép tính này để duy trì vị trí mắt lệch tâm gọi là bộ tích phân thần kinh."
+  },
+  {
+   "id": "s7",
+   "en": "It is helpful to imagine that the eyes <i>want</i> to maintain a neutral position and that brainstem circuitry must function normally to keep the eyes in a different position.",
+   "vi": "Sẽ hữu ích nếu hình dung rằng mắt <i>muốn</i> giữ vị trí trung tính và mạch thân não phải hoạt động bình thường để giữ mắt ở một vị trí khác."
+  },
+  {
+   "id": "s8",
+   "en": "Gaze-evoked nystagmus is a commonly encountered finding on extreme lateral gaze, even among normal adults and is thought to be related to the interaction between this natural recoil and the neural integrator.",
+   "vi": "Rung giật nhãn cầu khi nhìn lệch là dấu hiệu thường gặp khi nhìn ngang tối đa, ngay cả ở người lớn bình thường, và được cho là liên quan đến tương tác giữa lực kéo về tự nhiên này và bộ tích phân thần kinh."
+  },
+  {
+   "id": "s9",
+   "en": "During an acute unilateral vestibular loss, the neural integrator is thought to become ‘leaky’, meaning that its gaze holding ability is compromised, so that when trying to maintain a lateral gaze, the eyes drift to center.",
+   "vi": "Trong mất chức năng tiền đình cấp một bên, bộ tích phân thần kinh được cho là trở nên “rò”, nghĩa là khả năng giữ hướng nhìn bị suy giảm, nên khi cố duy trì nhìn ngang, mắt trôi về trung tâm."
+  },
+  {
+   "id": "s10",
+   "en": "When this process is combined with spontaneous nystagmus, the nystagmus quick phases add to the quick phases of the gazeevoked nystagmus (looking in the direction of the quick phases) and subtract when looking in the other direction.",
+   "vi": "Khi quá trình này kết hợp với rung giật nhãn cầu tự phát, các pha nhanh của rung giật nhãn cầu cộng với pha nhanh của rung giật nhãn cầu khi nhìn lệch (khi nhìn theo hướng pha nhanh) và trừ đi khi nhìn theo hướng kia."
+  },
+  {
+   "id": "s11",
+   "en": "Immediately after a peripheral vestibular lesion, Alexander’s law is observed.",
+   "vi": "Ngay sau tổn thương tiền đình ngoại biên, có thể quan sát thấy định luật Alexander."
+  },
+  {
+   "id": "s12",
+   "en": "As the brain adapts to the spontaneous nystagmus by rebalancing the discharge in the vestibular nuclei, peripheral nystagmus is not observed with visual fixation.",
+   "vi": "Khi não thích nghi với rung giật nhãn cầu tự phát bằng cách tái cân bằng phóng điện ở các nhân tiền đình, rung giật nhãn cầu ngoại biên không còn thấy được khi nhìn cố định."
+  },
+  {
+   "id": "s13",
+   "en": "Bruns’ nystagmus can be seen in patients with a combination of a unilateral vestibular loss <i>and</i> a cerebellar insult.",
+   "vi": "Rung giật nhãn cầu Bruns có thể gặp ở bệnh nhân vừa mất chức năng tiền đình một bên <i>vừa</i> có tổn thương tiểu não."
+  },
+  {
+   "id": "s14",
+   "en": "This can, for example, be seen in patients with a large vestibular schwannoma [57] or in patients who had surgery to remove a posterior fossa lesion and have ischemia to the ipsilateral cerebellum.",
+   "vi": "Điều này có thể gặp, ví dụ, ở bệnh nhân u bao sợi thần kinh tiền đình lớn [57] hoặc ở bệnh nhân đã phẫu thuật lấy tổn thương hố sau và bị thiếu máu tiểu não cùng bên."
+  },
+  {
+   "id": "s15",
+   "en": "The result is a problem with gaze-holding from the cerebellar injury with the usual leaky integrator effect of Alexander’s law after a unilateral vestibular impairment.",
+   "vi": "Kết quả là rối loạn giữ hướng nhìn do tổn thương tiểu não, cộng với tác động bộ tích phân rò thông thường của định luật Alexander sau suy giảm tiền đình một bên."
+  },
+  {
+   "id": "s16",
+   "en": "When the patient looks toward the intact side, the functioning labyrinth and the leaky neural integrator add to generate slow phases toward the side with less function (Fig. 7.17).",
+   "vi": "Khi bệnh nhân nhìn về phía bên lành, mê nhĩ còn hoạt động và bộ tích phân thần kinh rò cộng lại tạo ra pha chậm về phía bên kém chức năng hơn (Hình 7.17)."
+  },
+  {
+   "id": "s17",
+   "en": "When the patient looks to the side with less function, however, the effect of the leaky neural integrator is stronger than the vestibular signal, resulting in slow phases to the intact side and fast phases toward the pathologic side.",
+   "vi": "Tuy nhiên, khi bệnh nhân nhìn về phía bên kém chức năng, tác động của bộ tích phân rò mạnh hơn tín hiệu tiền đình, tạo pha chậm về phía bên lành và pha nhanh về phía bên bệnh."
+  },
+  {
+   "id": "s18",
+   "en": "There are different forms of nystagmus that have central origins in addition to some of those mentioned above.",
+   "vi": "Ngoài một số dạng đã đề cập, còn có các dạng rung giật nhãn cầu khác có nguồn gốc trung ương."
+  },
+  {
+   "id": "s19",
+   "en": "<i>End-point</i> nystagmus can occur in normal individuals when they direct their gaze to the extreme limit of range of motion.",
+   "vi": "Rung giật nhãn cầu <i>điểm tận</i> (end-point) có thể xảy ra ở người bình thường khi họ nhìn tới giới hạn tối đa của tầm vận động."
+  },
+  {
+   "id": "s20",
+   "en": "Alexander’s Law Net SPV Vestibular SPV Other forms of gaze-evoked nystagmus can occur with alcohol consumption or some medications [1].",
+   "vi": "Alexander’s Law Net SPV Vestibular SPV Các dạng rung giật nhãn cầu khi nhìn lệch khác có thể xảy ra khi uống rượu hoặc dùng một số thuốc [1]."
+  },
+  {
+   "id": "s21",
+   "en": "In <i>pendular nys-tagmus,</i> the eyes drift back and forth like a pendulum, without any quick phases, and this can be attributed to brainstem pathology.",
+   "vi": "Trong <i>rung giật nhãn cầu kiểu con lắc</i> (pendular), mắt trôi qua lại như con lắc, không có pha nhanh, và có thể do bệnh lý thân não."
+  },
+  {
+   "id": "s22",
+   "en": "In <i>periodic alternating nystagmus</i>, a jerk nystagmus is observed that changes direction approximately every 2 min and is attributed to pathology in the cerebellar nodulus and uvula.",
+   "vi": "Trong <i>rung giật nhãn cầu luân phiên chu kỳ</i> , một rung giật nhãn cầu kiểu giật đổi hướng khoảng mỗi 2 phút và do bệnh lý ở nhân nhỏ và lưỡi gà tiểu não."
+  },
+  {
+   "id": "s23",
+   "en": "It is thought to be related to interference with cerebellar inhibition of vestibular circuitry [54] and can be treated with baclofen.",
+   "vi": "Nó được cho là liên quan đến sự can thiệp vào ức chế của tiểu não lên mạch tiền đình [54] và có thể điều trị bằng baclofen."
+  },
+  {
+   "id": "s24",
+   "en": "<i>Congenital nystagmus</i> as the name implies is present shortly after birth.",
+   "vi": "<i>Rung giật nhãn cầu bẩm sinh</i> , như tên gọi, có ngay sau sinh."
+  },
+  {
+   "id": "s25",
+   "en": "Characteristically, it worsens with attempts at fixation and in light and diminished in darkness, contrary to what occurs in vestibular nystagmus.",
+   "vi": "Đặc trưng là nó nặng lên khi cố nhìn cố định và ngoài sáng, giảm trong bóng tối, ngược với rung giật nhãn cầu tiền đình."
+  },
+  {
+   "id": "s26",
+   "en": "Other forms of central nystagmus are described in detail elsewhere [55].",
+   "vi": "Các dạng rung giật nhãn cầu trung ương khác được mô tả chi tiết ở nơi khác [55]."
+  },
+  {
+   "id": "s27",
+   "en": "<b>Fig. 7.17</b> Alexander’s Law and Bruns’ Nystagmus.",
+   "vi": "<b>Hình 7.17</b> Định luật Alexander và rung giật nhãn cầu Bruns."
+  },
+  {
+   "id": "s28",
+   "en": "After a unilateral loss of vestibular function, a central process called the ‘leaky integrator’ contributes to the observed eye motion by allowing the eye to drift back to center, regardless of its position.",
+   "vi": "Sau mất chức năng tiền đình một bên, một quá trình trung ương gọi là “bộ tích phân rò” góp phần vào chuyển động mắt quan sát được bằng cách cho phép mắt trôi về trung tâm, bất kể vị trí của nó."
+  },
+  {
+   "id": "s29",
+   "en": "The combination of this drift back to center and the eye movement due to the unilateral vestibular loss causes the nystagmus to be more obvious when looking in the direction of the quick-phase (i.e., away from the lesion).",
+   "vi": "Sự kết hợp giữa trôi về trung tâm và cử động mắt do mất chức năng tiền đình một bên khiến rung giật nhãn cầu rõ hơn khi nhìn theo hướng pha nhanh (tức là ra xa tổn thương)."
+  },
+  {
+   "id": "s30",
+   "en": "In the example above, there is a left unilateral loss of vestibular function.",
+   "vi": "Trong ví dụ trên, có mất chức năng tiền đình một bên trái."
+  },
+  {
+   "id": "s31",
+   "en": "When the eyes are looking straight ahead (<b>a</b>), only the vestibular slow-phase velocity (SPV) contributes to the eyes drifting to the left and beating to the right.",
+   "vi": "Khi mắt nhìn thẳng ( <b>a</b> ), chỉ có vận tốc pha chậm (SPV) tiền đình góp phần làm mắt trôi sang trái và đập sang phải."
+  },
+  {
+   "id": "s32",
+   "en": "When the eye looks in the direction of the quick phase (<b>b</b>), the drift back to the center due to the leaky integrator adding to the vestibular SPV and the nystagmus increases in intensity.",
+   "vi": "Khi mắt nhìn theo hướng pha nhanh ( <b>b</b> ), sự trôi về trung tâm do bộ tích phân rò cộng thêm vào SPV tiền đình và rung giật nhãn cầu tăng cường độ."
+  },
+  {
+   "id": "s33",
+   "en": "When the eyes look in the direction of the slow phase (<b>c</b>), the leaky integrator causes the eyes to drift right, opposing the SPV, and decreasing the intensity of nystagmus.",
+   "vi": "Khi mắt nhìn theo hướng pha chậm ( <b>c</b> ), bộ tích phân rò làm mắt trôi sang phải, đối kháng với SPV và làm giảm cường độ rung giật nhãn cầu."
+  },
+  {
+   "id": "s34",
+   "en": "Bruns’ nystagmus is a variation of this in which the intensity of the leaky integrator exceeds that of the vestibular slow-phase velocity, such that the effect is the same when looking straight ahead (<b>d</b>) and in the direction of the quick phases (<b>e</b>), but when looking in the direction of the slow-phases, the nystagmus direction appears to reverse (<b>f</b>).",
+   "vi": "Rung giật nhãn cầu Bruns là một biến thể trong đó cường độ của bộ tích phân rò vượt quá vận tốc pha chậm tiền đình, sao cho tác động là như nhau khi nhìn thẳng ( <b>d</b> ) và khi nhìn theo hướng pha nhanh ( <b>e</b> ), nhưng khi nhìn theo hướng pha chậm, chiều rung giật nhãn cầu dường như đảo ngược ( <b>f</b> )."
+  },
+  {
+   "id": "s35",
+   "en": "(©Bryan Ward.",
+   "vi": "(©Bryan Ward."
+  },
+  {
+   "id": "s36",
+   "en": "Used with permission)",
+   "vi": "Used with permission)"
+  },
+  {
+   "id": "s37",
+   "en": "In summary, the otolaryngologist can distinguish a peripheral nystagmus from a central nystagmus based on a few key bedside findings.",
+   "vi": "Tóm lại, bác sĩ tai mũi họng có thể phân biệt rung giật nhãn cầu ngoại biên với trung ương dựa trên một vài dấu hiệu chính tại giường."
+  },
+  {
+   "id": "s38",
+   "en": "If the nystagmus increases when visual fixation is removed, if there is a combination of horizontal and torsional components to the nystagmus, and if the intensity increases when looking in the direction of the quick Bruns’ Nystagmus Net SPV Vestibular SPV Vestibular SPV Leaky Int. phase, this indicates a <i>peripheral</i> vestibular lesion.",
+   "vi": "Nếu rung giật nhãn cầu tăng khi loại bỏ nhìn cố định, nếu có sự kết hợp thành phần ngang và xoay, và nếu cường độ tăng khi nhìn theo hướng pha Bruns’ Nystagmus Net SPV Vestibular SPV Vestibular SPV Leaky Int. nhanh, điều này gợi ý tổn thương tiền đình <i>ngoại biên</i> ."
+  },
+  {
+   "id": "s39",
+   "en": "If, on the other hand, the nystagmus cannot be suppressed with fixation and is pure vertical or torsional, and does not obey Alexander’s law, clinicians should think of <i>central</i> causes of nystagmus.",
+   "vi": "Ngược lại, nếu rung giật nhãn cầu không bị ức chế khi nhìn cố định, là dọc hoặc xoay đơn thuần, và không tuân theo định luật Alexander, bác sĩ nên nghĩ đến nguyên nhân <i>trung ương</i> của rung giật nhãn cầu."
+  },
+  {
+   "id": "s40",
+   "en": "Ocular Alignment",
+   "vi": "Sự thẳng hàng của hai mắt"
+  },
+  {
+   "id": "s41",
+   "en": "Assessing for ocular misalignment, skew deviation, or a head tilt is also important for distinguishing peripheral from central causes of dizziness and vertigo.",
+   "vi": "Đánh giá lệch trục nhãn cầu, lệch nghiêng (skew deviation) hay nghiêng đầu cũng quan trọng để phân biệt nguyên nhân ngoại biên với trung ương của choáng váng và chóng mặt."
+  },
+  {
+   "id": "s42",
+   "en": "The balanced input from the utricle on both sides tells the brain we are upright.",
+   "vi": "Đường vào cân bằng từ soan nang hai bên báo cho não rằng ta đang thẳng đứng."
+  },
+  {
+   "id": "s43",
+   "en": "With a sudden loss of function on one side, the net activity is an imbalance in utricular input that causes the person to imagine he is tilting his head to the contralateral remaining side.",
+   "vi": "Khi đột ngột mất chức năng một bên, hoạt động chung là sự mất cân bằng đường vào soan nang khiến người đó tưởng mình đang nghiêng đầu về phía bên đối diện còn lại."
+  },
+  {
+   "id": "s44",
+   "en": "The person subconsciously attempts to compensate for this perceived tilt, and these compensatory maneuvers can be observed on bedside exam.",
+   "vi": "Người đó vô thức cố bù trừ cho cảm giác nghiêng này, và các động tác bù trừ có thể quan sát được khi khám tại giường."
+  },
+  {
+   "id": "s45",
+   "en": "In response to unilateral loss of utricular input, the appropriate compensatory maneuvers are to: (1) perform a torsional eye movement with the top-pole of the eyes rotating away from the functioning side, (2) elevate the eye ipsilateral to the side that is functioning and depress the eye on the contralateral side, and (3) to roll or tilt the head in order to compensate for the perceived tilt.",
+   "vi": "Để đáp ứng với mất đường vào soan nang một bên, các động tác bù trừ thích hợp là: (1) thực hiện một cử động mắt xoay với cực trên của mắt xoay ra xa bên còn chức năng, (2) nâng mắt cùng bên với bên còn chức năng và hạ mắt bên đối diện, và (3) lăn hay nghiêng đầu để bù cho cảm giác nghiêng."
+  },
+  {
+   "id": "s46",
+   "en": "This combination of findings is called the ocular tilt reaction.",
+   "vi": "Sự kết hợp các dấu hiệu này gọi là phản ứng nghiêng mắt (ocular tilt reaction)."
+  },
+  {
+   "id": "s47",
+   "en": "Subjectively, the patient may feel that either he or the world is tilted and would be inaccurate if trying to set a line upright with respect to gravity.",
+   "vi": "Về chủ quan, bệnh nhân có thể cảm thấy chính mình hoặc thế giới bị nghiêng và sẽ không chính xác khi cố đặt một đường thẳng đứng theo trọng lực."
+  },
+  {
+   "id": "s48",
+   "en": "He may complain of vertical diplopia (one object on top of another).",
+   "vi": "Bệnh nhân có thể than nhìn đôi dọc (vật này chồng lên vật kia)."
+  },
+  {
+   "id": "s49",
+   "en": "We can test for a skew by having the patient fix his gaze on our nose and covering one of the patient’s eyes, then the other.",
+   "vi": "Có thể kiểm tra lệch nghiêng bằng cách yêu cầu bệnh nhân nhìn cố định vào mũi người khám và che một mắt của bệnh nhân, rồi mắt kia."
+  },
+  {
+   "id": "s50",
+   "en": "If a skew is present, we should observe that one eye moves upward and the other downward as we alternate covering each eye (Fig. 7.18).",
+   "vi": "Nếu có lệch nghiêng, ta sẽ thấy một mắt di chuyển lên và mắt kia xuống khi luân phiên che từng mắt (Hình 7.18)."
+  },
+  {
+   "id": "s51",
+   "en": "A combination of head tilt and skew can sometimes be seen in patients who have recently undergone surgery for a vestibular schwannoma, but the brain often quickly compensates by central mechanisms, and so the behaviors rapidly become subtle.",
+   "vi": "Sự kết hợp nghiêng đầu và lệch nghiêng đôi khi gặp ở bệnh nhân mới phẫu thuật u bao sợi thần kinh tiền đình, nhưng não thường bù trừ nhanh bằng các cơ chế trung ương, nên các biểu hiện nhanh chóng trở nên kín đáo."
+  },
+  {
+   "id": "s52",
+   "en": "As a result, if an otolaryngologist sees a skew, she should be concerned that the patient might have a central lesion.",
+   "vi": "Do đó, nếu bác sĩ tai mũi họng thấy lệch nghiêng, cần lo ngại bệnh nhân có thể có tổn thương trung ương."
+  },
+  {
+   "id": "s53",
+   "en": "Wallenberg or lateral medullary syndrome, for instance, results from a posterior inferior cerebellar artery (PICA) stroke and causes skew due to ischemia of the caudal vestibular nuclei.",
+   "vi": "Chẳng hạn, hội chứng Wallenberg hay hội chứng hành não bên do đột quỵ động mạch tiểu não sau dưới (PICA) và gây lệch nghiêng do thiếu máu các nhân tiền đình phía đuôi."
+  },
+  {
+   "id": "s54",
+   "en": "A patient who undergoes surgery for a vestibular schwannoma and has an obvious skew or a Bruns’ nystagmus may have cerebellar or brainstem ischemia.",
+   "vi": "Bệnh nhân phẫu thuật u bao sợi thần kinh tiền đình có lệch nghiêng rõ hoặc rung giật nhãn cầu Bruns có thể bị thiếu máu tiểu não hoặc thân não."
+  },
+  {
+   "id": "s55",
+   "en": "<b>Fig. 7.18</b> Test of skew.",
+   "vi": "<b>Hình 7.18</b> Nghiệm pháp phát hiện lệch nghiêng."
+  },
+  {
+   "id": "s56",
+   "en": "The alternate eye cover test can detect a skew deviation.",
+   "vi": "Nghiệm pháp che mắt luân phiên có thể phát hiện lệch nghiêng."
+  },
+  {
+   "id": "s57",
+   "en": "The eyes are vertically misaligned (<b>a</b>), but this may not be obvious at initial evaluation.",
+   "vi": "Hai mắt lệch nhau theo chiều dọc ( <b>a</b> ), nhưng điều này có thể không rõ ở lần khám đầu."
+  },
+  {
+   "id": "s58",
+   "en": "The examiner occludes one eye (<b>b</b>) and then moves it to the contralateral eye (<b>c</b>) while assessing for a vertical corrective movement to suggest vertical misalignment of the eyes.",
+   "vi": "Người khám che một mắt ( <b>b</b> ) rồi chuyển sang mắt bên kia ( <b>c</b> ) trong khi quan sát cử động điều chỉnh theo chiều dọc gợi ý hai mắt lệch dọc."
+  },
+  {
+   "id": "s59",
+   "en": "(©Bryan Ward.",
+   "vi": "(©Bryan Ward."
+  },
+  {
+   "id": "s60",
+   "en": "Used with permission)",
+   "vi": "Used with permission)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "nystagmus",
+   "term": "nystagmus",
+   "pos": "noun",
+   "ipa": "/nɪˈstæɡməs/",
+   "meaning_vi": "rung giật nhãn cầu",
+   "category": "sign",
+   "level": 1,
+   "definition_vi": "Cử động mắt nhịp nhàng, không tự chủ.",
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "nystagmus",
+     "vi_surface": "rung giật nhãn cầu"
+    },
+    {
+     "sentence_id": "s3",
+     "surface": "nystagmus",
+     "vi_surface": "rung giật nhãn cầu"
+    },
+    {
+     "sentence_id": "s8",
+     "surface": "nystagmus",
+     "vi_surface": "Rung giật nhãn cầu"
+    }
+   ]
+  },
+  {
+   "id": "saccade",
+   "term": "saccade",
+   "pos": "noun",
+   "ipa": "/səˈkɑːd/",
+   "meaning_vi": "saccade",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Cử động mắt nhanh chuyển điểm nhìn.",
+   "occurrences": [
+    {
+     "sentence_id": "s5",
+     "surface": "saccade",
+     "vi_surface": "saccade"
+    }
+   ]
+  },
+  {
+   "id": "vestibular-schwannoma",
+   "term": "vestibular schwannoma",
+   "pos": "noun phrase",
+   "ipa": "/vɛˈstɪbjələr ʃwɑːˈnoʊmə/",
+   "meaning_vi": "u bao sợi thần kinh tiền đình",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "schwann",
+     "type": "root",
+     "meaning_vi": "tế bào Schwann"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s14",
+     "surface": "vestibular schwannoma",
+     "vi_surface": "u bao sợi thần kinh tiền đình"
+    },
+    {
+     "sentence_id": "s51",
+     "surface": "vestibular schwannoma",
+     "vi_surface": "u bao sợi thần kinh tiền đình"
+    },
+    {
+     "sentence_id": "s54",
+     "surface": "vestibular schwannoma",
+     "vi_surface": "u bao sợi thần kinh tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "labyrinth",
+   "term": "labyrinth",
+   "pos": "noun",
+   "ipa": "/ˈlæbərɪnθ/",
+   "meaning_vi": "mê nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Tai trong, gồm ốc tai và hệ tiền đình.",
+   "occurrences": [
+    {
+     "sentence_id": "s16",
+     "surface": "labyrinth",
+     "vi_surface": "mê nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "congenital",
+   "term": "congenital",
+   "pos": "adjective",
+   "ipa": "/kənˈdʒɛnɪtəl/",
+   "meaning_vi": "bẩm sinh",
+   "category": "academic",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "con-",
+     "type": "prefix",
+     "meaning_vi": "cùng"
+    },
+    {
+     "part": "genit-",
+     "type": "root",
+     "meaning_vi": "sinh ra"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s24",
+     "surface": "Congenital",
+     "vi_surface": "bẩm sinh"
+    }
+   ]
+  },
+  {
+   "id": "skew-deviation",
+   "term": "skew deviation",
+   "pos": "noun phrase",
+   "ipa": "/skjuː ˌdiːviˈeɪʃən/",
+   "meaning_vi": "lác dọc",
+   "category": "sign",
+   "level": 3,
+   "definition_vi": "Hai mắt lệch theo chiều dọc do tổn thương đường tiền đình.",
+   "occurrences": [
+    {
+     "sentence_id": "s41",
+     "surface": "skew deviation"
+    },
+    {
+     "sentence_id": "s56",
+     "surface": "skew deviation"
+    }
+   ]
+  },
+  {
+   "id": "dizziness",
+   "term": "dizziness",
+   "pos": "noun",
+   "ipa": "/ˈdɪzinəs/",
+   "meaning_vi": "chóng mặt",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Cảm giác mất thăng bằng hoặc choáng váng.",
+   "occurrences": [
+    {
+     "sentence_id": "s41",
+     "surface": "dizziness",
+     "vi_surface": "chóng mặt"
+    }
+   ]
+  },
+  {
+   "id": "vertigo",
+   "term": "vertigo",
+   "pos": "noun",
+   "ipa": "/ˈvɜːrtɪɡoʊ/",
+   "meaning_vi": "chóng mặt",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s41",
+     "surface": "vertigo",
+     "vi_surface": "chóng mặt"
+    }
+   ]
+  },
+  {
+   "id": "utricle",
+   "term": "utricle",
+   "pos": "noun",
+   "ipa": "/ˈjuːtrɪkəl/",
+   "meaning_vi": "soan nang",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s42",
+     "surface": "utricle",
+     "vi_surface": "soan nang"
+    }
+   ]
+  },
+  {
+   "id": "imbalance",
+   "term": "imbalance",
+   "pos": "noun",
+   "ipa": "/ɪmˈbæləns/",
+   "meaning_vi": "mất thăng bằng",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Khó giữ tư thế, dễ ngã.",
+   "morphology": [
+    {
+     "part": "im-",
+     "type": "prefix",
+     "meaning_vi": "không"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s43",
+     "surface": "imbalance"
+    }
+   ]
+  }
+ ]
+}

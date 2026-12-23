@@ -1,0 +1,764 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch07",
+ "lesson_id": "ch07-l11",
+ "title_en": "Examination of Posture and Gait",
+ "title_vi": "Khám tư thế và dáng đi",
+ "specialty": "ent",
+ "source": {
+  "pages": "109-110"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "109"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "page_marker",
+   "page": "110"
+  },
+  {
+   "id": "b6",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s21"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s36"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s37"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s38"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s44",
+    "s45",
+    "s46",
+    "s47",
+    "s48",
+    "s49",
+    "s50"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s51"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s52",
+    "s53",
+    "s54",
+    "s55",
+    "s56"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Examination of Posture and Gait",
+   "vi": "Khám tư thế và dáng đi"
+  },
+  {
+   "id": "s2",
+   "en": "The vestibular system sends projections to spinal musculature and controls spinal reflexes that assist the VOR.",
+   "vi": "Hệ tiền đình gửi đường chiếu tới hệ cơ cột sống và điều khiển các phản xạ tủy sống hỗ trợ VOR."
+  },
+  {
+   "id": "s3",
+   "en": "When an external force is applied to the neck or body, neck and limb extensor muscles react in order to compensate for the perturbation.",
+   "vi": "Khi một lực bên ngoài tác động vào cổ hay thân, các cơ duỗi cổ và chi phản ứng để bù cho nhiễu loạn."
+  },
+  {
+   "id": "s4",
+   "en": "As a result, impairment of the vestibular system can affect vestibulospinal reflexes and these impairments can be identified on bedside exam.",
+   "vi": "Do đó, suy giảm hệ tiền đình có thể ảnh hưởng đến phản xạ tiền đình – tủy sống, và các suy giảm này có thể phát hiện khi khám tại giường."
+  },
+  {
+   "id": "s5",
+   "en": "Patients with vestibular hypofunction can have abnormalities of gait, posture, or head tilt.",
+   "vi": "Bệnh nhân giảm chức năng tiền đình có thể có bất thường dáng đi, tư thế hoặc nghiêng đầu."
+  },
+  {
+   "id": "s6",
+   "en": "Simply examining a patient’s gait can be helpful for a range of neurologic conditions, including vestibular weakness.",
+   "vi": "Chỉ cần quan sát dáng đi của bệnh nhân cũng hữu ích cho nhiều bệnh thần kinh, bao gồm yếu tiền đình."
+  },
+  {
+   "id": "s7",
+   "en": "Patients with mild bilateral vestibular hypofunction may have normal gait, but those more severely affected or with comorbid cerebellar ataxia will have a wide base of support and may sway when walking.",
+   "vi": "Bệnh nhân giảm chức năng tiền đình hai bên nhẹ có thể có dáng đi bình thường, nhưng những người bị nặng hơn hoặc có kèm thất điều tiểu não sẽ có chân đế rộng và có thể lảo đảo khi đi."
+  },
+  {
+   "id": "s8",
+   "en": "Patients with a vestibular asymmetry may drift to the affected side when walking [46].",
+   "vi": "Bệnh nhân có bất đối xứng tiền đình có thể lệch về phía bên bệnh khi đi [46]."
+  },
+  {
+   "id": "s9",
+   "en": "Observing the patient’s response to external perturbations, during walking by gentle shove, can identify impaired vestibulospinal reflexes.",
+   "vi": "Quan sát đáp ứng của bệnh nhân với nhiễu loạn bên ngoài, bằng cách đẩy nhẹ khi đang đi, có thể phát hiện suy giảm phản xạ tiền đình – tủy sống."
+  },
+  {
+   "id": "s10",
+   "en": "The Fukuda stepping test is a test in which the patient marches in place with the eyes closed for 30 s [32].",
+   "vi": "Nghiệm pháp dậm chân Fukuda là nghiệm pháp bệnh nhân dậm chân tại chỗ nhắm mắt trong 30 giây [32]."
+  },
+  {
+   "id": "s11",
+   "en": "Rotation can indicate acute vestibular asymmetry, but may not be sensitive for chronic vestibular asymmetry [42].",
+   "vi": "Xoay người có thể chỉ ra bất đối xứng tiền đình cấp, nhưng có thể không nhạy với bất đối xứng tiền đình mạn tính [42]."
+  },
+  {
+   "id": "s12",
+   "en": "Standing balance is a combination of vestibular, proprioceptive, and visual inputs.",
+   "vi": "Thăng bằng khi đứng là sự kết hợp của đường vào tiền đình, cảm giác bản thể và thị giác."
+  },
+  {
+   "id": "s13",
+   "en": "There are therefore overlapping conditions that affect these other systems that can produce similar findings.",
+   "vi": "Do đó có những bệnh chồng lấp ảnh hưởng các hệ khác này có thể tạo ra dấu hiệu tương tự."
+  },
+  {
+   "id": "s14",
+   "en": "The Romberg test is a test of standing balance that when modified can be used to systematically assess each of these three primary components in balance.",
+   "vi": "Nghiệm pháp Romberg là nghiệm pháp thăng bằng khi đứng, khi được cải biên có thể dùng để đánh giá có hệ thống từng thành phần trong ba thành phần chính của thăng bằng."
+  },
+  {
+   "id": "s15",
+   "en": "In the classic Romberg test, the examiner assesses body sway when a patient stands with the feet together and with eyes either open or closed [76].",
+   "vi": "Trong nghiệm pháp Romberg kinh điển, người khám đánh giá sự lắc lư cơ thể khi bệnh nhân đứng chụm chân với mắt mở hoặc nhắm [76]."
+  },
+  {
+   "id": "s16",
+   "en": "Closing the eyes eliminates vision, leaving proprioception and vestibular inputs.",
+   "vi": "Nhắm mắt loại bỏ thị giác, chỉ còn cảm giác bản thể và đường vào tiền đình."
+  },
+  {
+   "id": "s17",
+   "en": "A failure here suggests impaired proprioception.",
+   "vi": "Thất bại ở bước này gợi ý suy giảm cảm giác bản thể."
+  },
+  {
+   "id": "s18",
+   "en": "If the patient stands on a thick foam pad (limiting proprioception), the vestibular system is further challenged [2].",
+   "vi": "Nếu bệnh nhân đứng trên một tấm đệm xốp dày (hạn chế cảm giác bản thể), hệ tiền đình bị thử thách nhiều hơn [2]."
+  },
+  {
+   "id": "s19",
+   "en": "There have been several modifications of the Romberg, including horizontal head shaking during eyes closed that have been purported to be more sensitive to vestibular impairment [74].",
+   "vi": "Đã có một số cải biên của nghiệm pháp Romberg, bao gồm lắc đầu ngang khi nhắm mắt, được cho là nhạy hơn với suy giảm tiền đình [74]."
+  },
+  {
+   "id": "s20",
+   "en": "Although the amount of vestibular sensation that is isolated in these tests is controversial, the tests are sensitive to proprioceptive impairment and appear to be for vestibular impairment as well.",
+   "vi": "Dù mức độ cảm giác tiền đình được tách riêng trong các nghiệm pháp này còn tranh cãi, các nghiệm pháp nhạy với suy giảm cảm giác bản thể và dường như cũng nhạy với suy giảm tiền đình."
+  },
+  {
+   "id": "s21",
+   "en": "Other Tests",
+   "vi": "Các nghiệm pháp khác"
+  },
+  {
+   "id": "s22",
+   "en": "Vestibular diagnostics will be discussed in Chap. 13. There are several ancillary bedside tests, however, that may be helpful in particular cases.",
+   "vi": "Các xét nghiệm chẩn đoán tiền đình sẽ được bàn ở Chương 13. Tuy nhiên, có một số nghiệm pháp phụ trợ tại giường có thể hữu ích trong các trường hợp cụ thể."
+  },
+  {
+   "id": "s23",
+   "en": "Dynamic visual acuity is a functional test of the semicircular canals that can be performed in the clinic.",
+   "vi": "Thị lực động (dynamic visual acuity) là một nghiệm pháp chức năng của ống bán khuyên có thể thực hiện tại phòng khám."
+  },
+  {
+   "id": "s24",
+   "en": "The clinician obtains a value for static visual acuity by asking the patient to read a Snellen eye chart with their head still and records the value for the line representing the best visual acuity the patient can identify.",
+   "vi": "Bác sĩ đo thị lực tĩnh bằng cách yêu cầu bệnh nhân đọc bảng thị lực Snellen khi giữ đầu yên và ghi giá trị dòng thể hiện thị lực tốt nhất mà bệnh nhân nhận ra được."
+  },
+  {
+   "id": "s25",
+   "en": "This test is best performed with the patient wearing their glasses or contact lenses and viewing a distant eye chart.",
+   "vi": "Nghiệm pháp tốt nhất được thực hiện khi bệnh nhân đeo kính hoặc kính áp tròng và nhìn bảng thị lực ở xa."
+  },
+  {
+   "id": "s26",
+   "en": "The examiner rotates the patient’s head back-and-forth in the horizontal plane at a frequency of approximately 2 Hz while the patient identifies which line on the Snellen eye chart she can accurately read while the head is moving.",
+   "vi": "Người khám xoay đầu bệnh nhân qua lại theo mặt phẳng ngang với tần số khoảng 2 Hz trong khi bệnh nhân xác định dòng nào trên bảng Snellen có thể đọc chính xác khi đầu đang chuyển động."
+  },
+  {
+   "id": "s27",
+   "en": "The difference between the static visual acuity and the visual acuity with head movement represents the patient’s dynamic visual acuity.",
+   "vi": "Chênh lệch giữa thị lực tĩnh và thị lực khi cử động đầu thể hiện thị lực động của bệnh nhân."
+  },
+  {
+   "id": "s28",
+   "en": "Recall that in order to see clearly, an object must remain fixed on the fovea and that the VOR serves this function for quick, unpredictable head movements.",
+   "vi": "Nhớ lại rằng để nhìn rõ, vật phải cố định trên hố trung tâm và VOR đảm nhận chức năng này với các cử động đầu nhanh, không đoán trước."
+  },
+  {
+   "id": "s29",
+   "en": "Dynamic visual acuity therefore assesses the degree of retinal slip due to poor function of the vestibular system and is a test of oscillopsia.",
+   "vi": "Do đó thị lực động đánh giá mức trượt võng mạc do chức năng kém của hệ tiền đình và là một nghiệm pháp đánh giá dao động thị giác."
+  },
+  {
+   "id": "s30",
+   "en": "Normal subjects lose approximately one to two lines of visual acuity during head movements, whereas patients with vestibular impairment can lose four or more lines of visual acuity during head rotation.",
+   "vi": "Người bình thường mất khoảng một đến hai dòng thị lực khi cử động đầu, trong khi bệnh nhân suy giảm tiền đình có thể mất bốn dòng thị lực trở lên khi xoay đầu."
+  },
+  {
+   "id": "s31",
+   "en": "Assessing a patient’s eye movements in response to performing a nose-pinch Valsalva, tragal compression, or with sound played to one ear can help identify superior semicircular canal dehiscence syndrome [64], particularly if the eye movement response is in the plane of the affected superior semicircular canal.",
+   "vi": "Đánh giá cử động mắt của bệnh nhân khi thực hiện nghiệm pháp Valsalva bịt mũi, ấn bình tai, hoặc khi phát âm thanh vào một tai có thể giúp xác định hội chứng hở ống bán khuyên trên [64], đặc biệt nếu đáp ứng cử động mắt nằm trong mặt phẳng của ống bán khuyên trên bị ảnh hưởng."
+  },
+  {
+   "id": "s32",
+   "en": "Asking a patient to hyperventilate for 30 s can bring out hyperventilation-induced nystagmus, a finding present in some patients with vestibular paroxysmia (vascular compression syndrome of the eighth cranial nerve [78]) or a small vestibular schwannoma [63].",
+   "vi": "Yêu cầu bệnh nhân thở nhanh sâu trong 30 giây có thể làm lộ rung giật nhãn cầu do tăng thông khí, một dấu hiệu có ở một số bệnh nhân bệnh kịch phát tiền đình (vestibular paroxysmia – hội chứng chèn ép mạch máu dây thần kinh sọ số VIII [78]) hoặc u bao sợi thần kinh tiền đình nhỏ [63]."
+  },
+  {
+   "id": "s33",
+   "en": "Hyperventilation reduces the partial pressure of CO 2 in the blood and cerebrospinal fluid, increasing the pH, and altering the binding of extracellular calcium to albumin.",
+   "vi": "Tăng thông khí làm giảm áp suất riêng phần CO<sub>2</sub> trong máu và dịch não tủy, làm tăng pH và thay đổi sự gắn canxi ngoại bào với albumin."
+  },
+  {
+   "id": "s34",
+   "en": "This leads to increased rates of discharge and conduction via the vestibular nerves that are partially demyelinated from a neighboring blood vessel of tumor.",
+   "vi": "Điều này dẫn tới tăng tần số phóng điện và dẫn truyền qua các dây thần kinh tiền đình đã bị mất myelin một phần do mạch máu lân cận của khối u."
+  },
+  {
+   "id": "s35",
+   "en": "Smooth pursuit and VOR cancellation can be useful in identifying CANVAS syndrome (cerebellar ataxia, neuropathy, and vestibular areflexia [79], and vibration over the mastoid can identify a vestibular asymmetry [69].",
+   "vi": "Theo dõi đều và ức chế VOR có thể hữu ích để xác định hội chứng CANVAS (thất điều tiểu não, bệnh lý thần kinh và mất phản xạ tiền đình [79]), và rung cơ học trên xương chũm có thể phát hiện bất đối xứng tiền đình [69]."
+  },
+  {
+   "id": "s36",
+   "en": "Vestibular Physiology in Everyday Life",
+   "vi": "Sinh lý tiền đình trong đời sống hằng ngày"
+  },
+  {
+   "id": "s37",
+   "en": "Patients may ask about several common experiences of vertigo and dizziness that occur in day-to-day life that are explained with an understanding of the above vestibular physiology.",
+   "vi": "Bệnh nhân có thể hỏi về một số trải nghiệm chóng mặt và choáng váng thường gặp trong đời sống hằng ngày, vốn được giải thích nhờ hiểu sinh lý tiền đình ở trên."
+  },
+  {
+   "id": "s38",
+   "en": "Motion Sickness",
+   "vi": "Say tàu xe"
+  },
+  {
+   "id": "s39",
+   "en": "Motion sickness is a common complaint of people traveling in cars, boats, planes, or any other form of transit and has been recognized at least as long as the earliest forms of written text [44].",
+   "vi": "Say tàu xe là than phiền thường gặp của người di chuyển bằng ô tô, tàu thuyền, máy bay hay bất kỳ phương tiện nào khác và đã được ghi nhận ít nhất từ những văn bản viết sớm nhất [44]."
+  },
+  {
+   "id": "s40",
+   "en": "It appears to be produced predominantly from artificial motion, and therefore was recognized as seasickness before modern transportation [65].",
+   "vi": "Nó dường như chủ yếu do chuyển động nhân tạo gây ra, vì vậy đã được biết đến dưới dạng say sóng trước khi có phương tiện giao thông hiện đại [65]."
+  },
+  {
+   "id": "s41",
+   "en": "Symptoms include pallor, nausea, vomiting, sweating, and drowsiness.",
+   "vi": "Triệu chứng gồm xanh tái, buồn nôn, nôn, vã mồ hôi và buồn ngủ."
+  },
+  {
+   "id": "s42",
+   "en": "Nearly anyone with a functioning vestibular system can become motion sick in the right circumstances.",
+   "vi": "Gần như bất kỳ ai có hệ tiền đình hoạt động đều có thể bị say tàu xe trong hoàn cảnh phù hợp."
+  },
+  {
+   "id": "s43",
+   "en": "The psychologist William James noted that patients without vestibular function did not experience motion sickness [48], and this led to a popular early belief that the only use for vestibular function was to induce dizziness [40].",
+   "vi": "Nhà tâm lý học William James nhận thấy bệnh nhân không có chức năng tiền đình không bị say tàu xe [48], điều này dẫn tới một quan niệm phổ biến ban đầu rằng công dụng duy nhất của chức năng tiền đình là gây chóng mặt [40]."
+  },
+  {
+   "id": "s44",
+   "en": "The common underlying stimulus that promotes motion sickness is sensory conflict.",
+   "vi": "Kích thích nền tảng chung thúc đẩy say tàu xe là xung đột cảm giác."
+  },
+  {
+   "id": "s45",
+   "en": "This sensory conflict can be among different senses such as vision and vestibular or different sensors in the same sensory organ (e.g., otoconial organ and semicircular canal inputs).",
+   "vi": "Xung đột cảm giác này có thể giữa các giác quan khác nhau như thị giác và tiền đình, hoặc giữa các cảm biến khác nhau trong cùng một cơ quan cảm giác (ví dụ đường vào từ cơ quan sỏi tai và ống bán khuyên)."
+  },
+  {
+   "id": "s46",
+   "en": "Differences in the expected sensory input and the actual sensory input can also induce motion sickness.",
+   "vi": "Sự khác biệt giữa đường vào cảm giác dự kiến và thực tế cũng có thể gây say tàu xe."
+  },
+  {
+   "id": "s47",
+   "en": "This is likely why similar past experiences or repeat exposures are less likely to induce symptoms of motion sickness.",
+   "vi": "Có lẽ vì vậy mà những trải nghiệm tương tự trước đó hay tiếp xúc lặp lại ít có khả năng gây triệu chứng say hơn."
+  },
+  {
+   "id": "s48",
+   "en": "Seasickness is induced by movements of the vessel that differs from one’s perception in the cabin, and the sensory conflict theory provides an explanation for why viewing the horizon can help alleviate symptoms.",
+   "vi": "Say sóng do chuyển động của con tàu khác với cảm nhận của người trong khoang, và thuyết xung đột cảm giác giải thích vì sao nhìn đường chân trời có thể giúp giảm triệu chứng."
+  },
+  {
+   "id": "s49",
+   "en": "Commonly, when one returns to land after being at sea, he can experience a rocking sensation that typically dissipates in hours.",
+   "vi": "Thường thì khi trở lại đất liền sau thời gian trên biển, người ta có thể trải qua cảm giác bập bềnh, thường hết trong vài giờ."
+  },
+  {
+   "id": "s50",
+   "en": "In an extreme form, this can become chronic, and this chronic rocking sensation after motion is known as mal de débarquement (bad disembarkation) syndrome.",
+   "vi": "Ở dạng nặng, tình trạng này có thể trở thành mạn tính, và cảm giác bập bềnh mạn tính sau chuyển động này được gọi là hội chứng mal de débarquement (hội chứng say đất liền)."
+  },
+  {
+   "id": "s51",
+   "en": "Alcohol Nystagmus",
+   "vi": "Rung giật nhãn cầu do rượu"
+  },
+  {
+   "id": "s52",
+   "en": "Acute intoxication with alcohol can cause a peripheral vestibular nystagmus and vertigo that is positional.",
+   "vi": "Ngộ độc rượu cấp có thể gây rung giật nhãn cầu tiền đình ngoại biên và chóng mặt theo tư thế."
+  },
+  {
+   "id": "s53",
+   "en": "Although most of the effects of alcohol are central, affecting ion channels and neurotransmitters, people can experience a peripheral head position-dependent vertigo and nystagmus with excessive alcohol consumption [11].",
+   "vi": "Dù phần lớn tác động của rượu là trung ương, ảnh hưởng kênh ion và chất dẫn truyền thần kinh, người uống rượu quá mức có thể bị chóng mặt và rung giật nhãn cầu ngoại biên phụ thuộc tư thế đầu [11]."
+  },
+  {
+   "id": "s54",
+   "en": "Positional alcohol nystagmus is thought to be due to alcohol diffusing into the cupula of the labyrinth, creating a cupula that is alternatively less, and then more buoyant relative to the surrounding endolymph due to the progressive diffusion and metabolism of alcohol (Fig. 7.20a).",
+   "vi": "Rung giật nhãn cầu tư thế do rượu được cho là do rượu khuếch tán vào vòm của mê nhĩ, làm vòm lần lượt nhẹ hơn rồi nặng hơn so với nội dịch xung quanh do sự khuếch tán và chuyển hóa dần của rượu (Hình 7.20a)."
+  },
+  {
+   "id": "s55",
+   "en": "As a result, the semicircular canals that usually detect angular rotation become sensitive to gravity as the cupula either floats or sinks with head position.",
+   "vi": "Kết quả là các ống bán khuyên vốn phát hiện xoay góc trở nên nhạy với trọng lực khi vòm nổi lên hoặc chìm xuống theo tư thế đầu."
+  },
+  {
+   "id": "s56",
+   "en": "The mixed signals between the semicircular canals indicating rotation and the otolith organs indicating the head still can induce motion sickness.",
+   "vi": "Các tín hiệu trái ngược giữa ống bán khuyên báo xoay và cơ quan sỏi tai báo đầu đứng yên có thể gây say."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "semicircular-canal",
+   "term": "semicircular canal",
+   "pos": "noun phrase",
+   "ipa": "/ˌsɛmiˈsɜːrkjələr kəˈnæl/",
+   "meaning_vi": "ống bán khuyên",
+   "category": "anatomy",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "semi-",
+     "type": "prefix",
+     "meaning_vi": "nửa"
+    },
+    {
+     "part": "circul-",
+     "type": "root",
+     "meaning_vi": "vòng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s23",
+     "surface": "semicircular canals",
+     "vi_surface": "ống bán khuyên"
+    },
+    {
+     "sentence_id": "s31",
+     "surface": "semicircular canal",
+     "vi_surface": "ống bán khuyên"
+    },
+    {
+     "sentence_id": "s45",
+     "surface": "semicircular canal",
+     "vi_surface": "ống bán khuyên"
+    }
+   ]
+  },
+  {
+   "id": "oscillopsia",
+   "term": "oscillopsia",
+   "pos": "noun",
+   "ipa": "/ˌɒsɪˈlɒpsiə/",
+   "meaning_vi": "dao động thị giác",
+   "category": "symptom",
+   "level": 2,
+   "definition_vi": "Cảm giác cảnh vật rung lắc khi cử động đầu.",
+   "morphology": [
+    {
+     "part": "oscill-",
+     "type": "root",
+     "meaning_vi": "dao động"
+    },
+    {
+     "part": "-opsia",
+     "type": "suffix",
+     "meaning_vi": "nhìn"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s29",
+     "surface": "oscillopsia",
+     "vi_surface": "dao động thị giác"
+    }
+   ]
+  },
+  {
+   "id": "dehiscence",
+   "term": "dehiscence",
+   "pos": "noun",
+   "ipa": "/dɪˈhɪsəns/",
+   "meaning_vi": "hở (vỏ xương)",
+   "category": "sign",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s31",
+     "surface": "dehiscence"
+    }
+   ]
+  },
+  {
+   "id": "nystagmus",
+   "term": "nystagmus",
+   "pos": "noun",
+   "ipa": "/nɪˈstæɡməs/",
+   "meaning_vi": "rung giật nhãn cầu",
+   "category": "sign",
+   "level": 1,
+   "definition_vi": "Cử động mắt nhịp nhàng, không tự chủ.",
+   "occurrences": [
+    {
+     "sentence_id": "s32",
+     "surface": "nystagmus",
+     "vi_surface": "rung giật nhãn cầu"
+    },
+    {
+     "sentence_id": "s51",
+     "surface": "Nystagmus",
+     "vi_surface": "Rung giật nhãn cầu"
+    },
+    {
+     "sentence_id": "s52",
+     "surface": "nystagmus",
+     "vi_surface": "rung giật nhãn cầu"
+    }
+   ]
+  },
+  {
+   "id": "vestibular-schwannoma",
+   "term": "vestibular schwannoma",
+   "pos": "noun phrase",
+   "ipa": "/vɛˈstɪbjələr ʃwɑːˈnoʊmə/",
+   "meaning_vi": "u bao sợi thần kinh tiền đình",
+   "category": "disease",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "schwann",
+     "type": "root",
+     "meaning_vi": "tế bào Schwann"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s32",
+     "surface": "vestibular schwannoma",
+     "vi_surface": "u bao sợi thần kinh tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "vestibular-paroxysmia",
+   "term": "vestibular paroxysmia",
+   "pos": "noun phrase",
+   "ipa": "/vɛˈstɪbjʊlər ˌpærəkˈsɪzmiə/",
+   "meaning_vi": "bệnh kịch phát tiền đình",
+   "category": "disease",
+   "level": 3,
+   "definition_vi": "Cơn chóng mặt rất ngắn, lặp lại, do mạch máu chèn dây VIII.",
+   "occurrences": [
+    {
+     "sentence_id": "s32",
+     "surface": "vestibular paroxysmia",
+     "vi_surface": "bệnh kịch phát tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "mastoid",
+   "term": "mastoid",
+   "pos": "noun",
+   "ipa": "/ˈmæstɔɪd/",
+   "meaning_vi": "xương chũm",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần xương thái dương sau tai, chứa các tế bào khí.",
+   "morphology": [
+    {
+     "part": "mast-",
+     "type": "root",
+     "meaning_vi": "vú"
+    },
+    {
+     "part": "-oid",
+     "type": "suffix",
+     "meaning_vi": "giống như"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s35",
+     "surface": "mastoid",
+     "vi_surface": "xương chũm"
+    }
+   ]
+  },
+  {
+   "id": "vertigo",
+   "term": "vertigo",
+   "pos": "noun",
+   "ipa": "/ˈvɜːrtɪɡoʊ/",
+   "meaning_vi": "chóng mặt",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s37",
+     "surface": "vertigo",
+     "vi_surface": "chóng mặt"
+    },
+    {
+     "sentence_id": "s52",
+     "surface": "vertigo",
+     "vi_surface": "chóng mặt"
+    },
+    {
+     "sentence_id": "s53",
+     "surface": "vertigo",
+     "vi_surface": "chóng mặt"
+    }
+   ]
+  },
+  {
+   "id": "dizziness",
+   "term": "dizziness",
+   "pos": "noun",
+   "ipa": "/ˈdɪzinəs/",
+   "meaning_vi": "chóng mặt",
+   "category": "symptom",
+   "level": 1,
+   "definition_vi": "Cảm giác mất thăng bằng hoặc choáng váng.",
+   "occurrences": [
+    {
+     "sentence_id": "s37",
+     "surface": "dizziness",
+     "vi_surface": "chóng mặt"
+    },
+    {
+     "sentence_id": "s43",
+     "surface": "dizziness",
+     "vi_surface": "chóng mặt"
+    }
+   ]
+  },
+  {
+   "id": "mal-de-debarquement",
+   "term": "mal de débarquement",
+   "pos": "noun phrase",
+   "ipa": "/mæl də ˌdeɪbɑːrkˈmɑ̃/",
+   "meaning_vi": "hội chứng say đất liền",
+   "category": "disease",
+   "level": 3,
+   "definition_vi": "Cảm giác bập bềnh kéo dài sau khi rời tàu thuyền.",
+   "occurrences": [
+    {
+     "sentence_id": "s50",
+     "surface": "mal de débarquement",
+     "vi_surface": "hội chứng say đất liền"
+    }
+   ]
+  },
+  {
+   "id": "cupula",
+   "term": "cupula",
+   "pos": "noun",
+   "ipa": "/ˈkjuːpjʊlə/",
+   "meaning_vi": "vòm",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Khối gel trên mào bóng, bị nội dịch đẩy lệch khi quay đầu.",
+   "occurrences": [
+    {
+     "sentence_id": "s54",
+     "surface": "cupula",
+     "vi_surface": "vòm"
+    },
+    {
+     "sentence_id": "s55",
+     "surface": "cupula",
+     "vi_surface": "vòm"
+    }
+   ]
+  },
+  {
+   "id": "labyrinth",
+   "term": "labyrinth",
+   "pos": "noun",
+   "ipa": "/ˈlæbərɪnθ/",
+   "meaning_vi": "mê nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Tai trong, gồm ốc tai và hệ tiền đình.",
+   "occurrences": [
+    {
+     "sentence_id": "s54",
+     "surface": "labyrinth",
+     "vi_surface": "mê nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "endolymph",
+   "term": "endolymph",
+   "pos": "noun",
+   "ipa": "/ˈɛndoʊlɪmf/",
+   "meaning_vi": "nội dịch",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Dịch giàu kali trong mê nhĩ màng.",
+   "morphology": [
+    {
+     "part": "endo-",
+     "type": "prefix",
+     "meaning_vi": "trong"
+    },
+    {
+     "part": "lymph",
+     "type": "root",
+     "meaning_vi": "dịch"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s54",
+     "surface": "endolymph",
+     "vi_surface": "nội dịch"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,851 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch04",
+ "lesson_id": "ch04-l02",
+ "title_en": "Mass-Spring Systems and Impedance",
+ "title_vi": "Hệ khối lượng – lò xo và trở kháng",
+ "specialty": "ent",
+ "source": {
+  "pages": "57-60"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "57"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "figure",
+   "image": "images/ch04-l02-fig1.webp",
+   "alt_vi": "Hình 4.2 Kháng khối lượng tăng theo tần số với độ dốc 6 dB/quãng tám, còn kháng độ cứng giảm với cùng mức đó. Đường nét ",
+   "caption_sentence_ids": [
+    "s23",
+    "s24",
+    "s25"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s26",
+    "s27",
+    "s28",
+    "s29"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s30"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s31",
+    "s32"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "page_marker",
+   "page": "58"
+  },
+  {
+   "id": "b10",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s33",
+    "s34",
+    "s35",
+    "s36"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44",
+    "s45"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s46",
+    "s47",
+    "s48",
+    "s49",
+    "s50"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "page_marker",
+   "page": "59"
+  },
+  {
+   "id": "b14",
+   "type": "figure",
+   "image": "images/ch04-l02-fig2.webp",
+   "alt_vi": "Hình 4.4 ( a ) trình bày các kiểu dao động đa kiểu trên một cấu trúc 2D đơn giản là sợi dây. Tần số cơ bản thứ nhất FO đ",
+   "caption_sentence_ids": [
+    "s51",
+    "s52",
+    "s53",
+    "s54",
+    "s55",
+    "s56",
+    "s57"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "page_marker",
+   "page": "60"
+  },
+  {
+   "id": "b16",
+   "type": "figure",
+   "image": "images/ch04-l02-fig3.webp",
+   "alt_vi": "Hình 4.5 Đòn bẩy tỉ lệ diện tích ở người. Vận tốc thể tích (Vol Vel 1) và áp suất (P1) tại màng nhĩ (TM) được hoán đổi t",
+   "caption_sentence_ids": [
+    "s58",
+    "s59",
+    "s60",
+    "s61"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Mass-Spring Systems and Impedance",
+   "vi": "Hệ khối lượng – lò xo và trở kháng"
+  },
+  {
+   "id": "s2",
+   "en": "A simple vibrator is often modelled as a mass-spring system (Fig. 4.1).",
+   "vi": "Một vật dao động đơn giản thường được mô hình hóa như một hệ khối lượng – lò xo (Hình 4.1)."
+  },
+  {
+   "id": "s3",
+   "en": "How rapidly it vibrates (its frequency) depends on the amount of the mass and the strength of the springs.",
+   "vi": "Nó dao động nhanh đến đâu (tần số) phụ thuộc vào độ lớn của khối lượng và độ mạnh của lò xo."
+  },
+  {
+   "id": "s4",
+   "en": "Masses have inertia, which “fights” multiple reversals of direction/second at higher frequencies, and thus, are easier to vibrate at low frequencies.",
+   "vi": "Khối lượng có quán tính, “chống lại” việc đổi hướng nhiều lần mỗi giây ở tần số cao, do đó dễ dao động hơn ở tần số thấp."
+  },
+  {
+   "id": "s5",
+   "en": "Conversely, springs are easier to vibrate at high frequencies.",
+   "vi": "Ngược lại, lò xo dễ dao động hơn ở tần số cao."
+  },
+  {
+   "id": "s6",
+   "en": "This “reluctance” to vibrate is called impedance, which has two components: reactance (mass and stiffness reactance) and resistance.",
+   "vi": "“Sự miễn cưỡng” dao động này gọi là trở kháng (impedance), gồm hai thành phần: kháng (reactance – kháng khối lượng và kháng độ cứng) và trở (resistance)."
+  },
+  {
+   "id": "s7",
+   "en": "Resistance converts energy to heat and dampens vibrations that otherwise might be excessive.",
+   "vi": "Thành phần trở chuyển năng lượng thành nhiệt và làm tắt dần những dao động mà nếu không có nó có thể quá mức."
+  },
+  {
+   "id": "s8",
+   "en": "In the ear, friction is generally not as useful because it dampens wanted vibrations.",
+   "vi": "Ở tai, ma sát nhìn chung không hữu ích lắm vì nó làm tắt dần cả những dao động mong muốn."
+  },
+  {
+   "id": "s9",
+   "en": "With the reactive component of impedance, the energy is not lost, but rather is stored either in the spring’s deformation or in the kinetic energy of the mass.",
+   "vi": "Với thành phần kháng của trở kháng, năng lượng không mất đi mà được tích trữ hoặc trong biến dạng của lò xo, hoặc trong động năng của khối lượng."
+  },
+  {
+   "id": "s10",
+   "en": "In practical terms, it still opposes vibration if it is acting against the direction the mass is moving.",
+   "vi": "Trên thực tế, nó vẫn cản trở dao động nếu tác động ngược với hướng chuyển động của khối lượng."
+  },
+  {
+   "id": "s11",
+   "en": "However, unlike resistance, the impedance depends on the vibration frequency with which we are trying to drive the system.",
+   "vi": "Tuy nhiên, khác với thành phần trở, trở kháng phụ thuộc vào tần số dao động mà ta đang cố kích thích hệ thống."
+  },
+  {
+   "id": "s12",
+   "en": "At some frequency, the stored energy is efficiently transferred between the springs and masses and causes movement in the same direction as the mass is moving, resulting in a dramatic increase in vibration velocity.",
+   "vi": "Ở một tần số nào đó, năng lượng tích trữ được chuyển qua lại hiệu quả giữa lò xo và khối lượng và gây chuyển động cùng hướng với chuyển động của khối lượng, làm vận tốc dao động tăng vọt."
+  },
+  {
+   "id": "s13",
+   "en": "This is the resonance frequency of the system (Fig. 4.2).",
+   "vi": "Đó là tần số cộng hưởng của hệ thống (Hình 4.2)."
+  },
+  {
+   "id": "s14",
+   "en": "Most systems are stiffness dominated at low frequencies (i.e. adding more stiffness increases their impedance much more than adding mass), and mass dominated at high frequencies.",
+   "vi": "Phần lớn các hệ thống bị chi phối bởi độ cứng ở tần số thấp (tức là tăng độ cứng làm tăng trở kháng nhiều hơn hẳn so với tăng khối lượng) và bị chi phối bởi khối lượng ở tần số cao."
+  },
+  {
+   "id": "s15",
+   "en": "A purely stiffness dominated system will double its vibration velocity (halve its impedance) for every doubling in frequency (6 db/octave slope).",
+   "vi": "Một hệ chi phối thuần túy bởi độ cứng sẽ tăng gấp đôi vận tốc dao động (trở kháng giảm một nửa) mỗi khi tần số tăng gấp đôi (độ dốc 6 dB/quãng tám)."
+  },
+  {
+   "id": "s16",
+   "en": "A purely mass dominated system behaves conversely.",
+   "vi": "Hệ chi phối thuần túy bởi khối lượng thì ngược lại."
+  },
+  {
+   "id": "s17",
+   "en": "One way to look at a system to determine if it is stiffness or mass dominated is to look at the phase of the vibration velocity with respect to the phase of the pressure.",
+   "vi": "Một cách để xác định một hệ chi phối bởi độ cứng hay khối lượng là xem pha của vận tốc dao động so với pha của áp suất."
+  },
+  {
+   "id": "s18",
+   "en": "Vibrating systems are usually described by velocity phase rather than by acceleration or displacement phase.",
+   "vi": "Các hệ dao động thường được mô tả bằng pha vận tốc thay vì pha gia tốc hay độ dịch chuyển."
+  },
+  {
+   "id": "s19",
+   "en": "At low frequencies, when the system is purely stiffness dominated, spring deformation (displacement, which lags velocity by 90°) rather than velocity is in phase with the force applied (pressure), as F = -kx (Hooke’s law, where k is the spring constant, F is force and x is displacement), making it so the velocity phase actually leads the pressure phase by 90° (/2).",
+   "vi": "Ở tần số thấp, khi hệ thống chi phối thuần túy bởi độ cứng, biến dạng lò xo (độ dịch chuyển, vốn trễ hơn vận tốc 90°) chứ không phải vận tốc mới cùng pha với lực tác dụng (áp suất), vì F = −kx (định luật Hooke, trong đó k là hằng số lò xo, F là lực và x là độ dịch chuyển), khiến pha vận tốc thực ra sớm hơn pha áp suất 90° (π/2)."
+  },
+  {
+   "id": "s20",
+   "en": "At high frequencies (mass dominated), the vibration is in phase with acceleration (which leads velocity by 90°), according to the equation F = ma (where m = mass, a = acceleration), making it so the velocity phase lags behind the pressure phase by 90° (see Fig. 4.2).",
+   "vi": "Ở tần số cao (chi phối bởi khối lượng), dao động cùng pha với gia tốc (vốn sớm hơn vận tốc 90°), theo phương trình F = ma (m = khối lượng, a = gia tốc), khiến pha vận tốc trễ sau pha áp suất −90° (xem Hình 4.2)."
+  },
+  {
+   "id": "s21",
+   "en": "At resonance, where mass and stiffness are balanced, the phase of velocity and pressure is 0, and impedance is only due to resistance.",
+   "vi": "Tại cộng hưởng, nơi khối lượng và độ cứng cân bằng, pha giữa vận tốc và áp suất bằng 0, và trở kháng chỉ còn do thành phần trở."
+  },
+  {
+   "id": "s22",
+   "en": "Other things can also cause a phase lag beyond mass, such as delays in the system; therefore, a phase lag doesn’t always imply a mass dominated system.",
+   "vi": "Ngoài khối lượng, những yếu tố khác như độ trễ trong hệ thống cũng có thể gây trễ pha; do đó trễ pha không phải lúc nào cũng có nghĩa là hệ chi phối bởi khối lượng."
+  },
+  {
+   "id": "s23",
+   "en": "<b>Fig. 4.2</b> Mass reactance increases with increasing frequency at 6 dB/ octave, and stiffness reactance decreases by the same amount.",
+   "vi": "<b>Hình 4.2</b> Kháng khối lượng tăng theo tần số với độ dốc 6 dB/quãng tám, còn kháng độ cứng giảm với cùng mức đó."
+  },
+  {
+   "id": "s24",
+   "en": "The dashed line indicates total impedance, which shows a dramatic drop at the resonance frequency when mass and stiffness impedance are equal.",
+   "vi": "Đường nét đứt biểu thị tổng trở kháng, giảm mạnh tại tần số cộng hưởng, nơi trở kháng khối lượng và độ cứng bằng nhau."
+  },
+  {
+   "id": "s25",
+   "en": "Below the resonance frequency, the system is stiffness dominated (velocity leads sound pressure by +90°) and above resonance the velocity lags sound pressure by 90°",
+   "vi": "Dưới tần số cộng hưởng, hệ thống chi phối bởi độ cứng (vận tốc sớm hơn áp suất âm +90°), và trên cộng hưởng vận tốc trễ hơn áp suất âm 90°"
+  },
+  {
+   "id": "s26",
+   "en": "An important concept is that, although springs show higher impedance (i.e. larger resistance to vibration) at low frequencies, if we are trying to vibrate a mass by applying force through a spring, the spring will not vibrate much at low frequencies and will instead transfer the force to the mass.",
+   "vi": "Một khái niệm quan trọng là, dù lò xo có trở kháng cao hơn (tức là cản dao động lớn hơn) ở tần số thấp, nếu ta cố làm dao động một khối lượng bằng cách tác dụng lực qua một lò xo, thì ở tần số thấp lò xo sẽ không dao động nhiều mà sẽ truyền lực sang khối lượng."
+  },
+  {
+   "id": "s27",
+   "en": "At higher frequencies, the spring has lower impedance, will vibrate more, and will transfer less of the force to the mass.",
+   "vi": "Ở tần số cao hơn, lò xo có trở kháng thấp hơn, sẽ dao động nhiều hơn và truyền ít lực hơn sang khối lượng."
+  },
+  {
+   "id": "s28",
+   "en": "Hence, compliances tend to absorb higher frequencies and transmit lower frequencies.",
+   "vi": "Do đó, các thành phần thông thuận (compliance) có xu hướng hấp thụ tần số cao và truyền tần số thấp."
+  },
+  {
+   "id": "s29",
+   "en": "This concept is important in areas like transcutaneous bone conduction devices, in which the skin absorbs higher frequencies, or in cases where there is softening of the incudo-stapedial joint or a fibrous fracture of the malleus, which can present with a high frequency conductive hearing loss [4].",
+   "vi": "Khái niệm này quan trọng trong các trường hợp như thiết bị dẫn truyền xương qua da, khi da hấp thụ tần số cao, hoặc khi khớp đe – bàn đạp bị mềm hóa hay gãy xương búa liền bằng mô xơ, có thể biểu hiện bằng nghe kém dẫn truyền tần số cao [4]."
+  },
+  {
+   "id": "s30",
+   "en": "More Complex Vibrating Systems",
+   "vi": "Các hệ dao động phức tạp hơn"
+  },
+  {
+   "id": "s31",
+   "en": "Figures 4.1 and 4.2 show simple mass spring systems, but it is important to note that most real systems are much more complicated and have many resonances.",
+   "vi": "Hình 4.1 và 4.2 trình bày các hệ khối lượng – lò xo đơn giản, nhưng cần lưu ý rằng phần lớn hệ thống thực phức tạp hơn nhiều và có nhiều cộng hưởng."
+  },
+  {
+   "id": "s32",
+   "en": "Also, while Fig. 4.2 shows a sharp resonance for a simple mass-spring system, in the ear, there is considerable damping, and with overlapping resonances, the ear shows a much broader band-pass type of response.",
+   "vi": "Ngoài ra, trong khi Hình 4.2 cho thấy một cộng hưởng sắc nhọn của hệ khối lượng – lò xo đơn giản, ở tai có sự tắt dần đáng kể, và với các cộng hưởng chồng lấn, tai có đáp ứng kiểu thông dải rộng hơn nhiều."
+  },
+  {
+   "id": "s33",
+   "en": "Figure 4.3 shows the transfer function of the middle ear [5], which is the stapes velocity/SPL in the external ear canal.",
+   "vi": "Hình 4.3 trình bày hàm truyền của tai giữa [5], tức là tỉ số vận tốc xương bàn đạp/SPL trong ống tai ngoài."
+  },
+  {
+   "id": "s34",
+   "en": "The low frequencies are “stretched out” as they are plotted on a log scale, but it can be seen that the middle ear generally filters out the high and low frequencies.",
+   "vi": "Các tần số thấp bị “giãn ra” vì được vẽ trên thang logarit, nhưng có thể thấy tai giữa nhìn chung lọc bỏ các tần số cao và thấp."
+  },
+  {
+   "id": "s35",
+   "en": "Below about 1000 Hz, the middle ear impedance is almost completely stiffness dominated (phase +90° (0.25 cycles)), and doubling in velocity is seen for every doubling of frequency (6 dB/octave), which is characteristic of a stiffness dominated system (Fig. 4.2).",
+   "vi": "Dưới khoảng 1000 Hz, trở kháng tai giữa gần như hoàn toàn chi phối bởi độ cứng (pha +90° (0,25 chu kỳ)), và vận tốc tăng gấp đôi mỗi khi tần số tăng gấp đôi (6 dB/quãng tám), là đặc trưng của hệ chi phối bởi độ cứng (Hình 4.2)."
+  },
+  {
+   "id": "s36",
+   "en": "This means that adding mass will not change the low frequency response of the middle ear much, but changing the stiffness (e.g. of the tympanic membrane) will have a large effect.",
+   "vi": "Điều này có nghĩa là thêm khối lượng sẽ không làm thay đổi nhiều đáp ứng tần số thấp của tai giữa, nhưng thay đổi độ cứng (ví dụ của màng nhĩ) sẽ có tác động lớn."
+  },
+  {
+   "id": "s37",
+   "en": "It is important to appreciate that vibrating structures tend to break up and vibrate differently at higher and lower frequencies.",
+   "vi": "Cần hiểu rằng các cấu trúc dao động có xu hướng tách ra và dao động khác nhau ở tần số cao và tần số thấp."
+  },
+  {
+   "id": "s38",
+   "en": "At some frequency, usually past the first resonance, flexible structures will break up into multimodal vibration, as sound waves reflect within the structure and interfere with each other.",
+   "vi": "Ở một tần số nào đó, thường là sau cộng hưởng thứ nhất, các cấu trúc mềm dẻo sẽ tách thành dao động đa kiểu (multimodal), khi sóng âm phản xạ bên trong cấu trúc và giao thoa với nhau."
+  },
+  {
+   "id": "s39",
+   "en": "Figure 4.4a demonstrates this concept for a simple string or rod.",
+   "vi": "Hình 4.4a minh họa khái niệm này cho một sợi dây hoặc thanh đơn giản."
+  },
+  {
+   "id": "s40",
+   "en": "In flexible drum-like structures like the tympanic membrane (TM), the 3D vibration modes can become complex.",
+   "vi": "Ở các cấu trúc mềm dẻo dạng mặt trống như màng nhĩ (tympanic membrane – TM), các kiểu dao động ba chiều có thể trở nên phức tạp."
+  },
+  {
+   "id": "s41",
+   "en": "Figure 4.4b shows real TM movements over one cycle at 396 Hz, and although all parts do not move the same amount, they move in the same direction at the same time (in-phase).",
+   "vi": "Hình 4.4b cho thấy chuyển động thực của màng nhĩ trong một chu kỳ ở 396 Hz, và dù các phần không di chuyển cùng một mức, chúng di chuyển cùng hướng vào cùng thời điểm (cùng pha)."
+  },
+  {
+   "id": "s42",
+   "en": "Figure 4.4c shows the same TM at 4000 Hz, and it can be seen that the TM breaks up into subunits that vibrate at different amplitudes and phases.",
+   "vi": "Hình 4.4c cho thấy cùng màng nhĩ đó ở 4000 Hz, và có thể thấy màng nhĩ tách thành các tiểu đơn vị dao động với biên độ và pha khác nhau."
+  },
+  {
+   "id": "s43",
+   "en": "This concept has very important implications for the middle ear.",
+   "vi": "Khái niệm này có ý nghĩa rất quan trọng đối với tai giữa."
+  },
+  {
+   "id": "s44",
+   "en": "First, as we will see below, the main lever action of the middle ear becomes less efficient, and second, at high frequencies, the area next to the umbo determines its movement, rather than the whole TM, making it so that damping this area will affect malleus movements more than damping other parts of the TM that are effectively decoupled from it.",
+   "vi": "Thứ nhất, như sẽ thấy dưới đây, cơ chế đòn bẩy chính của tai giữa trở nên kém hiệu quả hơn; thứ hai, ở tần số cao, chính vùng cạnh rốn nhĩ quyết định chuyển động của nó chứ không phải toàn bộ màng nhĩ, khiến việc làm tắt dần vùng này sẽ ảnh hưởng đến chuyển động xương búa nhiều hơn so với làm tắt dần các phần khác của màng nhĩ vốn thực chất đã tách khỏi nó."
+  },
+  {
+   "id": "s45",
+   "en": "This concept also stipulates that, at low frequencies, changing one part of the TM affects the overall motion of TM because everything is moving in phase.",
+   "vi": "Khái niệm này cũng cho thấy rằng ở tần số thấp, thay đổi một phần màng nhĩ sẽ ảnh hưởng đến chuyển động chung của màng nhĩ vì mọi phần đều chuyển động cùng pha."
+  },
+  {
+   "id": "s46",
+   "en": "<b>Fig. 4.3</b> Middle ear transfer function, i.e., stapes velocity external ear canal (EAC) pressure.",
+   "vi": "<b>Hình 4.3</b> Hàm truyền của tai giữa, tức là vận tốc xương bàn đạp so với áp suất ống tai ngoài (EAC)."
+  },
+  {
+   "id": "s47",
+   "en": "The top panel is the mean (black line) and standard deviation (shaded), and the bottom panel is the phase relationship of stapes velocity to EAC pressure.",
+   "vi": "Khung trên là giá trị trung bình (đường đen) và độ lệch chuẩn (vùng tô), khung dưới là quan hệ pha giữa vận tốc xương bàn đạp và áp suất EAC."
+  },
+  {
+   "id": "s48",
+   "en": "In the lower frequencies, there is a phase lead of approximately 0.25 cycles (90°).",
+   "vi": "Ở các tần số thấp hơn, pha sớm khoảng 0,25 chu kỳ (90°)."
+  },
+  {
+   "id": "s49",
+   "en": "The lower frequencies show characteristics of being stiffness dominated.",
+   "vi": "Các tần số thấp hơn mang đặc điểm của hệ chi phối bởi độ cứng."
+  },
+  {
+   "id": "s50",
+   "en": "(Adapted from Voss et al. with permission [5])",
+   "vi": "(Adapted from Voss et al. with permission [5])"
+  },
+  {
+   "id": "s51",
+   "en": "<b>Fig. 4.4</b> (<b>a</b>) shows the multimodal vibration modes on a simple 2D structure, a string.",
+   "vi": "<b>Hình 4.4</b> ( <b>a</b> ) trình bày các kiểu dao động đa kiểu trên một cấu trúc 2D đơn giản là sợi dây."
+  },
+  {
+   "id": "s52",
+   "en": "The first fundamental frequency F O is decided by the length of the string.",
+   "vi": "Tần số cơ bản thứ nhất F<sub>O</sub> được quyết định bởi chiều dài sợi dây."
+  },
+  {
+   "id": "s53",
+   "en": "The 2nd (F 1) and 3rd (F 2) resonant mode frequencies are integer multiples of F O, as reflections from the ends interfere with wave motion from the origin.",
+   "vi": "Tần số của kiểu cộng hưởng thứ 2 (F<sub>1</sub>) và thứ 3 (F<sub>2</sub>) là bội số nguyên của F<sub>O</sub>, do sóng phản xạ từ hai đầu giao thoa với chuyển động sóng từ điểm xuất phát."
+  },
+  {
+   "id": "s54",
+   "en": "(<b>b</b>) shows vibration modes measured and animated from a real human TM at 396 Hz over one cycle.",
+   "vi": "( <b>b</b> ) trình bày các kiểu dao động đo được và dựng hoạt hình từ màng nhĩ người thực ở 396 Hz trong một chu kỳ."
+  },
+  {
+   "id": "s55",
+   "en": "It can be seen that although different parts show displacement at different amplitudes, during the vibration cycle, all parts move in phase.",
+   "vi": "Có thể thấy, dù các phần khác nhau dịch chuyển với biên độ khác nhau, trong suốt chu kỳ dao động mọi phần đều chuyển động cùng pha."
+  },
+  {
+   "id": "s56",
+   "en": "(<b>c</b>) shows the TM vibration modes over one cycle for 4000 Hz.",
+   "vi": "( <b>c</b> ) trình bày các kiểu dao động của màng nhĩ trong một chu kỳ ở 4000 Hz."
+  },
+  {
+   "id": "s57",
+   "en": "It can be seen that different parts of the TM break up into differently vibrating modes, each moving out of phase with other parts",
+   "vi": "Có thể thấy các phần khác nhau của màng nhĩ tách thành các kiểu dao động khác nhau, mỗi phần chuyển động lệch pha với các phần khác"
+  },
+  {
+   "id": "s58",
+   "en": "<b>Fig. 4.5</b> The human area ratio lever.",
+   "vi": "<b>Hình 4.5</b> Đòn bẩy tỉ lệ diện tích ở người."
+  },
+  {
+   "id": "s59",
+   "en": "The volume velocity (Vol Vel 1) and Pressure (P1) at the TM are interchanged for increased pressure (P2) and decreased volume velocity (Vel Vel2) at the stapes footplate.",
+   "vi": "Vận tốc thể tích (Vol Vel 1) và áp suất (P1) tại màng nhĩ (TM) được hoán đổi thành áp suất tăng (P2) và vận tốc thể tích giảm (Vel Vel2) tại đế xương bàn đạp (footplate)."
+  },
+  {
+   "id": "s60",
+   "en": "The product of volume velocity and pressure at the TM and the footplate is unchanged.",
+   "vi": "Tích của vận tốc thể tích và áp suất tại màng nhĩ và tại đế xương bàn đạp không đổi."
+  },
+  {
+   "id": "s61",
+   "en": "The human area ratio is about 20 to 1 from TM to footplate, which is about 26 dB gain in pressure",
+   "vi": "Tỉ lệ diện tích ở người từ màng nhĩ đến đế xương bàn đạp khoảng 20/1, tương ứng mức khuếch đại áp suất khoảng 26 dB"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "impedance",
+   "term": "impedance",
+   "pos": "noun",
+   "ipa": "/ɪmˈpiːdəns/",
+   "meaning_vi": "trở kháng",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Mức cản trở dòng năng lượng âm, gồm trở và kháng.",
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "Impedance",
+     "vi_surface": "trở kháng"
+    },
+    {
+     "sentence_id": "s6",
+     "surface": "impedance",
+     "vi_surface": "trở kháng"
+    },
+    {
+     "sentence_id": "s9",
+     "surface": "impedance",
+     "vi_surface": "trở kháng"
+    }
+   ]
+  },
+  {
+   "id": "stiffness",
+   "term": "stiffness",
+   "pos": "noun",
+   "ipa": "/ˈstɪfnəs/",
+   "meaning_vi": "độ cứng",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Tính chống biến dạng; chi phối đáp ứng ở tần số thấp.",
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "stiffness",
+     "vi_surface": "độ cứng"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "stiffness",
+     "vi_surface": "độ cứng"
+    },
+    {
+     "sentence_id": "s15",
+     "surface": "stiffness",
+     "vi_surface": "độ cứng"
+    }
+   ]
+  },
+  {
+   "id": "reactance",
+   "term": "reactance",
+   "pos": "noun",
+   "ipa": "/riˈæktəns/",
+   "meaning_vi": "kháng",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Phần trở kháng do khối lượng hoặc độ cứng.",
+   "morphology": [
+    {
+     "part": "re-",
+     "type": "prefix",
+     "meaning_vi": "ngược"
+    },
+    {
+     "part": "act",
+     "type": "root",
+     "meaning_vi": "tác động"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "reactance",
+     "vi_surface": "kháng"
+    },
+    {
+     "sentence_id": "s23",
+     "surface": "reactance",
+     "vi_surface": "Kháng"
+    }
+   ]
+  },
+  {
+   "id": "octave",
+   "term": "octave",
+   "pos": "noun",
+   "ipa": "/ˈɒktɪv/",
+   "meaning_vi": "quãng tám",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Khoảng tần số gấp đôi.",
+   "morphology": [
+    {
+     "part": "oct-",
+     "type": "root",
+     "meaning_vi": "tám"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s15",
+     "surface": "octave",
+     "vi_surface": "quãng tám"
+    },
+    {
+     "sentence_id": "s23",
+     "surface": "octave",
+     "vi_surface": "quãng tám"
+    },
+    {
+     "sentence_id": "s35",
+     "surface": "octave",
+     "vi_surface": "quãng tám"
+    }
+   ]
+  },
+  {
+   "id": "compliance",
+   "term": "compliance",
+   "pos": "noun",
+   "ipa": "/kəmˈplaɪəns/",
+   "meaning_vi": "độ thông thuận",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Mức dễ dịch chuyển của hệ màng nhĩ – xương con khi có áp lực.",
+   "occurrences": [
+    {
+     "sentence_id": "s28",
+     "surface": "compliances"
+    }
+   ]
+  },
+  {
+   "id": "malleus",
+   "term": "malleus",
+   "pos": "noun",
+   "ipa": "/ˈmæliəs/",
+   "meaning_vi": "xương búa",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s29",
+     "surface": "malleus",
+     "vi_surface": "xương búa"
+    },
+    {
+     "sentence_id": "s44",
+     "surface": "malleus",
+     "vi_surface": "xương búa"
+    }
+   ]
+  },
+  {
+   "id": "conductive-hearing-loss",
+   "term": "conductive hearing loss",
+   "pos": "noun phrase",
+   "ipa": "/kənˈdʌktɪv ˈhɪrɪŋ lɔːs/",
+   "meaning_vi": "nghe kém dẫn truyền",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s29",
+     "surface": "conductive hearing loss",
+     "vi_surface": "nghe kém dẫn truyền"
+    }
+   ]
+  },
+  {
+   "id": "stapes",
+   "term": "stapes",
+   "pos": "noun",
+   "ipa": "/ˈsteɪpiːz/",
+   "meaning_vi": "xương bàn đạp",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s33",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    },
+    {
+     "sentence_id": "s46",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    },
+    {
+     "sentence_id": "s47",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    }
+   ]
+  },
+  {
+   "id": "transfer-function",
+   "term": "transfer function",
+   "pos": "noun phrase",
+   "ipa": "/ˈtrænsfɜːr ˈfʌŋkʃən/",
+   "meaning_vi": "hàm truyền",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Quan hệ giữa đầu ra và đầu vào của hệ theo tần số.",
+   "occurrences": [
+    {
+     "sentence_id": "s33",
+     "surface": "transfer function",
+     "vi_surface": "hàm truyền"
+    },
+    {
+     "sentence_id": "s46",
+     "surface": "transfer function",
+     "vi_surface": "Hàm truyền"
+    }
+   ]
+  },
+  {
+   "id": "tympanic-membrane",
+   "term": "tympanic membrane",
+   "pos": "noun phrase",
+   "ipa": "/tɪmˈpænɪk ˈmɛmbreɪn/",
+   "meaning_vi": "màng nhĩ",
+   "category": "anatomy",
+   "level": 1,
+   "abbreviation": "TM",
+   "morphology": [
+    {
+     "part": "tympan(o)-",
+     "type": "root",
+     "meaning_vi": "trống, màng nhĩ"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s36",
+     "surface": "tympanic membrane",
+     "vi_surface": "màng nhĩ"
+    },
+    {
+     "sentence_id": "s40",
+     "surface": "tympanic membrane",
+     "vi_surface": "màng nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "vibration-mode",
+   "term": "vibration mode",
+   "pos": "noun phrase",
+   "ipa": "/vaɪˈbreɪʃən moʊd/",
+   "meaning_vi": "kiểu dao động",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Cách dao động riêng của một cấu trúc ở một tần số.",
+   "occurrences": [
+    {
+     "sentence_id": "s40",
+     "surface": "vibration modes",
+     "vi_surface": "kiểu dao động"
+    },
+    {
+     "sentence_id": "s51",
+     "surface": "vibration modes",
+     "vi_surface": "kiểu dao động"
+    },
+    {
+     "sentence_id": "s54",
+     "surface": "vibration modes",
+     "vi_surface": "kiểu dao động"
+    }
+   ]
+  },
+  {
+   "id": "umbo",
+   "term": "umbo",
+   "pos": "noun",
+   "ipa": "/ˈʌmboʊ/",
+   "meaning_vi": "rốn nhĩ",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Điểm lõm nhất của màng nhĩ, đầu cán xương búa.",
+   "occurrences": [
+    {
+     "sentence_id": "s44",
+     "surface": "umbo",
+     "vi_surface": "rốn nhĩ"
+    }
+   ]
+  },
+  {
+   "id": "area-ratio",
+   "term": "area ratio",
+   "pos": "noun phrase",
+   "ipa": "/ˈɛəriə ˈreɪʃioʊ/",
+   "meaning_vi": "tỉ lệ diện tích",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Tỉ lệ diện tích màng nhĩ so với đế đạp, tăng áp lực khoảng 20 lần.",
+   "occurrences": [
+    {
+     "sentence_id": "s58",
+     "surface": "area ratio",
+     "vi_surface": "tỉ lệ diện tích"
+    },
+    {
+     "sentence_id": "s61",
+     "surface": "area ratio",
+     "vi_surface": "Tỉ lệ diện tích"
+    }
+   ]
+  },
+  {
+   "id": "footplate",
+   "term": "footplate",
+   "pos": "noun",
+   "ipa": "/ˈfʊtˌpleɪt/",
+   "meaning_vi": "đế xương bàn đạp",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s59",
+     "surface": "footplate",
+     "vi_surface": "đế xương bàn đạp"
+    },
+    {
+     "sentence_id": "s60",
+     "surface": "footplate",
+     "vi_surface": "đế xương bàn đạp"
+    },
+    {
+     "sentence_id": "s61",
+     "surface": "footplate",
+     "vi_surface": "đế xương bàn đạp"
+    }
+   ]
+  },
+  {
+   "id": "volume-velocity",
+   "term": "volume velocity",
+   "pos": "noun phrase",
+   "ipa": "/ˈvɒljuːm vəˈlɒsɪti/",
+   "meaning_vi": "vận tốc thể tích",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Thể tích chất lỏng/khí dịch chuyển mỗi giây qua một bề mặt.",
+   "occurrences": [
+    {
+     "sentence_id": "s59",
+     "surface": "volume velocity",
+     "vi_surface": "Vận tốc thể tích"
+    },
+    {
+     "sentence_id": "s60",
+     "surface": "volume velocity",
+     "vi_surface": "vận tốc thể tích"
+    }
+   ]
+  }
+ ]
+}

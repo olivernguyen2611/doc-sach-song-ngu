@@ -1,0 +1,1532 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch06",
+ "lesson_id": "ch06-l04",
+ "title_en": "Neurophysiology: The Central Auditory System (Fig. 6.3–6.4)",
+ "title_vi": "Sinh lý thần kinh: hệ thính giác trung ương (Hình 6.3–6.4)",
+ "specialty": "ent",
+ "source": {
+  "pages": "82-85"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "82"
+  },
+  {
+   "id": "b2",
+   "type": "figure",
+   "image": "images/ch06-l04-fig1.webp",
+   "alt_vi": "Hình 6.3 Hình chiếu bề mặt ba chiều của các vùng hoạt hóa và bất hoạt trong khi ứng tác với các điều kiện cảm xúc khác n",
+   "caption_sentence_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "page_marker",
+   "page": "83"
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "page_marker",
+   "page": "84"
+  },
+  {
+   "id": "b6",
+   "type": "figure",
+   "image": "images/ch06-l04-fig2.webp",
+   "alt_vi": "Hình 6.4 Hai đường dẫn thông tin trong hệ thính giác và tổ chức của vỏ não thính giác. ( a ) Xử lý thông tin trong hệ th",
+   "caption_sentence_ids": [
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "page_marker",
+   "page": "85"
+  },
+  {
+   "id": "b8",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s26"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s27",
+    "s28",
+    "s29"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s30"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "references",
+   "items": [
+    {
+     "sentence_ids": [
+      "s31"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s32"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s33"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s34"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s35"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s36"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s37"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s38"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s39"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s40"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s41"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s42"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s43"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s44"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s45"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s46"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s47"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s48"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s49"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s50"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s51"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s52"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s53"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s54"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s55"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s56"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s57"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s58"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s59"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s60"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s61"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s62"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s63"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s64"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s65"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s66"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s67"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s68"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s69"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s70"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s71"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s72"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s73"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s74"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s75"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s76"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s77"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s78"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s79"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s80"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s81"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s82"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s83"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s84"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s85"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s86"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s87"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s88"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s89"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s90"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s91"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s92"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s93"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s94"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s95"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s96"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s97"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s98"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s99"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s100"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s101"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s102"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s103"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s104"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s105"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s106"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s107"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s108"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s109"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s110"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s111"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s112"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s113"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s114"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s115"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s116"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s117"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s118"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s119"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s120"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s121"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s122"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s123"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s124"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s125"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s126"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s127"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s128"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s129"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s130"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s131"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s132"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s133"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s134"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s135"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s136"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s137"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s138"
+     ]
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "<b>Fig. 6.3</b> Three-dimensional surface projections of activations and deactivations during improvisation for different emotion conditions.",
+   "vi": "<b>Hình 6.3</b> Hình chiếu bề mặt ba chiều của các vùng hoạt hóa và bất hoạt trong khi ứng tác với các điều kiện cảm xúc khác nhau."
+  },
+  {
+   "id": "s2",
+   "en": "The scale bar shows the range of t-scores; the axes demonstrate anatomic orientation.",
+   "vi": "Thanh thang đo cho thấy khoảng giá trị t; các trục chỉ định hướng giải phẫu."
+  },
+  {
+   "id": "s3",
+   "en": "Abbreviations: A anterior, P posterior, R right, L left.",
+   "vi": "Viết tắt: A trước, P sau, R phải, L trái."
+  },
+  {
+   "id": "s4",
+   "en": "(Figure and caption reproduced from McPherson et al. [95] Licensed under CC-BY 4.0)",
+   "vi": "(Hình và chú thích đăng lại từ McPherson và cs. [95], cấp phép CC-BY 4.0)"
+  },
+  {
+   "id": "s5",
+   "en": "In hearing, a fundamental perceptual ability is the auditory object [98].",
+   "vi": "Trong thính giác, một năng lực tri giác cơ bản là đối tượng thính giác (auditory object) [98]."
+  },
+  {
+   "id": "s6",
+   "en": "Similar to the visual system, it is thought that the auditory cortex possesses parallel cortical processing streams that allow for acoustic signals to be identified (what is it?) and localized (where is it?).",
+   "vi": "Tương tự hệ thị giác, người ta cho rằng vỏ não thính giác có các luồng xử lý vỏ não song song cho phép nhận diện (đó là gì?) và định vị (nó ở đâu?) tín hiệu âm."
+  },
+  {
+   "id": "s7",
+   "en": "Unlike the visual system, however, auditory-object perception is highly reliant on temporal structure processing.",
+   "vi": "Tuy nhiên, khác với hệ thị giác, tri giác đối tượng thính giác phụ thuộc nhiều vào xử lý cấu trúc thời gian."
+  },
+  {
+   "id": "s8",
+   "en": "Kraus and Nicol [101] posited that, for spoken language, sound’s identity and the semantic meaning of the words undergo separate processing streams akin to the visual “what” and “where” pathways.",
+   "vi": "Kraus và Nicol [101] cho rằng với ngôn ngữ nói, bản chất của âm thanh và ý nghĩa ngữ nghĩa của từ trải qua các luồng xử lý riêng, tương tự các đường “cái gì” và “ở đâu” của thị giác."
+  },
+  {
+   "id": "s9",
+   "en": "In this hierarchical processing model, auditory information is processed in parallel pathways specialized for the extraction of spatial and non-spatial components of the auditory stimulus.",
+   "vi": "Trong mô hình xử lý phân bậc này, thông tin thính giác được xử lý trong các đường song song chuyên biệt để trích xuất các thành phần không gian và không phải không gian của kích thích thính giác."
+  },
+  {
+   "id": "s10",
+   "en": "In nonhuman primate studies, it is thought that the ventral processing pathway (auditory-object extraction) begins in the primary auditory cortex and rostral field [102].",
+   "vi": "Trong các nghiên cứu trên linh trưởng không phải người, người ta cho rằng đường xử lý bụng (trích xuất đối tượng thính giác) bắt đầu ở vỏ não thính giác nguyên phát và vùng mỏ [102]."
+  },
+  {
+   "id": "s11",
+   "en": "Information from these core areas is delivered to the anterior lateral belt region and later, the ventral lateral prefrontal cortex (Fig. 6.4) [98]. fMRI human imaging data also supported this model of spatial versus non-spatial processing [103, 104].",
+   "vi": "Thông tin từ các vùng lõi này được chuyển tới vùng đai bên trước và sau đó tới vỏ não trước trán bụng – bên (Hình 6.4) [98]. Dữ liệu hình ảnh fMRI ở người cũng ủng hộ mô hình xử lý không gian so với không phải không gian này [103, 104]."
+  },
+  {
+   "id": "s12",
+   "en": "Later, Lomber and Malhotra [105] conducted the first behavioral study of the auditory “what” and “where” pathways by using reversible cooling deactivation in selective cat non-A1 regions.",
+   "vi": "Sau đó, Lomber và Malhotra [105] thực hiện nghiên cứu hành vi đầu tiên về các đường “cái gì” và “ở đâu” của thính giác bằng cách bất hoạt có hồi phục bằng làm lạnh ở các vùng ngoài A1 chọn lọc ở mèo."
+  },
+  {
+   "id": "s13",
+   "en": "They found that bilateral deactivation of the posterior auditory fields resulted in poor sound localization, whereas bilateral deactivation of the anterior auditory field inhibited pattern discrimination.",
+   "vi": "Họ thấy bất hoạt hai bên các vùng thính giác sau gây định vị âm kém, trong khi bất hoạt hai bên vùng thính giác trước ức chế khả năng phân biệt mẫu."
+  },
+  {
+   "id": "s14",
+   "en": "Using intracranial recordings, electrocortical stimulation, and surgical ablation of the human primary auditory cortex, Hamilton et al. [106] demonstrated that speech response latency and receptive field analyses occur in parallel and distinct information processes in the auditory cortex.",
+   "vi": "Sử dụng ghi điện nội sọ, kích thích điện vỏ não và cắt bỏ phẫu thuật vỏ não thính giác nguyên phát ở người, Hamilton và cs. [106] chứng minh rằng phân tích độ trễ đáp ứng lời nói và trường tiếp nhận diễn ra trong các quá trình xử lý thông tin song song và riêng biệt ở vỏ não thính giác."
+  },
+  {
+   "id": "s15",
+   "en": "These study findings support an auditory cortical model where the identification of an acoustic stimulus and spatial localization of a sound are processed in separate streams.",
+   "vi": "Các phát hiện này ủng hộ mô hình vỏ não thính giác trong đó nhận diện kích thích âm và định vị không gian của âm thanh được xử lý trong các luồng riêng."
+  },
+  {
+   "id": "s16",
+   "en": "As with many of the other auditory nuclei, there is still very little understanding of how the classical auditory cortex interacts with other brain regions (e.g., prefrontal cortex, hippocampus) [107, 108].",
+   "vi": "Cũng như nhiều nhân thính giác khác, hiểu biết về cách vỏ não thính giác kinh điển tương tác với các vùng não khác (ví dụ vỏ não trước trán, hồi hải mã) vẫn còn rất ít [107, 108]."
+  },
+  {
+   "id": "s17",
+   "en": "We do not yet understand the roles that these brain regions play in auditory processing and the neural mechanisms that formulate these interactions.",
+   "vi": "Chúng ta chưa hiểu vai trò của các vùng não này trong xử lý thính giác và các cơ chế thần kinh hình thành các tương tác này."
+  },
+  {
+   "id": "s18",
+   "en": "Therefore, future studies and continual advancements in techniques are needed to better understand the auditory system in relation to non-auditory brain regions.",
+   "vi": "Do đó, cần các nghiên cứu tương lai và tiến bộ liên tục về kỹ thuật để hiểu rõ hơn hệ thính giác trong mối liên hệ với các vùng não không thính giác."
+  },
+  {
+   "id": "s19",
+   "en": "<b>Fig. 6.4</b> Dual pathways of information flow in the auditory system and the organization of the auditory cortex (<b>a</b>) Information processing in the primate auditory system is hypothesized to occur in two streams: The ‘dorsal’ stream (red), which may preferentially analyze space and motion, are involved in audiomotor processing and the ‘ventral’ stream (green) are preferentially involved in auditory-object processing.",
+   "vi": "<b>Hình 6.4</b> Hai đường dẫn thông tin trong hệ thính giác và tổ chức của vỏ não thính giác. ( <b>a</b> ) Xử lý thông tin trong hệ thính giác linh trưởng được giả thuyết là diễn ra theo hai luồng: luồng “lưng” (đỏ), có thể ưu tiên phân tích không gian và chuyển động, tham gia xử lý thính giác – vận động, và luồng “bụng” (xanh lá) ưu tiên tham gia xử lý đối tượng thính giác."
+  },
+  {
+   "id": "s20",
+   "en": "Solid arrows indicate feedforward projections, and dashed arrows indicate feedback projections.",
+   "vi": "Mũi tên liền chỉ đường chiếu tiến, mũi tên đứt chỉ đường chiếu phản hồi."
+  },
+  {
+   "id": "s21",
+   "en": "(<b>b</b>) A schematic representation of the organization of the auditory cortex (AC) in different species.",
+   "vi": "( <b>b</b> ) Sơ đồ tổ chức vỏ não thính giác (AC) ở các loài khác nhau."
+  },
+  {
+   "id": "s22",
+   "en": "The lemniscal auditory thalamocortical projection terminates in the ‘core’ regions of the AC (blue shading), including the primary auditory cortex (A1).",
+   "vi": "Đường chiếu đồi thị – vỏ não thính giác dải cảm giác (lemniscal) tận cùng ở các vùng “lõi” của AC (tô xanh dương), bao gồm vỏ não thính giác nguyên phát (A1)."
+  },
+  {
+   "id": "s23",
+   "en": "Solid lines indicate boundaries between auditory fields, and dashed line indicate anatomical boundaries.",
+   "vi": "Đường liền chỉ ranh giới giữa các vùng thính giác, đường đứt chỉ ranh giới giải phẫu."
+  },
+  {
+   "id": "s24",
+   "en": "Abbreviations: A2 secondary auditory cortex, AAF anterior auditory field, ADF anterior dorsal field, Ald dorsal region of the primary auditory field, AL anterolateral belt, AV anteroventral field, CL caudolateral belt region of the AC, BA41 Brodmann area 41, CM caudomedial area, CPB caudal parabelt, CS central sulcus, D dorsal field, DC dorsocaudal field, DCB dorsocaudal belt, DLPFC dorsolateral prefrontal cortex, D P dorsoposterior field, DRB dorsorostral belt, E P ectosylvian posterior auditory region, IFC inferior frontal cortex, Ins insula, IPL intraparietal lobule, IPS intraparietal sulcus, LS lateral sulcus, ML mediolateral belt, MM mediomedial belt, PAF posterior auditory field, PDF posterior dorsal field, PMC premotor cortex, PPF posterior pseudosylvian field, PSF posterior suprasylvian field, RM rostromedial belt, RPB rostral parabelt, RTL rostrotemporal lateral belt, RTM rostrotemporal medial belt, SRAF suprarhinal auditory field, STGr superior temporal gyrus rostral to the parabelt, STS superior temporal sulcus, T transitional belt area, Te temporal, Tpt temporal lobe association cortex, V ventral field, VAF ventral auditory field, VCB ventrocaudal belt, VLPFC ventrolateral prefrontal cortex, VM ventromedial field, V P ventroposterior field, VRB ventrorostral belt.",
+   "vi": "Viết tắt: A2 vỏ não thính giác thứ phát, AAF vùng thính giác trước, ADF vùng lưng trước, Ald vùng lưng của vùng thính giác nguyên phát, AL vùng đai trước – bên, AV vùng trước – bụng, CL vùng đai đuôi – bên của AC, BA41 vùng Brodmann 41, CM vùng đuôi – trong, CPB vùng cận đai đuôi, CS rãnh trung tâm, D vùng lưng, DC vùng lưng – đuôi, DCB vùng đai lưng – đuôi, DLPFC vỏ não trước trán lưng – bên, D P vùng lưng – sau, DRB vùng đai lưng – mỏ, E P vùng thính giác sau ngoại sylvius, IFC vỏ não trán dưới, Ins thùy đảo, IPL tiểu thùy gian đỉnh, IPS rãnh gian đỉnh, LS rãnh bên, ML vùng đai giữa – bên, MM vùng đai giữa – trong, PAF vùng thính giác sau, PDF vùng lưng sau, PMC vỏ não tiền vận động, PPF vùng giả sylvius sau, PSF vùng trên sylvius sau, RM vùng đai mỏ – trong, RPB vùng cận đai mỏ, RTL vùng đai mỏ – thái dương bên, RTM vùng đai mỏ – thái dương trong, SRAF vùng thính giác trên khứu, STGr hồi thái dương trên phía mỏ so với vùng cận đai, STS rãnh thái dương trên, T vùng đai chuyển tiếp, Te thái dương, Tpt vỏ não liên hợp thùy thái dương, V vùng bụng, VAF vùng thính giác bụng, VCB vùng đai bụng – đuôi, VLPFC vỏ não trước trán bụng – bên, VM vùng bụng – trong, V P vùng bụng – sau, VRB vùng đai bụng – mỏ."
+  },
+  {
+   "id": "s25",
+   "en": "(Adapted from Bizley et al. [98], Hackett [109] and Rauschecker et al. [110])",
+   "vi": "(Phỏng theo Bizley và cs. [98], Hackett [109] và Rauschecker và cs. [110])"
+  },
+  {
+   "id": "s26",
+   "en": "Conclusions",
+   "vi": "Kết luận"
+  },
+  {
+   "id": "s27",
+   "en": "The central auditory pathway is more than a highway for sound passing from the ear to the brain.",
+   "vi": "Đường thính giác trung ương không chỉ là một xa lộ cho âm thanh đi từ tai lên não."
+  },
+  {
+   "id": "s28",
+   "en": "Rather, it consists of multiple processing steps through which sound energy is refined and interpreted.",
+   "vi": "Đúng hơn, nó gồm nhiều bước xử lý qua đó năng lượng âm được tinh chỉnh và diễn giải."
+  },
+  {
+   "id": "s29",
+   "en": "As our understanding of brain functions and systems neuroscience increases, so does the likelihood of novel and targeted diagnostic and therapeutic interventions for audition.",
+   "vi": "Khi hiểu biết về chức năng não và khoa học thần kinh hệ thống tăng lên, khả năng có các can thiệp chẩn đoán và điều trị mới, nhắm đích cho thính giác cũng tăng theo. # ---- nhãn trong hình ----"
+  },
+  {
+   "id": "s30",
+   "en": "References",
+   "vi": "Tài liệu tham khảo"
+  },
+  {
+   "id": "s31",
+   "en": "Lee CC, Kishan AU, Winer JA. Wiring of divergent networks in the central auditory system. Front Neuroanat. 2011;5:46. https:// doi.org/10.3389/fnana.2011.00046.",
+   "vi": "Lee CC, Kishan AU, Winer JA. Wiring of divergent networks in the central auditory system. Front Neuroanat. 2011;5:46. https:// doi.org/10.3389/fnana.2011.00046.",
+   "no_translate": true
+  },
+  {
+   "id": "s32",
+   "en": "Rasmussen AT. Studies of the viiith cranial nerve of man. Laryngoscope. 1940;50(1):67–83. https://doi. org/10.1288/00005537-194001000-00008.",
+   "vi": "Rasmussen AT. Studies of the viiith cranial nerve of man. Laryngoscope. 1940;50(1):67–83. https://doi. org/10.1288/00005537-194001000-00008.",
+   "no_translate": true
+  },
+  {
+   "id": "s33",
+   "en": "Rhode WS, Greenberg S. Physiology of the cochlear nuclei. In: Popper AN, Fay RR, editors. The mammalian auditory pathway: neurophysiology. Springer-Verilog; 1992. p. 94–152.",
+   "vi": "Rhode WS, Greenberg S. Physiology of the cochlear nuclei. In: Popper AN, Fay RR, editors. The mammalian auditory pathway: neurophysiology. Springer-Verilog; 1992. p. 94–152.",
+   "no_translate": true
+  },
+  {
+   "id": "s34",
+   "en": "LdN R. The primary acoustic nuclei. Raven Press; 1981.",
+   "vi": "LdN R. The primary acoustic nuclei. Raven Press; 1981.",
+   "no_translate": true
+  },
+  {
+   "id": "s35",
+   "en": "Osen KK. Cytoarchitecture of the cochlear nuclei in the cat. J Comp Neurol. 1969;136(4):453–84. https://doi.org/10.1002/ cne.901360407.",
+   "vi": "Osen KK. Cytoarchitecture of the cochlear nuclei in the cat. J Comp Neurol. 1969;136(4):453–84. https://doi.org/10.1002/ cne.901360407.",
+   "no_translate": true
+  },
+  {
+   "id": "s36",
+   "en": "Rhode WS, Oertel D, Smith PH. Physiological response properties of cells labeled intracellularly with horseradish peroxidase in cat ventral cochlear nucleus. J Comp Neurol. 1983;213(4):448–63. https://doi.org/10.1002/cne.902130408.",
+   "vi": "Rhode WS, Oertel D, Smith PH. Physiological response properties of cells labeled intracellularly with horseradish peroxidase in cat ventral cochlear nucleus. J Comp Neurol. 1983;213(4):448–63. https://doi.org/10.1002/cne.902130408.",
+   "no_translate": true
+  },
+  {
+   "id": "s37",
+   "en": "Casseday JH, Neff WD. Auditory localization: role of auditory pathways in brain stem of the cat. J Neurophysiol. 1975;38(4):842–58. https://doi.org/10.1152/jn.1975.38.4.842.",
+   "vi": "Casseday JH, Neff WD. Auditory localization: role of auditory pathways in brain stem of the cat. J Neurophysiol. 1975;38(4):842–58. https://doi.org/10.1152/jn.1975.38.4.842.",
+   "no_translate": true
+  },
+  {
+   "id": "s38",
+   "en": "Masterton RB, Granger EM, Glendenning KK. Role of acoustic striae in hearing: mechanism for enhancement of sound detection in cats. Hear Res. 1994;73(2):209–22. https://doi. org/10.1016/0378-5955(94)90237-2.",
+   "vi": "Masterton RB, Granger EM, Glendenning KK. Role of acoustic striae in hearing: mechanism for enhancement of sound detection in cats. Hear Res. 1994;73(2):209–22. https://doi. org/10.1016/0378-5955(94)90237-2.",
+   "no_translate": true
+  },
+  {
+   "id": "s39",
+   "en": "Ryugo DK, Pongstaporn T, Huchton DM, Niparko JK. Ultrastructural analysis of primary endings in deaf white cats: morphologic alterations in endbulbs of Held. J Comp Neurol. 1997;385(2):230–44. https://doi.org/10.1002/ (sici)1096-9861(19970825)385:2<230::aid-cne4>3.0.co;2-2.",
+   "vi": "Ryugo DK, Pongstaporn T, Huchton DM, Niparko JK. Ultrastructural analysis of primary endings in deaf white cats: morphologic alterations in endbulbs of Held. J Comp Neurol. 1997;385(2):230–44. https://doi.org/10.1002/ (sici)1096-9861(19970825)385:2<230::aid-cne4>3.0.co;2-2.",
+   "no_translate": true
+  },
+  {
+   "id": "s40",
+   "en": "Ryugo DK, Kretzmer EA, Niparko JK. Restoration of auditory nerve synapses in cats by cochlear implants. Science. 2005;310(5753):1490–2. https://doi.org/10.1126/ science.1119419.",
+   "vi": "Ryugo DK, Kretzmer EA, Niparko JK. Restoration of auditory nerve synapses in cats by cochlear implants. Science. 2005;310(5753):1490–2. https://doi.org/10.1126/ science.1119419.",
+   "no_translate": true
+  },
+  {
+   "id": "s41",
+   "en": "Martel DT, Shore SE. Ventral cochlear nucleus bushy cells encode hyperacusis in Guinea pigs. Sci Rep. 2020;10(1):20594. https:// doi.org/10.1038/s41598-020-77754-z.",
+   "vi": "Martel DT, Shore SE. Ventral cochlear nucleus bushy cells encode hyperacusis in Guinea pigs. Sci Rep. 2020;10(1):20594. https:// doi.org/10.1038/s41598-020-77754-z.",
+   "no_translate": true
+  },
+  {
+   "id": "s42",
+   "en": "Ansorge J, Wu C, Shore SE, Krieger P. Audiotactile interactions in the mouse cochlear nucleus. Sci Rep. 2021;11(1):6887. https:// doi.org/10.1038/s41598-021-86236-9.",
+   "vi": "Ansorge J, Wu C, Shore SE, Krieger P. Audiotactile interactions in the mouse cochlear nucleus. Sci Rep. 2021;11(1):6887. https:// doi.org/10.1038/s41598-021-86236-9.",
+   "no_translate": true
+  },
+  {
+   "id": "s43",
+   "en": "Kanold PO, Young ED. Proprioceptive information from the pinna provides somatosensory input to the cat dorsal cochlear nucleus. J Neurosci. 2001;21(19):7848–58. https://doi.org/10.1523/ jneurosci.21-19-07848.2001.",
+   "vi": "Kanold PO, Young ED. Proprioceptive information from the pinna provides somatosensory input to the cat dorsal cochlear nucleus. J Neurosci. 2001;21(19):7848–58. https://doi.org/10.1523/ jneurosci.21-19-07848.2001.",
+   "no_translate": true
+  },
+  {
+   "id": "s44",
+   "en": "Adams JC, Warr WB. Origins of axons in the cat's acoustic striae determined by injection of horseradish peroxidase into severed tracts. J Comp Neurol. 1976;170(1):107–21. https://doi. org/10.1002/cne.901700108.",
+   "vi": "Adams JC, Warr WB. Origins of axons in the cat's acoustic striae determined by injection of horseradish peroxidase into severed tracts. J Comp Neurol. 1976;170(1):107–21. https://doi. org/10.1002/cne.901700108.",
+   "no_translate": true
+  },
+  {
+   "id": "s45",
+   "en": "Manis PB. Responses to parallel fiber stimulation in the Guinea pig dorsal cochlear nucleus in vitro. J Neurophysiol. 1989;61(1):149–61. https://doi.org/10.1152/jn.1989.61.1.149.",
+   "vi": "Manis PB. Responses to parallel fiber stimulation in the Guinea pig dorsal cochlear nucleus in vitro. J Neurophysiol. 1989;61(1):149–61. https://doi.org/10.1152/jn.1989.61.1.149.",
+   "no_translate": true
+  },
+  {
+   "id": "s46",
+   "en": "Kane ES, Puglisi SG, Gordon BS. Neuronal types in the deep dorsal cochlear nucleus of the cat: I. Giant neurons. J Comp Neurol. 1981;198(3):483–513. https://doi.org/10.1002/cne.901980308.",
+   "vi": "Kane ES, Puglisi SG, Gordon BS. Neuronal types in the deep dorsal cochlear nucleus of the cat: I. Giant neurons. J Comp Neurol. 1981;198(3):483–513. https://doi.org/10.1002/cne.901980308.",
+   "no_translate": true
+  },
+  {
+   "id": "s47",
+   "en": "Young ED, Davis KA. Circuitry and function of the dorsal cochlear nucleus. In: Oertel D, Fay RR, Popper AN, editors. Integrative functions in the mammalian auditory pathway. Springer-Verlag; 2002. p. 160–206.",
+   "vi": "Young ED, Davis KA. Circuitry and function of the dorsal cochlear nucleus. In: Oertel D, Fay RR, Popper AN, editors. Integrative functions in the mammalian auditory pathway. Springer-Verlag; 2002. p. 160–206.",
+   "no_translate": true
+  },
+  {
+   "id": "s48",
+   "en": "Musicant AD, Chan JC, Hind JE. Direction-dependent spectral properties of cat external ear: new data and cross-species comparisons. J Acoust Soc Am. 1990;87(2):757–81. https://doi. org/10.1121/1.399545.",
+   "vi": "Musicant AD, Chan JC, Hind JE. Direction-dependent spectral properties of cat external ear: new data and cross-species comparisons. J Acoust Soc Am. 1990;87(2):757–81. https://doi. org/10.1121/1.399545.",
+   "no_translate": true
+  },
+  {
+   "id": "s49",
+   "en": "Rice JJ, May BJ, Spirou GA, Young ED. Pinna-based spectral cues for sound localization in cat. Hear Res. 1992;58(2):132–52. https://doi.org/10.1016/0378-5955(92)90123-5.",
+   "vi": "Rice JJ, May BJ, Spirou GA, Young ED. Pinna-based spectral cues for sound localization in cat. Hear Res. 1992;58(2):132–52. https://doi.org/10.1016/0378-5955(92)90123-5.",
+   "no_translate": true
+  },
+  {
+   "id": "s50",
+   "en": "Yu JJ, Young ED. Linear and nonlinear pathways of spectral information transmission in the cochlear nucleus. Proc Natl Acad Sci. 2000;97(22):11780–6. https://doi.org/10.1073/pnas.97.22.11780.",
+   "vi": "Yu JJ, Young ED. Linear and nonlinear pathways of spectral information transmission in the cochlear nucleus. Proc Natl Acad Sci. 2000;97(22):11780–6. https://doi.org/10.1073/pnas.97.22.11780.",
+   "no_translate": true
+  },
+  {
+   "id": "s51",
+   "en": "Kaltenbach JA. Summary of evidence pointing to a role of the dorsal cochlear nucleus in the etiology of tinnitus. Acta Otolaryngol Suppl. 2006;556:20–6. https://doi.org/10.1080/03655230600895309.",
+   "vi": "Kaltenbach JA. Summary of evidence pointing to a role of the dorsal cochlear nucleus in the etiology of tinnitus. Acta Otolaryngol Suppl. 2006;556:20–6. https://doi.org/10.1080/03655230600895309.",
+   "no_translate": true
+  },
+  {
+   "id": "s52",
+   "en": "Tagoe T, Deeping D, Hamann M. Saturation of long-term potentiation in the dorsal cochlear nucleus and its pharmacological reversal in an experimental model of tinnitus. Exp Neurol. 2017;292:1–10. https://doi.org/10.1016/j.expneurol.2017.02.011.",
+   "vi": "Tagoe T, Deeping D, Hamann M. Saturation of long-term potentiation in the dorsal cochlear nucleus and its pharmacological reversal in an experimental model of tinnitus. Exp Neurol. 2017;292:1–10. https://doi.org/10.1016/j.expneurol.2017.02.011.",
+   "no_translate": true
+  },
+  {
+   "id": "s53",
+   "en": "Brozoski TJ, Bauer CA, Caspary DM. Elevated fusiform cell activity in the dorsal cochlear nucleus of chinchillas with psychophysical evidence of tinnitus. J Neurosci. 2002;22(6):2383–90. https://doi.org/10.1523/jneurosci.22-06-02383.2002.",
+   "vi": "Brozoski TJ, Bauer CA, Caspary DM. Elevated fusiform cell activity in the dorsal cochlear nucleus of chinchillas with psychophysical evidence of tinnitus. J Neurosci. 2002;22(6):2383–90. https://doi.org/10.1523/jneurosci.22-06-02383.2002.",
+   "no_translate": true
+  },
+  {
+   "id": "s54",
+   "en": "Kaltenbach JA, Afman CE. Hyperactivity in the dorsal cochlear nucleus after intense sound exposure and its resemblance to tone-evoked activity: a physiological model for tinnitus. Hear Res. 2000;140(1–2):165–72. https://doi.org/10.1016/ s0378-5955(99)00197-5.",
+   "vi": "Kaltenbach JA, Afman CE. Hyperactivity in the dorsal cochlear nucleus after intense sound exposure and its resemblance to tone-evoked activity: a physiological model for tinnitus. Hear Res. 2000;140(1–2):165–72. https://doi.org/10.1016/ s0378-5955(99)00197-5.",
+   "no_translate": true
+  },
+  {
+   "id": "s55",
+   "en": "Shore S, Zhou J, Koehler S. Neural mechanisms underlying somatic tinnitus. Prog Brain Res. 2007;166:107–23. https://doi. org/10.1016/s0079-6123(07)66010-5.",
+   "vi": "Shore S, Zhou J, Koehler S. Neural mechanisms underlying somatic tinnitus. Prog Brain Res. 2007;166:107–23. https://doi. org/10.1016/s0079-6123(07)66010-5.",
+   "no_translate": true
+  },
+  {
+   "id": "s56",
+   "en": "Koehler SD, Shore SE. Stimulus timing-dependent plasticity in dorsal cochlear nucleus is altered in tinnitus. J Neurosci. 2013;33(50):19647–56. https://doi.org/10.1523/ jneurosci.2788-13.2013.",
+   "vi": "Koehler SD, Shore SE. Stimulus timing-dependent plasticity in dorsal cochlear nucleus is altered in tinnitus. J Neurosci. 2013;33(50):19647–56. https://doi.org/10.1523/ jneurosci.2788-13.2013.",
+   "no_translate": true
+  },
+  {
+   "id": "s57",
+   "en": "Cacace AT. Expanding the biological basis of tinnitus: crossmodal origins and the role of neuroplasticity. Hear Res. 2003;175(1–2):112–32. https://doi.org/10.1016/ s0378-5955(02)00717-7.",
+   "vi": "Cacace AT. Expanding the biological basis of tinnitus: crossmodal origins and the role of neuroplasticity. Hear Res. 2003;175(1–2):112–32. https://doi.org/10.1016/ s0378-5955(02)00717-7.",
+   "no_translate": true
+  },
+  {
+   "id": "s58",
+   "en": "Levine RA, Nam EC, Oron Y, Melcher JR. Evidence for a tinnitus subgroup responsive to somatosensory based treatment modalities. Prog Brain Res. 2007;166:195–207. https://doi.org/10.1016/ s0079-6123(07)66017-8.",
+   "vi": "Levine RA, Nam EC, Oron Y, Melcher JR. Evidence for a tinnitus subgroup responsive to somatosensory based treatment modalities. Prog Brain Res. 2007;166:195–207. https://doi.org/10.1016/ s0079-6123(07)66017-8.",
+   "no_translate": true
+  },
+  {
+   "id": "s59",
+   "en": "Herraiz C. Assessing the cause of tinnitus for therapeutic options. Expert Opin Med Diagn. 2008;2(10):1183–96. https://doi. org/10.1517/17530059.2.10.1183.",
+   "vi": "Herraiz C. Assessing the cause of tinnitus for therapeutic options. Expert Opin Med Diagn. 2008;2(10):1183–96. https://doi. org/10.1517/17530059.2.10.1183.",
+   "no_translate": true
+  },
+  {
+   "id": "s60",
+   "en": "Li Y, Ropp TJ, May BJ, Young ED. Dorsal cochlear nucleus of the rat: representation of complex sounds in ears damaged by acoustic trauma. J Assoc Res Otolaryngol. 2015;16(4):487–505. https:// doi.org/10.1007/s10162-015-0522-z.",
+   "vi": "Li Y, Ropp TJ, May BJ, Young ED. Dorsal cochlear nucleus of the rat: representation of complex sounds in ears damaged by acoustic trauma. J Assoc Res Otolaryngol. 2015;16(4):487–505. https:// doi.org/10.1007/s10162-015-0522-z.",
+   "no_translate": true
+  },
+  {
+   "id": "s61",
+   "en": "Sutherland DP, Masterton RB, Glendenning KK. Role of acoustic striae in hearing: reflexive responses to elevated sound-sources. Behav Brain Res. 1998;97(1–2):1–12. https://doi.org/10.1016/ s0166-4328(98)00008-4.",
+   "vi": "Sutherland DP, Masterton RB, Glendenning KK. Role of acoustic striae in hearing: reflexive responses to elevated sound-sources. Behav Brain Res. 1998;97(1–2):1–12. https://doi.org/10.1016/ s0166-4328(98)00008-4.",
+   "no_translate": true
+  },
+  {
+   "id": "s62",
+   "en": "May BJ. Role of the dorsal cochlear nucleus in the sound localization behavior of cats. Hear Res. 2000;148(1–2):74–87. https://doi. org/10.1016/s0378-5955(00)00142-8.",
+   "vi": "May BJ. Role of the dorsal cochlear nucleus in the sound localization behavior of cats. Hear Res. 2000;148(1–2):74–87. https://doi. org/10.1016/s0378-5955(00)00142-8.",
+   "no_translate": true
+  },
+  {
+   "id": "s63",
+   "en": "Winslow RL, Sachs MB. Effect of electrical stimulation of the crossed olivocochlear bundle on auditory nerve response to tones in noise. J Neurophysiol. 1987;57(4):1002–21. https://doi. org/10.1152/jn.1987.57.4.1002.",
+   "vi": "Winslow RL, Sachs MB. Effect of electrical stimulation of the crossed olivocochlear bundle on auditory nerve response to tones in noise. J Neurophysiol. 1987;57(4):1002–21. https://doi. org/10.1152/jn.1987.57.4.1002.",
+   "no_translate": true
+  },
+  {
+   "id": "s64",
+   "en": "Buño W. Auditory nerve fiber activity influenced by contralateral ear sound stimulation. Exp Neurol. 1978;59(1):62–74. https://doi. org/10.1016/0014-4886(78)90201-7.",
+   "vi": "Buño W. Auditory nerve fiber activity influenced by contralateral ear sound stimulation. Exp Neurol. 1978;59(1):62–74. https://doi. org/10.1016/0014-4886(78)90201-7.",
+   "no_translate": true
+  },
+  {
+   "id": "s65",
+   "en": "Liberman MC. Rapid assessment of sound-evoked olivocochlear feedback: suppression of compound action potentials by contralateral sound. Hear Res. 1989;38(1–2):47–56. https://doi. org/10.1016/0378-5955(89)90127-5.",
+   "vi": "Liberman MC. Rapid assessment of sound-evoked olivocochlear feedback: suppression of compound action potentials by contralateral sound. Hear Res. 1989;38(1–2):47–56. https://doi. org/10.1016/0378-5955(89)90127-5.",
+   "no_translate": true
+  },
+  {
+   "id": "s66",
+   "en": "de Venecia RK, Liberman MC, Guinan JJ Jr, Brown MC. Medial olivocochlear reflex interneurons are located in the posteroventral cochlear nucleus: a kainic acid lesion study in Guinea pigs. J Comp Neurol. 2005;487(4):345–60. https://doi.org/10.1002/ cne.20550.",
+   "vi": "de Venecia RK, Liberman MC, Guinan JJ Jr, Brown MC. Medial olivocochlear reflex interneurons are located in the posteroventral cochlear nucleus: a kainic acid lesion study in Guinea pigs. J Comp Neurol. 2005;487(4):345–60. https://doi.org/10.1002/ cne.20550.",
+   "no_translate": true
+  },
+  {
+   "id": "s67",
+   "en": "Brown MC, Liberman MC, Benson TE, Ryugo DK. Brainstem branches from olivocochlear axons in cats and rodents. J Comp Neurol. 1988;278(4):591–603. https://doi.org/10.1002/ cne.902780410.",
+   "vi": "Brown MC, Liberman MC, Benson TE, Ryugo DK. Brainstem branches from olivocochlear axons in cats and rodents. J Comp Neurol. 1988;278(4):591–603. https://doi.org/10.1002/ cne.902780410.",
+   "no_translate": true
+  },
+  {
+   "id": "s68",
+   "en": "Malmierca MS, Ryugo DK. Descending connections of the auditory cortex to the midbrain and the brainstem. In: CE WJaS, editor. The auditory cortex. Springer; 2011. p. 189–208.",
+   "vi": "Malmierca MS, Ryugo DK. Descending connections of the auditory cortex to the midbrain and the brainstem. In: CE WJaS, editor. The auditory cortex. Springer; 2011. p. 189–208.",
+   "no_translate": true
+  },
+  {
+   "id": "s69",
+   "en": "Robles L, DP. The senses: a comprehensive reference. In: Basbaum II KA, Shepherd GM, Westheimer G, Albright TD, Masland RH, Dallos P, Oertel D, Firestein S, Beauchamp GK, Bushnell MC, Kaas JH, Gardner E, editors. Efferent system. Academic Press; 2008. p. 413–45.",
+   "vi": "Robles L, DP. The senses: a comprehensive reference. In: Basbaum II KA, Shepherd GM, Westheimer G, Albright TD, Masland RH, Dallos P, Oertel D, Firestein S, Beauchamp GK, Bushnell MC, Kaas JH, Gardner E, editors. Efferent system. Academic Press; 2008. p. 413–45.",
+   "no_translate": true
+  },
+  {
+   "id": "s70",
+   "en": "Saldaña E, Feliciano M, Mugnaini E. Distribution of descending projections from primary auditory neocortex to inferior colliculus mimics the topography of intracollicular projections. J Comp Neurol. 1996;371(1):15–40. https://doi.org/10.1002/ (sici)1096-9861(19960715)371:1<15::Aid-cne2>3.0.Co;2-o.",
+   "vi": "Saldaña E, Feliciano M, Mugnaini E. Distribution of descending projections from primary auditory neocortex to inferior colliculus mimics the topography of intracollicular projections. J Comp Neurol. 1996;371(1):15–40. https://doi.org/10.1002/ (sici)1096-9861(19960715)371:1<15::Aid-cne2>3.0.Co;2-o.",
+   "no_translate": true
+  },
+  {
+   "id": "s71",
+   "en": "BR Schofield. Central descending auditory pathways. In: Ryugo DK RR Fay, Popper AN, ed. Auditory and vestibular efferents. Springer; 2010:261–290.",
+   "vi": "BR Schofield. Central descending auditory pathways. In: Ryugo DK RR Fay, Popper AN, ed. Auditory and vestibular efferents. Springer; 2010:261–290.",
+   "no_translate": true
+  },
+  {
+   "id": "s72",
+   "en": "Bajo VM, Moore DR. Descending projections from the auditory cortex to the inferior colliculus in the gerbil, Meriones unguiculatus. J Comp Neurol. 2005;486(2):101–16. https://doi.org/10.1002/ cne.20542.",
+   "vi": "Bajo VM, Moore DR. Descending projections from the auditory cortex to the inferior colliculus in the gerbil, Meriones unguiculatus. J Comp Neurol. 2005;486(2):101–16. https://doi.org/10.1002/ cne.20542.",
+   "no_translate": true
+  },
+  {
+   "id": "s73",
+   "en": "Dragicevic CD, Aedo C, León A, et al. The olivocochlear reflex strength and cochlear sensitivity are independently modulated by auditory cortex microstimulation. J Assoc Res Otolaryngol. 2015;16(2):223–40. https://doi.org/10.1007/s10162-015-0509-9.",
+   "vi": "Dragicevic CD, Aedo C, León A, et al. The olivocochlear reflex strength and cochlear sensitivity are independently modulated by auditory cortex microstimulation. J Assoc Res Otolaryngol. 2015;16(2):223–40. https://doi.org/10.1007/s10162-015-0509-9.",
+   "no_translate": true
+  },
+  {
+   "id": "s74",
+   "en": "Micheyl C, Collet L. Involvement of the olivocochlear bundle in the detection of tones in noise. J Acoust Soc Am. 1996;99(3):1604–10. https://doi.org/10.1121/1.414734.",
+   "vi": "Micheyl C, Collet L. Involvement of the olivocochlear bundle in the detection of tones in noise. J Acoust Soc Am. 1996;99(3):1604–10. https://doi.org/10.1121/1.414734.",
+   "no_translate": true
+  },
+  {
+   "id": "s75",
+   "en": "Rajan R. Effect of electrical stimulation of the crossed olivocochlear bundle on temporary threshold shifts in auditory sensitivity. II. Dependence on the level of temporary threshold shifts. J Neurophysiol. 1988;60(2):569–79. https://doi.org/10.1152/ jn.1988.60.2.569.",
+   "vi": "Rajan R. Effect of electrical stimulation of the crossed olivocochlear bundle on temporary threshold shifts in auditory sensitivity. II. Dependence on the level of temporary threshold shifts. J Neurophysiol. 1988;60(2):569–79. https://doi.org/10.1152/ jn.1988.60.2.569.",
+   "no_translate": true
+  },
+  {
+   "id": "s76",
+   "en": "Cant NB, Casseday JH. Projections from the anteroventral cochlear nucleus to the lateral and medial superior olivary nuclei. J Comp Neurol. 1986;247(4):457–76. https://doi.org/10.1002/ cne.902470406.",
+   "vi": "Cant NB, Casseday JH. Projections from the anteroventral cochlear nucleus to the lateral and medial superior olivary nuclei. J Comp Neurol. 1986;247(4):457–76. https://doi.org/10.1002/ cne.902470406.",
+   "no_translate": true
+  },
+  {
+   "id": "s77",
+   "en": "Smith PH, Joris PX, Yin TC. Projections of physiologically characterized spherical bushy cell axons from the cochlear nucleus of the cat: evidence for delay lines to the medial superior olive. J Comp Neurol. 1993;331(2):245–60. https://doi.org/10.1002/ cne.903310208.",
+   "vi": "Smith PH, Joris PX, Yin TC. Projections of physiologically characterized spherical bushy cell axons from the cochlear nucleus of the cat: evidence for delay lines to the medial superior olive. J Comp Neurol. 1993;331(2):245–60. https://doi.org/10.1002/ cne.903310208.",
+   "no_translate": true
+  },
+  {
+   "id": "s78",
+   "en": "Bondy BJ, Haimes DB, Golding NL. Physiological diversity influences detection of stimulus envelope and fine structure in neurons of the medial superior olive. J Neurosci. 2021;41(29):6234–45. https://doi.org/10.1523/jneurosci.2354-20.2021.",
+   "vi": "Bondy BJ, Haimes DB, Golding NL. Physiological diversity influences detection of stimulus envelope and fine structure in neurons of the medial superior olive. J Neurosci. 2021;41(29):6234–45. https://doi.org/10.1523/jneurosci.2354-20.2021.",
+   "no_translate": true
+  },
+  {
+   "id": "s79",
+   "en": "Blamey PJ, Maat B, Ba kent D, et al. A retrospective multicenter study comparing speech perception outcomes for bilateral implantation and bimodal rehabilitation. Ear Hear. 2015;36(4):408–16. https://doi.org/10.1097/aud.0000000000000150. ş",
+   "vi": "Blamey PJ, Maat B, Ba kent D, et al. A retrospective multicenter study comparing speech perception outcomes for bilateral implantation and bimodal rehabilitation. Ear Hear. 2015;36(4):408–16. https://doi.org/10.1097/aud.0000000000000150. ş",
+   "no_translate": true
+  },
+  {
+   "id": "s80",
+   "en": "Cant NB. The cochlear nucleus: neuronal types and their synaptic organization. In: Webster DB, Fay RR, editors. The mammalian auditory pathway: neuroanatomy. Springer-Verlag; 1992. p. 66–116.",
+   "vi": "Cant NB. The cochlear nucleus: neuronal types and their synaptic organization. In: Webster DB, Fay RR, editors. The mammalian auditory pathway: neuroanatomy. Springer-Verlag; 1992. p. 66–116.",
+   "no_translate": true
+  },
+  {
+   "id": "s81",
+   "en": "Mills AW. On the minimum audible angle. J Acoust Soc Am. 1958;30(4):237–46. https://doi.org/10.1121/1.1909553.",
+   "vi": "Mills AW. On the minimum audible angle. J Acoust Soc Am. 1958;30(4):237–46. https://doi.org/10.1121/1.1909553.",
+   "no_translate": true
+  },
+  {
+   "id": "s82",
+   "en": "Glendenning KK, Masterton RB. Acoustic chiasm: efferent projections of the lateral superior olive. J Neurosci. 1983;3(8):1521–37. https://doi.org/10.1523/jneurosci.03-08-01521.1983.",
+   "vi": "Glendenning KK, Masterton RB. Acoustic chiasm: efferent projections of the lateral superior olive. J Neurosci. 1983;3(8):1521–37. https://doi.org/10.1523/jneurosci.03-08-01521.1983.",
+   "no_translate": true
+  },
+  {
+   "id": "s83",
+   "en": "Loftus WC, Bishop DC, Saint Marie RL, Oliver DL. Organization of binaural excitatory and inhibitory inputs to the inferior colliculus from the superior olive. J Comp Neurol. 2004;472(3):330–44. https://doi.org/10.1002/cne.20070.",
+   "vi": "Loftus WC, Bishop DC, Saint Marie RL, Oliver DL. Organization of binaural excitatory and inhibitory inputs to the inferior colliculus from the superior olive. J Comp Neurol. 2004;472(3):330–44. https://doi.org/10.1002/cne.20070.",
+   "no_translate": true
+  },
+  {
+   "id": "s84",
+   "en": "Jenkins WM, Masterton RB. Sound localization: effects of unilateral lesions in central auditory system. J Neurophysiol. 1982;47(6):987–1016. https://doi.org/10.1152/jn.1982.47.6.987.",
+   "vi": "Jenkins WM, Masterton RB. Sound localization: effects of unilateral lesions in central auditory system. J Neurophysiol. 1982;47(6):987–1016. https://doi.org/10.1152/jn.1982.47.6.987.",
+   "no_translate": true
+  },
+  {
+   "id": "s85",
+   "en": "Winer JA, Saint Marie RL, Larue DT, Oliver DL. GABAergic feedforward projections from the inferior colliculus to the medial geniculate body. Proc Natl Acad Sci USA. 1996;93(15):8005–10. https://doi.org/10.1073/pnas.93.15.8005.",
+   "vi": "Winer JA, Saint Marie RL, Larue DT, Oliver DL. GABAergic feedforward projections from the inferior colliculus to the medial geniculate body. Proc Natl Acad Sci USA. 1996;93(15):8005–10. https://doi.org/10.1073/pnas.93.15.8005.",
+   "no_translate": true
+  },
+  {
+   "id": "s86",
+   "en": "Caspary DM, Milbrandt JC, Helfert RH. Central auditory aging: GABA changes in the inferior colliculus. Exp Gerontol. 1995;30(3–4):349–60. https://doi. org/10.1016/0531-5565(94)00052-5.",
+   "vi": "Caspary DM, Milbrandt JC, Helfert RH. Central auditory aging: GABA changes in the inferior colliculus. Exp Gerontol. 1995;30(3–4):349–60. https://doi. org/10.1016/0531-5565(94)00052-5.",
+   "no_translate": true
+  },
+  {
+   "id": "s87",
+   "en": "Caspary DM, Ling L, Turner JG, Hughes LF. Inhibitory neurotransmission, plasticity and aging in the mammalian central auditory system. J Exp Biol. 2008;211(Pt 11):1781–91. https://doi. org/10.1242/jeb.013581.",
+   "vi": "Caspary DM, Ling L, Turner JG, Hughes LF. Inhibitory neurotransmission, plasticity and aging in the mammalian central auditory system. J Exp Biol. 2008;211(Pt 11):1781–91. https://doi. org/10.1242/jeb.013581.",
+   "no_translate": true
+  },
+  {
+   "id": "s88",
+   "en": "Bauer CA, Brozoski TJ, Holder TM, Caspary DM. Effects of chronic salicylate on GABAergic activity in rat inferior colliculus. Hear Res. 2000;147(1–2):175–82. https://doi.org/10.1016/ s0378-5955(00)00130-1.",
+   "vi": "Bauer CA, Brozoski TJ, Holder TM, Caspary DM. Effects of chronic salicylate on GABAergic activity in rat inferior colliculus. Hear Res. 2000;147(1–2):175–82. https://doi.org/10.1016/ s0378-5955(00)00130-1.",
+   "no_translate": true
+  },
+  {
+   "id": "s89",
+   "en": "Mossop JE, Wilson MJ, Caspary DM, Moore DR. Downregulation of inhibition following unilateral deafening. Hear Res. 2000;147(1–2):183–7. https://doi.org/10.1016/ s0378-5955(00)00054-x.",
+   "vi": "Mossop JE, Wilson MJ, Caspary DM, Moore DR. Downregulation of inhibition following unilateral deafening. Hear Res. 2000;147(1–2):183–7. https://doi.org/10.1016/ s0378-5955(00)00054-x.",
+   "no_translate": true
+  },
+  {
+   "id": "s90",
+   "en": "Meikle MB, Vernon J, Johnson RM. The perceived severity of tinnitus. Some observations concerning a large population of tinnitus clinic patients. Otolaryngol Head Neck Surg. 1984;92(6):689–96. https://doi.org/10.1177/019459988409200617.",
+   "vi": "Meikle MB, Vernon J, Johnson RM. The perceived severity of tinnitus. Some observations concerning a large population of tinnitus clinic patients. Otolaryngol Head Neck Surg. 1984;92(6):689–96. https://doi.org/10.1177/019459988409200617.",
+   "no_translate": true
+  },
+  {
+   "id": "s91",
+   "en": "Faingold CL. Role of GABA abnormalities in the inferior colliculus pathophysiology - audiogenic seizures. Hear Res. 2002;168(1–2):223–37. https://doi.org/10.1016/ s0378-5955(02)00373-8.",
+   "vi": "Faingold CL. Role of GABA abnormalities in the inferior colliculus pathophysiology - audiogenic seizures. Hear Res. 2002;168(1–2):223–37. https://doi.org/10.1016/ s0378-5955(02)00373-8.",
+   "no_translate": true
+  },
+  {
+   "id": "s92",
+   "en": "Rioch D. Studies on the diencephalon of carnivora part I. The nuclear configuration of the thalamus, epithalamus, and hypothalamus of the dog and cat. J Comp Neurol. 2004;49. https://doi. org/10.1002/cne.900490102.",
+   "vi": "Rioch D. Studies on the diencephalon of carnivora part I. The nuclear configuration of the thalamus, epithalamus, and hypothalamus of the dog and cat. J Comp Neurol. 2004;49. https://doi. org/10.1002/cne.900490102.",
+   "no_translate": true
+  },
+  {
+   "id": "s93",
+   "en": "Morest DK. The neuronal architecture of the medial geniculate body of the cat. J Anat. 1964;98(Pt 4):611–30.",
+   "vi": "Morest DK. The neuronal architecture of the medial geniculate body of the cat. J Anat. 1964;98(Pt 4):611–30.",
+   "no_translate": true
+  },
+  {
+   "id": "s94",
+   "en": "Andersen RA, Roth GL, Aitkin LM, Merzenich MM. The efferent projections of the central nucleus and the pericentral nucleus of the inferior colliculus in the cat. J Comp Neurol. 1980;194(3):649–62. https://doi.org/10.1002/cne.901940311.",
+   "vi": "Andersen RA, Roth GL, Aitkin LM, Merzenich MM. The efferent projections of the central nucleus and the pericentral nucleus of the inferior colliculus in the cat. J Comp Neurol. 1980;194(3):649–62. https://doi.org/10.1002/cne.901940311.",
+   "no_translate": true
+  },
+  {
+   "id": "s95",
+   "en": "Suga N, Zhang Y, Yan J. Sharpening of frequency tuning by inhibition in the thalamic auditory nucleus of the mustached bat. J Neurophysiol. 1997;77(4):2098–114. https://doi.org/10.1152/ jn.1997.77.4.2098.",
+   "vi": "Suga N, Zhang Y, Yan J. Sharpening of frequency tuning by inhibition in the thalamic auditory nucleus of the mustached bat. J Neurophysiol. 1997;77(4):2098–114. https://doi.org/10.1152/ jn.1997.77.4.2098.",
+   "no_translate": true
+  },
+  {
+   "id": "s96",
+   "en": "Tallal P. Auditory temporal perception, phonics, and reading disabilities in children. Brain Lang. 1980;9(2):182–98. https://doi. org/10.1016/0093-934x(80)90139-x.",
+   "vi": "Tallal P. Auditory temporal perception, phonics, and reading disabilities in children. Brain Lang. 1980;9(2):182–98. https://doi. org/10.1016/0093-934x(80)90139-x.",
+   "no_translate": true
+  },
+  {
+   "id": "s97",
+   "en": "Galaburda AM, Menard MT, Rosen GD. Evidence for aberrant auditory anatomy in developmental dyslexia. Proc Natl Acad Sci USA. 1994;91(17):8010–3. https://doi.org/10.1073/ pnas.91.17.8010.",
+   "vi": "Galaburda AM, Menard MT, Rosen GD. Evidence for aberrant auditory anatomy in developmental dyslexia. Proc Natl Acad Sci USA. 1994;91(17):8010–3. https://doi.org/10.1073/ pnas.91.17.8010.",
+   "no_translate": true
+  },
+  {
+   "id": "s98",
+   "en": "Mihai PG, Tschentscher N, von Kriegstein K. Modulation of the primary auditory thalamus when recognizing speech with background noise. J Neurosci. 2021;41(33):7136–47. https://doi. org/10.1523/jneurosci.2902-20.2021.",
+   "vi": "Mihai PG, Tschentscher N, von Kriegstein K. Modulation of the primary auditory thalamus when recognizing speech with background noise. J Neurosci. 2021;41(33):7136–47. https://doi. org/10.1523/jneurosci.2902-20.2021.",
+   "no_translate": true
+  },
+  {
+   "id": "s99",
+   "en": "Wada JA, Clarke R, Hamm A. Cerebral hemispheric asymmetry in humans. Cortical speech zones in 100 adults and 100 infant brains. Arch Neurol. 1975;32(4):239–46. https://doi.org/10.1001/ archneur.1975.00490460055007.",
+   "vi": "Wada JA, Clarke R, Hamm A. Cerebral hemispheric asymmetry in humans. Cortical speech zones in 100 adults and 100 infant brains. Arch Neurol. 1975;32(4):239–46. https://doi.org/10.1001/ archneur.1975.00490460055007.",
+   "no_translate": true
+  },
+  {
+   "id": "s100",
+   "en": "Kraus N, McGee TJ, Carrell TD, Zecker SG, Nicol TG, Koch DB. Auditory neurophysiologic responses and discrimination deficits in children with learning problems. Science. 1996;273(5277):971–3. https://doi.org/10.1126/ science.273.5277.971.",
+   "vi": "Kraus N, McGee TJ, Carrell TD, Zecker SG, Nicol TG, Koch DB. Auditory neurophysiologic responses and discrimination deficits in children with learning problems. Science. 1996;273(5277):971–3. https://doi.org/10.1126/ science.273.5277.971.",
+   "no_translate": true
+  },
+  {
+   "id": "s101",
+   "en": "Kraus N, McGee T, Littman T, Nicol T, King C. Nonprimary auditory thalamic representation of acoustic change. J Neurophysiol. 1994;72(3):1270–7. https://doi.org/10.1152/ jn.1994.72.3.1270.",
+   "vi": "Kraus N, McGee T, Littman T, Nicol T, King C. Nonprimary auditory thalamic representation of acoustic change. J Neurophysiol. 1994;72(3):1270–7. https://doi.org/10.1152/ jn.1994.72.3.1270.",
+   "no_translate": true
+  },
+  {
+   "id": "s102",
+   "en": "Winer JA, Diamond IT, Raczkowski D. Subdivisions of the auditory cortex of the cat: the retrograde transport of horseradish peroxidase to the medial geniculate body and posterior thalamic nuclei. J Comp Neurol. 1977;176(3):387–417. https://doi. org/10.1002/cne.901760307.",
+   "vi": "Winer JA, Diamond IT, Raczkowski D. Subdivisions of the auditory cortex of the cat: the retrograde transport of horseradish peroxidase to the medial geniculate body and posterior thalamic nuclei. J Comp Neurol. 1977;176(3):387–417. https://doi. org/10.1002/cne.901760307.",
+   "no_translate": true
+  },
+  {
+   "id": "s103",
+   "en": "Taylor JA, Hasegawa M, Benoit CM, et al. Single cell plasticity and population coding stability in auditory thalamus upon associative learning. Nat Commun. 2021;12(1):2438. https://doi. org/10.1038/s41467-021-22421-8.",
+   "vi": "Taylor JA, Hasegawa M, Benoit CM, et al. Single cell plasticity and population coding stability in auditory thalamus upon associative learning. Nat Commun. 2021;12(1):2438. https://doi. org/10.1038/s41467-021-22421-8.",
+   "no_translate": true
+  },
+  {
+   "id": "s104",
+   "en": "Villa AE, Rouiller EM, Simm GM, Zurita P, de Ribaupierre Y, de Ribaupierre F. Corticofugal modulation of the information processing in the auditory thalamus of the cat. Exp Brain Res. 1991;86(3):506–17. https://doi.org/10.1007/bf00230524.",
+   "vi": "Villa AE, Rouiller EM, Simm GM, Zurita P, de Ribaupierre Y, de Ribaupierre F. Corticofugal modulation of the information processing in the auditory thalamus of the cat. Exp Brain Res. 1991;86(3):506–17. https://doi.org/10.1007/bf00230524.",
+   "no_translate": true
+  },
+  {
+   "id": "s105",
+   "en": "Zhang Y, Suga N. Modulation of responses and frequency tuning of thalamic and collicular neurons by cortical activation in mustached bats. J Neurophysiol. 2000;84(1):325–33. https://doi. org/10.1152/jn.2000.84.1.325.",
+   "vi": "Zhang Y, Suga N. Modulation of responses and frequency tuning of thalamic and collicular neurons by cortical activation in mustached bats. J Neurophysiol. 2000;84(1):325–33. https://doi. org/10.1152/jn.2000.84.1.325.",
+   "no_translate": true
+  },
+  {
+   "id": "s106",
+   "en": "Luethke LE, Krubitzer LA, Kaas JH. Cortical connections of electrophysiologically and architectonically defined subdivisions of auditory cortex in squirrels. J Comp Neurol. 1988;268(2):181–203. https://doi.org/10.1002/cne.902680205.",
+   "vi": "Luethke LE, Krubitzer LA, Kaas JH. Cortical connections of electrophysiologically and architectonically defined subdivisions of auditory cortex in squirrels. J Comp Neurol. 1988;268(2):181–203. https://doi.org/10.1002/cne.902680205.",
+   "no_translate": true
+  },
+  {
+   "id": "s107",
+   "en": "Kaas JH, Hackett TA, Tramo MJ. Auditory processing in primate cerebral cortex. Curr Opin Neurobiol. 1999;9(2):164–70. https:// doi.org/10.1016/s0959-4388(99)80022-1.",
+   "vi": "Kaas JH, Hackett TA, Tramo MJ. Auditory processing in primate cerebral cortex. Curr Opin Neurobiol. 1999;9(2):164–70. https:// doi.org/10.1016/s0959-4388(99)80022-1.",
+   "no_translate": true
+  },
+  {
+   "id": "s108",
+   "en": "Hackett TA, Preuss TM, Kaas JH. Architectonic identification of the core region in auditory cortex of macaques, chimpanzees, and humans. J Comp Neurol. 2001;441(3):197–222. https://doi. org/10.1002/cne.1407.",
+   "vi": "Hackett TA, Preuss TM, Kaas JH. Architectonic identification of the core region in auditory cortex of macaques, chimpanzees, and humans. J Comp Neurol. 2001;441(3):197–222. https://doi. org/10.1002/cne.1407.",
+   "no_translate": true
+  },
+  {
+   "id": "s109",
+   "en": "Hackett TA, Stepniewska I, Kaas JH. Subdivisions of auditory cortex and ipsilateral cortical connections of the parabelt auditory cortex in macaque monkeys. J Comp Neurol. https://doi.org/10.1002/ (sici)1096-9861(19980518)394:4<475::aid-cne6>3.0.co;2-z. 1998;394(4):475–95.",
+   "vi": "Hackett TA, Stepniewska I, Kaas JH. Subdivisions of auditory cortex and ipsilateral cortical connections of the parabelt auditory cortex in macaque monkeys. J Comp Neurol. https://doi.org/10.1002/ (sici)1096-9861(19980518)394:4<475::aid-cne6>3.0.co;2-z. 1998;394(4):475–95.",
+   "no_translate": true
+  },
+  {
+   "id": "s110",
+   "en": "Hackett TA, Stepniewska I, Kaas JH. Prefrontal connections of the parabelt auditory cortex in macaque monkeys. Brain Res. 1999;817(1–2):45–58. https://doi.org/10.1016/ s0006-8993(98)01182-2.",
+   "vi": "Hackett TA, Stepniewska I, Kaas JH. Prefrontal connections of the parabelt auditory cortex in macaque monkeys. Brain Res. 1999;817(1–2):45–58. https://doi.org/10.1016/ s0006-8993(98)01182-2.",
+   "no_translate": true
+  },
+  {
+   "id": "s111",
+   "en": "Feinberg I. Efference copy and corollary discharge: implications for thinking and its disorders. Schizophr Bull. 1978;4(4):636–40. https://doi.org/10.1093/schbul/4.4.636.",
+   "vi": "Feinberg I. Efference copy and corollary discharge: implications for thinking and its disorders. Schizophr Bull. 1978;4(4):636–40. https://doi.org/10.1093/schbul/4.4.636.",
+   "no_translate": true
+  },
+  {
+   "id": "s112",
+   "en": "Sperry RW. Neural basis of the spontaneous optokinetic response produced by visual inversion. J Comp Physiol Psychol. 1950;43(6):482–9. https://doi.org/10.1037/h0055479.",
+   "vi": "Sperry RW. Neural basis of the spontaneous optokinetic response produced by visual inversion. J Comp Physiol Psychol. 1950;43(6):482–9. https://doi.org/10.1037/h0055479.",
+   "no_translate": true
+  },
+  {
+   "id": "s113",
+   "en": "von Holst E, Mittelstaedt H. Das Reafferenzprinzip: Wechselwirkungen zwischen Zentralnervensystem und Peripherie. Naturwissenschaften. 1950;37(20):464–76. https:// doi.org/10.1007/BF00622503.",
+   "vi": "von Holst E, Mittelstaedt H. Das Reafferenzprinzip: Wechselwirkungen zwischen Zentralnervensystem und Peripherie. Naturwissenschaften. 1950;37(20):464–76. https:// doi.org/10.1007/BF00622503.",
+   "no_translate": true
+  },
+  {
+   "id": "s114",
+   "en": "Ford JM, Gray M, Faustman WO, Roach BJ, Mathalon DH. Dissecting corollary discharge dysfunction in schizo-phrenia. Psychophysiology. 2007;44(4):522–9. https://doi. org/10.1111/j.1469-8986.2007.00533.x.",
+   "vi": "Ford JM, Gray M, Faustman WO, Roach BJ, Mathalon DH. Dissecting corollary discharge dysfunction in schizo-phrenia. Psychophysiology. 2007;44(4):522–9. https://doi. org/10.1111/j.1469-8986.2007.00533.x.",
+   "no_translate": true
+  },
+  {
+   "id": "s115",
+   "en": "Ford JM, Roach BJ, Faustman WO, Mathalon DH. Synch before you speak: auditory hallucinations in schizophrenia. Am J Psychiatry. 2007;164(3):458–66. https://doi.org/10.1176/ ajp.2007.164.3.458.",
+   "vi": "Ford JM, Roach BJ, Faustman WO, Mathalon DH. Synch before you speak: auditory hallucinations in schizophrenia. Am J Psychiatry. 2007;164(3):458–66. https://doi.org/10.1176/ ajp.2007.164.3.458.",
+   "no_translate": true
+  },
+  {
+   "id": "s116",
+   "en": "Ford JM, Mathalon DH, Heinks T, Kalba S, Faustman WO, Roth WT. Neurophysiological evidence of corollary discharge dysfunction in schizophrenia. Am J Psychiatry. 2001;158(12):2069–71. https://doi.org/10.1176/appi.ajp.158.12.2069.",
+   "vi": "Ford JM, Mathalon DH, Heinks T, Kalba S, Faustman WO, Roth WT. Neurophysiological evidence of corollary discharge dysfunction in schizophrenia. Am J Psychiatry. 2001;158(12):2069–71. https://doi.org/10.1176/appi.ajp.158.12.2069.",
+   "no_translate": true
+  },
+  {
+   "id": "s117",
+   "en": "Ford JM, Mathalon DH, Kalba S, Whitfield S, Faustman WO, Roth WT. Cortical responsiveness during inner speech in schizophrenia: an event-related potential study. Am J Psychiatry. 2001;158(11):1914–6. https://doi.org/10.1176/appi. ajp.158.11.1914.",
+   "vi": "Ford JM, Mathalon DH, Kalba S, Whitfield S, Faustman WO, Roth WT. Cortical responsiveness during inner speech in schizophrenia: an event-related potential study. Am J Psychiatry. 2001;158(11):1914–6. https://doi.org/10.1176/appi. ajp.158.11.1914.",
+   "no_translate": true
+  },
+  {
+   "id": "s118",
+   "en": "Ford JM, Mathalon DH. Corollary discharge dysfunction in schizophrenia: can it explain auditory hallucinations? Int J Psychophysiol. 2005;58(2–3):179–89. https://doi.org/10.1016/j. ijpsycho.2005.01.014.",
+   "vi": "Ford JM, Mathalon DH. Corollary discharge dysfunction in schizophrenia: can it explain auditory hallucinations? Int J Psychophysiol. 2005;58(2–3):179–89. https://doi.org/10.1016/j. ijpsycho.2005.01.014.",
+   "no_translate": true
+  },
+  {
+   "id": "s119",
+   "en": "van Lutterveld R, Sommer IE, Ford JM. The neurophysiology of auditory hallucinations - a historical and contemporary review. Front Psych. 2011;2:28. https://doi.org/10.3389/fpsyt.2011.00028.",
+   "vi": "van Lutterveld R, Sommer IE, Ford JM. The neurophysiology of auditory hallucinations - a historical and contemporary review. Front Psych. 2011;2:28. https://doi.org/10.3389/fpsyt.2011.00028.",
+   "no_translate": true
+  },
+  {
+   "id": "s120",
+   "en": "Allen P, Larøi F, McGuire PK, Aleman A. The hallucinating brain: a review of structural and functional neuroimaging studies of hallucinations. Neurosci Biobehav Rev. 2008;32(1):175–91. https:// doi.org/10.1016/j.neubiorev.2007.07.012.",
+   "vi": "Allen P, Larøi F, McGuire PK, Aleman A. The hallucinating brain: a review of structural and functional neuroimaging studies of hallucinations. Neurosci Biobehav Rev. 2008;32(1):175–91. https:// doi.org/10.1016/j.neubiorev.2007.07.012.",
+   "no_translate": true
+  },
+  {
+   "id": "s121",
+   "en": "Barta PE, Pearlson GD, Powers RE, Richards SS, Tune LE. Auditory hallucinations and smaller superior temporal gyral volume in schizophrenia. Am J Psychiatry. 1990;147(11):1457–62. https://doi.org/10.1176/ajp.147.11.1457.",
+   "vi": "Barta PE, Pearlson GD, Powers RE, Richards SS, Tune LE. Auditory hallucinations and smaller superior temporal gyral volume in schizophrenia. Am J Psychiatry. 1990;147(11):1457–62. https://doi.org/10.1176/ajp.147.11.1457.",
+   "no_translate": true
+  },
+  {
+   "id": "s122",
+   "en": "Diederen KM, Neggers SF, Daalman K, et al. Deactivation of the parahippocampal gyrus preceding auditory hallucinations in schizophrenia. Am J Psychiatry. 2010;167(4):427–35. https://doi. org/10.1176/appi.ajp.2009.09040456.",
+   "vi": "Diederen KM, Neggers SF, Daalman K, et al. Deactivation of the parahippocampal gyrus preceding auditory hallucinations in schizophrenia. Am J Psychiatry. 2010;167(4):427–35. https://doi. org/10.1176/appi.ajp.2009.09040456.",
+   "no_translate": true
+  },
+  {
+   "id": "s123",
+   "en": "Dierks T, Linden DE, Jandl M, et al. Activation of Heschl's gyrus during auditory hallucinations. Neuron. 1999;22(3):615–21. https://doi.org/10.1016/s0896-6273(00)80715-1.",
+   "vi": "Dierks T, Linden DE, Jandl M, et al. Activation of Heschl's gyrus during auditory hallucinations. Neuron. 1999;22(3):615–21. https://doi.org/10.1016/s0896-6273(00)80715-1.",
+   "no_translate": true
+  },
+  {
+   "id": "s124",
+   "en": "Limb CJ, Braun AR. Neural substrates of spontaneous musical performance: an fMRI study of jazz improvisation. PLoS One. 2008;3(2):e1679. https://doi.org/10.1371/journal.pone.0001679.",
+   "vi": "Limb CJ, Braun AR. Neural substrates of spontaneous musical performance: an fMRI study of jazz improvisation. PLoS One. 2008;3(2):e1679. https://doi.org/10.1371/journal.pone.0001679.",
+   "no_translate": true
+  },
+  {
+   "id": "s125",
+   "en": "McPherson MJ, Barrett FS, Lopez-Gonzalez M, Jiradejvong P, Limb CJ. Emotional intent modulates the neural substrates of creativity: an fMRI study of emotionally targeted improvisation in jazz musicians. Sci Rep. 2016;6:18460. https://doi.org/10.1038/ srep18460.",
+   "vi": "McPherson MJ, Barrett FS, Lopez-Gonzalez M, Jiradejvong P, Limb CJ. Emotional intent modulates the neural substrates of creativity: an fMRI study of emotionally targeted improvisation in jazz musicians. Sci Rep. 2016;6:18460. https://doi.org/10.1038/ srep18460.",
+   "no_translate": true
+  },
+  {
+   "id": "s126",
+   "en": "Koelsch S, Skouras S, Lohmann G. The auditory cortex hosts network nodes influential for emotion processing: an fMRI study on music-evoked fear and joy. PLoS One. 2018;13(1):e0190057. https://doi.org/10.1371/journal.pone.0190057.",
+   "vi": "Koelsch S, Skouras S, Lohmann G. The auditory cortex hosts network nodes influential for emotion processing: an fMRI study on music-evoked fear and joy. PLoS One. 2018;13(1):e0190057. https://doi.org/10.1371/journal.pone.0190057.",
+   "no_translate": true
+  },
+  {
+   "id": "s127",
+   "en": "Allen EJ, Burton PC, Olman CA, Oxenham AJ. Representations of pitch and timbre variation in human auditory cortex. J Neurosci. 2017;37(5):1284–93. https://doi.org/10.1523/ jneurosci.2336-16.2016.",
+   "vi": "Allen EJ, Burton PC, Olman CA, Oxenham AJ. Representations of pitch and timbre variation in human auditory cortex. J Neurosci. 2017;37(5):1284–93. https://doi.org/10.1523/ jneurosci.2336-16.2016.",
+   "no_translate": true
+  },
+  {
+   "id": "s128",
+   "en": "Bizley JK, Cohen YE. The what, where and how of auditory-object perception. Nat Rev Neurosci. 2013;14(10):693–707. https://doi. org/10.1038/nrn3565.",
+   "vi": "Bizley JK, Cohen YE. The what, where and how of auditory-object perception. Nat Rev Neurosci. 2013;14(10):693–707. https://doi. org/10.1038/nrn3565.",
+   "no_translate": true
+  },
+  {
+   "id": "s129",
+   "en": "Malone BJ, Beitel RE, Vollmer M, Heiser MA, Schreiner CE. Spectral context affects temporal processing in awake auditory cortex. J Neurosci. 2013;33(22):9431–50. https://doi. org/10.1523/jneurosci.3073-12.2013.",
+   "vi": "Malone BJ, Beitel RE, Vollmer M, Heiser MA, Schreiner CE. Spectral context affects temporal processing in awake auditory cortex. J Neurosci. 2013;33(22):9431–50. https://doi. org/10.1523/jneurosci.3073-12.2013.",
+   "no_translate": true
+  },
+  {
+   "id": "s130",
+   "en": "Bendor D, Osmanski MS, Wang X. Dual-pitch processing mecha-nisms in primate auditory cortex. J Neurosci. 2012;32(46):16149–61. https://doi.org/10.1523/jneurosci.2563-12.2012.",
+   "vi": "Bendor D, Osmanski MS, Wang X. Dual-pitch processing mecha-nisms in primate auditory cortex. J Neurosci. 2012;32(46):16149–61. https://doi.org/10.1523/jneurosci.2563-12.2012.",
+   "no_translate": true
+  },
+  {
+   "id": "s131",
+   "en": "Kraus N, Nicol T. Brainstem origins for cortical 'what' and 'where' pathways in the auditory system. Trends Neurosci. 2005;28(4):176–81. https://doi.org/10.1016/j.tins.2005.02.003.",
+   "vi": "Kraus N, Nicol T. Brainstem origins for cortical 'what' and 'where' pathways in the auditory system. Trends Neurosci. 2005;28(4):176–81. https://doi.org/10.1016/j.tins.2005.02.003.",
+   "no_translate": true
+  },
+  {
+   "id": "s132",
+   "en": "Tian B, Reser D, Durham A, Kustov A, Rauschecker JP. Functional specialization in rhesus monkey auditory cortex. Science. 2001;292(5515):290–3. https://doi.org/10.1126/science.1058911. 103. Alain C, Arnott SR, Hevenor S, Graham S, Grady CL. \"What\" and \"where\" in the human auditory system. Proc Natl Acad Sci USA. 2001;98(21):12301–6. https://doi.org/10.1073/pnas.211209098. 104. Maeder PP, Meuli RA, Adriani M, et al. Distinct pathways involved in sound recognition and localization: a human fMRI study. NeuroImage. 2001;14(4):802–16. https://doi.org/10.1006/ nimg.2001.0888.",
+   "vi": "Tian B, Reser D, Durham A, Kustov A, Rauschecker JP. Functional specialization in rhesus monkey auditory cortex. Science. 2001;292(5515):290–3. https://doi.org/10.1126/science.1058911. 103. Alain C, Arnott SR, Hevenor S, Graham S, Grady CL. \"What\" and \"where\" in the human auditory system. Proc Natl Acad Sci USA. 2001;98(21):12301–6. https://doi.org/10.1073/pnas.211209098. 104. Maeder PP, Meuli RA, Adriani M, et al. Distinct pathways involved in sound recognition and localization: a human fMRI study. NeuroImage. 2001;14(4):802–16. https://doi.org/10.1006/ nimg.2001.0888.",
+   "no_translate": true
+  },
+  {
+   "id": "s133",
+   "en": "Lomber SG, Malhotra S. Double dissociation of 'what' and 'where' processing in auditory cortex. Nat Neurosci. 2008;11(5):609–16. https://doi.org/10.1038/nn.2108.",
+   "vi": "Lomber SG, Malhotra S. Double dissociation of 'what' and 'where' processing in auditory cortex. Nat Neurosci. 2008;11(5):609–16. https://doi.org/10.1038/nn.2108.",
+   "no_translate": true
+  },
+  {
+   "id": "s134",
+   "en": "Hamilton LS, Oganian Y, Hall J, Chang EF. Parallel and dis-tributed encoding of speech across human auditory cortex. Cell. 2021;184(18):4626–4639.e13. https://doi.org/10.1016/j. cell.2021.07.019.",
+   "vi": "Hamilton LS, Oganian Y, Hall J, Chang EF. Parallel and dis-tributed encoding of speech across human auditory cortex. Cell. 2021;184(18):4626–4639.e13. https://doi.org/10.1016/j. cell.2021.07.019.",
+   "no_translate": true
+  },
+  {
+   "id": "s135",
+   "en": "Sugihara T, Diltz MD, Averbeck BB, Romanski LM. Integration of auditory and visual communication information in the primate ventrolateral prefrontal cortex. J Neurosci. 2006;26(43):11138–47. https://doi.org/10.1523/jneurosci.3550-06.2006.",
+   "vi": "Sugihara T, Diltz MD, Averbeck BB, Romanski LM. Integration of auditory and visual communication information in the primate ventrolateral prefrontal cortex. J Neurosci. 2006;26(43):11138–47. https://doi.org/10.1523/jneurosci.3550-06.2006.",
+   "no_translate": true
+  },
+  {
+   "id": "s136",
+   "en": "Teki S, Kumar S, von Kriegstein K, et al. Navigating the auditory scene: an expert role for the hippocampus. J Neurosci. 2012;32(35):12251–7. https://doi.org/10.1523/ jneurosci.0082-12.2012.",
+   "vi": "Teki S, Kumar S, von Kriegstein K, et al. Navigating the auditory scene: an expert role for the hippocampus. J Neurosci. 2012;32(35):12251–7. https://doi.org/10.1523/ jneurosci.0082-12.2012.",
+   "no_translate": true
+  },
+  {
+   "id": "s137",
+   "en": "Hackett TA. Information flow in the auditory cortical network. Hear Res. 2011;271(1–2):133–46.",
+   "vi": "Hackett TA. Information flow in the auditory cortical network. Hear Res. 2011;271(1–2):133–46.",
+   "no_translate": true
+  },
+  {
+   "id": "s138",
+   "en": "Rauschecker JP, Scott SK. Maps and streams in the auditory cor-tex: nonhuman primates illuminate human speech processing. Nat Neurosci. 2009;12(6):718–24.",
+   "vi": "Rauschecker JP, Scott SK. Maps and streams in the auditory cor-tex: nonhuman primates illuminate human speech processing. Nat Neurosci. 2009;12(6):718–24.",
+   "no_translate": true
+  }
+ ],
+ "vocab": [
+  {
+   "id": "auditory-cortex",
+   "term": "auditory cortex",
+   "pos": "noun phrase",
+   "ipa": "/ˈɔːdɪtɔːri ˈkɔːrtɛks/",
+   "meaning_vi": "vỏ não thính giác",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Vùng vỏ não thái dương xử lý âm thanh.",
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "auditory cortex",
+     "vi_surface": "vỏ não thính giác"
+    },
+    {
+     "sentence_id": "s10",
+     "surface": "auditory cortex",
+     "vi_surface": "vỏ não thính giác"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "auditory cortex",
+     "vi_surface": "vỏ não thính giác"
+    }
+   ]
+  },
+  {
+   "id": "ventral",
+   "term": "ventral",
+   "pos": "adjective",
+   "ipa": "/ˈvɛntrəl/",
+   "meaning_vi": "bụng",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "ventr-",
+     "type": "root",
+     "meaning_vi": "bụng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s10",
+     "surface": "ventral",
+     "vi_surface": "bụng"
+    },
+    {
+     "sentence_id": "s11",
+     "surface": "ventral",
+     "vi_surface": "bụng"
+    },
+    {
+     "sentence_id": "s19",
+     "surface": "ventral",
+     "vi_surface": "bụng"
+    }
+   ]
+  },
+  {
+   "id": "sound-localization",
+   "term": "sound localization",
+   "pos": "noun phrase",
+   "ipa": "/saʊnd ˌloʊkəlaɪˈzeɪʃən/",
+   "meaning_vi": "định vị âm",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Khả năng xác định hướng nguồn âm.",
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "sound localization",
+     "vi_surface": "định vị âm"
+    }
+   ]
+  }
+ ]
+}

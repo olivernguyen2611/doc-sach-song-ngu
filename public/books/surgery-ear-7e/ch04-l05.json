@@ -1,0 +1,924 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch04",
+ "lesson_id": "ch04-l05",
+ "title_en": "Stapedotomy",
+ "title_vi": "Mở lỗ đế xương bàn đạp",
+ "specialty": "ent",
+ "source": {
+  "pages": "65-65"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "65"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s12",
+    "s13"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s14"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s15",
+    "s16"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s17",
+    "s18",
+    "s19"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s20",
+    "s21",
+    "s22"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s23"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "references",
+   "items": [
+    {
+     "sentence_ids": [
+      "s24"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s25"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s26"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s27"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s28"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s29"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s30"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s31"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s32"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s33"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s34"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s35"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s36"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s37"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s38"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s39"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s40"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s41"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s42"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s43"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s44"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s45"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s46"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s47"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s48"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s49"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s50"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s51"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s52"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s53"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s54"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s55"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s56"
+     ]
+    },
+    {
+     "sentence_ids": [
+      "s57"
+     ]
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Stapedotomy",
+   "vi": "Mở lỗ đế xương bàn đạp"
+  },
+  {
+   "id": "s2",
+   "en": "Stapedotomy differs from other middle ear reconstructions, in that, apart from the fixed stapes footplate, the anatomy and physiology of the middle ear are normal.",
+   "vi": "Mở lỗ đế xương bàn đạp (stapedotomy) khác với các kiểu tái tạo tai giữa khác ở chỗ, ngoài đế xương bàn đạp bị cố định, giải phẫu và sinh lý của tai giữa đều bình thường."
+  },
+  {
+   "id": "s3",
+   "en": "Theoretically, this should mean that normal impedance matching and hearing can be achieved.",
+   "vi": "Về lý thuyết, điều này có nghĩa là có thể đạt được phối hợp trở kháng và sức nghe bình thường."
+  },
+  {
+   "id": "s4",
+   "en": "As might be expected, stiffening of the annular ligament initially causes a conductive hearing loss in the low frequencies where the annular ligament stiffness has the most effect, which then progresses into the higher frequencies as the fixation progresses, a common and wellrecognized clinical progression.",
+   "vi": "Như có thể dự đoán, sự cứng dây chằng vòng ban đầu gây nghe kém dẫn truyền ở tần số thấp, nơi độ cứng dây chằng vòng ảnh hưởng nhiều nhất, rồi lan sang các tần số cao hơn khi sự cố định tiến triển, một diễn tiến lâm sàng thường gặp và đã được biết rõ."
+  },
+  {
+   "id": "s5",
+   "en": "It can be confusing thinking only in terms of pressure gain when considering the mechanics of stapedotomy reconstruction.",
+   "vi": "Có thể dễ nhầm lẫn nếu chỉ nghĩ theo khuếch đại áp suất khi xét cơ học của tái tạo bằng mở lỗ đế xương bàn đạp."
+  },
+  {
+   "id": "s6",
+   "en": "At first consideration, having a very small point only 0.4–0.6 mm in diameter should increase the pressure gain by the area ratio principle even more than in the normal ear.",
+   "vi": "Thoạt nhìn, một điểm rất nhỏ chỉ 0,4–0,6 mm đường kính lẽ ra phải làm tăng khuếch đại áp suất theo nguyên lý tỉ lệ diện tích còn nhiều hơn ở tai bình thường."
+  },
+  {
+   "id": "s7",
+   "en": "However, hearing is ultimately related to the volume velocity of fluid that the stapes footplate is able to produce.",
+   "vi": "Tuy nhiên, sức nghe rốt cuộc liên quan đến vận tốc thể tích của dịch mà đế xương bàn đạp tạo ra được."
+  },
+  {
+   "id": "s8",
+   "en": "Having a large increase in pressure distributed over a small area actually decreases the total volume velocity of inner ear fluids.",
+   "vi": "Áp suất tăng lớn nhưng phân bố trên một diện tích nhỏ thực ra làm giảm tổng vận tốc thể tích của dịch tai trong."
+  },
+  {
+   "id": "s9",
+   "en": "There is an optimal area of the footplate for maximizing impedance matching to produce the most volume velocity, and it is likely larger than 0.4 mm.",
+   "vi": "Có một diện tích đế tối ưu để tối đa hóa phối hợp trở kháng nhằm tạo vận tốc thể tích lớn nhất, và diện tích này có lẽ lớn hơn 0,4 mm."
+  },
+  {
+   "id": "s10",
+   "en": "Lumped parameter simple mathematical models [20] seem to suggest that the normal footplate is about the ideal size and that a 0.4 mm piston will perform worse by about 5 dB than a 0.6 mm piston, and 10 dB worse than a 0.8 mm piston in the low frequencies.",
+   "vi": "Các mô hình toán học đơn giản kiểu tham số gộp [20] dường như cho thấy đế xương bàn đạp bình thường có kích thước gần lý tưởng, và piston 0,4 mm sẽ kém hơn khoảng 5 dB so với piston 0,6 mm, và kém hơn 10 dB so với piston 0,8 mm ở tần số thấp."
+  },
+  {
+   "id": "s11",
+   "en": "We have shown similar results empirically in a temporal bone model [33], finding that between 500 and 4000 Hz performance was better by 2–3 dB when using a 0.6-mm-diameter piston compared with a 0.4-mm-diameter piston, and increased again by 2–4 dB when using a 0.8 mm piston.",
+   "vi": "Chúng tôi đã cho thấy kết quả tương tự bằng thực nghiệm trên mô hình xương thái dương [33]: trong khoảng 500 đến 4000 Hz, hiệu năng tốt hơn 2–3 dB khi dùng piston đường kính 0,6 mm so với piston 0,4 mm, và tăng thêm 2–4 dB khi dùng piston 0,8 mm."
+  },
+  {
+   "id": "s12",
+   "en": "Clinically, however, a systematic review [34] did not find any compelling difference in clinical results between studies using different sized pistons.",
+   "vi": "Tuy nhiên, trên lâm sàng, một tổng quan hệ thống [34] không thấy khác biệt thuyết phục nào về kết quả lâm sàng giữa các nghiên cứu dùng piston có kích thước khác nhau."
+  },
+  {
+   "id": "s13",
+   "en": "Again, factors such as the size of the fenestra, the effective piston diameter caused by scar moving with the piston, and test-retest variations in audiometry will add variability to the clinical results.",
+   "vi": "Một lần nữa, các yếu tố như kích thước lỗ mở, đường kính piston hiệu dụng do sẹo di chuyển cùng piston, và dao động giữa các lần đo thính lực sẽ làm tăng độ biến thiên của kết quả lâm sàng."
+  },
+  {
+   "id": "s14",
+   "en": "Conclusions",
+   "vi": "Kết luận"
+  },
+  {
+   "id": "s15",
+   "en": "While this chapter has focused on the principles of mechanical transfer of energy through the middle ear, it is important to remember that multiple, hearing-relevant parameters are being manipulated by the surgeon or by the disease process.",
+   "vi": "Dù chương này tập trung vào các nguyên lý truyền năng lượng cơ học qua tai giữa, cần nhớ rằng nhiều thông số liên quan đến sức nghe đang bị phẫu thuật viên hoặc quá trình bệnh lý tác động cùng lúc."
+  },
+  {
+   "id": "s16",
+   "en": "Hence, individual effects that might each result in a 5 dB drop in hearing level can interact non-linearly to produce a larger hearing loss than the sum of their individual contributions.",
+   "vi": "Do đó, các tác động riêng lẻ, mỗi cái có thể làm giảm 5 dB mức nghe, có thể tương tác phi tuyến để gây nghe kém nặng hơn tổng các đóng góp riêng lẻ."
+  },
+  {
+   "id": "s17",
+   "en": "It is also important for surgeons to appreciate that many surgical principles are a compromise between hearing efficacy and long-term stability of the reconstruction.",
+   "vi": "Phẫu thuật viên cũng cần hiểu rằng nhiều nguyên tắc phẫu thuật là sự dung hòa giữa hiệu quả thính lực và độ ổn định lâu dài của tái tạo."
+  },
+  {
+   "id": "s18",
+   "en": "For instance, large pieces of cartilage may be used to reconstruct the TM, which have less than ideal vibration characteristics, in order to prevent recurrent retraction pockets or cholesteatoma.",
+   "vi": "Chẳng hạn, có thể dùng mảnh sụn lớn để tái tạo màng nhĩ, dù đặc tính dao động không lý tưởng, nhằm ngăn túi co kéo hay cholesteatoma tái phát."
+  },
+  {
+   "id": "s19",
+   "en": "Similarly, a prosthesis may be stabilized by soft tissue that clearly causes some damping but improves the longterm stability of the reconstruction.",
+   "vi": "Tương tự, trụ dẫn có thể được ổn định bằng mô mềm, dù rõ ràng gây tắt dần phần nào nhưng cải thiện độ ổn định lâu dài của tái tạo."
+  },
+  {
+   "id": "s20",
+   "en": "Surgeons must remember that, as soon as they finish operating, the body physiology and pathophysiology takes over.",
+   "vi": "Phẫu thuật viên cần nhớ rằng ngay khi kết thúc ca mổ, sinh lý và sinh lý bệnh của cơ thể sẽ tiếp quản."
+  },
+  {
+   "id": "s21",
+   "en": "Consequently, reconstructions should be planned for the eventual state of the middle ear, not the state at the time of surgery.",
+   "vi": "Do đó, việc tái tạo nên được lập kế hoạch cho trạng thái cuối cùng của tai giữa, chứ không phải trạng thái lúc phẫu thuật."
+  },
+  {
+   "id": "s22",
+   "en": "For instance, if middle ear ventilation is extremely unlikely, then a FOM or FOT columella from the stapes footplate is unlikely to work, and other hearing options might be considered.",
+   "vi": "Chẳng hạn, nếu tai giữa rất khó có khả năng được thông khí, thì một trụ dẫn columella FOM hoặc FOT từ đế xương bàn đạp khó có thể thành công, và nên cân nhắc các giải pháp thính lực khác. # ---- nhãn trong hình ----"
+  },
+  {
+   "id": "s23",
+   "en": "References",
+   "vi": "Tài liệu tham khảo"
+  },
+  {
+   "id": "s24",
+   "en": "Shaw EA. Transformation of sound pressure level from the free field to the eardrum in the horizontal plane. J Acoust Soc Am. 1974;56(6):1848–61.",
+   "vi": "Shaw EA. Transformation of sound pressure level from the free field to the eardrum in the horizontal plane. J Acoust Soc Am. 1974;56(6):1848–61.",
+   "no_translate": true
+  },
+  {
+   "id": "s25",
+   "en": "Shaw EA, Teranishi R. Sound pressure generated in an external-ear replica and real human ears by a nearby point source. J Acoust Soc Am. 1968;44(1):240–9.",
+   "vi": "Shaw EA, Teranishi R. Sound pressure generated in an external-ear replica and real human ears by a nearby point source. J Acoust Soc Am. 1968;44(1):240–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s26",
+   "en": "Merchant SN, et al. Toynbee Memorial Lecture 1997. Middle ear mechanics in normal, diseased and reconstructed ears. J Laryngol Otol. 1998;112(8):715–31.",
+   "vi": "Merchant SN, et al. Toynbee Memorial Lecture 1997. Middle ear mechanics in normal, diseased and reconstructed ears. J Laryngol Otol. 1998;112(8):715–31.",
+   "no_translate": true
+  },
+  {
+   "id": "s27",
+   "en": "Chien W, et al. Isolated fracture of the manubrium of the malleus. J Laryngol Otol. 2008;122(9):898–904.",
+   "vi": "Chien W, et al. Isolated fracture of the manubrium of the malleus. J Laryngol Otol. 2008;122(9):898–904.",
+   "no_translate": true
+  },
+  {
+   "id": "s28",
+   "en": "Voss SE, et al. Acoustic responses of the human middle ear. Hear Res. 2000;150(1–2):43–69.",
+   "vi": "Voss SE, et al. Acoustic responses of the human middle ear. Hear Res. 2000;150(1–2):43–69.",
+   "no_translate": true
+  },
+  {
+   "id": "s29",
+   "en": "Ichir Kirikae, The structure and function of the middle ear. 1960, Tokyo: University of Tokyo Press. ō",
+   "vi": "Ichir Kirikae, The structure and function of the middle ear. 1960, Tokyo: University of Tokyo Press. ō",
+   "no_translate": true
+  },
+  {
+   "id": "s30",
+   "en": "von Helmholtz H. The mechanism of the ossicles of the ear and membrana tympani. Pfluger Archiv fur Physiologie. 1868:1.",
+   "vi": "von Helmholtz H. The mechanism of the ossicles of the ear and membrana tympani. Pfluger Archiv fur Physiologie. 1868:1.",
+   "no_translate": true
+  },
+  {
+   "id": "s31",
+   "en": "Wever E, Lawrence M. Physiological acoustics. Princeton: Princeton University Press; 1954.",
+   "vi": "Wever E, Lawrence M. Physiological acoustics. Princeton: Princeton University Press; 1954.",
+   "no_translate": true
+  },
+  {
+   "id": "s32",
+   "en": "Kurokawa H, Goode R. Sound pressure gain produced by the human middle ear. Am J Otol. 1995;113:349–55.",
+   "vi": "Kurokawa H, Goode R. Sound pressure gain produced by the human middle ear. Am J Otol. 1995;113:349–55.",
+   "no_translate": true
+  },
+  {
+   "id": "s33",
+   "en": "Aibara R, et al. Human middle-ear sound transfer function and cochlear input impedance. Hear Res. 2001;152(1–2):100–9.",
+   "vi": "Aibara R, et al. Human middle-ear sound transfer function and cochlear input impedance. Hear Res. 2001;152(1–2):100–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s34",
+   "en": "Peake WT, Rosowski JJ, Lynch TJ 3rd. Middle-ear transmission: acoustic versus ossicular coupling in cat and human. Hear Res. 1992;57(2):245–68.",
+   "vi": "Peake WT, Rosowski JJ, Lynch TJ 3rd. Middle-ear transmission: acoustic versus ossicular coupling in cat and human. Hear Res. 1992;57(2):245–68.",
+   "no_translate": true
+  },
+  {
+   "id": "s35",
+   "en": "Wullstein HL. The surgical restoration of hearing in chronic otitis media and its audiological basis. Ann Otol Rhinol Laryngol. 1958;67(4):952–63.",
+   "vi": "Wullstein HL. The surgical restoration of hearing in chronic otitis media and its audiological basis. Ann Otol Rhinol Laryngol. 1958;67(4):952–63.",
+   "no_translate": true
+  },
+  {
+   "id": "s36",
+   "en": "Lerut B, et al. Functional correlations of tympanic membrane perforation size. Otol Neurotol. 2012;33(3):379–86.",
+   "vi": "Lerut B, et al. Functional correlations of tympanic membrane perforation size. Otol Neurotol. 2012;33(3):379–86.",
+   "no_translate": true
+  },
+  {
+   "id": "s37",
+   "en": "Voss SE, et al. Middle-ear function with tympanic-membrane perforations. II. A simple model. J Acoust Soc Am. 2001;110(3 Pt 1):1445–52.",
+   "vi": "Voss SE, et al. Middle-ear function with tympanic-membrane perforations. II. A simple model. J Acoust Soc Am. 2001;110(3 Pt 1):1445–52.",
+   "no_translate": true
+  },
+  {
+   "id": "s38",
+   "en": "Voss SE, et al. Middle-ear function with tympanic-membrane perforations. I. Measurements and mechanisms. J Acoust Soc Am. 2001;110(3 Pt 1):1432–44.",
+   "vi": "Voss SE, et al. Middle-ear function with tympanic-membrane perforations. I. Measurements and mechanisms. J Acoust Soc Am. 2001;110(3 Pt 1):1432–44.",
+   "no_translate": true
+  },
+  {
+   "id": "s39",
+   "en": "Voss SE, et al. How do tympanic-membrane perforations affect human middle-ear sound transmission? Acta Otolaryngol. 2001;121(2):169–73.",
+   "vi": "Voss SE, et al. How do tympanic-membrane perforations affect human middle-ear sound transmission? Acta Otolaryngol. 2001;121(2):169–73.",
+   "no_translate": true
+  },
+  {
+   "id": "s40",
+   "en": "Jalali MM, et al. Comparison of cartilage with temporalis fascia tympanoplasty: a meta-analysis of comparative studies. Laryngoscope, 2016.",
+   "vi": "Jalali MM, et al. Comparison of cartilage with temporalis fascia tympanoplasty: a meta-analysis of comparative studies. Laryngoscope, 2016.",
+   "no_translate": true
+  },
+  {
+   "id": "s41",
+   "en": "Molvær O, Vallersnes F, Kringlebotn M. The size of the middle ear and the mastoid air cells. Acta Otolaryngologica. 1978;85:24–32.",
+   "vi": "Molvær O, Vallersnes F, Kringlebotn M. The size of the middle ear and the mastoid air cells. Acta Otolaryngologica. 1978;85:24–32.",
+   "no_translate": true
+  },
+  {
+   "id": "s42",
+   "en": "Ravicz M, Rosowski J, Merchant S. Mechanisms of hearing loss resulting from middle-ear fluid. Hear Res. 2004;195:105–30.",
+   "vi": "Ravicz M, Rosowski J, Merchant S. Mechanisms of hearing loss resulting from middle-ear fluid. Hear Res. 2004;195:105–30.",
+   "no_translate": true
+  },
+  {
+   "id": "s43",
+   "en": "Rosowski JJ, Merchant SN. Mechanical and acoustic analysis of middle ear reconstruction. Am J Otol. 1995;16(4):486–97.",
+   "vi": "Rosowski JJ, Merchant SN. Mechanical and acoustic analysis of middle ear reconstruction. Am J Otol. 1995;16(4):486–97.",
+   "no_translate": true
+  },
+  {
+   "id": "s44",
+   "en": "Morris DP, Bance M, Van Wijhe RG. How do cartilage and other material overlay over a prosthesis affect its vibration transmis-sion properties in ossiculoplasty? Otolaryngol Head Neck Surg. 2004;131(4):423–8.",
+   "vi": "Morris DP, Bance M, Van Wijhe RG. How do cartilage and other material overlay over a prosthesis affect its vibration transmis-sion properties in ossiculoplasty? Otolaryngol Head Neck Surg. 2004;131(4):423–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s45",
+   "en": "Bance M, Morris DP, Van Wijhe R. Effects of ossicular prosthesis mass and section of the stapes tendon on middle ear transmission. J Otolaryngol. 2007;36(2):113–9.",
+   "vi": "Bance M, Morris DP, Van Wijhe R. Effects of ossicular prosthesis mass and section of the stapes tendon on middle ear transmission. J Otolaryngol. 2007;36(2):113–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s46",
+   "en": "Nishihara S, Aritomo H, Goode RL. Effect of changes in mass on middle ear function. Otolaryngol Head Neck Surg. 1993;109(5):899–910.",
+   "vi": "Nishihara S, Aritomo H, Goode RL. Effect of changes in mass on middle ear function. Otolaryngol Head Neck Surg. 1993;109(5):899–910.",
+   "no_translate": true
+  },
+  {
+   "id": "s47",
+   "en": "Bance M, et al. Comparison of the mechanical performance of ossiculoplasty using a prosthetic malleus-to-stapes head with a tympanic membrane-to-stapes head assembly in a human cadaveric middle ear model. Otol Neurotol. 2004;25(6):903–9.",
+   "vi": "Bance M, et al. Comparison of the mechanical performance of ossiculoplasty using a prosthetic malleus-to-stapes head with a tympanic membrane-to-stapes head assembly in a human cadaveric middle ear model. Otol Neurotol. 2004;25(6):903–9.",
+   "no_translate": true
+  },
+  {
+   "id": "s48",
+   "en": "Morris DP, et al. Optimum tension for partial ossicular replacement prosthesis reconstruction in the human middle ear. Laryngoscope. 2004;114(2):305–8.",
+   "vi": "Morris DP, et al. Optimum tension for partial ossicular replacement prosthesis reconstruction in the human middle ear. Laryngoscope. 2004;114(2):305–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s49",
+   "en": "Yamada H, Goode RL. A self-adjusting ossicular prosthesis containing polyurethane sponge. Otol Neurotol. 2010;31(9):1404–8.",
+   "vi": "Yamada H, Goode RL. A self-adjusting ossicular prosthesis containing polyurethane sponge. Otol Neurotol. 2010;31(9):1404–8.",
+   "no_translate": true
+  },
+  {
+   "id": "s50",
+   "en": "Bance M, et al. How does prosthesis head size affect vibration transmission in ossiculoplasty? Otolaryngol Head Neck Surg. 2007;137(1):70–3.",
+   "vi": "Bance M, et al. How does prosthesis head size affect vibration transmission in ossiculoplasty? Otolaryngol Head Neck Surg. 2007;137(1):70–3.",
+   "no_translate": true
+  },
+  {
+   "id": "s51",
+   "en": "Alian WA, et al. Prosthetic reconstruction from the tympanic membrane to the stapes head or to the stapes footplate? A laser Doppler study. J Otolaryngol Head Neck Surg. 2012;41(2):84–93.",
+   "vi": "Alian WA, et al. Prosthetic reconstruction from the tympanic membrane to the stapes head or to the stapes footplate? A laser Doppler study. J Otolaryngol Head Neck Surg. 2012;41(2):84–93.",
+   "no_translate": true
+  },
+  {
+   "id": "s52",
+   "en": "Murugasu E, Puria S, Roberson JB Jr. Malleus-to-footplate versus malleus-to-stapes-head ossicular reconstruction prostheses: temporal bone pressure gain measurements and clinical audiological data. Otol Neurotol. 2005;26(4):572–82.",
+   "vi": "Murugasu E, Puria S, Roberson JB Jr. Malleus-to-footplate versus malleus-to-stapes-head ossicular reconstruction prostheses: temporal bone pressure gain measurements and clinical audiological data. Otol Neurotol. 2005;26(4):572–82.",
+   "no_translate": true
+  },
+  {
+   "id": "s53",
+   "en": "Shimizu Y, Goode RL. Effect of absence of malleus on ossiculoplasty in human temporal bones. Otolaryngol Head Neck Surg. 2008;139(2):301–6.",
+   "vi": "Shimizu Y, Goode RL. Effect of absence of malleus on ossiculoplasty in human temporal bones. Otolaryngol Head Neck Surg. 2008;139(2):301–6.",
+   "no_translate": true
+  },
+  {
+   "id": "s54",
+   "en": "Vlaming MS, Feenstra L. Studies on the mechanics of the reconstructed human middle ear. Clin Otolaryngol Allied Sci. 1986;11(6):411–22.",
+   "vi": "Vlaming MS, Feenstra L. Studies on the mechanics of the reconstructed human middle ear. Clin Otolaryngol Allied Sci. 1986;11(6):411–22.",
+   "no_translate": true
+  },
+  {
+   "id": "s55",
+   "en": "Asai M, Huber AM, Goode RL. Analysis of the best site on the stapes footplate for ossicular chain reconstruction. Acta Otolaryngol. 1999;119(3):356–61.",
+   "vi": "Asai M, Huber AM, Goode RL. Analysis of the best site on the stapes footplate for ossicular chain reconstruction. Acta Otolaryngol. 1999;119(3):356–61.",
+   "no_translate": true
+  },
+  {
+   "id": "s56",
+   "en": "Wegner I, et al. The effect of piston diameter in stapedotomy for Otosclerosis: a temporal bone model. Otol Neurotol. 2016;37(10):1497–502.",
+   "vi": "Wegner I, et al. The effect of piston diameter in stapedotomy for Otosclerosis: a temporal bone model. Otol Neurotol. 2016;37(10):1497–502.",
+   "no_translate": true
+  },
+  {
+   "id": "s57",
+   "en": "Wegner I, et al. A systematic review of the effect of piston diameter in stapes surgery for otosclerosis on hearing results. Laryngoscope. 2016;126(1):182–90.",
+   "vi": "Wegner I, et al. A systematic review of the effect of piston diameter in stapes surgery for otosclerosis on hearing results. Laryngoscope. 2016;126(1):182–90.",
+   "no_translate": true
+  }
+ ],
+ "vocab": [
+  {
+   "id": "stapedotomy",
+   "term": "stapedotomy",
+   "pos": "noun",
+   "ipa": "/ˌsteɪpəˈdɑːtəmi/",
+   "meaning_vi": "mở lỗ đế xương bàn đạp",
+   "category": "procedure",
+   "level": 3,
+   "morphology": [
+    {
+     "part": "staped-",
+     "type": "root",
+     "meaning_vi": "xương bàn đạp"
+    },
+    {
+     "part": "-tomy",
+     "type": "suffix",
+     "meaning_vi": "rạch, mở"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s1",
+     "surface": "Stapedotomy",
+     "vi_surface": "Mở lỗ đế xương bàn đạp"
+    },
+    {
+     "sentence_id": "s2",
+     "surface": "Stapedotomy",
+     "vi_surface": "Mở lỗ đế xương bàn đạp"
+    },
+    {
+     "sentence_id": "s5",
+     "surface": "stapedotomy",
+     "vi_surface": "mở lỗ đế xương bàn đạp"
+    }
+   ]
+  },
+  {
+   "id": "reconstruction",
+   "term": "reconstruction",
+   "pos": "noun",
+   "ipa": "/ˌriːkənˈstrʌkʃən/",
+   "meaning_vi": "tái tạo",
+   "category": "procedure",
+   "level": 1,
+   "definition_vi": "Phục hồi cấu trúc dẫn truyền của tai giữa.",
+   "morphology": [
+    {
+     "part": "re-",
+     "type": "prefix",
+     "meaning_vi": "lại"
+    },
+    {
+     "part": "construct",
+     "type": "root",
+     "meaning_vi": "dựng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "reconstructions",
+     "vi_surface": "tái tạo"
+    },
+    {
+     "sentence_id": "s5",
+     "surface": "reconstruction",
+     "vi_surface": "tái tạo"
+    },
+    {
+     "sentence_id": "s17",
+     "surface": "reconstruction",
+     "vi_surface": "tái tạo"
+    }
+   ]
+  },
+  {
+   "id": "footplate",
+   "term": "footplate",
+   "pos": "noun",
+   "ipa": "/ˈfʊtˌpleɪt/",
+   "meaning_vi": "đế xương bàn đạp",
+   "category": "anatomy",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "footplate",
+     "vi_surface": "đế xương bàn đạp"
+    },
+    {
+     "sentence_id": "s7",
+     "surface": "footplate",
+     "vi_surface": "đế xương bàn đạp"
+    },
+    {
+     "sentence_id": "s9",
+     "surface": "footplate",
+     "vi_surface": "đế"
+    }
+   ]
+  },
+  {
+   "id": "stapes",
+   "term": "stapes",
+   "pos": "noun",
+   "ipa": "/ˈsteɪpiːz/",
+   "meaning_vi": "xương bàn đạp",
+   "category": "anatomy",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s2",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    },
+    {
+     "sentence_id": "s7",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    },
+    {
+     "sentence_id": "s22",
+     "surface": "stapes",
+     "vi_surface": "xương bàn đạp"
+    }
+   ]
+  },
+  {
+   "id": "impedance-matching",
+   "term": "impedance matching",
+   "pos": "noun phrase",
+   "ipa": "/ɪmˈpiːdəns ˈmætʃɪŋ/",
+   "meaning_vi": "phối hợp trở kháng",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Vai trò tai giữa chuyển âm từ không khí vào dịch tai trong ít hao tổn.",
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "impedance matching",
+     "vi_surface": "phối hợp trở kháng"
+    },
+    {
+     "sentence_id": "s9",
+     "surface": "impedance matching",
+     "vi_surface": "phối hợp trở kháng"
+    }
+   ]
+  },
+  {
+   "id": "conductive-hearing-loss",
+   "term": "conductive hearing loss",
+   "pos": "noun phrase",
+   "ipa": "/kənˈdʌktɪv ˈhɪrɪŋ lɔːs/",
+   "meaning_vi": "nghe kém dẫn truyền",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "conductive hearing loss",
+     "vi_surface": "nghe kém dẫn truyền"
+    }
+   ]
+  },
+  {
+   "id": "annular-ligament",
+   "term": "annular ligament",
+   "pos": "noun phrase",
+   "ipa": "/ˈænjələr ˈlɪɡəmənt/",
+   "meaning_vi": "dây chằng vòng",
+   "category": "anatomy",
+   "level": 2,
+   "morphology": [
+    {
+     "part": "annul-",
+     "type": "root",
+     "meaning_vi": "vòng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "annular ligament",
+     "vi_surface": "dây chằng vòng"
+    }
+   ]
+  },
+  {
+   "id": "stiffness",
+   "term": "stiffness",
+   "pos": "noun",
+   "ipa": "/ˈstɪfnəs/",
+   "meaning_vi": "độ cứng",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Tính chống biến dạng; chi phối đáp ứng ở tần số thấp.",
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "stiffness",
+     "vi_surface": "độ cứng"
+    }
+   ]
+  },
+  {
+   "id": "area-ratio",
+   "term": "area ratio",
+   "pos": "noun phrase",
+   "ipa": "/ˈɛəriə ˈreɪʃioʊ/",
+   "meaning_vi": "tỉ lệ diện tích",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Tỉ lệ diện tích màng nhĩ so với đế đạp, tăng áp lực khoảng 20 lần.",
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "area ratio",
+     "vi_surface": "tỉ lệ diện tích"
+    }
+   ]
+  },
+  {
+   "id": "volume-velocity",
+   "term": "volume velocity",
+   "pos": "noun phrase",
+   "ipa": "/ˈvɒljuːm vəˈlɒsɪti/",
+   "meaning_vi": "vận tốc thể tích",
+   "category": "physiology",
+   "level": 3,
+   "definition_vi": "Thể tích chất lỏng/khí dịch chuyển mỗi giây qua một bề mặt.",
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "volume velocity",
+     "vi_surface": "vận tốc thể tích"
+    },
+    {
+     "sentence_id": "s8",
+     "surface": "volume velocity",
+     "vi_surface": "vận tốc thể tích"
+    },
+    {
+     "sentence_id": "s9",
+     "surface": "volume velocity",
+     "vi_surface": "vận tốc thể tích"
+    }
+   ]
+  },
+  {
+   "id": "temporal-bone",
+   "term": "temporal bone",
+   "pos": "noun phrase",
+   "ipa": "/ˈtɛmpərəl boʊn/",
+   "meaning_vi": "xương thái dương",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Xương ở hai bên nền sọ, chứa tai giữa và tai trong.",
+   "morphology": [
+    {
+     "part": "tempor-",
+     "type": "root",
+     "meaning_vi": "thái dương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s11",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    }
+   ]
+  },
+  {
+   "id": "cholesteatoma",
+   "term": "cholesteatoma",
+   "pos": "noun",
+   "ipa": "/koʊˌlɛstiəˈtoʊmə/",
+   "meaning_vi": "cholesteatoma",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Khối biểu mô sừng hóa phát triển trong tai giữa, phá hủy xương.",
+   "morphology": [
+    {
+     "part": "chole-",
+     "type": "root",
+     "meaning_vi": "mật"
+    },
+    {
+     "part": "steat-",
+     "type": "root",
+     "meaning_vi": "mỡ"
+    },
+    {
+     "part": "-oma",
+     "type": "suffix",
+     "meaning_vi": "khối u"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s18",
+     "surface": "cholesteatoma",
+     "vi_surface": "cholesteatoma"
+    }
+   ]
+  },
+  {
+   "id": "prosthesis",
+   "term": "prosthesis",
+   "pos": "noun",
+   "ipa": "/prɑːsˈθiːsɪs/",
+   "meaning_vi": "trụ dẫn",
+   "category": "instrument",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s19",
+     "surface": "prosthesis",
+     "vi_surface": "trụ dẫn"
+    }
+   ]
+  }
+ ]
+}

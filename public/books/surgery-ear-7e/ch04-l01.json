@@ -1,0 +1,625 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch04",
+ "lesson_id": "ch04-l01",
+ "title_en": "Introduction",
+ "title_vi": "Mở đầu",
+ "specialty": "ent",
+ "source": {
+  "pages": "55-56"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "55"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s6",
+    "s7",
+    "s8"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s14"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s15"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s25",
+    "s26"
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "page_marker",
+   "page": "56"
+  },
+  {
+   "id": "b11",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s27"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s28",
+    "s29"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38",
+    "s39"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "figure",
+   "image": "images/ch04-l01-fig1.webp",
+   "alt_vi": "Hình 4.1 Một hệ khối lượng – lò xo đơn giản trao đổi năng lượng giữa thế năng của lò xo và động năng của khối lượng. Chu",
+   "caption_sentence_ids": [
+    "s45",
+    "s46"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Introduction",
+   "vi": "Mở đầu"
+  },
+  {
+   "id": "s2",
+   "en": "Every surgeon, when operating on the middle ear, is essentially performing mechanical engineering by manipulating a lever to maximize acoustic power transfer from the external ear canal through the middle ear to the inner ear.",
+   "vi": "Khi phẫu thuật tai giữa, mỗi phẫu thuật viên về bản chất đang làm công việc của một kỹ sư cơ khí: thao tác trên một hệ đòn bẩy nhằm tối đa hóa việc truyền công suất âm học từ ống tai ngoài, qua tai giữa, tới tai trong."
+  },
+  {
+   "id": "s3",
+   "en": "Pathology that results in conductive hearing loss also affects this mechanical lever function.",
+   "vi": "Các bệnh lý gây nghe kém dẫn truyền cũng ảnh hưởng đến chức năng đòn bẩy cơ học này."
+  },
+  {
+   "id": "s4",
+   "en": "Many ear surgeons would appreciate sufficient background in middle ear mechanics to understand the interventions they routinely perform and the effects of pathology on the engineering principles involved.",
+   "vi": "Nhiều phẫu thuật viên tai hẳn sẽ thấy hữu ích khi có đủ nền tảng về cơ học tai giữa để hiểu những can thiệp mà họ thực hiện thường quy, cũng như tác động của bệnh lý lên các nguyên lý kỹ thuật liên quan."
+  },
+  {
+   "id": "s5",
+   "en": "The basic science literature in this area is often inaccessible without a basic grasp of some fundamental concepts about the physics of the middle ear.",
+   "vi": "Y văn khoa học cơ bản trong lĩnh vực này thường khó tiếp cận nếu không nắm được một số khái niệm nền tảng về vật lý của tai giữa."
+  },
+  {
+   "id": "s6",
+   "en": "While not addressed in this chapter, it is worth remembering that otologists tend to ignore the contributions of the external ear canal to hearing because its length and shape are not usually manipulated for hearing results.",
+   "vi": "Dù không được đề cập trong chương này, cần nhớ rằng các nhà tai học thường bỏ qua đóng góp của ống tai ngoài vào sức nghe, vì chiều dài và hình dạng của ống tai thường không được thay đổi nhằm mục đích cải thiện thính lực."
+  },
+  {
+   "id": "s7",
+   "en": "Not only do the resonances of the pinna and ear canal help sound localization, the conchal resonances increase sound pressure at the entrance to the ear canal by up to 10 dB, and ear canal resonances reach up to 20 dB at 2700 Hz [1, 2].",
+   "vi": "Cộng hưởng của vành tai và ống tai không chỉ giúp định vị âm thanh: cộng hưởng của xoăn tai làm tăng áp suất âm ở lối vào ống tai tới 10 dB, và cộng hưởng ống tai đạt tới 20 dB ở 2700 Hz [1, 2]."
+  },
+  {
+   "id": "s8",
+   "en": "In selected frequencies, these effects may be as large as middle ear pressure gains.",
+   "vi": "Ở một số tần số nhất định, các hiệu ứng này có thể lớn ngang với mức khuếch đại áp suất của tai giữa."
+  },
+  {
+   "id": "s9",
+   "en": "Clearly, middle ear reconstruction is not easy.",
+   "vi": "Rõ ràng, tái tạo tai giữa không hề dễ."
+  },
+  {
+   "id": "s10",
+   "en": "Otherwise, predictably good results would be the norm, and in reality, they certainly are not [3].",
+   "vi": "Nếu không, kết quả tốt và dự đoán được hẳn đã là chuyện thường, nhưng thực tế chắc chắn không phải vậy [3]."
+  },
+  {
+   "id": "s11",
+   "en": "Most work on middle ear mechanics has been performed on normal middle ears in cadaveric temporal bones, and much of the data reviewed here are from such experiments.",
+   "vi": "Phần lớn các nghiên cứu về cơ học tai giữa được thực hiện trên tai giữa bình thường của xương thái dương tử thi, và nhiều dữ liệu được điểm lại ở đây đến từ các thực nghiệm như vậy."
+  },
+  {
+   "id": "s12",
+   "en": "In practice, however, surgeons deal with abnormal middle ears due to scarring, poor ventilation, and fluid, which can dominate postoperative hearing results through their mechanical effects.",
+   "vi": "Tuy nhiên, trong thực hành, phẫu thuật viên phải xử lý những tai giữa bất thường do sẹo, thông khí kém và dịch, là những yếu tố có thể chi phối kết quả thính lực sau mổ thông qua tác động cơ học của chúng."
+  },
+  {
+   "id": "s13",
+   "en": "In fact, much of middle ear surgery is a balance between hearing outcomes and achieving stability of the middle ear (e.g. “propping up” prostheses, large cartilage grafts to reconstruct the scutum), the latter of which can come with an acoustic/mechanical price.",
+   "vi": "Trên thực tế, phần lớn phẫu thuật tai giữa là sự cân bằng giữa kết quả thính lực và việc đạt được sự ổn định của tai giữa (ví dụ “chống đỡ” trụ dẫn, dùng mảnh ghép sụn lớn để tái tạo tường thượng nhĩ), và điều sau có thể phải trả giá về mặt âm học/cơ học."
+  },
+  {
+   "id": "s14",
+   "en": "In the following section, we will review some basic concepts in acoustics and mechanics.",
+   "vi": "Trong phần sau, chúng tôi điểm lại một số khái niệm cơ bản về âm học và cơ học."
+  },
+  {
+   "id": "s15",
+   "en": "Decibels (dB)",
+   "vi": "Decibel (dB)"
+  },
+  {
+   "id": "s16",
+   "en": "Many numbers in otology are expressed in dB, which behave very differently from the linear number systems that are used in everyday life.",
+   "vi": "Nhiều đại lượng trong tai học được biểu thị bằng dB, vốn vận hành rất khác so với hệ số tuyến tính dùng trong đời sống hằng ngày."
+  },
+  {
+   "id": "s17",
+   "en": "A decibel is the log of a <i>ratio</i> of the <i>mea-sured number</i> divided by a <i>reference number</i>.",
+   "vi": "Decibel là logarit của một <i>tỉ số</i> giữa <i>giá trị đo được</i> và một <i>giá trị tham chiếu</i> ."
+  },
+  {
+   "id": "s18",
+   "en": "Different types of dBs simply have different reference numbers.",
+   "vi": "Các loại dB khác nhau chỉ đơn giản là có giá trị tham chiếu khác nhau."
+  },
+  {
+   "id": "s19",
+   "en": "For instance, dB SPL uses a fixed sound pressure as its reference and is 20*Log 10 of the ratio [sound pressure in pascals/reference pressure of 0.00002 pascals]. dB HL (hearing level), which is used on audiograms, replaces the reference of 0.00002 pascals with a sound pressure level that an “average healthy” person can hear for each frequency.",
+   "vi": "Chẳng hạn, dB SPL dùng một áp suất âm cố định làm tham chiếu và bằng 20*Log 10 của tỉ số [áp suất âm tính bằng pascal/áp suất tham chiếu 0,00002 pascal]. dB HL (mức nghe, hearing level), được dùng trên thính lực đồ, thay tham chiếu 0,00002 pascal bằng mức áp suất âm mà một người “khỏe mạnh trung bình” nghe được ở mỗi tần số."
+  },
+  {
+   "id": "s20",
+   "en": "Decibels grow and shrink on a log scale, so an increase of 6 dB SPL is actually a doubling in sound pressure, and +20 dB is tenfold change in sound pressure.",
+   "vi": "Decibel tăng và giảm theo thang logarit, vì vậy tăng 6 dB SPL thực ra là áp suất âm tăng gấp đôi, và +20 dB là áp suất âm thay đổi gấp mười lần."
+  },
+  {
+   "id": "s21",
+   "en": "Increasing from 0 to +20 dB SPL is a tenfold increase, and going from +20 dB to +40 dB SPL is another tenfold increase again from the first increase (100× original), a much bigger arithmetic change than the first +20 dB.",
+   "vi": "Tăng từ 0 lên +20 dB SPL là tăng gấp mười lần, và đi từ +20 dB lên +40 dB SPL lại là tăng thêm mười lần nữa so với lần tăng đầu (100× ban đầu), một thay đổi số học lớn hơn nhiều so với +20 dB đầu tiên."
+  },
+  {
+   "id": "s22",
+   "en": "The actual linear arithmetic change for a given dB increase depends on the level where the measurement is starting.",
+   "vi": "Thay đổi số học tuyến tính thực sự ứng với một mức tăng dB nhất định phụ thuộc vào mức xuất phát của phép đo."
+  },
+  {
+   "id": "s23",
+   "en": "If the measured number is smaller than the reference, then the ratio will be less than 1, and the log of numbers less than 1 is negative. dB values can be positive as well as negative.",
+   "vi": "Nếu giá trị đo được nhỏ hơn giá trị tham chiếu thì tỉ số sẽ nhỏ hơn 1, và logarit của số nhỏ hơn 1 là số âm."
+  },
+  {
+   "id": "s24",
+   "en": "Decibels have the advantage of being symmetric, in that +20 dB is a ten-fold increase in SPL, and 20 dB is a ten-fold decrease in SPL.",
+   "vi": "Giá trị dB có thể dương cũng như âm. Decibel có ưu điểm là đối xứng, theo nghĩa +20 dB là SPL tăng mười lần và −20 dB là SPL giảm mười lần."
+  },
+  {
+   "id": "s25",
+   "en": "The non-linearity of decibels is important to appreciate, as otologists may not think that a 6 dB improvement is much change in hearing (and in fact, human loudness perception seems to work more on a log than linear scale), while it is actually a doubling in sound pressure.",
+   "vi": "Cần hiểu rõ tính phi tuyến của decibel, vì các nhà tai học có thể cho rằng cải thiện 6 dB không phải là thay đổi lớn về sức nghe (và thực tế, cảm nhận độ to của con người dường như vận hành theo thang logarit hơn là tuyến tính), trong khi đó thực ra là áp suất âm tăng gấp đôi."
+  },
+  {
+   "id": "s26",
+   "en": "Hence, a hearing aid producing 6 dB more SPL requires twice as much power, and a 20 dB increase in hearing level is actually a ten-fold increase in acoustic power reaching the cochlea.",
+   "vi": "Do đó, một máy trợ thính tạo ra SPL cao hơn 6 dB cần công suất gấp đôi, và tăng 20 dB mức nghe thực ra là công suất âm học đến ốc tai tăng gấp mười lần."
+  },
+  {
+   "id": "s27",
+   "en": "Vibrations",
+   "vi": "Dao động"
+  },
+  {
+   "id": "s28",
+   "en": "If a mass is disturbed from rest and is connected to restoring forces (generically “springs”), then it will be pulled back to its original position.",
+   "vi": "Nếu một khối lượng bị làm lệch khỏi trạng thái nghỉ và được nối với các lực hồi phục (gọi chung là “lò xo”), nó sẽ bị kéo trở lại vị trí ban đầu."
+  },
+  {
+   "id": "s29",
+   "en": "Because masses have inertia, they will overshoot this initial point on their return until their motion is reversed again by the springs, again overshooting in the opposite direction and, in turn, causing a to-and-fro motion (Fig. 4.1).",
+   "vi": "Vì khối lượng có quán tính, khi quay về nó sẽ vượt quá điểm ban đầu này cho đến khi chuyển động bị lò xo đảo chiều lần nữa, rồi lại vượt quá theo hướng ngược lại, và cứ thế tạo nên chuyển động qua lại (Hình 4.1)."
+  },
+  {
+   "id": "s30",
+   "en": "Essentially, energy is being exchanged between the mass and the springs.",
+   "vi": "Về bản chất, năng lượng được trao đổi giữa khối lượng và lò xo."
+  },
+  {
+   "id": "s31",
+   "en": "This back-and-forth movement is a vibration, and if we plot the displacement of a part of the system against time, we will plot a sine wave.",
+   "vi": "Chuyển động qua lại này là một dao động, và nếu vẽ độ dịch chuyển của một phần hệ thống theo thời gian, ta sẽ được một sóng hình sin."
+  },
+  {
+   "id": "s32",
+   "en": "Air is one such mass spring system (supplying both the mass and the springs by its compliance), and acoustic sound is a manifestation of this vibration.",
+   "vi": "Không khí là một hệ khối lượng – lò xo như vậy (cung cấp cả khối lượng lẫn lò xo nhờ độ thông thuận của nó), và âm thanh là biểu hiện của dao động này."
+  },
+  {
+   "id": "s33",
+   "en": "A sinusoid can be characterized by three features: its amplitude, its frequency, and its phase.",
+   "vi": "Một sóng hình sin được đặc trưng bởi ba yếu tố: biên độ, tần số và pha."
+  },
+  {
+   "id": "s34",
+   "en": "Figure 4.1 shows these generically.",
+   "vi": "Hình 4.1 minh họa chung các yếu tố này."
+  },
+  {
+   "id": "s35",
+   "en": "The phase is always relative to some other time varying signal (i.e. it leads or lags the other signal in time).",
+   "vi": "Pha luôn mang tính tương đối so với một tín hiệu biến thiên theo thời gian khác (tức là nó sớm hoặc trễ so với tín hiệu kia về thời gian)."
+  },
+  {
+   "id": "s36",
+   "en": "Physicists often plot displacement, velocity, or acceleration of such a system.",
+   "vi": "Các nhà vật lý thường vẽ độ dịch chuyển, vận tốc hoặc gia tốc của một hệ như vậy."
+  },
+  {
+   "id": "s37",
+   "en": "Velocity leads displacement by 90°, (i.e. velocity is minimal when the mass is at rest at the ends of its displacement cycle), and acceleration leads velocity by 90° again.",
+   "vi": "Vận tốc sớm pha hơn độ dịch chuyển 90° (tức là vận tốc cực tiểu khi khối lượng dừng lại ở hai đầu chu kỳ dịch chuyển), và gia tốc lại sớm pha hơn vận tốc 90°."
+  },
+  {
+   "id": "s38",
+   "en": "Typically, in the ear, we tend to plot the phase of the vibration velocity (rather than displacement or acceleration) relative to the force that is causing the forced vibration, which is the sound pressure.",
+   "vi": "Thông thường, ở tai, chúng ta vẽ pha của vận tốc dao động (thay vì độ dịch chuyển hay gia tốc) so với lực gây ra dao động cưỡng bức, tức là áp suất âm."
+  },
+  {
+   "id": "s39",
+   "en": "This phase can tell us important information about the mechanics of the system, as described below.",
+   "vi": "Pha này có thể cho biết những thông tin quan trọng về cơ học của hệ thống, như mô tả dưới đây."
+  },
+  {
+   "id": "s40",
+   "en": "If vibrations have phase, then how they interact when added depends on their relative phases.",
+   "vi": "Vì dao động có pha, cách chúng tương tác khi cộng lại phụ thuộc vào pha tương đối của chúng."
+  },
+  {
+   "id": "s41",
+   "en": "For instance, vibrations can reflect the edges of structures and meet oncoming vibrations, and if they are in phase (0 or 360°), they will sum, and if they are out of phase (180°), they will cancel each other out.",
+   "vi": "Chẳng hạn, dao động có thể phản xạ ở bờ của cấu trúc và gặp các dao động đang tới; nếu chúng cùng pha (0 hoặc 360°), chúng sẽ cộng lại, còn nếu ngược pha (180°), chúng sẽ triệt tiêu lẫn nhau."
+  },
+  {
+   "id": "s42",
+   "en": "This will cause nodes of high vibration and antinodes of low vibration amplitude on structures, unless the frequency is so low that the whole structure is vibrating as just one part of the wave and moving together (in-phase motion).",
+   "vi": "Điều này tạo ra các nút có dao động lớn và các bụng có biên độ dao động nhỏ trên cấu trúc, trừ khi tần số thấp đến mức toàn bộ cấu trúc dao động như chỉ một phần của sóng và chuyển động cùng nhau (chuyển động cùng pha)."
+  },
+  {
+   "id": "s43",
+   "en": "If all parts move in phase and with the same amplitude, then this is called rigid body vibration (e.g. the skull at low frequencies in bone conduction hearing).",
+   "vi": "Nếu mọi phần chuyển động cùng pha và cùng biên độ, đó gọi là dao động vật rắn (ví dụ hộp sọ ở tần số thấp trong nghe qua đường xương)."
+  },
+  {
+   "id": "s44",
+   "en": "Essentially, all structures will break up into vibrating subunits at high frequencies, and at what frequency this happens is dependent on the mechanical properties of the structure.",
+   "vi": "Về bản chất, mọi cấu trúc đều sẽ tách thành các tiểu đơn vị dao động ở tần số cao, và điều này xảy ra ở tần số nào phụ thuộc vào tính chất cơ học của cấu trúc."
+  },
+  {
+   "id": "s45",
+   "en": "<b>Fig. 4.1</b> A simple mass spring system exchanges energy between potential energy of the springs and kinetic energy of the mass.",
+   "vi": "<b>Hình 4.1</b> Một hệ khối lượng – lò xo đơn giản trao đổi năng lượng giữa thế năng của lò xo và động năng của khối lượng."
+  },
+  {
+   "id": "s46",
+   "en": "Its motion is tracked by a sine wave, in which displacement lags velocity by 90° and velocity lags acceleration by 90°",
+   "vi": "Chuyển động của nó được mô tả bằng một sóng hình sin, trong đó độ dịch chuyển trễ hơn vận tốc 90° và vận tốc trễ hơn gia tốc 90°"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "conductive-hearing-loss",
+   "term": "conductive hearing loss",
+   "pos": "noun phrase",
+   "ipa": "/kənˈdʌktɪv ˈhɪrɪŋ lɔːs/",
+   "meaning_vi": "nghe kém dẫn truyền",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "conductive hearing loss",
+     "vi_surface": "nghe kém dẫn truyền"
+    }
+   ]
+  },
+  {
+   "id": "otologist",
+   "term": "otologist",
+   "pos": "noun",
+   "ipa": "/oʊˈtɑːlədʒɪst/",
+   "meaning_vi": "bác sĩ tai học",
+   "category": "academic",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "ot(o)-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-logist",
+     "type": "suffix",
+     "meaning_vi": "người chuyên về"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s6",
+     "surface": "otologists",
+     "vi_surface": "nhà tai học"
+    },
+    {
+     "sentence_id": "s25",
+     "surface": "otologists",
+     "vi_surface": "nhà tai học"
+    }
+   ]
+  },
+  {
+   "id": "sound-localization",
+   "term": "sound localization",
+   "pos": "noun phrase",
+   "ipa": "/saʊnd ˌloʊkəlaɪˈzeɪʃən/",
+   "meaning_vi": "định vị âm",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Khả năng xác định hướng nguồn âm.",
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "sound localization",
+     "vi_surface": "định vị âm"
+    }
+   ]
+  },
+  {
+   "id": "reconstruction",
+   "term": "reconstruction",
+   "pos": "noun",
+   "ipa": "/ˌriːkənˈstrʌkʃən/",
+   "meaning_vi": "tái tạo",
+   "category": "procedure",
+   "level": 1,
+   "definition_vi": "Phục hồi cấu trúc dẫn truyền của tai giữa.",
+   "morphology": [
+    {
+     "part": "re-",
+     "type": "prefix",
+     "meaning_vi": "lại"
+    },
+    {
+     "part": "construct",
+     "type": "root",
+     "meaning_vi": "dựng"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "reconstruction",
+     "vi_surface": "tái tạo"
+    }
+   ]
+  },
+  {
+   "id": "temporal-bone",
+   "term": "temporal bone",
+   "pos": "noun phrase",
+   "ipa": "/ˈtɛmpərəl boʊn/",
+   "meaning_vi": "xương thái dương",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Xương ở hai bên nền sọ, chứa tai giữa và tai trong.",
+   "morphology": [
+    {
+     "part": "tempor-",
+     "type": "root",
+     "meaning_vi": "thái dương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s11",
+     "surface": "temporal bones",
+     "vi_surface": "xương thái dương"
+    }
+   ]
+  },
+  {
+   "id": "postoperative",
+   "term": "postoperative",
+   "pos": "adjective",
+   "ipa": "/poʊstˈɑːpərətɪv/",
+   "meaning_vi": "hậu phẫu",
+   "category": "academic",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "post-",
+     "type": "prefix",
+     "meaning_vi": "sau"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "postoperative",
+     "vi_surface": "sau mổ"
+    }
+   ]
+  },
+  {
+   "id": "graft",
+   "term": "graft",
+   "pos": "noun",
+   "ipa": "/ɡræft/",
+   "meaning_vi": "mảnh ghép",
+   "category": "procedure",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "grafts",
+     "vi_surface": "mảnh ghép"
+    }
+   ]
+  },
+  {
+   "id": "prosthesis",
+   "term": "prosthesis",
+   "pos": "noun",
+   "ipa": "/prɑːsˈθiːsɪs/",
+   "meaning_vi": "trụ dẫn",
+   "category": "instrument",
+   "level": 2,
+   "occurrences": [
+    {
+     "sentence_id": "s13",
+     "surface": "prostheses",
+     "vi_surface": "trụ dẫn"
+    }
+   ]
+  },
+  {
+   "id": "otology",
+   "term": "otology",
+   "pos": "noun",
+   "ipa": "/oʊˈtɑːlədʒi/",
+   "meaning_vi": "tai học",
+   "category": "academic",
+   "level": 1,
+   "definition_vi": "Chuyên ngành nghiên cứu và điều trị bệnh tai.",
+   "morphology": [
+    {
+     "part": "ot(o)-",
+     "type": "root",
+     "meaning_vi": "tai"
+    },
+    {
+     "part": "-logy",
+     "type": "suffix",
+     "meaning_vi": "môn học"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s16",
+     "surface": "otology",
+     "vi_surface": "tai học"
+    }
+   ]
+  },
+  {
+   "id": "cochlea",
+   "term": "cochlea",
+   "pos": "noun",
+   "ipa": "/ˈkoʊkliə/",
+   "meaning_vi": "ốc tai",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Phần tai trong hình xoắn ốc, chứa cơ quan thính giác.",
+   "occurrences": [
+    {
+     "sentence_id": "s26",
+     "surface": "cochlea",
+     "vi_surface": "ốc tai"
+    }
+   ]
+  },
+  {
+   "id": "compliance",
+   "term": "compliance",
+   "pos": "noun",
+   "ipa": "/kəmˈplaɪəns/",
+   "meaning_vi": "độ thông thuận",
+   "category": "physiology",
+   "level": 2,
+   "definition_vi": "Mức dễ dịch chuyển của hệ màng nhĩ – xương con khi có áp lực.",
+   "occurrences": [
+    {
+     "sentence_id": "s32",
+     "surface": "compliance",
+     "vi_surface": "độ thông thuận"
+    }
+   ]
+  }
+ ]
+}

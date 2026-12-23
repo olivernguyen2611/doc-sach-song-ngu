@@ -1326,6 +1326,40 @@
    ]
   },
   {
+   "id": "temporal-bone",
+   "term": "temporal bone",
+   "pos": "noun phrase",
+   "ipa": "/ˈtɛmpərəl boʊn/",
+   "meaning_vi": "xương thái dương",
+   "category": "anatomy",
+   "level": 1,
+   "definition_vi": "Xương ở hai bên nền sọ, chứa tai giữa và tai trong.",
+   "morphology": [
+    {
+     "part": "tempor-",
+     "type": "root",
+     "meaning_vi": "thái dương"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    },
+    {
+     "sentence_id": "s33",
+     "surface": "Temporal Bone",
+     "vi_surface": "xương thái dương"
+    },
+    {
+     "sentence_id": "s75",
+     "surface": "temporal bone",
+     "vi_surface": "xương thái dương"
+    }
+   ]
+  },
+  {
    "id": "internal-auditory-canal",
    "term": "internal auditory canal",
    "pos": "noun phrase",
@@ -1589,18 +1623,19 @@
    ]
   },
   {
-   "id": "rudimentary",
-   "term": "rudimentary",
-   "pos": "adjective",
-   "ipa": "/ˌruːdɪˈmɛntəri/",
-   "meaning_vi": "thô sơ",
+   "id": "variant",
+   "term": "variant",
+   "pos": "noun",
+   "ipa": "/ˈvɛəriənt/",
+   "meaning_vi": "biến thể",
    "category": "academic",
-   "level": 2,
+   "level": 1,
+   "definition_vi": "Thay đổi trong trình tự ADN so với trình tự tham chiếu.",
    "occurrences": [
     {
-     "sentence_id": "s18",
-     "surface": "rudimentary",
-     "vi_surface": "thô sơ"
+     "sentence_id": "s20",
+     "surface": "variant",
+     "vi_surface": "biến thể"
     }
    ]
   },
@@ -1862,29 +1897,6 @@
      "sentence_id": "s58",
      "surface": "middle meningeal artery",
      "vi_surface": "động mạch màng não giữa"
-    }
-   ]
-  },
-  {
-   "id": "antihelix",
-   "term": "antihelix",
-   "pos": "noun",
-   "ipa": "/ˌæntiˈhiːlɪks/",
-   "meaning_vi": "đối luân",
-   "category": "anatomy",
-   "level": 2,
-   "morphology": [
-    {
-     "part": "anti-",
-     "type": "prefix",
-     "meaning_vi": "đối diện"
-    }
-   ],
-   "occurrences": [
-    {
-     "sentence_id": "s32",
-     "surface": "antihelix",
-     "vi_surface": "đối luân"
     }
    ]
   },

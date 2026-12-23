@@ -1,0 +1,842 @@
+{
+ "schema_version": 1,
+ "book_id": "surgery-ear-7e",
+ "chapter_id": "ch08",
+ "lesson_id": "ch08-l02",
+ "title_en": "Hearing Genetics: The Big Picture",
+ "title_vi": "Di truyền học thính giác: bức tranh tổng thể",
+ "specialty": "ent",
+ "source": {
+  "pages": "117-119"
+ },
+ "created_at": "2026-12-23",
+ "blocks": [
+  {
+   "id": "b1",
+   "type": "page_marker",
+   "page": "117"
+  },
+  {
+   "id": "b2",
+   "type": "heading",
+   "level": 1,
+   "sentence_ids": [
+    "s1"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s5"
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11"
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s12"
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s13",
+    "s14"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s15",
+    "s16",
+    "s17"
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s18",
+    "s19",
+    "s20",
+    "s21"
+   ]
+  },
+  {
+   "id": "b9",
+   "type": "page_marker",
+   "page": "118"
+  },
+  {
+   "id": "b10",
+   "type": "figure",
+   "image": "images/ch08-l02-fig1.webp",
+   "alt_vi": "Hình 8.1 Sơ đồ các nguyên nhân gây nghe kém nói chung, với phân nhóm nghe kém di truyền thành các dạng hội chứng và khôn",
+   "caption_sentence_ids": [
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27"
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s28",
+    "s29",
+    "s30",
+    "s31"
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s32"
+   ]
+  },
+  {
+   "id": "b13",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37"
+   ]
+  },
+  {
+   "id": "b14",
+   "type": "heading",
+   "level": 2,
+   "sentence_ids": [
+    "s38"
+   ]
+  },
+  {
+   "id": "b15",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s39",
+    "s40"
+   ]
+  },
+  {
+   "id": "b16",
+   "type": "page_marker",
+   "page": "119"
+  },
+  {
+   "id": "b17",
+   "type": "figure",
+   "image": "images/ch08-l02-fig2.webp",
+   "alt_vi": "Hình 8.2 Danh sách các gen gây nghe kém không hội chứng đã biết tính đến tháng 8 năm 2024. Các gen lặn nhiễm sắc thể thư",
+   "caption_sentence_ids": [
+    "s41",
+    "s42",
+    "s43",
+    "s44",
+    "s45",
+    "s46",
+    "s47",
+    "s48",
+    "s49",
+    "s50",
+    "s51",
+    "s52",
+    "s53",
+    "s54",
+    "s55"
+   ]
+  },
+  {
+   "id": "b18",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s56",
+    "s57",
+    "s58",
+    "s59"
+   ]
+  },
+  {
+   "id": "b19",
+   "type": "paragraph",
+   "sentence_ids": [
+    "s60"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "en": "Hearing Genetics: The Big Picture",
+   "vi": "Di truyền học thính giác: bức tranh tổng thể"
+  },
+  {
+   "id": "s2",
+   "en": "For over 60% of deaf or hard of hearing children, there is an identifiable genetic cause [1].",
+   "vi": "Ở hơn 60% trẻ điếc hoặc nghe kém, có thể xác định được nguyên nhân di truyền [1]."
+  },
+  {
+   "id": "s3",
+   "en": "For 70% of individuals who are deaf or hard of hearing, hearing loss will be the only condition, and this is called non-syndromic hearing loss.",
+   "vi": "Ở 70% người điếc hoặc nghe kém, nghe kém là bệnh lý duy nhất, và được gọi là nghe kém không hội chứng (non-syndromic)."
+  },
+  {
+   "id": "s4",
+   "en": "For 30% of individuals who are deaf or hard of hearing, their hearing loss will be part of a constellation of clinical findings and is called syndromic hearing loss.",
+   "vi": "Ở 30% người điếc hoặc nghe kém, nghe kém là một phần của một tập hợp các biểu hiện lâm sàng và được gọi là nghe kém hội chứng (syndromic)."
+  },
+  {
+   "id": "s5",
+   "en": "Thus, for the majority of deaf or hard of hearing individuals, there will be a genetic basis of hearing loss and for a third of individuals with genetic hearing loss, the hearing loss will be part of a syndrome (Fig. 8.1).",
+   "vi": "Như vậy, ở đa số người điếc hoặc nghe kém sẽ có cơ sở di truyền của nghe kém, và ở một phần ba số người nghe kém di truyền, nghe kém sẽ là một phần của một hội chứng (Hình 8.1)."
+  },
+  {
+   "id": "s6",
+   "en": "There are over 400 forms of syndromic hearing loss [14].",
+   "vi": "Có hơn 400 dạng nghe kém hội chứng [14]."
+  },
+  {
+   "id": "s7",
+   "en": "Usher syndrome, a condition characterized by congenital hearing loss followed by retinitis pigmentosa, is found in 4–11% of deaf or hard of hearing individuals [15].",
+   "vi": "Hội chứng Usher, một bệnh đặc trưng bởi nghe kém bẩm sinh sau đó là viêm võng mạc sắc tố, gặp ở 4–11% người điếc hoặc nghe kém [15]."
+  },
+  {
+   "id": "s8",
+   "en": "Branchiooto-renal syndrome, a condition characterized by abnormalities of the pinna, ear tags or pits, branchial arch remnants, and sometimes renal anomalies that can lead to end stage kidney disease, has a prevalence of less than 1% of deaf/hard of hearing individuals [16].",
+   "vi": "Hội chứng mang – tai – thận (branchio-oto-renal), một bệnh đặc trưng bởi bất thường loa tai, mấu thừa hoặc lỗ rò trước tai, di tích cung mang và đôi khi bất thường thận có thể dẫn tới bệnh thận giai đoạn cuối, có tỉ lệ dưới 1% người điếc/nghe kém [16]."
+  },
+  {
+   "id": "s9",
+   "en": "Pendred syndrome, the association of hearing loss with enlarged vestibular aqueduct and thyroid goiter, is the second-most common cause of sensorineural hearing loss [17].",
+   "vi": "Hội chứng Pendred, sự kết hợp giữa nghe kém với giãn cống tiền đình, là nguyên nhân phổ biến thứ hai của nghe kém tiếp nhận [17]."
+  },
+  {
+   "id": "s10",
+   "en": "Thus, all patients will present with hearing loss, but it is difficult to detect that a syndromic cause of hearing loss is present, a priori, and it is clinically difficult to determine if a child who is deaf or hard of hearing has a syndromic or non-syndromic form of hearing loss.",
+   "vi": "Như vậy, mọi bệnh nhân đều biểu hiện nghe kém, nhưng khó phát hiện trước rằng có một nguyên nhân hội chứng, và trên lâm sàng khó xác định một trẻ điếc hoặc nghe kém có dạng nghe kém hội chứng hay không hội chứng."
+  },
+  {
+   "id": "s11",
+   "en": "For individuals with syndromic hearing loss, genetic testing may be the only way to determine if a deaf/hard of hearing individual is at risk for a syndrome prior to the onset of other symptoms (Fig. 8.1).",
+   "vi": "Với người nghe kém hội chứng, xét nghiệm di truyền có thể là cách duy nhất để xác định một người điếc/nghe kém có nguy cơ mắc một hội chứng hay không trước khi các triệu chứng khác khởi phát (Hình 8.1)."
+  },
+  {
+   "id": "s12",
+   "en": "Recessive Pathogenic Variants Associated with Hearing Loss",
+   "vi": "Các biến thể gây bệnh lặn liên quan đến nghe kém"
+  },
+  {
+   "id": "s13",
+   "en": "To date, the majority of genes associated with congenital hearing loss are inherited in an autosomal-recessive manner.",
+   "vi": "Cho đến nay, phần lớn các gen liên quan đến nghe kém bẩm sinh được di truyền theo kiểu lặn nhiễm sắc thể thường."
+  },
+  {
+   "id": "s14",
+   "en": "Autosomal-recessive inheritance requires pathogenic variants in both copies of the gene, one from each parent, to have a condition.",
+   "vi": "Di truyền lặn nhiễm sắc thể thường đòi hỏi biến thể gây bệnh ở cả hai bản sao của gen, mỗi bản từ một bố mẹ, thì mới mắc bệnh."
+  },
+  {
+   "id": "s15",
+   "en": "Curated lists of hearing loss genes can be identified through ClinGen [18] and the Hereditary Hearing Loss Homepage [4].",
+   "vi": "Danh sách các gen gây nghe kém đã được thẩm định có thể tra cứu qua ClinGen [18] và Hereditary Hearing Loss Homepage [4]."
+  },
+  {
+   "id": "s16",
+   "en": "The phenotype most typically associated with recessive hearing loss is congenital onset bilateral sensorineural hearing loss, but there are few exceptions.",
+   "vi": "Kiểu hình thường liên quan nhất với nghe kém lặn là nghe kém tiếp nhận hai bên khởi phát bẩm sinh, nhưng có một vài ngoại lệ."
+  },
+  {
+   "id": "s17",
+   "en": "The highest prevalence of recessive hearing loss can be found in infants with congenital profound sensorineural hearing loss [19, 20].",
+   "vi": "Tỉ lệ nghe kém lặn cao nhất gặp ở trẻ nhũ nhi bị nghe kém tiếp nhận sâu bẩm sinh [19, 20]."
+  },
+  {
+   "id": "s18",
+   "en": "The genes associated with recessive hearing loss as of August 2024 are catalogued in Fig. 8.2.",
+   "vi": "Các gen liên quan đến nghe kém lặn tính đến tháng 8 năm 2024 được liệt kê trong Hình 8.2."
+  },
+  {
+   "id": "s19",
+   "en": "Curated genes that Causes of Deafness/Hard of Hearing have been associated with hearing loss are noted.",
+   "vi": "Các gen đã được thẩm định Nguyên nhân điếc/nghe kém liên quan đến nghe kém đều được ghi chú."
+  },
+  {
+   "id": "s20",
+   "en": "This list is dynamic and genes that were once believed to be associated with hearing loss, such as <i>MYO1A</i> and <i>TSPEAR</i> are now disputed [21].",
+   "vi": "Danh sách này luôn thay đổi, và những gen từng được cho là liên quan đến nghe kém, như <i>MYO1A</i> và <i>TSPEAR</i>, nay đang bị tranh cãi [21]."
+  },
+  {
+   "id": "s21",
+   "en": "Efforts, such as ClinGen [22], make use of expert panels to review published data and have established criteria to determine if a gene is truly associated with hearing loss or not [4].",
+   "vi": "Các nỗ lực như ClinGen [22] sử dụng các hội đồng chuyên gia để rà soát dữ liệu đã công bố và đã thiết lập các tiêu chí để xác định một gen có thực sự liên quan đến nghe kém hay không [4]."
+  },
+  {
+   "id": "s22",
+   "en": "<b>Fig. 8.1</b> Flow chart showing causes of hearing loss overall with a breakdown of genetic hearing loss divided by syndromic and non-syndromic forms.",
+   "vi": "<b>Hình 8.1</b> Sơ đồ các nguyên nhân gây nghe kém nói chung, với phân nhóm nghe kém di truyền thành các dạng hội chứng và không hội chứng."
+  },
+  {
+   "id": "s23",
+   "en": "(Adapted from <i>Neurogenetics for the Practitioner.</i>",
+   "vi": "(Phỏng theo <i>Neurogenetics for the Practitioner.</i>"
+  },
+  {
+   "id": "s24",
+   "en": "Ed.",
+   "vi": "Ed."
+  },
+  {
+   "id": "s25",
+   "en": "Pastores GM.",
+   "vi": "Pastores GM."
+  },
+  {
+   "id": "s26",
+   "en": "Elsevier.",
+   "vi": "Elsevier."
+  },
+  {
+   "id": "s27",
+   "en": "2024)",
+   "vi": "2024)"
+  },
+  {
+   "id": "s28",
+   "en": "Criteria to determine whether a variant within a specific gene is pathogenic include previous identification in other affected individuals, relatively low prevalence of the variant in a population, significant impact on gene function through established laboratory assays or impact on gene function in animal models.",
+   "vi": "Các tiêu chí xác định một biến thể trong một gen cụ thể có gây bệnh hay không bao gồm: đã được phát hiện trước đó ở những người bệnh khác, tần suất biến thể trong quần thể tương đối thấp, ảnh hưởng đáng kể đến chức năng gen qua các xét nghiệm labo đã được chuẩn hóa, hoặc ảnh hưởng đến chức năng gen trên mô hình động vật."
+  },
+  {
+   "id": "s29",
+   "en": "A great deal of research effort is ongoing to determine whether variants are pathogenic or benign [10, 23].",
+   "vi": "Rất nhiều nỗ lực nghiên cứu đang được tiến hành để xác định các biến thể là gây bệnh hay lành tính [10, 23]."
+  },
+  {
+   "id": "s30",
+   "en": "Databases such as ClinVar (https://www.ncbi.nlm.nih. gov/clinvar/), ClinGen (https://clinicalgenome.org/), and the Deafness Variation Database (http://deafnessvariationdatabase.org/) maintain curated lists of benign, likely benign, unknown significance, pathogenic, and likely pathogenic hearing loss variants.",
+   "vi": "Các cơ sở dữ liệu như ClinVar (https://www.ncbi.nlm.nih.gov/clinvar/), ClinGen (https://clinicalgenome.org/) và Deafness Variation Database (http://deafnessvariationdatabase.org/) lưu giữ danh sách đã thẩm định các biến thể nghe kém lành tính, có thể lành tính, chưa rõ ý nghĩa, gây bệnh và có thể gây bệnh."
+  },
+  {
+   "id": "s31",
+   "en": "Variant interpretation guidelines have been published specifically for hearing loss associated variant interpretation [24].",
+   "vi": "Các hướng dẫn diễn giải biến thể đã được công bố riêng cho việc diễn giải các biến thể liên quan đến nghe kém [24]."
+  },
+  {
+   "id": "s32",
+   "en": "Dominant Pathogenic Variants Associated with Hearing Loss",
+   "vi": "Các biến thể gây bệnh trội liên quan đến nghe kém"
+  },
+  {
+   "id": "s33",
+   "en": "Dominant inheritance implies that loss of one functional copy of a gene is sufficient to cause a condition.",
+   "vi": "Di truyền trội hàm ý rằng mất một bản sao chức năng của gen là đủ để gây bệnh."
+  },
+  {
+   "id": "s34",
+   "en": "Genes associated with Autosomal Dominant Hearing loss at the time of this writing can be found at https://search.clinicalgenome. org listed in Fig. 8.2.",
+   "vi": "Các gen liên quan đến nghe kém trội nhiễm sắc thể thường tại thời điểm viết có thể tra cứu tại https://search.clinicalgenome.org, được liệt kê trong Hình 8.2."
+  },
+  {
+   "id": "s35",
+   "en": "Autosomal-dominant hearing loss is typically post-lingual and can occur in childhood to adulthood, but there are a few exceptions.",
+   "vi": "Nghe kém trội nhiễm sắc thể thường thường xuất hiện sau khi đã biết nói (post-lingual) và có thể xảy ra từ tuổi trẻ em đến tuổi trưởng thành, nhưng có một vài ngoại lệ."
+  },
+  {
+   "id": "s36",
+   "en": "While most dominant hearing loss affects the higher frequencies, there is one notable exception.",
+   "vi": "Dù phần lớn nghe kém trội ảnh hưởng các tần số cao, có một ngoại lệ đáng chú ý."
+  },
+  {
+   "id": "s37",
+   "en": "The hearing loss associated with <i>WFS1</i> is typically low frequency, but this finding may vary according to specific variants [25].",
+   "vi": "Nghe kém liên quan đến <i>WFS1</i> thường ở tần số thấp, nhưng đặc điểm này có thể thay đổi tùy theo biến thể cụ thể [25]."
+  },
+  {
+   "id": "s38",
+   "en": "X-Linked Pathogenic Variants Associated with Hearing Loss",
+   "vi": "Các biến thể gây bệnh liên kết X liên quan đến nghe kém"
+  },
+  {
+   "id": "s39",
+   "en": "X-linked hearing loss implies that the gene associated with hearing loss resides on the X-chromosome. For genetic males who have one X-chromosome, hearing loss will be fully penetrant and will typically be more severe and present earlier in life than in a female.",
+   "vi": "Nghe kém liên kết X hàm ý rằng gen liên quan đến nghe kém nằm trên nhiễm sắc thể X. Với nam giới về mặt di truyền, vốn chỉ có một nhiễm sắc thể X, nghe kém sẽ biểu hiện hoàn toàn (fully penetrant) và thường nặng hơn, xuất hiện sớm hơn so với nữ giới."
+  },
+  {
+   "id": "s40",
+   "en": "Of note, the Y chromosome, which harbors genes associated with male sex determination, does not have any known hearing loss genes.",
+   "vi": "Cần lưu ý, nhiễm sắc thể Y, vốn mang các gen liên quan đến xác định giới tính nam, không có gen gây nghe kém nào đã biết."
+  },
+  {
+   "id": "s41",
+   "en": "<b>Fig. 8.2</b> List as of August 2024 of known non-syndromic hearing loss genes.",
+   "vi": "<b>Hình 8.2</b> Danh sách các gen gây nghe kém không hội chứng đã biết tính đến tháng 8 năm 2024."
+  },
+  {
+   "id": "s42",
+   "en": "Autosomal Recessive genes are listed in the yellow triangle.",
+   "vi": "Các gen lặn nhiễm sắc thể thường được liệt kê trong tam giác vàng."
+  },
+  {
+   "id": "s43",
+   "en": "Autosomal-dominant genes are listed in the blue triangle.",
+   "vi": "Các gen trội nhiễm sắc thể thường được liệt kê trong tam giác xanh lam."
+  },
+  {
+   "id": "s44",
+   "en": "Genes that have variant specific Autosomal-Dominant or Autosomal-Recessive inheritance are listed in green.",
+   "vi": "Các gen có kiểu di truyền trội hoặc lặn nhiễm sắc thể thường tùy theo biến thể được liệt kê trong tam giác xanh lục."
+  },
+  {
+   "id": "s45",
+   "en": "X-linked are listed in pink.",
+   "vi": "Các gen liên kết X được liệt kê trong tam giác hồng."
+  },
+  {
+   "id": "s46",
+   "en": "GJB6* can be found as a di-genic cause of hearing loss in trans with a pathogenic variant in <i>GJB2</i>.",
+   "vi": "<i>GJB6*</i> có thể là nguyên nhân nghe kém hai gen (di-genic) khi ở vị trí trans với một biến thể gây bệnh ở <i>GJB2</i>."
+  },
+  {
+   "id": "s47",
+   "en": "All genes are limited or greater evidence.",
+   "vi": "Tất cả các gen đều có mức bằng chứng từ hạn chế trở lên."
+  },
+  {
+   "id": "s48",
+   "en": "Disputed and Refuted genes are not included in the listing.",
+   "vi": "Các gen bị tranh cãi (Disputed) và bị bác bỏ (Refuted) không được đưa vào danh sách."
+  },
+  {
+   "id": "s49",
+   "en": "(Source: https://search.clinicalgenome.org/kb/gene-validity?page=1 &size=All&search=hearing.",
+   "vi": "(Nguồn: https://search.clinicalgenome.org/kb/gene-validity?page=1&size=All&search=hearing."
+  },
+  {
+   "id": "s50",
+   "en": "Accession date August 6, 2024.",
+   "vi": "Ngày truy cập 6 tháng 8 năm 2024."
+  },
+  {
+   "id": "s51",
+   "en": "Adapted from <i>Neurogenetics for the Practitioner</i>.",
+   "vi": "Phỏng theo <i>Neurogenetics for the Practitioner</i>."
+  },
+  {
+   "id": "s52",
+   "en": "Ed.",
+   "vi": "Ed."
+  },
+  {
+   "id": "s53",
+   "en": "Pastores GM.",
+   "vi": "Pastores GM."
+  },
+  {
+   "id": "s54",
+   "en": "Elsevier.",
+   "vi": "Elsevier."
+  },
+  {
+   "id": "s55",
+   "en": "2024)",
+   "vi": "2024)"
+  },
+  {
+   "id": "s56",
+   "en": "Genetic females have two X chromosomes and might escape the consequences of a pathogenic variant on the X chromosome. However, females can be affected by X-linked conditions, and for hearing genes, tend to have later onset or milder hearing loss.",
+   "vi": "Nữ giới về mặt di truyền có hai nhiễm sắc thể X và có thể tránh được hậu quả của một biến thể gây bệnh trên nhiễm sắc thể X. Tuy nhiên, nữ giới vẫn có thể mắc các bệnh liên kết X, và với các gen thính giác, thường có nghe kém khởi phát muộn hơn hoặc nhẹ hơn."
+  },
+  {
+   "id": "s57",
+   "en": "Much of the penetrance of X-linked hearing loss in females is related to X-inactivation. For females, to maintain normal dosage of X-linked genes, one X in every cell is inactivated.",
+   "vi": "Phần lớn độ thấm (penetrance) của nghe kém liên kết X ở nữ liên quan đến bất hoạt X. Ở nữ giới, để duy trì liều bình thường của các gen liên kết X, một nhiễm sắc thể X trong mỗi tế bào bị bất hoạt."
+  },
+  {
+   "id": "s58",
+   "en": "This is referred to as Lyonization, after Mary Lyon, who discovered this phenomenon [26].",
+   "vi": "Hiện tượng này gọi là Lyon hóa (Lyonization), theo tên Mary Lyon, người phát hiện ra hiện tượng này [26]."
+  },
+  {
+   "id": "s59",
+   "en": "If the majority of active X chromosomes in a female harbor an X-linked pathogenic allele, the individual is more likely to be affected by the condition; thus, the degree of X-inactivation modifies the phenotype of an X-linked condition in females.",
+   "vi": "Nếu đa số các nhiễm sắc thể X còn hoạt động ở một người nữ mang alen gây bệnh liên kết X, người đó có nhiều khả năng mắc bệnh hơn; do đó, mức độ bất hoạt X điều chỉnh kiểu hình của một bệnh liên kết X ở nữ giới."
+  },
+  {
+   "id": "s60",
+   "en": "While the terms X-linked dominant and X-linked recessive have been used in the past, they have been largely abandoned as there were more clinical exceptions to limit their usefulness in practice.",
+   "vi": "Dù các thuật ngữ trội liên kết X và lặn liên kết X từng được dùng trong quá khứ, chúng phần lớn đã bị bỏ vì có quá nhiều ngoại lệ lâm sàng làm hạn chế tính hữu dụng trong thực hành."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "non-syndromic",
+   "term": "non-syndromic",
+   "pos": "adjective",
+   "ipa": "/ˌnɒnsɪnˈdroʊmɪk/",
+   "meaning_vi": "không hội chứng",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Nghe kém đơn độc, không kèm bất thường khác.",
+   "morphology": [
+    {
+     "part": "non-",
+     "type": "prefix",
+     "meaning_vi": "không"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s3",
+     "surface": "non-syndromic",
+     "vi_surface": "không hội chứng"
+    },
+    {
+     "sentence_id": "s10",
+     "surface": "non-syndromic",
+     "vi_surface": "không hội chứng"
+    },
+    {
+     "sentence_id": "s22",
+     "surface": "non-syndromic",
+     "vi_surface": "không hội chứng"
+    }
+   ]
+  },
+  {
+   "id": "syndromic",
+   "term": "syndromic",
+   "pos": "adjective",
+   "ipa": "/sɪnˈdroʊmɪk/",
+   "meaning_vi": "hội chứng",
+   "category": "disease",
+   "level": 2,
+   "definition_vi": "Nghe kém kèm bất thường ở cơ quan khác.",
+   "occurrences": [
+    {
+     "sentence_id": "s4",
+     "surface": "syndromic",
+     "vi_surface": "hội chứng"
+    },
+    {
+     "sentence_id": "s6",
+     "surface": "syndromic",
+     "vi_surface": "hội chứng"
+    },
+    {
+     "sentence_id": "s10",
+     "surface": "syndromic",
+     "vi_surface": "hội chứng"
+    }
+   ]
+  },
+  {
+   "id": "congenital",
+   "term": "congenital",
+   "pos": "adjective",
+   "ipa": "/kənˈdʒɛnɪtəl/",
+   "meaning_vi": "bẩm sinh",
+   "category": "academic",
+   "level": 1,
+   "morphology": [
+    {
+     "part": "con-",
+     "type": "prefix",
+     "meaning_vi": "cùng"
+    },
+    {
+     "part": "genit-",
+     "type": "root",
+     "meaning_vi": "sinh ra"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s7",
+     "surface": "congenital",
+     "vi_surface": "bẩm sinh"
+    },
+    {
+     "sentence_id": "s13",
+     "surface": "congenital",
+     "vi_surface": "bẩm sinh"
+    },
+    {
+     "sentence_id": "s16",
+     "surface": "congenital",
+     "vi_surface": "bẩm sinh"
+    }
+   ]
+  },
+  {
+   "id": "anomaly",
+   "term": "anomaly",
+   "pos": "noun",
+   "ipa": "/əˈnɑːməli/",
+   "meaning_vi": "dị tật",
+   "category": "disease",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "anomalies",
+     "vi_surface": "bất thường"
+    }
+   ]
+  },
+  {
+   "id": "branchial-arch",
+   "term": "branchial arch",
+   "pos": "noun phrase",
+   "ipa": "/ˈbræŋkiəl ɑːrtʃ/",
+   "meaning_vi": "cung mang",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Các cung trung mô ở vùng cổ phôi, tạo nên nhiều cấu trúc đầu cổ.",
+   "morphology": [
+    {
+     "part": "branchi-",
+     "type": "root",
+     "meaning_vi": "mang (cá)"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s8",
+     "surface": "branchial arch",
+     "vi_surface": "cung mang"
+    }
+   ]
+  },
+  {
+   "id": "vestibular-aqueduct",
+   "term": "vestibular aqueduct",
+   "pos": "noun phrase",
+   "ipa": "/vɛˈstɪbjʊlər ˈækwɪdʌkt/",
+   "meaning_vi": "cống tiền đình",
+   "category": "anatomy",
+   "level": 2,
+   "definition_vi": "Ống xương chứa ống nội dịch, từ tiền đình đến mặt sau xương đá.",
+   "morphology": [
+    {
+     "part": "aque-",
+     "type": "root",
+     "meaning_vi": "nước"
+    },
+    {
+     "part": "duct",
+     "type": "root",
+     "meaning_vi": "ống"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s9",
+     "surface": "vestibular aqueduct",
+     "vi_surface": "cống tiền đình"
+    }
+   ]
+  },
+  {
+   "id": "variant",
+   "term": "variant",
+   "pos": "noun",
+   "ipa": "/ˈvɛəriənt/",
+   "meaning_vi": "biến thể",
+   "category": "academic",
+   "level": 1,
+   "definition_vi": "Thay đổi trong trình tự ADN so với trình tự tham chiếu.",
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "Variants",
+     "vi_surface": "biến thể"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "variants",
+     "vi_surface": "biến thể"
+    },
+    {
+     "sentence_id": "s28",
+     "surface": "variant",
+     "vi_surface": "biến thể"
+    }
+   ]
+  },
+  {
+   "id": "pathogenic",
+   "term": "pathogenic",
+   "pos": "adjective",
+   "ipa": "/ˌpæθəˈdʒɛnɪk/",
+   "meaning_vi": "gây bệnh",
+   "category": "academic",
+   "level": 2,
+   "definition_vi": "Được xếp loại là gây bệnh.",
+   "morphology": [
+    {
+     "part": "path-",
+     "type": "root",
+     "meaning_vi": "bệnh"
+    },
+    {
+     "part": "-genic",
+     "type": "suffix",
+     "meaning_vi": "sinh ra"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s12",
+     "surface": "Pathogenic",
+     "vi_surface": "gây bệnh"
+    },
+    {
+     "sentence_id": "s14",
+     "surface": "pathogenic",
+     "vi_surface": "gây bệnh"
+    },
+    {
+     "sentence_id": "s28",
+     "surface": "pathogenic",
+     "vi_surface": "gây bệnh"
+    }
+   ]
+  },
+  {
+   "id": "deafness",
+   "term": "deafness",
+   "pos": "noun",
+   "ipa": "/ˈdɛfnəs/",
+   "meaning_vi": "điếc",
+   "category": "symptom",
+   "level": 1,
+   "occurrences": [
+    {
+     "sentence_id": "s19",
+     "surface": "Deafness",
+     "vi_surface": "điếc"
+    },
+    {
+     "sentence_id": "s30",
+     "surface": "Deafness"
+    }
+   ]
+  },
+  {
+   "id": "autosomal-dominant",
+   "term": "autosomal dominant",
+   "pos": "adjective phrase",
+   "ipa": "/ˌɔːtəˈsoʊməl ˈdɒmɪnənt/",
+   "meaning_vi": "trội nhiễm sắc thể thường",
+   "category": "academic",
+   "level": 2,
+   "definition_vi": "Kiểu di truyền chỉ cần một alen bệnh là biểu hiện.",
+   "occurrences": [
+    {
+     "sentence_id": "s34",
+     "surface": "Autosomal Dominant",
+     "vi_surface": "trội nhiễm sắc thể thường"
+    }
+   ]
+  },
+  {
+   "id": "x-linked",
+   "term": "X-linked",
+   "pos": "adjective",
+   "ipa": "/ˈɛks lɪŋkt/",
+   "meaning_vi": "liên kết X",
+   "category": "academic",
+   "level": 2,
+   "definition_vi": "Gen bệnh nằm trên nhiễm sắc thể X.",
+   "occurrences": [
+    {
+     "sentence_id": "s38",
+     "surface": "X-Linked",
+     "vi_surface": "liên kết X"
+    },
+    {
+     "sentence_id": "s39",
+     "surface": "X-linked",
+     "vi_surface": "liên kết X"
+    },
+    {
+     "sentence_id": "s45",
+     "surface": "X-linked",
+     "vi_surface": "liên kết X"
+    }
+   ]
+  },
+  {
+   "id": "autosomal-recessive",
+   "term": "autosomal recessive",
+   "pos": "adjective phrase",
+   "ipa": "/ˌɔːtəˈsoʊməl rɪˈsɛsɪv/",
+   "meaning_vi": "lặn nhiễm sắc thể thường",
+   "category": "academic",
+   "level": 2,
+   "definition_vi": "Kiểu di truyền cần hai alen bệnh mới biểu hiện.",
+   "morphology": [
+    {
+     "part": "auto-",
+     "type": "prefix",
+     "meaning_vi": "tự"
+    },
+    {
+     "part": "som-",
+     "type": "root",
+     "meaning_vi": "thể"
+    }
+   ],
+   "occurrences": [
+    {
+     "sentence_id": "s42",
+     "surface": "Autosomal Recessive",
+     "vi_surface": "lặn nhiễm sắc thể thường"
+    }
+   ]
+  },
+  {
+   "id": "penetrance",
+   "term": "penetrance",
+   "pos": "noun",
+   "ipa": "/ˈpɛnɪtrəns/",
+   "meaning_vi": "độ thấm",
+   "category": "academic",
+   "level": 3,
+   "definition_vi": "Tỉ lệ người mang biến thể có biểu hiện bệnh.",
+   "occurrences": [
+    {
+     "sentence_id": "s57",
+     "surface": "penetrance",
+     "vi_surface": "độ thấm"
+    }
+   ]
+  }
+ ]
+}
